@@ -51,8 +51,8 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [45](pages/p045.md) | transcribed with gaps | 21 | 0 | 1 | 0 |  | 1 in 1 row |
 | [46](pages/p046.md) | transcribed with gaps | 4 | 14 | 8 | 13 | H 8 M 59 | 10 (2 doubtful) in 10 rows |
 | [47](pages/p047.md) | transcribed with gaps | 3 | 13 | 6 | 12 | H 50 M 51 L 1 | 22 (3 doubtful) in 14 rows |
-| [48](pages/p048.md) | transcribed with gaps | 5 | 10 | 9 | 10 | H 48 M 37 L 1 | 38 in 16 rows |
-| [49](pages/p049.md) | no expert transcription | 0 | 13 | 18 | 13 | H 34 M 42 | 52 (5 doubtful) in 28 rows |
+| [48](pages/p048.md) | transcribed with gaps | 5 | 10 | 9 | 10 | H 48 M 37 L 1 | 44 in 16 rows |
+| [49](pages/p049.md) | no expert transcription | 0 | 13 | 18 | 13 | H 34 M 42 | 53 (5 doubtful) in 28 rows |
 | [50](pages/p050.md) | transcribed with gaps | 4 | 12 | 12 | 12 | H 35 M 29 L 2 | 34 (5 doubtful) in 23 rows |
 | [51](pages/p051.md) | transcribed with gaps | 15 | 0 | 12 | 0 |  | 15 (4 doubtful) in 10 rows |
 | [52](pages/p052.md) | transcribed | 18 | 0 | 0 | 0 |  |  |

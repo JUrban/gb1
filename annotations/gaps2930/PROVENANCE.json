@@ -105,14 +105,14 @@
    "rows_shown": 1031,
    "formula_rows": 657,
    "rows_with_shorthand": 374,
-   "formulas_typed": 1319,
+   "formulas_typed": 1326,
    "printed_doubtful": 78,
-   "marks_left_unread": 14,
+   "marks_left_unread": 13,
    "pages_with_rows": 92,
    "first_half_merge": {
-    "formulas_at_a_mark_of_the_edition": 329,
-    "put_between_words": 18,
-    "marks_left": 13,
+    "formulas_at_a_mark_of_the_edition": 331,
+    "put_between_words": 23,
+    "marks_left": 12,
     "words_of_the_edition_now_doubtful": 23,
     "collator_words_that_are_the_edition_s": 294,
     "collator_words_otherwise": 25,
@@ -1299,5 +1299,17 @@
    "bracketed": 42,
    "marked_only_through_the_lowering_for_rows_without_transcription": 186
   }
+ },
+ "rows_built_again_26_Dec_2026": {
+  "what": "the chain run again from the collators' folders with four changes of code; with the old code the same script gives the published files byte for byte (96 of 96), with the new code four page files differ, one row each",
+  "rows": {
+   "p012 l13": "a word the second pass typed inside the formula is not printed again behind it",
+   "p013 l24": "a colon with which the typed formula ends is not printed again behind it",
+   "p048 l22": "writing in no frame belongs to the row its collator names (six formulas that had been put to a transcribed row and so not printed); the collator's words there are listed in block G, not printed",
+   "p049 l19": "a formula the collator entered below the cutoff together with an uncertain word is kept, because the second reader has the same formula behind the same word (scripts/ms1927/formula_check.py, kept_below_cutoff)"
+  },
+  "raised_by": "the adviser's notes 51-columns and 56-places",
+  "no_reader_was_run": true,
+  "tests": "279 of 279"
  }
 }

@@ -93,7 +93,7 @@ def pair(first, second):
     return out[::-1]
 
 
-def compare(tokens, other, page, read=None):
+def compare(tokens, other, page, read=None, neighbours=False):
     """Mark the formulas of `tokens` with the second reading `other`; returns counts and the formulas only `other` has.
     `read`: the pages the second reader had (rows of another page stand in a page's text where the writer's mark puts
     them; they are compared only if that page was read a second time too)."""
@@ -113,13 +113,56 @@ def compare(tokens, other, page, read=None):
             else:
                 same = sym == B[key][j][1]
                 tokens[idx]["second"] = dict(text=B[key][j][2], same=same); cnt[(k, "same" if same else "different")] += 1
+    # `neighbours`: writing between two rows is given to the one by one reader and to the other by the other: a
+    # formula of four or more symbols for which the second reader has none in its row, and the same symbols, alone,
+    # in the row above or below, is the same formula.  Shorter ones can agree by chance.  Not for a run whose
+    # doubtful formulas have had a third reading (1929/30): that reading was made for the list as it stood.
+    for idx, t in enumerate(tokens if neighbours else ()):
+        if not (t.get("second") and t["second"]["text"] is None) or len(sym := symbols(t["text"])) < 4:
+            continue
+        near = [x for x in extra if x["pg"] == (t.get("pg") or page) and abs(x["row"] - t["row"]) == 1 and symbols(x["text"]) == sym]
+        if len(near) == 1:
+            x = near[0]; extra.remove(x); k = length_class(len(sym))
+            t["second"] = dict(text=x["text"], same=True, row=x["row"])
+            cnt[(k, "no formula there")] -= 1; cnt[(k, "same")] += 1; cnt["only the second reader"] -= 1; cnt["same, one row apart"] += 1
     return cnt, extra
+
+
+def kept_below_cutoff(A, second_edits, name, minc=None):
+    """Formulas the collator entered below the cutoff that the second reader has too.  A collator's `insert` whose
+    certainty is under the cutoff is dropped whole, also when it holds a formula of which the collator is sure and
+    a word of which it is not (p. 49 l19 of 1929/30: "und $\overline{M}$" at 50, "the M-bar is certain"; the
+    adviser's note 56-places).  Where the second reader, who did not see that list, inserts a formula with the same
+    symbols behind the same word of the same row at or above the cutoff, the formula alone is put there, marked as
+    read alike twice; the collator's words stay out.  Changes A["tokens"]; returns what was put in."""
+    minc = A.get("min_certainty", 60) if minc is None else minc; put = []
+    word = lambda e: int(m.group()) if (m := re.search(r"\d+", e["where"])) else None
+    for e in A.get("edits", []):
+        if e["op"] != "insert" or int(e["cert"]) >= minc:
+            continue
+        for f in re.findall(r"\$[^$]+\$", e["text"]):
+            sym = symbols(f)
+            other = [g for g in second_edits if g["op"] == "insert" and int(g["row"]) == int(e["row"]) and int(g["cert"]) >= minc and word(g) == word(e)
+                     and sym and any(symbols(x) == sym for x in re.findall(r"\$[^$]+\$", g["text"]))]
+            if not other or word(e) is None:
+                continue
+            g = other[0]; before = len(A["tokens"])
+            T, skipped = C.apply(A["tokens"], [dict(row=int(e["row"]), op="insert", where=f"after {word(e)}", text=f, cert=int(g["cert"]), seen="", src=e.get("src", ""))], page=name)
+            if skipped or len(T) != before + 1:
+                continue
+            for t in T:
+                if t.get("new") and t["text"] == f and t.get("anchor") == (int(e["row"]), word(e)) and "second" not in t and not t.get("kept"):
+                    t["kept"] = True; t["by"] = "kept: below the cutoff in the collator's list, the same from the second reader"
+            A["tokens"] = [{k: v for k, v in t.items() if k not in ("anchor", "at", "dest", "kept")} | ({"new": True} if t.get("new") else {}) for t in T]
+            put.append(dict(row=int(e["row"]), after=word(e), text=f, collator=int(e["cert"]), second=int(g["cert"]), src=e.get("src", "")))
+    return put
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("run"); ap.add_argument("applied"); ap.add_argument("dirs"); ap.add_argument("--map", required=True)
     ap.add_argument("--out", required=True); ap.add_argument("--by", required=True, help="the second reader, e.g. the model's name")
+    ap.add_argument("--neighbours", action="store_true", help="a formula the second reader typed alike in the row above or below is the same formula (see compare)")
     a = ap.parse_args()
     C.setup(a.run, a.map); ED = C.all_edits([d for d in a.dirs.split(",") if d])
     ED = {n: [e for e in es if e["op"] in ("formula", "insert", "delete", "new")] for n, es in ED.items()}       # nothing else is the second reader's to say
@@ -128,16 +171,22 @@ def main():
         ap_ = f"{a.applied}/{name}.json"
         if not os.path.exists(ap_):
             continue
-        A = json.load(open(ap_, encoding="utf-8")); cnt, extra = compare(A["tokens"], second[name], name, set(ED))
+        A = json.load(open(ap_, encoding="utf-8"))
+        kept = kept_below_cutoff(A, ED.get(name, []), name) if os.environ.get("GB_KEEP_BELOW_CUTOFF", "1") != "0" else []      # 0: as before 26 Dec 2026
+        cnt, extra = compare(A["tokens"], second[name], name, set(ED), a.neighbours); tot["kept"] += len(kept)
         if name not in ED and not sum(cnt.values()):
             continue
         A["second_formula_reading"] = dict(by=a.by, formulas_only_the_second_reader_has=extra)
+        if kept:
+            A["second_formula_reading"]["kept_from_below_the_cutoff"] = kept
         json.dump(A, open(f"{a.out}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); tot.update(cnt); pages += 1
     print(f"{pages} pages with a second reading of the formulas by {a.by}")
     for k in ("1-3", "4-10", "11+"):
         s, d, n = tot[(k, "same")], tot[(k, "different")], tot[(k, "no formula there")]
         print(f"   {k:5s} symbols: {s + d + n:4d} formulas of the collator; the second reader has the same {s}, another {d}, none {n}")
     print(f"   formulas only the second reader has: {tot['only the second reader']}")
+    print(f"   of the same: typed by the second reader in the row above or below: {tot['same, one row apart']}")
+    print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 
 
 if __name__ == "__main__":

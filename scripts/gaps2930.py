@@ -492,7 +492,18 @@ def merge_row(words, toks):
     from edition import machine
     from ms1927.running_text import join_punctuation
     live = [t for t in toks if not t["struck"] and (t["text"].startswith("$") or t["text"] == "¤" or NORM(t["text"]))]
-    mark = lambda tok: "¤" in tok and not NORM(tok.replace("¤", ""))          # a formula mark, also one inside quotation marks or before a full stop
+    # a word that the second pass typed inside a formula of this row (\text{falsch}): a mark with that word glued to it is that formula
+    inside = {NORM(x) for t in live if t["text"].startswith("$") for x in re.findall(r"\\text\{([^}]*)\}", t["text"])} - {""}
+    mark = lambda tok: "¤" in tok and (not NORM(tok.replace("¤", "")) or NORM(tok.replace("¤", "")) in inside)   # a formula mark, also one inside quotation marks or before a full stop
+    def at_mark(tok, f, shown):
+        """The edition's token with the formula in place of its mark: a word that stands inside the formula is not
+        repeated behind it (p. 12 l13), nor a colon, full stop or comma with which the formula ends (p. 13 l24)."""
+        head, tail = tok.split("¤", 1)
+        if NORM(tok.replace("¤", "")) in inside:
+            head, tail = re.sub(r"\w+", "", head), re.sub(r"\w+", "", tail)
+        if tail[:1] and tail[0] in ":.,;" and f.rstrip("$ ").endswith(tail[0]):
+            tail = tail[1:]
+        return head + shown + tail
     ei = [k for k, w in enumerate(words) if mark(w["tok"]) or NORM(w["tok"])]
     E = [("m",) if mark(words[k]["tok"]) else ("w", NORM(words[k]["tok"])) for k in ei]
     Q = [("m",) if t["text"].startswith("$") or t["text"] == "¤" else ("w", NORM(t["text"])) for t in live]
@@ -509,7 +520,7 @@ def merge_row(words, toks):
         k = ei[i]; w = words[k]; last = k
         if mark(w["tok"]):
             if t is not None and t["text"].startswith("$"):
-                pieces[k] = w["tok"].replace("¤", f"[{t['text']} ?]" if formula_doubt(t) else t["text"]); at_marks.append(None if formula_doubt(t) else t["text"])
+                pieces[k] = at_mark(w["tok"], t["text"], f"[{t['text']} ?]" if formula_doubt(t) else t["text"]); at_marks.append(None if formula_doubt(t) else t["text"])
                 st["formulas at a mark of the edition"] += 1; st["formulas"] += 1; st["doubtful formulas"] += formula_doubt(t)
             else:
                 pieces[k] = "¤" if w["tok"] == "¤" else None; at_marks.append(None); st["marks left"] += 1

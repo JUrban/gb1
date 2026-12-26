@@ -45,7 +45,7 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\mathfrak{T}:$: die Höhen des Dreiecks<sup>?</sup> $\\Delta$ schneiden sich in einem Punkt $\\frac{\\mathfrak{S}_1 \\vee \\mathfrak{S}_2 \\vee \\mathfrak{S}_3}{\\mathfrak{T}}$",
+   "text": "$\\mathfrak{T}:$ die Höhen des Dreiecks<sup>?</sup> $\\Delta$ schneiden sich in einem Punkt $\\frac{\\mathfrak{S}_1 \\vee \\mathfrak{S}_2 \\vee \\mathfrak{S}_3}{\\mathfrak{T}}$",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -57,7 +57,8 @@ def test_several_moves_to_one_place_stand_in_the_order_of_the_edit_list():
     e = [edit(3, "move", "1", "after r00:1"), edit(5, "move", "1", "after r00:1"), edit(6, "move", "1", "after r00:1"), edit(7, "move", "1", "after r00:1")]
     T, skipped = C.apply(toks(*rows), e, moves={"order"})
     assert text(T) == "Seite eins zwei drei vier rechts" and not skipped
-    assert text(C.apply(toks(*rows), e)[0]) == "Seite vier drei zwei eins rechts"        # the default: as the published pages were made
+    assert text(C.apply(toks(*rows), e, moves=())[0]) == "Seite vier drei zwei eins rechts"   # without it: as the pages were built until 26 Dec 2026
+    assert text(C.apply(toks(*rows), e)[0]) == "Seite eins zwei drei vier rechts"               # the default has it
     # a new piece of writing between two moves keeps its place in the list too
     e = [edit(3, "move", "1", "after r00:1"), edit(4, "new", "after r00:1", "neu"), edit(5, "move", "1", "after r00:1")]
     T, _ = C.apply(toks(*rows), e, moves={"order"})
@@ -76,7 +77,7 @@ def test_text_inserted_behind_a_moved_word_stays_in_its_row_whichever_edit_comes
     rows = [(0, "Seite"), (7, "links rechts weiter"), (8, "unten mehr")]
     mv, ins = edit(7, "move", "1", "after r00:1"), edit(7, "insert", "after 1", "dazu")
     for e in ([mv, ins], [ins, mv]):
-        assert text(C.apply(toks(*rows), e)[0]) == "Seite links dazu rechts weiter unten mehr"           # default: it goes with the word
+        assert text(C.apply(toks(*rows), e)[0]) == "Seite links dazu rechts weiter unten mehr"           # default (no `stay`): it goes with the word
         assert text(C.apply(toks(*rows), e, moves={"stay"})[0]) == "Seite links rechts weiter unten mehr".replace("rechts", "dazu rechts")
     # before word one, which is moved: stays as well; two such insertions keep the order of the list
     e = [mv, edit(7, "insert", "after 0", "vorn"), edit(7, "insert", "after 1", "dazu")]
@@ -100,8 +101,9 @@ def test_text_inserted_behind_a_moved_word_stays_in_its_row_whichever_edit_comes
 def test_new_writing_keeps_the_row_its_line_names_when_that_row_is_a_frame():
     rows = [(0, "Seite"), (3, "drei"), (6, "sechs")]
     e = [edit(3, "new", "after r00:1", "neu"), edit(6, "new", "after r00:1", "noch")]
-    T, _ = C.apply(toks(*rows), e, rows=(0, 3, 6))
-    assert text(T) == "Seite neu noch drei sechs" and [t["row"] for t in T if t.get("new")] == [0, 0]      # default: the row of the place
+    T, _ = C.apply(toks(*rows), e, rows=(0, 3, 6), moves=())
+    assert text(T) == "Seite neu noch drei sechs" and [t["row"] for t in T if t.get("new")] == [0, 0]      # without it: the row of the place
+    assert [t["row"] for t in C.apply(toks(*rows), e, rows=(0, 3, 6))[0] if t.get("new")] == [3, 6]         # the default has it
     T, _ = C.apply(toks(*rows), e, rows=(0, 3, 6), moves={"source"})
     assert text(T) == "Seite neu noch drei sechs" and [t["row"] for t in T if t.get("new")] == [3, 6]      # same order, own rows
     T, _ = C.apply(toks(*rows), [edit(9, "new", "after r00:1", "neu")], rows=(0, 3, 6), moves={"source"})
@@ -483,3 +485,66 @@ def test_a_formula_is_compared_with_the_second_reading_at_its_own_mark():
     F.compare(first, second, "P")                            # an inserted formula has no mark: paired by likeness
     assert first[0]["second"]["same"] and first[1]["second"]["same"]
 
+
+
+def test_the_default_keeps_list_order_and_source_rows_and_not_stay():
+    assert C.a.moves == {"order", "source"} or os.environ.get("GB_COLLATE_MOVES") is not None
+
+
+def test_a_formula_below_the_cutoff_is_kept_when_the_second_reader_has_it_at_the_same_word():
+    # p. 49 l19 of 1929/30: the collator's "und $\\overline{M}$" at 50 is dropped whole; the formula reader has the barred letter there at 85
+    import formula_check as F
+    base = toks((19, "hier kann nur ¤ vertauscht werden"))
+    first = [dict(edit(19, "formula", "4", "$M$", 93), src="c:1"), dict(edit(19, "insert", "after 4", "und $\\overline{M}$", 50), src="c:2")]
+    T, _ = C.apply(base, [e for e in first if e["cert"] >= 60])
+    A = dict(tokens=T, edits=first, min_certainty=60)
+    second = [edit(19, "formula", "4", "$M$", 85), edit(19, "insert", "after 4", "$\\overline{M}$", 85)]
+    put = F.kept_below_cutoff(A, second, None)
+    assert [p["text"] for p in put] == ["$\\overline{M}$"] and text(A["tokens"]) == "hier kann nur $M$ $\\overline{M}$ vertauscht werden"
+    # not kept: the second reader has it at another word, or below the cutoff, or has another formula
+    for other in ([edit(19, "insert", "after 5", "$\\overline{M}$", 85)], [edit(19, "insert", "after 4", "$\\overline{M}$", 55)], [edit(19, "insert", "after 4", "$\\overline{N}$", 85)]):
+        A = dict(tokens=C.apply(base, [e for e in first if e["cert"] >= 60])[0], edits=first, min_certainty=60)
+        assert F.kept_below_cutoff(A, other, None) == [] and "overline" not in text(A["tokens"])
+
+
+def test_an_insertion_and_a_move_to_one_word_stand_in_the_order_of_the_list_and_a_ruling_can_say_otherwise():
+    # 1927, p. 91: "von [formula moved here] zu ..."; p. 75: a marginal group moved behind word one of a row whose own words follow that word
+    rows = ((0, "Spalte"), (1, "links"), (2, "Rand eins zwei"))
+    mv = edit(2, "move", "2-3", "after r1:1", 80); ins = edit(1, "insert", "after 1", "ihr Rest", 80)
+    for e in ([mv, ins], [ins, mv]):                         # until 26 Dec 2026: the insertion first, whichever comes first
+        assert text(C.apply(toks(*rows), e, moves=())[0]) == "Spalte links ihr Rest eins zwei Rand"
+    assert text(C.apply(toks(*rows), [mv, ins])[0]) == "Spalte links eins zwei ihr Rest Rand"       # the default: the order of the list
+    assert text(C.apply(toks(*rows), [ins, mv])[0]) == "Spalte links ihr Rest eins zwei Rand"
+    # a ruling `first` on the insertion: directly behind its word, in front of the words moved there
+    assert text(C.apply(toks(*rows), [mv, dict(ins, place="first")])[0]) == "Spalte links ihr Rest eins zwei Rand"
+    # and on a move: in front of what was inserted there before (1929/30, p. 46)
+    assert text(C.apply(toks(*rows), [ins, dict(mv, place="first")])[0]) == "Spalte links eins zwei ihr Rest Rand"
+    # two groups moved there still stand in the order of the list
+    mv2 = edit(0, "move", "1", "after r1:1", 80)
+    assert text(C.apply(toks(*rows), [mv, ins, mv2], moves=("order",))[0]) == "links eins zwei ihr Rest Spalte Rand"
+
+
+def test_rulings_are_read_for_the_run_they_name(tmp_path=None):
+    import tempfile
+    d = tempfile.mkdtemp(); f = os.path.join(d, "r.tsv")
+    open(f, "w", encoding="utf-8").write("# run\tedit\truling\tby\twhy\nN79\tn79_19/page075:44\tfirst\tthe collator's note\tx\nG1\tc04/page046:22\tfirst\tthe collator's note\ty\n")
+    old = os.environ.get("GB_COLLATE_RULINGS"); os.environ["GB_COLLATE_RULINGS"] = f
+    try:
+        assert C.rulings("data/ms1927/N79") == {"n79_19/page075:44": "first"} and C.rulings("data/gaps2930/G1/") == {"c04/page046:22": "first"}
+        os.environ["GB_COLLATE_RULINGS"] = "none"; assert C.rulings("data/ms1927/N79") == {}
+    finally:
+        os.environ.pop("GB_COLLATE_RULINGS") if old is None else os.environ.__setitem__("GB_COLLATE_RULINGS", old)
+
+
+def test_the_same_formula_one_row_apart_is_the_same_formula():
+    import formula_check as F
+    f = "$(a)(A a \\to B a)$"
+    mk = lambda row, k, text: dict(text=text, row=row, k=k, struck=False, cert=90, by="c")
+    first = [mk(3, 1, "also"), mk(3, None, f), mk(5, 1, "$x$")]
+    second = [mk(3, 1, "also"), mk(4, None, "$(a) (A a \\to B a)$"), mk(6, None, "$x$")]
+    assert F.compare([dict(x) for x in first], second, None)[0]["same, one row apart"] == 0        # only when asked for
+    cnt, extra = F.compare(first, second, None, neighbours=True)
+    assert first[1]["second"] == dict(text="$(a) (A a \\to B a)$", same=True, row=4) and cnt["same, one row apart"] == 1
+    assert first[2]["second"]["text"] is None and [x["text"] for x in extra] == ["$x$"]        # a single letter is not paired across rows
+    far = [mk(3, 1, "also"), mk(5, None, f)]
+    assert F.compare([mk(3, 1, "also"), mk(3, None, f)], far, None, neighbours=True)[0]["same, one row apart"] == 0  # two rows apart: not

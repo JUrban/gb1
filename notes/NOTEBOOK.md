@@ -15750,3 +15750,97 @@ Four lines in 3,817 began with "not" (the adviser's count, mine agrees: 278 say 
 `annotations/scholar_loop` is exported again (25 files differ: the score files, and two new `history.json`
 whose quoted lines all stand word for word in files already published: 57 lines for 1929/30, 29 for 1927).
 The report and the README carry the new numbers.  Tests 276 of 276.
+
+
+## Words that change their place, second part: two options become the default; four rows of 1929/30 and ten pages of 1927 built again (26 Dec 2026, 19:49 UTC)
+
+The entry of 19:10 left the three options of `collate.py` off and named a next step.  What was done since, in
+order, with the counts as the scripts printed them.
+
+**1. The 1929/30 rows built with each option** (from the collators' folders; with no option the 47 + 39 applied
+files are byte for byte the published ones).  Read by sense at the places that change: `stay` is wrong on pp. 19,
+71 and 109 (the collator moved word one and meant the whole interlinear addition), unclear on p. 54; `order` is
+right on p. 98 (two groups); `source` gives back a clause on p. 48 that had been lost (new writing whose line
+names row 22 was given row 21, a transcribed row, and so never printed).
+
+**2. Rule of adoption, written before the defaults were changed.**  An option becomes the default when the places
+it changes read right wherever the text or the collator's note decides, with the exceptions counted and named,
+and when the pages with a key do not get worse.  `stay` fails it (right on p. 119, wrong on three of four other
+pages): it stays an option for single pages.  `order` and `source` pass.
+
+**3. A side effect found on the way, and how it was settled.**  My `order` did more than the adviser's first
+mechanism asks: an insertion behind a word now also stood *behind* words moved to that word when the move comes
+first in the list (before, an insertion always stood in front).  On one 1927 page this reads worse.  I counted
+every place in all stored lists where a move and an insertion (certainty 60 or more) name the same word, and
+read what the collators' notes say about the order on the paper:
+
+| lists | places | list order right, old rule wrong | old rule right, list order wrong | both right | both wrong | note does not decide |
+|---|---|---|---|---|---|---|
+| 1934 (61 lists; private) | 6 | 4 | 1 | 0 | 0 | 1 |
+| 1927 (72 + 20 lists) | 4 | 2 | 1 | 1 | 0 | 0 |
+| 1929/30 rows without transcription (96 lists) | 3 | 0 | 0 | 2 | 1 | 0 |
+| 1929/30 rehearsal (8 lists) | 1 | 0 | 0 | 0 | 0 | 1 |
+
+Where the two rules differ and the note decides, the list order is right at 6 places of 8.  It is the rule now:
+**whatever is put at one place stands in the order of the list.**  The collators' brief (`config/collation.md`)
+says so from now on; it had been silent, and the two exceptions are lists written in row order by collators who
+stated the order in the note instead.  For such places `collate.py` can now take a ruling per line
+(`annotations/collation_rulings.tsv`, one ruling so far: `first`).  The table is empty: I did not write rulings
+from my own reading of notes.  Only a reader stage that asks the ink shall write there (H61, to be registered).
+
+**4. What I have to say about the held-back blocks.**  Of the ten 1927 pages that change, eight lie inside
+held-back blocks (pp. 75, 77, 79, 84, 91, 95, 98, 101; pages inside held-back blocks by number: 17-19, 22-27,
+73-78, 81-84, 90-99, 101, 102).  I did not check this before looking: this evening I read our own printed text
+at the changed stretches of pp. 53, 59, 75, 84, 91, 95, 101 (and the formula lines of pp. 77 and 115), and the
+collators' notes of ten lines on pp. 75, 91 and 95.  The transcription of these blocks was not opened and
+their scores were seen as totals only.  But the other worker's caution was that whoever measures on these
+blocks should not read the collators' files for them, and I measured.  Consequences I draw: (a) the held-back
+total is no untouched test of the placement rule, and I do not use it as one; as it happens it does not speak
+for the rule either (below); (b) the count for the rule stands without the 1927 places (1934: 4 to 1);
+(c) no ruling was made for p. 75, which now reads worse at one stretch (a row's own continuation stands behind
+a marginal group) and better at another; (d) from now on the page number is checked against the list above
+before text or notes of a 1927 page are printed.
+
+**5. Scores with the final code** (old placement against the new default):
+
+| | old | new default |
+|---|---|---|
+| 1929/30 rehearsal, facing pages: formulas symbol for symbol / off / unread / read where there is none (46) | 35 / 10 / 1 / 0 | 38 / 7 / 1 / 1 |
+| ... symbols wrong of 433 | 54 | 31 |
+| 1929/30 rehearsal, unseen pages (42 formulas, 306 symbols) | 28 exact, 37 wrong | the same |
+| 1927 held-back blocks 73-105, total line: word disagreements of 711 after collation | 558 | 559 |
+| ... formula symbols wrong | 383 | 372 |
+
+One word worse and eleven symbols better on the held-back total: no evidence either way for the words.
+
+**6. Four other repairs from the adviser's list of places** (`56-places`), all in code, no reader run:
+
+* p. 49 l19: a collator's insertion below the cutoff is dropped whole, also when it holds a formula the collator
+  is sure of beside a word it is not.  Where the second formula reader, who never saw that list, has the same
+  symbols behind the same word at 60 or more, the formula alone is now kept (`formula_check.kept_below_cutoff`).
+  One case in the 96 lists of 1929/30, none in 1927.  The row reads `nur $M$ [mit?] $\overline{M}$` now.
+* p. 12 l13 and p. 13 l24: a word, or a colon, that stands inside the typed formula is not printed again behind
+  it (`gaps2930.merge_row`).
+* p. 48 l22: by `source` (above); six formulas more in the row.
+* 1927: a formula of four or more symbols that the second reader typed alike in the row above or below counts
+  as read alike twice (`formula_check.py --neighbours`): three formulas.  Two lose a false doubt (pp. 79, 98);
+  the third is on p. 115, where `source` alone would have turned a formula read alike twice into a doubtful one
+  (the collator's line names one row, the second reader typed it in the next), as it turned a doubtful one into
+  one read alike on p. 77.  Not used for 1929/30, where the same would hold for three: their doubtful formulas have had a
+  third reading that was made for the list as it stood.
+
+**7. Both editions built again, each by one script that was first shown to reproduce the published files.**
+1929/30 rows: the old settings give the 96 published page files byte for byte; the new code changes four, one
+row each (pp. 12, 13, 48, 49); 1,326 formulas typed (1,319), 13 marks left unread (14); first half 331 at a mark
+of the edition, 23 between words, 12 marks left.  1927: `scripts/ms1927/rebuild_edition.sh OUT old` gives the
+published pages with 0 files different; the new build changes ten pages (word order on pp. 53, 59, 75, 84, 91,
+95, 101; one formula no longer doubtful on each of pp. 77, 79, 98; p. 115 unchanged).  1934: the frozen reading is not rebuilt
+(it is frozen); 7 of its lists have such places.  Tests: 282 of 282.
+
+**Still open from that list:** p. 47 l08 (the collator's opening quotation mark is lost where the edition keeps
+its own words); l13 of p. 102 has no English; the rows of `places_2930.tsv` that belong in
+`notes/transcription_doubts.md`.
+
+**Next, to be registered before any reader runs (H61):** a referee stage for the places a counter finds by rule
+(an insertion and a move at one word; an insertion at the edge of moved words), which looks at the ink and writes
+rulings.  At most two readers at a time, as the user said at 18:24.

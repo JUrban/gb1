@@ -66,6 +66,11 @@ For each page a file `edits.tsv` **in that page's sub-folder**, tab-separated, n
 | `new` | `after rXX:J` | the word(s) | writing that lies in no frame; where it belongs in the order of reading |
 | `keep` | `K` or `K-M` | (empty) | an editor's doubt checked at the ink: the reading stands |
 
+* Several lines can put text at the same place (words moved behind a word, an insertion behind the same word, new
+  writing there).  They are applied in the order of your list, so **list them in the order in which the text is to
+  be read**: the line whose text stands first comes first, whatever the row numbers.  An insertion that belongs to
+  words you move (it stands among them or directly behind them on the paper) is anchored at one of those words; an
+  insertion that stays in the row is anchored at a word that stays.
 * `certainty` 0-100: your probability that the change is right.  A change you only suspect is welcome with a low
   number; it will then be shown as a doubt, not applied.
 * `what you saw`: the strokes, their place, the strike-out line or the mark, in a few words.  "The sentence

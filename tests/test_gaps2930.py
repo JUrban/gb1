@@ -117,3 +117,15 @@ def test_a_kept_mark_stays_although_the_third_reading_is_the_first():
     t = dict(text="$m$", cert=70, struck=False, k=2, row=1, second=dict(same=False, text="$n$"))
     assert not G.formula_doubt(dict(t, third_reading=dict(same_as="collator")))
     assert G.formula_doubt(dict(t, third_reading=dict(same_as="collator", kept="a small sign above the letter")))
+
+
+def test_a_word_or_a_colon_inside_the_typed_formula_is_not_printed_again_behind_it():
+    # p. 12 l13: the chain had a mark with a word glued to it; the second pass typed the word inside the formula
+    text, st, _, at = G.merge_row([W("¤falsch")], [T("$\\underline{\\mathfrak{S}_1 = \\text{falsch}}$", 90), T("$\\mathfrak{S}_2 \\dots$", 90)])
+    assert "¤" not in text and text.count("falsch") == 1 and st["formulas"] == 2
+    assert G.merge_row([W("¤wahr")], [T("$a = b$", 90)])[0].endswith("wahr")              # a word the formula does not hold stays
+    # p. 13 l24: the formula ends in a colon and the chain's mark had one behind it
+    text, _, _, _ = G.merge_row([W("¤:"), W("die"), W("höhen")], [T("$\\mathfrak{T}:$", 90), T("die"), T("höhen")])
+    assert text.startswith("$\\mathfrak{T}:$ die")
+    text, _, _, _ = G.merge_row([W("¤:"), W("die")], [T("$\\mathfrak{T}$", 90), T("die")])
+    assert text.startswith("$\\mathfrak{T}$: die")                                     # a colon the formula does not hold stays

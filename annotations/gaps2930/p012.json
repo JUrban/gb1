@@ -56,7 +56,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\underline{\\mathfrak{S}_1 = \\text{falsch}}$ $\\mathfrak{S}_2 \\dots$ ¤falsch",
+   "text": "$\\underline{\\mathfrak{S}_1 = \\text{falsch}}$ $\\mathfrak{S}_2 \\dots$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

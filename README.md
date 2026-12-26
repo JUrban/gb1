@@ -25,7 +25,7 @@ Working notes with every experiment, dead end and decision are in
   (`reports/gaps2930.md`).  The transcription leaves 1,310 rows out: 635 with shorthand, where the pages had a
   machine reading with every formula as a mark `¤`, and 675 that hold formulas only, where they had nothing.
   Two readers typed the formulas of all of them independently from the row photographs (the later stages of the
-  chain, which had only been run on the 1927 notebook): 1,319 formulas now stand on 92 pages.  146 of them were
+  chain, which had only been run on the 1927 notebook): 1,326 formulas now stand on 92 pages.  146 of them were
   doubtful because a reader was unsure or the two typed differently; a third, blind reading cleared 68 of these
   (where it is the first reading symbol for symbol), and 78 are marked `[$…$?]`.  On 87 transcribed rows hidden
   among the work, 80 formulas of four or more symbols were typed alike by both readers; 69 are the

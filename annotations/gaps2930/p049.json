@@ -158,13 +158,13 @@
   "19": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "hier kann nur ¤ mit<sup>?</sup> $M$ vertauscht<sup>?</sup> werden. wir bekommen so $e i o$",
-   "formulas": 2,
+   "text": "hier kann nur $M$ mit<sup>?</sup> $\\overline{M}$ vertauscht<sup>?</sup> werden. wir bekommen so $e i o$",
+   "formulas": 3,
    "doubtful_formulas": 0,
-   "marks_left": 1,
+   "marks_left": 0,
    "at_marks": [
-    null,
     "$M$",
+    "$\\overline{M}$",
     "$e i o$"
    ],
    "words_changed": false
@@ -321,7 +321,7 @@
   "doubt only, not applied": 7
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 24 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 21; the other 3 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 24 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 21; the other 3 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  1 formulas only the second reader has are listed below the table.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -329,7 +329,7 @@
   "| l24 | $\\overline{M} \\to \\overline{S}$ | $M \\to P$ |",
   "| l31 | $\\overline{+(S \\& P)}$ | $M \\to S$ |",
   "",
-  "Only in the second reading: l19 $\\overline{M}$; l24 $\\overline{M} \\to \\overline{S}$.",
+  "Only in the second reading: l24 $\\overline{M} \\to \\overline{S}$.",
   ""
  ],
  "third": [

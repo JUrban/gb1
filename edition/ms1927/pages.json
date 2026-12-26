@@ -1893,8 +1893,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 17,
-   "same": 16,
-   "doubtful": 1
+   "same": 17,
+   "doubtful": 0
   }
  },
  {
@@ -1961,8 +1961,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 18,
-   "same": 14,
-   "doubtful": 4
+   "same": 15,
+   "doubtful": 3
   }
  },
  {
@@ -2750,8 +2750,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 28,
-   "same": 20,
-   "doubtful": 8
+   "same": 21,
+   "doubtful": 7
   }
  },
  {

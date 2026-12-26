@@ -2033,5 +2033,42 @@
     "settled_by_third_look": 8
    }
   }
- ]
+ ],
+ "pages_built_again_26_Dec_2026": {
+  "what": "the pages built again from the same lists of the same readers with three changes of code; no reader was run",
+  "script": "scripts/ms1927/rebuild_edition.sh OUT (with `old`: the pages as they were, 0 files differ from commit 634acb62)",
+  "changes": {
+   "order": "whatever is put at one place stands in the order of the collator's list (moves to one place stood in reverse; an insertion always stood before words moved to its word)",
+   "source": "new writing belongs to the row its line names",
+   "neighbours": "a formula of four or more symbols that the second reader typed alike in the row above or below counts as read alike twice"
+  },
+  "pages_changed": [
+   53,
+   59,
+   75,
+   77,
+   79,
+   84,
+   91,
+   95,
+   98,
+   101
+  ],
+  "word_order_changed_on": [
+   53,
+   59,
+   75,
+   84,
+   91,
+   95,
+   101
+  ],
+  "formulas_no_longer_doubtful": {
+   "77": 1,
+   "79": 1,
+   "98": 1
+  },
+  "known_place_where_the_new_order_reads_worse": "p. 75: the continuation of a row now stands behind a marginal group moved to the same word; left to the reader stage that asks the ink (collation_rulings.tsv)",
+  "tests": "282 of 282"
+ }
 }

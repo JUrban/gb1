@@ -169,8 +169,8 @@
   "22": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "ersetzt werden; ferner hatten wir ja<sup>?</sup> eine beliebige Zuordnung von $A$ und $B$ zu $S$ $P$",
-   "formulas": 4,
+   "text": "$M$ $\\overline{M}$ $P$ $\\overline{P}$ $S$ $\\overline{S}$ ersetzt werden; ferner hatten wir ja<sup>?</sup> eine beliebige Zuordnung von $A$ und $B$ zu $S$ $P$",
+   "formulas": 10,
    "doubtful_formulas": 0,
    "marks_left": 0,
    "at_marks": null,
@@ -201,6 +201,11 @@
   }
  },
  "differences": [
+  "| l22 | (no word) | es | 82 |",
+  "| l22 | (no word) | kann | 82 |",
+  "| l22 | (no word) | durch | 82 |",
+  "| l22 | (no word) | durch | 82 |",
+  "| l22 | (no word) | durch | 82 |",
   "| l22 | (no word) | und | 93 |",
   "| l23 | Prämisse | prämissen | 70 |",
   "| l24 | muss | soll | 60 |"
@@ -211,9 +216,7 @@
   "doubt only, not applied": 8
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 12.  6 formulas only the second reader has are listed below the table.",
-  "",
-  "Only in the second reading: l22 $M$; l22 $\\overline{M}$; l22 $P$; l22 $\\overline{P}$; l22 $S$; l22 $\\overline{S}$.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 12.",
   ""
  ],
  "third": [],

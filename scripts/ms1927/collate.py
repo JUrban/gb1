@@ -46,14 +46,32 @@ def page_numbers(path):
 
 class Ctx:
     """The run being worked on; `key` is filled by the evaluator's commands only."""
-    run = None; mapping = {}; names = []; ref = []; nums = []; refnc = {}; fkey = {}; moves = frozenset()
+    run = None; mapping = {}; names = []; ref = []; nums = []; refnc = {}; fkey = {}
+    moves = frozenset(x for x in os.environ.get("GB_COLLATE_MOVES", "order,source").split(",") if x and x != "none")     # see apply
 
 
 a = Ctx()
 
 
+def rulings(run):
+    """{edit (folder/page:line): ruling} for this run: places where a line of a collator's list is to be placed
+    otherwise than the general rule does, each with who decided and why (annotations/collation_rulings.tsv; more
+    files, or `none`, in GB_COLLATE_RULINGS).  One ruling so far: `first`, the text stands directly behind the word
+    named, in front of whatever else is put there."""
+    files = os.environ.get("GB_COLLATE_RULINGS", f"{HERE}/annotations/collation_rulings.tsv"); R = {}
+    for f in ([] if files == "none" else files.split(",")):
+        if not os.path.exists(f):
+            continue
+        for line in open(f, encoding="utf-8"):
+            p = [x.strip() for x in line.rstrip("\n").split("\t")]
+            if len(p) >= 3 and not p[0].startswith("#") and p[0] == os.path.basename(run.rstrip("/")):
+                assert p[2] in ("first",), f"{f}: unknown ruling {p[2]!r}"
+                R[p[1]] = p[2]
+    return R
+
+
 def setup(run, mapfile, key=False, lo=None, hi=None):
-    a.run = run; a.mapping = page_numbers(mapfile)
+    a.run = run; a.mapping = page_numbers(mapfile); a.rulings = rulings(run)
     a.names = [m["name"] for m in json.load(open(f"{run}/pages.json"))]
     if key:
         a.ref, a.refnc, a.fkey = answer_key()
@@ -308,6 +326,8 @@ def read_edits(d):
             except ValueError:
                 cert = 0
             E[name].append(dict(row=int(m.group(1)), op=p[1].lower(), where=p[2], text=p[3], cert=cert, seen=p[5], src=f"{os.path.basename(d)}/{os.path.basename(os.path.dirname(f))}:{ln + 1}"))
+            if E[name][-1]["src"] in getattr(a, "rulings", {}):
+                E[name][-1]["place"] = a.rulings[E[name][-1]["src"]]
     return E
 
 def page_rows(name):
@@ -350,17 +370,24 @@ MOVES = ("order", "stay", "source")
 
 
 def apply(tokens, edits, rows=(), page=None, moves=None):
-    """(tokens after the edits, edits that could not be applied).  `moves` (default: the run's setting, a.moves,
-    empty): how words that change their place are treated, any of
-      order   several moves to one place stand in the order of the edit list, as several insertions do.  Without
-              it each move goes directly behind the word named, so later moves stand before earlier ones.
+    """(tokens after the edits, edits that could not be applied).  `moves` (default: the run's setting, a.moves:
+    order and source; the variable GB_COLLATE_MOVES or `--moves` sets another, `none` for none): how words that
+    change their place are treated, any of
+      order   whatever is put at one place (words moved there, insertions, new writing) stands in the order of
+              the edit list.  Without it each move goes directly behind the word named and what was inserted
+              there, so later moves stand before earlier ones, and an insertion always stands before words moved
+              to its word (so the pages were built until 26 Dec 2026).  Where the collators' notes say which
+              order the ink shows, the list order is right for several moves on all eight published pages it
+              changes, and for an insertion against a move at 6 of 8 places; the two others have a ruling.
+      source  the words of a `new` line belong to the row the line names, when that row is a frame of the page;
+              their place in the order of reading is the one given.  Without it they get the row of that place
+              (and are lost when that row is not printed: p. 48 of 1929/30).
       stay    text inserted at the edge of words that are moved (behind the last of them, or before word one when
               word one is moved) stays in its row; text inserted between two words that both move goes with them.
-              Without it everything inserted at a moved word goes with it, whichever edit comes first.
-      source  the words of a `new` line belong to the row the line names, when that row is a frame of the page;
-              their place in the order of reading is the one given.  Without it they get the row of that place.
-    With none of them the pages come out as published; that stays the default until the places they change have
-    been measured and looked at (the adviser's note 51-columns; notebook, 26 Dec 2026).  `rows`: the row frames of the page; text for one of
+              Without it everything inserted at a moved word goes with it, whichever edit comes first.  NOT a
+              default: right on the two-column page 119, wrong on three of four other pages it changes (the
+              collator moved word one and meant the whole addition).  For a page where the ink has been asked.
+    (The adviser's note 51-columns; notebook, 26 Dec 2026.)  `rows`: the row frames of the page; text for one of
     them in which nothing was read is placed after the row above.  A row that is not among them is no address.
     `page`: the page the edits speak of.  A list can hold words of several pages (the layout step puts a passage
     at its mark on another page), and row 12, word 3 of one page is not row 12, word 3 of another: with `page`,
@@ -397,8 +424,9 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
             if on(t, row) and t["k"] == k:
                 return i
         return None
-    def after_index(row, k):
-        """index after which to insert: the token (row, k), followed by tokens already inserted there."""
+    def after_index(row, k, direct=False):
+        """index after which to insert: the token (row, k), followed by tokens already put there.  `direct`:
+        directly behind the word itself, in front of whatever was put there (a placement ruling `first`)."""
         if row in rows and not any(on(t, row) for t in T):      # a frame in which nothing was read: after the row above
             above = [t["row"] for t in T if t["row"] < row and on(t, t["row"])]
             if above:
@@ -414,7 +442,7 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
             return None
         # past what was already put there: text inserted at this word, and words moved to it (`at`): several moves
         # to one place then stand in the order of the edit list, like several insertions (they stood in reverse)
-        while i + 1 < len(T) and (list_order and T[i + 1].get("at") in ((row, k), (row, k0)) or T[i + 1].get("new") and put_at(T[i + 1], row) and T[i + 1].get("anchor") == (row, k)):
+        while not direct and i + 1 < len(T) and (list_order and T[i + 1].get("at") in ((row, k), (row, k0)) or T[i + 1].get("new") and put_at(T[i + 1], row) and T[i + 1].get("anchor") == (row, k)):
             i += 1
         return i
     for e in edits:
@@ -422,8 +450,9 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
         tgt = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["where"] if op == "new" else e["text"])
         if op in ("keep",) or not ints and op != "new":
             continue
+        first = e.get("place") == "first"                   # a placement ruling for this edit (see rulings)
         if op == "insert":
-            i = after_index(r, ints[0])
+            i = after_index(r, ints[0], direct=first)
             if i is None:
                 skipped.append(e); continue
             if stay and ints[0] > 0 and (j := find(r, ints[0])) is not None and edge(j) and home(r, ints[0]) is not None:
@@ -439,7 +468,7 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
         elif op == "new":
             if not tgt:
                 skipped.append(e); continue
-            i = after_index(int(tgt.group(1)), int(tgt.group(2)))
+            i = after_index(int(tgt.group(1)), int(tgt.group(2)), direct=first)
             if i is None:
                 skipped.append(e); continue
             own = source and r in rows and r != int(tgt.group(1))       # the line names a frame of the page for the writing itself
@@ -490,7 +519,7 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
                 mv = [dict(T[i], by="move", at=(int(tgt.group(1)), int(tgt.group(2)))) for i in sel]
                 for i in reversed(sel):
                     del T[i]
-                i = after_index(int(tgt.group(1)), int(tgt.group(2)))
+                i = after_index(int(tgt.group(1)), int(tgt.group(2)), direct=first)
                 if i is None:
                     T = before_move
                     skipped.append(e); continue
@@ -1013,13 +1042,16 @@ def main():
     p.add_argument("--map", default=M); p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery"))
     p.add_argument("--notation", help="folder with notation_1.png, notation_2.png, notation.md (config/notation): added to the packet with a paragraph of the brief"); p.set_defaults(f=packet)
     p = sub.add_parser("apply"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--out", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--map", default=M)
-    p.add_argument("--moves", default="", help="how moved words are treated: any of order,stay,source (see apply); default none, as published"); p.set_defaults(f=cmd_apply)
+    p.add_argument("--moves", help="how moved words are treated: any of order,stay,source, or none (see apply); default order,source"); p.set_defaults(f=cmd_apply)
     p = sub.add_parser("edition"); p.add_argument("run"); p.add_argument("dir"); p.add_argument("--applied", required=True); p.add_argument("--note")
     p.add_argument("--only", help="page names, comma-separated: only these pages"); p.add_argument("--skip", help="page names, comma-separated: all but these"); p.set_defaults(f=cmd_edition)
     p = sub.add_parser("score"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--blocks", required=True); p.add_argument("--min", type=int, default=60)
-    p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.add_argument("--moves", default=""); p.set_defaults(f=cmd_score)
+    p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.add_argument("--moves"); p.set_defaults(f=cmd_score)
     p = sub.add_parser("score-plan"); p.add_argument("plan"); p.add_argument("dirs"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score_plan)
-    args = ap.parse_args(); a.moves = frozenset(x for x in getattr(args, "moves", "").split(",") if x); assert a.moves <= set(MOVES), f"--moves: any of {MOVES}"; args.f(args)
+    args = ap.parse_args()
+    if getattr(args, "moves", None) is not None:
+        a.moves = frozenset(x for x in args.moves.split(",") if x and x != "none")
+    assert a.moves <= set(MOVES), f"--moves: any of {MOVES}, or none"; args.f(args)
 
 
 if __name__ == "__main__":
