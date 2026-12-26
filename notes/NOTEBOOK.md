@@ -15468,3 +15468,17 @@ least 4 of 6 falsely accused checks are kept, and the marks on steps are answere
 bound was missed.
 **Cost.**  12 writers and 13 + 12 menders in Opus, 25 referees in Sonnet: about 2.6 million Opus and 2.3
 million Sonnet tokens at this afternoon's cost a reader.
+
+### The weak check of t18, shown by a run and not only by reading (26 Dec 2026, 16:48 UTC)
+
+Two changes to copies of the twice-mended proof's folder in my scratch area, each run as the scorer runs it
+(the folder itself is untouched; unchanged, the copy prints 42 PASS).
+
+| change | what the programs print |
+|---|---|
+| A: the statement written out for a *compared* label (F1) is replaced by another | 41 PASS, **1 FAIL**: the line `derived: F1` |
+| B: the statement proved for F1 is filed under an *uncompared* label (F7) | **42 PASS**, among them `derived: F7 exactly one of x<y, x~y, y<x` |
+
+So the comparison does its work where the table has an entry, and where it has none the program prints
+"derived" for a statement that is not the one named.  This is also the test H60 asks of a check before it is
+called sound, and it took two edits and two runs here.
