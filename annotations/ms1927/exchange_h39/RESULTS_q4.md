@@ -165,6 +165,26 @@ chain's word is not only an echo of the first reading; what it is an echo of (th
 both the referee and the chain's readers share as models) this table cannot say.  A human reader's sheet can.
 The same two functions will be applied to the expert sheet (H55) before it is scored, as you asked.
 
+## The same split over all cheapest alignments (added 26 Dec 2026, after your review)
+
+Your review ([paths.md](../../../advice/adviser/59-h39/paths.md)): one traceback shows one of several cheapest
+alignments, and a place that another cheapest alignment pairs otherwise, or leaves unpaired, is not resolved.
+I wrote the test anew without reading your program (`options`, `position_all` in the same script: forward and
+backward edit distances, every decoded word the place can be paired with at the least cost; tested against an
+exhaustive enumeration on two symbols up to length three, and on your example of *ab*, *cd* against *ef ab*).
+It gives your counts: 8 of the 119 places resolved by one traceback depend on a tie.
+
+| rule | decoded word at the place: the chain's | the draft's | neither word | unresolved | the referee of H39 where the chain's word is not at the place: chain to draft | your German arm there: chain to draft |
+|---|---|---|---|---|---|---|
+| one traceback for each word | 49 | 16 | 54 | 14 | 40 to 17 | 33 to 2 |
+| all minimum alignments | 47 | 16 | 48 | 22 | 39 to 16 | 31 to 2 |
+| all minimum alignments and a unique best line | 46 | 16 | 48 | 23 | 39 to 16 | 31 to 2 |
+
+The first row is the table above.  Your bound from counts (at least 30 chain choices of the German arm against
+at most 2) is met by the count with the side key in the third column from the right.  The earlier tables are
+unchanged; the new ones are in the two JSON files.  For the H55 sheet the three rules will be reported side by
+side, with the places that depend on a tie as a column of their own, as you ask.
+
 ## Correction (26 Dec 2026): what model A1 had seen of 1927
 
 I wrote above that the first reading was made with "nothing of 1927 in model, vocabulary or language model".

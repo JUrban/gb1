@@ -1775,5 +1775,471 @@
   "decoded word at the place is the chain's: chose no side": 14,
   "decoded word at the place is the draft's: chose draft": 1,
   "decoded word at the place is the draft's: chose no side": 2
- }
+ },
+ "all | at the place | one traceback for each word": {
+  "neither word": 54,
+  "the chain's": 49,
+  "the draft's": 16,
+  "unresolved": 14
+ },
+ "all | the referee of H39 | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 32,
+  "at the place neither word: chose draft": 13,
+  "at the place neither word: chose no side": 9,
+  "at the place the chain's: chose chain": 38,
+  "at the place the chain's: chose draft": 7,
+  "at the place the chain's: chose no side": 4,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 4
+ },
+ "all | ctc_adjusted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 29,
+  "at the place neither word: chose draft": 23,
+  "at the place neither word: chose no side": 2,
+  "at the place the chain's: chose chain": 37,
+  "at the place the chain's: chose draft": 12,
+  "at the place the draft's: chose chain": 11,
+  "at the place the draft's: chose draft": 5
+ },
+ "all | ctc_observed | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 33,
+  "at the place neither word: chose draft": 21,
+  "at the place the chain's: chose chain": 44,
+  "at the place the chain's: chose draft": 5,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 8
+ },
+ "all | ctc_shifted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 23,
+  "at the place neither word: chose draft": 29,
+  "at the place neither word: chose no side": 2,
+  "at the place the chain's: chose chain": 22,
+  "at the place the chain's: chose draft": 27,
+  "at the place the draft's: chose chain": 4,
+  "at the place the draft's: chose draft": 12
+ },
+ "all | prior_astra_both | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 1,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 52,
+  "at the place the chain's: chose chain": 11,
+  "at the place the chain's: chose no side": 38,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | prior_astra_current | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 1,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 52,
+  "at the place the chain's: chose chain": 13,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 35,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | prior_astra_shifted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose no side": 54,
+  "at the place the chain's: chose no side": 49,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | prior_optical_both | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 3,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 50,
+  "at the place the chain's: chose chain": 37,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 11,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 8,
+  "at the place the draft's: chose no side": 7
+ },
+ "all | prior_optical_current | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 4,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 49,
+  "at the place the chain's: chose chain": 40,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 8,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 13,
+  "at the place the draft's: chose no side": 2
+ },
+ "all | prior_optical_shifted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose no side": 54,
+  "at the place the chain's: chose no side": 49,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | prior_strict_both | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 8,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 45,
+  "at the place the chain's: chose chain": 37,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 11,
+  "at the place the draft's: chose chain": 2,
+  "at the place the draft's: chose draft": 7,
+  "at the place the draft's: chose no side": 7
+ },
+ "all | prior_strict_current | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 9,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 44,
+  "at the place the chain's: chose chain": 40,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 8,
+  "at the place the draft's: chose chain": 2,
+  "at the place the draft's: chose draft": 12,
+  "at the place the draft's: chose no side": 2
+ },
+ "all | prior_strict_shifted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose no side": 54,
+  "at the place the chain's: chose no side": 49,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | template_adjusted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 7,
+  "at the place neither word: chose draft": 4,
+  "at the place neither word: chose no side": 43,
+  "at the place the chain's: chose chain": 8,
+  "at the place the chain's: chose draft": 11,
+  "at the place the chain's: chose no side": 30,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | template_observed | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 5,
+  "at the place neither word: chose draft": 6,
+  "at the place neither word: chose no side": 43,
+  "at the place the chain's: chose chain": 8,
+  "at the place the chain's: chose draft": 11,
+  "at the place the chain's: chose no side": 30,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 3,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | template_shifted | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 5,
+  "at the place neither word: chose draft": 6,
+  "at the place neither word: chose no side": 43,
+  "at the place the chain's: chose chain": 10,
+  "at the place the chain's: chose draft": 9,
+  "at the place the chain's: chose no side": 30,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 3,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | at the place | all minimum alignments": {
+  "neither word": 48,
+  "the chain's": 47,
+  "the draft's": 16,
+  "unresolved": 22
+ },
+ "all | the referee of H39 | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 31,
+  "at the place neither word: chose draft": 12,
+  "at the place neither word: chose no side": 5,
+  "at the place the chain's: chose chain": 36,
+  "at the place the chain's: chose draft": 7,
+  "at the place the chain's: chose no side": 4,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 4
+ },
+ "all | ctc_adjusted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 24,
+  "at the place neither word: chose draft": 22,
+  "at the place neither word: chose no side": 2,
+  "at the place the chain's: chose chain": 35,
+  "at the place the chain's: chose draft": 12,
+  "at the place the draft's: chose chain": 11,
+  "at the place the draft's: chose draft": 5
+ },
+ "all | ctc_observed | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 28,
+  "at the place neither word: chose draft": 20,
+  "at the place the chain's: chose chain": 42,
+  "at the place the chain's: chose draft": 5,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 8
+ },
+ "all | ctc_shifted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 20,
+  "at the place neither word: chose draft": 26,
+  "at the place neither word: chose no side": 2,
+  "at the place the chain's: chose chain": 21,
+  "at the place the chain's: chose draft": 26,
+  "at the place the draft's: chose chain": 4,
+  "at the place the draft's: chose draft": 12
+ },
+ "all | prior_astra_both | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 1,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 46,
+  "at the place the chain's: chose chain": 10,
+  "at the place the chain's: chose no side": 37,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | prior_astra_current | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 1,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 46,
+  "at the place the chain's: chose chain": 12,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 34,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | prior_astra_shifted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose no side": 48,
+  "at the place the chain's: chose no side": 47,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | prior_optical_both | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 3,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 44,
+  "at the place the chain's: chose chain": 36,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 10,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 8,
+  "at the place the draft's: chose no side": 7
+ },
+ "all | prior_optical_current | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 4,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 43,
+  "at the place the chain's: chose chain": 39,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 7,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 13,
+  "at the place the draft's: chose no side": 2
+ },
+ "all | prior_optical_shifted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose no side": 48,
+  "at the place the chain's: chose no side": 47,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | prior_strict_both | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 8,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 39,
+  "at the place the chain's: chose chain": 36,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 10,
+  "at the place the draft's: chose chain": 2,
+  "at the place the draft's: chose draft": 7,
+  "at the place the draft's: chose no side": 7
+ },
+ "all | prior_strict_current | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 9,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 38,
+  "at the place the chain's: chose chain": 39,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 7,
+  "at the place the draft's: chose chain": 2,
+  "at the place the draft's: chose draft": 12,
+  "at the place the draft's: chose no side": 2
+ },
+ "all | prior_strict_shifted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose no side": 48,
+  "at the place the chain's: chose no side": 47,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | template_adjusted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 7,
+  "at the place neither word: chose draft": 4,
+  "at the place neither word: chose no side": 37,
+  "at the place the chain's: chose chain": 8,
+  "at the place the chain's: chose draft": 10,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | template_observed | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 5,
+  "at the place neither word: chose draft": 6,
+  "at the place neither word: chose no side": 37,
+  "at the place the chain's: chose chain": 7,
+  "at the place the chain's: chose draft": 11,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 3,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | template_shifted | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 5,
+  "at the place neither word: chose draft": 6,
+  "at the place neither word: chose no side": 37,
+  "at the place the chain's: chose chain": 9,
+  "at the place the chain's: chose draft": 9,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 3,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | at the place | all minimum alignments and a unique best line": {
+  "neither word": 48,
+  "the chain's": 46,
+  "the draft's": 16,
+  "unresolved": 23
+ },
+ "all | the referee of H39 | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 31,
+  "at the place neither word: chose draft": 12,
+  "at the place neither word: chose no side": 5,
+  "at the place the chain's: chose chain": 35,
+  "at the place the chain's: chose draft": 7,
+  "at the place the chain's: chose no side": 4,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 4
+ },
+ "all | ctc_adjusted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 24,
+  "at the place neither word: chose draft": 22,
+  "at the place neither word: chose no side": 2,
+  "at the place the chain's: chose chain": 34,
+  "at the place the chain's: chose draft": 12,
+  "at the place the draft's: chose chain": 11,
+  "at the place the draft's: chose draft": 5
+ },
+ "all | ctc_observed | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 28,
+  "at the place neither word: chose draft": 20,
+  "at the place the chain's: chose chain": 41,
+  "at the place the chain's: chose draft": 5,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 8
+ },
+ "all | ctc_shifted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 20,
+  "at the place neither word: chose draft": 26,
+  "at the place neither word: chose no side": 2,
+  "at the place the chain's: chose chain": 21,
+  "at the place the chain's: chose draft": 25,
+  "at the place the draft's: chose chain": 4,
+  "at the place the draft's: chose draft": 12
+ },
+ "all | prior_astra_both | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 1,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 46,
+  "at the place the chain's: chose chain": 9,
+  "at the place the chain's: chose no side": 37,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | prior_astra_current | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 1,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 46,
+  "at the place the chain's: chose chain": 11,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 34,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | prior_astra_shifted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose no side": 48,
+  "at the place the chain's: chose no side": 46,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | prior_optical_both | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 3,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 44,
+  "at the place the chain's: chose chain": 35,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 10,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 8,
+  "at the place the draft's: chose no side": 7
+ },
+ "all | prior_optical_current | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 4,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 43,
+  "at the place the chain's: chose chain": 38,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 7,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 13,
+  "at the place the draft's: chose no side": 2
+ },
+ "all | prior_optical_shifted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose no side": 48,
+  "at the place the chain's: chose no side": 46,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | prior_strict_both | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 8,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 39,
+  "at the place the chain's: chose chain": 35,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 10,
+  "at the place the draft's: chose chain": 2,
+  "at the place the draft's: chose draft": 7,
+  "at the place the draft's: chose no side": 7
+ },
+ "all | prior_strict_current | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 9,
+  "at the place neither word: chose draft": 1,
+  "at the place neither word: chose no side": 38,
+  "at the place the chain's: chose chain": 38,
+  "at the place the chain's: chose draft": 1,
+  "at the place the chain's: chose no side": 7,
+  "at the place the draft's: chose chain": 2,
+  "at the place the draft's: chose draft": 12,
+  "at the place the draft's: chose no side": 2
+ },
+ "all | prior_strict_shifted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose no side": 48,
+  "at the place the chain's: chose no side": 46,
+  "at the place the draft's: chose no side": 16
+ },
+ "all | template_adjusted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 7,
+  "at the place neither word: chose draft": 4,
+  "at the place neither word: chose no side": 37,
+  "at the place the chain's: chose chain": 8,
+  "at the place the chain's: chose draft": 9,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | template_observed | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 5,
+  "at the place neither word: chose draft": 6,
+  "at the place neither word: chose no side": 37,
+  "at the place the chain's: chose chain": 7,
+  "at the place the chain's: chose draft": 10,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 3,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | template_shifted | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 5,
+  "at the place neither word: chose draft": 6,
+  "at the place neither word: chose no side": 37,
+  "at the place the chain's: chose chain": 8,
+  "at the place the chain's: chose draft": 9,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 3,
+  "at the place the draft's: chose no side": 12
+ },
+ "all | places resolved by one traceback that another cheapest alignment treats otherwise": 8
 }

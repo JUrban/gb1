@@ -436,5 +436,117 @@
   "decoded word at the place is the chain's: chose draft": 2,
   "decoded word at the place is the chain's: chose no side": 23,
   "decoded word at the place is the draft's: chose no side": 3
- }
+ },
+ "all | at the place | one traceback for each word": {
+  "neither word": 54,
+  "the chain's": 49,
+  "the draft's": 16,
+  "unresolved": 14
+ },
+ "all | the referee of H39 | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 32,
+  "at the place neither word: chose draft": 13,
+  "at the place neither word: chose no side": 9,
+  "at the place the chain's: chose chain": 38,
+  "at the place the chain's: chose draft": 7,
+  "at the place the chain's: chose no side": 4,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 4
+ },
+ "all | q4_german | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 27,
+  "at the place neither word: chose draft": 2,
+  "at the place neither word: chose no side": 25,
+  "at the place the chain's: chose chain": 15,
+  "at the place the chain's: chose draft": 4,
+  "at the place the chain's: chose no side": 30,
+  "at the place the draft's: chose chain": 6,
+  "at the place the draft's: chose no side": 10
+ },
+ "all | q4_ink | by the word at the place | one traceback for each word": {
+  "at the place neither word: chose chain": 2,
+  "at the place neither word: chose no side": 52,
+  "at the place the chain's: chose chain": 2,
+  "at the place the chain's: chose draft": 2,
+  "at the place the chain's: chose no side": 45,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | at the place | all minimum alignments": {
+  "neither word": 48,
+  "the chain's": 47,
+  "the draft's": 16,
+  "unresolved": 22
+ },
+ "all | the referee of H39 | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 31,
+  "at the place neither word: chose draft": 12,
+  "at the place neither word: chose no side": 5,
+  "at the place the chain's: chose chain": 36,
+  "at the place the chain's: chose draft": 7,
+  "at the place the chain's: chose no side": 4,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 4
+ },
+ "all | q4_german | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 25,
+  "at the place neither word: chose draft": 2,
+  "at the place neither word: chose no side": 21,
+  "at the place the chain's: chose chain": 14,
+  "at the place the chain's: chose draft": 4,
+  "at the place the chain's: chose no side": 29,
+  "at the place the draft's: chose chain": 6,
+  "at the place the draft's: chose no side": 10
+ },
+ "all | q4_ink | by the word at the place | all minimum alignments": {
+  "at the place neither word: chose chain": 2,
+  "at the place neither word: chose no side": 46,
+  "at the place the chain's: chose chain": 2,
+  "at the place the chain's: chose draft": 2,
+  "at the place the chain's: chose no side": 43,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | at the place | all minimum alignments and a unique best line": {
+  "neither word": 48,
+  "the chain's": 46,
+  "the draft's": 16,
+  "unresolved": 23
+ },
+ "all | the referee of H39 | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 31,
+  "at the place neither word: chose draft": 12,
+  "at the place neither word: chose no side": 5,
+  "at the place the chain's: chose chain": 35,
+  "at the place the chain's: chose draft": 7,
+  "at the place the chain's: chose no side": 4,
+  "at the place the draft's: chose chain": 8,
+  "at the place the draft's: chose draft": 4,
+  "at the place the draft's: chose no side": 4
+ },
+ "all | q4_german | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 25,
+  "at the place neither word: chose draft": 2,
+  "at the place neither word: chose no side": 21,
+  "at the place the chain's: chose chain": 14,
+  "at the place the chain's: chose draft": 4,
+  "at the place the chain's: chose no side": 28,
+  "at the place the draft's: chose chain": 6,
+  "at the place the draft's: chose no side": 10
+ },
+ "all | q4_ink | by the word at the place | all minimum alignments and a unique best line": {
+  "at the place neither word: chose chain": 2,
+  "at the place neither word: chose no side": 46,
+  "at the place the chain's: chose chain": 2,
+  "at the place the chain's: chose draft": 2,
+  "at the place the chain's: chose no side": 42,
+  "at the place the draft's: chose chain": 1,
+  "at the place the draft's: chose draft": 1,
+  "at the place the draft's: chose no side": 14
+ },
+ "all | places resolved by one traceback that another cheapest alignment treats otherwise": 8
 }

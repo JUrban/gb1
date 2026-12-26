@@ -56,3 +56,32 @@ def test_a_spelling_on_the_row_is_not_yet_the_word_at_the_place():
     assert U.position(dict(A="x", B="y", row="⟦?⟧ ganz ohne halt"), [dict(lm_text="")], 0) is None   # nothing to pair the place with
     assert U.tied(item["row"], lines, 0) and not U.tied(item["row"], lines[:2], 0)
     assert U.link("a b c".split(), "a x c".split(), 1) == 1 and U.link("a b c".split(), "a c".split(), 1) is None
+
+
+def test_a_place_that_depends_on_an_alignment_tie_is_not_resolved():
+    # the adviser's example (59-h39/paths.md): a blank with the words ab and cd against the decoded "ef ab"
+    import h39_upstream as U
+    lines = [dict(lm_text="ef ab")]; item = dict(A="ab", B="cd", row="⟦?⟧")
+    assert U.options(["ab"], ["ef", "ab"], 0) == {1} and U.options(["cd"], ["ef", "ab"], 0) == {0, 1}
+    assert U.position_all(item, lines, 0) is None                       # with cd the place pairs as cheaply with ef
+    assert U.position_all(dict(A="dinge", B="dingen", row="die ⟦?⟧ sind den dingen gleich"), [dict(lm_text="die dinge sind den dingen gleich")], 0) == {"A": "at the place", "B": "elsewhere on the row"}
+    assert U.options("a b c".split(), "a c".split(), 1) == {None}       # the only cheapest alignment leaves b unpaired
+    import itertools
+    def brute(seq, dec, g):                                             # every monotone alignment, by exhaustion
+        best, out = None, set()
+        def go(i, j, cost, pair):
+            nonlocal best, out
+            if i == len(seq) and j == len(dec):
+                if best is None or cost < best: best, out = cost, {pair}
+                elif cost == best: out.add(pair)
+                return
+            if i < len(seq) and j < len(dec): go(i + 1, j + 1, cost + (seq[i] != dec[j]), j if i == g else pair)
+            if i < len(seq): go(i + 1, j, cost + 1, None if i == g else pair)
+            if j < len(dec): go(i, j + 1, cost + 1, pair)
+        go(0, 0, 0, "unset"); return out
+    for n in range(1, 4):
+        for m in range(0, 4):
+            for seq in itertools.product("xy", repeat=n):
+                for dec in itertools.product("xy", repeat=m):
+                    for g in range(n):
+                        assert U.options(list(seq), list(dec), g) == brute(list(seq), list(dec), g), (seq, dec, g)

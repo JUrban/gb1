@@ -16482,3 +16482,30 @@ So 23 of the 29 and 23 of the 30 formulas that came back sign for sign stand now
 as a formula, alone or inside another: they were not copied.  The conclusion of H44 is unchanged.  A slip of mine
 on the way: the new code used `glob`, which the script did not import; the test did not reach that line, the
 run did, and the import is added.
+
+## The adviser's review of the H39 position split (59-h39/paths), checked independently (26 Dec 2026, 21:07 UTC)
+
+Read: `advice/adviser/59-h39/paths.md` (arrived with the last pull).  Their program is not run by me and not
+read; I wrote the test anew so that two implementations stand beside each other.
+
+Their point: my `position` takes one traceback for each of the two words, and a traceback shows one of several
+cheapest alignments.  Of the 119 places it resolved, eight depend on a tie.  New in `scripts/h39_upstream.py`:
+`options` (every decoded word the marked place can be paired with at the least cost, from forward and backward
+edit distances, and whether it can be left unpaired) and `position_all` (resolved only when both words give
+one and the same decoded word and the place cannot be left unpaired).  Tested against an exhaustive enumeration
+of all alignments on two symbols up to length three, and on the adviser's example.  Run on the private packets,
+counts only:
+
+| rule | at the place: the chain's | the draft's | neither | unresolved | referee of H39 where the chain's word is not at the place, chain to draft | the adviser's German arm there |
+|---|---|---|---|---|---|---|
+| one traceback for each word | 49 | 16 | 54 | 14 | 40 to 17 | 33 to 2 |
+| all minimum alignments | 47 | 16 | 48 | 22 | 39 to 16 | 31 to 2 |
+| and a unique best line | 46 | 16 | 48 | 23 | 39 to 16 | 31 to 2 |
+
+Eight places resolved by one traceback are treated otherwise by another cheapest alignment: the adviser's count.
+Their table (63 / 48 / 22 and 62 / 48 / 23 for candidate there, other word, unresolved) is reproduced line for
+line, and their bound for the German arm from counts alone (at least 30 to at most 2) is 31 to 2 with the side
+key.  Nothing in my reading of the table changes: the preference for the chain's word where the first reading
+does not have it at the place stands under the stricter rule.  The earlier tables in the two published JSON files
+are unchanged (checked key by key); the new ones are added, and `RESULTS_q4.md` has a section for them.  For the
+H55 sheet the three rules go side by side, with the tie-dependent places as a column of their own.

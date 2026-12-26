@@ -66,6 +66,38 @@ def link(seq, dec, g):
     return None
 
 
+def options(seq, dec, g):
+    """Every way a minimum-edit alignment of `seq` with `dec` can treat seq[g]: the set of decoded indices it can
+    be paired with, and None in the set when it can be left unpaired.  (The adviser's note 59-h39/paths: one
+    traceback shows one of several cheapest alignments.)"""
+    n, m = len(seq), len(dec)
+    F = [[0] * (m + 1) for _ in range(n + 1)]; B = [[0] * (m + 2) for _ in range(n + 2)]
+    for i in range(n + 1):
+        for j in range(m + 1):
+            F[i][j] = i + j if i == 0 or j == 0 else min(F[i - 1][j] + 1, F[i][j - 1] + 1, F[i - 1][j - 1] + (seq[i - 1] != dec[j - 1]))
+    for i in range(n, -1, -1):
+        for j in range(m, -1, -1):
+            B[i][j] = (n - i) + (m - j) if i == n or j == m else min(B[i + 1][j] + 1, B[i][j + 1] + 1, B[i + 1][j + 1] + (seq[i] != dec[j]))
+    total = F[n][m]; out = set()
+    for j in range(m):
+        if F[g][j] + (seq[g] != dec[j]) + B[g + 1][j + 1] == total:
+            out.add(j)
+    if any(F[g][j] + 1 + B[g + 1][j] == total for j in range(m + 1)):
+        out.add(None)
+    return out
+
+
+def position_all(item, lines, r):
+    """As `position`, over all minimum alignments: resolved only when, for both words, the place can be paired
+    with one and the same decoded word and cannot be left unpaired."""
+    left, _, right = item["row"].partition("⟦?⟧"); L, R = words(left), words(right); dec = words(lines[r].get("lm_text"))
+    o = set().union(*(options(L + [norm(item[s])] + R, dec, len(L)) for s in "AB"))
+    if len(o) != 1 or None in o:
+        return None
+    at = dec[next(iter(o))]
+    return {s: ("at the place" if norm(item[s]) == at else "elsewhere on the row" if norm(item[s]) in dec else "not on the row") for s in "AB"}
+
+
 def position(item, lines, r):
     """Where the decoded row has each word, by the place: with each of the two words put at the marked place the
     row is aligned with the decoded row; when both alignments pair the place with the same decoded word, that is
@@ -108,7 +140,7 @@ def main():
         for f in sorted(os.listdir(a.votes)):
             if f.endswith(".tsv"):
                 arms[f[:-4]] = read_votes(os.path.join(a.votes, f), key)
-    cache = {}; T = collections.OrderedDict(); place = collections.Counter(); up = {}; pos = {}
+    cache = {}; T = collections.OrderedDict(); place = collections.Counter(); up = {}; pos = {}; posall = {}; uniq = {}
     for i, k in key.items():
         ph, r = loc[i]
         if ph not in cache:
@@ -119,6 +151,8 @@ def main():
             up[i] = dict(chain=u[chain], draft=u[k["draft"]])
             place["... by a unique best line" if not tied(items[i]["row"], lines, r) else "... tied with another line"] += 1
             ps = position(items[i], lines, r); pos[i] = None if ps is None else dict(chain=ps[chain], draft=ps[k["draft"]])
+            pa = position_all(items[i], lines, r); posall[i] = None if pa is None else dict(chain=pa[chain], draft=pa[k["draft"]])
+            uniq[i] = not tied(items[i]["row"], lines, r)
     print(f"places: {len(key)}; " + "; ".join(f"{k} {v}" for k, v in sorted(place.items())))
     for b in ("all", "endings, could share signs", "endings, apart", "others"):
         sel = [i for i in key if b == "all" or bins.get(i) == b]
@@ -157,6 +191,22 @@ def main():
             T[f"{b} | {arm} | by the word at the place"] = dict(sorted(c.items()))
             if b == "all":
                 print(f"{b} | {arm} | by the word at the place: " + "; ".join(f"{k} {v}" for k, v in sorted(c.items())))
+    # the adviser's review of that split (59-h39/paths): places that depend on which of several cheapest alignments is taken
+    what = lambda q: "unresolved" if q is None else "the chain's" if q["chain"] == "at the place" else "the draft's" if q["draft"] == "at the place" else "neither word"
+    for name, P, need_unique in (("one traceback for each word", pos, False), ("all minimum alignments", posall, False), ("all minimum alignments and a unique best line", posall, True)):
+        c = collections.Counter(what(P[i] if (uniq[i] or not need_unique) else None) for i in up)
+        T[f"all | at the place | {name}"] = dict(sorted(c.items())); print(f"all ({len(up)} located) | the decoded word at the place | {name}: " + "; ".join(f"{k} {v}" for k, v in sorted(c.items())))
+        for arm, votes in arms.items():
+            c = collections.Counter()
+            for i in up:
+                q = P[i] if (uniq[i] or not need_unique) else None
+                if q is not None:
+                    c[f"at the place {what(q)}: chose {towards(votes[i], key[i])}"] += 1
+            T[f"all | {arm} | by the word at the place | {name}"] = dict(sorted(c.items()))
+            if name != "one traceback for each word":
+                print(f"   {arm}: " + "; ".join(f"{k} {v}" for k, v in sorted(c.items())))
+    T["all | places resolved by one traceback that another cheapest alignment treats otherwise"] = sum(pos[i] is not None and posall[i] is None for i in up)
+    print("places resolved by one traceback that another cheapest alignment treats otherwise:", T["all | places resolved by one traceback that another cheapest alignment treats otherwise"])
     if a.out:
         json.dump(T, open(a.out, "w"), indent=1)
 
