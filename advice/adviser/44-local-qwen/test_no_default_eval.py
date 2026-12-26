@@ -9,7 +9,7 @@ class Movement(TestCase):
         rows = [event(1, 0, "b"), event(2, 1, "a"), event(3, 2, "b"), event(4, 1, "b")]
         rows.append(account(1, dict(line=5, lm_text="b", text="b"), {}, {}))
         self.assertEqual([r["move"] for r in rows], ["away", "back", "between", "same", "fixed"])
-        result = comparison(rows, "forward", target="omitted")
+        result = comparison(rows, "forward", target="modified")
         self.assertEqual((result["rows"], result["gross_saved"], result["gross_cost"]), (5, 2, 1))
         with self.assertRaises(ValueError):
             event(1, 1, "d")

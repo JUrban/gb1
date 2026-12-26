@@ -33,7 +33,7 @@ def account(p, row, options, chosen):
             "Missing target or unlisted answer")
     previous = offered[rank]
     ref = (row.get("text") or "").strip() if not row.get("approx") else ""
-    strings = dict(first=first, forward=previous, omitted=current)
+    strings = dict(first=first, forward=previous, modified=current)
     costs = {k: word_edits(ref, text)["total"] for k, text in strings.items()} if ref else {}
     return dict(address=(p, i), costs=costs, tokens=len(ref.split()),
                 move=movement(first, previous, current) if i in chosen else "fixed")
@@ -46,10 +46,16 @@ def rule(result, usage):
 
 
 def evaluate(packet, prior, out, data):
+    rows, usage, _ = collect(packet, prior, out, data, run)
+    report = summarize(rows, usage)
+    return dict(report, advance=rule(report["vs_forward"], usage))
+
+
+def collect(packet, prior, out, data, reader):
     before = seal(prior), seal(out)
     with redirect_stdout(io.StringIO()):
         forward2.run(packet, prior, choice.Client(True))
-        current = run(packet, out, choice.Client(True))
+        current = reader(packet, out, choice.Client(True))
     require(before == (seal(prior), seal(out)), "Seal changed")
     hashes = decode((packet/"sources.json").read_bytes())
     require(set(hashes) == {str(p) for p in PAGES}, "Different source list")
@@ -65,19 +71,25 @@ def evaluate(packet, prior, out, data):
         require(1 <= len(calls) <= 2, "Call missing")
         usage.update(requests=len(calls), retries=len(calls)-1, failed=int(page["status"] != "read"))
         for call in calls:
+            require(all(type(call["usage"][f]) is int and call["usage"][f] >= 0
+                        for f in ("prompt_tokens", "completion_tokens")), "Invalid token counts")
             usage.update(prompt=call["usage"]["prompt_tokens"], generated=call["usage"]["completion_tokens"])
         rows.extend(account(p, r, original, selected) for r in lines)
-    whole = comparison(rows, "forward", PAGES, target="omitted")
-    first = comparison(rows, "first", PAGES, target="omitted")
+    return rows, usage, current
+
+
+def summarize(rows, usage):
+    whole = comparison(rows, "forward", PAGES, target="modified")
+    first = comparison(rows, "first", PAGES, target="modified")
     moves = {}
     for kind in MOVES:
         group = [r for r in rows if r["move"] == kind]
-        moves[kind] = dict(targets=len(group), **comparison(group, "forward", target="omitted"))
+        moves[kind] = dict(targets=len(group), **comparison(group, "forward", target="modified"))
     require(sum(s["saved"] for s in moves.values()) == whole["saved"], "Mismatched movement")
     require((len(rows), sum(s["targets"] for s in moves.values()), whole["rows"], whole["tokens"],
              whole["before"], first["before"]) == (532, 334, 189, 1093, 299, 321), "Fold changed")
     require(whole["errors"] >= 217, "Below whole option minimum")
-    return dict(usage=usage, vs_first=first, vs_forward=whole, movement=moves, advance=rule(whole, usage))
+    return dict(usage=usage, vs_first=first, vs_forward=whole, movement=moves)
 
 
 if __name__ == "__main__":
