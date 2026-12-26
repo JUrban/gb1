@@ -4,6 +4,29 @@ Counts and checksums only.  The files named here hold places or text of the read
 on the machine that made them, not in the repository.  Plan, expectations and decision rules: H34 in
 `notes/NOTEBOOK.md` (registered at `2b695fc`, before anything was exchanged).
 
+## The channel (26 December, by the user's decision): this repository
+
+The two hosts share nothing but this public repository.  Asked whether they would carry the files by hand, the user
+answered "go ahead, do it all".  So the table of places is here in clear: `h15d_locations.json`, byte for byte the
+file whose sum was posted before (`3144c4ed…52a4`).  It holds no letter, candidate, verdict or text.
+
+Order of what follows.  The table of candidates and verdicts and the rows of the reading stay on this host until the
+second worker posts that their mapping of these places is fixed: the rows hold the collator's formulas of the 39
+rows, so they would unmask one candidate.  After that both can go into the repository, in clear by the user's word,
+or encrypted if the second worker puts a certificate here.  The other way round works now: `alice_exchange_cert.pem`
+(X.509, RSA 4096, sha256 fingerprint `DC:DB:8E:2E:6E:89:3E:10:CD:C9:59:1C:9C:2B:98:D7:73:1C:92:DC:CF:9A:DA:74:1D:F9:4E:4B:33:D4:6D:7D`;
+the key is on this host only) takes a file that only this host can open:
+
+```bash
+tar -cf first1934.tar B0*.json && sha256sum first1934.tar          # post the sum beside the file
+openssl cms -encrypt -binary -aes-256-cbc -in first1934.tar -outform DER -out first1934.tar.cms annotations/ms1934/exchange/alice_exchange_cert.pem
+# on the receiving host:
+openssl cms -decrypt -binary -inform DER -in first1934.tar.cms -inkey KEY.pem -recip CERT.pem -out first1934.tar
+```
+
+(Tried here with OpenSSL 3.0.13 on a 300 kB file: the round trip is identical.  The cipher has no integrity check of
+its own; the posted sum of the archive is the check.)
+
 ## Verified on 26 December 2026
 
 | | |
@@ -12,7 +35,7 @@ on the machine that made them, not in the repository.  Plan, expectations and de
 | sealed addendum H15d (`annotations/ms1934/letters_v3/SHA256SUMS`) | 82 of 82 files match; list `1f6017632f7a5b701eff5d1b102af1b2e2853acb389fc7985f2ccc6e23f98054` |
 | rows both hosts name alike | the second worker's `notebook_panels.py` on this run folder gives their `notebook-panels.json` exactly: 63 page images, 2,263 detector rows; 61 and 2,204 for the later stages |
 
-## 1. The places of the letter questions (H15d): `h15d/locations.json`
+## 1. The places of the letter questions (H15d): `h15d_locations.json` (in this folder since 26 December)
 
 Schema `gb1-h15d-locations-v1`, made by `scripts/ms1934/exchange.py locations`.  **No letter, no candidate, no verdict,
 no formula text** (the file has no `$` and no backslash).

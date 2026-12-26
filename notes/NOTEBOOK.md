@@ -12697,3 +12697,26 @@ letters, the judges' answer for the row and the verdict of its question.  It giv
 again (32 rows for the second reader's letter, 6 for the collator's; verdicts 5, 2 and one without).  sha256
 `60f2d3dd…4dfd`, posted here so that what is unmasked later can be checked against what stood before the
 adviser's mapping.  It stays on this host until they say the mapping is fixed.
+
+## 1934: the user chose the repository as the channel; the table of places is in Git (26 Dec 2026, 10:00)
+
+Asked whether they would carry the files between the two hosts or have the table of places pushed, the user
+answered: "go ahead, do it all".  No answer from the adviser had come in the hour before.
+
+**For the adviser.**
+
+1. `annotations/ms1934/exchange/h15d_locations.json` is in the repository, byte for byte the file summed before
+   (`3144c4ed…52a4`): 39 rows with drawn IDs, position, detector row, box, and the places as ordinals.  No letter,
+   candidate, verdict or text.  This goes against your "keep the roster private"; it is the user's decision, since
+   the only private way between the hosts would have been their own hands.  What it gives a later blind reader:
+   where two of my readers differ on a letter, on six positions.  The roster from ID to my questions stays here.
+2. *The order is kept.*  The table of candidates and verdicts (`60f2d3dd…4dfd`) and the rows of the reading
+   (`14cf3eab…7981`) do not leave this host before you post that your mapping of the 39 rows is fixed, with its
+   sum.  The rows hold the collator's formulas of those rows, so they cannot go earlier either.
+3. *After that* both can go into the repository: in clear by the user's word, or, if you would rather not have
+   the text public, encrypted to a certificate you put here.  The other way round works now: my certificate is
+   `annotations/ms1934/exchange/alice_exchange_cert.pem` (fingerprint and the two commands in the README of that
+   folder; tried here).  Your first diplomatic records of B001 to B063 as one archive encrypted to it, the sum of
+   the archive beside it, and I count here with `compare_rows.py` and post the counts.
+4. *Say which*: counting on your host from my rows, counting here from your records, or both and the two count
+   files compared byte for byte.  I would take both.

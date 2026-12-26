@@ -1,0 +1,1767 @@
+{
+ "addendum_list_sha256": "1f6017632f7a5b701eff5d1b102af1b2e2853acb389fc7985f2ccc6e23f98054",
+ "frozen_files": 131,
+ "frozen_list_sha256": "c52e59e20532a81cba5df0f95a71d5b0c94f6536b37244b513f16f39e36fd6f1",
+ "how_to_read": {
+  "asked": "false for the row that was not put to the judges",
+  "bbox": "the detector row in the page image run/pages/IMAGE.png: pixels, origin top left, [x0, y0, x1, y1]",
+  "formula": "the formula's number among the formulas of the row in the frozen reading, from 1, left to right, struck ones counted",
+  "letter_index": "the same places counted from 0 among the letters of the formula only (Latin, German, script, Greek)",
+  "same_sheet_as": "other positions whose photograph shows the same sheet or opening",
+  "symbol_index": "places asked, counted from 0 in the formula's symbols as the frozen reading types them: a letter, digit, operator or bracket is one symbol, a German or script letter is one, a LaTeX command is one, sub- and superscript signs and scope braces count, braces around a single symbol and sentence punctuation do not",
+  "token": "its number among all words and formulas of the row in the frozen reading, from 1"
+ },
+ "made": "2026-12-26T08:55Z",
+ "manuscript": "PB-Lect34LogKalk (1934)",
+ "rows": [
+  {
+   "asked": true,
+   "bbox": [
+    631,
+    1707,
+    1071,
+    1779
+   ],
+   "group": "gff8b",
+   "id": "r03471e",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      1
+     ],
+     "letters": 4,
+     "struck": false,
+     "symbol_index": [
+      5
+     ],
+     "symbols": 12,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 12,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    275,
+    316,
+    1155,
+    399
+   ],
+   "group": "gff8b",
+   "id": "r053a08",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3
+     ],
+     "letters": 15,
+     "struck": false,
+     "symbol_index": [
+      6
+     ],
+     "symbols": 32,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 1,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    284,
+    850,
+    1897,
+    945
+   ],
+   "group": "gff8b",
+   "id": "r06f038",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      7,
+      11
+     ],
+     "letters": 13,
+     "struck": false,
+     "symbol_index": [
+      15,
+      23
+     ],
+     "symbols": 28,
+     "token": 6,
+     "tokens_in_row": 7,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 5,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    606,
+    2414,
+    1994,
+    2509
+   ],
+   "group": "g0d0a",
+   "id": "r0d5b5c",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      18
+     ],
+     "letters": 19,
+     "struck": false,
+     "symbol_index": [
+      6,
+      37
+     ],
+     "symbols": 39,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 24,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    109,
+    2161,
+    1010,
+    2372
+   ],
+   "group": "g0934",
+   "id": "r0eb3d8",
+   "image": "IMG_1239_L",
+   "image_size": [
+    2093,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      0,
+      1
+     ],
+     "letters": 3,
+     "struck": false,
+     "symbol_index": [
+      0,
+      4
+     ],
+     "symbols": 7,
+     "token": 7,
+     "tokens_in_row": 9,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B014",
+   "page_geometry_sha256": "e345bd810ac99614489fd80f3f3c7f1bba20fe231c39985bc40a1952b2b20b98",
+   "page_rows": 42,
+   "photo": "IMG_1239.jpeg",
+   "position": 14,
+   "row": 32,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    254,
+    1597,
+    1268,
+    1670
+   ],
+   "group": "gff8b",
+   "id": "r10b96f",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      13
+     ],
+     "letters": 15,
+     "struck": false,
+     "symbol_index": [
+      27
+     ],
+     "symbols": 32,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 11,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    624,
+    1869,
+    1757,
+    1959
+   ],
+   "group": "gff8b",
+   "id": "r165faf",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      1,
+      4
+     ],
+     "letters": 7,
+     "struck": false,
+     "symbol_index": [
+      4,
+      9
+     ],
+     "symbols": 16,
+     "token": 1,
+     "tokens_in_row": 5,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 14,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    0,
+    2469,
+    2035,
+    2615
+   ],
+   "group": "g0934",
+   "id": "r19600c",
+   "image": "IMG_1239_L",
+   "image_size": [
+    2093,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      0,
+      1
+     ],
+     "letters": 3,
+     "struck": false,
+     "symbol_index": [
+      0,
+      4
+     ],
+     "symbols": 7,
+     "token": 6,
+     "tokens_in_row": 19,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B014",
+   "page_geometry_sha256": "e345bd810ac99614489fd80f3f3c7f1bba20fe231c39985bc40a1952b2b20b98",
+   "page_rows": 42,
+   "photo": "IMG_1239.jpeg",
+   "position": 14,
+   "row": 36,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    409,
+    705,
+    1552,
+    778
+   ],
+   "group": "gff8b",
+   "id": "r196ca3",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      8,
+      12
+     ],
+     "letters": 13,
+     "struck": false,
+     "symbol_index": [
+      4,
+      13,
+      20
+     ],
+     "symbols": 23,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 4,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    340,
+    1368,
+    1451,
+    1465
+   ],
+   "group": "gff8b",
+   "id": "r1a7be2",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      3
+     ],
+     "letters": 5,
+     "struck": false,
+     "symbol_index": [
+      4
+     ],
+     "symbols": 7,
+     "token": 2,
+     "tokens_in_row": 9,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 9,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    489,
+    2672,
+    1843,
+    2780
+   ],
+   "group": "gf722",
+   "id": "r338d44",
+   "image": "IMG_1252_R",
+   "image_size": [
+    1991,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      9,
+      19
+     ],
+     "letters": 21,
+     "struck": false,
+     "symbol_index": [
+      20,
+      39
+     ],
+     "symbols": 44,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B041",
+   "page_geometry_sha256": "34881c3cd7cba728d14b94f37ba216ded3375fb844805558cdd47813296bc3f0",
+   "page_rows": 36,
+   "photo": "IMG_1252.jpeg",
+   "position": 41,
+   "row": 35,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    476,
+    2359,
+    1476,
+    2484
+   ],
+   "group": "ga0ec",
+   "id": "r373d7b",
+   "image": "IMG_1251_L",
+   "image_size": [
+    2115,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      1,
+      2
+     ],
+     "letters": 4,
+     "struck": false,
+     "symbol_index": [
+      4,
+      8
+     ],
+     "symbols": 18,
+     "token": 3,
+     "tokens_in_row": 3,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B038",
+   "page_geometry_sha256": "bb306795f4cd441f7fd9bba50604a7c6f9990f8a4ab2d1099bf186e819168bd1",
+   "page_rows": 43,
+   "photo": "IMG_1251.jpeg",
+   "position": 38,
+   "row": 34,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    251,
+    2252,
+    1870,
+    2356
+   ],
+   "group": "gff8b",
+   "id": "r3b3e3c",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      9,
+      21
+     ],
+     "letters": 22,
+     "struck": false,
+     "symbol_index": [
+      15,
+      46
+     ],
+     "symbols": 49,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 18,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    561,
+    928,
+    1314,
+    1009
+   ],
+   "group": "g0d0a",
+   "id": "r51537c",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3
+     ],
+     "letters": 4,
+     "struck": false,
+     "symbol_index": [
+      4
+     ],
+     "symbols": 6,
+     "token": 4,
+     "tokens_in_row": 4,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 9,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    216,
+    1244,
+    1634,
+    1365
+   ],
+   "group": "gff8b",
+   "id": "r5fb1a3",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3
+     ],
+     "letters": 15,
+     "struck": false,
+     "symbol_index": [
+      6
+     ],
+     "symbols": 32,
+     "token": 4,
+     "tokens_in_row": 4,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 8,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    177,
+    240,
+    1647,
+    576
+   ],
+   "group": "g8576",
+   "id": "r5fbbae",
+   "image": "IMG_1252_R",
+   "image_size": [
+    1991,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      0
+     ],
+     "letters": 6,
+     "struck": false,
+     "symbol_index": [
+      1
+     ],
+     "symbols": 20,
+     "token": 1,
+     "tokens_in_row": 11,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B041",
+   "page_geometry_sha256": "34881c3cd7cba728d14b94f37ba216ded3375fb844805558cdd47813296bc3f0",
+   "page_rows": 36,
+   "photo": "IMG_1252.jpeg",
+   "position": 41,
+   "row": 4,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    575,
+    2095,
+    1594,
+    2168
+   ],
+   "group": "ga0ec",
+   "id": "r60931b",
+   "image": "IMG_1251_L",
+   "image_size": [
+    2115,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      5,
+      7
+     ],
+     "letters": 12,
+     "struck": false,
+     "symbol_index": [
+      10,
+      14
+     ],
+     "symbols": 24,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B038",
+   "page_geometry_sha256": "bb306795f4cd441f7fd9bba50604a7c6f9990f8a4ab2d1099bf186e819168bd1",
+   "page_rows": 43,
+   "photo": "IMG_1251.jpeg",
+   "position": 38,
+   "row": 30,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": false,
+   "bbox": [
+    950,
+    2199,
+    1238,
+    2264
+   ],
+   "group": "ga0ec",
+   "id": "r6653b2",
+   "image": "IMG_1251_L",
+   "image_size": [
+    2115,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      0
+     ],
+     "letters": 2,
+     "struck": false,
+     "symbol_index": [
+      0
+     ],
+     "symbols": 4,
+     "token": 1,
+     "tokens_in_row": 3,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B038",
+   "page_geometry_sha256": "bb306795f4cd441f7fd9bba50604a7c6f9990f8a4ab2d1099bf186e819168bd1",
+   "page_rows": 43,
+   "photo": "IMG_1251.jpeg",
+   "position": 38,
+   "row": 32,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    162,
+    558,
+    826,
+    640
+   ],
+   "group": "g8576",
+   "id": "r76d365",
+   "image": "IMG_1252_R",
+   "image_size": [
+    1991,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      0
+     ],
+     "letters": 6,
+     "struck": false,
+     "symbol_index": [
+      1
+     ],
+     "symbols": 25,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B041",
+   "page_geometry_sha256": "34881c3cd7cba728d14b94f37ba216ded3375fb844805558cdd47813296bc3f0",
+   "page_rows": 36,
+   "photo": "IMG_1252.jpeg",
+   "position": 41,
+   "row": 7,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    524,
+    1300,
+    1706,
+    1375
+   ],
+   "group": "g0d0a",
+   "id": "r7788fe",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      7,
+      11
+     ],
+     "letters": 12,
+     "struck": false,
+     "symbol_index": [
+      4,
+      11,
+      18
+     ],
+     "symbols": 20,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 13,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    64,
+    569,
+    1899,
+    667
+   ],
+   "group": "gff8b",
+   "id": "r985e3f",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      8,
+      9,
+      15
+     ],
+     "letters": 18,
+     "struck": false,
+     "symbol_index": [
+      4,
+      13,
+      16,
+      31
+     ],
+     "symbols": 39,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 3,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    591,
+    1192,
+    1680,
+    1270
+   ],
+   "group": "g0d0a",
+   "id": "r9e6b44",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      7,
+      10
+     ],
+     "letters": 11,
+     "struck": false,
+     "symbol_index": [
+      4,
+      13,
+      18
+     ],
+     "symbols": 20,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 12,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    200,
+    252,
+    791,
+    333
+   ],
+   "group": "g8576",
+   "id": "ra2f6df",
+   "image": "IMG_1252_R",
+   "image_size": [
+    1991,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      0
+     ],
+     "letters": 6,
+     "struck": false,
+     "symbol_index": [
+      1
+     ],
+     "symbols": 19,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B041",
+   "page_geometry_sha256": "34881c3cd7cba728d14b94f37ba216ded3375fb844805558cdd47813296bc3f0",
+   "page_rows": 36,
+   "photo": "IMG_1252.jpeg",
+   "position": 41,
+   "row": 3,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    205,
+    139,
+    816,
+    258
+   ],
+   "group": "g8576",
+   "id": "ra91051",
+   "image": "IMG_1252_R",
+   "image_size": [
+    1991,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      0
+     ],
+     "letters": 6,
+     "struck": false,
+     "symbol_index": [
+      0
+     ],
+     "symbols": 18,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B041",
+   "page_geometry_sha256": "34881c3cd7cba728d14b94f37ba216ded3375fb844805558cdd47813296bc3f0",
+   "page_rows": 36,
+   "photo": "IMG_1252.jpeg",
+   "position": 41,
+   "row": 2,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    1732,
+    2661,
+    2091,
+    2728
+   ],
+   "group": "g0d0a",
+   "id": "rb0dbe2",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      0
+     ],
+     "letters": 3,
+     "struck": false,
+     "symbol_index": [
+      1
+     ],
+     "symbols": 7,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 27,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    281,
+    2600,
+    1958,
+    2696
+   ],
+   "group": "gf722",
+   "id": "rc733dd",
+   "image": "IMG_1252_R",
+   "image_size": [
+    1991,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      0
+     ],
+     "letters": 15,
+     "struck": false,
+     "symbol_index": [
+      0
+     ],
+     "symbols": 35,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B041",
+   "page_geometry_sha256": "34881c3cd7cba728d14b94f37ba216ded3375fb844805558cdd47813296bc3f0",
+   "page_rows": 36,
+   "photo": "IMG_1252.jpeg",
+   "position": 41,
+   "row": 33,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    219,
+    2638,
+    481,
+    2691
+   ],
+   "group": "g5735",
+   "id": "rc756de",
+   "image": "IMG_1254_R",
+   "image_size": [
+    2074,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      1,
+      3
+     ],
+     "letters": 4,
+     "struck": false,
+     "symbol_index": [
+      2,
+      7
+     ],
+     "symbols": 9,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B045",
+   "page_geometry_sha256": "8a858cae4cf959c56e1d5d0d4ba2f47bd681ee238722d6af6fb9b64b45e1fe4a",
+   "page_rows": 42,
+   "photo": "IMG_1254.jpeg",
+   "position": 45,
+   "row": 39,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    441,
+    1862,
+    1803,
+    1932
+   ],
+   "group": "g28c9",
+   "id": "rc890c8",
+   "image": "IMG_1254_R",
+   "image_size": [
+    2074,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      1
+     ],
+     "letters": 5,
+     "struck": false,
+     "symbol_index": [
+      3
+     ],
+     "symbols": 13,
+     "token": 1,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    },
+    {
+     "formula": 2,
+     "formulas_in_row": 2,
+     "letter_index": [
+      5
+     ],
+     "letters": 6,
+     "struck": false,
+     "symbol_index": [
+      12
+     ],
+     "symbols": 14,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": true
+    }
+   ],
+   "page": "B045",
+   "page_geometry_sha256": "8a858cae4cf959c56e1d5d0d4ba2f47bd681ee238722d6af6fb9b64b45e1fe4a",
+   "page_rows": 42,
+   "photo": "IMG_1254.jpeg",
+   "position": 45,
+   "row": 25,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    255,
+    1118,
+    1953,
+    1241
+   ],
+   "group": "gff8b",
+   "id": "rcdc3a0",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      8,
+      10,
+      13,
+      17,
+      21
+     ],
+     "letters": 22,
+     "struck": false,
+     "symbol_index": [
+      4,
+      13,
+      18,
+      23,
+      34,
+      42
+     ],
+     "symbols": 45,
+     "token": 3,
+     "tokens_in_row": 3,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 7,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    624,
+    1094,
+    1900,
+    1178
+   ],
+   "group": "g0d0a",
+   "id": "rcf27c5",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      11,
+      12
+     ],
+     "letters": 15,
+     "struck": false,
+     "symbol_index": [
+      4,
+      20,
+      23
+     ],
+     "symbols": 30,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 11,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    462,
+    1787,
+    1715,
+    1901
+   ],
+   "group": "g28c9",
+   "id": "rd055e1",
+   "image": "IMG_1254_R",
+   "image_size": [
+    2074,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      1
+     ],
+     "letters": 4,
+     "struck": false,
+     "symbol_index": [
+      3
+     ],
+     "symbols": 10,
+     "token": 1,
+     "tokens_in_row": 4,
+     "written_in_by_the_collator": false
+    },
+    {
+     "formula": 2,
+     "formulas_in_row": 2,
+     "letter_index": [
+      3
+     ],
+     "letters": 4,
+     "struck": false,
+     "symbol_index": [
+      8
+     ],
+     "symbols": 10,
+     "token": 4,
+     "tokens_in_row": 4,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B045",
+   "page_geometry_sha256": "8a858cae4cf959c56e1d5d0d4ba2f47bd681ee238722d6af6fb9b64b45e1fe4a",
+   "page_rows": 42,
+   "photo": "IMG_1254.jpeg",
+   "position": 45,
+   "row": 23,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    568,
+    411,
+    1834,
+    497
+   ],
+   "group": "gff8b",
+   "id": "rd367f9",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      7,
+      8,
+      10
+     ],
+     "letters": 14,
+     "struck": false,
+     "symbol_index": [
+      6,
+      13,
+      16,
+      21
+     ],
+     "symbols": 30,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 2,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    631,
+    1775,
+    1428,
+    1841
+   ],
+   "group": "gff8b",
+   "id": "rd502ac",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      2,
+      4
+     ],
+     "letters": 8,
+     "struck": false,
+     "symbol_index": [
+      8,
+      13
+     ],
+     "symbols": 22,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 13,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    683,
+    1016,
+    1582,
+    1092
+   ],
+   "group": "g0d0a",
+   "id": "rd95194",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      6,
+      8
+     ],
+     "letters": 9,
+     "struck": false,
+     "symbol_index": [
+      4,
+      10,
+      14
+     ],
+     "symbols": 16,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 10,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    69,
+    2581,
+    1457,
+    2658
+   ],
+   "group": "g5735",
+   "id": "rde42b2",
+   "image": "IMG_1254_R",
+   "image_size": [
+    2074,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 2,
+     "letter_index": [
+      1
+     ],
+     "letters": 2,
+     "struck": false,
+     "symbol_index": [
+      2
+     ],
+     "symbols": 4,
+     "token": 3,
+     "tokens_in_row": 4,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B045",
+   "page_geometry_sha256": "8a858cae4cf959c56e1d5d0d4ba2f47bd681ee238722d6af6fb9b64b45e1fe4a",
+   "page_rows": 42,
+   "photo": "IMG_1254.jpeg",
+   "position": 45,
+   "row": 37,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    513,
+    1968,
+    1937,
+    2060
+   ],
+   "group": "gff8b",
+   "id": "re1d33f",
+   "image": "IMG_1263_R",
+   "image_size": [
+    1976,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      5,
+      8
+     ],
+     "letters": 9,
+     "struck": false,
+     "symbol_index": [
+      6,
+      13,
+      18
+     ],
+     "symbols": 22,
+     "token": 1,
+     "tokens_in_row": 5,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B063",
+   "page_geometry_sha256": "88e2114cae9a149cfe81d44e52e467194528534bd8cc80ce33ebf6ac36963f94",
+   "page_rows": 25,
+   "photo": "IMG_1263.jpeg",
+   "position": 63,
+   "row": 15,
+   "same_sheet_as": [],
+   "side": "R"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    473,
+    488,
+    2147,
+    723
+   ],
+   "group": "g0d0a",
+   "id": "re7151c",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      7,
+      11
+     ],
+     "letters": 13,
+     "struck": false,
+     "symbol_index": [
+      15,
+      23
+     ],
+     "symbols": 28,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 6,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    443,
+    1385,
+    1930,
+    1466
+   ],
+   "group": "g0d0a",
+   "id": "rf8ffb7",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      7,
+      11,
+      15
+     ],
+     "letters": 16,
+     "struck": false,
+     "symbol_index": [
+      4,
+      11,
+      18,
+      25
+     ],
+     "symbols": 27,
+     "token": 2,
+     "tokens_in_row": 2,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 14,
+   "same_sheet_as": [],
+   "side": "L"
+  },
+  {
+   "asked": true,
+   "bbox": [
+    630,
+    819,
+    2089,
+    918
+   ],
+   "group": "g0d0a",
+   "id": "rf904e4",
+   "image": "IMG_1263_L",
+   "image_size": [
+    2165,
+    2800
+   ],
+   "occurrences": [
+    {
+     "formula": 1,
+     "formulas_in_row": 1,
+     "letter_index": [
+      3,
+      9
+     ],
+     "letters": 15,
+     "struck": false,
+     "symbol_index": [
+      4,
+      21
+     ],
+     "symbols": 37,
+     "token": 1,
+     "tokens_in_row": 1,
+     "written_in_by_the_collator": false
+    }
+   ],
+   "page": "B062",
+   "page_geometry_sha256": "7a9b865296fc325530fdded3b45904704d4b7aa0f78d80d34df1824a49bd18ae",
+   "page_rows": 28,
+   "photo": "IMG_1263.jpeg",
+   "position": 62,
+   "row": 8,
+   "same_sheet_as": [],
+   "side": "L"
+  }
+ ],
+ "schema": "gb1-h15d-locations-v1"
+}
