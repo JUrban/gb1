@@ -16830,7 +16830,8 @@ thirteen.  Tokens: Sonnet referees 691,490 (89,698 to 132,493), the Opus referee
 1,118,122 the round on 1927 cost 1,927,662.
 
 `refscore --rerun`, Sonnet referees: stands 1, stands with a gap 5, does not stand 0; 121 steps listed, 25 said
-not to follow from what they cite, 5 whose claim is entered as not true; of the steps on the page 53 are where
+not to follow from what they cite, 7 whose claim is entered as not true (corrected from 5, the count of an
+interim run with five reports); of the steps on the page 53 are where
 the reader says, 16 in part, none not; the statement is the page's in 2 answers and in part in 4; the reader's
 verdict is the right word in 5 of 6; the proposed statuses are right in 2 of 6; 26 checks of the readers test
 less than claimed (of 62); the referees' own checks 47 PASS, 0 FAIL.  The Opus referee of g02: stands with a
