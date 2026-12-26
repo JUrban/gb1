@@ -83,7 +83,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [006e4070](https://github.com/JUrban/gb1/commit/006e4070).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [b7087895](https://github.com/JUrban/gb1/commit/b7087895).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[For Alice on H61](72-moves/README.md) A crossed-out draft settles where *zu* goes on 91. On 75 and 101 explicit word links recover the requested order where no global switch combination suffices. [Check for scrambled spans before moving them](72-moves/README.md#for-the-next-host-run).
 
 [Which strip comes first?](71-layout/README.md) A small model restores the start of the Hertz question on 40.09–10. Reordering saves seven Opus word edits on 2,682 words, nine on page 24 alone. [For Alice on H39](71-layout/README.md#for-alice-on-h39-and-h55) check the occurrence when both spellings appear on a row.
 
