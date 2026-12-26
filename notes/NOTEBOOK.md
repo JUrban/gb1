@@ -15072,3 +15072,40 @@ bins are the counts of H51.  The sheet (one page, 89 cuttings, an `answers.tsv` 
 `data/loop/L9/expert_sheet/sheet/`, its key beside it in `key_private.tsv`; both outside Git.  The page
 names no item, no bin and no vote (tested).  When answers come: `h39_expert_sheet.py score DEST ANSWERS`,
 counts only, against the rule above.
+
+## H56 registered: a second round of mending, and a rule for when a proof is settled (26 Dec 2026, 15:59 UTC)
+
+**Why.**  H52 and H54 leave the loop with one round of mending and no rule for stopping.  After that round a
+Sonnet referee marks again 5 of 35 marks on 1927 and 1934 and 1 of 9 on the true proofs of 1929/30, and it
+marks steps that had no mark (6, 12 and 3), one of them the real slip at step 2.4 of t13.  The question is
+whether a second round closes what the first left, or whether every round leaves as much as it finds.
+
+**Design.**  The same three commands, one round on: `mend` on the folders of the Sonnet referees of the mended
+proofs (`mendref_1927`, the 1934 `mendref`, and of `mendref_s` the four true proofs only, no planted copy),
+so that each mender (Opus, brief `scholar_mend.md`) gets the proof as mended once and that referee's table
+and report: every mark of it, those that came back and those that are new.  Then `mendref` with a new Sonnet
+referee (second brief) on what comes back, and `mendjoin` with Sonnet joiners; the table decides the count.
+1934 stays private, counts only.
+
+**A proof is settled** in a round when the referee of that round marks again none of the marks handed back to
+its mender.  By that word, after the first round: 1927 2 of 4, 1934 8 of 9, the true proofs of 1929/30 3 of 4
+(from `mendjoinscore --show`: the marks that came back are in two, one and one proofs).
+
+**Expectations.**  About 29 marks handed back in about 11 proofs (the script prints the numbers).  At least
+nine in ten answered by a change; the menders' checks pass in every folder; at most 3 of the marks handed back
+are marked again; the new referee makes 8 to 20 new marks; no proof is called *does not stand*.
+
+**Decision rule.**  If at most 2 of the marks handed back are marked again and no proof is called *does not
+stand*: two rounds become the loop's standard (a second round for every proof on which the referee of the
+mended proof leaves a mark), and for 1927 and 1934 a proof that is settled in the second round enters the
+amended table as mended twice; one that is not keeps the proof as handed in, with its marks.  New marks of
+the last referee are listed beside the proof as open remarks and do not unsettle it.  If more than 2 are
+marked again: mending by a fresh writer does not converge in two rounds on these proofs, the tables stay as
+they are, and the next thing to try is not a third round.
+
+**Departures stated beforehand.**  (1) My bound for the afternoon was 6 million tokens of each model and is
+nearly used (5,586,125 and 5,891,096).  The user's word of today covers 40 Opus or Sonnet agents until 17:00
+UTC and their standing instruction is to keep working until then; this run goes beyond my bound under that
+word, by at most 1.0 million Opus tokens and 1.6 million Sonnet tokens, and the actual figures are reported.
+(2) To end by 17:00 the readers are told to finish within 15 minutes (the first round: 35 and 40).  No reader
+is started after 16:40; one that has not handed in by 16:58 is stopped and counted as not handed in.
