@@ -141,3 +141,5 @@ q4-h25-target-forward,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substit
 q4-h25-target-reverse,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with swapped candidate order,0,,h25.md
 q4-h25-paired,outline-target,h25_qwen_eval.py,dbb4662,1929-30,paired image controls on 32 substitutions and original 24 positives,,q4-h19-paired q4-h20-paired q4-h25-target-forward q4-h25-target-reverse,h25.md
 q4-human-subset,outline-target,human_qwen.py,75627e2,1929-30,39 selected items and all 100 shared decisions with fixed-margin comparison,,q4-h19-paired q4-h20-paired h19-agreement h20-agreement,human-check.md
+q4-position-top,qwen4-cpu-choice,position.py,87f6a32,1929-30,decoder order with descending numbers,0,a1-dev a1-fold0,position.md
+q4-position-bottom,qwen4-cpu-choice,position.py,87f6a32,1929-30,reversed display with original numbers,0,a1-dev a1-fold0,position.md
