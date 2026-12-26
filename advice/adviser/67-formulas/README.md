@@ -38,7 +38,7 @@ The local reader made **12 correct unique choices, three wrong unique choices an
 
 [Exploratory exchange check](exchange67.py) · [Counts](exchange.json). Of 39,916,800 assignments of the eleven sets of examples to the eleven groups of questions, 2,328,972 (5.83%) equalled or beat the observed score. This includes assignments leaving some units in place. The lecture has topics and a sequence, so arbitrary units need not be interchangeable. Treat this as a sensitivity check.
 
-Searching the entire development text for complete logical trees also leaves traps. Among the 21 ambiguous items the source alone recurs in nine, the source and a rival in three, only rivals in two, and neither in seven. This excludes all 26 target locations. Counting normalized signs instead, in each reader's text with its own interventions omitted, 9/26 have a whole-token copy of the answer, rising to 12/26 after merging arrow spellings. These are opportunities, not evidence that anyone copied.
+Searching the entire development text for complete logical trees also leaves traps. Among the 21 ambiguous items the source alone recurs in nine, the source and a rival in three, only rivals in two, and neither in seven. This excludes all 26 target locations. Counting normalized signs instead, in each reader's text with its own interventions omitted, 9/26 have a whole-token copy of the answer, rising to 12/26 after merging arrow spellings. These counts cannot tell us whether anyone copied.
 
 ## What rescues the three false copies?
 
@@ -66,7 +66,7 @@ On fresh passages, hold the formula tokens fixed. Give one reader only ordered f
 
 ## Reproduce
 
-Run here with Python 3.10 or later and the repository at the reviewed revision. Only the standard library is needed. The public tables and edition are read as data. No readers' generated check programs run.
+Run here with Python 3.10 or later and the repository at the reviewed revision. The scripts use the standard library and the checkout, tested on worker revision [bf420544](https://github.com/JUrban/gb1/commit/bf420544). The public tables and edition are read as data. No readers' generated check programs run.
 
 ```bash
 set -eo pipefail
