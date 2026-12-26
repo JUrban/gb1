@@ -41,3 +41,10 @@ def test_answer_files_are_read_with_or_without_the_r(tmp=None):
     f, ds = SW.forecasts(d), SW.decisions(d)
     assert [(x["row"], x["k"], x["ins"], x["cands"]) for x in f] == [(7, 5, False, ["klasse", "gesamtheit"]), (7, 0, True, ["also"])]
     assert [(x["row"], x["k"], x["ins"], x["verdict"], x["cert"]) for x in ds] == [(7, 5, False, "change", 85), (7, 0, True, "keep", 70)]
+
+
+def test_a_replaced_word_keeps_the_stop_that_followed_it():
+    row = "den wert wahr habe.".split()
+    assert SW.apply_decisions(row, [D(4, "hat")]) == "den wert wahr hat.".split()
+    assert SW.apply_decisions(row, [D(4, "hat,")]) == "den wert wahr hat,".split()          # the reader's own punctuation stands
+    assert SW.apply_decisions(row, [D(4, "-")]) == "den wert wahr".split()

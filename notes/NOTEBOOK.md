@@ -12117,3 +12117,40 @@ repaired for one broken, and at least 5 differences fewer of 63.
 check of every word by a reader of this kind is closed as well; what then remains for the words is a better
 recogniser (the GPU, the user's decision) and a check by someone who reads the script.  Estimated cost 200
 to 260 thousand tokens.
+
+## H28 result: checking every word against the writer's outlines finds 3 of the 19 wrong words; closed as built (26 Dec 2026, 05:18)
+
+Two Opus readers (`sv_v01`, `sv_v02`; 204877 tokens; 61 and 54 tool calls; no path outside their folders); all
+66 row sheets are listed in their `rows.txt`.  `scholar_words.py score` and `kinds` on `data/scholar/V1`:
+
+| | |
+|---|---|
+| places listed as not as read, four pages | 5 (2 change, 3 open) |
+| of these at a word of a scored row | 3, the word as read wrong at all 3 |
+| of the 19 wrong words or forms, listed | 3 (hat for habe: changed; the words read "zu" and "und": open) |
+| changes: repaired / no better, no worse / broken | 1 / 1 / 0 |
+| differences, 361 tokens: before / after | 63 / 62 |
+
+*Against the registration.*  Half of the listed places at a wrong word: 3 of 3, met.  At least 6 of the 19
+listed: 3, **not met**.  Three repaired for one broken and 5 differences fewer: 1 repaired, 0 broken, 1 fewer,
+**not met**.  By the rule this check is closed as built.
+
+*A change of the scoring after the result, declared.*  Both readers named the word "hat" where the reading had
+"habe." and the full stop was lost in the replacement, so the place counted as no better.  `apply_decisions`
+now keeps the stop that followed a replaced word (test added).  With it H27 reads 63 → 61 (2 repaired) and
+H28 63 → 62; with the scoring as registered H27 was 63 → 62 and H28 63 → 63.  No verdict above changes.
+
+*What the two tests say together.*  Both kinds of reader are careful (no word broken in either test, every
+listed word in fact wrong) and both find little: one by the sense, three by the ink, of 19.  The second reader
+had every word beside two cuttings of itself and still passed "bei" (mit), "indem" (nämlich), "steht"
+(besteht), "folgendes" (vorliegendes).  Saying that an outline is *not* a given word, with nothing to compare
+it to, is the weak step; the judge of H19, who chose between two named words with cuttings of both, was right
+at 55 of 58.  So the missing piece is the second word, not the eye and not the reasoning.
+
+*What the 63 differences on these four pages are* (rows printed by script, read by me; these are development
+pages).  Twelve of the 16 tokens without partner are one row (page 42 row 25) that the recogniser took for a
+formula and no later stage read.  Three of the 14 other words stand in `notes/transcription_doubts.md` with
+independent evidence for the machine's word (page 8 row 25 distributiven, page 41 row 2 gelingt, page 42 row 6
+zeigt).  Five more are endings (glied/glieder, disjunktive/disjunktiver, sheffers/sheffersches,
+dargestellter/dargestellte, werden/wird), which the script often does not write.  Across the three folds 3
+rows have no reading at all and 2 are far too short (20 of the 95 tokens without partner).

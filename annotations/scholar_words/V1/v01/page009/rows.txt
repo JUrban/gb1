@@ -1,0 +1,13 @@
+r01 2 words, 2 outlines
+r02 8 words, 8 outlines
+r03 5 words, 5 outlines
+r04 4 words, 4 outlines
+r05 4 words, 4 outlines
+r08 2 words, 2 outlines
+r09 2 words, 2 outlines
+r10 2 words, 2 outlines
+r14 2 words, 2 outlines
+r15 3 words, 3 outlines
+r16 8 words, 7 outlines (über die joined)
+r17 5 words, 5 outlines
+r18 4 words, 4 outlines

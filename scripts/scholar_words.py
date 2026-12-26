@@ -249,6 +249,9 @@ def apply_decisions(toks, ds, minimum=60):
             if 0 <= d["k"] <= len(toks):
                 toks[d["k"]:d["k"]] = new
         elif 1 <= d["k"] <= len(toks):
+            tail = re.search(r"[.,;:!?)“\"]+$", toks[d["k"] - 1])
+            if new and tail and re.search(r"[a-zäöüß0-9]$", new[-1]):     # the reader names the word; the stop after it stays
+                new = new[:-1] + [new[-1] + tail.group(0)]
             toks[d["k"] - 1:d["k"]] = new
     return toks
 

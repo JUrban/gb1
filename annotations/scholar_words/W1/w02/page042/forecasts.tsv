@@ -1,0 +1,7 @@
+r02	3	v	hinzunahme | wertung | vertauschung	sense	"bei der" needs a feminine noun naming the condition under which ii 3) becomes derivable; a lone "v" is no word, and the next rows speak of "hinzunahme".
+r03	1+		der | von	missing	"hinzunahme formeln" does not parse; the next row has "hinzunahme der formeln".
+r04	10	genügen,	genügt,	grammar	The subject is the singular "die hinzunahme", so the verb must be singular.
+r06	6	unsere	die | obige	sense	The recogniser saw "der", a short outline; "die wertung", the one from page 41, says all the argument needs.
+r12	3	wahr	dann | - | wir	sense	"so wahr werden:" does not parse; the formulas that follow take values under the setting, so "so werden" alone or with a small adverb is expected.
+r12	4	werden:	wird: | haben	grammar	After "setzen wir ..., so" either a singular "wird" or, with "wir" before it in another order, "haben wir" would be natural.
+r22	2	implication:	implikation:	sense	Bernays may write the German spelling as a technical term of the lecture; the recogniser's plural form suggests the ending was unclear.

@@ -1,0 +1,19 @@
+r01 3 words, 3 outlines
+r02 8 words, 8 outlines (hinzunahme and formeln of r03 stand in the same line)
+r03 2 words, 2 outlines
+r04 13 words, 13 outlines
+r05 1 words, 1 outlines
+r06 10 words, 10 outlines
+r07 1 words, 1 outlines
+r08 12 words, 12 outlines
+r09 7 words, 7 outlines
+r11 3 words, 3 outlines
+r12 3 words, 3 outlines
+r15 5 words, 5 outlines
+r16 4 words, 4 outlines (one struck-out outline at the end)
+r17 1 words, 1 outlines
+r19 8 words, 8 outlines
+r20 5 words, 5 outlines (one struck-out outline after word 5)
+r21 3 words, 3 outlines
+r22 2 words, 2 outlines
+r23 1 words, 2 outlines (ditto mark)

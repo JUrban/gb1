@@ -1,0 +1,5 @@
+r02	2	dieses	dies	grammar	Standing alone as subject and referring back to the proof, the short form "dies gelingt" is more natural than "dieses gelingt".
+r04	2	nämlich	denn	sense	The row justifies the claim just made, and "denn man hat" is the usual opening for that; "nämlich man hat" is awkward word order.
+r10	4	ersetzen	ersetzung	grammar	The recogniser saw only "ersetz", and page 40 uses the noun "ersetzung der formeln ii 3)"; "bei ersetzung von" is the lecture's phrase.
+r10	3	beim	bei	grammar	Goes with the preceding forecast: with "ersetzung" the preposition must be "bei".
+r19	2	stets	ist | statt	sense	A special case of the rule in the row above is stated; the recogniser saw "statt", so the word is uncertain and a plain "ist" would also serve.

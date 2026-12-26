@@ -1,0 +1,18 @@
+r03 5 words, 5 outlines
+r04 10 words, 10 outlines
+r05 6 words, 6 outlines
+r06 4 words, 4 outlines
+r07 4 words, 4 outlines
+r08 10 words, 10 outlines
+r09 1 words, 1 outlines
+r10 9 words, 8 outlines (von diesen joined)
+r11 8 words, 7 outlines (in die joined)
+r13 10 words, 10 outlines
+r14 4 words, 4 outlines
+r19 10 words, 9 outlines (aus diesen joined)
+r20 5 words, 5 outlines
+r21 3 words, 3 outlines
+r22 4 words, 4 outlines
+r24 1 words, 1 outlines
+r25 8 words, 8 outlines
+r26 7 words, 6 outlines (von der joined)

@@ -1,0 +1,71 @@
+{
+ "counts": {
+  "decisions": 22,
+  "changes on rows that are not scored": 0,
+  "decision: keep": 16,
+  "decision: change": 2,
+  "change on a scored row: repaired": 2,
+  "at a word of a scored row, verdict change: the word as read is wrong": 2,
+  "forecast at a word": 11,
+  "   the word there is wrong": 3,
+  "   and the transcription's word is among the candidates": 0,
+  "   and it is the first candidate": 0,
+  "at a word of a scored row, verdict keep: the word as read is right": 8,
+  "decision: open": 4,
+  "at a word of a scored row, verdict open: the word as read is wrong": 1,
+  "scored rows: ref": 361,
+  "scored rows: before": 63,
+  "scored rows: after": 61,
+  "scored rows: rows": 66,
+  "forecast of a missing word, or misnumbered": 1,
+  "at a word of a scored row, verdict open: the word as read is right": 1
+ },
+ "pages": {
+  "8": {
+   "ref": 107,
+   "before": 13,
+   "after": 12,
+   "rows": 19
+  },
+  "9": {
+   "ref": 75,
+   "before": 23,
+   "after": 22,
+   "rows": 17
+  },
+  "41": {
+   "ref": 95,
+   "before": 9,
+   "after": 9,
+   "rows": 16
+  },
+  "42": {
+   "ref": 84,
+   "before": 18,
+   "after": 18,
+   "rows": 14
+  }
+ },
+ "changes": [
+  {
+   "page": 8,
+   "row": 4,
+   "k": 9,
+   "ins": false,
+   "new": "nullgliedrige",
+   "cert": 85,
+   "result": "repaired",
+   "delta": -1
+  },
+  {
+   "page": 9,
+   "row": 2,
+   "k": 9,
+   "ins": false,
+   "new": "hat",
+   "cert": 93,
+   "result": "repaired",
+   "delta": -1
+  }
+ ]
+}

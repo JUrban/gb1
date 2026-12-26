@@ -1,0 +1,64 @@
+{
+ "counts": {
+  "decisions": 5,
+  "changes on rows that are not scored": 0,
+  "decision: open": 3,
+  "at a word of a scored row, verdict open: the word as read is wrong": 2,
+  "scored rows: ref": 361,
+  "scored rows: before": 63,
+  "scored rows: after": 62,
+  "scored rows: rows": 66,
+  "decision: change": 2,
+  "change on a scored row: repaired": 1,
+  "at a word of a scored row, verdict change: the word as read is wrong": 1,
+  "change on a scored row: no better, no worse": 1
+ },
+ "pages": {
+  "8": {
+   "ref": 107,
+   "before": 13,
+   "after": 13,
+   "rows": 19
+  },
+  "9": {
+   "ref": 75,
+   "before": 23,
+   "after": 22,
+   "rows": 17
+  },
+  "41": {
+   "ref": 95,
+   "before": 9,
+   "after": 9,
+   "rows": 16
+  },
+  "42": {
+   "ref": 84,
+   "before": 18,
+   "after": 18,
+   "rows": 14
+  }
+ },
+ "changes": [
+  {
+   "page": 9,
+   "row": 2,
+   "k": 9,
+   "ins": false,
+   "new": "hat",
+   "cert": 92,
+   "result": "repaired",
+   "delta": -1
+  },
+  {
+   "page": 42,
+   "row": 23,
+   "k": 1,
+   "ins": true,
+   "new": "〃",
+   "cert": 85,
+   "result": "no better, no worse",
+   "delta": 0
+  }
+ ]
+}

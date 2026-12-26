@@ -1,0 +1,7 @@
+r03	1	¤	für	sense	The recogniser saw "für" here, and "für ¤ nur die ... falsche Wahrheitsfunktion" gives the row a construction that two bare formulas lack.
+r03	5	immer	stets | immer	sense	The recogniser's "sie" is a short outline, and page 7 uses "stets wahr" beside "immer falsch", so the adverb may be "stets".
+r04	9	eingliedrige	glied der | eingliedrige	sense	The recogniser saw "glieder", which is "Glied der" run together, and the expression is a member of the disjunction as in r11.
+r10	6	von	-	grammar	The recogniser had only one outline between "diejenige" and the verb, so "diejenigen Wahrheitsfunktionen werden" may be all that stands there.
+r10	7	diesen	- | den | dieser	grammar	Goes with the doubt about "von"; "diejenigen dieser Wahrheitsfunktionen" or plain "diejenigen Wahrheitsfunktionen" would also carry the sentence.
+r13	9	darstellende	darzustellende	sense	The function whose value decides which members are taken is the one to be represented, not the one representing.
+r19	12	zu	acht | 8 | -	sense	"aus diesen zu Wahrheitsfunktionen dargestellt" does not parse; after "8 Felder" one expects "aus diesen 8 Wahrheitsfunktionen", parallel to "den angegebenen vier".
