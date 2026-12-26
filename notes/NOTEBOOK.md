@@ -14260,3 +14260,41 @@ what is cited?), aims at the kind that was missed.  Six plants are few; the two 
 nearly every referee ran it with the path set and changed no file.  The builder now links them (done before
 the last folder, t19, was built; its prompt also carried one more sentence on writing only what a run printed).
 The control is on 1929/30 only.
+
+## H47 registered: a referee brief that tests every step against what it cites, on errors made to order (26 Dec 2026, 13:56)
+
+**Why.**  H46: referees catch a planted step that claims something false (4 of 4) and pass a planted step that
+claims something true for a reason that does not give it (0 of 2).  Two cases are an observation.  The second
+kind is the one a proof "by hand" is most exposed to, and it is the kind no program of the first reader and no
+search for counterexamples can show.
+
+**Design.**  The eight proofs of 1929/30 that came back *proved by hand* (t10, t13, t15, t16, t17, t18, t20, t21).
+*Plants:* for six of them a writer makes a new version with one step of the second kind, to order
+(`config/scholar_flaw_reason.md`: the claim of the changed step stays true, and there is a situation in which
+all that the step cites holds and the claim fails); for t13 and t18 the plants of H46 are of this kind already
+and are used again.  *Referees:* (a) the first brief (`config/scholar_referee.md`) on the six new plants;
+(b) the second brief (`config/scholar_referee2.md`) on all eight plants; (c) the second brief on the eight proofs
+as handed in.  The second brief differs in one duty: a table `steps.tsv` with a line for every step, asking
+separately whether the claim is true and whether it follows from exactly what the step cites, with the test
+"find a situation in which all that is cited holds and the claim fails".  `referee … --only … --brief …
+--flawbrief … --flawfrom …`; folders `data/loop/L7/ref2` (second brief) and `data/loop/L7/ref1` (first brief).
+22 referees, 6 writers; I read the six new `flaw.tsv` before scoring and set aside any plant that is not of the
+kind ordered.
+
+**Measure.**  A plant is *found* when the referee names the planted step as one that does not follow (my
+comparison of the label in `flaw.tsv` with the step named in `referee.tsv`, the pairs printed by
+`refscore --show`); "does not say *stands*" is reported beside it.
+
+**Expectation.**  First brief on the six new plants: 1 to 3 found.  Second brief on the eight: 5 to 7 found.
+Second brief on the eight true proofs: none called *does not stand*, a gap named in 2 to 4 (the first brief named
+one in 2 of these eight), and of the gaps it names at least half are real when I read them.
+
+**Decision rule.**  The second brief replaces the first if it finds at least 5 of the 8 plants, at least 2 more
+than the first brief on the six they share, and calls no true proof *does not stand*.  If it names a gap in 5 or
+more of the 8 true proofs and most of these are not gaps when read, it is not adopted (it invents), and the
+limit of H46 stands as written.  In either case the numbers go into the report beside H46.
+
+**Known in advance.**  The same family writes the plants, the proofs and the reports.  For t13 and t18 the
+referees of (b) read a plant that a referee of the first brief has already passed; nothing of that is in their
+folder.  About 2.4 million tokens; the sum of all readers of the loop would then be about 68 million, inside
+the bound of 70 named to the user.  No reader is started after 15:00 UTC.

@@ -1528,7 +1528,7 @@ def main():
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
     p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
     p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
-    p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.set_defaults(f=cmd_referee)
+    p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
@@ -1956,6 +1956,9 @@ def cmd_referee(a):
     idx = json.load(open(f"{a.next}/readers/index.json")); T = collections.Counter(); out = []
     done = json.load(open(f"{a.dest}/readers/index.json")) if os.path.exists(f"{a.dest}/readers/index.json") else []
     flaw = set(a.flaw.split(",")) if a.flaw else set()
+    only = set(a.only.split(",")) if getattr(a, "only", None) else None                 # --only NAMES: these items and no others
+    brief_ref = getattr(a, "brief", None) or "scholar_referee.md"; brief_flaw = getattr(a, "flawbrief", None) or "scholar_flaw.md"
+    flawfrom = [a.dest] + (a.flawfrom.split(",") if getattr(a, "flawfrom", None) else [])   # where a writer's answer_flawed.md may lie
 
     def build(x, d, brief):
         src = f"{a.next}/readers/{x['reader']}"; os.makedirs(f"{d}/proof"); os.makedirs(f"{d}/checks")
@@ -1979,24 +1982,24 @@ def cmd_referee(a):
 
     for x in idx:
         src = f"{a.next}/readers/{x['reader']}"
-        if x["kind"] != "compute" or not os.path.exists(f"{src}/done.txt") or not os.path.exists(f"{src}/verdict.tsv"):
+        if x["kind"] != "compute" or not os.path.exists(f"{src}/done.txt") or not os.path.exists(f"{src}/verdict.tsv") or (only and x["reader"] not in only):
             continue
         c = next(([y.strip() for y in l.split("\t")] for l in open(f"{src}/verdict.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), ["", ""])
         v = c[1].lower().strip("`* ")
         if not v.startswith(("proved", "refuted")):
             T["compute items left out: verdict partly or not reached"] += 1; continue
         if a.planted:
-            fw = f"{a.dest}/flaw/{x['reader']}"
-            if x["reader"] in flaw and os.path.exists(f"{fw}/answer_flawed.md") and not os.path.isdir(f"{a.dest}/readers/{x['reader']}x"):
-                d = f"{a.dest}/readers/{x['reader']}x"; build(x, d, "scholar_referee.md"); shutil.copy(f"{fw}/answer_flawed.md", f"{d}/proof/answer.md")
-                out.append(dict(reader=x["reader"] + "x", of=x["reader"], verdict=v, planted=True)); T["referee folders with a planted error"] += 1
+            fw = next((f"{b}/flaw/{x['reader']}" for b in flawfrom if os.path.exists(f"{b}/flaw/{x['reader']}/answer_flawed.md")), None)
+            if x["reader"] in flaw and fw and not os.path.isdir(f"{a.dest}/readers/{x['reader']}x"):
+                d = f"{a.dest}/readers/{x['reader']}x"; build(x, d, brief_ref); shutil.copy(f"{fw}/answer_flawed.md", f"{d}/proof/answer.md")
+                out.append(dict(reader=x["reader"] + "x", of=x["reader"], verdict=v, planted=True, flaw=fw, brief=brief_ref)); T["referee folders with a planted error"] += 1
             continue
         if os.path.isdir(f"{a.dest}/readers/{x['reader']}"):        # built in an earlier call
             continue
         if x["reader"] in flaw:
-            d = f"{a.dest}/flaw/{x['reader']}"; build(x, d, "scholar_flaw.md"); T["folders for writers of a planted error"] += 1
-        d = f"{a.dest}/readers/{x['reader']}"; build(x, d, "scholar_referee.md")
-        out.append(dict(reader=x["reader"], of=x["reader"], verdict=v, planted=False)); T[f"referee folders: {v}"] += 1
+            d = f"{a.dest}/flaw/{x['reader']}"; build(x, d, brief_flaw); T["folders for writers of a planted error"] += 1
+        d = f"{a.dest}/readers/{x['reader']}"; build(x, d, brief_ref)
+        out.append(dict(reader=x["reader"], of=x["reader"], verdict=v, planted=False, brief=brief_ref)); T[f"referee folders: {v}"] += 1
     json.dump(done + out, open(f"{a.dest}/readers/index.json", "w"), indent=1)
     if a.planted:
         json.dump([x["reader"] for x in done + out if x["planted"]], open(f"{a.dest}/planted.json", "w"))
@@ -2018,6 +2021,9 @@ def cmd_refscore(a):
         T[f"{g}: {v}"] += 1; T[f"{g}: the statement is the page's: {c[3].lower()[:8]}"] += 1
         T[f"{g}: checks of the first reader that test less than claimed"] += int(m.group()) if (m := re.search(r"\d+", c[4])) else 0
         ok = bad = 0
+        if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
+            st = [l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3]
+            T[f"{g}: steps listed"] += len(st); T[f"{g}: steps said not to follow from what they cite"] += sum(q[3].strip().lower().startswith("no") for q in st)
         if a.rerun and os.path.exists(f"{d}/checks/run_all.py"):
             try:
                 o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=d, capture_output=True, text=True, timeout=180).stdout
@@ -2027,7 +2033,7 @@ def cmd_refscore(a):
             T[f"{g}: the referees' own checks on my rerun: PASS"] += ok; T[f"{g}: the referees' own checks on my rerun: FAIL"] += bad
         e = dict(reader=x["reader"], of=x["of"], planted=x["planted"], first=x["verdict"], verdict=v, certainty=c[1], step=c[2][:80], passed=ok, failed=bad)
         if x["planted"]:
-            f = f"{a.dest}/flaw/{x['of']}/flaw.tsv"
+            f = f"{x.get('flaw') or a.dest + '/flaw/' + x['of']}/flaw.tsv"
             e["planted_step"] = open(f, encoding="utf-8", errors="replace").read().split("\t")[0].strip()[:80] if os.path.exists(f) else "?"
             T["planted: found (the referee does not say stands)"] += v != "stands"
             if a.show:
