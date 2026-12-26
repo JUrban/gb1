@@ -1,0 +1,203 @@
+{
+  "first": 303,
+  "pages": 22,
+  "scored": 165,
+  "tokens": 1078,
+  "short": {
+    "forward": {
+      "requests": 22,
+      "retries": 0,
+      "failed": 0,
+      "output": 2215,
+      "prompt": 87179
+    },
+    "reverse": {
+      "requests": 22,
+      "retries": 0,
+      "failed": 0,
+      "output": 2116,
+      "prompt": 87179
+    }
+  },
+  "routing": {
+    "full": {
+      "generated": 130479,
+      "prompt": 320215,
+      "targets": 317,
+      "gpu_retries": 0,
+      "gpu_failed": 0,
+      "saved": 17,
+      "helped": 24,
+      "harmed": 11,
+      "ties": 106,
+      "gross_saved": 32,
+      "gross_cost": 15,
+      "scored_targets": 141,
+      "full_calls": 71,
+      "short_calls": 0,
+      "better_pages": 10,
+      "worse_pages": 4,
+      "errors": 273
+    },
+    "methods": {
+      "order_changes": {
+        "generated": 72614,
+        "prompt": 339776,
+        "targets": 174,
+        "gpu_retries": 0,
+        "gpu_failed": 0,
+        "saved": 8,
+        "helped": 11,
+        "harmed": 5,
+        "ties": 58,
+        "gross_saved": 16,
+        "gross_cost": 8,
+        "scored_targets": 74,
+        "full_calls": 36,
+        "short_calls": 44,
+        "better_pages": 7,
+        "worse_pages": 2,
+        "errors": 282,
+        "uniform_at_least": 130493856292866393670,
+        "fraction": 0.589786
+      },
+      "disagreement": {
+        "generated": 79579,
+        "prompt": 254433,
+        "targets": 178,
+        "gpu_retries": 0,
+        "gpu_failed": 0,
+        "saved": 6,
+        "helped": 15,
+        "harmed": 9,
+        "ties": 62,
+        "gross_saved": 19,
+        "gross_cost": 13,
+        "scored_targets": 86,
+        "full_calls": 36,
+        "short_calls": 22,
+        "better_pages": 6,
+        "worse_pages": 4,
+        "errors": 284,
+        "uniform_at_least": 163080954194104560313,
+        "fraction": 0.737068
+      },
+      "length": {
+        "generated": 79588,
+        "prompt": 256166,
+        "targets": 174,
+        "gpu_retries": 0,
+        "gpu_failed": 0,
+        "saved": 8,
+        "helped": 19,
+        "harmed": 11,
+        "ties": 65,
+        "gross_saved": 23,
+        "gross_cost": 15,
+        "scored_targets": 95,
+        "full_calls": 36,
+        "short_calls": 22,
+        "better_pages": 9,
+        "worse_pages": 4,
+        "errors": 282,
+        "uniform_at_least": 130493856292866393670,
+        "fraction": 0.589786
+      },
+      "switches": {
+        "generated": 78114,
+        "prompt": 254559,
+        "targets": 173,
+        "gpu_retries": 0,
+        "gpu_failed": 0,
+        "saved": 8,
+        "helped": 13,
+        "harmed": 7,
+        "ties": 51,
+        "gross_saved": 18,
+        "gross_cost": 10,
+        "scored_targets": 71,
+        "full_calls": 36,
+        "short_calls": 22,
+        "better_pages": 7,
+        "worse_pages": 3,
+        "errors": 282,
+        "uniform_at_least": 130493856292866393670,
+        "fraction": 0.589786
+      }
+    },
+    "forward_errors": 290,
+    "forward_cost": {
+      "requests": 22,
+      "retries": 0,
+      "failed": 0,
+      "output": 2215,
+      "prompt": 87179
+    },
+    "uniform_mean_errors": 281.38028,
+    "subsets": 221256270138418389602,
+    "qualified": false
+  },
+  "paired": {
+    "first": {
+      "saved": 21,
+      "helped": 21,
+      "harmed": 5,
+      "ties": 139,
+      "gross_saved": 28,
+      "gross_cost": 7,
+      "better_pages": 12,
+      "worse_pages": 2,
+      "tied_pages": 6,
+      "unscored_pages": 2,
+      "empty_resamples": 0,
+      "saved_points": 1.9481,
+      "ci95": [
+        0.7905,
+        3.303
+      ]
+    },
+    "forward": {
+      "saved": 8,
+      "helped": 11,
+      "harmed": 5,
+      "ties": 149,
+      "gross_saved": 16,
+      "gross_cost": 8,
+      "better_pages": 7,
+      "worse_pages": 2,
+      "tied_pages": 11,
+      "unscored_pages": 2,
+      "empty_resamples": 0,
+      "saved_points": 0.7421,
+      "ci95": [
+        -0.4007,
+        1.989
+      ]
+    },
+    "full": {
+      "saved": -9,
+      "helped": 6,
+      "harmed": 13,
+      "ties": 146,
+      "gross_saved": 7,
+      "gross_cost": 16,
+      "better_pages": 2,
+      "worse_pages": 6,
+      "tied_pages": 12,
+      "unscored_pages": 2,
+      "empty_resamples": 0,
+      "saved_points": -0.8349,
+      "ci95": [
+        -2.0173,
+        0.3828
+      ]
+    }
+  },
+  "qualified": false,
+  "order_diagnostic": {
+    "groups_with_failure": 0,
+    "selected_with_failure": 0,
+    "changes_under_fallback": 0,
+    "changes_both_read": 180
+  }
+}

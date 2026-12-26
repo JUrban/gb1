@@ -173,3 +173,46 @@ the page roster and test rejection of a stale digest with the actual
 plan layout. No request, answer, threshold, ranking or source changed.
 The initial scoring file was empty. The dependent support check also
 uses this corrected reader replay before evaluating its fixed estimates.
+
+## Result on 22 different development pages
+
+**The ranking failed.** Full strict made 273 word errors, the selected
+half made 282, and the short forward reader made 290. The exact mean
+for 36 uniformly selected groups was 281.38028. Of all subsets of
+that size, 58.98% matched or beat our chosen groups. Picking the
+longest groups or counting switches away from the first reading
+also gave 282. Keep the existing full reader for this task.
+
+[Counts and intervals](selective1-counts.json) · [Changed-word check](support.md)
+
+| Policy | Errors | Prompt tokens | Generated tokens |
+|---|---:|---:|---:|
+| Optical first | 303 | | |
+| Short forward | 290 | 87,179 | 2,215 |
+| Full strict | 273 | 320,215 | 130,479 |
+| Order changes, 36 groups | 282 | 339,776 | 72,614 |
+| Displayed disagreement | 284 | 254,433 | 79,579 |
+| Length | 282 | 256,166 | 79,588 |
+| Forward switches | 282 | 254,559 | 78,114 |
+
+The primary policy generated 44.35% fewer tokens and required 6.11%
+more prompt tokens than full. Both CPU orders together took 4,564.8 s.
+All 71 full GPU calls together took 1,318.3 s. There were no retries
+or fallbacks. Selecting half saves generation but cannot speed up the
+full GPU run with that CPU selector on this machine. Of 317 targets,
+180 changed their text under reversal. The selection took 174 targets,
+including 74 with scored references. The 165 scored lines include
+untargeted lines. They contribute 1,078 reference words.
+
+| Compared with | Gross saved | Added | Better / worse / tied pages | Points saved (paired interval) |
+|---|---:|---:|---:|---:|
+| Optical first | 28 | 7 | 12 / 2 / 6 | 1.948 (0.791 to 3.303) |
+| Short forward | 16 | 8 | 7 / 2 / 11 | 0.742 (−0.401 to 1.989) |
+| Full strict | 7 | 16 | 2 / 6 / 12 | −0.835 (−2.017 to 0.383) |
+
+Two pages lack scored references. Both replays reproduced the same
+counts. A second implementation recomputed word distances and ranks
+from page records, then counted uniform subsets by multiplicity of
+each group gain. It matched every total and exact tail. Fifty of
+71 groups gave the same word error count with either reader. Five
+favoured short and 16 favoured full.
