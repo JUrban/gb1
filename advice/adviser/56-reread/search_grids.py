@@ -60,6 +60,17 @@ def generate(path,methods,targets,req,bank):
         yield m,revise(req,original,selected)
 
 
+def check_entries(rows,entries,allowed):
+    current = set()
+    for row,(j,text,file) in zip(rows,entries,strict=True):
+        check(row["row"]==j and row["text"]==digest(text.encode()))
+        check(row["image"]==digest(file.read_bytes()))
+        current.update(words(text))
+        candidates, = ranked([row])
+        check(len(set(candidates))==len(candidates)<=30 and set(candidates)<=set(allowed)-words(text))
+    return current
+
+
 def build(root,base,ledger):
     run = "ink-search12"
     verify(root,ledger,run,"batch")
@@ -85,13 +96,7 @@ def build(root,base,ledger):
             k,page,key,original,entries,allowed = job
             check(query["page"]==p==page and query["fold"]==k and query["request"]==key)
             check(query["labels"]==original and query["candidates"]==digest("\n".join(allowed).encode()))
-            current = set()
-            for row,(j,text,file,_) in zip(query["rows"],entries,strict=True):
-                check(row["row"]==j and row["text"]==digest(text.encode()))
-                check(row["image"]==digest(file.read_bytes()))
-                current.update(words(text))
-                candidates, = ranked([row])
-                check(len(set(candidates))==len(candidates)<=30 and set(candidates)<=set(allowed)-words(text))
+            current = check_entries(query["rows"],entries,allowed)
             matched = ranked(query["rows"])
             shifted = ranked(control)
             labels = dict(original=original,matched=replace(original,current,matched),

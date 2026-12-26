@@ -17,7 +17,7 @@ LIMITS = (1,5,10,30)
 def seal(root,base,ledger):
     pins = {}
     objects = {}
-    for run,name in [("ink-search-grids","search-grids-a.json"),
+    for run,name in [("ink-search-grids-v2","search-grids-a.json"),
                      ("gallery12-coverage","gallery_audit-pilot-a.json")]:
         verify(root,ledger,run,"batch")
         raw = (ledger/receipt(run,"batch")).read_bytes()
@@ -26,7 +26,7 @@ def seal(root,base,ledger):
         check(decode(raw)["outputs"][path.relative_to(root).as_posix()]==digest(frozen))
         objects[run] = decode(frozen)
         pins[run] = digest(raw)
-    grids = objects["ink-search-grids"]
+    grids = objects["ink-search-grids-v2"]
     check(grids["search"]==digest((ledger/receipt("ink-search12","batch")).read_bytes()))
     return grids["requests"],objects["gallery12-coverage"],pins
 

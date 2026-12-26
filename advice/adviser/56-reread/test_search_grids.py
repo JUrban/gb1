@@ -10,6 +10,17 @@ import search_coverage as c
 
 
 class Grids(unittest.TestCase):
+    def test_packet_contract(self):
+        with tempfile.TemporaryDirectory() as td:
+            file = Path(td)/"l01.png"
+            file.write_bytes(b"ink")
+            entries = [("01","der",file)]
+            row = dict(row="01",image=g.digest(b"ink"),text=g.digest(b"der"),ranked=[dict(word="die")])
+            self.assertEqual(g.check_entries([row],entries,["die"]),{"der"})
+            self.assertRaises(ValueError,g.check_entries,[row],entries,["das"])
+            file.write_bytes(b"different")
+            self.assertRaises(ValueError,g.check_entries,[row],entries,["die"])
+
     def test_protect(self):
         opts = [["b","e","f"],["e","g"]]
         self.assertEqual(g.replace(["a","b","c","d"],{"d"},opts),["g","b","e","d"])

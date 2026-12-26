@@ -81,3 +81,37 @@ identities distinct even if equal. The reference stays primary
 for the original gallery comparison. The faster implementation
 also schedules independent one-image calls concurrently. Overall
 time includes this change and should be labelled accordingly.
+
+## Search equality and elapsed time
+
+Both runs of each search were internally identical. Across
+implementations all 212 frame digests and complete rankings agreed,
+including all 6,360 word choices, positions and stored scores. The
+[comparison](splice_check.py) was also repeated identically. This
+supports using the faster implementation for larger experiments
+with these settings. Continue to verify new data independently.
+
+| Search | CPU threads | Through last fold, seconds, run A | Run B |
+|---|---:|---:|---:|
+| Direct, ffe4e1d | 14 | 784.0 | 732.6 |
+| Shared contexts, d6444c0 | 8 | 58.3 | 54.1 |
+
+These are the timers inside the same search function after packet
+verification. The complete faster call including packet checks
+and writing took 63.1 and 58.8 seconds. Compile with
+`g++ -O3 -std=c++17 -fPIC -shared splice.cpp -o splice.so`.
+Give each script the project root, private study directory,
+ledger, new output file and the indicated `--threads`. For
+`splice.py` add the absolute library path after the output.
+Use one thread for each BLAS or Torch operation. The timings
+include different concurrency for the initial image passes
+and other concurrent work on the host. They do not measure
+an isolated kernel speedup or a change to transcription accuracy.
+
+The first grid run at 6b54dc4 stopped before writing a grid or
+evaluating coverage. It incorrectly expected a fourth field in
+a three-field line record. Preserve the two empty original
+identities. The v2 runs check the exact triple of row key, text
+and image path, with a regression test that also rejects swapped
+images. The search, selection rules and decision threshold stay
+fixed.
