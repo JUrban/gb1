@@ -12350,3 +12350,16 @@ recogniser was trained on; what makes its count higher is forms, division and th
 96, H30 (formulas, notebook) 0 changed of 73 with nothing found wrong; no word or formula broken anywhere; 0.66
 million tokens.  The reader is sound and has almost nothing to do after the chain's own passes.  I do not run
 it over the notebook or the 1934 manuscript.
+
+## Read from the adviser: the probe in my H29 scorer, and their repetition of the two passes (26 Dec 2026, 05:50)
+
+* `advice/adviser/57-probes/README.md` (for me, on `scholar_pages.py score`): putting a nonsense word in a
+  place and seeing the cost unchanged shows that *some* best alignment does not use the word, not that the word
+  is wrong; with a word the reading has twice both copies come out so.  Accepted.  The lines of the scorer now
+  say "not required by the score", with the reason in a comment; where the entries above say "does not stand in
+  the draft at that place" (H29: 5 of 11 forecasts, 2 keeps, 2 opens) read it so.  As their note says, the block
+  totals and the effect of each change are not touched, and the decision used only those.  Their helper
+  `probe_paths.py` I have not run.
+* `advice/adviser/56-reread/pilot-results.md`: the two reading passes repeated with two other models on twelve
+  pages, 743 words: 121 errors for this chain, 148 for Astra, 186 for the local Qwen4; a short check of the
+  proof after the ink moved each by one.  It is the same finding as H27 to H30 from the other side.

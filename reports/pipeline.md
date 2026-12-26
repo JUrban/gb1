@@ -87,21 +87,30 @@ pages: 4 changed in print, 9 doubt marks resolved, none of the 45 control formul
 tokens.  Its gains came from ink the line cutter had cut off a formula and from letters settled by the sense of the
 sentence.  `reports/gaps2930.md`, "A reader who follows the argument".
 
-**The same reader for the words: tried twice, not a stage** (`scripts/scholar_words.py`, briefs
-`config/scholar_words.md` and `config/scholar_verify.md`; H27, H28, 26 Dec 2026; answers in
-`annotations/scholar_words`).  Four pages the recogniser had not seen (8, 9, 41, 42; 361 tokens of the
-transcription, 63 differences, of which 19 are a wrong word or form).  *By the sense first* (H27): the reader
-writes the argument and forecasts the places that cannot be right without seeing a photograph, then gets the ink
-for them.  21 forecasts, 11 at scored words, 3 of them at a wrong word, none naming the right one; after the ink 2
-words repaired, none broken.  *By the ink first* (H28): every word of every row beside two cuttings of the same
-word from other pages.  5 places listed, all three at scored words wrong; 1 repaired, none broken.  Both readers
-are safe and find little: the wrong words that are left make sense, and to say that an outline is not a given
-word a reader needs the other word to compare with.  That word is not on offer either: on the three blind folds
-the transcription's word is among the recogniser's alternatives at 53 of 221 wrong words (15 of the 122 that are
-another word, 38 of the 99 that are another form).  About 0.37 million tokens for both tests.  What the 63
-differences on the four pages are: 16 formula marks, numbers and punctuation, 12 words of one row the fold chain
-lost (the edition's chain reads such rows from the photograph), 5 spelling or punctuation, 5 endings, 3 words for
-which `notes/transcription_doubts.md` holds independent evidence against the transcription.
+**The same reader after the chain's own passes: four tests, not a stage** (`scripts/scholar_words.py`,
+`scripts/ms1927/scholar_pages.py`; briefs `config/scholar_words.md`, `scholar_verify.md`, `scholar_pages.md`,
+`scholar_formulas.md`; H27 to H30, 26 Dec 2026; answers in `annotations/scholar_words`).  In each the reader
+first writes down what the page argues and where the reading cannot be right, without a photograph; the forecasts
+are frozen; then it gets the ink.
+
+| test | pages | differences to the key before | reader's places | repaired | broken | tokens |
+|---|---|---|---|---|---|---|
+| H27 words, by the sense first | 1929/30: 8, 9, 41, 42 (blind folds; formulas shown as `¤`) | 63 in 361 tokens | 21 forecasts | 2 | 0 | 163k |
+| H28 words, every word beside cuttings of itself | the same | 63 | 5 places listed | 1 | 0 | 205k |
+| H29 words, formulas typed in the text | 1927 notebook: 2, 3, 8, 9 (development pages) | 96 in 883 words | 13 forecasts | 2 | 0 | 195k |
+| H30 formulas | 1927 notebook: 6, 7 | 7 of 70 formulas not as the draft | 1 doubt; 73 formulas looked at | 0 | 0 | 93k |
+
+The reader is safe and finds little.  The wrong words that are left make sense (on the notebook's development
+pages both words are German words at 160 of the 182 places where reading and draft differ), so a reader for the
+sense passes them; and to say that an outline is not a given word a reader needs the other word, which the
+recogniser's alternatives hold at 53 of 221 wrong words on the blind folds.  On the notebook's pages 6 and 7 the
+seven formulas that differ from the draft are typing, pairing by the scorer, and one slip of the draft: the
+reader kept all 73.  What the differences are made of on the notebook (nine development blocks, 2,195 words, 264
+differences; `scripts/ms1927/difference_kinds.py`): 77 another word (3.5 in 100; on the blind folds of 1929/30
+122 of 2,762, 4.4 in 100), 72 another form of the same word, 28 from the division of compounds, 19 where one
+word contains the other, 42 words only the reading has, 26 only the draft.  The other worker repeated the two
+reading passes with two other models on twelve pages (743 words): 121 errors for this chain, 148 and 186 for
+theirs, and a short check of the proof moved each by one (`advice/adviser/56-reread/pilot-results.md`).
 
 **The probability of a word, and the doubt mark** (`scripts/newwords.py`, `reports/newwords.md`; 26 Dec 2026; no reader).
 Each word of the final reading has a probability from a table fitted on held-out folds: by where the word comes

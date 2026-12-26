@@ -226,6 +226,9 @@ def cmd_score(a):
                 if block_of(name) != b:
                     continue
                 d = f"{a.out}/readers/{x['reader']}/page{num:03d}"; have = {(t["row"], t["k"]) for t in A0.get(name, []) if (t.get("pg") or name) == name and t.get("k")}
+                # A word is "required by the score" when putting a nonsense word in its place costs one more: every best
+                # alignment used it.  "Not required" means some best alignment charges or skips it; with a word that the
+                # reading has twice both copies can come out so (the adviser's 57-probes), so it is a bound, not a verdict.
                 for f in SW.forecasts(d):                    # step 1, by itself: is the place wrong, is a candidate the draft's word?
                     T["forecasts"] += 1
                     if not f["ins"] and (f["row"], f["k"]) not in have:
@@ -237,7 +240,7 @@ def cmd_score(a):
                         continue
                     T["forecasts at a word"] += 1
                     wrong = block_state(b, with_({name: [probe(name, f["row"], "replace", str(f["k"]), NONSENSE)]}), a.min)[0] == e0
-                    T["   the word as read does not stand in the draft at that place"] += wrong
+                    T["   the word as read is not required by the score at that place"] += wrong
                     if wrong:
                         hit = [c for c in f["cands"] if (block_state(b, with_({name: [probe(name, f["row"], "delete" if c == "-" else "replace", str(f["k"]), "" if c == "-" else c)]}), a.min)[0] < e0)]
                         T["      and a candidate is the draft's word"] += bool(hit); T["      and the first candidate is"] += bool(hit) and hit[0] == f["cands"][0]
@@ -247,7 +250,7 @@ def cmd_score(a):
                     T[f"decision: {v}"] += 1
                     if v != "change" and not e["ins"] and (e["row"], e["k"]) in have:
                         wrong = block_state(b, with_({name: [probe(name, e["row"], "replace", str(e["k"]), NONSENSE)]}), a.min)[0] == e0
-                        T[f"   {v} at a word that " + ("does not stand" if wrong else "stands") + " in the draft"] += 1
+                        T[f"   {v} at a word that the score " + ("does not require" if wrong else "requires")] += 1
                 for g in EDS.get(name, []):                  # each change alone, on top of the collators' text
                     if g["cert"] < a.min:
                         T["changes below the certainty, not applied"] += 1; continue
