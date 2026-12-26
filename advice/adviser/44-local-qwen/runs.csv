@@ -139,3 +139,4 @@ opus-h25,opus-outlines,annotations/outline_judge/BRIEF.md,ec45db1,1929-30,three 
 h25-agreement,outline-agreement,h25_score.py,106693f,1929-30,paired third-word substitutions and exact repeats against both prior runs,,sol-h25-public opus-h25 h19-agreement h20-agreement,h25.md
 q4-h25-target-forward,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with original candidate order,0,,h25.md
 q4-h25-target-reverse,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with swapped candidate order,0,,h25.md
+q4-h25-paired,outline-target,h25_qwen_eval.py,dbb4662,1929-30,paired image controls on 32 substitutions and original 24 positives,,q4-h19-paired q4-h20-paired q4-h25-target-forward q4-h25-target-reverse,h25.md
