@@ -11,7 +11,9 @@ order in one file (`scripts/ms1927/running_text.py`; the same text as at the end
 None of these pages has a full transcription.  Ten of them carry a transcribed passage (marked in the
 table); those passages were kept away from everything that reads the photographs and were used once, after
 the run, to measure it.  The writer's pages 1 to 16, 20 and 21 have a transcription and were read earlier
-as development and test pages; they are not in this folder.
+as development and test pages; they are not among the 92.  Their readings, as they stand in those runs, are in
+[`earlier_pages/`](earlier_pages/README.md) (eighteen pages, kept apart: not one frozen run, no second reading of
+the formulas), so the whole notebook, 110 pages, can be read here.
 
 ## How far to trust them
 

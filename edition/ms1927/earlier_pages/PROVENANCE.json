@@ -1,0 +1,108 @@
+{
+ "what": "Eighteen pages of the 1927 notebook (the writer's 1 to 16, 20, 21) written out from the runs in which they were read while the chain was developed and tested; not one frozen run.",
+ "written": "2026-12-26",
+ "written_by": "scripts/ms1927/earlier_pages.py",
+ "code_commit": "84d5ed7",
+ "chain": "gb1 chain v2 stages 1 to 8 as they stood on 25 December 2026 (rows, first reading, layout, text, image, editor, collation); stages 9 (second reading of the formulas) and 10 (third look at letters) were NOT run on these pages",
+ "first_reading": {
+  "model": "A1c",
+  "checkpoint": "models/f2_joint_a1c_p1r6z_s1/last.pt",
+  "hardware": "CPU",
+  "sees_of_this_notebook": "nothing"
+ },
+ "readers": {
+  "layout": "claude-opus-5-6",
+  "text": "claude-opus-5-6",
+  "image": "claude-opus-5-6",
+  "editor": "claude-opus-5-6",
+  "collator": "claude-opus-5-6"
+ },
+ "groups": [
+  {
+   "pages": [
+    1,
+    5
+   ],
+   "run": "data/ms1927/LAY",
+   "kind": "development pages",
+   "second_pass": "packet v2, 26 Dec 2026: one editor (39,016 tokens), one collator (133,424 tokens)"
+  },
+  {
+   "pages": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "run": "data/ms1927/LAY",
+   "kind": "development pages",
+   "second_pass": "first form of the packet, 25 Dec 2026 (plan H of the notebook: pilot on 3, 4, 7, 8, confirmation on 2, 6, 9, 10)"
+  },
+  {
+   "pages": [
+    11
+   ],
+   "run": "data/ms1927/C10_TL2",
+   "kind": "test page (most of its rows stand in the text of page 12, at the writer's mark)",
+   "second_pass": "packet v2, 26 Dec 2026: one collator, no editor (82,635 tokens)"
+  },
+  {
+   "pages": [
+    12,
+    13,
+    16,
+    20
+   ],
+   "run": "data/ms1927/C10_TL2",
+   "kind": "test pages",
+   "second_pass": "packet v2, 25 Dec 2026"
+  },
+  {
+   "pages": [
+    14,
+    15,
+    21
+   ],
+   "run": "data/ms1927/C10_TL2",
+   "kind": "test pages",
+   "second_pass": "first form of the packet, 25 Dec 2026 (off-development test)"
+  }
+ ],
+ "tokens_26_dec": {
+  "model": "claude-opus-5-6",
+  "editor": 39016,
+  "collators": 216059,
+  "total": 255075
+ },
+ "changes_from_certainty": 60,
+ "not_in_the_comparison": "The comparison with the second worker's independent reading uses the 92 pages of edition/ms1927 only.",
+ "measured": "reports/ms1927.md (sections 2g and 2h); the figures are repeated in README.md of this folder",
+ "files": {
+  "README.md": "112d700d2cb5ee656df2aca0d6f85fa5c589a3c8531d2b4758be9ff233a6787f",
+  "p001.md": "1cc7b0e7030a5dee1b9a6bf812570a0ffa66a961f8ac17f17b0dcf02bccb582d",
+  "p002.md": "fc5302dc81995118564ed63af7033b8f6787ac327c63b728bba88e4ba303059c",
+  "p003.md": "517b017fd8bb0d53a270b648bbcb493fa267ebf0279e3092c8893a0146ea63b4",
+  "p004.md": "21f34222d422b70dfde437e1af5735c2eb8e4f6be2abd33f4206428dc228b1df",
+  "p005.md": "1cda041782827e301dfb79d3fca635291c57bff97e800c0779b66f760ea506be",
+  "p006.md": "b6306a8792fe2484b9a3e0cf44fc8f7c775687fab6353d1265018ceb5d8e6131",
+  "p007.md": "15fb4899b77c35effc4df38e1cdfc8d3de2959904ea873a0dbeaea72e1da2e94",
+  "p008.md": "c7b11d3a2beead5b5b8aa8e1ac9a7e5d7a2710c0d67d41b42f575786e928f784",
+  "p009.md": "fa6d5c0a78dfde3d156b1a512ea98727e4b23d40e8ed8ccfdde985bc00171313",
+  "p010.md": "be5b246f261a0ff793abc52e2828c186699f50e381d1925244c25bcabb973083",
+  "p011.md": "32ca5bd3b589d8761ed6400449b7b3290ffcc5fea1e7cff4957835339ff0baca",
+  "p012.md": "6e50b9456625af7f9eb0a80c66a4572c74e659a196fadb38f6839f85aed3b6ca",
+  "p013.md": "c34df9dce931ff3ddbd6842ee315a87efc8a34924f8ed33457eaf250224a199f",
+  "p014.md": "d64d474f055d1d1a4ae7ac683fb3b3441283e59c81f5b1eeca9a821b74da2135",
+  "p015.md": "f7a0b4b7bc7e0c96b8b283c8b01526e5efe05e6e36f06d7395c480e9cdd16b4d",
+  "p016.md": "df10e093828b17185bb5cc1b164e06e2ba258846276aa3ff6df951d59f6de542",
+  "p020.md": "74f21859132c193d7e9b3fc4b25e80bcda17a4895f940e7a1bd84ae5dbe32397",
+  "p021.md": "1b04166624fdd02cba43fc8a4ae71dc67a6ff0c9d74fdbcf4d5f658e4b566ac0",
+  "pages.json": "9e7f4c110b961fd43c1802ae8404061b9aacbd680f5e159331fb467843f2dfa7",
+  "text.md": "3df02dff28070a42c603a611101d41b0d3b8a1d01b7cb75bd56833925813dabf"
+ },
+ "measured_26_dec": "aggregate recount with page 11 collated: words of the fifteen held-back blocks unchanged (235 of 1,821 differ); formulas 130 of 160 symbol for symbol (121 of 151 before; the nine new ones all right); block 1: 29 -> 27 of 229"
+}

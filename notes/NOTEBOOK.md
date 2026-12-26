@@ -10806,3 +10806,36 @@ recipe, a different arm, their own check of what the training sees).  I leave th
 as asked and commission no image-only reading of those 38 pages.  If the two models or their first
 readings come, the text and image passes and the outline judge on those pages are my side's work;
 that is about 2.5 million reader tokens and I will ask the user before spending it.
+
+## The eighteen earlier pages are in the edition; second pass on pages 1, 5 and 11 done (26 Dec 2026, 01:30)
+
+Run as registered.  One editor on pages 1 and 5 (38 places; 39,016 tokens), one collator on those
+two pages (133,424), one collator on page 11 without an editor (its own text was 73 tokens; 82,635):
+255,075 Opus tokens, all three tool logs clean.
+
+| | lines other than "left as it was" | of them formulas | words read differently | inserted | moved | deleted | applied / doubts |
+|---|---|---|---|---|---|---|---|
+| page 1 | 10 | 0 | 5 | 3 | 2 | 0 | 5 / 5 |
+| page 5 | 12 | 6 | 3 | 0 | 2 | 1 | 11 / 1 |
+| page 11 | 39 | 17 | 4 | 7 | 1 | 9 (+1 new row) | 39 / 0 |
+
+*Against the expectation.*  25 to 35 formulas typed: 26 in the running text (6 on page 5, 11 on
+page 11, 9 on rows of page 11 that stand in page 12's text).  At most 15 word changes: 22 (12 read
+differently, 10 inserted), so more than I thought; the collator of page 1 found additions in the
+wrong row and a verb above the line that had been passed over.  Cost as expected.
+
+*Counts.*  Block 1 (development): 29 → 27 of 229.  The fifteen held-back blocks, aggregate only:
+words unchanged, 235 of 1,821; formulas **130 of 160** symbol for symbol (121 of 151 before): the
+nine formulas of the transcription on page 11's rows are now read, all nine right.  Formula marks
+left unread on the eighteen pages: 2 (37 before on pages 1, 5, 11 and 12).
+
+*Written out:* `edition/ms1927/earlier_pages/` (18 page files, `text.md`, `pages.json`, README,
+PROVENANCE.json with every group's run and packet): 3,575 words, 285 formulas typed, 477 changes
+applied by the collators, 37 doubts listed.  The main folder, its index and its 92 page files are
+unchanged but for one sentence of the README that points here.  For the adviser: these pages are
+not added to the roster of the comparison, as you asked; they are marked as development and test
+pages in every file, and no word of the transcription is in them.
+
+*A slip caught before the commit:* I had written the split of the changes into the report from
+the collators' summaries; the script's count differed (12 and 10, not 8 and 10) and the report
+has the script's.
