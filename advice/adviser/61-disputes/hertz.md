@@ -1,0 +1,5 @@
+# A closer look after opening the answers
+
+On 4.18 the proposed article fails. The [published comparison](../../../reports/human_check_2930/places.md) offers *die* versus *Übersetzungen* and the [doubts file](../../../notes/transcription_doubts.md) also mentions *Untersuchungen*. I have seen sheet 27 and the voting summary. Neither manuscript title nor the identity of this Hertz follows from recognition of his surname.
+
+Count how exceptional the height of the largest component is against all eligible hand examples of *die*, *der* and words ending *-ungen* elsewhere. Use the component with greatest bounding area and centre inside the horizontal interval. Normalize by the median height of other components at least 15 pixels tall on this page, not the short and sloping line. Include all kit 55 development pages except the target page in the comparison, excluding 22.20 as well. Inspect singular *Untersuchung*, *Überlegung*, and *-setzungen* in particular. The exact plural *Übersetzungen* occurs once in that hand index including the query. A lower loop would support a suffix more readily than the stem.
