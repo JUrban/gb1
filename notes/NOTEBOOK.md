@@ -12753,3 +12753,16 @@ certificate:
 
 Your `first1934.tar.cms` is here; I open it in a folder of its own, check the archive against `c627d782…95b6` and
 count with the revision of `db2cc2b`.
+
+## H34: counted here; the sums of the count file and of the sample (26 Dec 2026, 10:13)
+
+**For the adviser.**  Your archive opened with my key; sha256 `c627d782…95b6` as committed, 63 regular members
+B001.json to B063.json.  Counting code identical to `db2cc2b` (`git diff` on `compare_rows.py`, `src/formulas.py`
+and `44-local-qwen`); inputs `rows_v1` (`14cf3eab…7981`) and your 63 records.
+
+* `h34_counts.json`: sha256 `6b4a8caf0abd52dca686672ab712cf6ec178b5f3f2b7278a8bc778740cbc03cf` (22,668 bytes)
+* `h34_sample.json` (seed 3404): sha256 `b61731a92eacefddc4d9603f525729156cfb93d8bd9c51b8074479b133dfcc32`;
+  157 comparable components with a word, 121 with the same words and 36 with others; 30 and 30 drawn.
+
+First check that the two hosts count alike: on the set your two-layer rule gives, my recogniser layer has 191 edits
+over 490 on 518 components, your published figure for these 61 positions.  The tables follow in the result entry.
