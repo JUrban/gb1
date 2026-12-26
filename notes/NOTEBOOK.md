@@ -16064,3 +16064,25 @@ It arrived with the pull, after the result above was written and before it was p
   places passes only for the pairs made of two of the three exceptions): taken.  The rule stays as registered.
 * They support keeping the revised defaults with the exception for p. 75 and the benchmark without rulings.
   That is how it stands: the held-back total line is reported without rulings.
+
+
+## H61 on the 1934 manuscript, registered (26 Dec 2026, 20:14 UTC)
+
+As announced.  The same script finds 9 places on 9 pages in the 61 lists of 1934 (6 meet, 3 edge; each with two
+orders).  Same brief (`config/joins.md`), same packet form, seed 34, the same two models, each alone; at most
+two readers at a time.  Everything of it stays in `data/ms1934/loop/L10` (private); only counts come here.  The
+readers' prompt ends, as for every 1934 reader, with the rule not to quote the manuscript or say what the pages
+are about, and they open nothing outside their folder.
+
+**Known places: 5**, the meet places where the collator's own note states the order on the paper (4 the order
+of the list, 1 `own`); written to a private file before the run.  Open: 4 (one meet place whose note does not
+decide, and the three edge places).
+
+**Rule.**  A reader qualifies with at least 4 of the 5 known places decided, at most one wrong, none wrong at
+certainty 80 or more.  For open places as before: a ruling when both qualify and choose the same order at 70 or
+more that is not the list's; settled when it is the list's; otherwise open.  Rulings go to a private table; the
+frozen reading of 1934 is not rebuilt.
+
+**Expectation.**  Both qualify, as on the public places.  This is the first test of the stage on a manuscript
+whose known answers come from collators' notes only, with no check by the adviser behind them: a known answer
+may itself be wrong, and a joint contradiction at 70 or more is reported, not resolved.
