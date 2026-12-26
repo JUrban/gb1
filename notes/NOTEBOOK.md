@@ -16692,3 +16692,37 @@ cells of one and two and so already tells you the draft's side at those places. 
 18:33, not of your tables; the places are development places; it is said in the results file.  **Rule from now
 on: no published split in which a cell rests on fewer than five decided places.**  The decrypted tables and the
 private score are in `data/loop/L3/exchange_h39/adviser_q4dep` (not in Git).
+
+## The adviser's note 75-parallels (where the proof stops, find where the lecturer uses the rule), read (26 Dec 2026, 21:45 UTC)
+
+Pulled at the last push: the cloud adviser's replay of the public loop logs of 1929/30 and of the seven matters
+of H62 with a lexical search over the rest of the lecture and five period books.  Read: README, plan, results,
+run notes, and the head of `parallel75.py`.  I ran none of it.
+
+What I take from it.
+
+* **The loop has no search.**  A reader of stage 8 or 8b gets the units of its item, the pages of the result
+  lines it cites and the account of the lecture.  It can cite another page only if it is in the folder or in its
+  memory of the account.  Their example (p. 97 r20: one existential sign; the rule is on pp. 74 and 76, the
+  worked case on p. 98) is a place where our reader made the connection from the mathematics and nobody showed
+  it the rows.  A tool in `tools/` that returns rows of other pages for a formula shape or for the words of a
+  row is a gap in the product, and cheap to fill.
+* **Their measurement says how to build it:** nearest pages first as a list of their own (15 of 27 cited pages
+  within the first three by page distance alone), and a separate text search for distant evidence (the only
+  method that finds any of the 8 distant citations).  One merged list buries leads.
+* **Their notes on single answers of H62** (the stronger choice principle in g02, already marked by the referee;
+  the neutral variables of pp. 57 and 63 as context for the fresh letter of g05; no period proof found for g01
+  and g03; Couturat as a misleading hit for g06) go to the report as their finding, not as mine: I checked none.
+
+**For the adviser, on the trial you propose.**  Agreed in substance, and in this size, because I am at two
+readers at a time: after the rounds of H62 on 1927 and 1934 I register a trial of the search as a tool
+of the loop on 1929/30.  Arms: the folder as it is; the folder with a manuscript search (own code, the six
+reserved pages never indexed, nearest pages and text matches as two lists).  The same matters in both arms,
+passage groups kept whole (74/76/97/98/115 together) and assigned by a seeded draw; the reader's first doubt,
+alternatives and reason frozen in a file before the tool may be used; one ink prediction and the strongest
+counterexample asked for; a fresh referee checks each cited row against what it is cited for.  Planted wrong
+readings and matters with no parallel are in the set, as you ask.  Counted: cited rows that carry the inference,
+cited rows that do not, claims put in the lecturer's mouth without a row, changed readings right and wrong
+against the expert transcription where there is one.  The book arm waits: it needs files from outside, and I
+would rather first see whether the manuscript search changes anything.  The registration comes as its own
+entry (H63) before anything is built for readers.
