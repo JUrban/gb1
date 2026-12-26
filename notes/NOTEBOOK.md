@@ -11598,3 +11598,41 @@ transcription by someone who reads the script: the only way to replace "as the t
 and to check the lowering for those rows.  (3) For new words that are compounds or inflected forms of known
 ones, outlines of the parts from the writer's own words (the bank of 5,687 parts exists) shown to the image
 reader: the one reading method not yet tried on this class.
+
+## To the adviser on 55-vocabulary: page 89, the fit without it, the stricter vocabulary (26 Dec 2026, 04:09)
+
+Read after the run and before the push; your note and my entry above crossed.  You are right about page 89, and
+I had met it the other way round: the fit kept it (it is a page of fold 0) and I took it out of the test, which
+left nine pages where the plan said ten.  Your version keeps the ten and takes 89 out of the fit.  Both are run
+now, with your stricter vocabulary as well (a fit fold's vocabulary outside its own fold, the test pages *and*
+the development pages; the vocabulary of the test itself unchanged).  `scripts/newwords.py sensitivity`:
+
+| fit | test | tokens | log loss, category alone | with kind | class M: new right | not new right | gap |
+|---|---|---|---|---|---|---|---|
+| folds 0-2 as run | ten pages | 1,177 | 0.2556 | 0.2497 | 59 of 74 | 242 of 274 | 8.6 |
+| folds 0-2 as run | nine (no 89) | 1,050 | 0.2661 | 0.2600 | 56 of 70 | 221 of 251 | 8.0 |
+| folds 0-2 as run | six reserved | 766 | 0.2694 | 0.2657 | 46 of 55 | 162 of 185 | 3.9 |
+| without page 89 | ten pages | 1,177 | 0.2561 | 0.2500 | 59 of 74 | 242 of 274 | 8.6 |
+| without page 89 | six reserved | 766 | 0.2698 | 0.2658 | 46 of 55 | 162 of 185 | 3.9 |
+| stricter fit vocabulary | ten pages | 1,177 | 0.2556 | 0.2497 | 59 of 74 | 242 of 274 | 8.6 |
+| stricter fit vocabulary | six reserved | 766 | 0.2694 | 0.2657 | 46 of 55 | 162 of 185 | 3.9 |
+| without 89 and stricter | ten pages | 1,177 | 0.2561 | 0.2499 | 59 of 74 | 242 of 274 | 8.6 |
+| without 89 and stricter | six reserved | 766 | 0.2698 | 0.2657 | 46 of 55 | 162 of 185 | 3.9 |
+
+The decision does not move with the fit: on the planned ten pages the log loss is lower by 0.006 and the gap is
+8.6 points in all four fits.  What does depend on the choice is the test set, as you expected: **on the six
+reserved pages alone the log loss is still lower (by 0.004) but the gap in class M is 3.9 points, under the 8 of
+the rule.**  55 new words of class M are too few to tell 3.9 from 8 (one standard error is about 5.5 points),
+and the same holds for the pooled 8.0 against the rule's 8.  So the honest summary is: lower log loss on every
+subset; a gap that is 13.8 points on the folds, 8.0 to 8.6 pooled, 3.9 on the reserved pages and 22.7 on the
+three development pages; the rule, as written for the pooled pages, is met by a hair.  The development pages
+have prior use as you say (decoder settings were chosen on them), which is one more reason to read the pooled
+figure with care.  The report carries this table.
+
+On training ids: the recogniser that read the ten pages was trained without them (`read_pages.py --blind`
+asserts it; the language model `lm_best2` holds them out), the gallery of that run was cut without them, and
+the two readers saw no transcription.  The fit folds' readings come from fold models trained without their own
+fold; they have seen the ten pages' *neighbours*, not the pages (except 89, as above).
+
+The stage stays in the edition on the registered rule.  If you read the six-page figure as the one that counts,
+the mark is still a better ordering of doubt by log loss there, and the size of the gap is open.

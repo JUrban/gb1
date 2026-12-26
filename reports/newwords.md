@@ -93,6 +93,23 @@ What the printing rule does on the nine pages:
 With the old table and the same rule 175 words would carry the mark and 35 of them differ (20.0 %); the kind makes
 the mark rarer and more often right.
 
+The other worker asked for the same test with page 89 taken out of the fit instead of out of the test, with a
+stricter vocabulary for the fit (no development page in it), and for the six reserved test pages apart
+(`advice/adviser/55-vocabulary`, `scripts/newwords.py sensitivity`).  The fit makes no difference; the choice of
+pages does:
+
+| test pages | tokens | log loss, category alone / with kind | class M: new right | not new right | gap |
+|---|---|---|---|---|---|
+| the planned ten (four fits: as run, without 89, stricter vocabulary, both) | 1,177 | 0.2556-0.2561 / 0.2497-0.2500 | 59 of 74 | 242 of 274 | 8.6 |
+| nine, without 89 (as run) | 1,050 | 0.2661 / 0.2600 | 56 of 70 | 221 of 251 | 8.0 |
+| **the six reserved test pages alone** | 766 | 0.2694-0.2698 / 0.2657-0.2658 | 46 of 55 | 162 of 185 | **3.9** |
+
+On the six pages that were never used for anything, the log loss is lower with kind, and the gap in class M is
+3.9 points, under the 8 of the rule.  With 55 such words one standard error is about 5.5 points, so neither 3.9
+nor the pooled 8.0 is told apart from 8.  The gap is 13.8 points on the folds and 22.7 on the three development
+pages.  What is firm is the direction and the lower log loss on every subset; the size of the gap on new
+material is not.
+
 Leave-one-fold-out on the folds themselves (where the gap was first seen, so not a test): log loss 0.3386 without
 and 0.3399 with kind, that is, not lower; errors among the 15 % least sure 135.0 against 147.3.  Three folds are
 few for a table with three times the cells.

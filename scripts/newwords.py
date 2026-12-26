@@ -8,9 +8,11 @@ word's origin (look_again.marks2: category) into the probability that it is righ
 
     newwords.py fit [--out config/look_again_calibration_kind.json]
         folds 0-2: the table category x kind; leave-one-fold-out comparison with the table by category alone
-    newwords.py confirm [--cal FILE]
+    newwords.py confirm
         pages that are in no fold of the fit and were read blind by the same chain (data/readings_blind_a1,
         data/correct/a1_blind): both tables against the reference, counts in aggregate only
+    newwords.py sensitivity
+        the same test with page 89 out of the fit, with a stricter fit vocabulary, on ten, nine and six pages
 
 kind: new (spelling not in the vocabulary), once (one occurrence), known (two or more); formula marks, numbers and
 single letters are "other" and keep the probability of their category.
@@ -163,14 +165,43 @@ def report(name, rows, pa, pb):
     return dict(tokens=len(rows), errors=err, logloss=[la, lb], brier=[ba, bb], gap_M=gap)
 
 
-def fold_rows(folds):
+def fold_rows(folds, drop=(), strict=False):
+    """Tokens of the fit folds.  drop: pages left out of the fit; strict: the vocabulary of a fold also leaves out the
+    development pages (so that no page of the later test is in any fit vocabulary)."""
     import cv
     L = cv.arm_lines("a1_lmb"); F = cv.load_folds()["folds"]
     data = {}
     for k in folds:
-        vocab = vocabulary(without=list(F[k]["pages"]) + TEST)
-        data[k] = tokens(L[k][1], [f"{ROOT}/data/correct/a1_lmb/text_v1_opus/f{k}"], [f"{ROOT}/data/correct/a1_lmb/look_v1_opus/f{k}"], vocab)
+        vocab = vocabulary(without=list(F[k]["pages"]) + TEST + (DEV if strict else []))
+        rows = tokens(L[k][1], [f"{ROOT}/data/correct/a1_lmb/text_v1_opus/f{k}"], [f"{ROOT}/data/correct/a1_lmb/look_v1_opus/f{k}"], vocab)
+        data[k] = [r for r in rows if r[3] not in drop]
     return data
+
+
+def sensitivity(a):
+    """The adviser's checks (advice/adviser/55-vocabulary): the fit without page 89, the stricter fit vocabulary, and
+    the test on all ten pages, on the nine outside the fit and on the six reserved pages; one line each."""
+    from htr.paired import lines_of
+    import cv
+    folds = [0, 1, 2]
+    vocab = vocabulary(without=TEST + DEV)
+    s1, s2 = [f"{ROOT}/data/correct/a1_blind/text_v1_opus"], [f"{ROOT}/data/correct/a1_blind/look_v1_opus"]
+    sets = [("ten pages", TEST + DEV), ("nine pages (no 89)", [p for p in TEST + DEV if p != 89]), ("six reserved pages", TEST)]
+    ev = {name: tokens(lines_of(f"{ROOT}/data/readings_blind_a1", sorted(pages)), s1, s2, vocab) for name, pages in sets}
+    cls = lambda p: "H" if p >= 0.90 else "M" if p >= 0.60 else "L" if p >= 0.30 else "U"
+    print(f"{'fit':58s} {'test':20s} {'tokens':>6s} {'log loss alone':>15s} {'with kind':>10s} {'difference':>11s} {'M new':>12s} {'M not new':>12s} {'gap':>6s}")
+    for fit_name, drop, strict in (("folds 0-2 as run", (), False), ("folds 0-2 without page 89", (89,), False),
+                                   ("folds 0-2, fit vocabulary also without the dev pages", (), True),
+                                   ("folds 0-2 without page 89, stricter fit vocabulary", (89,), True)):
+        data = fold_rows(folds, drop, strict)
+        T = table([r for k in folds for r in data[k]])
+        for name, _ in sets:
+            rows = ev[name]; oks = [ok for _, _, ok, _ in rows]
+            pa = [p_cat(T, c) for c, _, _, _ in rows]; pb = [p_kind(T, c, kd) for c, kd, _, _ in rows]
+            la, lb = measures(pa, oks)[0], measures(pb, oks)[0]
+            mn = [ok for (c, kd, ok, _), p in zip(rows, pa) if cls(p) == "M" and kd == "new"]
+            mk = [ok for (c, kd, ok, _), p in zip(rows, pa) if cls(p) == "M" and kd in ("once", "known")]
+            print(f"{fit_name:58s} {name:20s} {len(rows):6d} {la:15.4f} {lb:10.4f} {lb - la:+11.4f} {sum(mn):5d}/{len(mn):<5d} {sum(mk):6d}/{len(mk):<5d} {100 * (sum(mk) / len(mk) - sum(mn) / len(mn)):6.1f}")
 
 
 def fit(a):
@@ -230,6 +261,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("fit"); s.add_argument("--folds", default="0,1,2"); s.add_argument("--out"); s.set_defaults(f=fit)
     s = sub.add_parser("confirm"); s.add_argument("--out"); s.set_defaults(f=confirm)
+    s = sub.add_parser("sensitivity"); s.set_defaults(f=sensitivity)
     a = ap.parse_args()
     a.f(a)
 
