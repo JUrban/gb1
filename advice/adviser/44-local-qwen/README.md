@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Human verification design](human-check.md) · What 39 checks can tell us, including the limits if all 20 sampled agreements are confirmed.
+
 [Image capacity on the R9700](vision-size.md) · All 2,324 first requests and 680 possible retries fit in a single slot each.
 
 [Second outline comparison](h20.md#replication-on-set-b) · Sol and Opus matched on 32 of 42 whole-word disputes both decided. Their margins, order and heading cues predict 56% agreement.

@@ -60,3 +60,51 @@ the target, net of moves away, among A/B choices in both
 conditions. Even then this is a descriptive test after selection.
 No adjustment to the H19 or H20 decision rules. No training
 or editorial changes from the vote.
+
+## If a human confirms all twenty agreements
+
+**Hypothetical result**, before any human answers. Even a perfect
+20/20 would leave a one-sided 95% upper limit of **15 out of 81**
+locations where a human would fail to confirm the common choice.
+A blind check of ten among 63 can miss 15 dissents much more
+easily than a check of ten among 18. The latter stratum on its
+own gives an upper limit of three. The two separate limits
+should not be added.
+
+Use one binary outcome for this calculation. Count a location as
+confirmed only if the independent reader chooses the same word
+as both judges. Count an opposing choice, neither, cannot tell
+and missing response as unconfirmed, reporting them separately too.
+This measures human support under the checking protocol. It cannot
+determine how many readings are objectively wrong. Keep the 19
+opposing and 18 other places outside this calculation.
+
+Assume fixed responses and independent simple random samples of ten
+without replacement in each stratum, as intended by the seeded
+draw. If there are D unconfirmed locations in a stratum of N,
+the chance of seeing zero is `choose(N-D,10)/choose(N,10)`.
+For a given total across both strata maximise the product over
+every allocation. At 15 total the maximum is 0.051177, at 16 it
+is 0.040515. Both maxima put all unconfirmed locations in the
+larger stratum. A second calculation enumerating only the zero
+case independently gave the same result.
+
+[Calculation for any counts](human_limits.py) · [Coverage tests](test_human_limits.py)
+
+For observations x and y, order results by 63x + 18y, ten times
+the weighted estimate. Retain the largest population total for
+which some allocation gives a lower-tail probability above 0.05.
+Tests enumerate every one of the 1,216 possible pairs of population
+counts and verify at least 95% coverage for each. The 39 sheets
+and agreement strata must be fixed before judging. Changing the
+sampling scheme or replacing inconvenient answers could invalidate
+this interpretation.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_human_limits
+python -B human_limits.py 0 0
+```
+
+Replace the two zeros with the unconfirmed counts among the ten
+both-chain and ten both-transcription cases, in that order.
