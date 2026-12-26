@@ -17276,3 +17276,22 @@ tails: 0 (25).  Tests 316 of 316, with their cases among them.
 joins) the old and the corrected rule pick the same line every time: no published count of stage 10 changes.
 The decision rule of H65 stands as registered, read with the corrected counter ("answered with the three
 columns" = the three columns filled by a word of the brief).
+
+## The adviser's replay of H64 (note 78, README), read; the scorer of stage 8c hardened (26 Dec 2026, 23:25 UTC)
+
+Pulled at 990ab44b.  Read: `78-inkcheck/README.md`.  They rebuilt the shuffle from the published spec,
+reproduced key and score (the score byte for byte), then read the judges' columns with their own stricter
+checks: both judges still count, **all three predictions survive**; with overlap measured on the union one
+sign of the Sonnet judge drops (its b in 111 r14: 14 of 14 becomes 13), which the decision on P2 does not use.
+They also list what my scorer would have let through in a larger round, none of which happened in H64.  All
+taken over in `scripts/inkcheck.py`: a task without a line in `best.tsv` is *no answer* and passes no
+negative control; where the task predicts the *same sign*, a partner named as *same beginning* is counted
+apart (the spec builder passes the relation of the prediction on); an expected sign answers to one report
+only, and a sign expected at a place needs a report with a place; every outline a judge calls the *same sign*
+that is no partner is counted over all tasks, so that the false alarms for *same sign* can be read apart from
+those for *same beginning*.  H64 scored again on a copy with the hardened scorer: every count as published
+(the failed control now reads "as same beginning"; outlines wrongly called the same sign: 0 for both
+judges).  Two of their points are for the next packet and not done: negative controls whose first sign
+someone has checked, and separate final choices for a full match and a shared beginning.  One slip of mine
+they noticed: for the failed control I quoted the Sonnet judge's certainty from the line of the outline (35);
+its final choice says 30.  Tests 316 of 316.

@@ -25,7 +25,11 @@ def test_best_answer_of_a_judge():
     assert K.judge_find(TASK, ["t01", "B 1340-1550", "same beginning", "70", "no"], [])[0] == "rival"
     assert K.judge_find(TASK, ["t01", "none", "none", "60", "no"], [])[0] == "none named"
     assert K.judge_find(TASK, ["t01", "C 100-200", "same sign", "60", "no"], [])[0] == "another outline"
-    assert K.judge_find(TASK, None, [])[0] == "none named"
+    assert K.judge_find(TASK, None, [])[0] == "no answer" and K.judge_find(dict(TASK, kind="negative"), None, [])[0] == "no answer"
+    same = dict(TASK, relation="same sign")
+    assert K.judge_find(same, ["t01", "A 1430-1580", "same beginning", "80", "no"], [])[0] == "partner, but not called the same sign"
+    assert K.judge_find(same, ["t01", "A 1430-1580", "same sign", "80", "no"], [])[0] == "right"
+    assert K.judge_find(TASK, ["t01", "none", "none", "", ""], [["t01", "C", "100-200", "same sign", "no", "60", ""]])[1]["another outline, called the same sign"] == 1
     neg = dict(TASK, kind="negative")
     assert K.judge_find(neg, ["t01", "none", "none", "60", "no"], [])[0] == "right" and K.judge_find(neg, ["t01", "A 1-9", "same sign", "60", "no"], [])[0].startswith("wrong")
     v, listed = K.judge_find(TASK, ["t01", "A 1430-1580", "", "", ""], [["t01", "A", "1430-1580", "", "", ""], ["t01", "B", "1340-1550", "", "", ""], ["t01", "C", "none", "", "", ""]])
@@ -39,6 +43,10 @@ def test_signs_of_a_row():
     assert K.judge_signs(row, [L("A", "300-350"), L("`A`", "860-900")]) == (1, 2, 1)
     assert K.judge_signs(dict(expect=[], absent=["A"]), [["s02", "none", "", "", ""]]) == (0, 0, 0)
     assert K.sign_of("$a_0$") == "a" and K.sign_of("`(`") == "("
+    two = dict(expect=[dict(sign="a", span=[1490, 1540]), dict(sign="a", span=[1670, 1730])], absent=[])
+    assert K.judge_signs(two, [L("a", "1495-1535")]) == (1, 2, 0)                     # one report does not answer two places
+    assert K.judge_signs(two, [L("a", ""), L("a", "1675-1725")]) == (1, 2, 0)        # a sign expected at a place needs a place
+    assert K.judge_signs(dict(expect=[dict(sign="x", span=None), dict(sign="x", span=None)], absent=[]), [L("x", ""), L("x", "")]) == (2, 2, 0)
 
 
 def test_tokens_of_a_page_text_and_places():

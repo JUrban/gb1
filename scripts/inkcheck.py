@@ -78,7 +78,7 @@ def cmd_build(a):
         row_sheet(t["target"]["image"], f"{pk}/{tid}_target.png", t["target"]["span"])
         for L, r in zip("ABCDEF", rows):
             row_sheet(r["image"], f"{pk}/{tid}_{L}.png")
-        key["find"][tid] = dict(id=t["id"], kind=t["kind"], rows={L: dict(partners=r.get("partners", []), rivals=r.get("rivals", [])) for L, r in zip("ABCDEF", rows)})
+        key["find"][tid] = dict(id=t["id"], kind=t["kind"], relation=t.get("relation", ""), rows={L: dict(partners=r.get("partners", []), rivals=r.get("rivals", [])) for L, r in zip("ABCDEF", rows)})
     srows = list(spec.get("signs", [])); rnd.shuffle(srows)
     for i, r in enumerate(srows, 1):
         row_sheet(r["image"], f"{pk}/s{i:02d}.png"); key["signs"][f"s{i:02d}"] = dict(id=r["id"], expect=r.get("expect", []), absent=r.get("absent", []), absent_at=r.get("absent_at", []))
@@ -108,18 +108,28 @@ def read_tsv(f, n):
 
 
 def judge_find(task, best, lines):
-    """One task of one judge -> (verdict, what was listed).  best: the line of best.tsv or None."""
-    none = best is None or re.match(r"none\b", best[1].lower()) is not None
-    row = None if none else (re.match(r"([A-F])\b", best[1]) or [None, None])[1]; sp = None if none else span_of(best[1] + " " + best[2])
-    on = lambda kind: row in task["rows"] and any(hits(sp, tuple(p)) for p in task["rows"][row][kind])
+    """One task of one judge -> (verdict, what was listed).  best: the line of best.tsv or None.  The adviser's note 78:
+    a task without a line is no answer (it does not pass a negative control), and where the task predicts the same
+    sign the judge must call the partner the same sign."""
     listed = collections.Counter()
     for l in lines:                                 # every outline the judge lists for the task
         s = span_of(l[2]); r = task["rows"].get(l[1][:1])
         if r and s:
-            listed["partner" if any(hits(s, tuple(p)) for p in r["partners"]) else "rival" if any(hits(s, tuple(p)) for p in r["rivals"]) else "another outline"] += 1
+            k = "partner" if any(hits(s, tuple(p)) for p in r["partners"]) else "rival" if any(hits(s, tuple(p)) for p in r["rivals"]) else "another outline"
+            listed[k] += 1
+            if k == "another outline" and "sign" in (l + [""] * 4)[3].lower():
+                listed["another outline, called the same sign"] += 1
+    if best is None or not best[1].strip():
+        return "no answer", listed
+    none = re.match(r"none\b", best[1].lower()) is not None
+    row = None if none else (re.match(r"([A-F])\b", best[1]) or [None, None])[1]; sp = None if none else span_of(best[1])
+    on = lambda kind: row in task["rows"] and any(hits(sp, tuple(p)) for p in task["rows"][row][kind])
+    rel = (best + ["", ""])[2].lower()
     if task["kind"] == "negative":
-        return ("right" if none else "wrong: an outline named where there is none" + (" (as same beginning)" if "beginning" in best[2].lower() else " (as same sign)" if "sign" in best[2].lower() else "")), listed
-    return ("right" if not none and on("partners") else "rival" if not none and on("rivals") else "none named" if none else "another outline"), listed
+        return ("right" if none else "wrong: an outline named where there is none" + (" (as same beginning)" if "beginning" in rel else " (as same sign)" if "sign" in rel else "")), listed
+    if not none and on("partners"):
+        return ("partner, but not called the same sign" if task.get("relation") == "same sign" and "sign" not in rel else "right"), listed
+    return ("rival" if not none and on("rivals") else "none named" if none else "another outline"), listed
 
 
 def sign_of(s):
@@ -130,11 +140,15 @@ def sign_of(s):
 
 def judge_signs(row, lines):
     """The signs a judge lists for a row against what is expected there and what must not be there:
-    (expected signs found, expected, signs listed that must not stand in the row or at a place)."""
-    got = [(sign_of(l[1]), span_of(l[2])) for l in lines if not re.match(r"none\b", l[1].lower())]
-    at = lambda g, s, e: g == e["sign"] and (s is None or not e.get("span") or hits(s, tuple(e["span"])))
-    found = sum(any(at(g, s, e) for g, s in got) for e in row["expect"])
-    extra = sum(g in row.get("absent", []) and not any(at(g, s, e) for e in row["expect"]) for g, s in got)
+    (expected signs found, expected, signs listed that must not stand in the row or at a place).
+    One report answers one expected sign, and a sign expected at a place needs a report with a place there."""
+    got = [(sign_of(l[1]), span_of(l[2])) for l in lines if not re.match(r"none\b", l[1].lower())]; free = list(range(len(got))); found = 0
+    at = lambda g, s, e: g == e["sign"] and (not e.get("span") or (s is not None and hits(s, tuple(e["span"]))))
+    for e in sorted(row["expect"], key=lambda e: not e.get("span")):            # the located ones choose first
+        i = next((i for i in free if at(*got[i], e)), None)
+        if i is not None:
+            found += 1; free.remove(i)
+    extra = sum(got[i][0] in row.get("absent", []) for i in free)
     extra += sum(any(g == e["sign"] and s is not None and hits(s, tuple(e["span"])) for g, s in got) for e in row.get("absent_at", []))
     return found, len(row["expect"]), extra
 
@@ -148,6 +162,7 @@ def cmd_score(a):
         best = {r[0]: r for r in read_tsv(f"{d}/best.tsv", 4)}; ans = read_tsv(f"{d}/answers.tsv", 6); sg = read_tsv(f"{d}/signs.tsv", 5)
         for tid, t in key["find"].items():
             v, listed = judge_find(t, best.get(tid), [l for l in ans if l[0] == tid]); T[f"{t['kind']}: {v}"] += 1; T[f"{t['kind']}: tasks"] += 1
+            T["outlines called the same sign that are no partner, over all tasks"] += listed.pop("another outline, called the same sign", 0)
             b = best.get(tid) or ["", "", "", "", ""]
             per[t["id"]] = dict(kind=t["kind"], verdict=v, named=b[1][:20], relation=b[2][:20], certainty=b[3][:5], sign_before_target=b[4][:40], listed=dict(listed))
         for sid, r in key["signs"].items():
@@ -304,7 +319,7 @@ def cmd_spec(a):
                 if ri:
                     taken.add((ri[0], ri[1])); rows.append(dict(row(ri[0], ri[1]), rivals=[span(ri)]))
                 rows += [row(pa[0], r) for r in fillers(pa[0], pa[1], stems, 3 - len(rows), taken)]
-                find.append(dict(id=name, kind="test", target=dict(page=pl[0], row=pl[1], image=P.image(pl[0], pl[1]), span=span(pl)), rows=rows))
+                find.append(dict(id=name, kind="test", relation="same sign" if kind.startswith("same sign") else "same beginning", target=dict(page=pl[0], row=pl[1], image=P.image(pl[0], pl[1]), span=span(pl)), rows=rows))
             else:                                   # sign stands / sign absent, at a token
                 sg = c[2].strip("`$ "); sp = span(pl); toks = P.spans(pl[0], pl[1]); words = [norm(t) for t in P.tokens(pl[0])[pl[1]][1]]
                 before = max([s[1] for s, w in list(zip(toks, words))[:pl[2] - 1] if s and w not in ("", "¤")] or [0]) if len(pl) > 2 else 0
