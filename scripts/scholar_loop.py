@@ -1558,7 +1558,7 @@ def main():
     p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true")
     p.add_argument("--search", help="a rows file made by `searchcorpus`: the folder gets tools/search.py and tools/lecture_rows.tsv"); p.add_argument("--brief", help="another brief of config/ as TASK.md"); p.set_defaults(f=cmd_nextturn)
     p = sub.add_parser("searchcorpus"); p.add_argument("ledgers"); p.add_argument("out"); p.add_argument("--reserved", default=""); p.set_defaults(f=cmd_searchcorpus)
-    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
@@ -2043,8 +2043,9 @@ def cmd_nextscore(a):
         each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
     rfolders = a.referee.split(",") if a.referee else []        # several folders (one a referee model): every one must have a verdict
-    several = collections.defaultdict(list); wrong_status = collections.defaultdict(set); wrong_all = set()
-    for rf in rfolders:
+    second = a.second.split(",") if getattr(a, "second", None) else []       # folders of second referees, called for some answers only
+    several = collections.defaultdict(list); wrong_status = collections.defaultdict(set); wrong_all = set(); needed = collections.Counter()
+    for rf in rfolders + second:
         for x in json.load(open(f"{rf}/readers/index.json")):
             d = f"{rf}/readers/{x['reader']}"
             if x["planted"] or not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/referee.tsv"):
@@ -2059,9 +2060,10 @@ def cmd_nextscore(a):
                     if not named:
                         wrong_all.add(x["of"])
                 several[x["of"]].append(("does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording", c[3].lower()[:8]))
+                needed[x["of"]] += rf in rfolders
     worst = ["does not stand", "another wording", "stands, with a gap", "stands"]
     for r, vs in several.items():
-        if len(vs) == len(rfolders):        # the verdict that counts is the worst one; with one folder, that referee's
+        if needed[r] == len(rfolders):      # every folder of --referee must have a verdict (those of --second count where there is one); the worst verdict counts
             ref[r] = (min((v for v, _ in vs), key=worst.index), vs[0][1]) if len(vs) == 1 else (min((v for v, _ in vs), key=worst.index) + " (" + " / ".join(v for v, _ in vs) + ")", " / ".join(q for _, q in vs))
     if a.amend:                 # the table of results with the status changes of the compute items whose checks all pass on the rerun
         rows = [l.rstrip("\n").split("\t") for l in open(f"{a.amend}/results.tsv", encoding="utf-8", errors="replace")]

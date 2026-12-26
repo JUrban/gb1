@@ -323,6 +323,11 @@ def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_co
         rg9 = referee("rg", "stands\t90\t-\tyes\t0\t2\tfine\tyes\tno\n")                 # a no that names no line holds every line
         c, text = amended(f"{ra},{rg9}")
         assert "amendment applied" not in c and c["amendment not applied: a referee calls a proposed status the wrong word"] == 1
+        rs = referee("rs", "")
+        SL.cmd_nextscore(argparse.Namespace(dest=nx, rerun=True, amend=res, referee=ra, second=rs))            # a second referee called for other answers only: the first one's verdict counts
+        assert json.load(open(os.path.join(nx, "nextscore.json")))["counts"]["amendment applied"] == 1
+        SL.cmd_nextscore(argparse.Namespace(dest=nx, rerun=True, amend=res, referee=ra, second=rc))            # a second referee who says it does not stand stops the amendment
+        assert "amendment applied" not in json.load(open(os.path.join(nx, "nextscore.json")))["counts"]
         rd0 = referee("rd", "")                                                               # the second referee has not handed in
         c, text = amended(f"{ra},{rd0}")
         assert "amendment applied" not in c and c["amendment not applied: no referee's verdict"] == 1
