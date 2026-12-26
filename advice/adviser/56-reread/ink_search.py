@@ -174,7 +174,7 @@ def packets(root,base,ledger):
     return jobs,digests
 
 
-def search(root,base,ledger,threads):
+def search(root,base,ledger,threads,ranker=rank,parallel_images=False):
     check(1<=threads<=16)
     torch.set_num_threads(1)
     cv2.setNumThreads(1)
@@ -191,7 +191,13 @@ def search(root,base,ledger,threads):
         subset = [(p,j,s,f,options) for fold,p,_,_,rows,options in jobs
                   if fold==k for j,s,f in rows]
         images = [digest(f.read_bytes()) for _,_,_,f,_ in subset]
-        with torch.no_grad():
+        if parallel_images:
+            def forward(item):
+                line, = line_logprobs(model,[str(item[3])],dev="cpu",bs=1)
+                return line
+            with ThreadPoolExecutor(max_workers=threads) as pool:
+                frames = list(pool.map(forward,subset))
+        else:
             frames = line_logprobs(model,[str(f) for _,_,_,f,_ in subset],dev="cpu",bs=1)
         check(len(frames)==len(subset))
         print("Frames",k,len(frames),round(time.monotonic()-t0,1),flush=True)
@@ -201,7 +207,7 @@ def search(root,base,ledger,threads):
             check(digest(file.read_bytes())==images[i])
             lp = frames[i]
             return dict(row=j,image=images[i],text=digest(text.encode()),
-                        frames=digest(lp.numpy().tobytes()),ranked=rank(lp,text,options))
+                        frames=digest(lp.numpy().tobytes()),ranked=ranker(lp,text,options))
 
         with ThreadPoolExecutor(max_workers=threads) as pool:
             for i,rec in enumerate(pool.map(one,range(len(subset)))):

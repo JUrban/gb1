@@ -53,3 +53,31 @@ If real grids improve on both for absent words **and** preserve
 at least the original total exact coverage, try the visual
 comparison unchanged. Otherwise diagnose the losses first.
 No prediction is promoted directly into the manuscript.
+
+## Faster search validation
+
+The reference search recomputes every candidate line with
+PyTorch. The [faster search](splice.py) reuses the surrounding
+text and the prefixes of adjacent gallery words. For each
+location compute forward probabilities for the left context,
+backward probabilities for the right, and sum over the last
+frame of the candidate's last character. Blanks beyond that
+frame belong to the right context. The same label cannot cross
+either boundary without a blank. [Implementation](splice.cpp).
+
+Use ordinary double precision for the shortlist. Keep all
+candidates within 0.000001 log units of the 30th. In the deep
+tail (cutoff below −500), on long sequences or with unnormalised
+input, use all candidates. For **every** retained candidate,
+rescore **every** position with the original PyTorch method.
+No approximated score enters a result. This is a numerical
+shortcut whose output still needs empirical verification.
+
+Before looking at either search's coverage, require the faster
+search to agree with itself on two full runs and then with the
+reference on all 212 frame digests, labels, ranks, placements
+and scores to the stored eight decimals. Keep the two reader
+identities distinct even if equal. The reference stays primary
+for the original gallery comparison. The faster implementation
+also schedules independent one-image calls concurrently. Overall
+time includes this change and should be labelled accordingly.
