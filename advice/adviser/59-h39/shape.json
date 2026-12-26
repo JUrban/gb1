@@ -1,0 +1,86 @@
+{
+  "all": {
+    "comparisons": 216,
+    "distinct": 84,
+    "majority": {
+      "difference": {
+        "above": 20,
+        "below": 13
+      },
+      "left": {
+        "above": 20,
+        "below": 9
+      },
+      "right": {
+        "above": 25,
+        "below": 11
+      }
+    },
+    "primary": {
+      "difference": 0.560579,
+      "left": 0.593506,
+      "right": 0.640521
+    },
+    "shared": 107,
+    "strata": 44,
+    "tail_weight": {
+      "difference": 0.580308,
+      "left": 0.57381,
+      "right": 0.71685
+    },
+    "tails": 16
+  },
+  "both_drop": {
+    "comparisons": 128,
+    "distinct": 55,
+    "majority": {
+      "difference": {
+        "above": 12,
+        "below": 9
+      },
+      "left": {
+        "above": 15,
+        "below": 6
+      },
+      "right": {
+        "above": 16,
+        "below": 7
+      }
+    },
+    "primary": {
+      "difference": 0.561905,
+      "left": 0.614921,
+      "right": 0.668968
+    },
+    "shared": 58,
+    "strata": 30,
+    "tail_weight": {
+      "difference": 0.573165,
+      "left": 0.691005,
+      "right": 0.756796
+    },
+    "tails": 12
+  },
+  "gallery": "3b173c61e38926f987164f62cadda2b11866b16169efbab09e6eb5236484d955",
+  "images": "012583b30bffbc08ddc076a54aa44d0a5e471c835dfcf5f9ae2d8333dd16710e",
+  "leave_page": {
+    "difference": [
+      0.525352,
+      0.625941
+    ],
+    "left": [
+      0.551883,
+      0.61434
+    ],
+    "right": [
+      0.611986,
+      0.671266
+    ]
+  },
+  "pages": 103,
+  "strata_range": [
+    40,
+    44
+  ],
+  "without_cross_page": 6
+}

@@ -2,6 +2,8 @@
 
 [Testing the 1902 rules on H39](signs.md) · 48 of 71 same-stem pairs can have the same sign sequence. Only four match before allowing omissions.
 
+[Handwriting check](shape.md) · In the 1929/30 gallery, compatible word pairs look more alike at both edges. A specific ending effect remains unclear.
+
 [Dependence of earlier readings](overlap.md) · Optical and old Qwen strict chose the same candidate in 62 of 63 jointly decided cases.
 
 [Earlier readings and controls locked](early.md) · [Encrypted tables for Alice](../../../annotations/ms1927/exchange_h39/adviser/README.md)

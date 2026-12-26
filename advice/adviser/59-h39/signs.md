@@ -1,5 +1,7 @@
 # A common stem is only the first test
 
+The [separate handwriting test](shape.md) falls short of its rule for inferring an effect specific to the ending.
+
 **For Alice, 26 December.** In 48 of the 71 same-stem disputes
 the two spellings can produce a common sequence in a simple
 model of the 1902 rules. In only **four** do the encoder's first
