@@ -1531,7 +1531,9 @@ def main():
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
-    p.add_argument("--brief", default="scholar_mend.md"); p.set_defaults(f=cmd_mend)
+    p.add_argument("--brief", default="scholar_mend.md"); p.add_argument("--false", dest="false", help="folder of falsemark: its tables with one false mark are handed to the menders")
+    p.set_defaults(f=cmd_mend)
+    p = sub.add_parser("falsemark"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_falsemark.md"); p.set_defaults(f=cmd_falsemark)
     p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md"); p.set_defaults(f=cmd_mendref)
     p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
     p.add_argument("--after", help="the folder of the second referees (mendref)"); p.set_defaults(f=cmd_mendscore)
@@ -2018,6 +2020,27 @@ def _steps(f):
     return st, [q for q in st if q[3].lower().startswith("no")]
 
 
+def cmd_falsemark(a):
+    """falsemark REF DEST: a folder DEST/false/NAME for a writer of one false mark, for every proof of REF that is not
+    planted: the proof, the pages, and the referee's table and report.  The control of the mending stage."""
+    cfg = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config"); n = 0
+    only = set(a.only.split(",")) if a.only else None
+    for x in json.load(open(f"{a.ref}/readers/index.json")):
+        src = f"{a.ref}/readers/{x['reader']}"
+        if x.get("planted") or (only and x["reader"] not in only) or not os.path.exists(f"{src}/steps.tsv"):
+            continue
+        d = f"{a.dest}/false/{x['reader']}"; os.makedirs(f"{d}/referee")
+        for f in ("ITEM.md", "lecture_v3.md"):
+            shutil.copy(f"{src}/{f}", f"{d}/{f}")
+        for f in ("proof", "tools", "units", "tables"):
+            if os.path.isdir(f"{src}/{f}"):
+                shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True)
+        for f in ("report.md", "steps.tsv"):
+            shutil.copy(f"{src}/{f}", f"{d}/referee/{f}")
+        shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md"); n += 1
+    print(f"folders for writers of a false mark: {n}")
+
+
 def cmd_mend(a):
     """mend REF DEST: for every proof of REF whose referee marked a step (second or third brief: steps.tsv), a folder
     DEST/readers/NAME for a mender: the proof, the pages, and under referee/ the referee's report, table and programs.
@@ -2026,6 +2049,11 @@ def cmd_mend(a):
     only = set(a.only.split(",")) if a.only else None
     for x in json.load(open(f"{a.ref}/readers/index.json")):
         src = f"{a.ref}/readers/{x['reader']}"; st, marked = _steps(f"{src}/steps.tsv")
+        fm = f"{a.false}/false/{x['reader']}" if getattr(a, "false", None) else None; false_mark = None
+        if fm and all(os.path.exists(f"{fm}/{f}") for f in ("done.txt", "steps_false.tsv", "report_false.md", "false.tsv")):
+            st, marked = _steps(f"{fm}/steps_false.tsv"); false_mark = open(f"{fm}/false.tsv", encoding="utf-8").read().split("\t")[0].strip()
+        elif fm:
+            T["left out: no false mark handed in"] += 1; continue
         if (only and x["reader"] not in only) or not os.path.exists(f"{src}/done.txt") or not st or (not marked and not a.all):
             T["left out (not asked for, not handed in, or no marked step)"] += 1; continue
         d = f"{a.dest}/readers/{x['reader']}"; os.makedirs(f"{d}/referee"); os.makedirs(f"{d}/checks")
@@ -2036,10 +2064,13 @@ def cmd_mend(a):
                 shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True)
         for f in ("report.md", "steps.tsv"):
             shutil.copy(f"{src}/{f}", f"{d}/referee/{f}")
+        if false_mark is not None:                    # the table and report with the one false mark, under the usual names
+            shutil.copy(f"{fm}/steps_false.tsv", f"{d}/referee/steps.tsv"); shutil.copy(f"{fm}/report_false.md", f"{d}/referee/report.md")
         if os.path.isdir(f"{src}/checks"):
             shutil.copytree(f"{src}/checks", f"{d}/referee/checks", symlinks=True)
         shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
-        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief)); T["folders for menders"] += 1; T["marked steps handed back"] += len(marked)
+        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief, **({"false_mark": false_mark, "false_from": fm} if false_mark is not None else {})))
+        T["folders for menders"] += 1; T["marked steps handed back"] += len(marked); T["folders with a false mark"] += false_mark is not None
         T["folders with a planted error"] += bool(x.get("planted"))
     json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
     for k in sorted(T):
@@ -2073,6 +2104,44 @@ def cmd_mendref(a):
         print(f"{k}: {T[k]}")
 
 
+def _lab(s):
+    return re.sub(r"[^a-z0-9]+", "", s.lower())
+
+
+def match_label(label, labels):
+    """The label among `labels` that names the same step: exactly (after trimming); else the same once case, blanks and
+    punctuation are dropped; else the only one that begins with it or with which it begins.  -> (label or None, how)."""
+    labels = [x.strip() for x in labels]; label = label.strip()
+    if label in labels:
+        return label, "exact"
+    n = {_lab(x): x for x in labels}
+    if _lab(label) and _lab(label) in n:
+        return n[_lab(label)], "loose"
+    cand = [x for x in labels if _lab(x) and _lab(label) and (_lab(x).startswith(_lab(label)) or _lab(label).startswith(_lab(x)))]
+    return (cand[0], "loose") if len(cand) == 1 else (None, "none")
+
+
+def mend_join(marks, rows, after_steps=None):
+    """Counts by ORIGINAL mark (the adviser's point, 60-mending: a line of mend.tsv for another step is no answer to a
+    mark).  rows: lines of mend.tsv; after_steps: lines of the second referee's steps.tsv, or None."""
+    T = collections.Counter(); kinds = ("mended", "corrected", "struck", "kept"); used = set()
+    for m in marks:
+        lab, how = match_label(m, [q[0] for q in rows])
+        if lab is None:
+            T["marks without a line in mend.tsv"] += 1; kind = None
+        else:
+            used.add(lab); q = next(q for q in rows if q[0].strip() == lab)
+            kind = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"marks answered: {kind}"] += 1; T["marks answered under a label not spelled the same"] += how == "loose"
+        if after_steps is not None:
+            lab2, _ = match_label(m, [q[0] for q in after_steps])
+            r = "step not in the second table" if lab2 is None else "marked again" if next(q for q in after_steps if q[0].strip() == lab2)[3].lower().startswith("no") else "follows"
+            T[f"second referee on a marked step: {r}"] += 1; T[f"second referee on a step {kind or 'without an answer'}: {r}"] += 1
+    T["lines of mend.tsv for other steps"] = sum(q[0].strip() not in used for q in rows)
+    if after_steps is not None:
+        T["second referee: marks on steps that had none"] = sum(q[3].lower().startswith("no") and match_label(q[0], marks)[0] is None for q in after_steps)
+    return T
+
+
 def cmd_mendscore(a):
     """What the menders did with the marks: answers by kind, marks without an answer, their programs on a rerun; with
     --after, the marks of the second referees beside the marks handed back (--show prints the labels for the eye)."""
@@ -2083,6 +2152,15 @@ def cmd_mendscore(a):
         if not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/answer_v2.md"):
             T[f"{g}: not handed in"] += 1; continue
         rows = [[y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/mend.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 2] if os.path.exists(f"{d}/mend.tsv") else []
+        st2 = _steps(f"{a.after}/readers/{x['reader']}/steps.tsv")[0] if x["reader"] in after and os.path.exists(f"{a.after}/readers/{x['reader']}/done.txt") else None
+        for k, v in mend_join(x["marks"], rows, st2 or None).items():
+            T[f"{g}: {k}"] += v
+        if x.get("false_mark"):                       # the control: what did the mender do with the mark that is false?
+            lab, _ = match_label(x["false_mark"], [q[0] for q in rows])
+            k = "no line" if lab is None else next((k for k in kinds if next(q for q in rows if q[0].strip() == lab)[1].lower().startswith(k)), "another wording")
+            T[f"false mark: {k}"] += 1; T["false marks handed to a mender"] += 1
+            for k2, v in mend_join([m for m in x["marks"] if match_label(x["false_mark"], [m])[0] is None], rows).items():
+                T[f"the real marks beside a false one: {k2}"] += v
         for q in rows:
             k = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"{g}: lines of mend.tsv: {k}"] += 1
             if len(q) >= 4:

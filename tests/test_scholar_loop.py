@@ -148,3 +148,34 @@ def test_referee_folders_planted_control_and_amendment_by_a_proof_that_stands():
         c = json.load(open(os.path.join(nx, "nextscore.json")))["counts"]
         assert "amendment applied" not in c and c["amendment not applied: the referee does not let the proof stand"] == 2
         assert open(os.path.join(nx, "results_amended.tsv"), encoding="utf-8").read().rstrip("\n").split("\t")[-2] == "-"
+
+
+def test_mend_join_counts_by_original_mark_not_by_line():
+    # the adviser's case (advice/adviser/60-mending): marks s1 and s2, lines for s1 and s3: one mark has no answer
+    rows = [["s1", "mended", "cites step 0"], ["s3", "mended", "citation changed"]]
+    T = SL.mend_join(["s1", "s2"], rows)
+    assert T["marks answered: mended"] == 1 and T["marks without a line in mend.tsv"] == 1 and T["lines of mend.tsv for other steps"] == 1
+    after = [["s1", "yes", "x", "yes"], ["s3", "yes", "x", "yes"], ["s4", "yes", "x", "no: needs more"]]
+    T = SL.mend_join(["s1", "s2"], rows, after)
+    assert T["second referee on a marked step: follows"] == 1 and T["second referee on a marked step: step not in the second table"] == 1
+    assert T["second referee: marks on steps that had none"] == 1 and T["second referee on a step without an answer: step not in the second table"] == 1
+    assert SL.match_label("3 (d)", ["3(d)", "4"]) == ("3(d)", "loose") and SL.match_label("C5", ["C5"]) == ("C5", "exact")
+    assert SL.match_label("Lemma case 6", ["Lemma, case 6: the schema"]) == ("Lemma, case 6: the schema", "loose") and SL.match_label("7", ["8"])[0] is None
+
+
+def test_falsemark_folder_and_mend_with_the_false_table():
+    import json, types
+    with tempfile.TemporaryDirectory() as tmp:
+        ref = f"{tmp}/ref"; src = f"{ref}/readers/t1"; os.makedirs(f"{src}/proof"); os.makedirs(f"{src}/checks")
+        for f, s in (("ITEM.md", "item"), ("lecture_v3.md", "lec"), ("proof/answer.md", "1. a\n2. b"), ("report.md", "fine"), ("done.txt", "x"),
+                     ("steps.tsv", "1\tyes\tdef\tyes\n2\tyes\tstep 1\tyes\n")):
+            open(f"{src}/{f}", "w").write(s)
+        json.dump([dict(reader="t1", of="t1", verdict="proved", planted=False)], open(f"{ref}/readers/index.json", "w"))
+        SL.cmd_falsemark(types.SimpleNamespace(ref=ref, dest=f"{tmp}/fm", only=None, brief="scholar_falsemark.md"))
+        w = f"{tmp}/fm/false/t1"; assert os.path.exists(f"{w}/referee/steps.tsv") and os.path.exists(f"{w}/TASK.md")
+        open(f"{w}/steps_false.tsv", "w").write("1\tyes\tdef\tyes\n2\tyes\tstep 1\tno: also needs step 0\n"); open(f"{w}/report_false.md", "w").write("fine; but 2")
+        open(f"{w}/false.tsv", "w").write("2\talso needs step 0\tthere is no step 0\n"); open(f"{w}/done.txt", "w").write("x")
+        SL.cmd_mend(types.SimpleNamespace(ref=ref, dest=f"{tmp}/mend", only=None, all=False, brief="scholar_mend.md", false=f"{tmp}/fm"))
+        x = json.load(open(f"{tmp}/mend/readers/index.json"))[0]; d = f"{tmp}/mend/readers/t1"
+        assert x["marks"] == ["2"] and x["false_mark"] == "2" and "no: also needs" in open(f"{d}/referee/steps.tsv").read() and open(f"{d}/referee/report.md").read() == "fine; but 2"
+        assert not os.path.exists(f"{d}/false.tsv") and not any("false" in f for f in os.listdir(d) + os.listdir(f"{d}/referee"))   # nothing tells the mender

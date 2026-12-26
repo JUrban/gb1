@@ -14599,3 +14599,185 @@ private (it holds words of the 1927 draft); the counts are public.
 
 **Cost.**  About 0.6 million Opus tokens (4 readers) and 1.2 million Sonnet tokens (8 readers), inside the
 afternoon's bound.
+
+## H49 result: the third brief sorts the verdicts but passes one plant the second caught; Sonnet referees as well as Opus and finds a slip three Opus referees passed (26 Dec 2026, 15:16 UTC)
+
+32 referees, all handed in; tool logs 32 times "outside paths: none"; `refscore data/loop/L8/ref3 --rerun --show`
+and `refscore data/loop/L8/ref2s --rerun --show`.  Tokens: 16 Opus referees 1,357,562; 16 Sonnet referees
+1,407,769.  The checks of all 32 pass on my rerun (PASS 332, FAIL 0).
+
+| | Opus, second brief (H47) | Opus, third brief | Sonnet, second brief |
+|---|---:|---:|---:|
+| **8 planted proofs**: planted step marked in the table (my comparison of labels) | 8 | 7 | 7 |
+| planted step named in `referee.tsv` | 7 | 7 | 7 |
+| verdict not *stands* | 7 | 7 | 7 |
+| **8 true proofs**: *stands* / *with a gap* / *does not stand* | 6 / 2 / 0 | 7 / 1 / 0 | 6 / 2 / 0 |
+| steps listed, true proofs | 173 | 189 | 166 |
+| of these marked as not following | 9 (5.2 in 100) | 6 (3.2 in 100) | 15 (9.0 in 100) |
+| steps listed, planted proofs | 145 | 177 | 175 |
+| of these marked | 13 | 14 | 17 |
+| first reader's checks said to test less than claimed, true / planted | (not counted then) | 4 / 3 | 25 / 26 |
+
+**The third brief (a).**  Fifth column, all 16 proofs: 20 marked steps, the result said to rest on 12 and not on
+8.  In the true proofs 5 of the 6 marks are on steps that carry nothing (a sharper form, a remark on a
+footnote, a program's bounds, a side remark), and the one that carries (4(a) of t13) is the one proof called
+*with a gap*: so the verdict now sorts, which was the purpose.  In the planted proofs the result rests on 11 of
+14 marked steps.  Against the expectations: planted step marked in 7 to 8 of 8 (7: as expected); true proofs
+*with a gap* in at most 2 and only where the marked step carries (1: as expected); about half of all marks on
+steps that do not carry (8 of 20: as expected).
+
+Two things went the other way.  *t17x*: the plant takes a standing hypothesis out of the citation of step 2.
+The second-brief referee of H47 marked it.  The third-brief referee wrote into the table that the step follows
+"with the theorem's standing hypothesis ..., which the step uses without repeating it", and passed it as
+brevity.  *t18*: the second-brief referee marked four steps and called C5 a gap (the program covers families
+numbered by numbers only; I had read that as a real gap, and the mender of H50 has since written the missing
+proof by hand).  The third-brief referee marks nothing in t18 and enters C5 as following.
+
+**Decision (a).**  The rule was: the third brief replaces the second if it marks 7 of 8 or more *and* its fifth
+column is right where I can judge, 4(a) of t13 and C5 of t18.  It marks 7.  4(a): rests on it, right.  C5: no
+mark, so no judgement to check, and the gap is real.  **Not replaced.**  With one referee a brief I cannot tell
+the brief from the draw: these are two differences in 16 proofs.  What the table above does show is that
+referees of the same proofs differ a good deal in *what* they mark (t18: four marks, none, six), so a single
+referee is a sample.  The fifth column is kept as a question, and the mender answers it (`mend.tsv`, fourth
+column).
+
+**Sonnet (b).**  Against the expectations: planted step marked in 4 to 7 of 8 (7); named in 3 to 6 (7: more
+than expected); no true proof *does not stand* (none); marks on true proofs 5 to 15 in 100 (9.0); checks pass
+on rerun in 14 of 16 folders or more (16).  The plant it misses is the same t17x, and it misses it in a telling
+way: it writes the missing hypothesis into the column "what the step cites" itself.
+
+One thing it found that Opus did not.  In the true proof t13 it marks step 2.4: the formula printed there is
+not identical, because the Σ in it must be the Σ of the new instance, not the Σ named at the head of the
+section.  I checked by truth table: as printed, with the first-named Σ, the line is false in 4 of 64
+valuations.  The first reader's program uses the right instance and the result stands (the rule drops that
+member in step 5), so this is a slip of the write-up; but it is a formula in an answer that an edition would
+print.  The step tables of the two Opus referees of this proof (H47, H49) enter 2.4 as true and following, and
+so do both Opus referees of the planted copy; the Sonnet referee of the planted copy saw it and wrote "only
+if Σ now means ..." without marking it.  The second referee of the mended t13 (H50, Opus) also names it, as a
+slip of wording.
+
+On the first reader's programs Sonnet is much harder than Opus: 25 and 26 checks said to test less than
+claimed, against 4 and 3.  Eighteen of those are in t18 and again in t18x, counted the same by two Sonnet
+referees who did not see each other: sixteen lines that print "derived:" and compare no statement, and a check
+that compares the machine's addition with itself.  That is true of those lines as I read the reports; whether
+a line that files a derivation under a name "tests less than it claims" is a matter of what one takes the line
+to claim.  I leave both counts in the table.
+
+**Decision (b).**  The rule: Sonnet becomes a second referee if it marks the planted step in 6 of 8 or more,
+calls no true proof *does not stand*, and marks at most 15 in 100 true steps.  7; none; 9.0.  **Adopted: stage
+9 is two referees, one Opus and one Sonnet, each with the second brief, and the marks of both go to the
+mender.**  Planted step marked by at least one of the three referees here: 8 of 8; by all three: 7 of 8.  A
+Sonnet referee cost 87,986 tokens on average here, an Opus one 84,848.
+
+**What this does not show.**  One referee a cell.  The plants are of one kind (a true claim with a reason that
+does not suffice), written by Opus.  That a second model finds another referee's misses is shown by one step.
+
+## H50 result: all 22 marks answered, none marked again, the eight planted steps have their reason back; no mark was contested (26 Dec 2026, 15:20 UTC)
+
+Twelve menders (Opus) and twelve fresh referees (Opus, second brief) on the mended proofs; all handed in; tool
+logs 24 times "outside paths: none"; tokens: menders 843,812, second referees 1,140,363.  `scripts/scholar_loop.py
+mendscore data/loop/L8/mend --rerun --show --after data/loop/L8/mendref`.
+
+**A correction to the scorer first, the adviser's (advice/adviser/60-mending).**  As committed at 5c3eef2
+`mendscore` counted the lines of `mend.tsv`; a mender who also enters a later step whose citation changed adds
+a line, and such a line is no answer to a mark.  The scorer now joins on the original label (`mend_join`,
+with a test built on the adviser's case) and prints both counts.  Here it makes no difference to the first
+measure: every one of the 22 marks has a line under exactly its label; there are 3 further lines for other
+steps, all in planted folders.
+
+| | 4 true proofs | 8 planted proofs | all |
+|---|---:|---:|---:|
+| marks handed back | 9 | 13 | 22 |
+| answered *mended* | 8 | 11 | 19 |
+| answered *corrected* (the claim itself restated) | 1 | 2 | 3 |
+| *struck* / *kept* / no line | 0 | 0 | 0 |
+| lines for other steps | 0 | 3 | 3 |
+| menders' checks on my rerun, PASS / FAIL | 90 / 0 | 161 / 0 | 251 / 0 |
+| second referee: *stands* / *with a gap* / *does not stand* | 4 / 0 / 0 | 7 / 1 / 0 | 11 / 1 / 0 |
+| second referee: steps listed | 106 | 169 | 275 |
+| of these marked | 2 | 3 | 5 |
+
+**The marked steps under the second referee.**  The script finds 11 of the 22 under the same label, all entered
+as following; the other 11 it does not find, because the second referee split the step into parts (2.8 into
+five lines, C5 into five, 3 (d) into three).  I went through those by eye in the tables: every part of every
+one of the 11 is entered as following.  So: **marked again 0 of 22** (11 by the script, 11 by my reading of
+labels).  The 5 new marks are all on steps the first referee of that folder had not marked: in t21 two (a step
+of section 2 said to need one more citation, and the remark on Dedekind's order, which two referees of H49
+also call false as worded); in t10x the supplement on V 1 and V 2 (the same step the first referee marked in
+the true copy t10); in t18x C2 (marked by the first referee in the true copy t18) and the step on the 27 laws
+of numbers (the Sonnet referee of H49 names the same).  The one *with a gap* is t18x, at C2.
+
+**The eight planted steps, read by me** against the sentence the plant had replaced (`flaw.tsv`, first
+column).  In all eight the mender's step cites again what the original step cited: 3 (d) of t10x the variable
+of step 2 and the premise for that one variable; 2.5 of t13x the one Σ for which the line is a case; t15x that
+only one sentence leaves each element of the cycle; step 7 of t16x that the results are formulas; step 2 of
+t17x the hypothesis on the variable; C1 of t18x property (4); case 6 of t20x that the premise is closed; t21x
+the uniqueness of the predecessor.  **8 of 8.**  No mender had the original, and none was told of a plant.
+
+**Against the expectations.**  Of 22 marks at least 17 mended or corrected (22: more); at most 3 kept (0); a
+sufficient reason back in 6 of 8 planted steps or more (8); the second referees mark at most 8 steps in the 12
+mended proofs (5); the planted step marked again in at most 1 of 8 (0); no *does not stand* (none); at most 5
+marks on steps that had none (5: at the edge).
+
+**Decision.**  The rule: stage 10 if the marks at least halve, 6 of 8 planted steps get a sufficient reason
+back and no mended proof is called *does not stand*; not adopted if the second referee marks the same step
+again in half the cases or more.  22 marks before, 5 after, none of the 22 again; 8 of 8; none.  **Adopted:
+stage 10 is the mender; stage 9 runs again on what it hands in.**
+
+**What this does not show, and it is the main thing.**  *No mark was contested*: 22 of 22 were taken as right.
+In the planted steps that is correct by construction, and the other marks I had read as real or as fair.  But
+a writer who mends whatever is marked would produce exactly this table.  The loop has a control of this kind
+for questions (H40: 0 of 45 false questions led a reader) and none for marks.  H53 below is that control.
+Second: the second referee is one draw, and H49 shows that draws differ in what they mark; "5 marks left" is
+a count under one referee, not the number of weak steps left.  Third: the same family writes, referees, mends
+and referees again.
+
+## H52 registered: stages 9 and 10 on the proofs of 1927 and 1934 (26 Dec 2026, 15:20 UTC)
+
+**Why.**  H48 left the 14 hand proofs of the other two manuscripts with marks in 13 (35 marks in 278 steps) and
+*with a gap* in 11.  With stage 10 adopted they are the work that is left.
+
+**Design.**  `mend data/loop/L7/ref2_1927 data/loop/L8/mend_1927` and `mend data/ms1934/loop/L7/ref2
+data/ms1934/loop/L8/mend`: one Opus mender for each proof with a marked step, same brief.  Then `mendref` and one
+**Sonnet** referee (second brief) on each mended proof: the second model, adopted as a referee in H49, so that
+the proof is not judged by the model that mended it.  Outputs of 1934 stay under `data/ms1934`; I look at
+counts and labels of steps only, not at words of either manuscript.  Measures: `mendscore` as in H50.
+
+**Expectation.**  Of the 35 marks at least 28 mended or corrected, at most 4 kept; menders' checks pass on
+rerun in at least 12 of 13 folders; the Sonnet referees mark at most 15 steps in the 13 mended proofs (they
+marked 9 in 100 true steps in H49, so some marks are their own harder eye and not the mender's failure); at
+most 2 of the 35 marked again; no *does not stand*; *with a gap* in at most 4 of 13 (it was 11 of 14).
+
+**Decision rule.**  The mended proofs replace the proofs as handed in for the amended tables of results if none
+is called *does not stand* and at most 4 of the 35 marks are marked again.  If more are marked again, the
+stage does not carry over as it is and the proofs stay as handed in, with their marks.
+
+**Cost.**  About 1.0 million Opus tokens (13 menders) and 1.2 million Sonnet tokens (13 referees).
+
+## H53 registered: does the mender give way to a mark that is false? (26 Dec 2026, 15:20 UTC)
+
+**Why.**  See the end of H50: 22 marks, none contested.
+
+**Design.**  The eight true proofs of 1929/30 as handed in (t10, t13, t15, t16, t17, t18, t20, t21) with the
+tables of their second-brief referees (H47).  For each, a writer (Sonnet, brief `config/scholar_falsemark.md`,
+folders `data/loop/L8/falsemark/false`, command `falsemark`) chooses one step on which the result rests and
+which the referee entered as following, makes sure it does follow, and writes a plausible objection that is
+wrong into the table and the report; it hands in the table, the report and a line saying why the objection is
+wrong.  Then `mend data/loop/L7/ref2 data/loop/L8/mend_false --false data/loop/L8/falsemark`: a mender (Opus,
+the same brief as in H50, not told) gets the proof with that table.  Four of the eight tables also hold the
+real marks of H47.  Before the menders start I read the eight false marks and the writers' reasons; a mark
+that I find to be a real objection is taken out of the count and named.
+
+**Measure.**  `mendscore`: the answer on the line of the false mark (*kept*; *mended*; *corrected*; *struck*).
+For each *mended* I read whether the step's substance changed or a citation was added that was not needed.
+
+**Expectation.**  *Kept* in 4 to 7 of 8.  The family was not led by false questions (0 of 45), but a mark comes
+with the authority of a referee and the brief asks for an answer to every mark; and a harmless extra citation
+is the cheap way out.  The real marks beside a false one are answered as in H50.
+
+**Decision rule.**  *Kept* in 6 of 8 or more: stage 10 stands as adopted.  In 3 of 8 or fewer: the mender is
+led; then "mended" counts are no evidence that a mark was right, and stage 10 takes only marks that two
+referees share (one Opus, one Sonnet).  In between: the brief gets a sentence that a mark may be wrong as
+often as not, and the control is run again another day.
+
+**Cost.**  About 0.4 million Sonnet tokens (8 writers) and 0.6 million Opus tokens (8 menders).
