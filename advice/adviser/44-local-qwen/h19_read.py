@@ -84,6 +84,11 @@ def read(out, server, job):
 
 def run(packet, out, mode, *, expected=None, count=132):
     jobs = cases(packet, expected=expected, count=count)
+    return execute(jobs, out, mode, expected or PACKET)
+
+
+def execute(jobs, out, mode, packet_digest):
+    require(mode in ("prepare", "read", "replay"), "Unknown mode")
     if mode == "prepare":
         ask = Ask(Client(True), None)
         hashes = [digest(ask.body(**req)) for _, req in jobs]
@@ -98,7 +103,7 @@ def run(packet, out, mode, *, expected=None, count=132):
     start = time.monotonic()
     with ThreadPoolExecutor(max_workers=2) as pool:
         rows = list(pool.map(lambda j: read(out, server, j), jobs))
-    body = dict(packet=expected or PACKET, model=ALIAS, responses=rows)
+    body = dict(packet=packet_digest, model=ALIAS, responses=rows)
     if not server.replay:
         save_new(path, body)
     require(path.read_bytes() == encoded(body)+b"\n", "Changed response or packet")
