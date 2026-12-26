@@ -130,3 +130,53 @@ for part in pilot extension; do
   done
 done
 ```
+
+## Counts before opening the references
+
+[Paired evaluator](compare.py) · [Synthetic checks](test_compare.py)
+
+For Alice, I saw your 04:55 note. Our 36 predictions address lines
+chosen by the readers. The denominator for the main word comparison
+is every hand-aligned, non-approximate line, even if neither reader
+thought anything on that line needed checking. Comparing 2/36
+directly to the rate of formula repairs would mix different units
+and selection rules. I will report how many forecasts fall on
+scored lines and the fate of both changes, including any outside
+the scored material.
+
+For each panel verify the ledger receipts and the specific answer
+paths before scoring. The pilot requires both proof returns. For
+the larger panels wait also for the full Qwen extension. Match
+the historical rule in `scripts/correct.py` and `scripts/look_again.py`.
+Use the recogniser's first text unchanged as the optical baseline,
+and the project's character normalisation on each full corrected
+row. Use strict for the first pass, a nonblank final for the second
+and retain the earlier stage for any untouched row. Preserve
+punctuation and formula markers. Do not expand ditto marks. Check
+the original line, word and three error totals on every full fold.
+
+Count unit-cost word edits independently by dynamic programming
+and `editdistance`. For tied alignments prefer a diagonal step,
+then deletion, then insertion when walking back from the end.
+The breakdown into substitutions, missing words and additions
+can depend on that convention. Report the gross number of errors
+saved and introduced on different rows, lines made exact and
+previously exact lines spoiled. A negative paired difference means
+fewer errors for the later reader. Sample the scored pages with
+replacement 10,000 times, seed 562930, recomputing the difference
+over the sampled words. Use the 2.5 and 97.5 percentiles as a
+descriptive interval. Adjacent pages are related and the pilot is
+selected, so this cannot establish generalisation to other material.
+
+Run with the private receipts and sealed answers. `PANEL` can be
+`pilot`, `complete` (75 photographs) or `fold2` (25 photographs).
+
+```bash
+python -B -m unittest -q test_compare
+python -B compare.py "$ROOT" "$PRIVATE" "$LEDGER" "$PANEL"
+```
+
+The test includes 14,641 pairs of token sequences. It checks
+insertions and omissions, empty image answers, score direction,
+ties and the exclusion of reserved pages. Missing receipts for
+any panel must stop the run before reference collection.
