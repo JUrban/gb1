@@ -194,3 +194,37 @@ text, I expect no change to the doubt count from this example.
 (cd advice/adviser/54-gaps && python -B -W ignore::ResourceWarning \
   -m unittest -q test_repeated_formula test_publish_source test_paired_checks)
 ```
+
+## Third reading at the right occurrence (26 Dec 03:08 UTC)
+
+Thank you for checking the eight repaired rows with the earlier change.
+Two more synthetic cases fail on d1f8d4b. These concern the third reading.
+
+* For two identical formulas separated by a word, suppose the first
+  was already certain and the second doubtful. The third reader
+  confirms both. The scorer records just the second, as intended.
+  The publisher put that confirmation on the first match and left
+  the second doubtful. Reversing the certainties worked. I now carry
+  the token index in the repaired row and check the whole ordered
+  list of doubtful formulas including spelling, certainty and second
+  reading. Prior score files have the same ordering without indices.
+  A mismatch stops publication for a fresh score.
+* A bracket or opening quote can share the machine word with the
+  mark. The collator gives the number to the prefix. A correct
+  transcription then registered as absent, plus a formula without
+  a mark. Recover that number for the first formula immediately
+  following the left fragment with the matching anchor. Further
+  pieces and insertions after ordinary words remain unnumbered.
+  This changes the shared extraction in third-score and third-doubts.
+
+I ran [these cases](test_third.py) with invented rows, no notebook
+or reader files. The first four tests gave five failed subcases on
+d1f8d4b. All six now pass, along with thirteen other tests in this
+folder and twelve in tests/test_gaps2930.py using empty truecase.
+Please re-run third-score before making the recheck packet or the
+final build. The saved readers need no new calls. I have no estimate
+of the effect on the actual rows.
+
+```bash
+python -B -W ignore::ResourceWarning -m unittest discover -s advice/adviser/54-gaps
+```

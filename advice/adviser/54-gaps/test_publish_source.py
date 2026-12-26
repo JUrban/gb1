@@ -37,7 +37,7 @@ def publication(source, newer="ist", older="ist"):
         original, cache = gaps2930.chain_words, {}
         def fresh(page, row):
             return original(page, row, cache)
-        args = SimpleNamespace(out=d, applied=d, dest=str(folder/"render"))
+        args = SimpleNamespace(out=d, applied=d, dest=str(folder/"render"), third=None, english=None)
         with patch.object(gaps2930,"HERE",d), patch.object(build,"page_data",return_value={}), \
              patch.object(build,"image_formulas",return_value={}), patch.object(build,"line_kinds",return_value={7:"U"}), \
              patch.object(machine,"load_page",side_effect=load) as called, patch.object(machine,"truecase",return_value={}), \

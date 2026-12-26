@@ -556,10 +556,10 @@ def cmd_publish(a):
                 continue
             toks, fixed = repair_formula_lines([t for t in own if t["row"] == lid], A.get("edits") or []); live = [t for t in toks if not t["struck"]]
             T["formula lines of the collator typed again because they held a label or struck part"] += fixed
-            for e in (third["pages"].get(name) or {}).get(f"{lid:02d}", []):       # the third, blind reading of a doubtful formula
-                t = next((t for t in toks if t["text"] == e["text"] and not t["struck"] and "third_reading" not in t), None)
-                if t is not None:
-                    t["third_reading"] = e; tlines[lid].append(e)
+            votes = (third["pages"].get(name) or {}).get(f"{lid:02d}", [])
+            if votes:
+                apply_third(toks, votes, name, lid)
+                tlines[lid].extend(votes)
             fs = [t for t in live if t["text"].startswith("$")]
             state, words = chain_words(page, lid) if kinds[lid] == "U" else ("formula row", None)
             r = dict(kind=kinds[lid])
@@ -722,7 +722,39 @@ def third_lists(out, dirs):
 def row_formulas(toks):
     """[(index, symbols, text, mark)] of the formulas of one row that are not struck out (formula_check's form)."""
     import formula_check as FC
-    return [(i, FC.symbols(t["text"]), t["text"], t.get("k")) for i, t in enumerate(toks) if not t["struck"] and FC.FORMULA.match(t["text"]) and FC.symbols(t["text"])]
+    out = []
+    for i, t in enumerate(toks):
+        if t["struck"] or not FC.FORMULA.match(t["text"]) or not (sym := FC.symbols(t["text"])):
+            continue
+        mark = t.get("k")
+        # With an opening quote or bracket glued to ¤, formula_parts gives
+        # the word number to that prefix. Only the first supplied piece
+        # immediately after the prefix belongs to the mark. An insertion
+        # after an ordinary word also has an anchor, but no such fragment.
+        if mark is None and i and t.get("anchor"):
+            prev = toks[i-1]
+            frag = prev.get("fragment_of") or {}
+            left, sep, _ = frag.get("text", "").partition("¤")
+            if (sep and left and left == prev["text"] and frag.get("k") == prev.get("k")
+                    and tuple(t["anchor"]) == (t["row"], prev.get("k")) and prev["row"] == t["row"]):
+                mark = prev.get("k")
+        out.append((i, sym, t["text"], mark))
+    return out
+
+
+def apply_third(toks, votes, name, lid):
+    """Apply the third readings to the same doubtful occurrences that third-score visited."""
+    # Both commands use the same row after repair. Older third_readings.json
+    # lacks token_index but lists every doubtful formula in that row in order.
+    indices = [i for i, *_ in row_formulas(toks) if formula_doubt(toks[i])]
+    if len(indices) != len(votes) or any(
+            e.get("token_index", i) != i or e["text"] != toks[i]["text"]
+            or e["cert"] != toks[i].get("cert")
+            or e["second"] != (toks[i].get("second") or {}).get("text")
+            for i, e in zip(indices, votes)):
+        raise ValueError(f"{name} row {lid}: third readings no longer match the doubtful formulas. Repeat third-score.")
+    for i, e in zip(indices, votes):
+        toks[i]["third_reading"] = e
 
 
 def cmd_third_score(a):
@@ -774,7 +806,7 @@ def cmd_third_score(a):
             same = ("none" if third is None else "collator" if third[1] == F1[i][1] else
                     "second" if sec and FC.symbols(sec) == third[1] else "neither")
             T[("doubtful", "second reader had " + ("another" if sec else "none" if t.get("second") else "no comparison") if not (t.get("second") or {}).get("same") else "collator unsure, second the same", same)] += 1
-            out.append(dict(text=t["text"], second=sec, third=third[2] if third else None, same_as=same, cert=t.get("cert")))
+            out.append(dict(token_index=F1[i][0], text=t["text"], second=sec, third=third[2] if third else None, same_as=same, cert=t.get("cert")))
         if out:
             readings[name][f"{lid:02d}"] = out
     json.dump(dict(by=a.by, pages=readings), open(f"{a.out}/third_readings.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
