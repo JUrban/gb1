@@ -1,6 +1,8 @@
 import unittest
 
-from dependency import retrieve, cited, valid, CITE, preference
+from dependency import retrieve, cited, valid, CITE, preference, locations, bind
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from test_h39 import sample, reply
 
 
@@ -31,6 +33,14 @@ class Language(unittest.TestCase):
         self.assertFalse(cited("Zahl",["zahl"]))
         self.assertFalse(cited("",["Test"]))
         self.assertFalse(valid({"choice":"X"},CITE))
+
+    def test_locations_replay(self):
+        record = {"locations":locations(self.query("before"))}
+        with TemporaryDirectory() as d:
+            path = Path(d)/"record.json"
+            self.assertEqual(bind(path,record,False),bind(path,record,True))
+            with self.assertRaises(ValueError):
+                bind(path,{"locations":locations(self.query("after"))},True)
 
     def test_reversal(self):
         it = sample()

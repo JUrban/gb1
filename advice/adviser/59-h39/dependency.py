@@ -98,6 +98,11 @@ def cited(fragment,lines):
     return bool(re.search("[A-Za-zäöüÄÖÜß]",q)) and any(q in " ".join(t.split()) for t in lines)
 
 
+def locations(evidence):
+    """Keep (page, line) tuples for lookup and lists in the replay record."""
+    return {side:[list(k) for k in keys] for side,keys in evidence.items()}
+
+
 def reply(client,work,request,validator,replay):
     q = Ask(client,None)
     body = q.body(**request)
@@ -231,7 +236,7 @@ def run(archive,pin,base,work,mode):
             votes[s] = vote
             info[s+"_decided"] += int(vote in ("A","B"))
             info[s+"_invalid_citation"] += sum(bool(r["answer"] and not r["supported"]) for r in answers)
-        out[uid] = dict(source=selected,locations=evidence,replies=sides,votes=votes)
+        out[uid] = dict(source=selected,locations=locations(evidence),replies=sides,votes=votes)
         if len(out)%5==0:
             print("Paired returns",len(out),flush=True)
     check(sum(info[k] for k in ("invalid","different","none","no_material"))+len(out)==71)
