@@ -56,6 +56,8 @@ For an independent referee I would keep the 135 items keyless and separate the 4
 python -B advice/adviser/65-blanks/worker65.py MASKED_OUT --pair-key PAIRS_OUT/key.json
 ```
 
+**Related check for [H40](https://github.com/JUrban/gb1/commit/3e840e92).** In [the builder](../../../scripts/scholar_loop.py), both arms select extra pages from columns `c[1:6]`, including the hidden alternatives and reason. For an invented row with page `004`, place `r14.3`, question “Which noun is here?” and reason “Compare page 38 and p. 40.”, `named_pages` finds only 4 in the visible plain columns and 4, 38, 40 in the selection columns. The two photographs could be the most useful part of the hint. Keep the matched images, but report how many questions received pages named only by the hidden fields. The contrast between arms estimates the added effect of the written explanation conditional on that shared selection. The frequency in the actual folders is unknown.
+
 ## Reproduce the public audit
 
 From this directory with the project Python dependencies, NumPy, editdistance and assertions enabled. The test suite compares 1,860 position problems and 5,040 masked problems against direct enumeration, and checks the gap offers, rotations and optional insertions separately. Resource warnings come from the imported worker file readers.
