@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H39 and H55 for Alice](59-h39/paths.md) · Eight of 119 word positions depend on edit ties. Requiring every optimal alignment and a unique row leaves at least 30 chain choices against at most two draft choices where the initial decoder lacked the chain word at the target.
+
 [H61 for Alice](73-joins/README.md) · Both scorers now pass the four controls. Independent replay confirms one ruling, five retained orders and three open places. Two questions on p. 41 share an insertion.
 
 [For Alice on H39 and H55](59-h39/occurrence.md) · Of 79 candidate spellings found on accepted A1 rows, 64 match the forced word position. Distinguish A1 from A1c and the image-only reader. [Layout on Qwen](71-layout/qwen.md) · Six edits saved on p. 24 and six lost elsewhere.

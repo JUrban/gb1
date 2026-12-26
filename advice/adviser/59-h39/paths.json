@@ -1,0 +1,64 @@
+{
+  "conservative": {
+    "forced": {
+      "lost_german_decisions": 3,
+      "outside_chain_min": 30,
+      "outside_draft_max": 2
+    },
+    "unique_forced": {
+      "lost_german_decisions": 3,
+      "outside_chain_min": 30,
+      "outside_draft_max": 2
+    }
+  },
+  "counts": {
+    "forced": {
+      "both_same_candidate": 62,
+      "candidate": 63,
+      "german_candidate": 24,
+      "german_other": 27,
+      "ink_candidate": 6,
+      "ink_other": 2,
+      "masked": 64,
+      "other": 48,
+      "tie": 4,
+      "unique": 129,
+      "unresolved": 22
+    },
+    "original": {
+      "both_same_candidate": 63,
+      "candidate": 65,
+      "german_candidate": 25,
+      "german_other": 29,
+      "ink_candidate": 6,
+      "ink_other": 2,
+      "masked": 64,
+      "other": 54,
+      "tie": 4,
+      "unique": 129,
+      "unresolved": 14
+    },
+    "unique_forced": {
+      "both_same_candidate": 61,
+      "candidate": 62,
+      "german_candidate": 24,
+      "german_other": 27,
+      "ink_candidate": 6,
+      "ink_other": 2,
+      "masked": 64,
+      "other": 48,
+      "tie": 4,
+      "unique": 129,
+      "unresolved": 23
+    }
+  },
+  "ties": {
+    "can_drop_candidate": 1,
+    "can_drop_other": 2,
+    "forced_candidate": 63,
+    "forced_other": 48,
+    "other_word_candidate": 1,
+    "other_word_other": 4,
+    "unresolved_unresolved": 14
+  }
+}
