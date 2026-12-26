@@ -76,7 +76,7 @@ def place(row):
     """Define selection entirely from the readings and checks, before looking at the reference."""
     initial, strict, final = map(words, (row.initial, row.strict, row.final))
     fixed = trace(strict, final).fixed
-    doubt, confirmed, links = set(), set(), Counter()
+    doubt, confirmed, links = set(), {}, Counter()
     for c in (row.reply or {}).get("checks", []):
         label = c["verdict"]
         if label not in ("confirmed", "unsure"):
@@ -86,9 +86,10 @@ def place(row):
         if label == "unsure" or c["sure"] < 85:
             doubt.update(positions)
         else:
-            confirmed.update(positions)
+            for i in positions:
+                confirmed[i] = min(c["sure"], confirmed.get(i, 100))
     new = trace(final, strict).missed
-    assert new.isdisjoint(doubt | confirmed)
+    assert new.isdisjoint(doubt | set(confirmed))
     return (
         final,
         {
@@ -97,7 +98,7 @@ def place(row):
             "both": doubt | new,
             "since_first": trace(final, initial).missed,
         },
-        confirmed - doubt,
+        {i: sure for i, sure in confirmed.items() if i not in doubt},
         links,
     )
 
@@ -160,8 +161,8 @@ def report(rows):
             if label == "both":
                 folds[r.fold].update(c)
                 pages[r.page].update(c)
-        quiet = set(range(len(final))) - selections["both"] - confirmed
-        for k, ix in (("confirmed85", confirmed), ("other", quiet)):
+        quiet = set(range(len(final))) - selections["both"] - set(confirmed)
+        for k, ix in (("confirmed85", set(confirmed)), ("other", quiet)):
             status[k].update(
                 tokens=len(ix), bad=len(ix & grade.missed), mixed=len(ix & grade.mixed)
             )

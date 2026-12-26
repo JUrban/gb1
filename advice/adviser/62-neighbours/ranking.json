@@ -1,0 +1,187 @@
+{
+  "folds": {
+    "0": {
+      "bad": 45,
+      "budget": 92,
+      "n": 840,
+      "policies": {
+        "changed": {
+          "bad": 12.5455,
+          "bad_same_rows": 5.5429,
+          "new_rows": 30.5983
+        },
+        "confirmed": {
+          "bad": 12.1198,
+          "bad_same_rows": 4.9429,
+          "new_rows": 41.983
+        },
+        "full": {
+          "bad": 13.0,
+          "bad_same_rows": 5.0,
+          "new_rows": 38.0
+        },
+        "history": {
+          "bad": 12.0,
+          "bad_same_rows": 6.0,
+          "new_rows": 33.0
+        },
+        "neighbour": {
+          "bad": 3.0,
+          "bad_same_rows": 3.0,
+          "new_rows": 0.0
+        },
+        "rare": {
+          "bad": 9.2,
+          "bad_same_rows": 5.8333,
+          "new_rows": 36.0534
+        },
+        "text": {
+          "bad": 6.0,
+          "bad_same_rows": 6.0,
+          "new_rows": 45.0
+        },
+        "uniform": {
+          "bad": 4.9286,
+          "bad_same_rows": 3.2093,
+          "new_rows": 40.0148
+        }
+      }
+    },
+    "1": {
+      "bad": 58,
+      "budget": 81,
+      "n": 850,
+      "policies": {
+        "changed": {
+          "bad": 16.2,
+          "bad_same_rows": 6.7513,
+          "new_rows": 38.786
+        },
+        "confirmed": {
+          "bad": 15.5769,
+          "bad_same_rows": 7.0687,
+          "new_rows": 39.9458
+        },
+        "full": {
+          "bad": 15.0,
+          "bad_same_rows": 8.0,
+          "new_rows": 40.0
+        },
+        "history": {
+          "bad": 15.0,
+          "bad_same_rows": 8.0,
+          "new_rows": 39.0
+        },
+        "neighbour": {
+          "bad": 7.0,
+          "bad_same_rows": 7.0,
+          "new_rows": 0.0
+        },
+        "rare": {
+          "bad": 10.7658,
+          "bad_same_rows": 5.2333,
+          "new_rows": 36.6011
+        },
+        "text": {
+          "bad": 10.0,
+          "bad_same_rows": 5.5,
+          "new_rows": 31.0
+        },
+        "uniform": {
+          "bad": 5.5271,
+          "bad_same_rows": 4.4733,
+          "new_rows": 38.7267
+        }
+      }
+    },
+    "2": {
+      "bad": 76,
+      "budget": 102,
+      "n": 869,
+      "policies": {
+        "changed": {
+          "bad": 20.5065,
+          "bad_same_rows": 16.025,
+          "new_rows": 41.3053
+        },
+        "confirmed": {
+          "bad": 15.2695,
+          "bad_same_rows": 15.5964,
+          "new_rows": 47.4005
+        },
+        "full": {
+          "bad": 18.0,
+          "bad_same_rows": 22.0,
+          "new_rows": 43.0
+        },
+        "history": {
+          "bad": 21.0,
+          "bad_same_rows": 22.0,
+          "new_rows": 36.0
+        },
+        "neighbour": {
+          "bad": 12.0,
+          "bad_same_rows": 12.0,
+          "new_rows": 0.0
+        },
+        "rare": {
+          "bad": 17.1848,
+          "bad_same_rows": 21.2167,
+          "new_rows": 39.8747
+        },
+        "text": {
+          "bad": 16.0,
+          "bad_same_rows": 24.5,
+          "new_rows": 32.0
+        },
+        "uniform": {
+          "bad": 8.9206,
+          "bad_same_rows": 12.849,
+          "new_rows": 42.7238
+        }
+      }
+    }
+  },
+  "totals": {
+    "changed": {
+      "bad": 49.2519,
+      "bad_same_rows": 28.3192,
+      "new_rows": 110.6896
+    },
+    "confirmed": {
+      "bad": 42.9661,
+      "bad_same_rows": 27.608,
+      "new_rows": 129.3293
+    },
+    "full": {
+      "bad": 46.0,
+      "bad_same_rows": 35.0,
+      "new_rows": 121.0
+    },
+    "history": {
+      "bad": 48.0,
+      "bad_same_rows": 36.0,
+      "new_rows": 108.0
+    },
+    "neighbour": {
+      "bad": 22.0,
+      "bad_same_rows": 22.0,
+      "new_rows": 0.0
+    },
+    "rare": {
+      "bad": 37.1506,
+      "bad_same_rows": 32.2833,
+      "new_rows": 112.5292
+    },
+    "text": {
+      "bad": 32.0,
+      "bad_same_rows": 36.0,
+      "new_rows": 108.0
+    },
+    "uniform": {
+      "bad": 19.3762,
+      "bad_same_rows": 20.5316,
+      "new_rows": 121.4652
+    }
+  }
+}
