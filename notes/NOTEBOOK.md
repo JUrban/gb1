@@ -12363,3 +12363,33 @@ it over the notebook or the 1934 manuscript.
 * `advice/adviser/56-reread/pilot-results.md`: the two reading passes repeated with two other models on twelve
   pages, 743 words: 121 errors for this chain, 148 for Astra, 186 for the local Qwen4; a short check of the
   proof after the ink moved each by one.  It is the same finding as H27 to H30 from the other side.
+
+## H31 registered: can the recogniser's own frames decide an ending, or propose the other word? (26 Dec 2026, 05:56; nothing run yet; CPU only, no reader)
+
+*Why.*  Every test since H27 ends at the same place: a reader cannot find a wrong word without the other word in
+front of it, and with it a judge decides well (the reading exam, H19, H25).  The sources of a second word counted
+so far (the recogniser's alternatives at its own word limits, the twenty best rows, the pair table) hold the
+transcription's word at 53 of 221 wrong words.  One source was only ever measured on the first reading and with
+the transcription's word limits: the score of every lexicon word on the frames of one word (`htr.evidence`,
+24 Dec: for words the decoder had wrong, the true word among the ten best at 51 %).  Stored ranks, joined to the
+*finished* reading's wrong words on folds 0 and 1 a few minutes ago (transcription's limits, so an upper bound):
+another word, 73 places: among the ten best at 27, the best at 10; another form, 63 places: among the five best
+at 49, the best at 16.  That is two to three times what the other sources hold.  Endings are the largest class
+of difference on 1929/30 (H21), no reader of the text can mend them (H22), and nobody has asked the frames.
+
+*Design* (`scripts/frames_second_word.py`; folds 0 and 1, the two with stored frame outputs of their fold
+models; the finished blind reading's own row text gives the word limits, so nothing of the transcription goes
+in).  For every letter word of the finished reading: the thirty optically best lexicon words on its frames.
+(a) *Proposer:* at the wrong words, is the transcription's word among the best 5, 10, 30?  (b) *Ending by the
+frames:* where the best-scoring word of the same stem is another form than the reading's, replace it when its
+score exceeds the reading's word's by a factor R; R is fitted on one fold and applied to the other.
+
+*Expected.*  (a) With the reading's own limits: another word among the ten best at 25 to 35 % of the places,
+another form among the five best at 60 to 75 %.  (b) At the R of the other fold: 10 to 20 endings mended on the
+two folds, and 1 broken for 2 mended, which is not enough.
+
+*Rule.*  (b) becomes a stage (and is then measured on the ten blind development and test pages in sums, and on
+the notebook's development blocks) only if on both folds, at the other fold's R, it mends at least three for
+one broken and at least 12 in all.  (a) decides whether a sheet of candidates for a judge is worth building: yes
+if the transcription's word is among the ten best at 30 % or more of the other-word places with the reading's
+own limits; the cost of such a judge is then stated before anything is run.
