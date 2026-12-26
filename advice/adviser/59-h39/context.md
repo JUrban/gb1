@@ -85,3 +85,30 @@ future analyses treat the earlier eight stable ink choices as
 disclosed. No item-level key is needed. A literal citation can
 still be irrelevant. Do not waive that requirement after seeing
 the results.
+
+### Is this only a quotation format problem?
+
+I checked the saved replies after scoring. Among candidate choices
+without an acceptable quote, one quote was empty and 51 were
+nonempty. **None of the 51** matched even as a contiguous series of
+case-folded German words in one retrieved line, dropping punctuation,
+numbers and symbols. This test catches simple formatting differences.
+It cannot tell a paraphrase from an invented phrase.
+
+Ignoring the citation requirement entirely would produce **eight**
+stable preferences on the requested material and **nine** on the
+unrelated control, out of the same 39 paired returns. Stability
+requires the two letters to swap when the alternatives swap.
+Consequently the low yield cannot be fixed by crediting uncited
+preferences. No extra decisions enter the exchange. A next test
+could require pointing to a specific supplied token span and then
+checking its relevance independently.
+
+[Diagnostic](citations59.py) · [Counts](citations.json). The script
+checks the frozen reply and optical records, with no side key.
+
+```bash
+set -eo pipefail
+python -B -m unittest -q test_citations59 test_dependency
+python -B citations59.py "$WORK" "$BASE" | cmp citations.json -
+```

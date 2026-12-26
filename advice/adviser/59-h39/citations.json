@@ -1,0 +1,19 @@
+{
+  "control": {
+    "abstain": 50,
+    "literal": 1,
+    "stable_even_without_checking": 9,
+    "stable_lexical_or_literal": 0,
+    "stable_literal": 0,
+    "unmatched": 27
+  },
+  "requested": {
+    "abstain": 49,
+    "empty": 1,
+    "literal": 4,
+    "stable_even_without_checking": 8,
+    "stable_lexical_or_literal": 1,
+    "stable_literal": 1,
+    "unmatched": 24
+  }
+}
