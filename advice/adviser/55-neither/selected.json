@@ -1,0 +1,64 @@
+{
+  "a1": {
+    "dispute": {
+      "different_rows": 1,
+      "ids": "74472d55fefde1647dd011f8091ce1aeaf1bf21ab39bb5baaf1961613aa187ee",
+      "kept": 179,
+      "not_forced_in_row": 3,
+      "short_or_nonalpha": 1,
+      "tie": 71,
+      "total": 255
+    },
+    "key_digest": "fd23613d1cb2bab64511f7d83c6e5a42abf4d4bf899390979cb88f95e26cc96c",
+    "pages": 66,
+    "readings": "35a99559d32f88a810539e45f047162746931f3231493e9d7f887e5094a8aa2d",
+    "rows": 518,
+    "same": {
+      "ids": "79b7235a595164072c9ecf95648ff4a329d0f9fa790c34d35e06cd3dc58a2631",
+      "kept": 2150,
+      "short_or_nonalpha": 27,
+      "tie": 1,
+      "total": 2178
+    }
+  },
+  "a1_01": {
+    "dispute": {
+      "ids": "b0cf05c0d07bfe3b86e0dbf53d893bce3c65f0c7013e581687b1b1c1318357cc",
+      "kept": 116,
+      "not_forced_in_row": 1,
+      "short_or_nonalpha": 1,
+      "tie": 51,
+      "total": 169
+    },
+    "key_digest": "a854c34174df621f1f7ab15f3b1c7d2812477544cf85eedb7851596ba633ff75",
+    "pages": 42,
+    "readings": "76da7faa7df91de239b56611286def2a5a58ee9f1729fe6c29e356c1ccc5f42e",
+    "rows": 329,
+    "same": {
+      "ids": "7440cec074fd6247fe57bf80a1421756b8a95065de9c8c47d49cdff1dbb40a8f",
+      "kept": 1357,
+      "short_or_nonalpha": 15,
+      "tie": 1,
+      "total": 1373
+    }
+  },
+  "sonnet": {
+    "dispute": {
+      "ids": "a8319308642d4d572ee16da478626b06d6bafeb2b8157f65c8a774c6f816c566",
+      "kept": 53,
+      "short_or_nonalpha": 2,
+      "tie": 19,
+      "total": 74
+    },
+    "key_digest": "7f409ba57c2f49282082d7aef6bc3955162a7bbe07fca1d39099bf2b9130bb5c",
+    "pages": 42,
+    "readings": "c3304313d083c9b1d13cf303361548cc20549b92f4fb9726eb67659698b726a7",
+    "rows": 329,
+    "same": {
+      "ids": "8c39798a7917ba307747be95c2e678d46da432a2f7f629f82c07485ecc11d5f1",
+      "kept": 1533,
+      "short_or_nonalpha": 21,
+      "total": 1554
+    }
+  }
+}
