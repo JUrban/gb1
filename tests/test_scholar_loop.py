@@ -274,6 +274,10 @@ def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_co
         open(f, "w", encoding="utf-8").write("## (a) Ink\n\n1. Page 3, r02.\n\n## (b) Claims that no such program can decide\n\n1. Completeness, page 3 (R001).\n2. Another, page 4.\n\n## (c) Compute\n\n1. Page 3: a table.\n")
         assert [(s, n) for s, n, _ in SL.next_items(f)] == [("a", 1), ("c", 1)]                 # as before unless asked
         assert [(s, n) for s, n, _ in SL.next_items(f, ("b",))] == [("b", 1), ("b", 2)]
+        g = os.path.join(d, "open_b.md")                                                      # a section written as a list of points
+        open(g, "w", encoding="utf-8").write("## (a) Ink\n\n1. Page 3, r02.\n- a note under it\n\n## (b) Claims\n\n- A consistency, page 5.\n  on two lines\n- Another, page 6.\n")
+        got = SL.next_items(g, ("a", "b"))
+        assert [(s, n) for s, n, _ in got] == [("a", 1), ("b", 1), ("b", 2)] and "a note under it" in got[0][2] and "on two lines" in got[1][2]
         nx = os.path.join(d, "next"); rd = os.path.join(nx, "readers", "g01"); os.makedirs(os.path.join(rd, "checks"))
         json.dump([dict(reader="g01", kind="argue", section="b", number=1, units=["c01"], pages=[3], cited=["R001"])], open(os.path.join(nx, "readers", "index.json"), "w"))
         w = lambda name, text: open(os.path.join(rd, name), "w", encoding="utf-8").write(text)

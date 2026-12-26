@@ -1822,18 +1822,24 @@ def next_pages(text):
 
 def next_items(path, sections=("a", "c")):
     """open_v3.md -> [(section letter, number, text)] for the sections asked for ((a) and (c) unless said
-    otherwise): numbered paragraphs or the rows of a table."""
-    sec = None; items = []
+    otherwise): numbered paragraphs or the rows of a table; in a section that has neither, the points of a list
+    (`- …`)."""
+    sec = None; lines = collections.defaultdict(list)
     for l in open(path, encoding="utf-8", errors="replace").read().split("\n"):
         m = re.match(r"##\s*\(([a-z])\)", l)
         if m:
             sec = m.group(1); continue
-        if sec not in sections or not l.strip():
-            continue
-        if re.match(r"\d+\.\s", l) or (l.startswith("|") and not re.match(r"\|\s*-{2,}", l) and not re.match(r"\|\s*(place|page\s*\|)", l, re.I) and re.search(r"\d", l)):
-            items.append([sec, sum(1 for i in items if i[0] == sec) + 1, l.strip()])
-        elif items and items[-1][0] == sec and not l.startswith("#"):
-            items[-1][2] += "\n" + l.strip()
+        if sec in sections and l.strip():
+            lines[sec].append(l)
+    head = lambda l: bool(re.match(r"\d+\.\s", l) or (l.startswith("|") and not re.match(r"\|\s*-{2,}", l) and not re.match(r"\|\s*(place|page\s*\|)", l, re.I) and re.search(r"\d", l)))
+    items = []
+    for sec in sorted(lines):
+        start = head if any(head(l) for l in lines[sec]) else (lambda l: bool(re.match(r"[-*]\s", l)))
+        for l in lines[sec]:
+            if start(l):
+                items.append([sec, sum(1 for i in items if i[0] == sec) + 1, l.strip()])
+            elif items and items[-1][0] == sec and not l.startswith("#"):
+                items[-1][2] += "\n" + l.strip()
     return items
 
 
@@ -1854,6 +1860,13 @@ def cmd_nextturn(a):
     for sec, num, text in next_items(f"{a.res}/open_v3.md", tuple(a.sections.split(","))):
         kind = {"a": "ink", "b": "argue"}.get(sec, "compute"); T[f"items, {kind}"] += 1      # (b): a claim no program decides (H62)
         pages = next_pages(text); inside = [p for p in pages if p in where]
+        if kind == "argue" and not inside:                  # an item that names results and no page: the pages of the result lines it cites
+            ids0 = {(pre, int(x)) for pre, x in re.findall(r"\b([RSX])(\d{2,3})", text)}
+            for l in tab["results.tsv"]:
+                c = l.split("\t"); m = re.match(r"([RSX])0*(\d+)$", c[0].strip())
+                if m and (m.group(1), int(m.group(2))) in ids0 and len(c) > 2:
+                    pages += [int(x) for x in re.findall(r"\d{1,3}", c[2]) if int(x) not in pages]
+            inside = [p for p in pages if p in where]; T[f"{kind}: pages taken from the result lines cited"] += bool(inside)
         us = []
         for p in inside:
             if where[p][0] not in us:
