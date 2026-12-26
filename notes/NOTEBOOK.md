@@ -10033,3 +10033,28 @@ freeze, and the differences between the two 1934 readings are the next use of th
 places for a person are in `reports/human_check/`.  Not run, and offered to the user: the same two
 witnesses on the rest of the 1929/30 differences (50 of 81 on folds 1 and 2 were sampled, fold 0 not at
 all), about 400,000 tokens, for a full list of places of that transcription to look at again.
+
+## The independent reader's answers are in; what I expect before scoring them (26 Dec 2026, 00:02)
+
+The adviser's reader of another make (gpt-6.2-sol, run `sol-h19`, their commits 7c078c6 and 04113db)
+answered all 132 sheets blind, in a mixed order of its own; its answers stand as `answers.tsv` in the
+six folders of `annotations/outline_judge`.  Their note `51-word-judges` (51f48bf) also makes the point
+I had only half made: the planted rates are measured where the two sources agree and are applied where
+they differ; that transfer is an assumption, and their two tables with the same 76 and 13 show how far
+apart the truth can lie under it.  Accepted; the front page and the report will say "assuming one word
+is right and the planted rates carry over", in their words.
+
+Written before I open the answers:
+
+* *Planted places (`set_c`, truth known).*  Expected: Sol right at 80 % or more of what it decides, in
+  both directions.  If it is under 70 % it cannot read these sheets and its choices at the differences
+  say nothing either way.
+* *The 16 controls of `set_a`.*  Expected: true word at 75 % or more of the decided.
+* *The 50 differences.*  If my judge's choice of the chain's word were an artefact of its make, a
+  reader of another make that passes the planted test would split them near evenly or go to the
+  transcription.  Expected instead: the chain's word at 70 % or more of what Sol decides, and the same
+  choice as my judges at 80 % or more of the places both decide.  *Rule:* 70 % and 80 % met: the
+  caveat "same make as the chain" is answered for the 1929/30 pages as far as a second model can
+  answer it; either one not met: it stands, and the places where the two judges differ are listed.
+
+Then keys and my judges' answers are published beside theirs, as promised.
