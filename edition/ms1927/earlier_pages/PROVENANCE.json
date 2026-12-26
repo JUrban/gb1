@@ -2,8 +2,8 @@
  "what": "Eighteen pages of the 1927 notebook (the writer's 1 to 16, 20, 21) written out from the runs in which they were read while the chain was developed and tested; not one frozen run.",
  "written": "2026-12-26",
  "written_by": "scripts/ms1927/earlier_pages.py",
- "code_commit": "84d5ed7",
- "chain": "gb1 chain v2 stages 1 to 8 as they stood on 25 December 2026 (rows, first reading, layout, text, image, editor, collation); stages 9 (second reading of the formulas) and 10 (third look at letters) were NOT run on these pages",
+ "code_commit": "47544f2 (and the commit that carries this file, for scripts/ms1927/earlier_pages.py)",
+ "chain": "gb1 chain v2 stages 1 to 8 as they stood on 25 December 2026 (rows, first reading, layout, text, image, editor, collation) on all eighteen pages; stage 9 (second reading of the formulas) on the six pages the chain's rule selects (6, 7, 11, 13, 15, 16) and stage 10 (third look at single letters) on page 11, both on 26 December 2026",
  "first_reading": {
   "model": "A1c",
   "checkpoint": "models/f2_joint_a1c_p1r6z_s1/last.pt",
@@ -15,7 +15,9 @@
   "text": "claude-opus-5-6",
   "image": "claude-opus-5-6",
   "editor": "claude-opus-5-6",
-  "collator": "claude-opus-5-6"
+  "collator": "claude-opus-5-6",
+  "second_formula_reader": "claude-sonnet-5-6",
+  "letter_judge": "claude-opus-5-6"
  },
  "groups": [
   {
@@ -73,36 +75,74 @@
   }
  ],
  "tokens_26_dec": {
-  "model": "claude-opus-5-6",
-  "editor": 39016,
-  "collators": 216059,
-  "total": 255075
+  "claude-opus-5-6": {
+   "editor": 39016,
+   "collators": 216059,
+   "letter_judge": 41589,
+   "total": 296664
+  },
+  "claude-sonnet-5-6": {
+   "formula_readers": 276030
+  }
  },
  "changes_from_certainty": 60,
  "not_in_the_comparison": "The comparison with the second worker's independent reading uses the 92 pages of edition/ms1927 only.",
  "measured": "reports/ms1927.md (sections 2g and 2h); the figures are repeated in README.md of this folder",
  "files": {
-  "README.md": "1d946527344f28b0b5fdd53ecae7d75aa8063dee6bd82c4300374e4edc1b3c15",
+  "README.md": "fc27970282d97bdaa326ea5ef61f12118ccb1608ec54f87a411056ea462c41b1",
   "p001.md": "1cc7b0e7030a5dee1b9a6bf812570a0ffa66a961f8ac17f17b0dcf02bccb582d",
   "p002.md": "fc5302dc81995118564ed63af7033b8f6787ac327c63b728bba88e4ba303059c",
   "p003.md": "517b017fd8bb0d53a270b648bbcb493fa267ebf0279e3092c8893a0146ea63b4",
   "p004.md": "21f34222d422b70dfde437e1af5735c2eb8e4f6be2abd33f4206428dc228b1df",
   "p005.md": "1cda041782827e301dfb79d3fca635291c57bff97e800c0779b66f760ea506be",
-  "p006.md": "b6306a8792fe2484b9a3e0cf44fc8f7c775687fab6353d1265018ceb5d8e6131",
-  "p007.md": "15fb4899b77c35effc4df38e1cdfc8d3de2959904ea873a0dbeaea72e1da2e94",
+  "p006.md": "34e29d5fe5a59b49a0a2585743ce67d16351f4c4955712cbb913b27ef298a24e",
+  "p007.md": "90a983f1a03ad3bb715edec9b42afb974d4e1982ceb3fdbb07edb3368f1ab841",
   "p008.md": "c7b11d3a2beead5b5b8aa8e1ac9a7e5d7a2710c0d67d41b42f575786e928f784",
   "p009.md": "fa6d5c0a78dfde3d156b1a512ea98727e4b23d40e8ed8ccfdde985bc00171313",
   "p010.md": "be5b246f261a0ff793abc52e2828c186699f50e381d1925244c25bcabb973083",
-  "p011.md": "32ca5bd3b589d8761ed6400449b7b3290ffcc5fea1e7cff4957835339ff0baca",
-  "p012.md": "6e50b9456625af7f9eb0a80c66a4572c74e659a196fadb38f6839f85aed3b6ca",
-  "p013.md": "c34df9dce931ff3ddbd6842ee315a87efc8a34924f8ed33457eaf250224a199f",
+  "p011.md": "79d481bbd77b571c044a5c42359be08b5e769a0027333fe6fe73f6c55a4c76f9",
+  "p012.md": "e9b428dc0b4729b7bbe9417ff7b34b42266967dffdea20cd29aa0700e0efa36a",
+  "p013.md": "f392428e81a95c8de3995e07fadec8a7b397b4a965cbe8d95af23a23dca03835",
   "p014.md": "d64d474f055d1d1a4ae7ac683fb3b3441283e59c81f5b1eeca9a821b74da2135",
-  "p015.md": "f7a0b4b7bc7e0c96b8b283c8b01526e5efe05e6e36f06d7395c480e9cdd16b4d",
-  "p016.md": "df10e093828b17185bb5cc1b164e06e2ba258846276aa3ff6df951d59f6de542",
+  "p015.md": "b37c3fd31dd80c425101f452e2b1c1d8bc0fc2ebbe031f8509fc85338b78a0a3",
+  "p016.md": "384e1177bfe5de36faf60b6f0430d7d92147906b8bbc46b446ee3083600e101f",
   "p020.md": "74f21859132c193d7e9b3fc4b25e80bcda17a4895f940e7a1bd84ae5dbe32397",
   "p021.md": "1b04166624fdd02cba43fc8a4ae71dc67a6ff0c9d74fdbcf4d5f658e4b566ac0",
-  "pages.json": "9e7f4c110b961fd43c1802ae8404061b9aacbd680f5e159331fb467843f2dfa7",
-  "text.md": "3df02dff28070a42c603a611101d41b0d3b8a1d01b7cb75bd56833925813dabf"
+  "pages.json": "38ba335d69b083fd589657ea2f3bd455a051e7db2c4908d22ca34d561c0e7a70",
+  "text.md": "14f5cdd14f372e0a54dc5e2a23346e9aff031d4f056eabfb767edae4c697e577"
  },
- "measured_26_dec": "aggregate recount with page 11 collated: words of the fifteen held-back blocks unchanged (235 of 1,821 differ); formulas 130 of 160 symbol for symbol (121 of 151 before; the nine new ones all right); block 1: 29 -> 27 of 229"
+ "measured_26_dec": "aggregate recount with page 11 collated: words of the fifteen held-back blocks unchanged (235 of 1,821 differ); formulas 130 of 160 symbol for symbol (121 of 151 before; the nine new ones all right); block 1: 29 -> 27 of 229; formulas of 4+ symbols against the draft on the six test blocks: 18 of 22 as the draft where the two readings agree, 8 of 10 where the second reader has another or none, 9 of 10 without a second reading",
+ "formulas_second": {
+  "stage": "gb1 chain v2, stage 9",
+  "model": "claude-sonnet-5-6",
+  "readers": 3,
+  "pages": [
+   6,
+   7,
+   11,
+   13,
+   15,
+   16
+  ],
+  "sheet": "config/formula_reader.md",
+  "by": "scripts/ms1927/formula_check.py",
+  "tokens": 276030,
+  "formulas_of_4_or_more_compared": 90,
+  "same": 67,
+  "doubtful_before_the_third_look": 23,
+  "formulas_only_the_second_reader_has": 9
+ },
+ "letters_third": {
+  "stage": "gb1 chain v3, stage 10",
+  "model": "claude-opus-5-6",
+  "judges": 1,
+  "questions": 2,
+  "rows": 6,
+  "brief": "config/letter_judge_blind.md",
+  "by": "scripts/ms1927/letters.py packet --blind, apply",
+  "tokens": 41589,
+  "verdicts": "both questions for the collator's letter",
+  "formulas_settled": 5,
+  "doubtful_after": 18
+ }
 }

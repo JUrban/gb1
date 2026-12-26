@@ -10919,3 +10919,39 @@ formulas of four or more symbols, how many are symbol for symbol as the draft wh
 readings agree, and where they do not.  Expected: agreed, 70 to 90 %; not agreed, under half.
 Pages 6 and 7 are development pages and are counted apart.  The result is reported whatever it
 is, pooled with H13 and beside it.
+
+## Second reading of the formulas on the earlier pages: done; by the draft the mark sorts nothing here (26 Dec 2026, 01:53)
+
+Run as registered.  Three Sonnet readers (pages 6+7, 11+13, 15+16): 276,030 tokens, tool logs
+clean.  `formula_check.py` on copies of the collated lists; `earlier_pages.py` now takes such
+lists (checked first: without a second reading it writes the eighteen pages byte for byte as
+before).
+
+| symbols | collators' formulas | second reader the same | another | none |
+|---|---|---|---|---|
+| 1 to 3 | 91 | 66 | 20 | 5 |
+| 4 to 10 | 62 | 46 | 10 | 6 |
+| 11 or more | 28 | 21 | 5 | 2 |
+
+*Expected* agreement at 70 to 80 % of the longer formulas: 67 of 90 (74 %), 23 marked.
+`letters.py pairs` found two letters typed differently at three or more places, both on page 11
+(German by the collator, Latin by the second reader).  As registered, the third look: one blind
+Opus judge, 41,589 tokens, log clean, six rows, all decided, both questions for the collator's
+letter; 5 formulas settled, **18 stay marked**, no formula changed (130 of 160 as before).
+
+*Against the draft, sums only* (`S/earlier/fsec_run.py`, the H13 scorer for another run):
+
+| formulas of 4+ symbols | two readings agree | second reader has another or none | no second reading |
+|---|---|---|---|
+| test pages 12 to 21 | 22, as the draft 18 | 10, as the draft 8 | 10, as the draft 9 |
+| development pages 6, 7 | 18, as the draft 15 | 3, as the draft 2 | |
+
+*Expected:* agreed 70 to 90 % (82 %: yes); not agreed under half (8 of 10: **no**).  With H13's
+nine later blocks: 37 of 48 against 10 of 13.  On this notebook the draft does not show the mark
+separating right from wrong; on 1929/30 it did (54 of 57 against 1 of 14).  What I can count
+without looking at a word: on the test pages 19 of the 20 short formulas and 9 of the 14 longer
+ones that the second reader typed otherwise differ from the collator's only in the alphabet of a
+letter, the weakness of this second reader that was known from the eight 1929/30 pages.  The mark
+stays, described as what it is.
+
+Tokens of this step: Sonnet 276,030, Opus 41,589.

@@ -7,13 +7,17 @@ no page is read again and no word is changed.
 PLAN.json:
     {"title": "1927 notebook", "photos": "photos/PB-Vorl1927", "map": "annotations/ms1927/mapping.json", "note": "…",
      "groups": [{"run": "data/ms1927/LAY", "numbers": [1, 2, …], "collation": ["DIR", …], "min": 60,
-                 "what": "one line on how these pages were read"}, …]}
+                 "applied": "DIR", "what": "one line on how these pages were read"}, …]}
 
 `numbers` are the numbers the writer put on the pages (the mapping gives the page image).  For every page
 OUT/pNNN.md is written: a head with the photograph and with what was done to the page, the list of the
 collator's changes where the page was collated (`collation`: packet folders with the collators' edit lists,
 applied through scripts/ms1927/collate.py as for the edition, changes from certainty `min`), and the running
-text in the writer's order with the confidence marks of the reading.  OUT/pages.json lists the pages,
+text in the writer's order with the confidence marks of the reading.  With `applied` (a folder of the collated
+token lists written by `collate.py apply` with the same `collation` and `min`, and then given the second reading
+of the formulas by `formula_check.py`), the lists are taken from there: a formula of four or more symbols that the
+second reader typed otherwise is printed as doubtful and both readings are listed, as in the edition.
+OUT/pages.json lists the pages,
 OUT/text.md has the running text of all of them without the struck passages.  Nothing is read but the runs,
 the edit lists and the mapping: no transcription.
 """
@@ -46,6 +50,16 @@ def marks_of(run, cal):
     return marks
 
 
+def second_counts(A):
+    """As collate.py's index entry: formulas of four or more symbols compared with a second reading, and how they fared."""
+    if not A or not A.get("second_formula_reading"):
+        return None
+    long_ = [t for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(C.fnorm(t["text"]) or ()) >= C.SECOND_FROM]
+    st = sum(1 for t in long_ if not t["second"]["same"] and C.settled(t))
+    same = sum(1 for t in long_ if t["second"]["same"])
+    return dict(by=A["second_formula_reading"]["by"], compared=len(long_), same=same, doubtful=len(long_) - same - st, settled_by_third_look=st)
+
+
 def main():
     plan_file, out = sys.argv[1:3]
     P = json.load(open(plan_file, encoding="utf-8"))
@@ -68,6 +82,12 @@ def main():
             name = by_number[num]
             tokens = done.get(name, lists[name])
             edits = ED.get(name, []) if name in ED else None
+            A, ap = None, os.path.join(g["applied"], name + ".json") if g.get("applied") else None
+            if ap and os.path.exists(ap):
+                A = json.load(open(ap, encoding="utf-8"))
+                plain_of = lambda T: [(t["text"], t["struck"], t["row"], t["k"], t.get("pg")) for t in T]
+                assert plain_of(A["tokens"]) == plain_of(tokens), f"{name}: the applied list is not this collation's"
+                tokens = A["tokens"]
 
             def word_at(t, name=name):
                 ws = marks(t.get("pg") or name).get(t["row"]) or []
@@ -79,6 +99,7 @@ def main():
             other = sorted({t.get("pg") for t in tokens} - {name, None})
             pages.append(dict(number=num, name=name, photo=name.rsplit("_", 1)[0] + ".jpeg", side=name.rsplit("_", 1)[1], file=f"p{num:03d}.md",
                               run=os.path.basename(run), what=g["what"], collated=edits is not None, text=text, plain=plain, edits=edits or [],
+                              second=C.second_reading_section(A) if A else [], formulas_second=second_counts(A),
                               not_placed={e["src"] for e in skipped.get(name, [])}, min=mn, rows_of=other,
                               words=len([t for t in tokens if not t["struck"] and any(ch.isalpha() for ch in t["text"]) and "$" not in t["text"]]),
                               struck=sum(1 for t in tokens if t["struck"]), formulas=sum(1 for t in tokens if not t["struck"] and "$" in t["text"]),
@@ -109,9 +130,10 @@ def main():
             doc += [f"{C.CO_MARK} (editor and collator passes)", "",
                     f"{cnt['applied']} changes applied; {cnt['doubt only, not applied']} below certainty {e['min']} listed as doubts and not applied; "
                     f"{cnt['could not be placed']} could not be placed.  Rows are the row frames of the page image; `r08:13` in a target is word 13 of row l08.", "",
-                    "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""]
+                    "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""] + e["second"]
         doc += [f"{C.RT_MARK} (machine reading; unreliable words left out as ⟨…⟩)", "",
-                "In the writer's order: `¤` for a formula not read, formulas the collator typed as `$…$`, `[…?]` for a word read with less certainty, "
+                "In the writer's order: `¤` for a formula not read, formulas the collator typed as `$…$`, `[…?]` for a word read with less certainty"
+                + (" or a formula that a second reader typed otherwise, " if e["second"] else ", ") +
                 "text struck out on the paper at its place as ~~struck~~.", "", e["text"], ""]
         open(f"{out}/{e['file']}", "w", encoding="utf-8").write("\n".join(doc))
     with open(f"{out}/text.md", "w", encoding="utf-8") as f:
@@ -119,8 +141,8 @@ def main():
                 "**Machine reading, not checked against the manuscript.**  See [README.md](README.md) for what these pages are.  Struck passages are left out.\n")
         for e in pages:
             f.write(f"\n## Page {e['number']} ([page file]({e['file']}))\n\n{e['plain']}\n")
-    keep = ("number", "name", "photo", "side", "file", "run", "what", "collated", "applied", "doubts", "words", "struck", "formulas", "marks_left")
-    json.dump([{k: e[k] for k in keep if k in e} for e in pages], open(f"{out}/pages.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    keep = ("number", "name", "photo", "side", "file", "run", "what", "collated", "applied", "doubts", "words", "struck", "formulas", "marks_left", "formulas_second")
+    json.dump([{k: e[k] for k in keep if e.get(k) is not None} for e in pages], open(f"{out}/pages.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     for e in pages:
         print(f"page {e['number']:3d} {e['name']} run {e['run']}: words {e['words']}, struck {e['struck']}, formulas typed {e['formulas']}, marks left {e['marks_left']}, "
               + (f"collated: {e.get('applied', 0)} applied, {e.get('doubts', 0)} doubts" if e["collated"] else "not collated"))

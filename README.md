@@ -98,8 +98,9 @@ Working notes with every experiment, dead end and decision are in
 * **The whole 1927 notebook can now be read in one place** (26 Dec; `edition/ms1927/notebook.md`, 110 pages).  The eighteen pages that have a working
   transcription (the writer's 1 to 16, 20, 21) were the development and test pages and were never put with the
   edition; their readings by the same chain are now in `edition/ms1927/earlier_pages/` (3,575 words, 285
-  formulas typed), kept apart from the 92 because they are not one frozen run and have no second reading of the
-  formulas.  Three of them got their second pass for this (255,075 Opus tokens).
+  formulas typed), kept apart from the 92 because they are not one frozen run.  Three of them got their second
+  pass for this, and the six with long formulas a second reading of the formulas (18 of 90 longer formulas are
+  marked doubtful): 296,664 Opus and 276,030 Sonnet tokens.
 * **The rest of that notebook, and a test nothing was built on** (`edition/ms1927/`, now 92 pages;
   `reports/ms1927.md`, 2f).  The same frozen chain on the 72 page images that were left, ten loose
   leaves included: 49 reader sessions, 7.3 million Opus tokens (101,000 a page), every reader log
