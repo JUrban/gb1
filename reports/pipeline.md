@@ -70,6 +70,18 @@ for a reader without the photograph.  A first form that also showed the judge th
 answered its test from the typed rows alone (65 of 66).  The stage needs no transcription: the references are the
 manuscript's own formulas on which two readers agree.
 
+**A word judge without a sentence** (`scripts/outline_sheets.py`; H19 in the notebook; not a stage of the chain,
+an instrument beside it).  Where two readings have different words at one outline, a judge (Opus) is shown the outline
+alone, cut out of its row at the place a forced alignment gives, and labelled outlines of both words from other
+pages; no sentence and nothing typed about the row.  It is the one judge form here that passed controls a reader
+without the image could not pass: at planted places with a known answer it was right at 55 of 58 (1929/30) and 63 of
+66 (1927 development blocks), for either kind of word, and at 68 of 68 where it gave a certainty of 90 or over.  It
+costs about 3,000 tokens a place.  Uses so far: the differences between the chain and the two transcriptions (it
+sides with the chain at 40 of 46 on 1929/30 and at 76 of 89 on 1927; 21 places of the finished transcription went
+to `notes/transcription_doubts.md`), and, when the other worker's independent reading of the 1934 manuscript is
+frozen, the places where the two readings differ.  Earlier judge forms that showed the typed row are withdrawn: a
+reader given the typed row and no photograph reproduced their verdicts.
+
 **What a whole manuscript costs.**  The 1934 manuscript (63 page images, 61 read through every stage, 25 Dec
 2026, chain frozen beforehand) took 13.7 million tokens over 112 reader sessions: layout 1.75 million, text
 0.85, image 3.80, editors 0.31, collators 3.97 (Opus, 10.7 million together) and 3.04 million for the second

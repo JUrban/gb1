@@ -15,6 +15,11 @@ working draft) is right at those places, no machine of ours can say; three kinds
 So the chain's word error on this notebook is known only to lie between 1 and 13 words in a hundred.
 Thirty answers from a person who reads Gabelsberger would say where.
 
+Since the night of 25 December one machine witness has passed its controls: a judge shown a single outline
+and labelled outlines of both words, with no sentence (`reports/ms1927.md`, 2h, H19).  It puts the chain's
+word in the right at about 87 % of the word-for-word differences.  It is of the chain's own make, so the
+thirty answers are still what would settle it, and they would now test that judge as well.
+
 **What is here.**  Thirty places from the development pages of the notebook (the writer's pages 1 to 10),
 drawn by a fixed seed from the places where the two readings have different words: twenty of the 71 where
 the blind judge sided with the machine reading, ten of the 13 where it sided with the transcription, in

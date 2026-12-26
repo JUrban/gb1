@@ -9973,3 +9973,47 @@ rows, so the place is where the chain has the same word.)  *Expected:* 80 to 85 
 share of the held-back differences at which the chain is right is (p + c - 1)/(s + c - 1), p = 76/89,
 reported with the interval that the three binomial errors give, and only if s + c is at least 1.5; if
 it is less, the judge cannot separate the two on this notebook and the question stays with a person.
+
+## H19e: on the 1927 notebook the judge tells planted pairs apart as well as on 1929/30 (26 Dec 2026, 00:00)
+
+Three Opus judges, 66 places of the development blocks, 194,750 tokens; tool logs: outside paths none.
+`S/h19e_score.py`.
+
+| the true word is | true / decoy | at certainty 90 and over |
+|---|---|---|
+| the draft's kind (t), decoy the chain's kind | 31 / 2 | 19 of 19 |
+| the chain's kind (h), decoy the draft's kind | 32 / 1 | 22 of 22 |
+
+*Expected* 80 to 85 %: wrong, it is 94 and 97 %.  s = 0.970, c = 0.939, s + c = 1.91, over the 1.5 of
+the rule.  *The conversion as registered:* p = 76/89 = 0.854, so the chain is right at
+(p + c - 1)/(s + c - 1) = **87 % of the held-back differences the judge decided (5 % to 95 %: 79 to
+100 %)**, the draft at 13 %.
+
+Two rates for one judge on one notebook, and they are not in conflict: 95 % at planted pairs, 82 % at
+the controls of the held-back blocks.  The controls offer the recogniser's own first word as the other
+candidate, which is by construction what the signs look like to a machine (H18b: a recogniser that
+never saw the hand prefers it to the true word).  A planted pair offers a word that another reader
+put at a place like it.  The differences are of the second kind where the two readers both departed
+from the recogniser, and of the first kind where the chain kept the recogniser's word and the draft
+has another; there the control rate is the one that applies to c.  The conversion under each:
+
+| s | c | chain right, of the decided |
+|---|---|---|
+| 0.97 | 0.94 (planted) | 87 % |
+| 0.97 | 0.82 (the control rate for the draft's side) | 85 % |
+| 0.82 | 0.82 | 100 % (the formula gives 105 %) |
+
+and it stays over one half unless the judge chooses the draft's word, where the draft is right, at
+under 27 places in 100.  Nothing measured suggests that: no preference for the chain's kind of word in
+either planted test, on either notebook.
+
+What this is and is not.  It is the first figure for the 1927 notebook that comes from the ink without
+a sentence and with both of the judge's rates measured: **at the 100 places of the held-back blocks
+where chain and draft have different words (endings apart), the chain's word is the right one at
+about 85 to 90 of 100 that can be decided; 11 could not be decided.**  It is not the chain's error:
+the 42 endings (H11) and the 86 words that only one side has are outside it.  And the judge is of the
+chain's make; an error tied to the single outline would be shared.  The adviser's reader of another
+make has the 1929/30 sheets (their commit 04113db: a gpt-6.2-sol reader has started on the mixed
+packet); its answers decide how much of that caveat is left.
+
+Cost of H19 in all: 1,104,609 tokens (Opus), 21 judges and readers.
