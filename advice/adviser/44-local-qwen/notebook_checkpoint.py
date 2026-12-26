@@ -32,6 +32,19 @@ def initial_1934(pages):
     return units
 
 
+def initial_qwen(pages):
+    """Both optical settings and every optical, call, strict and best page in queue order."""
+    pages = list(pages)
+    require(pages == order(), "Wrong transfer manifest")
+    units = {}
+    for year, letter in ((1927, "A"), (1934, "B")):
+        keys = [k for k in pages if k[0] == letter]
+        names = nr.stages(year)
+        for stage in ("optical", "replies", "strict", "best"):
+            units[names[stage]] = (["settings"] if stage == "optical" else []) + keys
+    return units
+
+
 def summary(units, hashes):
     records = {}
     for run, keys in units.items():
@@ -42,9 +55,11 @@ def summary(units, hashes):
     return dict(format=1, runs=records)
 
 
-def snapshot(root, ledger, *, only_1934=False):
+def snapshot(root, ledger, *, only_1934=False, only_qwen=False):
     pages = order()
-    units = initial_1934(pages) if only_1934 else prefix(pages)
+    require(not (only_1934 and only_qwen), "Choose one checkpoint")
+    select = initial_qwen if only_qwen else initial_1934 if only_1934 else prefix
+    units = select(pages)
     hashes = nr.inventory(ledger, nr.expected(), pages)
     report = summary(units, hashes)
     for run, keys in units.items():
@@ -60,9 +75,11 @@ if __name__ == "__main__":
     p.add_argument("--root", type=Path, required=True)
     p.add_argument("--ledger", type=Path, required=True)
     p.add_argument("--check", type=Path)
-    p.add_argument("--initial-1934", action="store_true", help="all 63 initial pages, excluding contextual review")
+    modes = p.add_mutually_exclusive_group()
+    modes.add_argument("--initial-qwen", action="store_true", help="entire A1c and Qwen transfer on both notebooks")
+    modes.add_argument("--initial-1934", action="store_true", help="all 63 initial pages, excluding contextual review")
     a = p.parse_args()
-    result = snapshot(a.root, a.ledger, only_1934=a.initial_1934)
+    result = snapshot(a.root, a.ledger, only_1934=a.initial_1934, only_qwen=a.initial_qwen)
     if a.check:
         require(json.loads(a.check.read_bytes()) == result, "Checkpoint mismatch")
         print("Verified", sum(row["receipts"] for row in result["runs"].values()), "receipts")

@@ -1,7 +1,7 @@
 """Synthetic identifiers and digests only."""
 from unittest import TestCase
 
-from notebook_checkpoint import initial_1934, prefix, summary, order
+from notebook_checkpoint import initial_qwen, initial_1934, prefix, summary, order
 
 
 class Prefix(TestCase):
@@ -24,6 +24,18 @@ class Prefix(TestCase):
         self.assertEqual(names["a1c-1934-v1"][0], "settings")
         with self.assertRaises(ValueError):
             initial_1934(reversed(order()))
+
+    def test_qwen_scope(self):
+        names = initial_qwen(order())
+        self.assertEqual(len(names), 8)
+        self.assertEqual(sum(map(len, names.values())), 694)
+        self.assertTrue(all(k.startswith(("a1c-", "q4-")) for k in names))
+        self.assertEqual(names["a1c-1927-v1"][1:], names["q4-1927-v1-best"])
+        self.assertEqual(names["q4-1927-v1-strict"][:2], ["A018", "A001"])
+        self.assertEqual(names["q4-1934-v1"], names["q4-1934-v1-strict"])
+        for bad in (order()[1:], reversed(order()), order()+["A001"]):
+            with self.assertRaises(ValueError):
+                initial_qwen(bad)
 
     def test_prefix_stability(self):
         units = {"run": ["A", "B"]}

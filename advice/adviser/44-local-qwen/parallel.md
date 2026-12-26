@@ -81,3 +81,19 @@ The joint Qwen run is still processing 1927. The independent
 reader is interrupted with 11 first readings outstanding in
 1927 and has not performed its contextual pass on either notebook.
 We will signal separately when the full comparison can open.
+
+### Full Qwen checkpoint procedure
+
+The optional `--initial-qwen` check in [notebook_checkpoint.py](notebook_checkpoint.py)
+requires both A1c settings, all 173 optical pages and all three
+Qwen layers on exactly those pages in their original queue order.
+It covers 694 receipts. A missing page fails the check. It includes
+no Astra receipts in the digest and cannot release the comparison.
+The earlier checkpoints of 644 and 317 receipts still reproduce.
+
+```bash
+python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --initial-qwen > "$WORK/qwen.json"
+python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --initial-qwen --check "$WORK/qwen.json"
+```
+
+This specifies the procedure while the reader is still running.
