@@ -1530,6 +1530,11 @@ def main():
     p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
+    p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
+    p.add_argument("--brief", default="scholar_mend.md"); p.set_defaults(f=cmd_mend)
+    p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md"); p.set_defaults(f=cmd_mendref)
+    p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
+    p.add_argument("--after", help="the folder of the second referees (mendref)"); p.set_defaults(f=cmd_mendscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
 
@@ -2005,6 +2010,106 @@ def cmd_referee(a):
         json.dump([x["reader"] for x in done + out if x["planted"]], open(f"{a.dest}/planted.json", "w"))
     for k in sorted(T):
         print(f"{k}: {T[k]}")
+
+
+def _steps(f):
+    """The lines of a referee's steps.tsv, and those entered as not following from what they cite."""
+    st = [[y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f, encoding="utf-8", errors="replace") if l.count("\t") >= 3] if os.path.exists(f) else []
+    return st, [q for q in st if q[3].lower().startswith("no")]
+
+
+def cmd_mend(a):
+    """mend REF DEST: for every proof of REF whose referee marked a step (second or third brief: steps.tsv), a folder
+    DEST/readers/NAME for a mender: the proof, the pages, and under referee/ the referee's report, table and programs.
+    A folder with a planted error looks like the others."""
+    cfg = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config"); out = []; T = collections.Counter()
+    only = set(a.only.split(",")) if a.only else None
+    for x in json.load(open(f"{a.ref}/readers/index.json")):
+        src = f"{a.ref}/readers/{x['reader']}"; st, marked = _steps(f"{src}/steps.tsv")
+        if (only and x["reader"] not in only) or not os.path.exists(f"{src}/done.txt") or not st or (not marked and not a.all):
+            T["left out (not asked for, not handed in, or no marked step)"] += 1; continue
+        d = f"{a.dest}/readers/{x['reader']}"; os.makedirs(f"{d}/referee"); os.makedirs(f"{d}/checks")
+        for f in ("ITEM.md", "lecture_v3.md"):
+            shutil.copy(f"{src}/{f}", f"{d}/{f}")
+        for f in ("proof", "tools", "units", "tables"):
+            if os.path.isdir(f"{src}/{f}"):
+                shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True)
+        for f in ("report.md", "steps.tsv"):
+            shutil.copy(f"{src}/{f}", f"{d}/referee/{f}")
+        if os.path.isdir(f"{src}/checks"):
+            shutil.copytree(f"{src}/checks", f"{d}/referee/checks", symlinks=True)
+        shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
+        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief)); T["folders for menders"] += 1; T["marked steps handed back"] += len(marked)
+        T["folders with a planted error"] += bool(x.get("planted"))
+    json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+
+
+def cmd_mendref(a):
+    """mendref MEND DEST: a referee's folder for every mended proof: proof/answer.md is the mender's answer_v2.md,
+    proof/checks its programs; neither the first referee's files nor mend.tsv are in it."""
+    cfg = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config"); out = []; T = collections.Counter()
+    for x in json.load(open(f"{a.mend}/readers/index.json")):
+        src = f"{a.mend}/readers/{x['reader']}"
+        if not os.path.exists(f"{src}/done.txt") or not os.path.exists(f"{src}/answer_v2.md"):
+            T["not handed in"] += 1; continue
+        d = f"{a.dest}/readers/{x['reader']}"; os.makedirs(f"{d}/checks")
+        for f in ("ITEM.md", "lecture_v3.md"):
+            shutil.copy(f"{src}/{f}", f"{d}/{f}")
+        for f in ("proof", "tools", "units", "tables"):
+            if os.path.isdir(f"{src}/{f}"):
+                shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True)
+        shutil.copy(f"{src}/answer_v2.md", f"{d}/proof/answer.md")
+        if os.path.exists(f"{src}/checks/run_all.py"):        # the mender's programs replace the first reader's
+            shutil.rmtree(f"{d}/proof/checks", ignore_errors=True); shutil.copytree(f"{src}/checks", f"{d}/proof/checks", symlinks=True); T["with the mender's programs"] += 1
+        shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
+        out.append(dict(reader=x["reader"], of=x["of"], verdict=x.get("verdict"), planted=bool(x.get("planted")), flaw=x.get("flaw"), brief=a.brief, mended=True, marks_before=x["marks"]))
+        T["folders for second referees"] += 1
+    json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
+    if any(x["planted"] for x in out):
+        json.dump([x["reader"] for x in out if x["planted"]], open(f"{a.dest}/planted.json", "w"))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+
+
+def cmd_mendscore(a):
+    """What the menders did with the marks: answers by kind, marks without an answer, their programs on a rerun; with
+    --after, the marks of the second referees beside the marks handed back (--show prints the labels for the eye)."""
+    T = collections.Counter(); kinds = ("mended", "corrected", "struck", "kept")
+    after = {x["reader"]: x for x in json.load(open(f"{a.after}/readers/index.json"))} if a.after else {}
+    for x in json.load(open(f"{a.mend}/readers/index.json")):
+        d = f"{a.mend}/readers/{x['reader']}"; g = "planted" if x.get("planted") else "as handed in"; T[f"{g}: proofs"] += 1; T[f"{g}: marks handed back"] += len(x["marks"])
+        if not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/answer_v2.md"):
+            T[f"{g}: not handed in"] += 1; continue
+        rows = [[y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/mend.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 2] if os.path.exists(f"{d}/mend.tsv") else []
+        for q in rows:
+            k = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"{g}: lines of mend.tsv: {k}"] += 1
+            if len(q) >= 4:
+                T[f"{g}: lines of mend.tsv, the result rests on the step: {q[3].lower()[:3]}"] += 1
+        if a.rerun and os.path.exists(f"{d}/checks/run_all.py"):
+            try:
+                o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=d, capture_output=True, text=True, timeout=180).stdout
+            except subprocess.TimeoutExpired:
+                o = ""; T[f"{g}: programs that did not end in three minutes"] += 1
+            T[f"{g}: menders' checks on rerun: PASS"] += len(re.findall(r"^\S+ PASS", o, re.M)); T[f"{g}: menders' checks on rerun: FAIL"] += len(re.findall(r"^\S+ FAIL", o, re.M))
+        if a.show:
+            print(f"   {x['reader']}: marked before {x['marks']}" + (f"; planted at [{open(x['flaw'] + '/flaw.tsv', encoding='utf-8').read().split(chr(9))[0].strip()}]" if x.get("flaw") else ""))
+            for q in rows:
+                print(f"      [{q[0][:44]}] {q[1][:10]}: {q[2][:150]}")
+        if x["reader"] in after:
+            d2 = f"{a.after}/readers/{x['reader']}"; st, marked = _steps(f"{d2}/steps.tsv")
+            if not os.path.exists(f"{d2}/done.txt") or not st:
+                T[f"{g}: second referee not handed in"] += 1; continue
+            c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d2}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [""])
+            v = c[0].lower().strip("`* "); v = "does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording"
+            T[f"{g}: second referee: {v}"] += 1; T[f"{g}: second referee: steps listed"] += len(st); T[f"{g}: second referee: steps marked"] += len(marked)
+            T[f"{g}: marks handed back, of the proofs a second referee read"] += len(x["marks"]); T[f"{g}: second referee: proofs without a mark"] += not marked
+            if a.show:
+                print(f"      second referee: {v}; marked {[q[0][:44] for q in marked]}")
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.mend}/mendscore.json", "w"), indent=1)
 
 
 def cmd_refscore(a):
