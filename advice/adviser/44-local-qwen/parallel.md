@@ -164,3 +164,32 @@ changing the diplomatic text. The helper also replays an unchanged
 review, checks its parent and refuses to replace a saved revision.
 Validation checks structure and file identity. Readers must still
 visually check the manuscript. This helper has no generation path.
+
+### Page assignments and visual audit
+
+A fresh reader session again received a service interruption before
+saving A102. On resumption the two other positions A108 and A109
+have their own queue, with the same assigned reader, images and
+recording logic. Preserve this queue change and the initial failure
+in the session record. Never fill a missing first reading from local
+output or a later revision.
+
+In parallel two commissioned Astra readers started separate visual
+maps for the [six preselected pages](transfer.md#audit). Both were
+previously assigned other physical positions. One maps A052, A036
+and A005. The other maps B062, B021 and B038. Give them only the
+original page images, geometry and same writer examples. They have
+no access to the first readings for these pages, any local answers
+or keys. Record regions in reading order with original-pixel boxes
+and explicit proposal IDs, adding overlooked regions separately.
+Locate cancellations, marginalia, continuations, groups of shorthand
+signs and formulas. Leave uncertain divisions open. Mark the evidence
+for each region and keep the guide to each reader's fields.
+
+These private maps are `astra-visual-map-v1`, a separate source of
+visual observations by the same model. Keep them out of the first
+and contextual transcriptions, the primary comparison and all model
+inputs. Assign contextual review of the six pages to readers who
+have not mapped them. Preserve the maps unchanged for subsequent
+examination of both agreements and disagreements. No accuracy or
+human judgement is implied. The full comparison gate stays closed.
