@@ -16998,3 +16998,55 @@ built after the change; H63 has no amendment, so nothing it measures hangs on th
 
 **H62 is closed.**  21 answers on three manuscripts, 29 referee reports (12, 7, 10), no proof fallen, 17 status
 lines amended (2, 7, 8).  The report has the three-manuscript table under stage 8b.  Tests: 307 of 307.
+
+## H63, result: the search is used by every reader and changes no view; the registered count fails (26 Dec 2026, 22:50 UTC)
+
+Run as registered at 6d866d83, with the tool as corrected after the adviser's note 76 (f21620e9), remote equal
+to local before the first reader.  Three Opus readers (s01, s02, s03: the matters of g03, g04, g06), two at a
+time, then one Sonnet referee each.  Tool logs: no path outside a folder in any of the six.  Audit of the
+readers' records: `first.md` written before the first search in all three (calls 28/29, 10/11, 36/37 of the
+record), one state of `first.md` in each search log, no refused call, no direct read of the packed rows file,
+no reserved page asked for.  Tokens: readers 431,404 (the same matters without the tool: 440,729), referees
+322,451.
+
+**The registered expectation, point by point**
+
+1. *All three call the tool at least three times*: yes, 21, 21 and 9 logged calls (words 23, open 24, row 2,
+   formula 2).
+2. *At least six steps name a row of a page outside the units (baseline three)*: **no: two.**  The scorer
+   reads the columns "rows" and "where from".  The readers wrote what they found into the column "what it uses
+   that the page does not name" (a supplied step, which uses X, to be found at p. 68 r02).  Counted over every
+   column, for both arms by the same function: three before, eight now, six of them in s01; pages outside the
+   units named with a row: two before, eight now.  I did not foresee the column, and the registered count is
+   the one that decides.
+3. *Supplied steps fall by less than a fifth*: they do not fall (24 before, 25 now).
+4. *The same verdict word in at least two of three*: three of three (certainty 77, 88, 88 before; 76, 86, 88).
+5. *The referee confirms at least four in five of the cited rows*: of nine steps that cite a page outside the
+   units the referees find the rows say what is taken in eight (s01 six of seven, the seventh in part).
+
+**Decision rule**: the tool goes into the folders of stages 8 and 8b if two of three use it (three do), the
+row-named steps from outside at least double (by the registered count they do not), and the referee confirms
+four in five (yes).  So: **not the default**; `nextturn --search` stays as an option.  The scorer now prints
+the count over every column beside the registered one.
+
+**What the searches did**, from the three sections "What the search changed": no view of `first.md` changed.
+Most searches found what the reader expected or found nothing, and the nothing is the result: no principle of
+choice before p. 110 (the matter of p. 98), no consistency proof for the set theory (pp. 108 to 111), nothing
+after p. 40 on infinite systems of sentences.  Two steps gained a source, one its purpose (the schema of p.
+103), and a phrase standing on three pages explains a slip.  Referees: s01 stands with a gap (80; the reader
+named dependent choice where the page's correlation needs more or another order of the steps), s02 stands with
+a gap at S13 (75; the H62 referee of g04 also named S13), s03 stands (87), and again calls the status proposed
+for R097 the wrong word, as both referees of g06 did.
+
+**What I take from it.**  (a) On matters already argued once, a search buys precision of sources and negative
+findings at no cost in tokens, and no change of verdict.  Whether it changes a view where the first round left
+a reading open is not tested: these three were not chosen for that.  (b) The new thing in the folders is not
+the search but the two lines the brief asks beside it: one prediction about the ink that a blind reader can
+check, and the writer's strongest objection.  The three predictions are of the kind the loop is for (the
+argument says what the ink must show): an outline on p. 98 that must be the same as one on p. 110; a letter
+that must be absent at two places of p. 111 and present at a third; an outline on p. 40 that must pair with
+one of two on p. 38.  Checking them blind is the next experiment (H64), to be designed and registered before
+any reader runs.
+
+Published: `annotations/scholar_loop/ms2930/argue_search/` (answers, `first.md`, `search_log.tsv`) and
+`argue_search_referee_sonnet/`; the report has the section after stage 8b.  Tests: 307 of 307.

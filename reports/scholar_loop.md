@@ -415,6 +415,56 @@ only.
 Cost: 1927: readers 1,118,122, Sonnet referees 691,490, the Opus referee 118,050; 1,927,662 in all.  1934:
 readers 1,255,189, Sonnet referees 873,936, two Opus referees 213,195; 2,342,320 in all.
 
+### A search over the whole lecture for the readers of stage 8b: tried, not made the default (H63)
+
+Every reader of the loop has the running text of the whole manuscript in its folder, but without row names and
+without a way to ask it a question.  The trial gives the reader of an argued matter a small program
+(`config/scholar_search/search.py`; the idea and the two lists, rows near the page and rows elsewhere, are the
+adviser's, note 75) that finds rows by words, by the shape of a formula or by likeness to a row, and opens the
+rows of a page.  The reader must write its view before the first search (`first.md`; the tool does not run
+without it and logs every call), and its answer says what the search changed, gives one prediction about the
+ink that can be checked, and its own strongest objection.  Three matters of 1929/30 that had been argued
+without the tool (the answers g03, g04, g06 above) were argued again by three new Opus readers, each before a
+Sonnet referee who has the same tool and opens the rows a step cites.
+
+| | without the tool (H62) | with the tool (H63) |
+|---|---:|---:|
+| verdict word, the three matters | sound with a supplement; stated without proof; posed as a question | the same three |
+| certainty | 77, 88, 88 | 76, 86, 88 |
+| steps: on the page / from the lecture / supplied | 31 / 4 / 24 | 29 / 2 / 25 |
+| calls of the search | | 21, 21, 9 (words 23, open 24, row 2, formula 2) |
+| view of `first.md` changed by a search | | 0 of 3 |
+| steps that name a row of a page outside the units, in the columns "rows" and "where from" (the registered count) | 3 | 2 |
+| the same over every column of the table of steps | 3 | 8 (6 in one answer) |
+| pages outside the units named with a row | 2 | 8 |
+| of the steps that cite such a page, the referee finds the rows say what is taken | | 8 of 9 |
+| referee: stands / with a gap | 1 / 2 | 1 / 2 |
+| tokens, readers | 440,729 | 431,404 |
+
+By the measure registered beforehand the trial fails: I expected at least six steps that name a row from
+elsewhere and the count went from three to two.  The readers did use what they found, but they wrote the rows
+into the column that says what a step uses and the page does not name, where the registered count does not
+look; counted over all columns it is three against eight, and six of the eight are one reader's.  The
+decision rule was written for the registered count, so the tool stays an option (`nextturn --search ROWS`) and
+is not put into every folder.
+
+What the searches were good for, in the readers' own account (`answer.md`, "What the search changed"): no view
+changed.  They found what the reader expected, or found that the lecture has nothing: no principle of choice
+before p. 110 for the matter of p. 98, no proof of consistency for the set theory of pp. 108 to 111, nothing
+after p. 40 on infinite systems of sentences.  Two steps gained a source and one its purpose (the schema of
+p. 103 that the classes of p. 109 replace); a standing phrase found on three pages explains a slip of the pen.
+A reader with `whole.md` alone could have found all of it by reading 119 pages; with the tool it costs no more
+tokens than without.  The part of the trial that produced something new is not the search but the two things
+the brief asks beside it: each answer now names one place in the ink where a blind reader can prove it wrong,
+and the objection its writer finds strongest.
+
+*Controls on the trial itself.*  The view was written before the first search in all three records, and the
+file did not change afterwards (one state in each log); no reader read the packed rows file directly; no call
+was refused; no reserved page is in the rows file or in a log.  *Limits.*  Three matters, each already argued
+once by the same model without the tool; the count looked in two columns of six; one reader carries the wider
+count; both arms had the running text.  Cost: readers 431,404, referees 322,451; 753,855 in all.
+Files: `annotations/scholar_loop/ms2930/argue_search/` and `argue_search_referee_sonnet/`.
+
 ### Stage 9: the referee, and its control (H46 to H48)
 
 *In.*  The item, the pages with their photographs, and under `proof/` what the first reader handed in: the answer,

@@ -1,0 +1,21 @@
+words	Widerspruchsfreiheit widerspruchsfrei Mengenlehre	109	1	5	0b497670e933
+words	Widerspruch Axiomensystem erfüllbar	109	0	18	0b497670e933
+words	Aussonderungsaxiom Aussage Menge	109	37	19	0b497670e933
+open	102 r14 r26		0	0	0b497670e933
+open	103		0	0	0b497670e933
+open	104 r00 r14		0	0	0b497670e933
+open	81 r16 r26		0	0	0b497670e933
+open	88 r14 r30		0	0	0b497670e933
+open	89 r01 r17		0	0	0b497670e933
+open	120 r00 r14		0	0	0b497670e933
+open	92 r05 r14		0	0	0b497670e933
+words	Auswahl Auswahlaxiom Auswahlprinzip	110	1	0	0b497670e933
+words	Reduktion Stufe erste	108	9	24	0b497670e933
+words	Restmenge Komplementmenge Durchschnitt	110	3	6	0b497670e933
+open	123 r05 r20		0	0	0b497670e933
+open	122 r00 r12		0	0	0b497670e933
+words	Zahlentheorie Modell gedeutet Zahlen Deutung	109	10	32	0b497670e933
+words	unterscheiden verschieden Arten Dinge	108	21	19	0b497670e933
+formula	(Ex)(y)(y \varepsilon x \sim y \varepsilon a \& A(y))	109	2	6	0b497670e933
+words	Prädikate Mengen Formelvariable einsetzen Ersetzung	108	39	46	0b497670e933
+row	110 r12		42	133	0b497670e933

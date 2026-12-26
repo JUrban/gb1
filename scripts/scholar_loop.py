@@ -2031,6 +2031,9 @@ def cmd_nextscore(a):
                 if len(r) >= 4:
                     cp = [(n, w) for n, w in cited_pages(r[1] + " ; " + r[3]) if n not in mine]
                     T[f"{k}: steps that cite a page outside the reader's units"] += bool(cp); T[f"{k}: steps that cite a page outside the reader's units, with a row"] += any(w for _, w in cp)
+                    if re.match(r"S\d", r[0]):               # the same over every column: a reader may name the row where it says what a step uses (H63)
+                        ca = [(n, w) for n, w in cited_pages(" ; ".join(r[1:])) if n not in mine]
+                        T[f"{k}: steps that cite a page outside the reader's units, in any column"] += bool(ca); T[f"{k}: steps that cite a page outside the reader's units, in any column, with a row"] += any(w for _, w in ca)
                     outside |= {(x["reader"], n) for n, _ in cp}
         if os.path.exists(f"{d}/tools/search.py"):                 # H63: the search tool in the folder
             log = [l.rstrip("\n").split("\t") for l in open(f"{d}/search_log.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/search_log.tsv") else []

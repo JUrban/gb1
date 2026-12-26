@@ -1,0 +1,20 @@
+S1	yes	p038 r01-r03	yes	yes
+S2	yes	p038 r06-r10; K01	yes	yes
+S3	yes	p038 r11-r12; abundant as in p037 r13-r16 (closed system)	yes	yes
+S4	yes	p038 r12-r13; chain inference	yes	yes
+S5	yes	So (S4), with chains for a_{k+n}->a_k and the set {k+1} for a_{k+1}->a_k	yes	yes
+S6	yes	set {a0} satisfies the rest (reason supplied, as said)	yes	yes
+S7	yes	definition of abundant p037 r13-r16; closure of S2	yes	-
+S8	yes	one-premise descent; derivation finite	yes	-
+S9	yes	S8; closure of {a_n} has no a0	yes	-
+S10	yes	p038 r16-r22; p039 r01-r12; K07, K05 (proof in S15-S17 variant)	yes	yes
+S11	yes	p039 r19	yes	yes
+S12	yes	z between x and y; inabundant sentences are the one-premise a_x->a_y	yes	-
+S13	yes	p040 r01-r08; S15-S17	yes	yes
+S14	yes	p040 r09-r14 (noun read anew; shorthand not judged by me)	yes	yes
+S15	yes	enumeration of countably many elements	yes	-
+S16	yes	extension of witness sets; derivation finite; soundness p039 r01-r04	yes	-
+S17	yes	S15; for p38 only in the variant of answer.md (all elements above m as premises), which the table row omits	yes	-
+S18	yes	closure of the two sentence families	yes	-
+S19	yes	B generates T; soundness; S18	yes	-
+S20	yes	S18, S19; c never derived from a_i	yes	-

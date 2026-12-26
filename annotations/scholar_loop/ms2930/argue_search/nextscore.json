@@ -1,0 +1,102 @@
+{
+ "counts": {
+  "argue: readers": 3,
+  "argue: verdict: sound with a supplement": 1,
+  "argue: how established: hand proof, steps computed": 3,
+  "argue: certainty below 85": 1,
+  "argue: result lines whose status changes": 2,
+  "argue: with a reading at stake": 2,
+  "argue: tokens entered: keep": 8,
+  "argue: tokens entered: doubt": 6,
+  "argue: checks on my rerun: PASS": 34,
+  "argue: checks on my rerun: FAIL": 0,
+  "argue: readers whose rerun prints no line": 0,
+  "argue: with a table of steps": 3,
+  "argue: steps: from the lecture": 2,
+  "argue: steps that use what the page does not name": 31,
+  "argue: steps said to be on the page that name no row": 0,
+  "argue: steps checked: by program": 43,
+  "argue: steps: supplied": 25,
+  "argue: steps: on the page": 25,
+  "argue: steps checked: by hand": 11,
+  "argue: steps that cite a page outside the reader's units": 2,
+  "argue: steps that cite a page outside the reader's units, with a row": 2,
+  "argue: steps that cite a page outside the reader's units, in any column": 9,
+  "argue: steps that cite a page outside the reader's units, in any column, with a row": 8,
+  "argue: search: readers with the tool": 3,
+  "argue: search: readers who called it": 3,
+  "argue: search: readers with first.md": 3,
+  "argue: search: calls: words": 23,
+  "argue: search: calls: formula": 2,
+  "argue: search: calls: open": 24,
+  "argue: search: readers whose first.md changed between searches": 0,
+  "argue: search: steps from the lecture that name a row": 2,
+  "argue: verdict: stated without proof": 1,
+  "argue: certainty 85 to 94": 2,
+  "new status: stated, tested only": 1,
+  "argue: steps checked: not checked": 1,
+  "argue: search: calls: row": 2,
+  "argue: verdict: posed as a question": 1,
+  "new status: stated, proof supplied by a reader": 1,
+  "argue: steps: on the page, read anew": 4,
+  "argue: steps checked: another wording": 1,
+  "argue: pages outside the reader's units that are cited, counted once a reader": 3
+ },
+ "each": [
+  {
+   "reader": "s01",
+   "kind": "argue",
+   "units": [
+    "c24"
+   ],
+   "verdict": "sound with a supplement",
+   "certainty": 76,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 9,
+   "failed": 0,
+   "steps": {
+    "from the lecture": 1,
+    "supplied": 7,
+    "on the page": 12
+   }
+  },
+  {
+   "reader": "s02",
+   "kind": "argue",
+   "units": [
+    "c26",
+    "c27"
+   ],
+   "verdict": "stated without proof",
+   "certainty": 86,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 12,
+   "failed": 0,
+   "steps": {
+    "on the page": 7,
+    "supplied": 8,
+    "from the lecture": 1
+   }
+  },
+  {
+   "reader": "s03",
+   "kind": "argue",
+   "units": [
+    "c10"
+   ],
+   "verdict": "posed as a question",
+   "certainty": 88,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 13,
+   "failed": 0,
+   "steps": {
+    "on the page": 6,
+    "on the page, read anew": 4,
+    "supplied": 10
+   }
+  }
+ ]
+}

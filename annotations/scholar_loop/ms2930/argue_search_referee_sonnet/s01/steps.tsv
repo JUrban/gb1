@@ -1,0 +1,20 @@
+S1	yes	p96 r21, p97 r01-r04 (stated, not derived)	yes	yes
+S2	yes	function (v)B; nonempty domain	yes	-
+S3	yes	p98 r09-r13; notation p92 r04	yes	yes
+S4	yes	p98 r15-r16; p68 r02	yes	yes
+S5	yes	a principle of choice (act named on page)	yes: full choice over all triples; dependent choice (answer s.4, verdict) does not give this correlation	yes
+S6	yes	none (definition)	yes	yes
+S7	yes	assumption of no finite model, closure (S11)	yes	yes
+S8	yes	choice of names; the 2,3 case taken	yes	yes
+S9	yes	procedure	yes	yes
+S10	yes	S11	yes	yes
+S11	yes	induction on the matrix	yes	-
+S12	yes	otherwise k-zaehlig identisch	no: identity does not follow; needs satisfiable (S13) by S11	in part
+S13	yes	as r17	yes, with S11	-
+S14	yes	induction over stages (S15)	yes, with S15	yes
+S15	yes	S11, induction, no finite model	yes	-
+S16	yes	S15 (one thing per number)	yes	yes
+S17	yes	S18	yes	yes
+S18	yes	S15, S16, definition of the correlation	yes	-
+S19	yes	S1, S2, induction on all-signs; tuples	yes (S1 covers prenex form; S2 alone needs it)	-
+S20	yes	finite case; blow-up without identity; p94 r07-r09	yes	in part: p94 r08-r09 states that satisfiability passes to larger domains

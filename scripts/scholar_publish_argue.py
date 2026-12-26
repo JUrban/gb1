@@ -41,16 +41,18 @@ def main():
     tok = json.load(open(a.tokens)); os.makedirs(a.dest, exist_ok=False)
     idx = json.load(open(os.path.join(a.next, "readers", "index.json"))); rows = ["# reader, kind of item, section and number in open_v3.md, units, pages"]
     for x in idx:
-        copy_some(os.path.join(a.next, "readers", x["reader"]), os.path.join(a.dest, x["reader"]), ("ITEM.md", "answer.md", "steps.tsv", "verdict.tsv", "changes.tsv", "done.txt"))
+        copy_some(os.path.join(a.next, "readers", x["reader"]), os.path.join(a.dest, x["reader"]), ("ITEM.md", "answer.md", "steps.tsv", "verdict.tsv", "changes.tsv", "done.txt", "first.md", "search_log.tsv"))
         rows.append(f"{x['reader']}\t{x['kind']}\t({x['section']}) {x['number']}\t{', '.join(x['units'])}\t{', '.join(map(str, x['pages']))}")
     open(os.path.join(a.dest, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
     for f in ("nextscore.json", "results_amended.tsv"):
         if os.path.exists(os.path.join(a.next, f)):
             shutil.copyfile(os.path.join(a.next, f), os.path.join(a.dest, f))
     t = tok.get("readers", {})
+    search = ", and a search over the rows of the whole lecture (config/scholar_search/; first.md is the view written before the first search, search_log.tsv every call)" \
+        if idx and os.path.exists(os.path.join(a.next, "readers", idx[0]["reader"], "tools", "search.py")) else ""
     prov(a.dest, manuscript=a.manuscript, model=MODELS["opus"], stage="argue: one reader for each matter of the table of results that no program decides",
          brief="config/scholar_argue.md", registered_and_reported=a.entry, readers=len(idx),
-         readers_had="the item with the lines of the tables it cites, the ledger readers' folders of up to four units (pages, photographs, first reader, ledger, programs), the account, the tables, a checker",
+         readers_had="the item with the lines of the tables it cites, the ledger readers' folders of up to four units (pages, photographs, first reader, ledger, programs), the account, the tables, a checker" + search,
          sources=[os.path.relpath(os.path.abspath(a.next), HERE)], tokens=dict(readers=len(t), tokens=sum(t.values()), each=t, model=MODELS["opus"]))
     for spec in a.referee:
         name, folder, model = spec.split("=")
@@ -65,7 +67,7 @@ def main():
         t = tok.get(name, {})
         prov(dst, manuscript=a.manuscript, model=MODELS[model], stage="referee of an argued matter: every step against what it cites and against the page",
              brief="config/scholar_referee_argue.md", registered_and_reported=a.entry, readers=len(ridx),
-             readers_had="the item, the pages and photographs of its units, the account, the tables, and the first reader's answer, table of steps, verdict and programs",
+             readers_had="the item, the pages and photographs of its units, the account, the tables, and the first reader's answer, table of steps, verdict and programs" + (", the reader's first view and search log, and the same search" if search else ""),
              sources=[os.path.relpath(os.path.abspath(folder), HERE)], tokens=dict(readers=len(t), tokens=sum(t.values()), each=t, model=MODELS[model]))
     print("written:", a.dest, "and", len(a.referee), "referee folder(s)")
 

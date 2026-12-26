@@ -1,0 +1,16 @@
+S1	yes	p109 r27-r28	yes	yes
+S2	yes	p109 r29-r30	yes	yes
+S3	yes	p110 r03-r11	yes	yes
+S4	yes	p110 r12-r16	yes	yes
+S5	yes	p110 r18-r19	yes	yes
+S6	yes	p111 r03-r10	yes	yes
+S7	yes	p111 r11-r16; no A-clause in the range	yes	yes
+S8	yes	I (with 108 r22), II, III 1) 6), IV 2) as worded	yes	-
+S9	yes	S8, 109 r17 B(c), disjointness added	yes	-
+S10	yes	p102 r16 (= marked doubtful)	yes	yes
+S11	yes	III 3), 6), 8)	yes	-
+S12	yes	III 6), 7), 8)	yes	-
+S13	not decided	S11, S12, III, IV; induction	no: a=b & a eta M -> b eta M (p112 r05) is used unnamed; no step fixes a parameter (III 1) does it for A-things only); B = complement of A contradicts S8 as worded	-
+S14	yes	natural-number model, all classes	yes	-
+S15	yes	model of ZF with definable well-ordering	yes (a model from Con(ZF) also needs the completeness theorem, not named)	-
+S16	yes	S13, von Neumann, Goedel 1931	no: needs S13 with set parameters and set values spelled out (closable)	-

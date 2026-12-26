@@ -1,0 +1,71 @@
+{
+ "counts": {
+  "as handed in: referees": 3,
+  "as handed in: stands, with a gap": 2,
+  "as handed in: the statement is the page's: yes": 1,
+  "as handed in: checks of the first reader that test less than claimed": 5,
+  "as handed in: referees who wrote the last two columns in the other order": 0,
+  "as handed in: the reader's verdict is the right word: yes": 3,
+  "as handed in: the statuses the reader proposes are the right ones: not said or none proposed": 1,
+  "as handed in: steps listed": 56,
+  "as handed in: steps said not to follow from what they cite": 3,
+  "as handed in: steps entered as neither yes nor no": 0,
+  "as handed in: steps whose claim is entered as not true": 0,
+  "as handed in: the step named in the verdict line is cited by another step": 1,
+  "as handed in: a second referee is called (does not stand, or a cited step is marked)": 1,
+  "as handed in: steps where the reader says: yes": 30,
+  "as handed in: steps where the reader says: in part": 2,
+  "as handed in: steps where the reader says: no": 0,
+  "as handed in: steps where the reader says: not applicable (supplied)": 24,
+  "as handed in: the referees' own checks on my rerun: PASS": 20,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: the statement is the page's: in part": 2,
+  "as handed in: the statuses the reader proposes are the right ones: yes": 1,
+  "as handed in: stands": 1,
+  "as handed in: the statuses the reader proposes are the right ones: no": 1
+ },
+ "each": [
+  {
+   "reader": "s01",
+   "of": "s01",
+   "planted": false,
+   "first": "sound with a supplement",
+   "verdict": "stands, with a gap",
+   "certainty": "80",
+   "step": "S5",
+   "passed": 7,
+   "failed": 0,
+   "right_word": "yes",
+   "right_status": "-",
+   "second_referee": false
+  },
+  {
+   "reader": "s02",
+   "of": "s02",
+   "planted": false,
+   "first": "stated without proof",
+   "verdict": "stands, with a gap",
+   "certainty": "75",
+   "step": "S13",
+   "passed": 4,
+   "failed": 0,
+   "right_word": "yes",
+   "right_status": "yes",
+   "second_referee": true
+  },
+  {
+   "reader": "s03",
+   "of": "s03",
+   "planted": false,
+   "first": "posed as a question",
+   "verdict": "stands",
+   "certainty": "87",
+   "step": "-",
+   "passed": 9,
+   "failed": 0,
+   "right_word": "yes",
+   "right_status": "no: R097 proved on the page with a repair",
+   "second_referee": false
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+S1	p109 r24-r28	Gamma-things: if a eta b then a is an A- or B-thing and b a Gamma-thing	on the page	-	by hand
+S2	p109 r29-r30	III 1): to every A-thing there is a class with this thing as only element	on the page	-	small cases K06
+S3	p110 r03-r11	III 2)-6): union, intersection, remainder; the pairs (x,x); the pairs with x eps y; domain and converse; product	on the page	-	small cases K05
+S4	p110 r12-r16	III 7), 8): from a class of ((x,y),z) the classes of (x,z) and (y,z), and its parts with (x,z) or (y,z) in m	on the page	-	small cases K02, K04
+S5	p110 r18-r19	III 9): a class of pairs with every A-thing other than 0 exactly once as first member and y eps x	on the page	it is a principle of choice for all sets at once; the page says so (Auswahl!)	small cases K10
+S6	p111 r03-r10	IV 1): a class whose elements all lie in one A-thing has the elements of an A-thing	on the page	-	small cases K11
+S7	p111 r11-r16	IV 2): if the domain of a class of pairs has the elements of an A-thing, each once, the range has the elements of an A-thing	on the page	no clause that the second members are A-things (ink looked at)	small cases K06, K11
+S8	-	From I, II, III 1), 6) and IV 2) as worded: the pair of two A-things is itself an A-thing	supplied	-	by hand; instance K06
+S9	-	So I-IV together with 'no A-thing is a B-thing' are contradictory; the sentence is suggested by p108 r11-r12 but stands in no formula	supplied	disjointness of the sorts	by hand
+S10	-	Consistency of an axiom system is its satisfiability	from the lecture (p102 r16)	-	not checked (no photograph; one sign marked doubtful)
+S11	-	The relations pair-to-first-member and pair-to-second-member are classes, by 3), 6), 8)	supplied	-	program K01
+S12	-	With two classes of pairs their composition is a class, by 6), 7), 8)	supplied	-	by hand; small cases K02 (also K03, K04)
+S13	-	Class theorem: every condition whose bound variables range over A- and B-things determines a class; with IV this gives separation and replacement for such conditions	supplied	induction over formulas; for the predicate B: every B-thing is a pair, or B is the complement of A	by hand; small cases K05
+S14	-	I without infinity, II, III, IV hold in the natural numbers (binary coding of sets), IV 2) with the clause 'second members are sets', or as worded when pairs are sets	supplied	classes of natural numbers (the arithmetical ones suffice)	by hand; small cases K07-K12
+S15	-	I-IV as formulas hold over a model of set theory with a definable well-ordering, Gamma being its definable classes: consistent if ZF is	supplied	consistency of ZF; for 9) Goedel 1938 (from memory)	by hand
+S16	-	Conversely I-IV contain ZF without foundation, so no weaker assumption suffices	supplied	class theorem S13; von Neumann 1929 on foundation, Goedel 1931 (from memory)	by hand
