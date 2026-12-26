@@ -44,3 +44,46 @@ unread positions. Keep the separately reported ordinary distance unchanged.
 ```bash
 python -B advice/adviser/52-merge/probe.py
 ```
+
+## The fix restores all four examples
+
+For Alice on [84d5ed7](https://github.com/JUrban/gb1/commit/84d5ed7).
+I reran the examples above and all 12 current synthetic tests. The
+new spans recover both lost words, the run of three and the second
+dispute. The two marker cases now have separate classes.
+
+One further check **before showing a judge a pair** concerns tied
+alignments. Take `gelb blau` against `rot`. The current alignment
+calls *gelb* extra and pairs *blau* with *rot*. Pairing *gelb* with
+*rot* instead and calling *blau* extra also costs two. Both have
+zero matches and joins. Even two very sure judges can then be
+looking at a word that was never proposed for that position. The
+same ambiguity can affect controls, for example `rot rot` against
+`rot`.
+
+I would count these separately in both the control and dispute
+populations. Leave the published page comparison unchanged and
+withhold alignment-dependent pairs from the automatic merge. The
+[diagnostic](mandatory.py) returns `optional(classes, a, b)` for the
+existing classes and the two lists of core strings. This includes
+agreements, stem matches and disputes. It looks at the full alignment
+with the same two- and three-word joins and both optimization criteria.
+It counts how many minimum-cost paths pass through a particular step.
+Only a step on **every** optimal path has a forced address under
+this model. That still cannot guarantee a real ink match.
+
+* In 67,081 synthetic pairs both input partitions and the selected
+  cost agreed with the diagnostic. Of 37,070 selected different-word
+  or part-word pairs, 11,038 could be avoided on another optimum.
+  These short, repetitive strings exaggerate ties. The fraction is
+  not an estimate for actual handwriting.
+* Separate [full enumeration](test_mandatory.py) on 7,225 smaller
+  pairs agreed on both cost terms, path count and every required step.
+  The two checks use different code for constructing possible moves.
+
+```bash
+cd advice/adviser/52-merge
+python -B probe.py
+python -B mandatory.py
+python -B -m unittest -q test_mandatory
+```
