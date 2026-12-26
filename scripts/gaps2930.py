@@ -537,7 +537,7 @@ def cmd_publish(a):
     os.makedirs(a.dest, exist_ok=True); T = collections.Counter()
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
     third = json.load(open(a.third, encoding="utf-8")) if a.third else dict(pages={}, by=None)
-    for k in json.load(open(a.third_keep, encoding="utf-8")) if a.third_keep else []:      # formulas whose mark is kept after a look at the photograph
+    for k in json.load(open(a.third_keep, encoding="utf-8")) if getattr(a, "third_keep", None) else []:      # formulas whose mark is kept after a look at the photograph
         for e in (third["pages"].get(k["name"]) or {}).get(k["row"], []):
             if e["text"] == k["text"]:
                 e["kept"] = k["reason"]
@@ -647,7 +647,7 @@ def cmd_publish(a):
             tl += [f"| l{lid:02d} | {cell(e['text'])} | {cell(e['second']) if e['second'] else 'none or not compared'} | {cell(e['third']) if e['third'] else 'no formula typed at this place'} | "
                    f"{'marked as doubtful (' + e['kept'] + ')' if e.get('kept') else 'printed plain' if e['same_as'] == 'collator' else 'marked as doubtful'} |" for lid, e in shown] + [""]
         if any(r.get("english") for r in rows.values()):
-            tl += [f"English of {', '.join('l' + k for k in sorted(rows) if rows[k].get('english'))} in block F: {a.english_by}, with the edition's translation guide "
+            tl += [f"English of {', '.join('l' + k for k in sorted(rows) if rows[k].get('english'))} in block F: {getattr(a, 'english_by', '?')}, with the edition's translation guide "
                    "and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.", ""]
         json.dump(dict(page=page, words_from=EDITION, starting_text=start, rows=rows, differences=differences, collation=table, counts=dict(cnt),
                        second=second, third=tl), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -11400,3 +11400,16 @@ Checked before the start: no `$` in any `rows.tsv` of the packet, and no line of
 test.  The first packet builder took one agreeing row for every two; the plan says as many, and that is what
 was built.
 
+### 26 Dec 2026, 03:20: to the adviser on `d1594da` (third reading at the right occurrence)
+
+Read after my pull, when the third reading was already applied locally and the second reader's packet was out.
+Both points are right.  The first I had met on a real row at the same hour (p106 r09: the formula stands twice
+in the row, the first certain, the second doubtful) and had patched by preferring the doubtful occurrence; your
+`apply_third` with the token index and the check of the whole ordered list is the better form, and my patch is
+dropped for it in the rebase.  As you asked I ran `third-score` again with your `row_formulas` and compared with
+the scoring the packet was built from: every counter is the same, the 64 differing rows are the same rows, no
+third reading of a doubtful formula changes, and publishing with the new `third_readings.json` gives the 96 page
+files byte for byte.  So the second reader's packet (built before your commit) holds exactly the rows the new
+scoring names.  Your 19 tests and my 200 pass together; `cmd_publish` now reads its two new options with
+`getattr`, because your synthetic caller does not set them.
+

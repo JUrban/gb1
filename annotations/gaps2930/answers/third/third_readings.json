@@ -4,6 +4,7 @@
   "p011": {
    "15": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{B}(- - -)$",
      "second": "$\\mathfrak{B} ( - - - )$",
      "third": "$\\mathfrak{B} (- - -)$",
@@ -11,6 +12,7 @@
      "cert": 75
     },
     {
+     "token_index": 1,
      "text": "$\\vdots$",
      "second": null,
      "third": null,
@@ -20,6 +22,7 @@
    ],
    "16": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{K}(---)$",
      "second": "$\\mathfrak{C} ( - - - )$",
      "third": "$\\mathfrak{K} (- - -)$",
@@ -31,6 +34,7 @@
   "p012": {
    "15": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{S}_n = \\dots$",
      "second": "$\\mathfrak{S} _n = -$",
      "third": "$\\mathfrak{S}_n = -$",
@@ -42,6 +46,7 @@
   "p013": {
    "21": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{S}_1: \\Delta$",
      "second": "$\\mathfrak{S}_1 : \\triangle$",
      "third": "$\\mathfrak{S}_1 : \\triangle$",
@@ -51,6 +56,7 @@
    ],
    "22": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{S}_2: \\Delta$",
      "second": "$\\mathfrak{S}_2 : \\triangle$",
      "third": "$\\mathfrak{S}_2 : \\triangle$",
@@ -60,6 +66,7 @@
    ],
    "23": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{S}_3: \\Delta$",
      "second": "$\\mathfrak{S}_3 : \\triangle$",
      "third": "$\\mathfrak{S}_3 : \\triangle$",
@@ -71,6 +78,7 @@
   "p015": {
    "03": [
     {
+     "token_index": 0,
      "text": "$\\& (\\gamma \\vee - -) - \\& (\\zeta \\vee \\overline{A} \\vee \\overline{B} \\vee \\overline{C})$",
      "second": "$\\,\\&\\, (\\gamma \\lor - - ) \\,\\&\\, (\\zeta \\lor \\overline{A} \\lor \\overline{B} \\lor \\overline{C})$",
      "third": "$\\& (\\gamma \\lor - -) - \\& (\\zeta \\lor \\overline{A} \\lor \\overline{B} \\lor \\overline{C})$",
@@ -80,6 +88,7 @@
    ],
    "06": [
     {
+     "token_index": 1,
      "text": "$\\varphi(w, w, w) = \\zeta$",
      "second": "$\\vdots$",
      "third": null,
@@ -91,6 +100,7 @@
   "p016": {
    "17": [
     {
+     "token_index": 0,
      "text": "$(A / B / C) / \\{(D / (D / D)) / (E / B / (A / E / A / E))\\}$",
      "second": "$(A | B | C) | \\{ (D | (D | D)) | (E | B | (A | E | A | E)) \\}$",
      "third": "$(A/B/C) / \\{(D/(D/D)) / (E/B/(A/E / A/E))\\}$",
@@ -100,6 +110,7 @@
    ],
    "19": [
     {
+     "token_index": 0,
      "text": "$\\{(A \\to (B \\to A)) \\to [((\\overline{C} \\to (Q \\to \\overline{P})) \\to \\{(C \\to (Q \\to R)) \\to ((P \\to Q) \\to (P \\to R))\\}) \\to T]\\} \\to$",
      "second": "$\\{ (A \\to (B \\to A)) \\to [(((\\overline{C} \\to (Q \\to \\overline{P})) \\to \\{ (C \\to (Q \\to R)) \\to ((P \\to Q) \\to (P \\to R)) \\}) \\to T] \\} \\to$",
      "third": "$\\{(A \\to (B \\to A)) \\to [((\\overline{C} \\to (Q \\to \\overline{P})) \\to \\{((C \\to (Q \\to R)) \\to ((P \\to Q) \\to (P \\to R)))\\}) \\to T]\\} \\to (U \\to T)$",
@@ -111,6 +122,7 @@
   "p019": {
    "05": [
     {
+     "token_index": 3,
      "text": "$C, D, \\mathfrak{U}, \\mathfrak{V}$",
      "second": "$C, D, \\mathfrak{U}, \\mathfrak{V}$",
      "third": "$\\mathfrak{C}, \\mathfrak{D}, \\mathfrak{U}, \\mathfrak{V}$",
@@ -120,6 +132,7 @@
    ],
    "08": [
     {
+     "token_index": 1,
      "text": "$\\mathfrak{F}$",
      "second": "$F$",
      "third": "$\\mathfrak{F}$",
@@ -127,6 +140,7 @@
      "cert": 78
     },
     {
+     "token_index": 3,
      "text": "$D$",
      "second": "$D$",
      "third": "$\\mathfrak{D}$",
@@ -134,6 +148,7 @@
      "cert": 78
     },
     {
+     "token_index": 6,
      "text": "$C$",
      "second": "$C$",
      "third": "$\\mathfrak{C}$",
@@ -141,6 +156,7 @@
      "cert": 78
     },
     {
+     "token_index": 8,
      "text": "$\\mathfrak{V}$",
      "second": "$\\mathfrak{V}$",
      "third": "$\\mathfrak{V}$",
@@ -152,6 +168,7 @@
   "p020": {
    "03": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{C} \\to (\\mathfrak{C} \\to \\mathfrak{F})$",
      "second": "$L \\to (L \\to F)$",
      "third": "$\\mathfrak{L} \\to (\\mathfrak{L} \\to \\mathfrak{F})$",
@@ -163,6 +180,7 @@
   "p021": {
    "07": [
     {
+     "token_index": 0,
      "text": "$A \\to (\\overline{A} \\to B)$",
      "second": "$A \\to (\\overline{A} \\to B)$",
      "third": "$A \\to (\\overline{A} \\to B)$",
@@ -174,6 +192,7 @@
   "p022": {
    "03": [
     {
+     "token_index": 0,
      "text": "$A \\to (B \\to A)$",
      "second": "$A \\to (B \\to A)$",
      "third": "$A \\to (B \\to A)$",
@@ -185,6 +204,7 @@
   "p029": {
    "16": [
     {
+     "token_index": 0,
      "text": "$= \\{ 0 - A = 0$",
      "second": "$= \\{ \\; 0 - A \\quad = 0$",
      "third": "$= {\\rm Max}: \\left\\{ \\begin{array}{l} (A - B) - A \\\\ 0 - A \\\\ 0 \\end{array} \\right. = 0$",
@@ -196,6 +216,7 @@
   "p035": {
    "11": [
     {
+     "token_index": 0,
      "text": "$A \\to (B \\to (E \\to (F \\to T)))$",
      "second": "$A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$",
      "third": "$A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$",
@@ -205,6 +226,7 @@
    ],
    "12": [
     {
+     "token_index": 0,
      "text": "$B \\to (C \\to (D \\to S))$",
      "second": "$B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$",
      "third": "$B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$",
@@ -214,6 +236,7 @@
    ],
    "13": [
     {
+     "token_index": 0,
      "text": "$A \\to (B \\to R)$",
      "second": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$",
      "third": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$",
@@ -221,6 +244,7 @@
      "cert": 90
     },
     {
+     "token_index": 2,
      "text": "$= \\mathfrak{K}$",
      "second": "$= \\mathfrak{K}$",
      "third": "$= \\mathfrak{K}$",
@@ -230,6 +254,7 @@
    ],
    "14": [
     {
+     "token_index": 0,
      "text": "$R \\to (S \\to (T \\to (U \\to V)))$",
      "second": "$R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$",
      "third": "$R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$",
@@ -239,6 +264,7 @@
    ],
    "15": [
     {
+     "token_index": 22,
      "text": "$\\mathfrak{P}_{10}$",
      "second": null,
      "third": null,
@@ -248,6 +274,7 @@
    ],
    "16": [
     {
+     "token_index": 2,
      "text": "$\\mathfrak{P}_{11}$",
      "second": null,
      "third": null,
@@ -257,6 +284,7 @@
    ],
    "24": [
     {
+     "token_index": 4,
      "text": "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$",
      "second": "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$",
      "third": "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$",
@@ -268,6 +296,7 @@
   "p036": {
    "26": [
     {
+     "token_index": 0,
      "text": "$c d \\to t$",
      "second": "$c d \\to t$",
      "third": "$a\\,b \\to r$",
@@ -275,6 +304,7 @@
      "cert": 75
     },
     {
+     "token_index": 1,
      "text": "$a b c d \\to d$",
      "second": "$a b c d \\to d$",
      "third": "$a\\,b\\,c\\,d \\to d$",
@@ -284,6 +314,7 @@
    ],
    "32": [
     {
+     "token_index": 0,
      "text": "$a b c d \\to d$",
      "second": "$a b c d \\to d$",
      "third": "$a\\,b\\,c\\,d \\to d$",
@@ -295,6 +326,7 @@
   "p038": {
    "02": [
     {
+     "token_index": 0,
      "text": "$a_0 \\to a_k$",
      "second": "$a_0 \\to a_k : \\quad a_{k+1} \\to a_k$",
      "third": "$a_0 \\to a_k$",
@@ -302,6 +334,7 @@
      "cert": 92
     },
     {
+     "token_index": 2,
      "text": "$a_{k+1} \\to a_k$",
      "second": null,
      "third": "$a_{k+1} \\to a_k$",
@@ -311,6 +344,7 @@
    ],
    "07": [
     {
+     "token_index": 1,
      "text": "$a_{k+n} \\to a_k$",
      "second": null,
      "third": "$a_{k+n} \\to a_k$",
@@ -320,6 +354,7 @@
    ],
    "22": [
     {
+     "token_index": 0,
      "text": "$a_0 \\dots a_{k-1} \\to a_k$",
      "second": "$a_0 \\dots a_{k-1} \\to a_k$",
      "third": "$a_0 \\dots a_{k-1} \\to a_k$",
@@ -331,6 +366,7 @@
   "p039": {
    "17": [
     {
+     "token_index": 0,
      "text": "$a_{\\frac{3}{4}} \\to a$",
      "second": "$a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$",
      "third": "$a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$",
@@ -342,6 +378,7 @@
   "p042": {
    "12": [
     {
+     "token_index": 0,
      "text": "$A = w, \\ B = a$",
      "second": "$A = w, B = a, C = b$",
      "third": "$A = w, B = a, C = b$",
@@ -351,6 +388,7 @@
    ],
    "13": [
     {
+     "token_index": 1,
      "text": "$a \\to (b \\to a \\& b)$",
      "second": null,
      "third": null,
@@ -362,6 +400,7 @@
   "p044": {
    "03": [
     {
+     "token_index": 0,
      "text": "$u v w r f k s \\to s$",
      "second": "$\\underline{u v w r f k s \\to s}$",
      "third": "$u v w r f k s \\to s$",
@@ -371,6 +410,7 @@
    ],
    "06": [
     {
+     "token_index": 0,
      "text": "$k u v w \\to r$",
      "second": "$\\underline{k u v w \\to r}$",
      "third": "$\\underline{k u v w \\to r}$",
@@ -380,6 +420,7 @@
    ],
    "12": [
     {
+     "token_index": 0,
      "text": "$\\to k$",
      "second": null,
      "third": null,
@@ -389,6 +430,7 @@
    ],
    "13": [
     {
+     "token_index": 0,
      "text": "$g i \\to k$",
      "second": "$\\underline{g i \\to k}$",
      "third": "$\\underline{g i \\to k}$",
@@ -398,6 +440,7 @@
    ],
    "15": [
     {
+     "token_index": 0,
      "text": "$h \\to$",
      "second": null,
      "third": null,
@@ -407,6 +450,7 @@
    ],
    "16": [
     {
+     "token_index": 0,
      "text": "$g h \\to f$",
      "second": "$\\underline{g h \\to f}$",
      "third": "$\\underline{g h \\to f}$",
@@ -418,6 +462,7 @@
   "p046": {
    "07": [
     {
+     "token_index": 0,
      "text": "$+(A)$",
      "second": "$\\underline{+(A)}$",
      "third": "$+ (A)$",
@@ -427,6 +472,7 @@
    ],
    "16": [
     {
+     "token_index": 0,
      "text": "$A \\to B \\mid A \\to \\overline{B}$",
      "second": "$\\underline{A \\to B} \\mid \\underline{A \\to \\overline{B}}$",
      "third": "$A \\to B$",
@@ -436,6 +482,7 @@
    ],
    "24": [
     {
+     "token_index": 0,
      "text": "$II \\ III \\ M P \\ P M \\ M P \\ P M$",
      "second": "$M P \\quad P M \\quad M P \\quad P M$",
      "third": "$M P$",
@@ -447,6 +494,7 @@
   "p047": {
    "20": [
     {
+     "token_index": 7,
      "text": "$A \\vee M \\ +(B \\& M)$",
      "second": "$M$",
      "third": "$\\{A \\vee M, +(B \\& M)\\}$",
@@ -454,6 +502,7 @@
      "cert": 88
     },
     {
+     "token_index": 8,
      "text": "$+(A \\& M) \\ +(B \\& M)$",
      "second": null,
      "third": "$\\{+(A \\& M), +(B \\& M)\\}$",
@@ -463,6 +512,7 @@
    ],
    "22": [
     {
+     "token_index": 0,
      "text": "$+(A \\& M)$",
      "second": "$A, B$",
      "third": "$+ (A \\& \\overline{M})$",
@@ -472,6 +522,7 @@
    ],
    "23": [
     {
+     "token_index": 0,
      "text": "$+(B \\& \\overline{M})$",
      "second": "$+(A \\& M), +(B \\& \\overline{M})$",
      "third": "$+ (B \\& \\overline{M})$",
@@ -483,6 +534,7 @@
   "p049": {
    "11": [
     {
+     "token_index": 0,
      "text": "$\\overline{\\overline{M} \\to \\overline{P}}$",
      "second": "$\\overline{\\overline{M} \\to \\overline{P}}$",
      "third": "$\\overline{M} \\to \\overline{P}$",
@@ -490,6 +542,7 @@
      "cert": 75
     },
     {
+     "token_index": 1,
      "text": "$\\overline{M} \\to \\overline{P}$",
      "second": "$\\overline{M} \\to \\overline{P}$",
      "third": "$\\overline{M} \\to \\overline{P}$",
@@ -499,6 +552,7 @@
    ],
    "16": [
     {
+     "token_index": 2,
      "text": "$\\overline{S \\to \\overline{P}}$",
      "second": "$a e e$",
      "third": "$\\underline{+ (S \\& \\overline{M})}$",
@@ -508,6 +562,7 @@
    ],
    "24": [
     {
+     "token_index": 0,
      "text": "$\\overline{M} \\to \\overline{S}$",
      "second": "$M \\to P$",
      "third": "$M \\to P$",
@@ -517,6 +572,7 @@
    ],
    "31": [
     {
+     "token_index": 0,
      "text": "$M \\to S$",
      "second": "$M \\to S$",
      "third": "$\\underline{M \\to S}$",
@@ -524,6 +580,7 @@
      "cert": 78
     },
     {
+     "token_index": 1,
      "text": "$M \\to S$",
      "second": "$\\overline{+(S \\& P)}$",
      "third": "$+ (S \\& P)$",
@@ -531,6 +588,7 @@
      "cert": 78
     },
     {
+     "token_index": 2,
      "text": "$\\overline{+(S \\& P)}$",
      "second": "$M \\to S$",
      "third": "$\\underline{M \\to S}$",
@@ -542,6 +600,7 @@
   "p050": {
    "05": [
     {
+     "token_index": 1,
      "text": "$\\overline{P} \\to \\overline{M}$",
      "second": null,
      "third": "$\\overline{P} \\to \\overline{M}$",
@@ -551,6 +610,7 @@
    ],
    "06": [
     {
+     "token_index": 2,
      "text": "$\\overline{M} \\to \\overline{S}$",
      "second": "$\\overline{S \\to P}$",
      "third": "$S \\to P$",
@@ -558,6 +618,7 @@
      "cert": 82
     },
     {
+     "token_index": 3,
      "text": "$\\overline{S \\to P}$",
      "second": "$M \\to \\overline{S}$",
      "third": "$\\underline{M \\to \\overline{S}}$",
@@ -565,6 +626,7 @@
      "cert": 82
     },
     {
+     "token_index": 7,
      "text": "$M \\to \\overline{S}$",
      "second": "$\\overline{M} \\to \\overline{S}$",
      "third": "$\\underline{\\overline{M} \\to \\overline{S}}$",
@@ -574,6 +636,7 @@
    ],
    "11": [
     {
+     "token_index": 0,
      "text": "$\\overline{+(S \\& \\overline{P})}$",
      "second": "$\\overline{+(S \\& \\overline{P})}$",
      "third": "$+ (S \\& \\overline{P})$",
@@ -583,6 +646,7 @@
    ],
    "14": [
     {
+     "token_index": 0,
      "text": "$\\overline{+(S \\& P)}$",
      "second": null,
      "third": "$+ (S \\& P)$",
@@ -592,6 +656,7 @@
    ],
    "24": [
     {
+     "token_index": 0,
      "text": "$\\overline{+(S \\& P)}$",
      "second": null,
      "third": "$+ (S \\& P)$",
@@ -601,6 +666,7 @@
    ],
    "27": [
     {
+     "token_index": 1,
      "text": "$-(M \\& \\overline{P}), -(M \\& S \\& \\overline{P})$",
      "second": null,
      "third": null,
@@ -610,6 +676,7 @@
    ],
    "28": [
     {
+     "token_index": 0,
      "text": "$-(S \\& \\overline{M}), -(\\overline{M} \\& S \\& \\overline{P})$",
      "second": "$-(M \\& \\overline{P})$",
      "third": "$- (M \\& \\overline{P})$",
@@ -621,6 +688,7 @@
   "p051": {
    "11": [
     {
+     "token_index": 0,
      "text": "$-(A \\& \\overline{B})$",
      "second": "$\\overline{+(A \\& \\overline{B})}$",
      "third": "$\\underline{+ (A)}$",
@@ -628,6 +696,7 @@
      "cert": 80
     },
     {
+     "token_index": 1,
      "text": "$\\overline{+(A \\& \\overline{B})}$",
      "second": "$-(A \\& \\overline{B})$",
      "third": "$\\underline{- (A \\& \\overline{B})}$",
@@ -637,6 +706,7 @@
    ],
    "12": [
     {
+     "token_index": 0,
      "text": "$\\overline{-(A \\& B)}$",
      "second": "$\\overline{-(A \\& B)}$",
      "third": "$\\underline{- A}$",
@@ -644,6 +714,7 @@
      "cert": 78
     },
     {
+     "token_index": 2,
      "text": "$+(A \\& B)$",
      "second": "$+(A \\& B)$",
      "third": "$- (A \\& B)$",
@@ -653,6 +724,7 @@
    ],
    "13": [
     {
+     "token_index": 0,
      "text": "$\\overline{-(A)}$",
      "second": "$\\overline{-(A)}$",
      "third": "$- (A)$",
@@ -662,6 +734,7 @@
    ],
    "14": [
     {
+     "token_index": 0,
      "text": "$\\overline{+ A}$",
      "second": "$\\overline{+A}$",
      "third": "$+ A$",
@@ -673,6 +746,7 @@
   "p055": {
    "04": [
     {
+     "token_index": 1,
      "text": "$Zw(a,b,c) \\to Zw(c,b,a)$",
      "second": "$(A) \\quad Zw(a,b,c) \\to Zw(c,b,a)$",
      "third": "$Zw(a, b, c) \\to Zw(c, b, a)$",
@@ -682,6 +756,7 @@
    ],
    "05": [
     {
+     "token_index": 1,
      "text": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$",
      "second": "$(B) \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c) \\vee Zw(ca,b)$",
      "third": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c) \\vee Zw(c a, b)$",
@@ -691,6 +766,7 @@
    ],
    "07": [
     {
+     "token_index": 1,
      "text": "$a \\neq b \\& b \\neq c \\& c \\neq a$",
      "second": "$(C) \\quad a \\neq b \\& b \\neq c \\& c \\neq a$",
      "third": "$a \\neq b \\& b \\neq c \\& c \\neq a$",
@@ -700,6 +776,7 @@
    ],
    "09": [
     {
+     "token_index": 1,
      "text": "$Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
      "second": "$(D) \\quad Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
      "third": "$Zw(a, b, c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
@@ -709,6 +786,7 @@
    ],
    "10": [
     {
+     "token_index": 1,
      "text": "$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$",
      "second": "$(9) \\quad a \\neq b \\& b \\neq c \\& a \\neq c \\& c \\neq d \\& a \\neq d \\& b \\neq d$",
      "third": "$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$",
@@ -718,6 +796,7 @@
    ],
    "18": [
     {
+     "token_index": 1,
      "text": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$",
      "second": "$(B') \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c)$",
      "third": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c)$",
@@ -727,6 +806,7 @@
    ],
    "22": [
     {
+     "token_index": 1,
      "text": "$Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
      "second": "$(C') \\quad Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
      "third": "$Zw(a, b, c) \\to \\overline{Zw(a, c, b)}$",
@@ -736,6 +816,7 @@
    ],
    "24": [
     {
+     "token_index": 1,
      "text": "$\\overline{Zw(a,b,a)}$",
      "second": "$(D') \\quad \\overline{Zw(a,b,a)}$",
      "third": "$\\overline{Zw(a, b, a)}$",
@@ -745,6 +826,7 @@
    ],
    "25": [
     {
+     "token_index": 1,
      "text": "$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$",
      "second": "$(9') \\quad a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{ Zw(a,b,c)$",
      "third": "$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a, b, c)$",
@@ -756,6 +838,7 @@
   "p056": {
    "13": [
     {
+     "token_index": 0,
      "text": "$c = d \\& Zw(c,b,a) \\to Zw(d,b,a)$",
      "second": "$\\underline{c = d \\& Zw(c,b,a) \\to Zw(d,b,a)}$",
      "third": "$c = d \\& Zw(c, b, a) \\to Zw(d, b, a)$",
@@ -767,6 +850,7 @@
   "p057": {
    "03": [
     {
+     "token_index": 0,
      "text": "$a \\neq b \\& \\dots \\& Zw(b,a,d) \\& \\overline{Zw(b,a,c)} \\to Zw(c,a,d)$",
      "second": "$a \\neq b \\& \\dots \\& Zw b,a,d) \\& \\overline{Zw(b,a,c)} \\to Zw(c,a,d)$",
      "third": "$a \\neq b \\& \\dots \\& Zw b,a,d) \\& \\overline{Zw(b,a,c)} \\to Zw(c,a,d)$",
@@ -778,6 +862,7 @@
   "p058": {
    "06": [
     {
+     "token_index": 5,
      "text": "$\\mathfrak{A}(a)$",
      "second": "$a$",
      "third": "$a \\mathfrak{A}(a)$",
@@ -787,6 +872,7 @@
    ],
    "24": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{A} \\to \\mathfrak{B}(a) \\qquad \\mathfrak{U} \\to \\mathfrak{V} \\to \\mathfrak{B}(a)$",
      "second": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$",
      "third": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$",
@@ -796,6 +882,7 @@
    ],
    "25": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{A} \\to (x)\\mathfrak{B}(x) \\qquad \\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$",
      "second": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
      "third": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
@@ -805,6 +892,7 @@
    ],
    "26": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x)\\mathfrak{B}(x)$",
      "second": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x) \\mathfrak{B}(x)$",
      "third": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x) \\mathfrak{B}(x)$",
@@ -814,6 +902,7 @@
    ],
    "27": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x)\\mathfrak{B}(x))$",
      "second": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x) \\mathfrak{B}(x))$",
      "third": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x) \\mathfrak{B}(x))$",
@@ -825,6 +914,7 @@
   "p059": {
    "06": [
     {
+     "token_index": 1,
      "text": "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
      "second": "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
      "third": "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
@@ -834,6 +924,7 @@
    ],
    "09": [
     {
+     "token_index": 0,
      "text": "$\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$",
      "second": "$\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$",
      "third": "$= \\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$",
@@ -845,6 +936,7 @@
   "p061": {
    "13": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
      "second": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
      "third": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
@@ -852,6 +944,7 @@
      "cert": 92
     },
     {
+     "token_index": 2,
      "text": "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
      "second": null,
      "third": "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
@@ -863,6 +956,7 @@
   "p066": {
    "17": [
     {
+     "token_index": 0,
      "text": "$y$",
      "second": null,
      "third": "$y$",
@@ -870,6 +964,7 @@
      "cert": 65
     },
     {
+     "token_index": 4,
      "text": "$C(b)$",
      "second": "$\\mathfrak{B}(b)$",
      "third": "$\\mathfrak{B}(b)$",
@@ -879,6 +974,7 @@
    ],
    "23": [
     {
+     "token_index": 4,
      "text": "$\\mathfrak{B}^*(a)$",
      "second": null,
      "third": null,
@@ -888,6 +984,7 @@
    ],
    "24": [
     {
+     "token_index": 1,
      "text": "$x$",
      "second": "$x$",
      "third": "$x$",
@@ -895,6 +992,7 @@
      "cert": 72
     },
     {
+     "token_index": 3,
      "text": "$y$",
      "second": "$y$",
      "third": "$y$",
@@ -906,6 +1004,7 @@
   "p070": {
    "02": [
     {
+     "token_index": 9,
      "text": "$x, y, z$",
      "second": "$x,y,z$",
      "third": "$x, y, z$",
@@ -917,6 +1016,7 @@
   "p072": {
    "22": [
     {
+     "token_index": 1,
      "text": "$A(a) \\to (B \\to (Ex)(A(x) \\& B))$",
      "second": "$A(a) \\to (B \\to (Ex) (A(x) \\& B))$",
      "third": "$A(a) \\to (B \\to (Ex)(A(x) \\& B))$",
@@ -928,6 +1028,7 @@
   "p076": {
    "22": [
     {
+     "token_index": 3,
      "text": "$\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$",
      "second": null,
      "third": "$\\mathfrak{A} \\lor (x) \\mathfrak{B}(x)$",
@@ -939,6 +1040,7 @@
   "p078": {
    "06": [
     {
+     "token_index": 0,
      "text": "$(x)(A(x) \\to B(x)) \\to ((x) A(x) \\to (x) B(x))$",
      "second": "$(x) (A(x) \\to B(x))$",
      "third": "$(x)(A(x) \\to B(x))$",
@@ -948,6 +1050,7 @@
    ],
    "07": [
     {
+     "token_index": 0,
      "text": "$\\to ((Ex) A(x) \\to (Ex) B(x))$",
      "second": "$\\to ((x) A(x) \\to (x) B(x))$",
      "third": "$\\to ((x) A(x) \\to (x) B(x))$",
@@ -959,6 +1062,7 @@
   "p081": {
    "15": [
     {
+     "token_index": 0,
      "text": "$(z)(u)$",
      "second": "$(z)(u)$",
      "third": "$({\\it Pu}(x) \\& {\\it Pu}(y) \\to (Ez)({\\it Inc}(x,z) \\& {\\it Inc}(y,z)))$",
@@ -970,6 +1074,7 @@
   "p082": {
    "01": [
     {
+     "token_index": 0,
      "text": "$(x)A(x) \\to A(a)$",
      "second": "$(x)A(x) \\to A(a)$",
      "third": "$(x) A(x) \\to A(a)$",
@@ -977,6 +1082,7 @@
      "cert": 72
     },
     {
+     "token_index": 4,
      "text": "$A \\to A$",
      "second": "$A \\to A$",
      "third": "$A \\to A$",
@@ -988,6 +1094,7 @@
   "p086": {
    "05": [
     {
+     "token_index": 0,
      "text": "$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$",
      "second": "$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$",
      "third": "$\\& (\\overline{A_{13}} \\lor \\overline{A_{32}} \\lor A_{12})$",
@@ -997,6 +1104,7 @@
    ],
    "07": [
     {
+     "token_index": 0,
      "text": "$\\vdots$",
      "second": "$\\vdots$",
      "third": "$\\vdots$",
@@ -1006,6 +1114,7 @@
    ],
    "12": [
     {
+     "token_index": 0,
      "text": "$\\vdots$",
      "second": "$\\vdots$",
      "third": "$\\vdots$",
@@ -1017,6 +1126,7 @@
   "p087": {
    "04": [
     {
+     "token_index": 0,
      "text": "$A_{rs}$",
      "second": "$A_{r\\sigma}$",
      "third": "$A_{r\\sigma}$",
@@ -1024,6 +1134,7 @@
      "cert": 85
     },
     {
+     "token_index": 7,
      "text": "$s = r+1$",
      "second": "$\\sigma = r+1$",
      "third": "$\\sigma = r+1$",
@@ -1033,6 +1144,7 @@
    ],
    "14": [
     {
+     "token_index": 3,
      "text": "$A_{r+1,1}, A_{r+1,2}, \\dots$",
      "second": "$A_{r+1,1}$",
      "third": "$A_{r+1,1}$",
@@ -1040,6 +1152,7 @@
      "cert": 90
     },
     {
+     "token_index": 5,
      "text": "$A_{r+1,r+1}$",
      "second": "$A_{r+1,2}, \\dots, A_{r+1,r+1}$",
      "third": "$A_{r+1,2}, \\dots, A_{r+1,r+1}$",
@@ -1051,6 +1164,7 @@
   "p092": {
    "18": [
     {
+     "token_index": 3,
      "text": "$\\tilde{\\mathfrak{A}}_1 \\& \\dots \\& \\tilde{\\mathfrak{A}}_k \\to \\mathfrak{S}$",
      "second": "$\\tilde{\\mathfrak{A}}_1 \\& \\dots \\& \\tilde{\\mathfrak{A}}_k \\to \\mathfrak{S}$",
      "third": "$\\mathfrak{A}_1 \\& \\dots \\& \\mathfrak{A}_k \\to \\mathfrak{S}$",
@@ -1062,6 +1176,7 @@
   "p096": {
    "10": [
     {
+     "token_index": 0,
      "text": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\vee A(x,u_1,v_1))$",
      "second": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\lor A(x,u_1,v_1))$",
      "third": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\vee A(x,u_1,v_1)$",
@@ -1073,6 +1188,7 @@
   "p098": {
    "04": [
     {
+     "token_index": 0,
      "text": "$(x)(Ey)\\{\\overline{S(x)} \\vee \\overline{M(x)} \\vee (M(y) \\& \\overline{P(y)}) \\vee (S(y) \\& P(y))\\}$",
      "second": "$(x)(Ey)\\{ \\overline{S(x)} \\lor \\overline{M(x)} \\lor (M(y) \\& \\overline{P(y)}) \\lor (S(y) \\& P(y) \\}$",
      "third": "$(x)(Ey)\\{\\overline{S(x)} \\vee \\overline{M(x)} \\vee (M(y) \\& \\overline{P(y)}) \\vee (S(y) \\& P(y))\\}$",
@@ -1084,6 +1200,7 @@
   "p101": {
    "11": [
     {
+     "token_index": 0,
      "text": "$\\& B(x,x) \\vee \\overline{B(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)})$",
      "second": "$\\& B(x,x) \\lor \\overline{B(y,y)} \\lor B(x,y) \\lor \\overline{B(y,x)}).$",
      "third": "$\\& B(x,x) \\vee \\overline{B(y,y)} \\vee B(x,y) \\vee \\overline{B(y,x)})$",
@@ -1093,6 +1210,7 @@
    ],
    "14": [
     {
+     "token_index": 0,
      "text": "$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$",
      "second": "$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$",
      "third": "$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$",
@@ -1104,6 +1222,7 @@
   "p103": {
    "04": [
     {
+     "token_index": 1,
      "text": "$\\mathfrak{A} \\to \\mathfrak{F}$",
      "second": "$\\mathfrak{A} \\to \\mathfrak{F}$",
      "third": "$\\mathfrak{A} \\to \\mathfrak{F}$",
@@ -1111,6 +1230,7 @@
      "cert": 75
     },
     {
+     "token_index": 3,
      "text": "$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$",
      "second": "$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$",
      "third": "$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$",
@@ -1120,6 +1240,7 @@
    ],
    "09": [
     {
+     "token_index": 2,
      "text": "$a \\varepsilon b, a = b$",
      "second": "$a \\varepsilon b$",
      "third": "$a \\varepsilon b, a = b$",
@@ -1131,6 +1252,7 @@
   "p104": {
    "04": [
     {
+     "token_index": 4,
      "text": "$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$",
      "second": "$(Ex) (y) [y \\varepsilon x \\sim y \\varepsilon a$",
      "third": "$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a$",
@@ -1140,6 +1262,7 @@
    ],
    "05": [
     {
+     "token_index": 0,
      "text": "$\\to y \\varepsilon u)]$",
      "second": "$\\& (u) (A(u) \\to y \\varepsilon u)]$",
      "third": "$\\& (u)(A(u) \\to y \\varepsilon u)]$",
@@ -1149,6 +1272,7 @@
    ],
    "15": [
     {
+     "token_index": 11,
      "text": "$\\mathfrak{N}$",
      "second": "$\\mathfrak{D}$",
      "third": "$\\mathfrak{D}$",
@@ -1158,6 +1282,7 @@
    ],
    "18": [
     {
+     "token_index": 0,
      "text": "$A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$",
      "second": "$A(0) \\& (x) (y) A(x) \\& \\mathfrak{Z}(x) \\& (z) (z \\varepsilon y \\sim z = x) \\to A(y)$",
      "third": "$A(0) \\& (x)(y) A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$",
@@ -1169,6 +1294,7 @@
   "p105": {
    "12": [
     {
+     "token_index": 0,
      "text": "$\\Phi(a, b, c) \\& \\Phi(d, e, c) \\to a = d \\& b = c$",
      "second": "$\\Phi (a, b, c) \\& \\Phi (d, e, c) \\to a = d \\& b = c$",
      "third": "$\\Phi(a,b,c) \\& \\Phi(d,e,c) \\to a = d \\& b = c$",
@@ -1178,6 +1304,7 @@
    ],
    "18": [
     {
+     "token_index": 0,
      "text": "$\\& (u)(u \\varepsilon x \\to (Ev)(Ey) \\Phi(u, v, y) \\& y \\varepsilon b)\\}$",
      "second": "$\\& (u) (u \\varepsilon x \\to (Ev) (Ey) \\Phi (u, v, y) \\& y \\varepsilon b) \\}$",
      "third": "$\\& (u)(u \\varepsilon x \\to (Ev)(Ey) \\Phi(u,v,y) \\& y \\varepsilon b)\\}$",
@@ -1189,6 +1316,7 @@
   "p106": {
    "09": [
     {
+     "token_index": 15,
      "text": "$n$",
      "second": "$n$",
      "third": "$n$",
@@ -1200,6 +1328,7 @@
   "p107": {
    "13": [
     {
+     "token_index": 0,
      "text": "$0$",
      "second": "$0$",
      "third": "$0$",
@@ -1211,6 +1340,7 @@
   "p108": {
    "24": [
     {
+     "token_index": 2,
      "text": "$(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$",
      "second": "$(Ex) (y) (\\overline{y \\varepsilon x})$",
      "third": "$(Ex)(A(x) \\& (y)(A(y) \\to \\overline{y \\varepsilon x}))$",
@@ -1222,6 +1352,7 @@
   "p109": {
    "04": [
     {
+     "token_index": 1,
      "text": "$(Ex) [A(x) \\& 0 \\varepsilon x \\& (y) (A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$",
      "second": "$(Ex) [ 0 \\varepsilon x \\& (y) (y \\varepsilon x \\to y + (y) \\varepsilon x) ]$",
      "third": "$(Ex)[A(x) \\& 0 \\varepsilon x \\& (y)(A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$",
@@ -1231,6 +1362,7 @@
    ],
    "20": [
     {
+     "token_index": 0,
      "text": "$\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$",
      "second": "$\\{ \\Phi(a, b, c) \\& a = a' \\to \\Phi(a', b, c)$",
      "third": "$\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$",
@@ -1242,6 +1374,7 @@
   "p110": {
    "16": [
     {
+     "token_index": 10,
      "text": "$m$",
      "second": "$n$",
      "third": "$m$",
@@ -1253,6 +1386,7 @@
   "p111": {
    "10": [
     {
+     "token_index": 0,
      "text": "$\\to (Ex) [A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x)]$",
      "second": "$\\to (Ex [ A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x) ]$",
      "third": "$\\to (Ex)[A(x) \\& (y)(y \\eta m \\sim y \\varepsilon x)]$",
@@ -1264,6 +1398,7 @@
   "p116": {
    "02": [
     {
+     "token_index": 0,
      "text": "$X(b))$",
      "second": "$X(b)$",
      "third": "$X(b))$",
@@ -1273,6 +1408,7 @@
    ],
    "03": [
     {
+     "token_index": 0,
      "text": "$a = b \\to (X) (X(a) \\to$",
      "second": "$a = b \\to (X) (X(a) \\to )$",
      "third": "$a = b \\to (X)(X(a) \\to$",
@@ -1284,6 +1420,7 @@
   "p120": {
    "11": [
     {
+     "token_index": 0,
      "text": "$\\to Y(x,z))$",
      "second": null,
      "third": "$\\to Y(x,z))$",
@@ -1295,6 +1432,7 @@
   "p121": {
    "07": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{F}(Y)$",
      "second": "$F(Y)$",
      "third": "$\\mathfrak{F}(Y)$",
@@ -1304,6 +1442,7 @@
    ],
    "11": [
     {
+     "token_index": 0,
      "text": "$(EY)[(x)(Ey) Y(x,y) \\& (x)(y)(z)(Y(x,y) \\& Y(x,z) \\to y = z)]$",
      "second": "$(EY)[(x)(Ey) Y(x,y) \\& (x)(y)(z)(Y(x,y) \\& Y(x,z) \\to y = z$",
      "third": "$(EY)[(x)(Ey)Y(x,y) \\& (x)(y)(z)(Y(x,y) \\& Y(x,z) \\to y = z$",
@@ -1313,6 +1452,7 @@
    ],
    "14": [
     {
+     "token_index": 0,
      "text": "$(x)(EY)[\\mathfrak{F}(Y) \\& (z)(Y(0,z) \\to z = x)$",
      "second": "$(x)(EY)[F(Y) \\& (z)(Y(0,z) \\to z = x)$",
      "third": "$(x)(EY)[\\mathfrak{F}(Y) \\& (z)(Y(0,z) \\to z = x)$",
@@ -1322,6 +1462,7 @@
    ],
    "16": [
     {
+     "token_index": 0,
      "text": "$\\& Sq(y,z) \\to Sq(u,v))]$",
      "second": "$\\& Sq(y,z) \\to Sq(u,v))]$",
      "third": "$\\& Sq(y,z) \\to Sq(u,v))]$",
@@ -1331,6 +1472,7 @@
    ],
    "20": [
     {
+     "token_index": 0,
      "text": "$Umk. eind.(Y) \\& (x)(Ey) Y(x,y)$",
      "second": "$\\text{Umk. eind.}(Y) \\& (x)(Ey) Y(x,y)$",
      "third": "$(Y) \\& (x)(Ey)Y(x,y)$",
@@ -1340,6 +1482,7 @@
    ],
    "21": [
     {
+     "token_index": 0,
      "text": "$(EY)( \\& (Ex)\\{(y) \\overline{Y(y,x)} \\& (Z)[Z(x) \\&$",
      "second": "$(EY) \\& (Ex)\\{(y) \\overline{Y(y,x)} \\& (Z)[Z(x) \\&$",
      "third": "$(EY) \\& (Ex)(y) \\overline{Y(y,x)} \\& (Z)[Z(x) \\&$",
@@ -1351,6 +1494,7 @@
   "p125": {
    "05": [
     {
+     "token_index": 0,
      "text": "$\\mathfrak{K}_{x,y}(a,b; A(x,y))$",
      "second": "$K_{x,y}(a, b; A(x,y))$",
      "third": "$\\mathfrak{K}_{x,y}(a,b; A(x,y))$",
@@ -1360,6 +1504,7 @@
    ],
    "09": [
     {
+     "token_index": 0,
      "text": "$(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$",
      "second": "$(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) K_{u,v}(x,y; Y(u,v)))$",
      "third": "$(EY)(Ex)(\\mathfrak{Eind}_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$",
@@ -1369,6 +1514,7 @@
    ],
    "13": [
     {
+     "token_index": 0,
      "text": "$M(A) \\to M(B)$",
      "second": "$M(A) \\to M(B)$",
      "third": "$M(A) \\to M(B)$",
