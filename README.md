@@ -233,6 +233,16 @@ Working notes with every experiment, dead end and decision are in
   The machine readings are proposals for a reader who knows shorthand, not a
   finished transcription.
 
+* **26 Dec 2026: the scholar loop** (`reports/scholar_loop.md`, products in `annotations/scholar_loop/`, every
+  folder with a `PROVENANCE.json`).  Readers who follow the argument of the pages, go back to the ink where
+  argument and reading do not fit, and compute what can be computed; every stage has a brief in `config/`, a
+  builder and a scorer in `scripts/scholar_loop.py`, and where it applies a control.  What it is measured to
+  do: it does not repair wrong words (this family of readers is one witness for the shorthand, however
+  often it is drawn), but a calculation finds 26 of 26 planted one-sign errors in formulas, and the open
+  matters of a lecture come back as proofs with programs, two referees' reports (one Opus, one Sonnet) and the
+  proof again after its writer has answered every marked step.  On 1929/30 no planted error and at most one of
+  22 marks comes back after mending; on 1927 and 1934 five of 35 do, and there the proofs stay as handed in.
+
 ## Ground rules of the edition
 
 1. Nothing is translated that has not been read.  Unread spans stay `⟨…⟩`.
@@ -274,7 +284,7 @@ config/                      decoder and re-ranking settings (chosen on the dev 
                              by name (gb1 chain v3; v2 = its stages 1 to 9), stage by stage with its model
 */PROVENANCE.json            in every folder of results (scripts/provenance.py): which chain and models made it, when, at what cost,
                              and the stages each page went through, so that results of other chains can be compared with it
-reports/                     results: recogniser.md, more_data.md (second hand, books, sign-level targets), calibration.md, review.md, pipeline.md, alignment.md,
+reports/                     results: recogniser.md, more_data.md (second hand, books, sign-level targets), calibration.md, review.md, pipeline.md, scholar_loop.md, alignment.md,
                              translation_review.md, doubtful_words.md, conjectures.md; numbers behind them in reports/data/
 scripts/                     final_sequence.sh (the steps from the trained model to the edition), validators and
                              viewers (check_align.py, align_agreement.py, review_check.py, review_score.py, run_tests.py, …)

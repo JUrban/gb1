@@ -73,7 +73,12 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 8 | agenda turn: one reader for each open matter of the table | `scholar_next.md` | `nextturn` | `answer.md`, `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun --amend --referee` |
 | 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
 | 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
-| 10 | doubts list | | `doubts` | a table: place, both arms' readings, the calculation | |
+| 9b | a second referee of the other model (H49) | the same brief, reader `claude-sonnet-5-6` | `referee --brief scholar_referee2.md` into a second folder | the same | `refscore` |
+| 10 | mender: the writer answers every marked step (H50) | `scholar_mend.md` | `mend` | `answer_v2.md`, `mend.tsv`, `checks/run_all.py` | `mendscore --rerun --show` |
+| 10b | referee of the mended proof | `scholar_referee2.md` | `mendref` | as stage 9 | `mendscore --after`, `refscore` |
+| 10c | control: one false mark in a true proof's table (H53) | `scholar_falsemark.md` (writers) | `falsemark`, then `mend --false` | `steps_false.tsv`, `report_false.md`, `false.tsv` | `mendscore` |
+| 10j | join of the two referees' tables, for the count of marks that come back | `scholar_mendjoin.md` | `mendjoin` | `join.tsv` | `mendjoinscore` |
+| 11 | doubts list | | `doubts` | a table: place, both arms' readings, the calculation | |
 
 Also built and measured, as instruments and not as stages: masked reading (`round2 --variant masked`,
 `maskscore`, H37), two readings of one place (`pairs`, `pairscore`, H39), hidden formulas
