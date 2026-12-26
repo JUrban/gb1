@@ -558,3 +558,20 @@ letter read three ways (page 123 row 18).
 | 81 | 18 | `{\it Zw}(x,y,z).{\it Kg}(x,y;u,v)` | `Zw(x,y,z)` | `Zw(x,y,z). \quad Kg(x,y;u,v)` |
 | 123 | 18 | `\sim F(x,y)\,A(x,y)` | `\sim \mathfrak{F}_{(x,y)} A(x,y)` | `\sim f_{(x,y)} A(x,y)` |
 
+
+## The 1927 working transcription, development pages: a formula, three additions in the margin, three words typed together (26 Dec 2026, notebook H30 and after)
+
+Status: **observations for the editors, not findings.**  They come from the machine reading of pages the chain
+was developed on (so I may read both texts), and I looked at the page photograph myself only where the last
+column says so.  I do not read the shorthand; what I can check on a photograph is a formula, a brace, where a
+note stands.  The transcription is not changed.
+
+| place | working transcription | machine reading | what speaks for it |
+|---|---|---|---|
+| p. 7, row 23 (TeX line 755) | `$a' + c = c'$` | `$a'+c=a'$` | On the photograph the right side is an a with a prime (seen by me on the page overview; the formula reader's note: "primes on the first and on the last a, none on the c").  The sentence unfolds `a' < a'` by the definition of `<` and goes on `c + a' = a'`, `(c + a)' = a'`, `c + a = a`: that follows from `a' + c = a'` and not from `c'`. |
+| p. 7, note right of that proof (footnote in TeX line 755) | "Beweis nach vollständige Induktion" | "beweis durch vollständige induktion" | Two short lines beside a brace over rows 20 to 24 (seen).  Which small word the ink has I cannot say; "durch vollständige Induktion" is German as it stands, "nach vollständige" is not. |
+| p. 8, note right of 4) and 5) (editorial note in the TeX) | "und? ??t sind jedesmal? nicht eine leere Zahlenmenge." | "gemeint sind beidemal nicht leere zahlenmengen" | Three short lines beside a brace that joins points 4) and 5) (seen).  Both points speak of a set of numbers containing a first or a last number, and the remark that non-empty sets are meant both times is what both need.  The transcription's own question marks stand at the words where the two differ.  One machine reading and its collator; no second witness. |
+| p. 4, left margin (TeX line 628) | "Einfacher als bei der Geometrie" | the same | Not a doubt: agreement.  Listed because the answer key leaves editorial notes out, so the scorer counted these four words against the reading. |
+| p. 4, row 23 | nothing | "definition durch rekursion" between "vollständige induktion als schlussprinzip" and "die erweiterung des …" | Not looked at by me. |
+| p. 6, the second number row | `-3^1, -2^1, -1^1 0^1, 1^1 …` | `-3', -2', -1' 0', 1' …` | Typing: the ink has primes (the formula reader: "all seven primes are plain"). |
+| TeX lines 801, 864, 884 | vonAxiomen, denGrössen, derAddition | von axiomen, den grössen, der addition | A space is missing. |

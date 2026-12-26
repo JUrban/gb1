@@ -12524,3 +12524,27 @@ erhalten).  The compounds I wanted are not neighbours in one row with nothing be
 was, and rule B mended it.  A rule that also shut out the small words would be fitted to what I have just seen,
 and its yield on these pages would be one or two places.  The division of compounds stays a class of difference
 that is named in the report and not acted on.
+
+## What the notebook's "words only the reading has" are: mostly additions in the margin, which the key leaves out (26 Dec 2026, 06:11)
+
+Followed up from `difference_kinds.py`: on the nine development blocks the reading has six runs of two or more
+words that the key has not (19 of the 42 such words).  Looked up in the working transcription and, for two, on
+the page photograph (development pages; overview images of pages 7 and 8, seen by me):
+
+* three runs are additions in the margin that the draft does give, but in an **editorial note or footnote**
+  ("Added in the left margin: …", "Written at the right of this proof: …", "Added to the right of 4) and 5): …"),
+  and the answer key drops editorial notes.  So the scorer charged the reading 14 words that are on the paper:
+  4 the draft has word for word (einfacher als bei der geometrie), 4 it has with one other word (beweis *nach* /
+  *durch* vollständige induktion), and 6 where the draft's note is itself full of question marks ("und? ??t sind
+  jedesmal? nicht eine leere Zahlenmenge") and the reading has a whole sentence that the two points beside the
+  brace need (gemeint sind beidemal nicht leere zahlenmengen).
+* In the notebook part of the working transcription 15 editorial notes quote ink after a colon: 9 on the
+  development pages (88 words) and 6 on later pages (75 words; counted by pattern, not read).
+
+*Consequence for the figures.*  The notebook's 264 of 2,195 on the development blocks holds at least 14 words
+that are right and counted wrong for this reason, beside the 6 differences from three words the draft typed
+without a space and the 8 from two spellings (indem, sodass).  I do not change the key or the scorer now: the
+count stays comparable with everything measured before, and the held-back blocks would change by a rule whose
+effect there I could not check word by word.  It is said in the report.  The places are entered in
+`notes/transcription_doubts.md` for the editors, with the formula of page 7 (`a'+c=a'`, which I also saw on
+the photograph: the draft's `c'` is a slip).
