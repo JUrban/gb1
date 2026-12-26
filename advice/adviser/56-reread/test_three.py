@@ -27,6 +27,13 @@ class Three(unittest.TestCase):
                 expected = min(m.word_edits(" ".join(ref)," ".join(seq))["errors"] for seq in outcomes)
                 self.assertEqual(m.bounds(paths,ref),expected)
 
+    def test_isolated_reversions_go_both_ways(self):
+        counts = m.Counter()
+        item = m.compare_row(["a c b","x c y","x c y","x c y"],"a c y",counts)
+        self.assertEqual(counts["span_reversion_better"],1)
+        self.assertEqual(counts["span_reversion_worse"],1)
+        self.assertEqual(item["measures"]["span"]["errors"],1)
+
     def test_stops_before_reading_without_receipts(self):
         with tempfile.TemporaryDirectory() as td,patch.object(m,"archive") as archive:
             root = Path(td)

@@ -57,9 +57,10 @@ def regions(base,a,b,optical,whole):
             left = right+1 if right is not None else None
 
 
-def choices(base,a,b,optical,whole=False):
+def choices(base,a,b,optical,whole=False,ref=None):
     picked,paths = [],[]
     changes = Counter()
+    start = 0
     for (old,x,y),first in regions(base,a,b,optical,whole):
         candidates = [old] + [old if protect(old+z) else z for z in (x,y)]
         paths.append(candidates)
@@ -69,8 +70,16 @@ def choices(base,a,b,optical,whole=False):
             if first is not None:
                 changes["bounded"] += 1
                 changes["optical"] += int(first==x)
+                if ref is not None and first==x:
+                    replacement = base[:start]+x+base[start+len(old):]
+                    delta = (word_edits(ref," ".join(replacement))["errors"] -
+                             word_edits(ref," ".join(base))["errors"])
+                    changes["reversion_better" if delta<0 else
+                            "reversion_worse" if delta>0 else "reversion_tie"] += 1
         else:
             picked.extend(old)
+        start += len(old)
+    check(start==len(base))
     return picked,paths,changes
 
 
@@ -78,7 +87,7 @@ def compare_row(strings,ref,counts):
     row = dict(zip(("opus","astra","qwen","optical"),strings,strict=True))
     measure = {k:word_edits(ref,v) for k,v in row.items()}
     for label,whole in (("span",False),("row",True)):
-        picked,paths,stats = choices(*[x.split() for x in strings],whole)
+        picked,paths,stats = choices(*[x.split() for x in strings],whole,ref=ref)
         for k,v in stats.items():
             counts[label+"_"+k] += v
         measure[label] = word_edits(ref," ".join(picked))
