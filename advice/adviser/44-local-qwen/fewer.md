@@ -47,3 +47,36 @@ seconds of sequential reading. A resumed run disqualifies timing.
 This is selection on development data and a different time window,
 so even success would need a GPU replication. Keep the existing
 GPU comparisons fixed.
+
+## No fixed prefix qualified
+
+[Data](fewer-counts.json) · [Reader change](small_list.py) · [Scoring](fewer_eval.py) · [Checks](test_fewer.py)
+
+The prediction at six holds in aggregate, 610/623. It conceals
+a drop to 70/76 on the pilot. At most five choices fit the
+token goal on fold 0 and fold 2. At five the fold 2 opportunity
+is only 81/104, below 80%. Keep the nine. **No shorter-list
+generation was run.**
+
+| Cap | Pilot kept / 76 | Fold 0 kept / 213 | Fold 2 kept / 334 | Fold 2 prompt | Best with key | Prior or first |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4 | 70 | 199 | 319 | 55,741 | 248 | 304 |
+| 5 | 70 | 205 | 327 | 60,783 | 240 | 302 |
+| 6 | 70 | 209 | 331 | 65,815 | 233 | 300 |
+| 7 | 71 | 211 | 331 | 70,860 | 229 | 300 |
+| 8 | 75 | 212 | 333 | 75,907 | 224 | 299 |
+| 9 | 76 | 213 | 334 | 80,953 | 217 | 299 |
+
+The last two columns count word errors on the 1,093 development
+words in fold 2. The last column uses the earlier choice if still
+present after spacing repair and otherwise first. Both complete
+replays and token counts agreed. Use the original private packets,
+answer directories and GPU tokenizer as in [compact](compact.md).
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_fewer test_compact test_choice)
+python -B "$D/fewer_eval.py" --packet "$EARLY" --prior "$CHOICE" \
+    --later "$LATER" --out "$FORWARD" --data "$DATA" > "$WORK/fewer.json"
+cmp "$D/fewer-counts.json" "$WORK/fewer.json"
+```

@@ -128,3 +128,5 @@ q4-h19-paired,outline-target,outline_eval.py,a07f57c,1929-30,paired target and g
 opus-h20,opus-outlines,annotations/outline_judge/BRIEF.md,01c3a03,1929-30,original four externally reported set B folders at 21 or 20 items each,,,h20.md
 h20-agreement,outline-agreement,h20_score.py,267b4bc,1929-30,paired comparison of the 81 remaining differences including printed cues and order,,sol-h20-public opus-h20 h20-headings,h20.md
 q4-h20-paired,outline-target,h20_qwen_eval.py,267b4bc,1929-30,paired outline and gallery effects on 81 development cases,,q4-h20-gallery-forward q4-h20-gallery-reverse q4-h20-target-forward q4-h20-target-reverse,h20.md
+q4-fewer,prefix-audit,fewer_eval.py,ae59bd4,1929-30,token count and retention of historical numbered decisions at caps two through nine,,a1-forward2 q4-forward2 q4-choice-forward q4-choice-reverse,fewer.md
+q4-image-size,image-sizing,vision_size.py,60dbb1a,1929-30,preflight of all 2324 first requests and 680 possible retries,,,vision-size.md

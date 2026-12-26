@@ -258,5 +258,15 @@
     "model": "frozen Qwen4 and A1 fold 2 choices",
     "protocol": "word inventory and retention of rank, text and exact answers",
     "inference": false
+  },
+  "prefix-audit": {
+    "model": "frozen Qwen4 choices and Qwen4 Q5 tokenizer",
+    "protocol": "decoder prefix counts and choice retention on three panels",
+    "inference": false
+  },
+  "image-sizing": {
+    "model": "Qwen4 Q5 tokenizer with F16 projector configuration",
+    "protocol": "multimodal input and reserve counts on five fixed packets",
+    "inference": false
   }
 }

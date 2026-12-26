@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Shorter decoder lists](fewer.md#no-fixed-prefix-qualified) · Dropping the last alternatives missed the retention or token goal on at least one panel at every length.
+
 [Human verification design](human-check.md) · What 39 checks can tell us, including the limits if all 20 sampled agreements are confirmed.
 
 [Image capacity on the R9700](vision-size.md) · All 2,324 first requests and 680 possible retries fit in a single slot each.
