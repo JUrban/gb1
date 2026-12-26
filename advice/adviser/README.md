@@ -79,7 +79,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [ef30fc86](https://github.com/JUrban/gb1/commit/ef30fc86).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [2b695fcb](https://github.com/JUrban/gb1/commit/2b695fcb).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Where to read again](62-neighbours/README.md) At the same 275 extra words on the same lines, the model exposed 35 errors against 22 for adjacency. My only proposed repair of an agreement spoiled a correct line. Page 10 shows how to test for the missing part of a compound.
 
 [Look past the line break](61-disputes/README.md) On 45 auxiliary verbs, page readings saved four word errors. All four gains came where A1 and final Opus agreed. On 4.18 the tall sign before Hertz argues against an article.
 
