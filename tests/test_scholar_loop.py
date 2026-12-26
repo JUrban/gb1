@@ -337,6 +337,11 @@ def test_referee_scorer_counts_the_columns_of_an_argued_matter():
         assert k[h + "the reader's verdict is the right word: yes"] == 1 and k[h + "steps said not to follow from what they cite"] == 1
         assert (k[h + "steps where the reader says: yes"], k[h + "steps where the reader says: in part"], k[h + "steps where the reader says: no"], k[h + "steps where the reader says: not applicable (supplied)"]) == (1, 1, 1, 1)
         assert h + "steps on which the result is said to rest" not in k and c["each"][0]["right_word"] == "yes"
+        assert k[h + "the step named in the verdict line is cited by another step"] == 1 and c["each"][0]["second_referee"] is True      # S4 cites S3
+        open(os.path.join(g, "steps.tsv"), "w").write("S1\tyes\trow 3\tyes\tyes\nS2\tyes\tS1\tyes\tyes\nS3\tnot decided\tS2\tno: a premise\t-\nS4\tyes\tS2 and S13\tyes\tyes\n")
+        SL.cmd_refscore(argparse.Namespace(dest=d, rerun=False, show=False))
+        c2 = json.load(open(os.path.join(d, "refscore.json")))
+        assert c2["counts"][h + "a second referee is called (does not stand, or a cited step is marked)"] == 0 and c2["each"][0]["second_referee"] is False    # S13 is not S3
         open(os.path.join(g, "referee.tsv"), "w").write("stands\t88\t-\tyes\t1\t9\tno: sound as written is the word\tEvery step follows.\n")     # the last two columns the other way round
         SL.cmd_refscore(argparse.Namespace(dest=d, rerun=False, show=False))
         c = json.load(open(os.path.join(d, "refscore.json")))

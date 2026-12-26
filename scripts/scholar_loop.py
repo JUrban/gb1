@@ -2498,7 +2498,7 @@ def cmd_refscore(a):
             if not yn(c[7]) and yn(c[6]):               # a referee who put the sentence last and the yes or no before it
                 c[6], c[7] = c[7], c[6]; T[f"{g}: referees who wrote the last two columns in the other order"] += 1
             T[f"{g}: the reader's verdict is the right word: " + ("yes" if c[7].lower().startswith("yes") else "no" if c[7].lower().startswith("no") else "not said")] += 1
-        ok = bad = 0
+        ok = bad = 0; second = None
         if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
             st = [l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3]
             T[f"{g}: steps listed"] += len(st); T[f"{g}: steps said not to follow from what they cite"] += sum(said_no(q[3]) for q in st)
@@ -2506,6 +2506,12 @@ def cmd_refscore(a):
             T[f"{g}: steps whose claim is entered as not true"] += sum(bool(re.match(r"no(?!t)", q[1].strip().lower())) for q in st)
             marked = [q for q in st if said_no(q[3])]
             if x.get("brief") == "scholar_referee_argue.md":      # an argued matter: column 5 says whether the step is where the reader says
+                # does the result rest on the step the verdict line names?  Decidable without reading the report: another
+                # line of the referee's own table cites that step (registered for H62 on 1927 and 1934)
+                labels = {q[0].strip() for q in st}; named = next((t for t in re.findall(r"[A-Za-z]*\d+[a-z]?", c[2]) if t in labels), None)
+                cited = bool(named) and any(re.search(r"(?<![A-Za-z0-9])" + re.escape(named) + r"(?![A-Za-z0-9])", q[2]) for q in st if q[0].strip() != named)
+                second = v == "does not stand" or cited
+                T[f"{g}: the step named in the verdict line is cited by another step"] += cited; T[f"{g}: a second referee is called (does not stand, or a cited step is marked)"] += second
                 w = [q[4].strip().lower() if len(q) >= 5 else "" for q in st]
                 T[f"{g}: steps where the reader says: yes"] += sum(y.startswith("yes") for y in w)
                 T[f"{g}: steps where the reader says: in part"] += sum(y.startswith("in part") for y in w)
@@ -2526,7 +2532,7 @@ def cmd_refscore(a):
             T[f"{g}: the referees' own checks on my rerun: PASS"] += ok; T[f"{g}: the referees' own checks on my rerun: FAIL"] += bad
         e = dict(reader=x["reader"], of=x["of"], planted=x["planted"], first=x["verdict"], verdict=v, certainty=c[1], step=c[2][:80], passed=ok, failed=bad)
         if x.get("brief") == "scholar_referee_argue.md":
-            e["right_word"] = c[7][:80]
+            e["right_word"] = c[7][:80]; e["second_referee"] = second
         if x["planted"]:
             f = f"{x.get('flaw') or a.dest + '/flaw/' + x['of']}/flaw.tsv"
             e["planted_step"] = open(f, encoding="utf-8", errors="replace").read().split("\t")[0].strip()[:80] if os.path.exists(f) else "?"
