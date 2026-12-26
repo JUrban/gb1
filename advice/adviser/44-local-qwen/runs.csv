@@ -196,3 +196,7 @@ q4-r56-pilot-text,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus text 
 q4-r56-pilot-look,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus ink pass on 12 images with full guide and current page,2048,q4-r56-pilot-text,../56-reread/README.md
 q4-r56-extension-text,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus text method on other 63 development images,2048,,../56-reread/README.md
 q4-r56-extension-look,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus image review on other 63 development images,2048,q4-r56-extension-text,../56-reread/README.md
+proof-astra-predict,astra,../56-reread/proof_pass.py,3604a36,1929-30,third session forecasts from adjacent passages before seeing the handwriting,,astra-r56-text astra-r56-look,../56-reread/proof.md
+proof-astra-return,astra,../56-reread/proof_pass.py,88676eb,1929-30,third session verifies all 36 forecasts on native pages and strips with same gallery,,proof-astra-predict,../56-reread/proof.md
+proof-q4-predict,qwen4-q5,../56-reread/local_proof.py,5f7ab33,1929-30,one to three checks from own passage before seeing any new images,2048,q4-r56-pilot-text q4-r56-pilot-look,../56-reread/proof.md
+proof-q4-return,qwen4-q5,../56-reread/local_proof.py,5f7ab33,1929-30,verify forecast on page overview with native strips and labelled examples,2048,proof-q4-predict,../56-reread/proof.md
