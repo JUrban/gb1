@@ -27,6 +27,22 @@ a deficit of 65, or 8.75 points (5.39 to 11.94). The intervals
 are descriptive. The later readers had different access to
 training examples and different request sizes.
 
+## Where the savings came from
+
+| Reader | Errors saved by contextual text | Further savings from ink | Pages better / tied / worse after both versus optical |
+|---|---:|---:|---:|
+| Opus | 51 | 27 | 11 / 0 / 1 |
+| Astra | 37 | 14 | 8 / 1 / 3 |
+| Qwen4 | 9 | 4 | 7 / 2 / 3 |
+
+Among 66 [word occurrences absent from the optical page](recovered.md),
+Opus recovered 25 at the text stage and 36 after seeing ink.
+Astra went from 17 to 27 and Qwen from two to four. The local
+reader received an [exact labelled outline](gallery_audit.md)
+for just one of 30 occurrences where its bank held an example.
+That motivates separate tests of [passage reconstruction](passage.md)
+and [example selection](lookup.md). Neither result is known yet.
+
 ## Why a further pass alone does little
 
 | Move from text to ink | Rows better | Worse | Errors saved | Lost | Newly exact | Exact spoiled |
