@@ -80,6 +80,8 @@ tokens, sources).
                            struck, kept), the proof after it (answer_v2.md), the table it was given
     mendref/, mendref_sonnet/      the mended proofs before a new referee (H50: Opus; H52, H54: Sonnet)
     mend_false_mark/       H53, the control of stage 10: each table holds one mark that is false (false.tsv)
+    mend_round2/, mendref_round2_sonnet/     H56: a second round, on every mark the Sonnet referee of the mended
+                           proof made (true proofs only), and a new Sonnet referee on what came back
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
@@ -283,6 +285,8 @@ def main():
             ("ms2930", f"{D}/L8/mendref", "mendref", "H50", "config/scholar_referee2.md, on the mended proofs of mend/"),
             ("ms2930", f"{D}/L8/mendref_s", "mendref_sonnet", "H54", "config/scholar_referee2.md, on the mended proofs of mend/", SONNET),
             ("ms1927", f"{D}/L8/mendref_1927", "mendref_sonnet", "H52", "config/scholar_referee2.md, on the mended proofs of mend/", SONNET),
+            ("ms2930", f"{D}/L8/mendref2", "mendref_round2_sonnet", "H56", "config/scholar_referee2.md, on the proofs of mend_round2/", SONNET),
+            ("ms1927", f"{D}/L8/mendref2_1927", "mendref_round2_sonnet", "H56", "config/scholar_referee2.md, on the proofs of mend_round2/", SONNET),
             ("ms2930", f"{D}/L6/referee/r2930", "referee", "H46", "config/scholar_referee.md (planted errors: config/scholar_flaw.md)"),
             ("ms1927", f"{D}/L6/referee/r1927", "referee", "H46", "config/scholar_referee.md"),
             ("ms2930", f"{D}/L7/ref2", "referee_second_brief", "H47", "config/scholar_referee2.md (planted errors: config/scholar_flaw_reason.md, and two of H46)"),
@@ -317,6 +321,7 @@ def main():
              sources=[rf], model=mod[0] if mod else MODEL, tokens=tokens.get(f"{ms}/{name}", tokens.get(f"{ms}/referee_second_brief", "see the notebook")))
     for ms, md, name, entry, false in (                                                           # stage 10: the menders, and their control
             ("ms2930", f"{D}/L8/mend", "mend", "H50", None), ("ms1927", f"{D}/L8/mend_1927", "mend", "H52", None),
+            ("ms2930", f"{D}/L8/mend2", "mend_round2", "H56", None), ("ms1927", f"{D}/L8/mend2_1927", "mend_round2", "H56", None),
             ("ms2930", f"{D}/L8/mend_false", "mend_false_mark", "H53", f"{D}/L8/falsemark")):
         idx = os.path.join(HERE, md, "readers", "index.json")
         if not os.path.exists(idx):
@@ -341,8 +346,8 @@ def main():
                 shutil.copyfile(os.path.join(HERE, md, f), os.path.join(dst, f))
         prov(dst, manuscript=ms, stage="mend: the writer of a proof answers the steps its referee marked" + ("; control: one mark in each table is false (false.tsv), written by a claude-sonnet-5-6 reader" if false else ""),
              brief="config/scholar_mend.md" + (" (the false marks: config/scholar_falsemark.md)" if false else ""), registered_and_reported=entry, readers=len(rows) - 1,
-             readers_had="the item, the pages, the proof as handed in with its programs, the referee's table of steps and report (here as referee_steps.tsv, referee_report.md); not the record of a planted error or of a false mark",
-             sources=[md], tokens=tokens.get(f"{ms}/mend" if not false else f"{ms}/false_mark_menders", "see the notebook"))
+             readers_had="the item, the pages, the proof " + ("as mended once (mend/)" if name.endswith("round2") else "as handed in") + " with its programs, the referee's table of steps and report (here as referee_steps.tsv, referee_report.md); not the record of a planted error or of a false mark",
+             sources=[md], tokens=tokens.get(f"{ms}/{name}" if not false else f"{ms}/false_mark_menders", "see the notebook"))
     doubts_tables(os.path.join(DEST, "ms2930"), env)
     open(os.path.join(DEST, "README.md"), "w", encoding="utf-8").write(README)
     n = sum(len(fs) for _, _, fs in os.walk(DEST)); size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DEST) for f in fs)
