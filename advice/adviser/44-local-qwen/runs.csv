@@ -229,3 +229,5 @@ passage12-words,opus-method-counts,../56-reread/passage_score.py,8e35ffd,1929-30
 paired-image-repeats,notebook-repeats,repeat_eval.py,06b79ff,1927+1934,complete six-page audit twice and complete prefix of preassigned expansion groups,,paired-notebooks-v1 repeat-r1-astra repeat-r2-astra repeat-r3-astra repeat-r4-astra,astra-repeat.md
 lexical12-words,opus-method-counts,../56-reread/recovered.py,2cd9b7c,1929-30,word availability and exact lexical matches on twelve pages,,paired12-words,../56-reread/recovered.md
 lexical75-words,opus-method-counts,../56-reread/recovered.py,2cd9b7c,1929-30,word availability and exact lexical matches across all development folds,,paired75-words,../56-reread/recovered.md
+gallery12-coverage,opus-method-counts,../56-reread/gallery_audit.py,763e7a6,1929-30,local Qwen exact and stem gallery examples on twelve pilot pages,,lexical12-words q4-r56-pilot-look,../56-reread/gallery_audit.md
+gallery75-coverage,opus-method-counts,../56-reread/gallery_audit.py,763e7a6,1929-30,local Qwen exact and stem gallery examples across three development folds,,lexical75-words q4-r56-pilot-look q4-r56-extension-look,../56-reread/gallery_audit.md
