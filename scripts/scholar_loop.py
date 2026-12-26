@@ -1534,7 +1534,8 @@ def main():
     p = sub.add_parser("resultscompare"); p.add_argument("a"); p.add_argument("b"); p.set_defaults(f=cmd_resultscompare)
     p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
-    p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
+    p.add_argument("--sections", default="a,c", help="sections of open_v3.md to build folders for; b = claims no program decides (kind argue, brief config/scholar_argue.md)")
+    p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
     p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
@@ -1814,15 +1815,15 @@ def next_pages(text):
     return out
 
 
-def next_items(path):
-    """open_v3.md -> [(section letter, number, text)] for the sections (a) and (c): numbered paragraphs or the rows of
-    a table."""
+def next_items(path, sections=("a", "c")):
+    """open_v3.md -> [(section letter, number, text)] for the sections asked for ((a) and (c) unless said
+    otherwise): numbered paragraphs or the rows of a table."""
     sec = None; items = []
     for l in open(path, encoding="utf-8", errors="replace").read().split("\n"):
         m = re.match(r"##\s*\(([a-z])\)", l)
         if m:
             sec = m.group(1); continue
-        if sec not in ("a", "c") or not l.strip():
+        if sec not in sections or not l.strip():
             continue
         if re.match(r"\d+\.\s", l) or (l.startswith("|") and not re.match(r"\|\s*-{2,}", l) and not re.match(r"\|\s*(place|page\s*\|)", l, re.I) and re.search(r"\d", l)):
             items.append([sec, sum(1 for i in items if i[0] == sec) + 1, l.strip()])
@@ -1845,8 +1846,8 @@ def cmd_nextturn(a):
                     where.setdefault(p["number"], (x["reader"], rd))
     tab = {f: [l.rstrip("\n") for l in open(f"{a.res}/{f}", encoding="utf-8", errors="replace")] if os.path.exists(f"{a.res}/{f}") else [] for f in ("results.tsv", "slips.tsv", "cross.tsv")}
     T = collections.Counter(); index = []; os.makedirs(f"{a.dest}/readers", exist_ok=True); per = collections.Counter()
-    for sec, num, text in next_items(f"{a.res}/open_v3.md"):
-        kind = "ink" if sec == "a" else "compute"; T[f"items, {kind}"] += 1
+    for sec, num, text in next_items(f"{a.res}/open_v3.md", tuple(a.sections.split(","))):
+        kind = {"a": "ink", "b": "argue"}.get(sec, "compute"); T[f"items, {kind}"] += 1      # (b): a claim no program decides (H62)
         pages = next_pages(text); inside = [p for p in pages if p in where]
         us = []
         for p in inside:
@@ -1856,6 +1857,8 @@ def cmd_nextturn(a):
             T[f"{kind}: skipped, names no page of a unit"] += 1; continue
         if len(pages) > a.broad:
             T[f"{kind}: skipped, names more than {a.broad} pages"] += 1; continue
+        if a.only and f"{sec}{num}" not in a.only.split(","):
+            T[f"{kind}: skipped, not among the items asked for"] += 1; continue
         if per[kind] >= (a.max_ink if kind == "ink" else a.max_compute):
             T[f"{kind}: skipped, over the number asked for"] += 1; continue
         per[kind] += 1; us = us[:a.maxunits]; name = f"{a.prefix}{len(index) + 1:02d}"; d = f"{a.dest}/readers/{name}"
@@ -1863,7 +1866,7 @@ def cmd_nextturn(a):
         for u in us:
             shutil.copytree(next(rd for r, rd in where.values() if r == u), f"{d}/units/{u}", ignore=shutil.ignore_patterns("TASK.md", "NOTE.md", "__pycache__"))
         shutil.copytree(os.path.join(cfg, "scholar_tools"), f"{d}/tools", ignore=shutil.ignore_patterns("__pycache__"))
-        shutil.copy(os.path.join(cfg, "scholar_next.md"), f"{d}/TASK.md")
+        shutil.copy(os.path.join(cfg, "scholar_argue.md" if kind == "argue" else "scholar_next.md"), f"{d}/TASK.md")
         if os.path.exists(f"{a.res}/lecture_v3.md"):
             shutil.copy(f"{a.res}/lecture_v3.md", f"{d}/lecture_v3.md")
         os.makedirs(f"{d}/tables")              # added after the first run (H45): readers had to take line numbers from the account

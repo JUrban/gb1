@@ -16176,3 +16176,49 @@ They arrived with the pull, after the 1934 result above was written.
   nothing published, the frozen reading is not rebuilt, and whoever rebuilds it should look at the place again.
 * For a next run of the stage the lesson is in the design, not in the rule: a panel needs several known places
   whose order is *not* the rule's.  The scorer now prints a warning when a panel has fewer than two.
+
+
+## H62 registered: the hard matters, which the agenda turn left out (26 Dec 2026, 20:31 UTC)
+
+**Why.**  The report on the loop names it among its flaws: of the 34 open matters handed to readers in H45 all
+came back proved, 32 at certainty 95 or more, and "the matters were easy, and the family is sure of itself;
+both are true".  The results reader's list has a third section that was never built into folders: *claims that
+no such program can decide*.  For 1929/30 it has seven items: whether every valid formula is derivable
+(pp. 90, 92, 103, 120), the equivalence of the two definitions of infinity (pp. 121, 124), Löwenheim's theorem
+in general (p. 98), the existence of the classes of group III and the consistency of the groups together
+(pp. 109-110), an underivability "without the number series" (p. 88), a question and a claim about all closed
+axiom systems (pp. 38, 40), and what the lecturer meant at two places (pp. 101, 115).  They are the part of
+"working out the meaning and the proofs" that is furthest from a calculation, and the place where going between
+the argument and the ink has to carry the work, since no program settles them.
+
+**Design.**  `scholar_loop.py nextturn … --sections b --broad 8 --maxunits 4 --prefix g`: one folder an item
+(kind `argue`), with the ledger readers' folders of up to four units, the account, the tables, the checker; no
+reserved page is in any folder (checked).  New brief `config/scholar_argue.md`, in six steps: the claim; the
+page's own argument entered row by row as it stands; a complete proof as close to the page's route as possible,
+with every principle the page does not name and whether the lecture has it; tests of what can be tested; *back
+to the ink where the argument stops* (the tokens a failing step hangs on, the reading that would mend it, the
+strokes, then the argument again; a log of the rounds); a verdict from `sound as written`, `sound with a
+supplement`, `gap`, `claim fails`, `stated without proof`, `posed as a question`, `one sense`, `two senses
+stand`, `not reached`.  Hand-in as in the agenda turn, and a table `steps.tsv` (step, rows, what it says, where
+it is from: on the page / read anew / supplied / from the lecture; what it uses that the page does not name;
+how checked).  Seven Opus readers, **two at a time** (the user's word of 18:24).  About 1.3 million tokens
+expected.
+
+**Expectation.**  Not seven proofs.  At most two `sound as written`.  At least three name a principle that the
+page does not name (the results reader already names choice for two of the items).  At least two verdicts at
+certainty below 90.  At least one reading entered in `changes.tsv` that the argument sent the reader to look
+at.  The completeness question comes back `posed as a question` (the lecture is of the winter in which the
+answer was found elsewhere).  If instead all seven come back at 95 and more as proved, that is the family being
+sure of itself, and it would be the more telling outcome.
+
+**Decision rule.**  (1) The kind `argue` becomes part of stage 8 if at least five of the seven hand in a table
+of steps with every step either on named rows or marked as supplied, and my rerun of their checks passes.
+(2) An answer that claims a proof (`sound as written`, `sound with a supplement`) goes to two referees, one of
+each model, with the second brief (stage 9), two at a time; a line of the table of results is amended only
+where neither referee says the proof does not stand.  (3) Readings go to the doubts list as "asked from an
+argument", never into the transcription.  (4) 1927 and 1934 follow only if (1) holds; 1934 privately.
+
+**Known in advance.**  There is no key for any of this and no planted control: the measure is the referees'
+tables and, for whoever reads it later, the answer itself.  The readers are of the family that read the pages,
+so a reading they confirm is a second reading of that family.  What they say about the literature is from
+memory and is to be marked so.
