@@ -1,0 +1,603 @@
+{
+  "cases": {
+    "n20_02/page019": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "edge": [
+          [
+            31,
+            32
+          ]
+        ],
+        "source_formula": [
+          [
+            13,
+            12
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            31,
+            30
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n20_06/page029": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "multi_before": [
+          [
+            31,
+            30
+          ]
+        ],
+        "source_replace": [
+          [
+            31,
+            30
+          ]
+        ]
+      },
+      "old": false
+    },
+    "n20_06/page030": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "edge": [
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n20_09/page036": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "edge": [
+          [
+            8,
+            9
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_02/page041": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "destination_insert": [
+          [
+            14,
+            13
+          ]
+        ],
+        "edge": [
+          [
+            9,
+            8
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "source_replace": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_07/page053": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order"
+      },
+      "links": {
+        "destination_move": [
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            37,
+            39
+          ],
+          [
+            37,
+            40
+          ],
+          [
+            37,
+            42
+          ],
+          [
+            37,
+            45
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            39,
+            42
+          ],
+          [
+            39,
+            45
+          ],
+          [
+            40,
+            42
+          ],
+          [
+            40,
+            45
+          ],
+          [
+            42,
+            45
+          ]
+        ],
+        "source_formula": [
+          [
+            42,
+            43
+          ],
+          [
+            45,
+            44
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_07/page054": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "multi_before": [
+          [
+            17,
+            16
+          ]
+        ],
+        "source_formula": [
+          [
+            17,
+            16
+          ]
+        ]
+      },
+      "old": false
+    },
+    "n79_10/page059": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "destination_move": [
+          [
+            42,
+            43
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            57,
+            59
+          ]
+        ],
+        "edge": [
+          [
+            59,
+            58
+          ]
+        ],
+        "source_delete": [
+          [
+            40,
+            38
+          ],
+          [
+            57,
+            56
+          ]
+        ],
+        "source_formula": [
+          [
+            7,
+            6
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            40,
+            37
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            57,
+            54
+          ]
+        ],
+        "source_replace": [
+          [
+            57,
+            55
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_12/page110": {
+      "changes": {
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "edge": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_19/page075": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "destination_insert": [
+          [
+            42,
+            44
+          ]
+        ],
+        "destination_move": [
+          [
+            29,
+            32
+          ]
+        ],
+        "edge": [
+          [
+            32,
+            31
+          ],
+          [
+            42,
+            41
+          ]
+        ],
+        "source_formula": [
+          [
+            29,
+            27
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            32,
+            30
+          ],
+          [
+            42,
+            39
+          ],
+          [
+            42,
+            40
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_23/page084": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order"
+      },
+      "links": {
+        "destination_move": [
+          [
+            24,
+            27
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            27,
+            30
+          ]
+        ],
+        "source_formula": [
+          [
+            17,
+            16
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            30,
+            29
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_25/page115": {
+      "changes": {
+        "order+source": "address",
+        "order+stay+source": "address",
+        "source": "address",
+        "stay+source": "address"
+      },
+      "links": {
+        "source_formula": [
+          [
+            27,
+            26
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            31,
+            30
+          ]
+        ]
+      },
+      "old": true
+    },
+    "n79_26/page091": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order"
+      },
+      "links": {
+        "destination_insert": [
+          [
+            11,
+            14
+          ]
+        ],
+        "source_formula": [
+          [
+            11,
+            10
+          ]
+        ]
+      },
+      "old": false
+    },
+    "n79_28/page095": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order"
+      },
+      "links": {
+        "destination_insert": [
+          [
+            36,
+            34
+          ],
+          [
+            36,
+            35
+          ],
+          [
+            36,
+            37
+          ]
+        ]
+      },
+      "old": false
+    },
+    "n79_31/page101": {
+      "changes": {
+        "order": "order",
+        "order+source": "order",
+        "order+stay": "order",
+        "order+stay+source": "order",
+        "stay": "order",
+        "stay+source": "order"
+      },
+      "links": {
+        "destination_move": [
+          [
+            5,
+            7
+          ]
+        ],
+        "edge": [
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            9
+          ]
+        ]
+      },
+      "old": true
+    },
+    "off_6/page078": {
+      "changes": {
+        "order+source": "address",
+        "order+stay+source": "address",
+        "source": "address",
+        "stay+source": "address"
+      },
+      "links": {
+        "source_formula": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "old": true
+    }
+  },
+  "changes": {
+    "order": {
+      "order": 7,
+      "same": 85
+    },
+    "order+source": {
+      "address": 2,
+      "order": 7,
+      "same": 83
+    },
+    "order+stay": {
+      "order": 14,
+      "same": 78
+    },
+    "order+stay+source": {
+      "address": 2,
+      "order": 14,
+      "same": 76
+    },
+    "source": {
+      "address": 2,
+      "same": 90
+    },
+    "stay": {
+      "order": 10,
+      "same": 82
+    },
+    "stay+source": {
+      "address": 2,
+      "order": 10,
+      "same": 80
+    }
+  },
+  "patterns": {
+    "destination_insert": 6,
+    "destination_move": 21,
+    "edge": 11,
+    "multi_before": 2,
+    "source_delete": 2,
+    "source_formula": 44,
+    "source_replace": 8,
+    "source_valid": 1
+  },
+  "totals": {
+    "any": 16,
+    "combined": 16,
+    "extended": 16,
+    "extended_missed": 0,
+    "extended_unchanged_flag": 0,
+    "missed": 4,
+    "moves": 130,
+    "old": 12,
+    "pages": 92,
+    "skip_changed": 0,
+    "skipped": 0,
+    "unchanged_flag": 0
+  }
+}

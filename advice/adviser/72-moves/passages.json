@@ -1,0 +1,215 @@
+{
+  "inverted_spans": {
+    "101:r07": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      6
+    ]
+  },
+  "layout_1927": {
+    "29": {
+      "default": {
+        "change": "same",
+        "struck_phrase": true
+      },
+      "expand_later+stay": {
+        "change": "same",
+        "struck_phrase": true
+      },
+      "order": {
+        "change": "same",
+        "struck_phrase": true
+      },
+      "order+stay": {
+        "change": "order",
+        "struck_phrase": false
+      },
+      "stay": {
+        "change": "order",
+        "struck_phrase": false
+      }
+    },
+    "54": {
+      "default": {
+        "change": "same",
+        "exclamation_attached": true
+      },
+      "expand_later+stay": {
+        "change": "same",
+        "exclamation_attached": true
+      },
+      "order": {
+        "change": "same",
+        "exclamation_attached": true
+      },
+      "order+stay": {
+        "change": "same",
+        "exclamation_attached": true
+      },
+      "stay": {
+        "change": "same",
+        "exclamation_attached": true
+      }
+    },
+    "75": {
+      "chain": {
+        "both_laws": true,
+        "change": "order",
+        "failed_valuations_AB": [],
+        "heading": true,
+        "right_column": true
+      },
+      "default": {
+        "both_laws": false,
+        "change": "same",
+        "failed_valuations_AB": [],
+        "heading": false,
+        "right_column": true
+      },
+      "order": {
+        "both_laws": true,
+        "change": "order",
+        "failed_valuations_AB": [
+          [
+            1,
+            1
+          ]
+        ],
+        "heading": false,
+        "right_column": false
+      },
+      "order+stay": {
+        "both_laws": false,
+        "change": "order",
+        "failed_valuations_AB": [
+          [
+            1,
+            1
+          ]
+        ],
+        "heading": false,
+        "right_column": false
+      },
+      "stay": {
+        "both_laws": false,
+        "change": "order",
+        "failed_valuations_AB": [],
+        "heading": false,
+        "right_column": false
+      }
+    },
+    "91": {
+      "default": {
+        "change": "same",
+        "same_as_struck": false
+      },
+      "order": {
+        "change": "order",
+        "same_as_struck": true
+      },
+      "order+stay": {
+        "change": "order",
+        "same_as_struck": true
+      },
+      "stay": {
+        "change": "same",
+        "same_as_struck": false
+      }
+    },
+    "95": {
+      "default": {
+        "change": "same",
+        "right_block": false
+      },
+      "order": {
+        "change": "order",
+        "right_block": true
+      },
+      "order+stay": {
+        "change": "order",
+        "right_block": true
+      },
+      "stay": {
+        "change": "same",
+        "right_block": false
+      }
+    },
+    "101": {
+      "chain": {
+        "boxed_note": true,
+        "change": "order",
+        "end_of_note": true,
+        "main_line": true
+      },
+      "default": {
+        "boxed_note": false,
+        "change": "same",
+        "end_of_note": false,
+        "main_line": true
+      },
+      "order": {
+        "boxed_note": false,
+        "change": "order",
+        "end_of_note": true,
+        "main_line": true
+      },
+      "order+stay": {
+        "boxed_note": false,
+        "change": "order",
+        "end_of_note": false,
+        "main_line": false
+      },
+      "stay": {
+        "boxed_note": false,
+        "change": "order",
+        "end_of_note": false,
+        "main_line": false
+      }
+    }
+  },
+  "rehearsal119_all_rows": {
+    "default": {
+      "exact": 14,
+      "n": 24,
+      "word_edits": 10
+    },
+    "order": {
+      "exact": 16,
+      "n": 24,
+      "word_edits": 10
+    },
+    "order+source": {
+      "exact": 18,
+      "n": 24,
+      "word_edits": 10
+    },
+    "order+stay": {
+      "exact": 19,
+      "n": 24,
+      "word_edits": 10
+    },
+    "order+stay+source": {
+      "exact": 21,
+      "n": 24,
+      "word_edits": 10
+    },
+    "source": {
+      "exact": 14,
+      "n": 24,
+      "word_edits": 10
+    },
+    "stay": {
+      "exact": 16,
+      "n": 24,
+      "word_edits": 10
+    },
+    "stay+source": {
+      "exact": 17,
+      "n": 24,
+      "word_edits": 10
+    }
+  }
+}
