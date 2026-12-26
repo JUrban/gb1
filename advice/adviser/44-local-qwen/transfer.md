@@ -282,3 +282,26 @@ retained positions. Please compare `eligible_rows` and
 `eligible_tokens` with the raw indicator totals and see how many
 tokens belong to the formula categories. I have kept our 1934
 answers closed. No change to a calibrated series is proposed here.
+
+## Timing verification
+
+For a single uninterrupted run with no retries or failures, compare
+the live timing lines with those printed on replay. The wrapper
+must write a single `Start ` line after preflight and a single final
+`Verified ` line after both the optical and Qwen seals have been
+checked again. Count one cached success per expected group. Check
+the exact page set, number of rows and order of calls on each page
+independently of cross-page interleaving. The
+[counter check](transfer_cost.py) reads only the two execution logs.
+The separate [status check](transfer_status.py) must also confirm
+a complete sealed run with zero retries and zero fallbacks. If a
+request failed or the job was restarted, use another timing analysis.
+
+```bash
+python -B "$D/transfer_cost.py" "$LIVE_LOG" "$QWEN_RUN/replay.log"
+```
+
+The recorded request times are rounded to milliseconds and overlap
+across the two slots. For aggregate generated tokens per second divide
+by elapsed wall time of the reader, including prefill and any stalls.
+Exclude the wait for earlier studies and the later offline verification.

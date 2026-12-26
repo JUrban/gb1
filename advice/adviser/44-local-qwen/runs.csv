@@ -137,3 +137,5 @@ q4-labels-paired,labels-paired,labels_eval.py,4c126a4,1929-30,word changes and t
 sol-h25-public,sol-export,h25_sol.py,4c126a4,1929-30,public four-field export at the 56 set N addresses,,sol-h25,h25.md
 opus-h25,opus-outlines,annotations/outline_judge/BRIEF.md,ec45db1,1929-30,three fresh judge folders in the third-word trial,,,h25.md
 h25-agreement,outline-agreement,h25_score.py,106693f,1929-30,paired third-word substitutions and exact repeats against both prior runs,,sol-h25-public opus-h25 h19-agreement h20-agreement,h25.md
+q4-h25-target-forward,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with original candidate order,0,,h25.md
+q4-h25-target-reverse,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with swapped candidate order,0,,h25.md
