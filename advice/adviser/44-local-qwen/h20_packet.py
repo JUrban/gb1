@@ -25,8 +25,12 @@ def resources():
                 "Excluded source")
     for flag in ("targets_on_test_pages", "gallery_crops_on_test_pages", "gallery_crops_from_the_target_own_page"):
         require(info[flag] == ([] if flag == "gallery_crops_on_test_pages" else 0), "Excluded location")
+    return pairs(FOLDERS, read)
+
+
+def pairs(folders, read):
     rows = {}
-    for folder, n in FOLDERS.items():
+    for folder, n in folders.items():
         table = read(folder+"/items.tsv").decode()
         entries = [line.split("\t") for line in table.splitlines()]
         require(sorted(r[0] for r in entries) == [f"{i:02}" for i in range(1, n+1)], "Unexpected item IDs")
@@ -41,7 +45,10 @@ def order(rows):
 
 
 def prepare(out):
-    rows = resources()
+    return stage(out, resources(), REV, read, order)
+
+
+def stage(out, rows, revision, read, order):
     folder = out/"reader"
     out.mkdir(mode=0o700)
     folder.mkdir(mode=0o700)
@@ -57,7 +64,7 @@ def prepare(out):
         links[key] = dict(path=path, sha256=digest(raw))
     (folder/"items.tsv").write_text("".join(table), encoding="utf-8")
     inputs = {p.name: digest(p.read_bytes()) for p in (folder/"BRIEF.md", folder/"items.tsv")}
-    manifest = dict(revision=REV, inputs=inputs, sheets=links)
+    manifest = dict(revision=revision, inputs=inputs, sheets=links)
     encoded = (json.dumps(manifest, indent=2, sort_keys=True)+"\n").encode()
     (out/"map.json").write_bytes(encoded)
     print("Prepared", len(links), "sheets. Map digest", digest(encoded))

@@ -130,3 +130,5 @@ h20-agreement,outline-agreement,h20_score.py,267b4bc,1929-30,paired comparison o
 q4-h20-paired,outline-target,h20_qwen_eval.py,267b4bc,1929-30,paired outline and gallery effects on 81 development cases,,q4-h20-gallery-forward q4-h20-gallery-reverse q4-h20-target-forward q4-h20-target-reverse,h20.md
 q4-fewer,prefix-audit,fewer_eval.py,ae59bd4,1929-30,token count and retention of historical numbered decisions at caps two through nine,,a1-forward2 q4-forward2 q4-choice-forward q4-choice-reverse,fewer.md
 q4-image-size,image-sizing,vision_size.py,60dbb1a,1929-30,preflight of all 2324 first requests and 680 possible retries,,,vision-size.md
+q4-compact-labels-size,prompt-sizing,compact_labels.py,22925d5,1929-30,all original choices in replacement form with shorter number labels,,a1-dev a1-fold0 a1-forward2,compact-labels.md
+q4-labels,qwen4-cpu-choice,labels_reader.py,22925d5,1929-30,forward whole-line choice with shorter labels and reversible replacements,0,a1-forward2,compact-labels.md

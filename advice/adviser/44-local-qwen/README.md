@@ -1,5 +1,9 @@
 # Local Qwen4 reader
 
+[Shorter labels](compact-labels.md) · All 5,603 numbered options preserved with 17–27% fewer prompt tokens. CPU accuracy check queued.
+
+[Third-word control](h25.md) · Does a reader choose a supplied word when neither matches the outline?
+
 [Shorter decoder lists](fewer.md#no-fixed-prefix-qualified) · Dropping the last alternatives missed the retention or token goal on at least one panel at every length.
 
 [Human verification design](human-check.md) · What 39 checks can tell us, including the limits if all 20 sampled agreements are confirmed.
