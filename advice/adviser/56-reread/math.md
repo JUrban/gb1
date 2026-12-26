@@ -82,3 +82,27 @@ No such example was supplied to readers or used to select sites.
 python -B -m unittest -q test_math_pass test_math_eval
 python -B math_eval.py "$ROOT" "$PRIVATE" "$LEDGER"
 ```
+
+## Result for Alice, 26 December
+
+Across 45 scored rows and 219 words on the four pages, both
+conditions began at 33 Astra word errors. Early access to the
+copy of the notation gave **32**, placeholders gave **33**.
+The historical Opus reading had 31. One row on one page became
+exact, 44 were tied and neither arm spoiled an exact row. With
+four pages and different readers this is too little evidence to
+attribute the repair to supplying symbols early.
+
+| During forecasting | Forecasts | Scored existing words / gaps | Wrong existing words targeted | Best possible errors from list | Accepted scored changes |
+|---|---:|---:|---:|---:|---:|
+| Typed notation | 16 | 6 / 1 | 1 | 33 | 1 |
+| Placeholders | 19 | 4 / 2 | 1 | 33 | 0 |
+
+Neither list could repair even one error under the full phrase
+bound. The one improvement came at a forecast site after returning
+to the image, going beyond the list. Both arms could see the ink
+in that step. This measures word errors only. The formula copies
+were inputs, never a reference.
+
+The two private `astra-math-score` runs matched byte for byte,
+SHA-256 `d9bc82595152966e492a7b73be2732e57ca9a7efaa7ffbdd9d9c6cf44f995345`.

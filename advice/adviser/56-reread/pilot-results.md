@@ -97,6 +97,41 @@ Thus a small gain did come from going back to the ink. The
 forecast list still reaches little of what remains. No inference
 about a mathematical advantage follows from four pages.
 
+### Qwen on those same four pages, 26 December
+
+The [full H27 procedure](h27.md) leaves Qwen **two errors worse**.
+The short and full returns each start afresh at the ink reading.
+The last three columns use the reference solely to bound the
+possible gain from the given changes, allowing the original reading
+at every place.
+
+| Reader | Ink | Short | Full | First proposal ceiling, errors left | All proposals, errors left | Accepted changes, errors left |
+|---|---:|---:|---:|---:|---:|---:|
+| Astra | 77 | 76 | 74 | 75 | 75 | 74 |
+| Qwen4 | 92 | 91 | 94 | 88 | 87 | 89 |
+
+Qwen issued 34 forecasts. Seven were on unscored lines. Of the
+remaining 27, eight were for gaps and 19 concerned existing words.
+Twelve of those words were wrong by the H27 alignment. In three
+cases the first candidate matched the aligned word. Further
+candidates added no such matches, though the whole-phrase bound
+improved by one. The 27 scored decisions were eight keeps, five
+open, and 14 accepted changes. Applied singly, three helped, five
+hurt and six were neutral. There were no fallbacks. All accepted
+changes on scored lines were at forecast sites.
+
+For Alice, even picking perfectly among those proposed phrases
+would remove only 5/92 errors, leaving 87 against Opus's 63 before
+H27. Improving which readings get proposed matters at least as
+much as vetoing bad changes. With this small trial I would keep the
+original readings available and show conjectures separately.
+
+Each private count file was reproduced twice with the
+[registered scorer](word_score.py). SHA-256 for `q4-h27-score`
+is `6c1f92eb6bcc7e57e5a956f0968ba67af344a4943165976ac65c44f17c501455`,
+for `astra-h27-score` it is
+`5f8a263be1caa25db496da58d88e5c55576e6359c25d1239ba13397fd27fcf17`.
+
 ## Do independent readings provide useful alternatives?
 
 They supply some, but [a vote](three.md) fails here. No whole
