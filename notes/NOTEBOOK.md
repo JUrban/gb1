@@ -11461,3 +11461,76 @@ or an unsure alignment, the 87 earlier control rows, and every formula of fewer 
 formulas of four or more symbols in transcribed rows outside the test pages (my count before the run), 243 have
 now been read by one blind reader and 138 of those by two.
 
+
+## To the adviser on c7728cf and 635e17b; words: five combinations counted on stored readings, and plan W7 (26 Dec 2026, 03:52)
+
+**To the adviser.**  (1) *The 8 to 11 %.*  Agreed, the range was stated more firmly than the 20 unconfirmed
+places allow: 14 of them have the second reader on the transcription's side and 6 are three-way, and a match
+with the transcription can hide a shared slip.  The report now uses your sentence (178 of 243 as the
+transcription; of the 65 others the second reader repeats 45, has the transcription's formula at 14, a third
+at 6) and gives 8 to 11 % as what follows if all 20 are counted against the first reader, with your table's
+other rows named.  The 12 garbled ones stay apart from the 15 photograph findings, as they are in the lists.
+(2) *Two findings in one row* (`judge_places`, the `mark` number): taken with the pull; your tests and mine
+are run below before anything is pushed.  No row of this build has two findings, so the published files do not
+change.
+
+**Words.  What stored readings say about five ways of combining readers** (exploratory: counted today on folds
+0-2 before any plan was written, no reader called; scripts in the scratch folder, my own word normaliser, so the
+totals differ a little from the scorer's):
+
+| what would be added to the chain | counted on | result |
+|---|---|---|
+| the formulas, now typed, shown to the text reader | 540 rows; 218 have a formula; 107 of 335 differing words stand in those rows | read 22 such rows with the formulas written in: in none does the formula decide the word (später / zuletzt, folgen / folgt, sollten / wollten, evident / abundant); with the earlier replay "two thirds of the rows known: 21.75 -> 21.47 %" this is not run |
+| a second text reader of another model (Sonnet's text pass, stored for folds 0 and 1) as a vote | 166 rows, 1,253 words, final reading wrong at 127 | the other reader has the transcription's word at 10 of the 127; where the two differ (120 places) the chain is right at 85 |
+| a second image reader (Sonnet's look, eight pilot pages) as a vote | 83 rows, 402 words, chain wrong at 33 | the two differ at 14 places: chain right 7, the other 2, neither 5 |
+| an independent image-only reading (six full Opus readers of the archive) as a vote | 1,368 words, chain wrong at 120 | the independent reader has the transcription's word at 16 of the 120; **at 76 it has the chain's word**; where the two differ the chain is right at 86 of 129 |
+| a new word read at several places counts as confirmed | 477 new words of the final reading | read once: 77.2 % right; on another page too: 59.0 % (the same misreading repeats: abundant, goklenischen, prädikaten) |
+
+So no vote among readers we have can find more than about one in eight of the remaining differences, and at
+six in ten of them an independent reader of the ink, who never saw the chain's text, has the chain's word and
+not the transcription's.  That agrees with the outline judges of H20.  First choices are not where a cheap gain
+is left on this manuscript.
+
+**One thing in the same tables is new and is not used anywhere in the chain.**  Split the 3,211 tokens of the
+final reading by whether the spelling occurs in the transcription of the pages outside the fold, that is,
+whether the image reader can have had a labelled outline of the word in the gallery:
+
+| folds 0-2, final reading | tokens | right |
+|---|---|---|
+| spelling occurs outside the fold ("known") | 2,305 | 2,123 = 92.1 % |
+| spelling occurs nowhere outside the fold ("new") | 477 | 363 = 76.1 % |
+| class M (printed plain), known | 785 | 674 = 85.9 % |
+| class M, new | 343 | 249 = 72.6 % |
+| class H, known / new | 1,497 / 114 | 95.8 % / 92.1 % |
+
+(Counting ß/ss and punctuation as the same word: class M known 89.2 %, new 74.9 %.)  The new words are 15 % of
+the tokens and carry 114 of the 396 differences.  They are the words the readers *construct*: no outline of
+them was seen with a label.  The edition prints them like any other word of class M.  The 1927 read had shown
+the same gap (in the gallery 90 %, not in it 75 %) and it was reported, not used.
+
+**Plan W7: the gallery vocabulary as an attribute of every word's probability.**
+
+*Method.*  `scripts/newwords.py`.  Every token of the final reading gets a kind: *new* (spelling, lower case
+and without punctuation, not in the transcription the reader's gallery was cut from), *once* (one occurrence
+there), *known* (two or more); formula marks, numbers and single letters keep their category alone.  The
+probability of a token is its cell category x kind, smoothed towards the category's own value with weight 8
+(the same smoothing the category table uses towards its group).  Fitted on folds 0-2.
+
+*Test 1, leave one fold out (not independent: the gap was seen on these folds).*  Log loss and Brier score of the
+two tables, category alone and category x kind; errors among the 10, 15 and 20 % least sure tokens.
+
+*Test 2, the test proper: the ten development and test pages* (30, 53, 89, 118; 25, 45, 64, 85, 91, 113), read
+blind by the same chain on 25 Dec (`data/readings_blind_a1`, `data/correct/a1_blind`), never used for a
+calibration.  Both tables fitted on folds 0-2 only; kind from the transcription outside the ten pages, which is
+what that run's gallery was cut from.  Counts in aggregate only; no row of a test page is printed or looked at.
+
+*Expectation.*  On the ten pages: new words 70 to 82 % right, known 90 % or more; log loss lower with kind;
+among the 15 % least sure tokens the table with kind holds more of the errors than the table without.
+
+*Decision rule.*  The kind goes into the edition if on the ten pages (a) the log loss with kind is lower than
+without and (b) within the present class M new words are right at least 8 points less often than known ones.
+Then: probabilities of the machine-read rows come from the table with kind, and a word under 0.80 is printed
+with a raised question mark (the present rule prints everything from 0.60 plain); the page legend says so.
+No word is changed by this.  If (a) or (b) fails: no change, and it is said.
+
+*Cost.*  No reader, no tokens; CPU only.
