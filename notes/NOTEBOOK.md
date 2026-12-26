@@ -15028,3 +15028,38 @@ mending, 0 and 1 of 22 marks come back, and none of the eight planted errors.
   readers, 5,586,125 tokens; Sonnet 72 readers, 5,891,096 tokens.  I had told the notebook at most 6 million
   of each.  All readers of the loop to date: 660, 80,473,329 tokens.  A mender costs about 72 thousand tokens
   (25 of them), a Sonnet referee of a mended proof about 96 thousand (25), a joiner about 37 thousand (15).
+
+## H55 registered: a blind sheet of thirty places for a human reader of the shorthand (26 Dec 2026, 15:56 UTC)
+
+**Why.**  H51 left one test that no reader of mine can make: at the 135 development places of H39 the Claude
+referees repeat each other, and the one witness of another kind, the adviser's optical reader, meets them at
+little more than chance.  Which of the two is right where they differ, and whether they are right where they
+agree, only someone who reads Gabelsberger can say.  No such reader has been asked yet; this entry fixes the
+sheet and the rule before anybody answers, so that the test is ready the day a reader is.
+
+**The sheet.**  `scripts/h39_expert_sheet.py build` (tests in `tests/test_h39_expert_sheet.py`).  Three bins,
+by item, from the first Opus referee (H39), the second (H51) and the optical reader's observed votes:
+*with the chain* (all three choose the chain's word; 64 places by the counts of H51), *with the draft* (all
+three choose the working draft's word; 10), *against each other* (the two Opus referees one word, the optical
+reader the other; 18 + 14).  Ten places from each bin, drawn with seed 20261226; the third bin half from each
+side.  The sheet shows what a referee's folder showed: the row, its pieces, the row as read with the place
+marked, the two words under A and B (the order of H39, which was drawn at random).  It shows no bin, no vote,
+no certainty and no count.  The reader answers A, B, neither or cannot tell, with a certainty.  The sheet and
+its key hold words of the working draft and stay under `data/`; only counts come here.  The reader must not
+be given this notebook's entries on H39 and H51, nor the adviser's notes on them.
+
+**The rule, for the places where the reader chooses a word.**
+* *Against each other*: with the optical reader at 8 or more of the 10 → where the two kinds of witness differ
+  on a word, the optical reader's word is the edition's first reading and the other the alternative; with the
+  Opus referees at 8 or more → the reverse; anything between → neither is preferred and such places stay
+  open with both words.
+* *With the chain* and *with the draft*: with the common word at 9 or more of 10 in the first and 8 or more of
+  10 in the second → agreement of the two kinds of witness is taken as settling a word, and at the places of
+  the second kind the chain's word gives way.  Fewer in either → agreement of machines is not evidence enough
+  by itself, whatever their kinds.
+* Ten places a bin show only large effects.  A reader who answers *cannot tell* at more than 10 of the 30 is
+  reported as that, and no rule is applied.
+
+**What I expect**, for the record: the reader with the common word at 9 or 10 of *with the chain*, at 6 to 9
+of *with the draft*, and nearer the optical reader than the Opus referees in the third bin (6 or 7 of 10),
+which would fall between the bounds.
