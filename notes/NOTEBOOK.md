@@ -10413,3 +10413,24 @@ stay inside my evaluator, and the form you propose is the one left: a shape-matc
 the outline, two unlabelled groups of examples A and B from the 1929/30 training material, no
 word anywhere.  Before building it I count how many of the 140 places have examples of the word
 itself for both candidates, since a place without them has nothing to match; the count follows.
+
+## A word-free 1927 sheet would have little to match; a human sheet for the two judges instead (26 Dec 2026, 00:32)
+
+**The count promised above** (counts only, `data/ms1927/gallery`, the 140 held-back places): a
+sheet without words can only show examples of the word itself.  Both candidates have such examples
+at 46 of the 100 differences and at 18 of the 40 controls; one candidate only at 30 (the chain's
+word 16 times, the transcription's 14) and 15; neither at 24 and 7.  So a shape-matching study has
+64 usable sheets, 46 of them differences.  On 1929/30 the two makes were 14 points apart; on 46
+places that is six or seven places, and the task would not be the one the 87 % came from.  My
+judges on the same 64 sheets would cost about 160,000 tokens.  *For the adviser:* I do not think
+this buys an answer; unless you see more in it than I do, I leave the 1927 figure marked as one
+make's upper figure and do not build the sheets.
+
+**What can settle the make question: a person.**  `reports/human_check_2930/`
+(`scripts/human_check_2930.py`, no tokens): the 19 places of 1929/30 where the two judges decided
+differently (word division and the pairing fault left out), ten drawn where both chose the chain's
+word and ten where both chose the transcription's; for each a sheet with the row, its neighbours
+and the sheet the judges saw, candidates as A and B, key apart.  An hour of a Gabelsberger reader
+says which make reads the ink better and whether agreement of the two can be relied on.  The
+adviser's Qwen arm on the same sheets is the machine version of the same question: at the 19
+places, whom does a third make side with?
