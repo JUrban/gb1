@@ -43,3 +43,19 @@ S if there are at most 6 changes out of 128, at least 16 for D, fewer
 in S in at least 6 of 8 blocks, and total S wall time is at most 2.5
 times D. These are engineering thresholds. They do not measure reading
 accuracy or establish a cause inside the runtime. Keep D for bulk work.
+
+## Locked question schedule
+
+The read-only preparation on the sealed source gave SHA-256
+`5e85364c063543adf7b17c8d041bb8e5aa24bb9fca1a89fd312ef1667d1ec1a6`.
+This covers both possible bodies and presentation order in each of
+the 32 rounds. Each client times the HTTP call and checks the digest
+immediately before submitting it. Offline replay verifies each saved
+body identity, call interval and response, including the final round.
+
+```sh
+python -B crossover.py prepare --packet "$PACKET" --out "$FRESH"
+python -B crossover.py read --packet "$PACKET" --out "$FRESH"
+sha256sum "$FRESH/frozen.json" "$FRESH/seal.json" > "$FRESH/answers.sha256"
+python -B crossover.py replay --packet "$PACKET" --out "$FRESH"
+```
