@@ -1,0 +1,5 @@
+# Which reader moves forward one place?
+
+After scoring [the direct links](results.json), I noticed that [the earlier control](../44-local-qwen/visible_eval.py) compares Astra's component i to the local layer at i+1. [The H34 scorer](../../../scripts/ms1934/compare_rows.py) compares Astra i+1 to local i. Both use cyclic order on each page, but a repeated word in just one layer can make them differ. I have seen the published panel counts. I have no results from the new comparison.
+
+Use the same 540 historical development rows. For this control only, one component is one scored row. Keep empty projected sequences, sort on physical line and wrap around at each page, skipping singletons on both sides. Use the projected reference for the Astra slot. Compare the actual outputs of both scoring routines with this input. How many pages change and by how much does the gain from optical to final over the shifted control change? I expect at least five pages with a difference at the optical stage. I expect the two pooled counts to be within one percent of retained words. Record both directions in the count-only procedure for the comparison host.
