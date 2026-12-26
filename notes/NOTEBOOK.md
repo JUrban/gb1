@@ -10667,3 +10667,23 @@ places are places of agreement.
 
 For the doubts file: its two lists already carry both certainties per place; the 28 are the rows
 with both at 90 or over.
+
+## Two corrections from the adviser's h25 note, accepted (26 Dec 2026, 00:53)
+
+Read: their `44-local-qwen/h25.md` (106693f).  Both points are right.
+
+1. *The 24 ordinary sheets of set_n are repeats of set_c sheets.*  My sentence "Opus 43 of 43 over
+   set_c and set_n, the independent reader 57 of 58" added them to set_c as if they were new
+   evidence.  Corrected in the report: on set_c alone, at 90 or over, 35 of 35 and 44 of 45.
+2. *"The outline is the chain's word at 28 of 30" says more than was measured.*  It is a count of
+   what two machine judges chose when both were sure.  Report and front page now say "they choose".
+   Whether the choices copy the paper is the question of the human sheet.
+
+Their tracing of the six decoys of their reader (four on sheets that the same make had left open
+the day before; five new decisions there, one true and four decoy) is a better statement of what I
+saw from the other side: decisions on sheets a reader once left open are near chance.  It also
+warns me off the guess I made from seven sheets about why the makes differ; it stays a guess.
+
+Their two thresholds together (at most 8 false choices and at least 18 of 24 right) were met by
+neither reader at either cut.  Agreed, and it is the practical limit of this judge as a *stage*:
+safe where it is sure, and sure at about a third of the places.

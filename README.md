@@ -125,7 +125,8 @@ Working notes with every experiment, dead end and decision are in
   chain's errors.  Shown an outline that is neither of the two words, both judges mostly say so (a word
   chosen at 3 and at 6 of 32 such sheets, never at high certainty).  The firm part: at the 30 differences
   where both judges are sure (certainty 90 or over, where both are nearly always right on known answers)
-  they never disagree, and the outline is the chain's word at 28 and the transcription's at 2; the gap
+  they never disagree: both choose the chain's word at 28 and the transcription's at 2 (a count of two
+  machine judges' choices; whether they copy the paper is what the human check is for); the gap
   between the makes lies in their uncertain decisions.  On the held-back blocks of the 1927 notebook the judge preferred the chain's word in
   76 of 89 decisions; assuming one word is right and the planted rates carry over from places where
   the sources agree to places where they differ, the implied share right is 87 % (79 to 100 %, sampling
