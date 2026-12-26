@@ -1,0 +1,226 @@
+{
+  "carried": {
+    "confirmed_absent": 2,
+    "confirmed_intact": 429,
+    "confirmed_nonlexical": 5,
+    "confirmed_repeated": 8,
+    "unsure_absent": 3,
+    "unsure_intact": 41,
+    "unsure_nonlexical": 2
+  },
+  "omit_one_page_excess": {
+    "expected": [
+      -0.3093,
+      2.8321
+    ],
+    "matched": [
+      0.6979,
+      3.444
+    ]
+  },
+  "outside_primary": {
+    "confirmed85": {
+      "bad": 72,
+      "mixed": 0,
+      "tokens": 464
+    },
+    "other": {
+      "bad": 107,
+      "mixed": 0,
+      "tokens": 2095
+    }
+  },
+  "policies": {
+    "both": {
+      "contest": 138,
+      "expected": 20.5316,
+      "flags": 236,
+      "flags_bad": 67,
+      "flags_mixed": 0,
+      "further": 2284,
+      "further_bad": 157,
+      "further_mixed": 0,
+      "matched": 19.564,
+      "next": 275,
+      "next_bad": 22,
+      "next_mixed": 0,
+      "rows": 540,
+      "with_flag": 173,
+      "with_neighbour": 156
+    },
+    "doubt": {
+      "contest": 80,
+      "expected": 14.7989,
+      "flags": 109,
+      "flags_bad": 38,
+      "flags_mixed": 0,
+      "further": 2546,
+      "further_bad": 194,
+      "further_mixed": 0,
+      "matched": 13.356,
+      "next": 140,
+      "next_bad": 14,
+      "next_mixed": 0,
+      "rows": 540,
+      "with_flag": 92,
+      "with_neighbour": 85
+    },
+    "new_ink": {
+      "contest": 80,
+      "expected": 10.6064,
+      "flags": 127,
+      "flags_bad": 29,
+      "flags_mixed": 0,
+      "further": 2521,
+      "further_bad": 205,
+      "further_mixed": 0,
+      "matched": 10.6968,
+      "next": 147,
+      "next_bad": 12,
+      "next_mixed": 0,
+      "rows": 540,
+      "with_flag": 101,
+      "with_neighbour": 91
+    },
+    "since_first": {
+      "contest": 213,
+      "expected": 34.2862,
+      "flags": 485,
+      "flags_bad": 104,
+      "flags_mixed": 0,
+      "further": 1772,
+      "further_bad": 109,
+      "further_mixed": 0,
+      "matched": 34.2862,
+      "next": 538,
+      "next_bad": 33,
+      "next_mixed": 0,
+      "rows": 540,
+      "with_flag": 273,
+      "with_neighbour": 250
+    }
+  },
+  "primary_folds": {
+    "0": {
+      "contest": 50,
+      "expected": 3.2093,
+      "flags": 87,
+      "flags_bad": 29,
+      "flags_mixed": 0,
+      "further": 748,
+      "further_bad": 42,
+      "further_mixed": 0,
+      "matched": 2.8313,
+      "next": 92,
+      "next_bad": 3,
+      "next_mixed": 0,
+      "rows": 186,
+      "with_flag": 67,
+      "with_neighbour": 55
+    },
+    "1": {
+      "contest": 37,
+      "expected": 4.4733,
+      "flags": 63,
+      "flags_bad": 19,
+      "flags_mixed": 0,
+      "further": 769,
+      "further_bad": 51,
+      "further_mixed": 0,
+      "matched": 4.6754,
+      "next": 81,
+      "next_bad": 7,
+      "next_mixed": 0,
+      "rows": 165,
+      "with_flag": 43,
+      "with_neighbour": 41
+    },
+    "2": {
+      "contest": 51,
+      "expected": 12.849,
+      "flags": 86,
+      "flags_bad": 19,
+      "flags_mixed": 0,
+      "further": 767,
+      "further_bad": 64,
+      "further_mixed": 0,
+      "matched": 12.0572,
+      "next": 102,
+      "next_bad": 12,
+      "next_mixed": 0,
+      "rows": 189,
+      "with_flag": 63,
+      "with_neighbour": 60
+    }
+  },
+  "row_categories": {
+    "confirmed": {
+      "after": 181,
+      "before": 182,
+      "changed": 1,
+      "lost": 0,
+      "rows": 202,
+      "saved": 1,
+      "words": 1421,
+      "wrong_after": 105,
+      "wrong_before": 105
+    },
+    "no_answer": {
+      "after": 57,
+      "before": 57,
+      "changed": 0,
+      "lost": 0,
+      "rows": 152,
+      "saved": 0,
+      "words": 487,
+      "wrong_after": 40,
+      "wrong_before": 40
+    },
+    "no_checks": {},
+    "proposal": {
+      "after": 196,
+      "before": 334,
+      "changed": 156,
+      "lost": 19,
+      "rows": 156,
+      "saved": 157,
+      "words": 1115,
+      "wrong_after": 95,
+      "wrong_before": 151
+    },
+    "unsure": {
+      "after": 57,
+      "before": 57,
+      "changed": 0,
+      "lost": 0,
+      "rows": 30,
+      "saved": 0,
+      "words": 224,
+      "wrong_after": 26,
+      "wrong_before": 26
+    }
+  },
+  "scored_pages": 70,
+  "spans": {
+    "confirmed": {
+      "contradicted": 86,
+      "nonlexical": 5,
+      "not_found": 2,
+      "repeated": 8,
+      "supported": 343
+    },
+    "confirmed90": {
+      "contradicted": 41,
+      "nonlexical": 3,
+      "not_found": 1,
+      "repeated": 4,
+      "supported": 208
+    },
+    "unsure": {
+      "contradicted": 20,
+      "nonlexical": 2,
+      "not_found": 3,
+      "supported": 21
+    }
+  }
+}
