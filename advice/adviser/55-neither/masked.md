@@ -1,0 +1,9 @@
+# Does the first-stroke recovery on 42.01 extend to other rows?
+
+After seeing [the example](local.json), before measuring on the rest. Only one of the 17 different third words was even available in two neighbouring rows. The other 16 could never be recovered by that rule.
+
+Predict the first word on every one of the other 517 archived rows, hiding the **entire query row's text**, including both machines, when forming its list. Keep the same donor rule and the same first automatic component as in [the local search](repeat.md). Require the archive reference to start with an alphabetic token of at least three letters to score. Do not skip an initial formula or number to find it. Report how many meet this condition and how many have two other supporting rows. The neighbouring rows' existing readings may themselves have had access to the query context. This is a test of the lookup, not a blind estimate.
+
+Compare top choice against the most frequent qualifying word in the same list, the first automatic whitespace group, and the first component from another row while holding the list fixed. For the substitution control rotate by one within each fold in order of component width then address, using every available first component outside 42.01 before scoring. Flag any substitution that supplies a donor row itself. Report a second rotation in which the substitute belongs to a different page at least two pages away. No substitution can change the gallery or eligibility. Count a failure to propose as no hit. I predict at least 20 eligible queries with support and at least ten percentage points over frequency and both rotations there. Split out positions where neither machine started with the reference. No tuning of the stroke score.
+
+The agreement restriction is on other rows only. This deliberately leaves *nämlich* on the local donor list when other rows are probed, even though the motivating query is excluded from scoring.
