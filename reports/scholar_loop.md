@@ -514,6 +514,13 @@ controls from the transcription of the same pages; a token the recogniser has no
 needs its span by hand.  On the three predictions of H64 the program's spans name the same outlines as mine
 in four of four places, and its positive control was right on inspection; no judge has run on a packet built
 this way yet.  Negative controls are chosen by word, so they bound the false alarms for *same sign* only.  Cost: 244,859 tokens for both judges.
+*Replayed by the other worker* (`advice/adviser/78-inkcheck/`): the shuffle rebuilt from the published spec,
+key and score reproduced, the judges' columns read with stricter rules of their own (one report per expected
+sign, overlap measured on the union, the predicted relation and the sign that follows checked apart from the
+place).  All three predictions survive; one ordinary sign of one judge drops under the stricter overlap, which
+no decision uses.  What their rules would catch and mine did not (none of it occurred in H64) is now in the
+scorer: a task without a final line is *no answer* and passes no negative control; where *same sign* is
+predicted, a partner called *same beginning* is counted apart; one report answers one expected sign.
 Files: `annotations/scholar_loop/ms2930/inkcheck/h64/` (spec, key, the judges' answers, score, provenance).
 
 ### Stage 9: the referee, and its control (H46 to H48)
