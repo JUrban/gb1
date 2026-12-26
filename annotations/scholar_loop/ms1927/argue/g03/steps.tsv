@@ -1,0 +1,19 @@
+S1	p050 r17-r21	The upper bound of the reals with P is the union V(x,y): (ER)(P(R) & S(R) & R(x,y)).	on the page	that some real has P and that the set is bounded (page 017)	program K01, K07
+S2	p050 r22	V does not belong at all to the relations we had formed.	on the page, read anew	-	by hand
+S3	p050 r23, p051 r01	That does not depend on the special way in which the boundary was drawn.	on the page	-	by hand
+S4	p051 r01-r03	The statement depending on x,y contains (ER), with the admitted relations as individuals of the variable R.	on the page	-	program K01
+S5	p051 r04	So the formalism is in any case extended (this proves the claim on the form of V for every boundary).	on the page	-	by hand
+S6	p051 r05-r10	Reducibility: to each A, also of higher character, with only x (or x,y) free there is an equivalent admitted P (or R).	on the page	-	by hand
+S7	p051 r11-r12	With definite basic relations the axiom is not at all to be expected to be right, because of countability.	on the page, read anew	that the enumeration of the admitted predicates can be expressed	by hand
+S8	-	For every P and every K the claim on extent is false: V may be admitted, and a countable K can satisfy reducibility.	supplied	Loewenheim-Skolem (named only on page 108), or K = all relations	by hand
+S9	-	Formulas and finite sequences are numbered so that their composition is expressible with + and times.	supplied	expressibility of formulas and finite sequences by numbers (Goedel 1930/31, from memory); not in the lecture	not checked
+S10	-	The clauses Tr(X,n) of satisfaction for formulas with at most n signs have at most one solution.	supplied	induction on the number of signs; excluded middle for the number quantifiers	small cases K05
+S11	-	The solution Sat_n is itself an admitted relation, for each n.	supplied	induction on n; Sat_(n+1) explicit from Sat_n	small cases K04
+S12	-	D(e,x): (EX)(En)(Tr(X,n) & X(e,<x>)), X over the admitted relations, runs through all admitted predicates.	supplied	-	by hand
+S13	-	A(x): not D(x,x) is equivalent to no admitted predicate; so reducibility is false for finitely many basic relations with + and times.	supplied	Cantor's diagonal (the lecture has it on page 041)	program K02, K03, K10
+S14	-	The sums c_n of 3^-p over the p with Sat_n give admitted relations R_n: x/y < c_n that satisfy S.	supplied	finite sums expressible (same numbering)	small cases K07
+S15	-	The set is recovered from the cut by number quantifiers alone.	supplied	-	small cases K06
+S16	-	P(R): the set recovered from R satisfies Tr for some n and R is its cut; this holds in K of the R_n only.	supplied	-	by hand
+S17	-	V for this P is the cut of the sum over all true pairs, a real; were it admitted, D would be, against the diagonal.	supplied	-	small cases K07
+S18	-	Admitting quantifiers over K gives the class formed from the old basic relations and D, so the next class again leaves a V outside.	supplied	-	by hand
+S19	p051 r13-r15	As a demand on the basic relations the axiom puts the manifold to be derived into their domain.	on the page	that no finite list satisfies the axiom (the diagonal step); it does not follow that all relations are in the domain	small cases K09

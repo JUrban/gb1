@@ -69,6 +69,10 @@ tokens, sources).
     results/               stage 7: the table of results, the faults on the paper, corrections of the account
     results_second/        the same by a second reader who did not see the first
     next/                  stage 8: one reader for each open matter of the table of results; results_amended.tsv
+    argue/                 stage 8b (H62): one reader for each matter no program decides; answer.md, steps.tsv (the
+                           argument step by step: on the page, supplied, from the lecture), results_amended.tsv
+    argue_referee_sonnet/, argue_referee_opus/     the referees of those answers (report.md, referee.tsv, steps.tsv); for
+                           1929/30 two an answer, for 1927 one and a second where the script rule calls one
     referee/               stage 9: a referee for each proof of stage 8; folders ending in x were given a proof with an
                            error put in on purpose (flaw.tsv says which)
     referee_second_brief/  H47, H48: the brief that tests every step against what it cites (steps.tsv); for 1929/30

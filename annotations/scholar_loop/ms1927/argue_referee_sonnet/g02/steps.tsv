@@ -1,0 +1,26 @@
+S1	yes	nothing (the page sentence)	no: cites nothing; first half needs S6, second only S13-S14 with a unit	yes
+S2	yes	S6, S11, S14	no: also that a magnitude exists (see S11)	yes
+S3	yes	S7-S14; 6a kept	yes	yes
+S4	yes	the page rows	yes	yes
+S5	yes	p9 r18-r21	no: rows give order and trichotomy only; cancellation needs a line from axioms 3 and 4	in part
+S6	yes	cut axiom on the class below some multiple	yes	-
+S7	yes	cut axiom, axiom 5 for small magnitudes	yes	-
+S8	yes	cut axiom on the extended cut	yes	-
+S9	yes	6a, 6*, least number	yes	-
+S10	yes	6a, 6*, 6**, S9	yes	-
+S11	yes	6a in the extension, 6*, cut axiom	no: needs a magnitude in the old system; the empty system satisfies 1-6 and is properly extendable	-
+S12	yes	Dedekind construction; sets as things	no: only 4, 5, 6 are argued; 1, 2, 3, 6a are not (routine)	in part: p13 r12-r25 and p14 state these properties of the normal sets, unproved
+S13	yes	6a, least number, S12 axiom 3	yes	in part: p12 r16-r17 states that different magnitudes give different sets
+S14	yes	S12, S13, 6b	yes	-
+S15	yes	S6-S14	no: the direction 6 to 6b needs a magnitude to exist	-
+S16	yes	S17-S19, full sense of every	no: also nonempty systems; the empty one satisfies 1-6 and matches no other	yes
+S17	yes	p12 r15-r25	no: p12 proves nothing; needs 6a and 6* (both from 6, S6, S7) and S14 or S9 with 6** for onto	yes
+S18	yes	S17 in both systems	yes	-
+S19	yes	unit E, additivity, order, axioms 5-7	yes	-
+S20	yes	S22, S26, satisfiability	yes	yes
+S21	yes	S22, satisfiability	yes	yes
+S22	yes	choice, induction over formulas	yes	-
+S23	yes	S24, S25	yes	yes
+S24	yes	axiom 5, induction	yes	-
+S25	yes	separation with the enumeration concept	yes	-
+S26	yes	S22, S25, full separation satisfiable	yes	-

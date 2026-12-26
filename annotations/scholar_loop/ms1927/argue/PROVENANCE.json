@@ -1,0 +1,29 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "harness": "Claude Code sub-agents, one folder a reader, no network, at most two at a time",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "model": "claude-opus-5-6",
+ "stage": "argue: one reader for each matter of the table of results that no program decides",
+ "brief": "config/scholar_argue.md",
+ "registered_and_reported": "H62",
+ "readers": 6,
+ "readers_had": "the item with the lines of the tables it cites, the ledger readers' folders of up to four units (pages, photographs, first reader, ledger, programs), the account, the tables, a checker",
+ "sources": [
+  "data/loop/L11/argue/r1927"
+ ],
+ "tokens": {
+  "readers": 6,
+  "tokens": 1118122,
+  "each": {
+   "g01": 218512,
+   "g02": 198708,
+   "g03": 158973,
+   "g04": 178447,
+   "g05": 164387,
+   "g06": 199095
+  },
+  "model": "claude-opus-5-6"
+ }
+}

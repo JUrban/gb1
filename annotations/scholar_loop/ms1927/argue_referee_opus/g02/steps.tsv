@@ -1,0 +1,26 @@
+S1	yes	nothing on the page; S6 for the first half	yes for the first half; the second half (numerically determinable ratios) is informal	yes
+S2	yes	S6, S11, S14	yes, with "the new addition continues the old one" and non-empty classes, both named	yes
+S3	yes	S7-S14	yes, with 6a) kept, as said	yes
+S4	yes	reading of the rows	yes	yes
+S5	yes	p9 r18-r21	no: cancellation needs one line more: if a=b+d and a+c=b+c, then b+c=(b+c)+d against 3)	in part: order, transitivity and trichotomy are there; cancellation is not on page 9
+S6	yes	6), S5	yes	-
+S7	yes	6), 5), S5	yes; 5) is really needed (J04)	-
+S8	yes	6)	yes	-
+S9	yes	6a), 6*), least number	yes	-
+S10	yes	S9, 6**)	yes for the claim; "none can be left out" is true by the systems in the text, but K03 computes rational pairs, which lack 6**) too	-
+S11	yes	6a) in the larger system, S7, 6)	yes	-
+S12	yes	constructions for 4), 5), 6)	no: 3) (M+N is not M) and 6a) are asserted, not argued, and S13 leans on 3); closed in report.md	in part: page 13 lists the properties of the reals, page 25 says the normal sets obey them; no proof there
+S13	yes	6a), least number, 3) for normal sets (S12)	no: one-to-one needs 3) from S12, not argued; a direct line from 6a) closes it (report.md, J01)	in part: the map and one-to-one are p12 r15-r17, the sum formula p13 r02
+S14	yes	S12, S13, 6b)	yes, once S12 and S13 are closed; the totality of normal sets is needed and named	-
+S15	yes	S6-S14	yes	-
+S16	yes	S17-S19	yes, with every normal set in the full sense	yes
+S17	yes	p12 r15-r25, 6a)	no: p12 r24-r25 only defines M+N as the measure of the sum; to compare two systems the pair formula p13 r02 is needed; the proof has it in S13	in part: p12 r15-r23 for the correspondence; the sum formula is p13 r02
+S18	yes	S17	yes, with the pair formula of S13	-
+S19	yes	axioms 1)-7) of p13-14, density	yes	-
+S20	yes	S22, S26	yes, on the named condition of satisfiability with full separation	yes
+S21	yes	S22	yes, on the named condition of satisfiability	yes
+S22	yes	choice, induction over formulas	yes; closing is under all formulas, hence all subformulas (J10)	-
+S23	yes	S24, S25	yes; as a sentence on every system read so it needs no satisfiability	yes
+S24	yes	axiom 5), induction	yes	-
+S25	yes	separation on the set of S24	yes	-
+S26	yes	S22, S25	yes, on the named condition	no: the contrast is on the pages: p108 r20-r22 (ms 52) is continued by p56 r01-r02 (ms 53)

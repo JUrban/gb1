@@ -1,0 +1,18 @@
+S1	not decided	the number series is no finished totality	yes	yes
+S2	not decided	meaning of the general judgement (findings and hypothetical judgements)	yes	yes
+S3	not decided	S2, meaning of denial	yes	yes
+S4	not decided	meaning of existence for infinite domains	yes	yes
+S5	yes	'hence' after S4, plus the reader's principle on what a premise must supply	yes, with that principle; the page's own stated reason is S3 (p63 r28 'in particular ... from this'), S4 comes later on p64 as a further question	in part: the refusal is at the rows named (and p70), but S4 is not its premise there
+S6	yes	definition by stipulation gives no contradictory relation	yes	yes
+S7	yes	as S6, for the existential statement	yes	yes
+S8	yes	S6, S7 ('one may not presuppose')	no: not presupposing is not non-inferability; needs F and countermodels (S12-S14 supply them)	yes
+S9	no	S8 ('that means'), with these stipulations	no: false for the stipulated opposites; as a law on plain denial needs also not-not of the alternative (P settled), which the reader does not give	yes
+S10	not decided	report on Brouwer	yes	yes
+S11	yes	page 61 sentence on intuitionism	yes	yes
+S12	not decided	nothing (a postulate)	yes, as a postulate; pages 61 and 65 name no models	-
+S13	yes	induction on formulas and derivations	yes for intuitionistic rules of denial only; the step does not say which, and the lecture's truth-value laws (p75) are not preserved	-
+S14	yes	two-stage model	yes	-
+S15	yes	compactness, classical model, induction in it	yes	-
+S16	yes	a presented counterexample against the general judgement	yes	-
+S17	yes	methods use P through single findings only	yes, under that restriction; it covers only such methods	-
+S18	no	search ends given the denial (Markov), no bound comes with it	no: the step is also refused by one who does not accept that the search ends, with no demand for a bound; 'only if' is false	-

@@ -364,6 +364,37 @@ own reading, are reported below as they come in.
 *Cost.*  Readers 1,177,961 tokens (seven, 125 to 229 thousand each); referees 676,722 (Opus, six) and 638,827
 (Sonnet, six); 2,493,510 in all, at most two readers at a time.
 
+*The same on our own reading: the 1927 notebook* (six matters; every row a machine reading; I saw this round by
+counts only, because half the items touch pages on which readings are measured).  One Opus reader a matter, one
+Sonnet referee an answer, and an Opus referee where the script rule calls one (the step the first referee names
+is cited by another step of its table): one answer of six.
+
+| | 1927 | 1929/30 |
+|---|---:|---:|
+| answers with a table of steps | 6 of 6 | 7 of 7 |
+| verdicts | sound with a supplement 3; stated without proof 2; gap 1 | posed as a question 3; sound with a supplement 1; stated without proof 2; two senses stand 1 |
+| steps: on the page (read anew) / from the lecture / supplied | 55 (7) / 9 / 57 | 51 (5) / 9 / 61 |
+| steps said to be on the page that name no row | 3 | 0 |
+| steps checked by nothing | 12 | 2 |
+| readings entered: kept / left open / changed | 39 / 3 / 8 | 28 / 6 / 2 |
+| certainty | 66 to 84 | 74 to 91 |
+| Sonnet referee: stands / with a gap / does not stand | 1 / 5 / 0 | 2 / 4 / 0 |
+| Sonnet referee: steps that do not follow from what they cite | 25 of 121 | 5 of 105 |
+| Sonnet referee: steps on the page only in part where the reader says | 16 | 6 |
+| Sonnet referee: checks of the reader that test less than claimed | 26 of 62 | 15 of 57 |
+| Sonnet referee: the reader's verdict is the right word | 5 of 6 | 6 of 6 |
+| Sonnet referee: the statuses the reader proposes are right | 2 of 6 | not asked |
+| status changes proposed / applied | 11 / 7 | 4 / 2 |
+
+No proof falls here either, and the tables are as complete as on the expert transcription.  What changes is
+everything a referee measures: five times as many steps that do not follow from what they cite, more than twice
+as many steps that are only partly where the reader says, a wrong verdict word once, and four of six answers
+proposing a status the referee calls the wrong word (those four lines are not amended; seven are).  The second
+referee of the one answer the rule sent on (Opus) agrees with the first on the verdict and names another step.
+Two things differ between the columns and cannot be told apart from these counts: the reading under the
+argument (a machine reading against an expert's) and the notebook itself (earlier, rougher, more left to the
+audience).  Cost: readers 1,118,122, Sonnet referees 691,490, the Opus referee 118,050; 1,927,662 in all.
+
 ### Stage 9: the referee, and its control (H46 to H48)
 
 *In.*  The item, the pages with their photographs, and under `proof/` what the first reader handed in: the answer,

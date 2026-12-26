@@ -1,0 +1,167 @@
+{
+ "counts": {
+  "argue: readers": 6,
+  "argue: verdict: gap": 1,
+  "argue: how established: hand proof, steps computed": 6,
+  "argue: certainty below 85": 6,
+  "argue: result lines whose status changes": 11,
+  "new status: fails as written": 1,
+  "new status: stated, proof supplied by a reader": 8,
+  "new status: stated, tested only": 1,
+  "argue: with a reading at stake": 5,
+  "argue: tokens entered: keep": 39,
+  "argue: tokens entered: open": 3,
+  "argue: checks on my rerun: PASS": 62,
+  "argue: checks on my rerun: FAIL": 0,
+  "argue: readers whose rerun prints no line": 0,
+  "argue: with a table of steps": 6,
+  "argue: steps: from the lecture": 9,
+  "argue: steps that use what the page does not name": 62,
+  "argue: steps said to be on the page that name no row": 3,
+  "argue: steps checked: by hand": 51,
+  "argue: steps: on the page": 48,
+  "argue: steps: supplied": 57,
+  "argue: steps checked: by program": 58,
+  "argue: steps checked: not checked": 12,
+  "argue: steps that cite a page outside the reader's units": 11,
+  "argue: steps that cite a page outside the reader's units, with a row": 3,
+  "argue: verdict: stated without proof": 2,
+  "argue: tokens entered: change": 8,
+  "argue: steps: on the page, read anew": 7,
+  "argue: verdict: sound with a supplement": 3,
+  "new status: proved on the page with a repair": 1,
+  "amendment applied": 7,
+  "amendment applied: stated, not checked -> fails as written": 1,
+  "amendment applied, the referee: stands, with a gap": 3,
+  "amendment applied: stated, not checked -> stated, proof supplied by a reader": 5,
+  "amendment applied: stated, not checked -> stated, tested only": 1,
+  "amendment applied, the referee: stands, with a gap (stands, with a gap / stands, with a gap)": 3,
+  "amendment not applied: a referee calls a proposed status the wrong word": 4,
+  "amendment applied, the referee: stands": 1,
+  "argue: pages outside the reader's units that are cited, counted once a reader": 12
+ },
+ "each": [
+  {
+   "reader": "g01",
+   "kind": "argue",
+   "units": [
+    "h02",
+    "n08",
+    "n22"
+   ],
+   "verdict": "gap",
+   "certainty": 76,
+   "how": "hand proof, steps computed",
+   "moved": 3,
+   "passed": 13,
+   "failed": 0,
+   "steps": {
+    "from the lecture": 4,
+    "on the page": 10,
+    "supplied": 8
+   }
+  },
+  {
+   "reader": "g02",
+   "kind": "argue",
+   "units": [
+    "d03",
+    "h01",
+    "n21",
+    "n09"
+   ],
+   "verdict": "stated without proof",
+   "certainty": 84,
+   "how": "hand proof, steps computed",
+   "moved": 4,
+   "passed": 11,
+   "failed": 0,
+   "steps": {
+    "on the page": 7,
+    "on the page, read anew": 1,
+    "from the lecture": 2,
+    "supplied": 16
+   }
+  },
+  {
+   "reader": "g03",
+   "kind": "argue",
+   "units": [
+    "n08"
+   ],
+   "verdict": "sound with a supplement",
+   "certainty": 72,
+   "how": "hand proof, steps computed",
+   "moved": 2,
+   "passed": 10,
+   "failed": 0,
+   "steps": {
+    "on the page": 6,
+    "on the page, read anew": 2,
+    "supplied": 11
+   }
+  },
+  {
+   "reader": "g04",
+   "kind": "argue",
+   "units": [
+    "n03",
+    "n10",
+    "n21"
+   ],
+   "verdict": "stated without proof",
+   "certainty": 72,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 8,
+   "failed": 0,
+   "steps": {
+    "on the page": 6,
+    "on the page, read anew": 2,
+    "supplied": 10,
+    "from the lecture": 1
+   }
+  },
+  {
+   "reader": "g05",
+   "kind": "argue",
+   "units": [
+    "n11",
+    "n13"
+   ],
+   "verdict": "sound with a supplement",
+   "certainty": 66,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 10,
+   "failed": 0,
+   "steps": {
+    "on the page": 9,
+    "on the page, read anew": 1,
+    "from the lecture": 1,
+    "supplied": 7
+   }
+  },
+  {
+   "reader": "g06",
+   "kind": "argue",
+   "units": [
+    "n02",
+    "n04",
+    "n12"
+   ],
+   "verdict": "sound with a supplement",
+   "certainty": 74,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 10,
+   "failed": 0,
+   "steps": {
+    "on the page": 10,
+    "on the page, read anew": 1,
+    "supplied": 5,
+    "from the lecture": 1
+   }
+  }
+ ]
+}

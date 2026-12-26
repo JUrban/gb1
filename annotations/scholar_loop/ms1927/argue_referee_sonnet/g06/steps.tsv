@@ -1,0 +1,17 @@
+S1	yes	p021 text	yes	yes
+S2	yes	p021 text; reading with witness is the reader's own	yes	in part: p021 says 'the axioms' (all, induction by the insert) 'seem' clear, not the first three
+S3	yes	p031 r03-r08	yes	yes
+S4	yes	p031 r08-r10	yes	yes
+S5	yes	p021 text	yes	yes
+S6	yes	finite stock has a longest member; comparison (p057)	yes	-
+S7	yes	p021-p022 rows (K10 does not test it)	yes	yes
+S8	no	p022 r07-p024; p025 r03-r05	no: the rows give only 'at least very doubtful' for intuition, not 'do not supply'	in part: p024 hedges
+S9	yes	p025 r07-r09	yes	yes
+S10	yes	p025 r10	yes	yes
+S11	yes	assumed totality; argument for a given numeral	yes	-
+S12	yes	p031 r18-p032 r10	yes	in part: p032 also argues that the interchanges end (the things are exhausted), which the step omits
+S13	yes	further b would reuse a number	yes	in part: p032 r07-r10 says the things are exhausted by the b series
+S14	yes	p031-p032 independence, or p033 Dedekind	yes	-
+S15	yes	S14; no reason on page	yes	yes
+S16	no	axioms 2-4 of p009	no: needs that some magnitude exists (empty system meets 1-4) and axiom 1 (closure)	in part: p009 itself says every magnitude has a greater one
+S17	yes	S16	no: inherits S16's missing premise (a magnitude exists)	yes

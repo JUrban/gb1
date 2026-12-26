@@ -16820,3 +16820,38 @@ wrongly, and the wrong one is the formula the lecturer's next step does not use.
 rule of the loop: a reader must predict the local step before a vote of two sources counts.  No plants are in
 H63; if a later trial plants errors, they go into every copy, the rows file included (their point 1).
 Tests: 305 of 305.
+
+## H62 on 1927, the referees: no proof falls, and every measure of a referee is worse than on 1929/30 (26 Dec 2026, 22:02 UTC)
+
+Six Sonnet referees (one an answer, the brief with the ninth column) and one Opus referee, called by the script
+rule for g02 (the step its first referee names is cited by another step of that referee's table).  Counts only;
+I have read none of the thirteen files of this round.  Tool logs: no path outside a folder in any of the
+thirteen.  Tokens: Sonnet referees 691,490 (89,698 to 132,493), the Opus referee 118,050; with the readers'
+1,118,122 the round on 1927 cost 1,927,662.
+
+`refscore --rerun`, Sonnet referees: stands 1, stands with a gap 5, does not stand 0; 121 steps listed, 25 said
+not to follow from what they cite, 5 whose claim is entered as not true; of the steps on the page 53 are where
+the reader says, 16 in part, none not; the statement is the page's in 2 answers and in part in 4; the reader's
+verdict is the right word in 5 of 6; the proposed statuses are right in 2 of 6; 26 checks of the readers test
+less than claimed (of 62); the referees' own checks 47 PASS, 0 FAIL.  The Opus referee of g02: stands with a
+gap (88), names the step after the one the Sonnet referee names, 4 steps of 26 not following, one step not
+where the reader says, statuses right.
+
+Beside the Sonnet referees of 1929/30 (same model, the brief without the ninth column): steps that do not
+follow 25 of 121 against 5 of 105; only partly where the reader says 16 against 6; weak checks 26 of 62 against
+15 of 57.
+
+**Amendments** (`nextscore --rerun --amend … --referee SONNET --second OPUS`; the `--second` option is new,
+for referees that exist for some answers only, tested): 11 status changes proposed, 7 applied (5 lines to
+"stated, proof supplied by a reader", 1 to "stated, tested only", 1 to "fails as written"), 4 held because a
+referee names the line and calls the status the wrong word.  No line is held by hand.
+
+**Published** as the earlier stages of 1927 were: `annotations/scholar_loop/ms1927/argue/`,
+`argue_referee_sonnet/`, `argue_referee_opus/` (the export scanned by script for private paths: none; the
+caution of the folder's README about pages on which readings are measured applies).  The report has the
+comparison under stage 8b.
+
+What I do not know: whether the worse referee counts come from the reading (a machine reading under the
+argument) or from the notebook (earlier, rougher).  The 1934 round, also on our own reading, will not decide it
+either; a re-run of one 1929/30 matter on the machine reading of its pages would, and is noted as a possible
+control, not registered.

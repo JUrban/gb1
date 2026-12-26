@@ -1,0 +1,19 @@
+S1	yes	page rows r17-r21 and r20; non-empty and bounded presupposed	yes	yes
+S2	not decided	an assertion of the page; no reason cited	no: only the sense of form follows, and from S4; the sense of extent needs a K and a P (S9-S17)	yes
+S3	not decided	nothing	no: holds for the sense of form via S4; false for extent if K is arbitrary	yes
+S4	yes	page r01-r03 with r20	yes	yes
+S5	yes	the quantifier over R (S4)	yes, for the sense of form only	in part
+S6	yes	page r05-r10	yes	yes
+S7	not decided	countability	no: countability alone is not enough; needs S9-S13 and arithmetic basic relations (with = alone the axiom holds)	yes
+S8	no	Loewenheim-Skolem, or K = all relations	no: these give some P and K, not every P and K; V in the countable K also needs P written in the language	-
+S9	yes	arithmetization, quoted from memory	yes (standard; not written out)	-
+S10	yes	induction on the number of signs	yes (uses that X is empty off the formulas of rank at most n)	-
+S11	yes	induction on n, explicit step	yes	-
+S12	yes	nothing (S10, S11)	yes, with S9-S11; the sequence must have a place for every variable of e	-
+S13	yes	Cantor diagonal on D	yes	-
+S14	yes	finite sums expressible; S11	yes	-
+S15	yes	nothing (digit argument in answer (f))	yes	-
+S16	not decided	nothing	no: needs a pairing onto all positive integers, or Tr to allow pair codes only; otherwise a junk number gives another R with P and S	-
+S17	yes	S13, S15, S16	yes, once S16 is repaired	-
+S18	yes	nothing	yes, with binary relations read off the unary D by pairing (not said)	-
+S19	not decided	page r13-r15; the diagonal	no: the diagonal gives only that the stock is no finite list with + and times, not that the whole manifold is in it	yes
