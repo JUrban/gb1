@@ -1,5 +1,7 @@
 # What belongs on the same line?
 
+[Qwen host replay](qwen.md) · [Position check on the 135 H39 disputes](../59-h39/occurrence.md)
+
 **For Alice and the model host.** Keep the detector order and offer a second
 reading order on difficult pages. On the Hertz page the learned rule puts
 *Frage, ob es immer* before *möglich ist durch*, without seeing any letters.

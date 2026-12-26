@@ -1,0 +1,172 @@
+{
+  "P": {
+    "all_decoded": {
+      "both_candidates": 4,
+      "different_here": 3,
+      "forced_both": 55,
+      "forced_one": 9,
+      "neither_candidate": 58,
+      "one_candidate": 71,
+      "unresolved": 12
+    },
+    "all_disputes_masked": {
+      "tie": 2,
+      "unique": 129,
+      "zero": 4
+    },
+    "arms": {
+      "ctc_observed": {
+        "20 best only": 15,
+        "absent": 59,
+        "decisions": 135,
+        "decoded": 59,
+        "different_here": 1,
+        "forced_both": 47,
+        "forced_one": 4,
+        "rejected": 2,
+        "unresolved": 7
+      },
+      "prior_astra_current": {
+        "absent": 3,
+        "decisions": 19,
+        "decoded": 16,
+        "different_here": 1,
+        "forced_both": 14,
+        "unresolved": 1
+      },
+      "prior_optical_current": {
+        "20 best only": 5,
+        "absent": 2,
+        "decisions": 64,
+        "decoded": 57,
+        "forced_both": 46,
+        "forced_one": 8,
+        "unresolved": 3
+      },
+      "prior_strict_current": {
+        "20 best only": 9,
+        "absent": 4,
+        "decisions": 69,
+        "decoded": 56,
+        "forced_both": 45,
+        "forced_one": 8,
+        "unresolved": 3
+      },
+      "q4_german": {
+        "20 best only": 14,
+        "absent": 28,
+        "decisions": 61,
+        "decoded": 18,
+        "forced_both": 13,
+        "forced_one": 1,
+        "rejected": 1,
+        "unresolved": 4
+      },
+      "q4_ink": {
+        "20 best only": 2,
+        "absent": 3,
+        "decisions": 8,
+        "decoded": 3,
+        "forced_both": 2,
+        "forced_one": 1
+      }
+    },
+    "candidate_status": {
+      "20 best only + 20 best only": 1,
+      "20 best only + absent": 8,
+      "20 best only + decoded row": 18,
+      "absent + absent": 49,
+      "absent + decoded row": 53,
+      "decoded row + decoded row": 4
+    },
+    "row_support": {
+      "tie": 4,
+      "unique": 129,
+      "zero": 2
+    }
+  },
+  "local": {
+    "all_decoded": {
+      "both_candidates": 2,
+      "different_here": 3,
+      "forced_both": 53,
+      "forced_one": 11,
+      "neither_candidate": 53,
+      "one_candidate": 76,
+      "unresolved": 13
+    },
+    "all_disputes_masked": {
+      "below_best": 2,
+      "tie": 2,
+      "unique": 127,
+      "zero": 4
+    },
+    "arms": {
+      "ctc_observed": {
+        "20 best only": 18,
+        "absent": 54,
+        "decisions": 135,
+        "decoded": 59,
+        "different_here": 1,
+        "forced_both": 43,
+        "forced_one": 5,
+        "rejected": 4,
+        "unresolved": 10
+      },
+      "prior_astra_current": {
+        "absent": 3,
+        "decisions": 19,
+        "decoded": 16,
+        "different_here": 1,
+        "forced_both": 14,
+        "unresolved": 1
+      },
+      "prior_optical_current": {
+        "decisions": 64,
+        "decoded": 64,
+        "forced_both": 53,
+        "forced_one": 11
+      },
+      "prior_strict_current": {
+        "20 best only": 4,
+        "absent": 3,
+        "decisions": 69,
+        "decoded": 62,
+        "forced_both": 51,
+        "forced_one": 11
+      },
+      "q4_german": {
+        "20 best only": 11,
+        "absent": 30,
+        "decisions": 61,
+        "decoded": 18,
+        "forced_both": 12,
+        "forced_one": 1,
+        "rejected": 2,
+        "unresolved": 5
+      },
+      "q4_ink": {
+        "20 best only": 2,
+        "absent": 4,
+        "decisions": 8,
+        "decoded": 2,
+        "forced_both": 1,
+        "forced_one": 1
+      }
+    },
+    "candidate_status": {
+      "20 best only + 20 best only": 1,
+      "20 best only + absent": 10,
+      "20 best only + decoded row": 18,
+      "absent + absent": 42,
+      "absent + decoded row": 58,
+      "decoded row + decoded row": 2
+    },
+    "row_support": {
+      "below_best": 2,
+      "tie": 4,
+      "unique": 127,
+      "zero": 2
+    }
+  }
+}

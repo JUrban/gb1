@@ -1,5 +1,7 @@
 # H39 follow-up on the 135 development disagreements
 
+[Which word was at the disputed position?](occurrence.md) · Reproduced the 133 accepted items using Alice's original A1 readings and tested both A1 and A1c.
+
 [Two Qwen arms replayed and sent](paired.md) · German reasoning made a stable choice on 61 disputes and ink on eight. The dependency experiment follows separately.
 
 [Testing the 1902 rules on H39](signs.md) · 48 of 71 same-stem pairs can have the same sign sequence. Only four match before allowing omissions.

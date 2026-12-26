@@ -35,8 +35,10 @@ def apply(seq, paths):
     return out
 
 
-def replay(data):
+def replay(data, *, replace_panel=None, observe=None):
     blocks, panel, refs = material()
+    if replace_panel is not None:
+        panel = replace_panel(panel, refs)
     rows = list(samples(data))
     idx = {(e.page, e.line): e for e in rows}
     test = {p: f for p, f in folds().items() if p not in KNOWN}
@@ -86,6 +88,8 @@ def replay(data):
                         paths[j] = order
                 new = distance(ref, apply(seq, paths))
                 result[arm + "_" + method] += new
+                if observe is not None:
+                    observe(run[0][0], arm, method, bool(paths), base, new)
                 if paths and arm == "final":
                     changes.setdefault(tag, {})[method] = [base, new]
     return {
