@@ -394,6 +394,19 @@ def question_sheet(path, unit, informed, weight):
     return "\n".join(out) + "\n", n
 
 
+def named_pages(t):
+    """Page numbers a question names: 'page 86', 'pages 016, 034 and 038', 'pp. 86–88', 'p55/p58', '120 r14'."""
+    out = set()
+    for m in re.finditer(r"(?i)\b(?:pages?|pp?\.?)\s*0*\d{1,3}(?:\s*(?:,|and|und|to|–|-|/)\s*(?:pp?\.?\s*)?0*\d{1,3})*", t):
+        nums = [(x.start(), int(x.group(0))) for x in re.finditer(r"\d{1,3}", m.group(0))]
+        for (i, x), (j, y) in zip(nums, nums[1:]):
+            if re.search(r"–|-|\bto\b", m.group(0)[i:j]) and 0 < y - x <= 6:
+                out.update(range(x, y + 1))
+        out.update(x for _, x in nums)
+    out.update(int(m.group(1)) for m in re.finditer(r"\b0*(\d{1,3})\s+r\d\d", t))
+    return out
+
+
 def cmd_round2(a):
     """Folders for a further reading of units of OUT1: the pages as issued (not the first reader's working files),
     cuttings from the manuscript itself without those of the reader's own pages, check sheets.  Variants: referee and
@@ -414,8 +427,30 @@ def cmd_round2(a):
     for reader in wanted:
         u = index1[reader]; src = f"{a.out1}/readers/{reader}"; rd = f"{a.out}/readers/{reader}"
         assert not os.path.exists(rd), f"{rd} is there already"; os.makedirs(rd)
-        own = own_patterns([(pg["number"], pg["name"]) for pg in u["pages"]])
+        extra = []
+        if v.startswith("questions") and a.others:
+            # pages outside the unit that its questions name: text, overview and rows, under other/
+            where = {}; mine = {pg["number"] for pg in u["pages"]}; cnt = collections.Counter()
+            for o in a.others.split(","):
+                for uu in json.load(open(f"{o}/readers/index.json")):
+                    for pg in uu["pages"]:
+                        where.setdefault(pg["number"], (f"{o}/readers/{uu['reader']}", pg))
+            for c in (l.split("\t") for l in open(a.questions, encoding="utf-8").read().split("\n")):
+                if len(c) >= 7 and c[0] == reader and c[6].strip().isdigit() and int(c[6]) >= a.weight:
+                    cnt.update(n_ for n_ in named_pages(" ".join(c[1:6])) if n_ in where and n_ not in mine)
+            extra = [where[n_] for n_, _ in cnt.most_common(a.extra)]
+        own = own_patterns([(pg["number"], pg["name"]) for pg in u["pages"]] + [(pg["number"], pg["name"]) for _, pg in extra])
         gal = a.gallery or f"{src}/gallery"; gix, left = link_tree(gal, f"{rd}/gallery", own); gals = [(f"{rd}/gallery", gix, "")]
+        for osrc, pg in extra:
+            d = f"{rd}/other/{pg['pid']}"; os.makedirs(f"{d}/rows")
+            for f in ("text.md", "overview.jpg"):
+                if os.path.exists(f"{osrc}/{pg['pid']}/{f}"):
+                    shutil.copyfile(f"{osrc}/{pg['pid']}/{f}", f"{d}/{f}")
+            for f in sorted(os.listdir(f"{osrc}/{pg['pid']}/rows")):
+                if re.fullmatch(r"r\d+_[ab]\.(png|jpg)", f):
+                    shutil.copyfile(f"{osrc}/{pg['pid']}/rows/{f}", f"{d}/rows/{f}")
+        if a.note:
+            shutil.copyfile(a.note, f"{rd}/NOTE.md")
         if a.gallery2:
             gix2, _ = link_tree(a.gallery2, f"{rd}/gallery2"); gals.append((f"{rd}/gallery2", gix2, "*"))
         for f in ("title.md", "NOTE.md", "sigla.png") + (() if v == "proof" else ("whole.md",)):
@@ -427,6 +462,9 @@ def cmd_round2(a):
             task = re.sub(r"(?s)<!--informed-->(.*?)<!--/informed-->\n?", (lambda m: m.group(1)) if v == "questions" else "", task)
             task = re.sub(r"(?s)<!--plain-->(.*?)<!--/plain-->\n?", (lambda m: m.group(1)) if v == "questions_plain" else "", task)
             qs, nq = question_sheet(a.questions, reader, v == "questions", a.weight)
+            if extra:
+                qs = qs.replace("\n", "\n\nPages outside your unit that the questions name, for comparison (text, overview, rows): "
+                                + ", ".join(f"`other/{pg['pid']}/`" for _, pg in extra) + ".\n", 1)
             open(f"{rd}/QUESTIONS.md", "w", encoding="utf-8").write(qs)
         open(f"{rd}/TASK.md", "w", encoding="utf-8").write(task)
         os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
@@ -462,7 +500,7 @@ def cmd_round2(a):
             open(f"{rd}/whole.md", "w", encoding="utf-8").write(mask_whole(open(f"{src}/whole.md", encoding="utf-8").read(), forwhole))
         index.append(dict(u, variant=v, first=a.out1))
         print(f"{reader} ({v}): {len(u['pages'])} pages, words on the check sheets {n}, with cuttings {w}, own cuttings left out {left}"
-              + (f", hidden {sum(map(len, hidden.values()))}" if v == "masked" else "") + (f", questions {nq}" if v.startswith("questions") else ""))
+              + (f", hidden {sum(map(len, hidden.values()))}" if v == "masked" else "") + (f", questions {nq}, other pages {len(extra)}" if v.startswith("questions") else ""))
     json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
 
 
@@ -1204,7 +1242,7 @@ def main():
     p.add_argument("--only"); p.set_defaults(f=cmd_gallery)
     p = sub.add_parser("round2"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--questions")
     p.add_argument("--weight", type=int, default=2); p.add_argument("--every", type=int, default=4); p.add_argument("--offset", type=int, default=2)
-    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.set_defaults(f=cmd_round2)
+    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.add_argument("--others", help="OUT1 folders whose pages a question may name"); p.add_argument("--extra", type=int, default=6); p.add_argument("--note"); p.set_defaults(f=cmd_round2)
     p = sub.add_parser("synth"); p.add_argument("out"); p.add_argument("--outs", required=True); p.add_argument("--whole"); p.set_defaults(f=cmd_synth)
     p = sub.add_parser("edition2930"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="c"); p.add_argument("--first", type=int, default=1)
     p.add_argument("--gallery", default=GALLERY); p.set_defaults(f=cmd_edition2930)

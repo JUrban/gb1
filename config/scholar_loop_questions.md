@@ -29,6 +29,8 @@ Look at images with your file-reading tool.
 ## What is in your folder
 
 * `QUESTIONS.md`: the questions, each with its number `Qn`, the page and the place.
+* `other/pageNNN/` (where there is one): a page outside your unit that a question names for comparison, with its
+  `text.md`, `overview.jpg` and `rows/`.  Cuttings of those pages are left out of the gallery, like your own.
 * `title.md`, `NOTE.md` (if there is one), `whole.md` (the whole manuscript as the chain reads it: context, with
   the same errors), `notation/` (how he writes letters and signs in formulas; read `notation.md`), `sigla.png`.
 * `pageNNN/text.md`: your pages, one line a row, every token numbered: `r07 | 1:wenn 2:man 3:$a+b=c$ 4:hat? ~~alt~~ 5:¤`.

@@ -13235,3 +13235,45 @@ expert-labelled gallery (for 1929/30 packets without the pages of the packet's i
 brief says to look up words that share the beginning or the ending where a word has no cutting of its own, and to
 answer "cannot tell" where the outline shows no stroke for either ending.  Items, key, measures, expectations and
 decision rules are unchanged.  The packets came out as 4 for 1927 and 11 for 1929/30: 15 referees, not 16.
+
+## H38, the 1934 half (counts only).  H40 registered: the question round for 1929/30 with complete folders (26 Dec 2026, 11:50)
+
+### H38 for 1934
+
+23 questions, the judge's verdicts scored by `judgescore`: decided at certainty 75 and more: informed arm 14, plain
+arm 20.  Both decided: 14, the same answer in all 14.  One decided: 6 (same 4, different 2).  Neither: 3.  Over
+all 23: same 20, partly 1, different 2.  The questioner's first reading: 12 in the informed arm, 12 in the plain
+arm.  Judges: 47,454 and 46,717 tokens, logs clean.  The readings stay in `data/ms1934/loop`.
+
+Both manuscripts together, 44 questions: both arms decided 26, and all 26 agree; the first reading is reached by
+24 informed and 24 plain readers.  The expectation of steering (ten points and more for the informed arm) fails in
+both manuscripts.  The plain arm decided more often (35 against 27), so the candidates and the reason made the
+informed readers more careful, not more compliant.
+
+The 26 settled answers went back to the two whole-lecture readers at 11:50 (continued, with the answers of both
+arms and the judge's verdict in `answers_round1.md`); they write `revision.tsv`, `lecture_v2.md`,
+`questions_v2.tsv` and `revision.md`.
+
+### H40 (registered before any reader is started)
+
+**Design.**  The same round for 1929/30: the 90 questions of weight 2 and 3 of the whole-lecture reader, which lie
+in all 30 units; two fresh readers per unit, informed and plain as in H38; the judge and the scoring as in H38.
+Two changes from the lesson of H38: a folder now carries, under `other/`, up to six pages outside the unit that
+its questions name (text, overview, rows; their cuttings left out of the gallery like the unit's own), found by
+`named_pages` in `scripts/scholar_loop.py`; and a note says what the T and M rows are.  On these pages the T rows
+are an expert's transcription, so many questions ask whether the transcription is right.  Test pages are in no
+folder.
+
+**Measured.**  As H38: decided at 75 and more by arm; agreement where both decide; the first reading by arm.  New:
+how many readers still report a page they needed as missing (from their hand-backs, counted by me).
+
+**Expectation.**  Both arms decide 55 to 75 % of the questions.  Where both decide they agree on 90 % and more
+(H38: 26 of 26).  The two arms reach the questioner's first reading equally often, within 10 points (the H38
+finding, now as a prediction).  Fewer than a quarter of the readers report a missing page.  On questions that set
+the transcription against another reading, the settled answers side with the transcription more often than not.
+
+**Use.**  Settled answers go back to the whole-lecture reader of 1929/30 for a revised lecture.  A settled answer
+against the transcription is entered in `notes/transcription_doubts.md` as raised from the whole lecture and
+confirmed by two independent readers at the ink; the transcription is not changed.
+
+Cost: 60 readers and one judge, about 5 million tokens.
