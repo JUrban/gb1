@@ -1,0 +1,136 @@
+{
+  "counts": {
+    "damaged_shape_self": 20,
+    "formulas": 1544,
+    "lost_equivalence": 14,
+    "open_self": 26,
+    "pages": 119,
+    "parseable_sim": 30,
+    "row_self": 0,
+    "rows": 2530,
+    "source_shape_self": 26,
+    "targets": 26
+  },
+  "examples": {
+    "24": {
+      "ELSEWHERE": [
+        "14 r03",
+        "14 r05",
+        "14 r08",
+        "14 r15",
+        "14 r16",
+        "40 r20",
+        "40 r24",
+        "40 r25"
+      ],
+      "NEAR": [
+        "24 r28",
+        "28 r20",
+        "22 r09",
+        "28 r18",
+        "24 r17",
+        "23 r07",
+        "23 r08",
+        "23 r13"
+      ]
+    },
+    "28": {
+      "ELSEWHERE": [
+        "55 r11",
+        "65 r09",
+        "109 r17",
+        "109 r27",
+        "14 r16",
+        "22 r07",
+        "22 r08",
+        "22 r09"
+      ],
+      "NEAR": [
+        "28 r03",
+        "28 r19"
+      ]
+    },
+    "97": {
+      "ELSEWHERE": [
+        "74 r25",
+        "74 r26",
+        "74 r30",
+        "75 r05",
+        "75 r06",
+        "76 r27",
+        "68 r22",
+        "73 r11"
+      ],
+      "NEAR": [
+        "93 r20",
+        "93 r21"
+      ]
+    }
+  },
+  "h62": {
+    "g01": {
+      "external": 2,
+      "ids": {
+        "S6": false,
+        "S7": false
+      },
+      "steps": 16,
+      "with_row": 0
+    },
+    "g02": {
+      "external": 1,
+      "ids": {
+        "S6": false
+      },
+      "steps": 15,
+      "with_row": 0
+    },
+    "g03": {
+      "external": 1,
+      "ids": {
+        "S1": true
+      },
+      "steps": 15,
+      "with_row": 1
+    },
+    "g04": {
+      "external": 0,
+      "ids": {},
+      "steps": 23,
+      "with_row": 0
+    },
+    "g05": {
+      "external": 0,
+      "ids": {},
+      "steps": 15,
+      "with_row": 0
+    },
+    "g06": {
+      "external": 2,
+      "ids": {
+        "S15": true,
+        "S21": true
+      },
+      "steps": 21,
+      "with_row": 2
+    },
+    "g07": {
+      "external": 3,
+      "ids": {
+        "S10": false,
+        "S2": true,
+        "S9": true
+      },
+      "steps": 16,
+      "with_row": 2
+    }
+  },
+  "parser": {
+    "A \\equiv B": "P ↔ P",
+    "A \\overline{B}": "P ¬ P",
+    "A \\sim (B \\to A)": "P ¬ ( P → P )",
+    "A \\sim B": "P ¬ P",
+    "A_1 \\& A_2 \\seq A_1": "P ∧ P → P",
+    "A_1 \\& A_2 \\seq A_2": "P ∧ P → P"
+  }
+}

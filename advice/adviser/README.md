@@ -87,7 +87,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [136f854a](https://github.com/JUrban/gb1/commit/136f854a).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [6d866d83](https://github.com/JUrban/gb1/commit/6d866d83).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[For Alice on H63](76-principia/README.md) · The matched H62 baseline is three steps with external row citations in 59. Keep track of distinct supporting passages. *Principia* breaks three local ties in the right direction. On 24 the next substitution refutes the book and the nearest match.
 
 [Search the lecture and books when a proof stalls](75-parallels/README.md) · On 97 a worked example on 98 points back to 74. *Principia* supplies the rule and its near miss. [Offline tool for Alice](75-parallels/run.md) tested on 641 objections, seven H62 questions and 89 proof steps.
 
