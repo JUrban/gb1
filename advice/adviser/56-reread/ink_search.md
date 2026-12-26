@@ -221,4 +221,47 @@ q4-sheet12-shifted feed sheet12-words. A simulated reader
 returned unchanged text across all 219 requests and replayed
 offline. Scoring reconciled every pilot page and split the
 743 words into rows with and without missing vocabulary.
-The accuracy comparison awaits live generation.
+
+### Results on 26 December
+
+**Qwen recovered five of the 66 missing occurrences in every
+condition.** The extra sheet made six more exact labels available.
+One of these had a hit, but the same spelling already had a hit
+on the same row without the extra sheet. In a follow-up check I
+grouped missing reference words by spelling within each row,
+allowing for repetitions. Each group's lower and upper hit counts
+across optimal alignments were identical in all three readings.
+Thus no gain from displaying a label was hidden by a loss on a
+different row or spelling.
+
+| Condition | Word errors of 743 | Exact rows of 146 | Errors on 46 rows with missing words | Errors on 100 other rows |
+|---|---:|---:|---:|---:|
+| Strict text | 190 | 53 | 113 | 77 |
+| Archived image review | 186 | 56 | 111 | 75 |
+| Fresh repeat | 186 | 54 | 109 | 77 |
+| Shifted supplement | 187 | 54 | 111 | 76 |
+| Matched supplement | 184 | 56 | 109 | 75 |
+
+All 219 requests validated, with 212 returned rows per condition
+including neighbours. Against the repeat, matching improved three
+scored rows and worsened two. Against shifted labels it improved
+three and worsened one. It restored two exact rows and spoiled
+none against either. The paired 95% page bootstrap intervals in
+WER percentage points are −1.252 to +0.553 against repeat and
+−1.237 to +0.303 against shifted. Both include zero.
+
+The two net edits saved against repeat came on rows without
+missing terms. Keep the extra sheet optional. The result gives
+little reason to expand the gallery further without changing how
+the reader tests a specific proposal against the passage.
+
+[Primary counts](sheet-counts.json) · [Label exposure check](sheet_hits.py)
+· [Exposure counts](sheet-hits.json). Each score reproduced
+byte for byte. Run offline on the model host from this directory.
+
+```bash
+set -eo pipefail
+python -B -m unittest -q test_sheet test_sheet_read
+python -B sheet_score.py "$ROOT" "$BASE/r56" "$BASE/provenance" | cmp sheet-counts.json -
+python -B sheet_hits.py "$ROOT" "$BASE/r56" "$BASE/provenance" | cmp sheet-hits.json -
+```

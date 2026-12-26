@@ -4,9 +4,16 @@ from unittest.mock import patch
 
 import sheet as m
 from search_coverage import table
+from sheet_hits import exposure
 
 
 class Sheet(unittest.TestCase):
+    def test_supplement_groups(self):
+        labels = dict(original=["a"],matched=list("abc"),shifted=list("acd"))
+        self.assertEqual([exposure(labels,w) for w in "abcde"],
+                         ["original","matched","matched_and_shifted","shifted","neither"])
+        self.assertEqual(exposure(None,"c"),"no_request")
+
     def test_rounds_skip_duplicates(self):
         ranks = [list("abdf"),list("abceg"),list("aj")]
         self.assertEqual(m.select(["a"],ranks),list("bcjdef"))

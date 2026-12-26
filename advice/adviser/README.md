@@ -26,7 +26,7 @@
 
 [Evidence before final wording](56-reread/evidence.md) · Qwen made 187 word errors against 189 on a fresh repeat and 186 in the archive. Both gains survive removing fallback rows. Keep the [image controls](56-reread/options.md) optional.
 
-[Does a confirmation mean the word is right?](56-reread/checks.md) · On twelve pages 50 of 171 uniquely located confirmations conflict with every minimum word alignment. [Adding a second gallery](56-reread/ink_search.md) presents seven missing word occurrences versus two in the shifted control, with transcription scores still pending.
+[Does a confirmation mean the word is right?](56-reread/checks.md) · On twelve pages 50 of 171 uniquely located confirmations conflict with every minimum word alignment. [Adding a second gallery](56-reread/ink_search.md#results-on-26-december) put six more missing words in view. Qwen recovered five of 66 in all three conditions.
 
 [What Opus recovers beyond the optical page](56-reread/recovered.md) · Of 66 missing word occurrences, Opus recovered 36, Astra 27 and Qwen4 four. They account for 32 of 48 additional lexical matches for Opus over Qwen.
 

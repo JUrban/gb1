@@ -1,0 +1,61 @@
+{
+  "agreement": {
+    "same_bounds": 66
+  },
+  "by_exposure": {
+    "matched": {
+      "matched_emitted": 1,
+      "matched_high": 1,
+      "matched_low": 1,
+      "reference": 5,
+      "repeat_emitted": 1,
+      "repeat_high": 1,
+      "repeat_low": 1,
+      "shifted_emitted": 1,
+      "shifted_high": 1,
+      "shifted_low": 1
+    },
+    "matched_and_shifted": {
+      "matched_emitted": 0,
+      "matched_high": 0,
+      "matched_low": 0,
+      "reference": 1,
+      "repeat_emitted": 0,
+      "repeat_high": 0,
+      "repeat_low": 0,
+      "shifted_emitted": 0,
+      "shifted_high": 0,
+      "shifted_low": 0
+    },
+    "neither": {
+      "matched_emitted": 4,
+      "matched_high": 4,
+      "matched_low": 4,
+      "reference": 59,
+      "repeat_emitted": 4,
+      "repeat_high": 4,
+      "repeat_low": 4,
+      "shifted_emitted": 4,
+      "shifted_high": 4,
+      "shifted_low": 4
+    },
+    "original": {
+      "matched_emitted": 0,
+      "matched_high": 0,
+      "matched_low": 0,
+      "reference": 1,
+      "repeat_emitted": 0,
+      "repeat_high": 0,
+      "repeat_low": 0,
+      "shifted_emitted": 0,
+      "shifted_high": 0,
+      "shifted_low": 0
+    }
+  },
+  "plan": "a1789c97db09d7a12dbd1aa19522018104d2875a7ff5d6691e5c2adb9d5a005f",
+  "receipts": {
+    "q4-sheet12-matched": "113257dfa1d3a6eeb8370ed4e5a722ac42b74baf279debf06ac99bc125c18320",
+    "q4-sheet12-repeat": "722f5a509f36628789f8e82ada3daaf024d24108f4a6d3c320fb17f06e5031da",
+    "q4-sheet12-shifted": "f95e468abea954f36ed22a075f879e2932a158e5353acfbebf59eb429dc71ed0"
+  }
+}
