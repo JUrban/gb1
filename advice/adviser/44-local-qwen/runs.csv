@@ -112,3 +112,4 @@ q4-h19-gallery-reverse,qwen4-q5,h19_read.py,b46dc92,1929-30,outline example pane
 q4-h19-target-forward,qwen4-q5,h19_read.py,b46dc92,1929-30,outline and example panels original order on all 132 items,0,,h19.md
 q4-h19-target-reverse,qwen4-q5,h19_read.py,b46dc92,1929-30,outline and example panels swapped order on all 132 items,0,,h19.md
 q4-full2,qwen4-q5,full2.py,4535b4d,1929-30,conditional full-page strict GPU comparison on fold 2,2048,a1-forward2,full2.md
+q4-full2-paired,full2-paired,full2_eval.py,910ed93,1929-30,conditional comparison of short and full GPU decisions on fold 2,,a1-forward2 q4-forward2-gpu q4-full2,full2.md

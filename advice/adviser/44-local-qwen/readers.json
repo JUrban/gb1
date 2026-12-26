@@ -175,6 +175,11 @@
     "protocol": "four fixed ranks from two orders and the displayed beam",
     "inference": false
   },
+  "full2-paired": {
+    "model": "frozen full and short GPU Qwen4 choices",
+    "protocol": "paired GPU word errors and elapsed seconds on fold 2",
+    "inference": false
+  },
   "forward-transport": {
     "model": "frozen Qwen4 choices on CPU and GPU",
     "protocol": "paired assignment and cost comparison on fold 2",
