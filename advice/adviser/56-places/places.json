@@ -1,0 +1,523 @@
+{
+  "input": "b1b35e0850943db49075cfca0d5c368f689c512392867f81f07c91837a691d54",
+  "lengths": {
+    "2": {
+      "archive": {
+        "empty": {
+          "both": 285,
+          "loss": 0,
+          "matched_in_intervals": 0,
+          "new": 0,
+          "new_in_changed_intervals": 0,
+          "no_fixed_word": 21,
+          "no_reference_anchor": 29,
+          "old": 0,
+          "old_in_changed_intervals": 0,
+          "ordinal_crossings": 0,
+          "ordinal_pairs": 0,
+          "rows": 286,
+          "rows_crossing": 0,
+          "rows_forced_loss": 0,
+          "same_wrong": 1
+        },
+        "equal_positive": {
+          "both": 172,
+          "loss": 0,
+          "matched_in_intervals": 255,
+          "new": 255,
+          "new_in_changed_intervals": 0,
+          "no_fixed_word": 81,
+          "no_reference_anchor": 83,
+          "old": 255,
+          "old_in_changed_intervals": 0,
+          "ordinal_crossings": 0,
+          "ordinal_pairs": 255,
+          "rows": 197,
+          "rows_crossing": 0,
+          "rows_forced_loss": 0,
+          "same_wrong": 25
+        },
+        "unequal": {
+          "chain_only": 29,
+          "first_only": 4,
+          "loss": 0,
+          "matched_in_intervals": 18,
+          "neither": 2,
+          "new": 40,
+          "new_in_changed_intervals": 29,
+          "no_fixed_word": 5,
+          "no_reference_anchor": 5,
+          "old": 32,
+          "old_in_changed_intervals": 21,
+          "ordinal_crossings": 7,
+          "ordinal_pairs": 18,
+          "rows": 35,
+          "rows_crossing": 7,
+          "rows_forced_loss": 0
+        }
+      },
+      "earlier": {
+        "common": 278,
+        "groups": {
+          "empty": {
+            "loss": 0,
+            "matched_in_intervals": 0,
+            "new": 0,
+            "new_in_changed_intervals": 0,
+            "no_fixed_word": 17,
+            "old": 0,
+            "old_in_changed_intervals": 0,
+            "ordinal_crossings": 0,
+            "ordinal_pairs": 0,
+            "rows": 90,
+            "rows_crossing": 0,
+            "rows_forced_loss": 0
+          },
+          "equal_positive": {
+            "loss": 1,
+            "matched_in_intervals": 164,
+            "new": 165,
+            "new_in_changed_intervals": 1,
+            "no_fixed_word": 7,
+            "old": 165,
+            "old_in_changed_intervals": 1,
+            "ordinal_crossings": 1,
+            "ordinal_pairs": 165,
+            "rows": 110,
+            "rows_crossing": 1,
+            "rows_forced_loss": 1
+          },
+          "unequal": {
+            "loss": 1,
+            "matched_in_intervals": 72,
+            "new": 163,
+            "new_in_changed_intervals": 109,
+            "no_fixed_word": 9,
+            "old": 84,
+            "old_in_changed_intervals": 30,
+            "ordinal_crossings": 26,
+            "ordinal_pairs": 73,
+            "rows": 78,
+            "rows_crossing": 21,
+            "rows_forced_loss": 1
+          }
+        },
+        "loss_rows": [
+          [
+            49,
+            4,
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            59,
+            25,
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "new_only": 18,
+        "old_only": 6
+      },
+      "later": {
+        "common": 288,
+        "groups": {
+          "empty": {
+            "loss": 0,
+            "matched_in_intervals": 0,
+            "new": 0,
+            "new_in_changed_intervals": 0,
+            "no_fixed_word": 19,
+            "old": 0,
+            "old_in_changed_intervals": 0,
+            "ordinal_crossings": 0,
+            "ordinal_pairs": 0,
+            "rows": 122,
+            "rows_crossing": 0,
+            "rows_forced_loss": 0
+          },
+          "equal_positive": {
+            "loss": 4,
+            "matched_in_intervals": 109,
+            "new": 113,
+            "new_in_changed_intervals": 5,
+            "no_fixed_word": 9,
+            "old": 113,
+            "old_in_changed_intervals": 5,
+            "ordinal_crossings": 5,
+            "ordinal_pairs": 113,
+            "rows": 83,
+            "rows_crossing": 4,
+            "rows_forced_loss": 4
+          },
+          "unequal": {
+            "loss": 1,
+            "matched_in_intervals": 53,
+            "new": 143,
+            "new_in_changed_intervals": 109,
+            "no_fixed_word": 5,
+            "old": 69,
+            "old_in_changed_intervals": 35,
+            "ordinal_crossings": 15,
+            "ordinal_pairs": 54,
+            "rows": 83,
+            "rows_crossing": 14,
+            "rows_forced_loss": 1
+          }
+        },
+        "loss_rows": [
+          [
+            86,
+            22,
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            104,
+            3,
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            105,
+            15,
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            106,
+            10,
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            115,
+            11,
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "new_only": 11,
+        "old_only": 16
+      }
+    },
+    "4": {
+      "archive": {
+        "empty": {
+          "both": 285,
+          "loss": 0,
+          "matched_in_intervals": 0,
+          "new": 0,
+          "new_in_changed_intervals": 0,
+          "no_fixed_word": 27,
+          "no_reference_anchor": 37,
+          "old": 0,
+          "old_in_changed_intervals": 0,
+          "ordinal_crossings": 0,
+          "ordinal_pairs": 0,
+          "rows": 286,
+          "rows_crossing": 0,
+          "rows_forced_loss": 0,
+          "same_wrong": 1
+        },
+        "equal_positive": {
+          "both": 172,
+          "loss": 0,
+          "matched_in_intervals": 255,
+          "new": 255,
+          "new_in_changed_intervals": 0,
+          "no_fixed_word": 92,
+          "no_reference_anchor": 96,
+          "old": 255,
+          "old_in_changed_intervals": 0,
+          "ordinal_crossings": 0,
+          "ordinal_pairs": 255,
+          "rows": 197,
+          "rows_crossing": 0,
+          "rows_forced_loss": 0,
+          "same_wrong": 25
+        },
+        "unequal": {
+          "chain_only": 29,
+          "first_only": 5,
+          "loss": 0,
+          "matched_in_intervals": 18,
+          "neither": 1,
+          "new": 40,
+          "new_in_changed_intervals": 33,
+          "no_fixed_word": 6,
+          "no_reference_anchor": 6,
+          "old": 32,
+          "old_in_changed_intervals": 25,
+          "ordinal_crossings": 4,
+          "ordinal_pairs": 18,
+          "rows": 35,
+          "rows_crossing": 4,
+          "rows_forced_loss": 0
+        }
+      },
+      "earlier": {
+        "common": 278,
+        "groups": {
+          "empty": {
+            "loss": 0,
+            "matched_in_intervals": 0,
+            "new": 0,
+            "new_in_changed_intervals": 0,
+            "no_fixed_word": 23,
+            "old": 0,
+            "old_in_changed_intervals": 0,
+            "ordinal_crossings": 0,
+            "ordinal_pairs": 0,
+            "rows": 90,
+            "rows_crossing": 0,
+            "rows_forced_loss": 0
+          },
+          "equal_positive": {
+            "loss": 1,
+            "matched_in_intervals": 164,
+            "new": 165,
+            "new_in_changed_intervals": 1,
+            "no_fixed_word": 21,
+            "old": 165,
+            "old_in_changed_intervals": 1,
+            "ordinal_crossings": 1,
+            "ordinal_pairs": 165,
+            "rows": 110,
+            "rows_crossing": 1,
+            "rows_forced_loss": 1
+          },
+          "unequal": {
+            "loss": 1,
+            "matched_in_intervals": 72,
+            "new": 163,
+            "new_in_changed_intervals": 127,
+            "no_fixed_word": 16,
+            "old": 84,
+            "old_in_changed_intervals": 48,
+            "ordinal_crossings": 13,
+            "ordinal_pairs": 73,
+            "rows": 78,
+            "rows_crossing": 12,
+            "rows_forced_loss": 1
+          }
+        },
+        "loss_rows": [
+          [
+            49,
+            4,
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            59,
+            25,
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "new_only": 18,
+        "old_only": 6
+      },
+      "later": {
+        "common": 288,
+        "groups": {
+          "empty": {
+            "loss": 0,
+            "matched_in_intervals": 0,
+            "new": 0,
+            "new_in_changed_intervals": 0,
+            "no_fixed_word": 23,
+            "old": 0,
+            "old_in_changed_intervals": 0,
+            "ordinal_crossings": 0,
+            "ordinal_pairs": 0,
+            "rows": 122,
+            "rows_crossing": 0,
+            "rows_forced_loss": 0
+          },
+          "equal_positive": {
+            "loss": 2,
+            "matched_in_intervals": 111,
+            "new": 113,
+            "new_in_changed_intervals": 3,
+            "no_fixed_word": 18,
+            "old": 113,
+            "old_in_changed_intervals": 3,
+            "ordinal_crossings": 3,
+            "ordinal_pairs": 113,
+            "rows": 83,
+            "rows_crossing": 2,
+            "rows_forced_loss": 2
+          },
+          "unequal": {
+            "loss": 1,
+            "matched_in_intervals": 53,
+            "new": 143,
+            "new_in_changed_intervals": 121,
+            "no_fixed_word": 11,
+            "old": 69,
+            "old_in_changed_intervals": 47,
+            "ordinal_crossings": 11,
+            "ordinal_pairs": 54,
+            "rows": 83,
+            "rows_crossing": 10,
+            "rows_forced_loss": 1
+          }
+        },
+        "loss_rows": [
+          [
+            86,
+            22,
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            105,
+            15,
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            106,
+            10,
+            [
+              1,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "new_only": 11,
+        "old_only": 16
+      }
+    }
+  }
+}
