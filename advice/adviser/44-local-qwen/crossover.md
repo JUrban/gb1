@@ -113,3 +113,42 @@ Run after two identical copies of the original report.
 python -B -m unittest -q test_crossover_overlap test_crossover_eval test_crossover
 python -B crossover_overlap.py "$FRESH"
 ```
+
+## Results from 26 December, 04:43 UTC
+
+The original decision qualifies. **Use one outstanding request
+per endpoint for future repeatability audits.** Keep two for bulk
+work. The server had two slots throughout. The 512 calls finished
+without retries or failures. All 16 D rounds had overlap. Both
+offline scores matched byte for byte. The independent count from
+the request digests reproduced the differences and timing decision.
+
+| Across repeats of an identical question | S | D |
+|---|---:|---:|
+| Different choices out of 128 | 4 | 38 |
+| Including an unsure answer | 3 | 28 |
+| Direct switches between draft and rival | 1 | 10 |
+| Same reported cache length | 93 | 75 |
+| Different choices among those | 0 | 23 |
+| Locations replaced in passes 1 and 2 out of 64 | 3, 3 | 4, 6 |
+| Locations whose replacement decision changed | 0 | 6 |
+| Prompt tokens per pass | 160,190 | 160,190 |
+| Generated tokens in both passes | 65,362 | 66,548 |
+| Round wall seconds | 1,278.369 | 935.145 |
+| Generated tokens per wall second | 51.129 | 71.163 |
+| Time with two requests outstanding | 0% | 97.573% |
+
+Changes in blocks 1 through 8 were 2, 0, 2, 0, 0, 0, 0, 0
+for S and 3, 6, 6, 3, 8, 3, 4, 5 for D. Thus S won all eight
+blocks at 1.367 times the elapsed time. Two presentations changed
+only in S, 36 only in D, two in both, 88 in neither. Requiring
+agreement in both orders removed all the observed instability of
+the S **replacement decision** on these 64 locations. It left six
+unstable choices in D. Neither the repeated prompts nor the two
+orders at one location constitute independent evidence of correctness.
+
+Reported cache length alone cannot account for the differences.
+This comparison does not locate a cause in the server or establish
+whether either setting makes better transcriptions. New whole-page
+requests have longer prompts, different images and a different
+answer schema. Measure their reliability separately.
