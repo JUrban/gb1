@@ -21,7 +21,9 @@ writer; a count "right but for the alphabet of a letter" is given beside the str
 import re
 
 SYN = [(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " "), (r"\\(?:textstyle|displaystyle|left|right|quad|qquad)(?![a-zA-Z])", " "), (r"\\[,;!:>]", " "), (r"\\ ", " "), (r"~", " "),
-       (r"\\(?:mathfrak|frak|mathfr)\s*\{?\s*([A-Za-z])\s*\}?", r" FR\1 "), (r"\\(?:mathcal|mathscr|cal)\s*\{?\s*([A-Za-z])\s*\}?", r" SC\1 "), (r"\\(?:mathrm|mathit|text|mbox|rm|it)\b", " "),
+       # a letter command takes its letter with its own braces or bare; a brace that closes an outer group (a bar over a bare letter) is not its
+       (r"\\(?:mathfrak|frak|mathfr)\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", lambda m: f" FR{m.group(1) or m.group(2)} "),
+       (r"\\(?:mathcal|mathscr|cal)\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", lambda m: f" SC{m.group(1) or m.group(2)} "), (r"\\(?:mathrm|mathit|text|mbox|rm|it)\b", " "),
        (r"\\(?:cdot|times)(?![a-zA-Z])", " · "), (r"\\(?:ldots|cdots|dots)(?![a-zA-Z])|\.\.\.|…", " … "), (r"\\(?:to|rightarrow|longrightarrow|Rightarrow)(?![a-zA-Z])|→", " → "),
        (r"\\supset(?![a-zA-Z])", " ⊃ "), (r"\\(?:vee|lor)(?![a-zA-Z])|∨", " ∨ "), (r"\\(?:wedge|land)(?![a-zA-Z])|\\&|∧", " & "),
        (r"\\(?:neq|ne)(?![a-zA-Z])|\\not\s*=|≠", " ≠ "), (r"\\(?:leq|le)(?![a-zA-Z])|≤", " ≤ "), (r"\\(?:geq|ge)(?![a-zA-Z])|≥", " ≥ "),

@@ -40,3 +40,12 @@ def test_the_alphabet_of_a_letter_is_a_difference_that_can_be_set_aside():
     a, b = fnorm(r"\mathfrak{M} \to N"), fnorm(r"M \to \mathcal N")
     assert a != b and plain_letters(a) == plain_letters(b) == ["M", "→", "N"]
     assert plain_letters(fnorm(r"\mathfrak{A} \vee B")) != plain_letters(fnorm(r"\mathfrak{B} \vee B"))
+
+
+def test_letter_command_leaves_outer_brace():
+    """A bar over a bare German letter, as a macro of the transcription expands (`\\overline{ \\mathfrak A }`): the
+    brace that closes the bar is not the letter's.  Before, the letter took it and a stray `{` stayed in the symbols."""
+    assert fnorm(r"\overline{ \mathfrak A }") == fnorm(r"\overline{\mathfrak{A}}") == ["‾", "FRA"]
+    assert fnorm(r"\overline{ \mathcal S }") == fnorm(r"\overline{\mathcal{S}}") == ["‾", "SCS"]
+    assert fnorm(r"\overline{ \mathfrak A \lor \mathfrak B }") == ["‾", "{", "FRA", "∨", "FRB", "}"]
+    assert fnorm(r"\mathfrak A}") == ["FRA", "}"] and fnorm(r"\mathfrak{A}}") == ["FRA", "}"]

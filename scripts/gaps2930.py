@@ -16,6 +16,9 @@ chain can be used on these rows unchanged:
                                                             `collate.py packet`, and the paragraph into its BRIEF.md
     gaps2930.py score OUT APPLIED                           the controls: words before and after the second pass,
                                                             formulas symbol for symbol, by what a second reader has
+    gaps2930.py publish OUT APPLIED DEST                    DEST/pNNN.json for the edition builder (annotations/gaps2930):
+                                                            every worked row as the second pass left it, the
+                                                            collator's table and the second reading, without the controls
 
 Rows to be worked on: every U row with the reading the edition has for it, every F row as one `¤` (or as many as
 the earlier reading saw).  Controls: on every page that is not a test page, up to --controls transcribed rows with
@@ -169,13 +172,32 @@ def cmd_run(a):
 
 def cmd_groups(a):
     S = json.load(open(f"{a.out}/summary.json")); groups, cur, n = [], [], 0
+    done = {int(x) for x in (a.skip or "").split(",") if x}
     for s in S:
+        if s["page"] in done:
+            continue
         r = s["U"] + s["F"] + s["controls"]
         if cur and (n + r > a.rows or len(cur) >= a.max_pages):
             groups.append((cur, n)); cur, n = [], 0
         cur.append(s["page"]); n += r
     if cur:
         groups.append((cur, n))
+    if a.packets:                                   # exactly so many packets of neighbouring pages, the largest as small as can be
+        P = [(s["page"], s["U"] + s["F"] + s["controls"]) for s in S if s["page"] not in done]; N = len(P); K = min(a.packets, N)
+        pre = [0]
+        for _, r in P:
+            pre.append(pre[-1] + r)
+        INF = float("inf"); best = [[INF] * (N + 1) for _ in range(K + 1)]; cut = [[0] * (N + 1) for _ in range(K + 1)]; best[0][0] = 0
+        for k in range(1, K + 1):
+            for j in range(k, N + 1):
+                for i in range(k - 1, j):
+                    v = max(best[k - 1][i], pre[j] - pre[i])
+                    if v < best[k][j]:
+                        best[k][j], cut[k][j] = v, i
+        groups, j = [], N
+        for k in range(K, 0, -1):
+            i = cut[k][j]; groups.append(([q for q, _ in P[i:j]], pre[j] - pre[i])); j = i
+        groups.reverse()
     for i, (g, n) in enumerate(groups, 1):
         print(f"g{i:02d}\t{','.join(map(str, g))}\t{n} rows")
     print(len(groups), "packets,", sum(n for _, n in groups), "rows")
@@ -215,10 +237,25 @@ def cmd_score(a):
         seen += 1
         toks = [t for t in A["tokens"] if t["row"] == c["row"] and (t.get("pg") or c["name"]) == c["name"] and not t["struck"]]
         al = alignfmt.load(c["page"]); blk = alignfmt.block_of(c["page"])
-        key = [t for t in (blk["tokens"][i] for i in al[c["row"]]["spec"] if i < len(blk["tokens"])) if not t.get("cancelled")]
-        ref = S.words(toks_to_text(key)); before = S.words(c["given"]); after = C.wordlist(toks)
-        g = c["kind"]
-        W[g]["rows"] += 1; W[g]["words"] += len(ref); W[g]["before"] += editdistance.eval(ref, before); W[g]["after"] += editdistance.eval(ref, after)
+        spec = [i for i in al[c["row"]]["spec"] if i < len(blk["tokens"])]
+        key = [t for t in (blk["tokens"][i] for i in spec) if not t.get("cancelled")]
+        # Words of the transcription that the alignment put on no row at all (written under the last row of a page, between
+        # the lines) belong to one of their neighbours.  The row's key is tried without them and with those that follow
+        # or precede it directly; the reading is counted against the key it is nearest to, before and after alike.
+        placed = {i for r in al.values() if isinstance(r["spec"], list) for i in r["spec"]}
+        def loose(i, step):
+            out = []
+            while 0 <= i < len(blk["tokens"]) and i not in placed and blk["tokens"][i]["k"] in ("w", "p"):
+                out.append(blk["tokens"][i]); i += step
+            return out[::step]
+        tail = loose(max(spec) + 1, 1) if spec else []; head = loose(min(spec) - 1, -1) if spec else []
+        keys = [key] + ([key + tail] if tail else []) + ([head + key] if head else [])
+        before = S.words(c["given"]); after = C.wordlist(toks)
+        ref = S.words(toks_to_text(key)); g = c["kind"]
+        W[g]["rows"] += 1; W[g]["words"] += len(ref)
+        W[g]["before"] += min(editdistance.eval(S.words(toks_to_text(k)), before) for k in keys)
+        W[g]["after"] += min(editdistance.eval(S.words(toks_to_text(k)), after) for k in keys)
+        W[g]["rows with loose words beside them"] += bool(tail or head)
         R = []
         for t in key:
             if t["k"] == "m":
@@ -255,7 +292,8 @@ def cmd_score(a):
             F[(k, st, "exact" if dist(list(R[i][1]), list(h[1])) == 0 else "off")] += 1
     print(f"control rows on collated pages: {seen} of {len(controls)}")
     for g, c in sorted(W.items()):
-        print(f"  words, {g}: rows {c['rows']}, words {c['words']}, errors before the second pass {c['before']} ({100 * c['before'] / max(1, c['words']):.1f} %), after {c['after']} ({100 * c['after'] / max(1, c['words']):.1f} %)")
+        print(f"  words, {g}: rows {c['rows']}, words {c['words']}, errors before the second pass {c['before']} ({100 * c['before'] / max(1, c['words']):.1f} %), after {c['after']} ({100 * c['after'] / max(1, c['words']):.1f} %)"
+              f"; rows beside words of the transcription that lie on no row: {c['rows with loose words beside them']}")
     print("  formulas of the transcription on these rows:", F["formulas of the transcription on the control rows"])
     for k in ("1-3", "4-10", "11+"):
         for st in ("two readings the same", "second reader has another", "second reader has none", "no second reading", "mark left unread", "no formula typed"):
@@ -264,12 +302,117 @@ def cmd_score(a):
                 print(f"   {k:5s} symbols | {st:26s} | {e + o:4d} | symbol for symbol as the transcription {e:4d} | not {o:4d}")
 
 
+def formula_doubt(t):
+    """A formula from the second pass is printed `[$…$ ?]`: the collator's certainty is under 80, or a second reader
+    typed a formula of four or more symbols otherwise (or none) and no third look settled it.  The chain's rule."""
+    import collate as C
+    x = t["text"]
+    if not x.startswith("$") or t.get("cert") is None:
+        return False
+    sec = t.get("second")
+    return t["cert"] < 80 or (sec is not None and not sec["same"] and len(C.fnorm(x) or ()) >= C.SECOND_FROM and not C.settled(t))
+
+
+def row_text(tokens, words):
+    """One row after the second pass, in the markup of the edition's machine proposals: a word of the earlier
+    reading keeps its class (`[Wort?]` doubtful, `⟨Wort?⟩` very doubtful), a word from the collator is plain from
+    certainty 80 and `[Wort?]` below, a formula is `$…$`, or `[$…$ ?]` when the collator was unsure of it or a
+    second reader typed a formula of four or more symbols otherwise; struck text stands as ~~…~~."""
+    import itertools
+    import collate as C
+    from edition import machine
+    from ms1927.running_text import join_punctuation
+    parts = []
+    for t in tokens:
+        x = t["text"]; fragment = t.get("fragment_of")
+        if fragment and not any(ch.isalnum() for ch in x):
+            piece = x                                       # the full stop after a formula, split from it
+        elif t.get("cert") is not None:
+            sure = t["cert"] >= 80
+            if x.startswith("$"):
+                piece = f"[{x} ?]" if formula_doubt(t) else x
+            elif not x.strip("?.,;:!()"):
+                piece = "⟨…⟩"
+            else:
+                piece = machine.cased(x) if sure else f"[{machine.cased(x)}?]"
+        else:
+            k = (fragment or t).get("k")
+            w = words[k - 1] if k and 0 < k <= len(words) and (fragment or words[k - 1]["tok"] == x) else None
+            if w is not None and fragment:
+                w = dict(w, tok=x)                          # a piece of a word of the earlier reading keeps that word's class
+            piece = machine.markup([w]) if w is not None else ("¤" if x == "¤" else machine.cased(x))
+        parts.append((piece, bool(t["struck"])))
+    runs = []
+    for gone, group in itertools.groupby(parts, key=lambda q: q[1]):
+        run = join_punctuation(" ".join(q[0] for q in group))
+        runs.append(f"~~{run}~~" if gone else run)
+    return join_punctuation(" ".join(runs))
+
+
+def cmd_publish(a):
+    """APPLIED (collate.py apply, then formula_check.py and letters.py) -> OUT/pNNN.json for the edition builder: the
+    rows without transcription as the second pass left them.  Control rows are left out everywhere."""
+    import collate as C
+    from edition.build import image_formulas, line_kinds, page_data
+    from edition import machine
+    man = {m["page"]: m for m in json.load(open(f"{HERE}/annotations/pages_manifest.json"))}
+    controls = collections.defaultdict(set)
+    for c in json.load(open(f"{a.out}/controls.json", encoding="utf-8")):
+        controls[c["name"]].add(c["row"])
+    os.makedirs(a.dest, exist_ok=True); T = collections.Counter()
+    cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
+    for s in json.load(open(f"{a.out}/summary.json")):
+        page, name = s["page"], s["name"]; p = f"{a.applied}/{name}.json"
+        if not os.path.exists(p):
+            continue
+        A = json.load(open(p, encoding="utf-8"))
+        if not A.get("collated"):
+            continue
+        d = page_data(page, man); kinds = line_kinds(d, image_formulas(page))
+        lines = (machine.load_page(page, "readings") or ({}, ""))[0]
+        ctl = controls.get(name, set()); rows = {}
+        own = [t for t in A["tokens"] if (t.get("pg") or name) == name and t["row"] not in ctl]
+        for lid in sorted({t["row"] for t in own}):
+            if kinds.get(lid) not in ("U", "F"):
+                continue
+            toks = [t for t in own if t["row"] == lid]
+            words = machine.words_of(lines[lid], None, page, untranscribed=True) if kinds[lid] == "U" and lid in lines else []
+            live = [t for t in toks if not t["struck"]]
+            fs = [t for t in live if t["text"].startswith("$")]
+            doubt = [t for t in fs if formula_doubt(t)]
+            rows[f"{lid:02d}"] = dict(kind=kinds[lid], text=row_text(toks, words), formulas=len(fs), doubtful_formulas=len(doubt),
+                                      marks_left=sum("¤" in t["text"] for t in live),
+                                      words_from_the_collator=sum(1 for t in live if t.get("cert") is not None and not t["text"].startswith("$") and t["text"].strip("?.,;:!()")))
+        table, cnt = [], collections.Counter()
+        skipped = set(A.get("not_applicable") or [])
+        for ed in A.get("edits") or []:
+            if ed["row"] in ctl:
+                continue
+            st = "left as it was" if ed["op"] == "keep" else "could not be placed" if ed["src"] in skipped else "doubt only, not applied" if ed["cert"] < A.get("min_certainty", 60) else "applied"
+            cnt[st] += 1
+            if ed["op"] != "keep":
+                table.append(f"| l{ed['row']:02d} | {C.WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | {st} |")
+        B = dict(A, tokens=own)
+        if B.get("second_formula_reading"):
+            sr = dict(B["second_formula_reading"]); extra = sr.get("formulas_only_the_second_reader_has") or []
+            sr["formulas_only_the_second_reader_has"] = [x for x in extra if x.get("row") not in ctl]; B["second_formula_reading"] = sr
+        second = C.second_reading_section(B)
+        json.dump(dict(page=page, rows=rows, collation=table, counts=dict(cnt), second=second), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        T["pages"] += 1; T["rows"] += len(rows); T["formulas"] += sum(r["formulas"] for r in rows.values()); T["doubtful formulas"] += sum(r["doubtful_formulas"] for r in rows.values())
+        T["marks left"] += sum(r["marks_left"] for r in rows.values()); T["words from the collator"] += sum(r["words_from_the_collator"] for r in rows.values())
+        T["rows U"] += sum(r["kind"] == "U" for r in rows.values()); T["rows F"] += sum(r["kind"] == "F" for r in rows.values())
+    print(dict(T))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("run"); p.add_argument("out"); p.add_argument("--pages"); p.add_argument("--controls", type=int, default=2); p.add_argument("--seed", type=int, default=30); p.set_defaults(f=cmd_run)
-    p = sub.add_parser("groups"); p.add_argument("out"); p.add_argument("--rows", type=int, default=45); p.add_argument("--max-pages", type=int, default=4); p.set_defaults(f=cmd_groups)
+    p = sub.add_parser("groups"); p.add_argument("out"); p.add_argument("--rows", type=int, default=45); p.add_argument("--max-pages", type=int, default=4)
+    p.add_argument("--skip", help="pages already done, comma-separated"); p.add_argument("--packets", type=int, help="exactly so many packets, evenly filled")
+    p.set_defaults(f=cmd_groups)
     p = sub.add_parser("context"); p.add_argument("out"); p.add_argument("packets", nargs="+"); p.set_defaults(f=cmd_context)
     p = sub.add_parser("score"); p.add_argument("out"); p.add_argument("applied"); p.set_defaults(f=cmd_score)
+    p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
 
 

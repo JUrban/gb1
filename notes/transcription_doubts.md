@@ -426,3 +426,12 @@ to the outline readers: where only related words could be shown, the outline rea
 
 Both outline readers for the transcription's word, 13 places (the machine reading in brackets; it is wrong there unless noted): p. 1 row 10 besteht (bestand) [text reader: machine reading]; p. 4 row 18 übersetzungen (die); p. 5 row 5 engsten (lauten); p. 5 row 11 literatur (natur); p. 8 row 19 speziellen (zu); p. 9 row 9 sheffersches (sheffers); p. 16 row 11 später (zuletzt); p. 42 row 1 nämlich (indem); p. 42 row 19 besteht (steht); p. 51 row 15 schlussweise (schluss) [text reader: machine reading]; p. 60 row 22 eins (seins) [text reader: machine reading]; p. 104 row 8 hinüber (hinaus) [text reader: machine reading]; p. 125 row 11 urleitungsformeln (formeln) [text reader: machine reading].
 
+
+## A formula (26 Dec 2026)
+
+Found by the hidden controls of the second pass over the untranscribed rows (`scripts/gaps2930.py`): a transcribed row was
+given to two formula readers as if it were untranscribed.
+
+| page | row | transcription | both readers, independently | photograph |
+|---|---|---|---|---|
+| 83 | 6 | `A,B,A_1,A_2,B_2` | `A, B, A_1, B_1, B_2` | the fourth item is a B with index 1; the row runs A, B, A₁, B₁, B₂ and a sign for "usw." |

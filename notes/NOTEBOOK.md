@@ -10999,3 +10999,74 @@ are.  If the agreed formulas are right under 85 %, I stop and look at why before
 
 *Not covered, seen on page 14:* a row the expert transcribed in part (a heading typed, the
 formulas after it not) counts as transcribed and is not in this run.
+
+## Pilot on the untranscribed rows of 1929/30: result, two faults of my scorer found by the stop rule, and the full run registered (26 Dec 2026, 02:11)
+
+*Run.*  Pages 13, 14, 15, 16, 18 and 80 to 84; 109 rows (94 to work on, 15 controls).  Two
+collators (`claude-opus-5-6`: 153,284 and 134,098 tokens, 108 and 90 tool calls) and two second
+formula readers (`claude-sonnet-5-6`: 154,109 and 134,680 tokens, 108 and 102 tool calls); all four
+tool logs clean ("outside paths: none").  576,171 tokens where I had expected about 400,000.
+160 lines of edits, 150 applied, none that could not be placed.
+
+*The two readings of the formulas.*  122 formulas of the collator: 1 to 3 symbols 28 (the second
+reader has the same 25, another 2, none 1); 4 to 10 symbols 40 (36, 4, 0); 11 or more 54 (51, 3, 0);
+four formulas only the second reader has.  Of the 94 formulas of four or more symbols 87 are the
+same symbol for symbol (expected 70 to 85 %; on the 1927 notebook it was 74 %).  Three of the
+seven differences are one sign typed two ways: a triangle as `\Delta` or `\triangle` (three
+rows of page 13), the stroke of page 16 as `/` or `|`.
+
+*The controls, first count:* agreed formulas right 19 of 23, under the 85 % of the rule; words
+on the rows with the chain's blind reading 3 wrong of 47 before the second pass, 5 after.  By
+the rule I stopped and looked at each case (all on transcribed rows of pages that are not test
+pages) before going on.
+1. **A fault of the formula comparison** (`src/formulas.py`).  The transcription's macro for a
+   German letter expands to a letter without braces; under a bar the comparison let that letter
+   take the brace that closes the bar, a stray brace stayed in the symbol list and a right
+   reading counted as wrong.  Two of the four cases.  Fixed, with a test; 187 of 187 tests pass.
+   In the whole transcription file 19 of 1,142 inline formulas get another normal form, so the
+   formula figures reported before were too low by at most that much; I have not recomputed
+   them.
+2. **Words of the transcription that lie on no row.**  The two words the collator "added" on the
+   last row of page 82 are the transcription's own next two words: they are written under the
+   row at the foot of the page and my alignment had put them on no row.  The scorer now tries
+   the key of a control row with and without such loose neighbours, before and after alike.
+3. Page 81 row 20: the transcription has one formula with a comma, the chain's blind reading
+   had read the comma as a word and so has two formulas.  The symbols are right; the word error
+   was counted with the words, before and after.
+4. Page 83 row 6: both readers have an index-1 letter B where the transcription has A with
+   index 2.  I looked at the photograph: the fourth item is a B with index 1.  Entered in
+   `notes/transcription_doubts.md`; the transcription is not changed.
+The twenty-fourth formula of the key, not typed by anyone, is a brace of the typesetting that
+joins two rows, not a formula in the ink.
+
+*The controls, after the two fixes:* words 3 of 47 wrong before and 3 after (the two controls
+with the expert's words: 0 of 9 and 0 of 9); agreed formulas right 21 of 23 (1 to 3 symbols 4
+of 5, 4 to 10 symbols 12 of 12, 11 or more 5 of 6), the two others being cases 3 and 4.
+*Against the expectation:* word errors before, 6 % where I expected about 15 % (rows with
+formulas are short and easy); formulas agreed and right, 91 % (expected 90 % or more).  The
+second pass corrected none of the three wrong words.
+*By the rule:* the full run goes ahead and the collators' word changes are taken.  I say plainly
+that the rule was met only after I changed the scorer; the two changes are the ones above, each
+is a fault that can be shown without the result, and the first has a test.
+
+*What the pages look like now* (`gaps2930.py publish`, pilot): 94 rows (42 with shorthand, 52
+formula-only), 97 formulas typed, 10 of them printed as doubtful, one mark left unread, 45 words
+from the collator.  Page 14 is a page of derivations again.
+
+**The full run, registered before it starts.**  The other 87 pages, 1,290 rows (74 controls) in
+**15 packets** of 71 to 93 rows (`gaps2930.py groups --packets 15`), larger than the pilot's so
+that the whole stays inside the user's allowance of 20 Opus subagents: 2 used in the pilot, 15
+collators, 3 kept for the third look.  One collator (`claude-opus-5-6`) and one second formula
+reader (`claude-sonnet-5-6`) per packet, briefs and prompts as in the pilot, tool-call budget
+raised with the rows.  *Cost expected:* the pilot cost 5,286 tokens a row, so about 3.4 million
+Opus and 3.4 million Sonnet tokens, twice what I wrote before the pilot.
+*Expected:* the two readings the same on 85 to 93 % of the formulas of four or more symbols;
+on the controls agreed formulas right at 90 % or more, and no more word errors after than before.
+*Rules, on all 89 controls, the pilot's included:* agreed formulas right at 85 % or more: agreed
+formulas are printed plain, the others as doubtful; under 85 %: every formula is printed as
+doubtful.  Word errors after not above before: the collators' word changes are taken; otherwise
+only the formulas.  A packet whose tool log is not clean is not used.  A packet whose larger
+size shows in its controls (agreed formulas right under 80 % in that packet alone, with five or
+more control formulas) is reported apart.
+*Then:* `letters.py pairs` and the blind third look where a page has a pair; the rows go into
+the edition's pages (`annotations/gaps2930`, blocks D, E and G) with a provenance file.
