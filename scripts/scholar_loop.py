@@ -21,7 +21,7 @@ them.  Nothing but `score1927` and `scorefolds` opens a transcription.
 """
 from __future__ import annotations
 
-import argparse, collections, difflib, json, os, re, shutil, sys, types
+import argparse, collections, difflib, json, os, random, re, shutil, sys, types
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src"), HERE, os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts", "ms1934")]
@@ -407,6 +407,94 @@ def named_pages(t):
     return out
 
 
+def _logic():
+    """The small checker that the ledger readers get (config/scholar_tools/logic.py)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("scholar_logic", f"{HERE}/config/scholar_tools/logic.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+PLANT_TOK = re.compile(r"\\[A-Za-z]+|\\.|[A-Za-z]|.", re.S)
+
+
+def plant_variants(tex):
+    """Single-sign changes of a formula token that is a plain tautology, each of which is no tautology any more:
+    [(kind, new token text)], kind letter (one letter for another of the formula), bar (a negation bar over one letter
+    taken away or added) or sign (one connective for another).  Empty if the token is not such a tautology."""
+    L = _logic(); g = L.from_tex(tex)
+    if not g or "$" not in tex or len(L.atoms(g)) < 2 or sum(g.count(x) for x in ("->", "|", "&", "~")) < 2 or not L.taut(g):
+        return []
+    toks = PLANT_TOK.findall(tex); out = []
+    fr = ("\\mathfrak", "\\frak")
+    letters = sorted({t for i, t in enumerate(toks) if re.fullmatch(r"[A-Z]", t) and not (i >= 2 and toks[i - 2] in fr)})
+    signs = {"\\to": ["\\lor"], "\\seq": ["\\lor"], "\\lor": ["\\&"], "\\vee": ["\\&"], "\\&": ["\\lor"]}
+
+    def put(kind, i, j, new):
+        t = "".join(toks[:i] + new + toks[j:]); h = L.from_tex(t)
+        if h and h != g and not L.taut(h):
+            out.append((kind, t))
+    for i, t in enumerate(toks):
+        if t in letters and not (i >= 2 and toks[i - 2] in fr):
+            for o in letters:
+                if o != t:
+                    put("letter", i, i + 1, [o])
+            if not (i >= 2 and toks[i - 1] == "{" and toks[i - 2] == "\\overline"):
+                put("bar", i, i + 1, ["\\overline", "{", t, "}"])
+        if t == "\\overline" and i + 3 < len(toks) and toks[i + 1] == "{" and toks[i + 3] == "}" and toks[i + 2] in letters:
+            put("bar", i, i + 4, [toks[i + 2]])
+        for o in signs.get(t, []):
+            put("sign", i, i + 1, [o + " " if i + 1 < len(toks) and toks[i + 1].isalpha() else o])
+    return out
+
+
+def plant(a, reader, u, rd, rng, taken):
+    """Puts up to a.plant one-sign errors into formulas of the reader's page texts (text.md and whole.md), the tokens
+    that other rounds touched left alone; the record goes to OUT/plants/READER.json, outside the reader's folder."""
+    cand = []
+    for pg in u["pages"]:
+        tokens = json.load(open(f"{a.out}/base/{pg['name']}.json", encoding="utf-8")); ids = json.load(open(f"{a.out}/ids/{pg['name']}.json"))
+        rowsof = collections.defaultdict(list)
+        for k, i in ids.items():
+            rowsof[tokens[i]["row"]].append((int(k.split(".")[1]), k, i))
+        for k, i in ids.items():
+            t = tokens[i]
+            if t.get("struck") or "$" not in t["text"] or any((pg["name"], kk) in taken for _, kk, _ in rowsof[t["row"]]):
+                continue
+            vs = plant_variants(t["text"])
+            if vs:
+                cand.append((pg, k, i, t, vs, sorted(rowsof[t["row"]])))
+    rng.shuffle(cand); done = []; rows_used = set()
+    whole = open(f"{rd}/whole.md", encoding="utf-8").read() if os.path.exists(f"{rd}/whole.md") else None
+    for pg, k, i, t, vs, row in cand:
+        if len(done) >= a.plant or (pg["name"], t["row"]) in rows_used:
+            continue
+        kind = rng.choice(sorted({x for x, _ in vs})); new = rng.choice(sorted(y for x, y in vs if x == kind))
+        f = f"{rd}/{pg['pid']}/text.md"; lines = open(f, encoding="utf-8").read().split("\n"); n = k.split(".")[1]
+        pat = rf"(^|[ |]){n}:{re.escape(t['text'])}( |$)"
+        hit = [j for j, ln in enumerate(lines) if re.match(rf"r{t['row']:02d} \|", ln) and re.search(pat, ln)]
+        if len(hit) != 1:
+            continue
+        j = hit[0]; lines[j] = re.sub(pat, lambda m: f"{m.group(1)}{n}:{new}{m.group(2)}", lines[j], count=1)
+        open(f, "w", encoding="utf-8").write("\n".join(lines))
+        inwhole = False
+        if whole is not None:
+            texts = [json.load(open(f"{a.out}/base/{pg['name']}.json", encoding="utf-8"))[ii]["text"] for _, _, ii in row]
+            old = " ".join(texts); neu = " ".join(new if ii == i else x for x, (_, _, ii) in zip(texts, row))
+            sec = re.search(rf"(?ms)^## Page {pg['number']}\n.*?(?=^## Page |\Z)", whole)
+            if sec and sec.group(0).count(old) == 1:
+                whole = whole[:sec.start()] + sec.group(0).replace(old, neu, 1) + whole[sec.end():]; inwhole = True
+        bare = t["text"].strip().strip(".,;:").strip("$").strip(); quoted = 0
+        for sub in ("first", "lecture"):
+            for dp, _, fs in os.walk(f"{rd}/{sub}"):
+                quoted += sum(open(f"{dp}/{x}", encoding="utf-8", errors="replace").read().count(bare) for x in fs if x.endswith((".md", ".tsv")))
+        done.append(dict(page=pg["name"], pid=pg["pid"], token=k, layer=t.get("layer"), kind=kind, original=t["text"], planted=new, whole=inwhole, quoted=quoted))
+        rows_used.add((pg["name"], t["row"]))
+    if whole is not None:
+        open(f"{rd}/whole.md", "w", encoding="utf-8").write(whole)
+    os.makedirs(f"{a.out}/plants", exist_ok=True); json.dump(done, open(f"{a.out}/plants/{reader}.json", "w"), indent=1, ensure_ascii=False)
+    return done
+
+
 def cmd_round2(a):
     """Folders for a further reading of units of OUT1: the pages as issued (not the first reader's working files),
     cuttings from the manuscript itself without those of the reader's own pages, check sheets.  Variants: referee and
@@ -417,9 +505,9 @@ def cmd_round2(a):
     ixf = f"{a.out}/readers/index.json"; index = json.load(open(ixf)) if os.path.exists(ixf) else []
     for sub in ("base", "ids"):
         os.makedirs(f"{a.out}/{sub}", exist_ok=True)
-    v = a.variant; withfirst = v in ("referee", "continue", "questions")
+    v = a.variant; withfirst = v in ("referee", "continue", "questions", "ledger")
     brief = dict(proof="scholar_loop_proof.md", repeat="scholar_loop.md", masked="scholar_loop_masked.md", questions="scholar_loop_questions.md",
-                 questions_plain="scholar_loop_questions.md").get(v, "scholar_loop_round2.md")
+                 questions_plain="scholar_loop_questions.md", ledger="scholar_ledger.md").get(v, "scholar_loop_round2.md")
     wanted = a.units.split(",")
     if a.units == "all" and a.questions:
         wanted = sorted({c[0] for c in (l.split("\t") for l in open(a.questions, encoding="utf-8").read().split("\n"))
@@ -468,12 +556,18 @@ def cmd_round2(a):
             open(f"{rd}/QUESTIONS.md", "w", encoding="utf-8").write(qs)
         open(f"{rd}/TASK.md", "w", encoding="utf-8").write(task)
         os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
+        if v == "ledger":
+            # the computed ledger: the checker, and the whole-lecture reader's account and notation
+            shutil.copyfile(f"{HERE}/config/scholar_tools/logic.py", f"{rd}/tools/logic.py"); os.makedirs(f"{rd}/lecture"); os.makedirs(f"{rd}/checks")
+            for f, g in (("lecture_v2.md", "lecture.md"), ("lecture.md", "lecture.md"), ("notation.md", "notation.md")):
+                if a.lecture and os.path.exists(f"{a.lecture}/{f}") and not os.path.exists(f"{rd}/lecture/{g}"):
+                    shutil.copyfile(f"{a.lecture}/{f}", f"{rd}/lecture/{g}")
         if withfirst:
             os.makedirs(f"{rd}/first")
             for f in ("outline.md", "unit.md"):
                 if os.path.exists(f"{src}/{f}"):
                     shutil.copyfile(f"{src}/{f}", f"{rd}/first/{f}")
-        n = w = 0; count = [0]; hidden = {}; forwhole = []
+        n = w = 0; count = [0]; hidden = {}; forwhole = []; taken = set(); nasked = nplant = 0
         for pg in u["pages"]:
             pid, name = pg["pid"], pg["name"]; d = f"{rd}/{pid}"; os.makedirs(f"{d}/rows")
             for f in sorted(os.listdir(f"{src}/{pid}")):
@@ -492,15 +586,36 @@ def cmd_round2(a):
             tokens = json.load(open(f"{a.out}/base/{name}.json", encoding="utf-8")); ids = json.load(open(f"{a.out}/ids/{name}.json"))
             if v == "masked":
                 hidden[name], shown = mask_page(d, tokens, ids, a.every, a.offset, count); forwhole.append((pid, tokens, shown)); tokens = shown
-            if v != "repeat":
+            if v not in ("repeat", "ledger"):
                 x, y = check_sheets(d, tokens, ids, gals, pg["number"], name=name)
                 n += x; w += y
+            if v == "ledger":
+                # the note under a row repeats the row in another spelling: not under a row with a formula
+                lines = open(f"{d}/text.md", encoding="utf-8").read().split("\n")
+                keep = [ln for j, ln in enumerate(lines) if not (ln.lstrip().startswith("note:") and j and re.match(r"r\d+ \|", lines[j - 1]) and "$" in lines[j - 1])]
+                open(f"{d}/text.md", "w", encoding="utf-8").write("\n".join(keep))
+                asked = {}
+                for arm, o in enumerate((a.asked or "").split(",")):
+                    if o and os.path.isdir(f"{o}/readers/{reader}/{pid}"):
+                        for c in read_changes(f"{o}/readers/{reader}/{pid}"):
+                            if "$" in c["new"] and c["verdict"] in ("change", "doubt", "open"):
+                                asked.setdefault(c["id"] + ("+" if c["ins"] else ""), {})[arm] = (c["new"], c["cert"]); taken.add((name, c["id"]))
+                if asked:
+                    os.makedirs(f"{rd}/asked", exist_ok=True)
+                    open(f"{rd}/asked/{pid}.tsv", "w", encoding="utf-8").write("".join(
+                        f"{k}\t{x.get(0, ('-', ''))[0]}\t{x.get(0, ('', '-'))[1]}\t{x.get(1, ('-', ''))[0]}\t{x.get(1, ('', '-'))[1]}\n" for k, x in sorted(asked.items())))
+                    nasked += len(asked)
+                if os.path.isdir(f"{rd}/first/{pid}"):
+                    taken.update((name, c["id"]) for c in read_changes(f"{rd}/first/{pid}"))
+        if v == "ledger" and a.plant:
+            nplant = len(plant(a, reader, u, rd, random.Random(f"{a.seed}:{reader}"), taken))
         if v == "masked":
             os.makedirs(f"{a.out}/masked", exist_ok=True); json.dump(hidden, open(f"{a.out}/masked/{reader}.json", "w"), indent=0)
             open(f"{rd}/whole.md", "w", encoding="utf-8").write(mask_whole(open(f"{src}/whole.md", encoding="utf-8").read(), forwhole))
         index.append(dict(u, variant=v, first=a.out1))
         print(f"{reader} ({v}): {len(u['pages'])} pages, words on the check sheets {n}, with cuttings {w}, own cuttings left out {left}"
-              + (f", hidden {sum(map(len, hidden.values()))}" if v == "masked" else "") + (f", questions {nq}, other pages {len(extra)}" if v.startswith("questions") else ""))
+              + (f", hidden {sum(map(len, hidden.values()))}" if v == "masked" else "") + (f", questions {nq}, other pages {len(extra)}" if v.startswith("questions") else "")
+              + (f", formulas asked about {nasked}, planted {nplant}" if v == "ledger" else ""))
     json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
 
 
@@ -1259,7 +1374,9 @@ def main():
     p.add_argument("--only"); p.set_defaults(f=cmd_gallery)
     p = sub.add_parser("round2"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--questions")
     p.add_argument("--weight", type=int, default=2); p.add_argument("--every", type=int, default=4); p.add_argument("--offset", type=int, default=2)
-    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.add_argument("--others", help="OUT1 folders whose pages a question may name"); p.add_argument("--extra", type=int, default=6); p.add_argument("--note"); p.set_defaults(f=cmd_round2)
+    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain", "ledger")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.add_argument("--others", help="OUT1 folders whose pages a question may name"); p.add_argument("--extra", type=int, default=6); p.add_argument("--note"); p.add_argument("--lecture", help="the whole-lecture reader's folder (for the ledger)")
+    p.add_argument("--asked", help="question-round folders whose formula answers the ledger computes"); p.add_argument("--plant", type=int, default=0)
+    p.add_argument("--seed", default="41"); p.set_defaults(f=cmd_round2)
     p = sub.add_parser("synth"); p.add_argument("out"); p.add_argument("--outs", required=True); p.add_argument("--whole"); p.set_defaults(f=cmd_synth)
     p = sub.add_parser("edition2930"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="c"); p.add_argument("--first", type=int, default=1)
     p.add_argument("--gallery", default=GALLERY); p.set_defaults(f=cmd_edition2930)

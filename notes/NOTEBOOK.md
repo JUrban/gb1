@@ -13375,3 +13375,128 @@ Both whole-lecture readers took the answers of the question round back (continue
 argument none 9, local 10, a step of a proof 2; 30 questions for a next round (22 remaining, 8 new).  1934
 (private; counts only): 14 and 9; confirmed 8, overturned 6, undecided 9; none 12, local 9, step 2; 31
 questions (24 remaining, 7 new).  Tokens 202,256 and 109,944.
+
+## H40 result: asked from the whole lecture, two readers go against the transcription at 82 of 90 places.  H41 registered: the computed ledger (26 Dec 2026, 12:14)
+
+### H40 as run
+
+60 readers (30 informed, 30 plain), every one of the 90 questions answered in both arms.  Tool logs: 59 with no
+path outside the reader's folder; the one flag (informed c25) is two German words joined by a slash inside a
+command, not a path.  5,061,941 tokens for the readers, 86,001 for the judge (its log is clean).
+
+`judgescore data/loop/L3/judge2930`, 90 questions:
+
+| | informed | plain |
+|---|---|---|
+| decided at certainty 75 and more | 88 | 86 |
+| the questioner's first reading (all answers) | 82 | 80 |
+| the questioner's first reading (decided answers) | 81 | 79 |
+| a new reading / another candidate / left open | 3 / 4 / 1 | 3 / 4 / 3 |
+
+Both arms decided: 85, the same answer in 84, different in 1.  One arm decided: 4 (same 2, partly 1, different 1).
+Neither: 1.  Over all 90: same 87, partly 1, different 2.
+
+What the answers do to the text, counted from the readers' `changes.tsv` at the rows a question names:
+
+| | informed | plain |
+|---|---|---|
+| questions with a change on a transcribed (T) row | 82 | 82 |
+| … of these: words only / formulas only / both | 47 / 30 / 5 | 47 / 31 / 4 |
+| questions with a change on a machine-read row only | 5 | 3 |
+| questions with no change at the rows asked about | 3 | 5 |
+| token lines on T rows: words / formulas | 107 / 47 | 98 / 48 |
+| token lines on M rows: words / formulas | 5 / 2 | 4 / 1 |
+
+Reports of a page that was needed and not in the folder (my count of the hand-backs): 6 of 60 readers (informed
+c03, c13, c28, where the page is one of the six held back; plain c04, c07, c08).
+
+### Against the registration
+
+1. *Both arms decide 55 to 75 %.*  98 % and 96 %: far above.
+2. *Where both decide they agree on 90 % and more.*  84 of 85: met.
+3. *Both arms reach the questioner's first reading equally often.*  81 of 88 and 79 of 86: met.
+4. *Fewer than a quarter report a missing page.*  6 of 60: met; the `other/` pages do their work.
+5. *The settled answers side with the transcription more often than not.*  **Failed**: in each arm 82 of the 90
+   questions end in a change on a transcribed row.
+
+### What this is and is not
+
+It is not 82 errors found in the expert's transcription.  H39 measured the same readers on places of this
+manuscript where nothing was in doubt: shown the transcription's word beside the chain's, they took the chain's
+32 times and the transcription's 16 times of 67.  And two readers of this family are one witness (H37, H39), so
+"84 of 85 agree" adds nothing to the first answer.  What is different here is where the question comes from: the
+reader of the whole lecture asks at a place where the argument does not go through as transcribed.  That is
+evidence of another kind for the *place*.  It is no evidence for the *word* the readers then see, and the question
+pushes: it names a candidate and a reason.  H40 has no control for the push (no question with a false reason at
+a sound place), so the rate of 91 % cannot be split into what is right and what is compliance.
+
+So the registered use is changed, for the reason H39 gave: these answers are entered as **doubts raised from the
+whole lecture and read alike twice**, not as "confirmed by two independent readers".  The transcription is not
+changed.  For the 35 questions whose change is a formula there is a witness of another kind: a calculation.
+That is H41.  For the 47 word questions the next step is the control that H40 lacks, and a reader of another
+kind.
+
+Flaws of the round, from the readers' reports: in the plain arm `text.md` prints the doubts already on record at
+the top of a page, and for some questions that list names the place asked about, so those plain answers were not
+blind (seven plain readers say so, by my count of the reports); `TASK.md` calls the row images `.png` (they are `.jpg`) and names `gallery2/`
+and `sigla.png`, which these folders do not have; four questions are worded wrongly or point to the wrong page
+(Q14, Q20, Q22, Q64 by the readers' accounts); and the readers wrote `change` on T rows where the convention is
+`doubt`.
+
+### H41 (registered before any reader is started): the computed ledger
+
+**Why.**  H36 to H40 say the same thing five times: a further look by this family of readers reproduces the
+first look.  A stage that is to add something must bring evidence of another kind.  For words I have none today.
+For formulas and proof steps there is one: a program.  The 1929/30 unit texts hold 2,180 formula tokens (725 on
+transcribed rows, 1,455 on machine-read rows); 736 of them are plain propositional formulas that a truth table
+decides, and around them stand claims a program can test: this is an axiom, this follows by detachment, this is
+an instance, these are equivalent.
+
+**Design.**  One fresh Opus reader per unit of all three manuscripts: 28 units of 1927, 30 of 1929/30, 15 of 1934
+(73 readers, at most 40 at once).  Brief `config/scholar_ledger.md`; checker `config/scholar_tools/logic.py`
+(truth tables, substitution, instance of a schema, detachment, many-valued tables, validity over domains of 1 to n
+elements, a translator from the LaTeX of `text.md`); folders by `scholar_loop.py round2 … --variant ledger`.  A
+folder holds the pages and photographs, the first reader's argument and decisions (`first/`), the whole-lecture
+reader's account and notation (`lecture/`), and for 1929/30 the formula answers of both arms of H40 (`asked/`).
+No check sheets.  The reader lists every claim a program can decide, writes each as a function that returns PASS
+or FAIL (`checks/run_all.py`), and takes to the ink **only what fails**: the smallest repair that makes the claim
+hold is searched by program and then looked for in the photograph.  A formula nobody read inside a derivation is
+worked out from its neighbours, computed, and then read.  Products: `ledger.tsv` (one line a claim),
+`proofs.md` (every proof with its steps pointing to ledger lines), `changes.tsv`.  The rule stands: the
+calculation chooses between readings the ink allows and puts nothing on the page that the ink does not show.
+
+**Control: planted errors (1929/30).**  In each unit up to three formulas that are plain tautologies with at least
+two letters and two signs get one sign changed in `text.md` and `whole.md`: one letter for another, a negation
+bar added or removed, or one connective for another, chosen so that the formula is no tautology any more
+(`plant_variants`, seed 41).  The photographs are untouched, so the ink shows the original.  Rows that carry a
+first-round decision or an asked formula are left alone.  The note under a row repeats the row in another
+spelling; it is removed under every row with a formula, planted or not.  The record of the plants lies outside
+the readers' folders.  This measures what the calculation catches, independently of any key: a plant is
+*restored* if the reader's `changes.tsv` has, at that token, the original formula (equal under `fnorm`).
+
+**Measured.**  (a) Plants: restored, flagged otherwise, missed; by kind and by row type.  (b) The H40 formula
+answers: required, allowed, contradicted, not checkable.  (c) 1927: the formula counts of `score1927` before and
+after the ledger's changes (development blocks by item, held-back blocks in sums).  (d) Ledger sizes per
+manuscript: claims, PASS, FAIL, not checkable; the outcome of the FAILs; and how many ledger lines my own rerun of
+`checks/run_all.py` reproduces.  (e) Doubts on transcribed formulas that were not planted: each one of 1929/30
+looked at by me.
+
+**Expectation.**  Plants restored: 50 to 80 %.  A plant stands either where the page claims something of the
+formula (then a truth table finds it) or where it is only mentioned (then nothing does).  Of the plants the reader
+flags, nine in ten carry the original exactly.  H40 formula answers: at most one in ten contradicted; more than
+half *allowed* or not checkable, because many of them concern the layout of a scheme and not its truth.  1927:
+between 0 and 3 more formulas exact on the development blocks (126 of 145 now; 14 of the 19 differences are
+formulas nobody read) and none lost.  Fewer than one doubt per unit on unplanted transcribed formulas.
+
+**Decision rule.**  Restored at 50 % and more: the ledger becomes a fixed stage for formula rows, and a formula
+doubt may carry the mark *required by calculation and shown in the ink*.  Below 25 %: the calculation does not
+reach the reading; the ledger stays a product of the commentary (the proofs) and is no reading instrument.  In
+between: reported, no mark.  H40 formula answers that the calculation contradicts are withdrawn from the list of
+doubts; those it requires get the mark.  A formula lost on the 1927 development blocks is looked at: if the
+calculation overrode the ink, the brief failed its own rule and I say so.
+
+**Cost.**  73 readers at 150 to 250 thousand tokens: 11 to 18 million.  Today so far about 44.7 million by the
+completion notices (the registered bound for the day is 70).
+
+Private as before: everything of 1934 stays in `data/ms1934/loop`, counts only here; nothing of the held-back
+1927 blocks is printed.
