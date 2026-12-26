@@ -1,6 +1,6 @@
 # The scholar loop: meaning and ink, with a calculation between them
 
-*26 December 2026.  Experiments H35 to H57 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
+*26 December 2026.  Experiments H35 to H58 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
 run as a sub-agent with one folder, no network; from H49 on some readers are `claude-sonnet-5-6`, named where
 they are used.  Products: `annotations/scholar_loop/` (1927 notebook and
 1929/30 lecture; the 1934 manuscript stays private, counts only).*
@@ -41,6 +41,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does the mending of 1929/30 hold before a referee of the other model? | Yes.  A Sonnet referee on the same twelve mended proofs marks none of the 8 planted steps again and 1 of the 22 marks, for another matter; it marks 14 steps that had none. | H54 |
 | Does a second round close what the first left? | Mostly, and not by the bound set beforehand.  Every mark of the referee of the once-mended proofs handed back, 29 in 10 proofs: all answered by a change, 240 checks pass, no proof is called *does not stand*; a new Sonnet referee lets 26 follow and marks 3 again, all in two proofs of 1934, and finds 4 new ones.  1929/30 and 1927: 0 of 14 come back, all six proofs settled.  The bound was 2 for the three manuscripts together, so two rounds are not made the standard and the tables stay. | H56 |
 | Can the join of two referees' tables be had without a reader? | By giving the referee the first table's labels, yes: all 16 marks of four proofs are found by the script (2 of 16 without the labels).  But those referees mark 3 steps where the ones without labels marked 10, and four proofs do not say whether that is the list or the draw.  Not adopted until a second draw without labels has been made. | H57 |
+| How far apart are two draws of one referee? | On the same four proofs three Sonnet draws mark 10, 6 and 3 steps (40 minutes; 15 minutes; 15 minutes with the labels).  By the rule set beforehand nothing is concluded about the time limit or the labels; differences of a few marks between arms of four proofs are inside the spread. | H58 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -453,6 +454,12 @@ again) and no joiner is needed.  They also marked only 3 of 118 steps, where the
 labels had marked 10 of 109 on the same proofs.  A referee made milder by a list of steps would flatter every
 count of marks that come back, so the option is built and tested as a join but **not adopted**: the join by a
 reader stays.
+
+*One referee's count is a draw (H58).*  The referees of H56 and H57 were told to hand in within 15 minutes, those
+of H52 had 40.  A further draw on the same four proofs, 15 minutes and no labels, marks 6 of 120 steps: so the
+three draws give 10, 6 and 3.  The rule set beforehand concludes nothing from a 6.  It does mean that the second
+round's fall of the marks (25 to 6) and its count of settled proofs may owe part to the shorter prompt or to the
+draw, and that a bound as fine as "at most 2 of 29 come back" asks more of one draw than it can give.
 *Not shown.*  Writer, referees and mender are of one family, and a second referee is one draw; the count of
 marks left is a count under that referee, not the number of weak steps left.  Nobody outside the family has
 read a mended proof.
@@ -554,20 +561,21 @@ Tokens as the completion notices count them (a lower bound on what is billed), `
 | second round: referees, **Sonnet** (H56) | 283,737 (3) | 270,962 (3) | 355,085 (4) |
 | second round: joiners, **Sonnet** (H56) | 110,951 (3) | 114,316 (3) | 152,857 (4) |
 | referees of the mended proofs with the labels given, **Sonnet** (H57) |  | 328,048 (4) |  |
+| referees of the mended proofs, the short prompt without labels, **Sonnet** (H58) |  | 310,409 (4) |  |
 | false marks, the writers, **Sonnet** (H53) | 339,949 (8) |  |  |
 | false marks, the menders (H53) | 576,566 (8) |  |  |
 | word referees on the 135 places, a new draw (H51) |  | 714,195 (4) |  |
 | word referees on the 135 places, **Sonnet**, two draws (H51) |  | 1,187,177 (8) |  |
-| **sum** | 36,931,177 | 20,198,068 | 14,627,878 |
-| of it Sonnet | 3,368,399 | 2,419,746 | 1,718,907 |
+| **sum** | 36,931,177 | 20,508,477 | 14,627,878 |
+| of it Sonnet | 3,368,399 | 2,730,155 | 1,718,907 |
 
 Tokens (readers).  Not in the table:
 * the three whole-lecture readers, both versions: 633,268 (3)
 * second rounds on pages with a key (H36), masked reading (H37), pairs (H39), judges: 8,467,658 (45)
 * pilot folders set aside (fold pages of 1929/30, a ledger pilot): 1,965,945 (7)
 
-**All readers of the loop: 694, 82,823,994 tokens**: `claude-opus-5-6` 598 readers, 75,316,942; `claude-sonnet-5-6` 96 readers, 7,507,052.
-Of these, H49 to H57 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 96 readers, 7,507,052.
+**All readers of the loop: 698, 83,134,403 tokens**: `claude-opus-5-6` 598 readers, 75,316,942; `claude-sonnet-5-6` 100 readers, 7,817,461.
+Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 100 readers, 7,817,461.
 <!-- /tokens -->
 
 For a manuscript of 120 pages (30 units) the stages that are kept cost about: units 9.5 million, whole lecture
@@ -619,9 +627,10 @@ referees are a seventh of that and produce the only proofs that anyone but their
   new ones are made (H52).  A second round (H56) settles 8 of 10 proofs by the word "no mark handed back is
   marked again" and brings the new marks down to 4, but it missed the bound I had set for adopting it (3 marks
   came back, 2 were allowed), so the loop as adopted still makes one round.  The bound was one number for
-  three manuscripts; the next registration should set it by proof (a proof is settled or it is not) and say
-  what is done with a proof that is not settled after two rounds, which was not a third round of the same
-  kind.
+  three manuscripts; the next registration should set it by proof (a proof is settled or it is not), use two
+  referee draws an arm (three draws on the same four proofs marked 10, 6 and 3 steps, H58), keep one prompt
+  across the rounds, and say what is done with a proof that is not settled after two rounds, which was not a
+  third round of the same kind.
 * **Mending is judged inside the family.**  Stage 10 is measured by planted errors, false marks and new
   referees, all of the same family as the writer.  The scorer finds a marked step in the new referee's table
   only when the label is kept; where the referee names or cuts the step differently, a reader joins the two

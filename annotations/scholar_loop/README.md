@@ -32,6 +32,7 @@ tokens, sources).
     mend_round2/, mendref_round2_sonnet/     H56: a second round, on every mark the Sonnet referee of the mended
                            proof made (true proofs only), and a new Sonnet referee on what came back
     mendref_with_labels_sonnet/    H57: the referee of a mended proof is given the labels of the first table
+    mendref_short_prompt_control_sonnet/    H58: the same referee without the labels, under the 15-minute prompt
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 

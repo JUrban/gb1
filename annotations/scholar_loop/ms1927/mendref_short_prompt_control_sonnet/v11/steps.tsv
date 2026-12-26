@@ -1,0 +1,27 @@
+Conventions: order from 1)-4)	yes	axioms 1)-4)	yes
+Conventions: cut has non-empty classes	yes	stated convention (without it 6) fails)	yes
+Conventions: alpha/m exists, unique; K; x<y gives mx<my	yes	6*), K01	yes
+A1: u=alpha/m is less than delta	yes	6a), K02	yes
+A2: least p with pu>beta	yes	6a), least number	yes
+A3: beta<pu<gamma	yes	A1, A2, K03, K04	yes
+B1: the restriction to K is a cut of K	yes	6a), 6*), non-empty classes	yes
+B2: beta from 6**) lies between K∩I and K∩II	yes	6**), three cases	yes
+B3 (beta in I): beta greatest of I	yes	A, B2	yes
+B3 (beta in II): beta least of II	yes	A, B2	yes
+B: not both a greatest in I and a least in II	yes	A	yes
+B: 6*), 6**) used for one alpha only	yes	B1-B3	yes
+C: without 6**), rationals	yes	cut r^2<2	yes
+C: without 6a), lexicographic pairs of reals	yes	sup of reals, K13	yes
+C: without 6*), positive a+b*sqrt2	yes	multiples of one; density (standard, not argued)	yes
+D: 6) gives 6a)	yes	cut below some n*alpha	yes
+D: 6) gives 6*)	yes	5), halving, 6)	yes (beta-eps needs m*eps<delta strictly; "arbitrarily small" supplies it)
+D: 6) gives 6**)	yes	extension of a cut of K, 6)	yes
+E1: parts alpha/m are old	yes	D from 5) and 6) in the old system	yes
+E1: new c cuts the old magnitudes, both classes non-empty	yes	6a) in extension, old alpha/m	yes
+E1: contradiction	yes	6) old, A in extension with old parts	yes
+E2: f finite, positive, superadditive	yes	6a)	yes
+E2: f(b+g)<=f(b)+f(g)+2/N	yes	greatest p,q	yes
+E2: f embeds, image is everything, 6) holds	yes	6b), reals satisfy 1)-6a) and 6)	yes (transport of the sum to old plus missing reals left to the reader)
+Summary of equivalences over 1)-5)	yes	B, D, E	yes
+Where real numbers are used	yes	C, E	yes
+What rests on argument alone	yes	list	yes

@@ -1,0 +1,31 @@
+A, at most one	yes	axioms of page 5, induction 4)	yes
+A, at least one: least set F	yes	common part of all closed sets of pairs	yes
+A, b=1	yes	axiom 2) and leastness of F	yes
+A, step b to b'	yes	axiom 3), only partner w of b, leastness	yes
+A, conclusion and f(a,b)	yes	axiom 4), construction of F	yes
+A, existence can fail without 2) or 3)	yes	K12	yes
+A, sum and product recursions	yes	K02	yes
+A, own value: variables, 1, successor tame	yes	definition of tame	yes
+A, own value: substitution keeps tame	yes	constants C and D_i	yes
+A, own value: recursion without own value keeps tame	yes	constants of g and h	yes
+A, own value: every such function tame	yes	the three closure lines (K13)	yes
+A, own value: a+b not tame, so some recursion uses an own value	yes	a=b=C+2 and tameness	yes
+A, P gives a+b without own value in the sum itself	yes	recursions for P and sum (K14)	yes
+A, earlier function: successor terms are x+c or c, a.b' is none	yes	four differences not constant (K03, K15)	yes
+A, sum serves; P with V also serves	yes	identity V(P(a.b,a)) (K15)	yes
+A, preceding functions include the own value	yes	paragraph on the sum; starting functions as stated there	yes
+B, Lemma, depth 0	yes	threshold 1 fixes = and Seq (K04)	yes
+B, Lemma, answering move	yes	choice of d in two cases	yes (d>=1 in the far sub-case also uses b_i>=1, which holds)
+B, Lemma, induction on q	yes	answering move, symmetry	yes
+B, Consequence 1	yes	Lemma and three pairs of tuples (K05)	yes
+B, Consequence 2: bound r positive, finite, R iff x/y<r	yes	the four conditions of S(R)	yes
+B, Consequence 2: no definable R	yes	alike far pairs on both sides of r, Lemma (K06)	yes
+B, addition not a convenience	yes	Consequence 2	yes
+C1, each positive rational obtained	yes	q.x<p.y with +, pair (x+p,y+q) (K07)	yes
+C1, no irrational obtained	yes	Presburger elimination (cited), cone argument	yes (cited theorem, declared as such)
+C2, x.x<2.y.y	yes	pair (3x+4y,2x+3y) (K07)	yes (< uses +, supplied by C4)
+C3, coding of finite sequences	yes	coprime moduli, remainder theorem (K09)	yes
+C3, recursion expressed in + and .	yes	beta formula, induction on construction (K10)	yes (remainder formula needs the case u=c, not spelled out)
+C4, sum definable from product and Seq	yes	expansion of both sides (K11)	yes
+Outcome	yes	A, B, C and the cited theorem	yes
+Remains (wording of r28, rows not in text.md)	yes	page 50 of whole.md, text.md	yes

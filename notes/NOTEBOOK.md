@@ -15168,6 +15168,12 @@ tokens (at most 1.6 million).  The afternoon in all: Opus 75 readers, 6,320,834 
 gives 22 marks, 19 answered *mended* and 3 *corrected*, 3 extra rows, and no step marked before that the
 second referee enters as "no": the counts of H50.
 
+*(Added 16:36 UTC, after H58.)*  The referees of this round had the 15-minute prompt, those of the first round 40
+minutes.  On the four once-mended 1927 proofs a draw with the short prompt marks 6 steps where the long-prompt
+draw had marked 10 (H58); by the rule set there nothing is concluded from that, but the fall of the marks in
+this round (25 to 6) and its count of settled proofs are to be read with it: part of the fall may be the
+prompt or the draw.
+
 ## H57 registered: the referee of a mended proof is given the labels of the first table, so that no join is needed (26 Dec 2026, 16:20 UTC)
 
 **Why.**  Counting the marks that come back needs a join of two referees' tables, and it cost a reader a proof
@@ -15223,6 +15229,9 @@ marked on the same proofs, and I cannot tell from four proofs whether that is th
 draw without labels was made on these proofs.  That draw is the control this needs before the option is
 used, since a milder referee would make every count of "marked again" look better than it is.
 
+*(Added 16:36 UTC, after H58.)*  The draw without labels under the same short prompt marks 6 steps; with 10, 6 and
+3 on the same four proofs nothing is concluded about the labels.
+
 **The run itself.**  Three logs "outside paths: none".  The fourth referee read one file under `/home`: the
 harness had saved a long output of that reader's own command there, and the reader opened it; it also said in
 its last message that it had used shell tools beside Python.  Nothing of another reader or of the project
@@ -15253,3 +15262,27 @@ labels.  5 or 6: neither is concluded, and both entries get a sentence saying so
 
 **Cost.**  Four Sonnet referees, about 0.33 million tokens; this takes the Sonnet total of the afternoon about
 0.25 million beyond the two amounts I announced, said here before the run.  Started before 16:40.
+
+## H58 result: the short prompt without labels marks 6 steps; with 10, 6 and 3 on the same proofs nothing is concluded (26 Dec 2026, 16:36 UTC)
+
+Four Sonnet referees (310,409 tokens), tool logs "outside paths: none", their own checks on my rerun PASS 31,
+FAIL 0.
+
+| the four once-mended 1927 proofs | H52: no labels, 40 minutes | H58: no labels, 15 minutes | H57: labels, 15 minutes |
+|---|---:|---:|---:|
+| steps listed | 109 | 120 | 118 |
+| of these marked | 10 | **6** | 3 |
+| *stands* / *with a gap* / *does not stand* | 1 / 3 / 0 | 2 / 2 / 0 | 2 / 2 / 0 |
+| of the 16 marks, found under their label by the script | 2 | 4 | 16 |
+
+**Decision.**  The rule: 7 or more, the short prompt is not what lowers the marks; 4 or fewer, it (or the draw)
+is, and H56 is qualified; 5 or 6, neither is concluded and both entries get a sentence.  It is 6.  **Nothing is
+concluded**, and the sentences are added under H56 and H57 above.  What the three draws do show is how wide
+one referee's count is: 10, 6 and 3 marks on the same four proofs.  A difference of a few marks between two
+arms of four proofs is inside that, and I should not have set bounds as fine as "at most 2 of 29" (H56)
+without knowing it.  The next registration on mending needs two referee draws an arm, or a bound by proof.
+
+**Cost.**  310,409 Sonnet tokens.  The afternoon in all, as the completion notices count: Opus 75 readers,
+6,320,834 tokens; Sonnet 100 readers, 7,817,461.  I had announced 7.0 million Opus and 7.6 million Sonnet in
+two steps and said before this run that it would go about a quarter of a million beyond the second.  All
+readers of the loop to date: 698, 83,134,403 tokens.  No reader is running; none is started after this.

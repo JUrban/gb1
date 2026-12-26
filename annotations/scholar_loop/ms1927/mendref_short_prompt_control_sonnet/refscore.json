@@ -1,0 +1,61 @@
+{
+ "counts": {
+  "as handed in: referees": 4,
+  "as handed in: stands, with a gap": 2,
+  "as handed in: the statement is the page's: in part": 1,
+  "as handed in: checks of the first reader that test less than claimed": 11,
+  "as handed in: steps listed": 120,
+  "as handed in: steps said not to follow from what they cite": 6,
+  "as handed in: steps whose claim is entered as not true": 1,
+  "as handed in: the referees' own checks on my rerun: PASS": 31,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: stands": 2,
+  "as handed in: the statement is the page's: yes": 3
+ },
+ "each": [
+  {
+   "reader": "v07",
+   "of": "v07",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "85",
+   "step": "1: definition of one quantifier",
+   "passed": 6,
+   "failed": 0
+  },
+  {
+   "reader": "v11",
+   "of": "v11",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "92",
+   "step": "-",
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "v15",
+   "of": "v15",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "86",
+   "step": "(a)",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v16",
+   "of": "v16",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "87",
+   "step": "-",
+   "passed": 8,
+   "failed": 0
+  }
+ ]
+}

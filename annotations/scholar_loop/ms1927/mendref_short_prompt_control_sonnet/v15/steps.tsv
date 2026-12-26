@@ -1,0 +1,23 @@
+Model	yes	definitions; Lagrange (K10)	yes
+I	yes	K01-K04, linearity	yes
+II 1-3	yes	K05, K06	yes
+II 4	yes	affine function zero on the line, signs (K07)	yes
+IV	yes	independent directions meet (K12)	yes
+III 1	yes	unit direction, square roots (K08)	yes
+III 2	yes	equality of numbers	yes
+III 3	yes	K09	yes
+III 4	yes	orthonormal pair e, f in the plane (K10)	yes
+III 5	yes	two vector identities (K11)	yes
+V 1	yes	Archimedes for the reals, from the cut axiom	yes
+Cuts	yes	parameter carries the order of the reals	yes
+V 2	yes	parts (a)-(d)	yes: given (a)-(d), with the gap in (a)
+(a)	yes	V 1, III 1, III 3, least upper bound	no: needs uniqueness of laying off (from III 4, III 5) and that sums of smaller segments are smaller; III 1 and III 3 do not give it (J10); available, standard in Hilbert
+(b)	yes	Pasch, (a), I 2	yes: reading "keeps old relations" as keeping non-incidence too (ABC stays non-collinear)
+(c)	yes	I 7, (b), old tetrahedron	yes: same reading (B stays outside plane ACD); P off line AB is from (a), not said
+(d)	yes	two points per line; "two suitable old planes" through Q	no: the existence of suitable planes is not argued; faces at Q of an old tetrahedron give them (J09)
+What the program adds, III 1 over the rationals	yes	diagonal of unit square (K13)	yes
+V 2 depends on V 1	yes	K14 and the model over K	yes: from the four items below; K14 itself says nothing about it
+The field	yes	leading terms, series inverse, binomial root (samples K17)	yes
+I-III hold over K	yes	only ordered-field laws and positive square roots used	yes
+The old relations are kept	yes	real coefficients, uniqueness of positive roots	yes
+The extension is proper, and V 1 fails	yes	z positive, 1-nz positive	yes

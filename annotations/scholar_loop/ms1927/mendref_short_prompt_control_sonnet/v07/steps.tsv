@@ -1,0 +1,39 @@
+Outcome (head)	yes	E2 for lists, section 3 for truth without induction	yes
+1: definition of one quantifier	no	list: cut formula, identity letter, Ka/Kb	no: the list of forcing inferences omits the two quantifier rules (side formula A, and Ba against (a)Ba); add that clause (the program ptree.py already has it)
+1: lists, obstacle copies, begin again	yes	definition of the procedure (92 r06-r15)	yes
+1: quantifier axioms stay right	yes	lists closed under values of b	yes
+1: identities stay identities	yes	same letter, same lists	yes
+1: equality axioms stay right	yes	At, Au as one formula, same lists	yes (At/Au identification is covered by the 'like Ka and Kb' clause)
+1: axioms without quantifiers	yes	right for all numerals	yes
+1: detachments and copies	yes	page 92	yes, given the missing rule clause above
+1: it ends if there is no circle	yes	no circle, so lists finite one after another	yes (sketch; order of the circle relation gives it)
+1: E0 ends	yes	no circle, K02	yes
+2: E1, one list per formula	yes	the lines given, K03	yes (the circle a to a' is visible by hand)
+2: E2 proof lines	yes	axioms, rules, identity	yes
+2: E2 no finite lists help	yes	line 1 needs x+1 in Y, third line y+1 in Y; K05, K06	yes (finite non-empty Y: max+1 is missing)
+2: E3, no nesting	yes	the two uses at a' and y', K07, K08	yes
+2: E6 lines (1)-(8)	yes	axiom, rule, identities, detachments	yes
+2: E6, A2 and A3 one	yes	(3) is no identity if split	yes
+2: E6, A1 and A2 one	yes	(3) is no identity if split	yes
+2: E6, A4 and A5 one	yes	(7), given G of (7) is G of (3)	no: also needs that rule (5) carries G unchanged (clause missing in section 1)
+2: E6, A3 and A4 one	yes	(7), given G of (7) is G of (3)	no: same missing premise; with it, yes
+2: E6 list never closes	yes	(1), eigenvariable of the rule, empty list as {0}, K15	yes
+2: fewer than one rule and one axiom do not suffice	yes	no eigenvariable or no term, so no circle, section 1	yes
+2: E6 does not do what E2 does	yes	Ba right for every numeral, K17	yes
+2: lists for each value save E2 (K13)	yes	K13	yes by hand (X={0,1}, Y0={1}, Y1={2}); K13 itself is hand-coded arithmetic
+3: constants and rank	yes	definition	yes
+3: Lemma 1 statement and renaming	yes	bound-variable variants count as one formula	yes
+3: Lemma 1, putting in removed	yes	tree form, new eigenvariables, induction on number of put-steps	yes
+3: Lemma 1, identities, K, N, detachment, there-is rule	yes	induction on the proof	yes (all-rule is the dual, constant of not-B)
+3: Lemma 1, equality axioms	yes	induction on A	yes (S, IH, K for the there-is case; symmetry of = for negation)
+3: Lemma 2 choice of c	yes	highest rank with a line, c inside no other such name	yes
+3: Lemma 2 step 1	yes	uniform substitution; D0 has no (Ex)B by rank	yes
+3: Lemma 2 step 2	yes	not-B(ti) gives B(ti)->B(c)	yes
+3: Lemma 2 step 3	yes	step 1, substitute ti for c also in names	yes (c is not in B; atoms go to atoms)
+3: Lemma 2 step 4	yes	cases on the B(ti), steps 2 and 3	yes (k=0 included)
+3: Lemma 2 step 5 and induction	yes	ranks unchanged, choice of c, induction on (n, number)	yes
+3: End	yes	constants to 0, compute terms, m detachments	yes
+3: K10-K12 confirm on E0-E5	yes	programs	yes (examples only, as said)
+4: induction not covered	yes	no case in Lemma 1	yes
+4: R214 split status	yes	sections 3 and 4	yes (without induction only; by another procedure than the page's)
+4: slip S02 against S31	not decided	n18 files	not decided (no bearing on the mathematics)
