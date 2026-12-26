@@ -86,3 +86,9 @@ in this diagnostic. It need not explain every edit.
 In particular, ask the next reader for evidence before the
 final transcription. Test the order separately from any change
 to images, wording, example selection or reasoning budget.
+
+The [verdict test](verdict.py) at aa2784f takes the same three
+paths without a mode. Run after checks75-words. The reader
+index records the separate scores together as verdict63-words.
+The new [response order comparison](evidence.md) uses fresh
+generations and leaves this retrospective test unchanged.
