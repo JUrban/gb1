@@ -4,6 +4,7 @@ import hashlib
 import itertools
 import json
 import math
+import tarfile
 import tempfile
 import unittest
 from pathlib import Path
@@ -13,7 +14,7 @@ import torch
 
 import audit68 as audit
 import optical68 as op
-from panel68 import HERE, Row, contests, load, sites, tokens, vote
+from panel68 import HERE, ROOT, Row, contests, load, sites, tokens, vote
 
 
 class Alignment(unittest.TestCase):
@@ -66,6 +67,26 @@ class Alignment(unittest.TestCase):
                 ("anstelle des herrn", "anstelle des herren"),
             ),
         )
+
+    def test_page_87_context(self):
+        rows, refs = load()
+        p87 = [r for r in rows if r.page == 87]
+        self.assertNotIn(25, [r.line for r in p87])
+        with tarfile.open(ROOT / "reports/correct_a1_lmb_text_v1.tar.gz") as arc:
+            for model in ("opus", "sonnet"):
+                with arc.extractfile(f"a1_lmb/text_v1_{model}/f1/p087.json") as f:
+                    text = json.load(f)["rows"]["25"]["strict"]
+                    self.assertEqual(tokens(text), ("stets", "wahr"))
+        answers = audit.answers(p87)
+        self.assertNotIn((1, 87, 23), answers)
+        self.assertEqual(tokens(answers[1, 87, 25]["final"]), ("es", "würde"))
+        (r,) = [r for r in p87 if r.line == 27]
+        self.assertEqual(r.final[:2], ("also", "folgt"))
+        self.assertTrue(all(x == r.final for x in (r.first, r.text, r.sonnet)))
+        self.assertIn(1, audit.confirmed(r, answers[r.address]))
+        self.assertEqual(refs[r.address][:2], ("also", "folgen"))
+        other = [word for k, line in refs.items() if k[1] != 87 for word in line]
+        self.assertEqual((other.count("folgt"), other.count("folgen")), (3, 0))
 
     def test_archive(self):
         self.assertEqual(audit.analyze(), json.loads((HERE / "audit.json").read_text()))
