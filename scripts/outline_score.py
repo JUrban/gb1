@@ -45,7 +45,33 @@ def main():
             print("set_a differences, Opus judge (rows) by independent reader (columns), chain's / transcription's / unresolved:", table(Y, cats), f"| both decide {both}, same choice {same}")
     out["set_b"] = set_b()
     out["pooled"] = pooled()
+    if os.path.exists(f"{D}/KEY_set_n.json"): out["set_n"] = set_n()
     return out
+
+
+def set_n():
+    """A planted neither (notebook H25): on 32 sheets the outline is a third word's; 24 are ordinary planted places."""
+    K = {k["id"]: k for k in json.load(open(f"{D}/KEY_set_n.json", encoding="utf-8"))}; res = {}
+    for w, fn in (("opus", "answers_opus.tsv"), ("sol", "answers.tsv")):
+        if not all(os.path.exists(f"{D}/set_n/judge_{j}/{fn}") for j in ("n0", "n1", "n2")): continue
+        T = collections.Counter(); H = collections.Counter(); R = {}
+        for j in ("n0", "n1", "n2"):
+            for n, (ch, cert) in read(f"{D}/set_n/judge_{j}/{fn}").items():
+                k = K[f"{j}-{n:02d}"]; dec = ch in ("A", "B")
+                if k["kind"] == "replaced":
+                    o = "A or B" if dec else ch.lower(); R[k["id"]] = dec
+                    for g in ("the 32 third words", k["group"]):
+                        T[(g, o)] += 1; H[(g, o)] += cert >= 90
+                    if dec: T[("false choices by kind of word", "chain's" if k["role"][ch] == "reading" else "transcription's")] += 1
+                else:
+                    o = {"true": "true word", "decoy": "decoy"}.get(k["role"].get(ch), ch.lower()); T[("the 24 planted places", o)] += 1; H[("the 24 planted places", o)] += cert >= 90
+        for g in ("the 32 third words", "confusable", "distant", "the 24 planted places", "false choices by kind of word"):
+            print(f"set_n {w:5s} {g}: " + ", ".join(f"{o} {v} (at 90 or over {H[(gg, o)]})" if gg != "false choices by kind of word" else f"{o} {v}" for (gg, o), v in sorted(T.items()) if gg == g))
+        res[w] = R
+    if len(res) == 2:
+        X = collections.Counter((res["opus"][i], res["sol"][i]) for i in res["opus"])
+        print("set_n third words, Opus (rows) by independent reader (columns), A or B / anything else:", [[X[(a, b)] for b in (True, False)] for a in (True, False)])
+    return res
 
 
 def pooled():

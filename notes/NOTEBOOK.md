@@ -10546,3 +10546,49 @@ many pairs are bad; reported as rates, not as a verdict on the tallies.  Their o
 reported with mine: at certainty 90 or over, at most 8 false choices and at least 18 of the 24
 positives right, full denominators.  Key and my judges' votes are held until their answers are
 committed.
+
+## H25 result (my judges; counts only, key and votes held): the judge says "neither" when it is neither (26 Dec 2026, 00:45)
+
+Three fresh Opus judges, 181,218 tokens, tool logs clean.  Votes: sha256 of the three answer files
+concatenated n0 to n2 `dec228d3…b2b2`; key `3dc9765e…1fd0`.  Both stay with me until the
+adviser's reader has answered.
+
+| | A or B | neither | lost | same |
+|---|---|---|---|---|
+| the 32 sheets whose outline is a third word | **3** | 28 | 1 | 0 |
+| of them: third word begins or ends like a candidate (14) | 3 | 11 | 0 | 0 |
+| third word unlike both (18) | 0 | 17 | 1 | 0 |
+| both candidates shown as themselves (16) | 1 | 14 | 1 | 0 |
+| at certainty 90 or over, of all 32 | 0 | 7 | 0 | 0 |
+
+| the 24 ordinary planted places | true word | decoy | neither | same | lost |
+|---|---|---|---|---|---|
+| today, mixed among the third words | 15 | 0 | 2 | 6 | 1 |
+| at certainty 90 or over, of all 24 | 8 | 0 | 0 | 0 | 0 |
+| the same 24 sheets yesterday (other Opus judges, set_c) | 17 | 1 | (6 unresolved) | | |
+
+*Against what I wrote down.*  A false choice at 30 to 55 % of the 32: **9 % (3 of 32).**  I was far
+too gloomy.  `neither` at 35 to 60 %: 88 %.  More false choices in the confusable group: yes, all
+three.  At 90 or over at most 3: none.  The split of the false choices: all three for the pair's
+transcription word, too few to mean anything (the rule asked for 12).  Positives 20 or more true: 15;
+the draw of 24 held six sheets that yesterday's judges left unresolved as well, and today's left
+three more open (two that were right yesterday, one that was wrong).  False `neither` at most 3: 2.
+At three of the 29 sheets it did not choose on, the judge wrote the third word itself under "own
+reading".
+
+*Rule.*  25 % or under: **`neither` works for this judge**, on outlines of the size of the real
+one and with the real pair's labelled outlines in front of it.  A decision of the judge at a real
+place therefore mostly means that the outline looked like one of the two words, and the unresolved
+counts of set_a and set_b (11 of 130) are places where it saw neither or could not tell, not places
+it guessed at.  What this does not show, in the adviser's words: how many real pairs have both
+words wrong, and whether the judge picked the right member where one is right.  Their operating
+point (at 90 or over: at most 8 false choices and at least 18 of 24 positives right): the first
+holds (0), the second does not (8); at that threshold the judge is safe and decides little.
+
+*For the 1934 comparison* this is the property that was missing: where two machine readings differ
+and both are wrong, this judge can be expected to say so about nine times in ten, at least when the
+true word is not a near neighbour of a candidate.  The count there will have three columns from the
+start (first reading, second reading, neither).
+
+*Cost of a mixed packet.*  Among many third words the judge was slightly more careful on ordinary
+places (15 decided against 18 on the same sheets), which is the right direction.
