@@ -1,0 +1,327 @@
+{
+  "a1": {
+    "dispute": {
+      "anchored_third": {
+        "median_length": 7,
+        "median_ratio": 0.571429,
+        "n": 15,
+        "one_edit": 3,
+        "ratio_at_most_half": 6
+      },
+      "anchored_types": {
+        "chain_only": 88,
+        "ending": 5,
+        "rival_only": 5,
+        "third": 15
+      },
+      "joint_checks_on_third": {
+        "not_joint": 15,
+        "reading": 1,
+        "reference": 1
+      },
+      "linked": 168,
+      "n": 179,
+      "third": {
+        "median_length": 7,
+        "median_ratio": 0.555556,
+        "n": 17,
+        "one_edit": 3,
+        "ratio_at_most_half": 8
+      },
+      "third_by_fold": {
+        "0": 3,
+        "1": 5,
+        "2": 9
+      },
+      "third_pages": 11,
+      "third_without_joint_chain": {
+        "median_length": 7.0,
+        "median_ratio": 0.527778,
+        "n": 16,
+        "one_edit": 3,
+        "ratio_at_most_half": 8
+      },
+      "types": {
+        "chain_only": 135,
+        "ending": 8,
+        "rival_only": 8,
+        "third": 17,
+        "unpaired": 11
+      }
+    },
+    "same": {
+      "anchored_third": {
+        "median_length": 6.0,
+        "median_ratio": 0.6,
+        "n": 30,
+        "one_edit": 1,
+        "ratio_at_most_half": 10
+      },
+      "anchored_types": {
+        "agreed_exact": 1235,
+        "ending": 24,
+        "part": 7,
+        "third": 30
+      },
+      "joint_checks_on_third": {
+        "not_joint": 27,
+        "reading": 17
+      },
+      "linked": 2106,
+      "n": 2150,
+      "third": {
+        "median_length": 5.5,
+        "median_ratio": 0.585714,
+        "n": 44,
+        "one_edit": 2,
+        "ratio_at_most_half": 19
+      },
+      "third_by_fold": {
+        "0": 13,
+        "1": 17,
+        "2": 14
+      },
+      "third_pages": 24,
+      "third_without_joint_chain": {
+        "median_length": 6,
+        "median_ratio": 0.571429,
+        "n": 27,
+        "one_edit": 2,
+        "ratio_at_most_half": 12
+      },
+      "types": {
+        "agreed_exact": 2013,
+        "ending": 42,
+        "part": 7,
+        "third": 44,
+        "unpaired": 44
+      }
+    }
+  },
+  "a1_01": {
+    "dispute": {
+      "anchored_third": {
+        "median_length": 7.0,
+        "median_ratio": 0.571429,
+        "n": 8,
+        "one_edit": 0,
+        "ratio_at_most_half": 2
+      },
+      "anchored_types": {
+        "chain_only": 54,
+        "ending": 4,
+        "rival_only": 2,
+        "third": 8
+      },
+      "joint_checks_on_third": {
+        "not_joint": 7,
+        "reading": 1
+      },
+      "linked": 107,
+      "n": 116,
+      "third": {
+        "median_length": 7.0,
+        "median_ratio": 0.571429,
+        "n": 8,
+        "one_edit": 0,
+        "ratio_at_most_half": 2
+      },
+      "third_by_fold": {
+        "0": 3,
+        "1": 5
+      },
+      "third_pages": 5,
+      "third_without_joint_chain": {
+        "median_length": 7,
+        "median_ratio": 0.571429,
+        "n": 7,
+        "one_edit": 0,
+        "ratio_at_most_half": 2
+      },
+      "types": {
+        "chain_only": 87,
+        "ending": 7,
+        "rival_only": 5,
+        "third": 8,
+        "unpaired": 9
+      }
+    },
+    "same": {
+      "anchored_third": {
+        "median_length": 6.0,
+        "median_ratio": 0.585714,
+        "n": 20,
+        "one_edit": 1,
+        "ratio_at_most_half": 8
+      },
+      "anchored_types": {
+        "agreed_exact": 775,
+        "ending": 15,
+        "part": 4,
+        "third": 20
+      },
+      "joint_checks_on_third": {
+        "not_joint": 19,
+        "reading": 11
+      },
+      "linked": 1340,
+      "n": 1357,
+      "third": {
+        "median_length": 5.0,
+        "median_ratio": 0.585714,
+        "n": 30,
+        "one_edit": 2,
+        "ratio_at_most_half": 13
+      },
+      "third_by_fold": {
+        "0": 13,
+        "1": 17
+      },
+      "third_pages": 15,
+      "third_without_joint_chain": {
+        "median_length": 6,
+        "median_ratio": 0.571429,
+        "n": 19,
+        "one_edit": 2,
+        "ratio_at_most_half": 9
+      },
+      "types": {
+        "agreed_exact": 1280,
+        "ending": 26,
+        "part": 4,
+        "third": 30,
+        "unpaired": 17
+      }
+    }
+  },
+  "planted": {
+    "all": {
+      "median_length": 8.0,
+      "median_ratio": 0.75,
+      "n": 32,
+      "one_edit": 1,
+      "ratio_at_most_half": 4,
+      "types": {
+        "third": 32
+      }
+    },
+    "confusable": {
+      "median_length": 7.0,
+      "median_ratio": 0.654762,
+      "n": 14,
+      "one_edit": 1,
+      "ratio_at_most_half": 4,
+      "types": {
+        "third": 14
+      }
+    },
+    "distant": {
+      "median_length": 9.5,
+      "median_ratio": 0.828431,
+      "n": 18,
+      "one_edit": 0,
+      "ratio_at_most_half": 0,
+      "types": {
+        "third": 18
+      }
+    }
+  },
+  "sonnet": {
+    "dispute": {
+      "anchored_third": {
+        "median_length": 7,
+        "median_ratio": 0.571429,
+        "n": 7,
+        "one_edit": 0,
+        "ratio_at_most_half": 2
+      },
+      "anchored_types": {
+        "chain_only": 26,
+        "ending": 3,
+        "part": 2,
+        "rival_only": 3,
+        "third": 7
+      },
+      "joint_checks_on_third": {
+        "not_joint": 6,
+        "reading": 1
+      },
+      "linked": 50,
+      "n": 53,
+      "third": {
+        "median_length": 7,
+        "median_ratio": 0.571429,
+        "n": 7,
+        "one_edit": 0,
+        "ratio_at_most_half": 2
+      },
+      "third_by_fold": {
+        "0": 6,
+        "1": 1
+      },
+      "third_pages": 4,
+      "third_without_joint_chain": {
+        "median_length": 7.0,
+        "median_ratio": 0.563492,
+        "n": 6,
+        "one_edit": 0,
+        "ratio_at_most_half": 2
+      },
+      "types": {
+        "chain_only": 33,
+        "ending": 4,
+        "part": 2,
+        "rival_only": 4,
+        "third": 7,
+        "unpaired": 3
+      }
+    },
+    "same": {
+      "anchored_third": {
+        "median_length": 6.0,
+        "median_ratio": 0.577381,
+        "n": 26,
+        "one_edit": 2,
+        "ratio_at_most_half": 11
+      },
+      "anchored_types": {
+        "agreed_exact": 1007,
+        "ending": 26,
+        "part": 8,
+        "third": 26
+      },
+      "joint_checks_on_third": {
+        "not_joint": 25,
+        "reading": 12
+      },
+      "linked": 1509,
+      "n": 1533,
+      "third": {
+        "median_length": 5,
+        "median_ratio": 0.571429,
+        "n": 37,
+        "one_edit": 3,
+        "ratio_at_most_half": 16
+      },
+      "third_by_fold": {
+        "0": 14,
+        "1": 23
+      },
+      "third_pages": 17,
+      "third_without_joint_chain": {
+        "median_length": 6,
+        "median_ratio": 0.555556,
+        "n": 25,
+        "one_edit": 3,
+        "ratio_at_most_half": 12
+      },
+      "types": {
+        "agreed_exact": 1424,
+        "ending": 40,
+        "part": 8,
+        "third": 37,
+        "unpaired": 24
+      }
+    }
+  }
+}
