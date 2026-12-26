@@ -212,3 +212,10 @@ def test_the_brief_on_weak_programs_names_the_file_the_scorer_reads():
     import os
     brief = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "scholar_mend_programs.md"), encoding="utf-8").read()
     assert "programs.tsv" in brief and "mended; reworded; kept" in brief
+
+
+def test_weak_entry_reads_the_fifth_column_of_the_first_table_line():
+    assert SL.weak_entry(["a note without tabs\n", "stands\t90\t-\tyes\t3 (K08, K10, K11)\t8 of 8\n"]) == 3
+    assert SL.weak_entry(["stands\t90\t-\tyes\tnone\n"]) == 0
+    assert SL.weak_entry(["stands\t90\t-\tyes\n"]) == 0
+    assert SL.weak_entry(["no table here\n"]) is None

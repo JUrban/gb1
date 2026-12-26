@@ -2209,6 +2209,16 @@ def cmd_mendjoinscore(a):
     json.dump(dict(T), open(f"{a.dest}/mendjoinscore.json", "w"), indent=1)
 
 
+def weak_entry(lines):
+    """A referee's own entry `checks of the first reader that test less than claimed` (fifth column of the first
+    table line of referee.tsv); None without such a line.  Referees do not count alike: use it as none or some."""
+    c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in lines if l.count("\t") >= 3), None)
+    if c is None:
+        return None
+    c += ["-"] * (7 - len(c)); m = re.search(r"\d+", c[4])
+    return int(m.group()) if m else 0
+
+
 def programs_answers(lines):
     """The mender's programs.tsv (mend --programs): how many programs named by the referee are mended, reworded, kept.
     A line `-` says the referee named none."""
@@ -2235,6 +2245,11 @@ def cmd_mendscore(a):
         st2 = _steps(f"{a.after}/readers/{x['reader']}/steps.tsv")[0] if x["reader"] in after and os.path.exists(f"{a.after}/readers/{x['reader']}/done.txt") else None
         for k, v in mend_join(x["marks"], rows, st2 or None).items():
             T[f"{g}: {k}"] += v
+        fb, fa = f"{x.get('source', '')}/referee.tsv", f"{a.after}/readers/{x['reader']}/referee.tsv"
+        if a.after and os.path.exists(fb) and os.path.exists(fa):     # weak programs, by proof: named before mending, named after
+            b, e = (weak_entry(open(f, encoding="utf-8", errors="replace")) for f in (fb, fa))
+            if b is not None and e is not None:
+                T[f"{g}: weak programs by proof: {'a remark' if b else 'no remark'} before, {'a remark' if e else 'none'} after"] += 1
         if x.get("false_mark"):                       # the control: what did the mender do with the mark that is false?
             lab, _ = match_label(x["false_mark"], [q[0] for q in rows])
             k = "no line" if lab is None else next((k for k in kinds if next(q for q in rows if q[0].strip() == lab)[1].lower().startswith(k)), "another wording")

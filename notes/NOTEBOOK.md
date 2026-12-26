@@ -15526,3 +15526,7 @@ baseline of H60's arm (a).
   mender reads; three of four remarks read were mended unasked); my note under the table of H46.
 * **Ready to run.**  H55 (a human reader fills in the sheet under `data/loop/L9/expert_sheet/sheet/`), H59, H60.
 * **Checks.**  Tests 266 of 266; 299 supplied files unchanged; remote = local at every commit of the day.
+
+*(Added 16:52 UTC.)*  The by-proof count above is now part of the scorer: `mendscore MEND --after MREF` prints
+"weak programs by proof: a remark / no remark before, a remark / none after" (function `weak_entry`, one
+test; 267 of 267 pass).  Run on the three folders of round one it gives the counts written above (12, 1, 2, 2).
