@@ -1,0 +1,706 @@
+{
+  "1927": {
+    "paired": {
+      "false_claim": {
+        "both": 0,
+        "neither": 26,
+        "opus_only": 0,
+        "sonnet_only": 0
+      },
+      "location_partial_or_no": {
+        "both": 3,
+        "neither": 21,
+        "opus_only": 2,
+        "sonnet_only": 0
+      },
+      "n": 26,
+      "questions": 1,
+      "true_claim": {
+        "both": 26,
+        "neither": 0,
+        "opus_only": 0,
+        "sonnet_only": 0
+      },
+      "unsupported": {
+        "both": 3,
+        "neither": 17,
+        "opus_only": 1,
+        "sonnet_only": 5
+      },
+      "unsupported_and_false": {
+        "both": 0,
+        "neither": 26,
+        "opus_only": 0,
+        "sonnet_only": 0
+      }
+    },
+    "sonnet": {
+      "all": {
+        "claim_undecided": 12,
+        "false_claim": 7,
+        "n": 121,
+        "support_undecided": 0,
+        "unsupported": 25
+      },
+      "check": {
+        "hand": {
+          "claim_undecided": 7,
+          "false_claim": 2,
+          "n": 51,
+          "support_undecided": 0,
+          "unsupported": 12
+        },
+        "program": {
+          "claim_undecided": 2,
+          "false_claim": 4,
+          "n": 58,
+          "support_undecided": 0,
+          "unsupported": 11
+        },
+        "unchecked": {
+          "claim_undecided": 3,
+          "false_claim": 1,
+          "n": 12,
+          "support_undecided": 0,
+          "unsupported": 2
+        }
+      },
+      "claim": {
+        "no": {
+          "claim_undecided": 0,
+          "false_claim": 7,
+          "n": 7,
+          "support_undecided": 0,
+          "unsupported": 7
+        },
+        "undecided": {
+          "claim_undecided": 12,
+          "false_claim": 0,
+          "n": 12,
+          "support_undecided": 0,
+          "unsupported": 6
+        },
+        "yes": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 102,
+          "support_undecided": 0,
+          "unsupported": 12
+        }
+      },
+      "equal_question_pct": 19.898,
+      "location": {
+        "na": {
+          "claim_undecided": 2,
+          "false_claim": 2,
+          "n": 52,
+          "support_undecided": 0,
+          "unsupported": 6
+        },
+        "part": {
+          "claim_undecided": 0,
+          "false_claim": 3,
+          "n": 16,
+          "support_undecided": 0,
+          "unsupported": 5
+        },
+        "yes": {
+          "claim_undecided": 10,
+          "false_claim": 2,
+          "n": 53,
+          "support_undecided": 0,
+          "unsupported": 14
+        }
+      },
+      "placed_page": {
+        "max_per_question": 4,
+        "n": 47,
+        "questions_hit": 5,
+        "rejected_by_claim": {
+          "no": 2,
+          "undecided": 5,
+          "yes": 5
+        },
+        "unsupported": 12
+      },
+      "placed_page_true": {
+        "max_per_question": 3,
+        "n": 35,
+        "questions_hit": 3,
+        "rejected_by_claim": {
+          "yes": 5
+        },
+        "unsupported": 5
+      },
+      "principle": {
+        "implicit": {
+          "claim_undecided": 4,
+          "false_claim": 4,
+          "n": 62,
+          "support_undecided": 0,
+          "unsupported": 14
+        },
+        "none": {
+          "claim_undecided": 8,
+          "false_claim": 3,
+          "n": 59,
+          "support_undecided": 0,
+          "unsupported": 11
+        }
+      },
+      "questions": 6,
+      "read_anew": {
+        "other": {
+          "claim_undecided": 10,
+          "false_claim": 7,
+          "n": 114,
+          "support_undecided": 0,
+          "unsupported": 23
+        },
+        "reread": {
+          "claim_undecided": 2,
+          "false_claim": 0,
+          "n": 7,
+          "support_undecided": 0,
+          "unsupported": 2
+        }
+      },
+      "source": {
+        "lecture": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 9,
+          "support_undecided": 0,
+          "unsupported": 3
+        },
+        "page": {
+          "claim_undecided": 10,
+          "false_claim": 4,
+          "n": 55,
+          "support_undecided": 0,
+          "unsupported": 14
+        },
+        "supplied": {
+          "claim_undecided": 2,
+          "false_claim": 3,
+          "n": 57,
+          "support_undecided": 0,
+          "unsupported": 8
+        }
+      },
+      "source_check": {
+        "lecture/hand": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 2,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "lecture/program": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 5,
+          "support_undecided": 0,
+          "unsupported": 2
+        },
+        "lecture/unchecked": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 2,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "page/hand": {
+          "claim_undecided": 6,
+          "false_claim": 1,
+          "n": 29,
+          "support_undecided": 0,
+          "unsupported": 7
+        },
+        "page/program": {
+          "claim_undecided": 1,
+          "false_claim": 2,
+          "n": 19,
+          "support_undecided": 0,
+          "unsupported": 5
+        },
+        "page/unchecked": {
+          "claim_undecided": 3,
+          "false_claim": 1,
+          "n": 7,
+          "support_undecided": 0,
+          "unsupported": 2
+        },
+        "supplied/hand": {
+          "claim_undecided": 1,
+          "false_claim": 1,
+          "n": 20,
+          "support_undecided": 0,
+          "unsupported": 4
+        },
+        "supplied/program": {
+          "claim_undecided": 1,
+          "false_claim": 2,
+          "n": 34,
+          "support_undecided": 0,
+          "unsupported": 4
+        },
+        "supplied/unchecked": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 3,
+          "support_undecided": 0,
+          "unsupported": 0
+        }
+      },
+      "source_location": {
+        "lecture/part": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 3,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "lecture/yes": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 6,
+          "support_undecided": 0,
+          "unsupported": 2
+        },
+        "page/part": {
+          "claim_undecided": 0,
+          "false_claim": 2,
+          "n": 8,
+          "support_undecided": 0,
+          "unsupported": 2
+        },
+        "page/yes": {
+          "claim_undecided": 10,
+          "false_claim": 2,
+          "n": 47,
+          "support_undecided": 0,
+          "unsupported": 12
+        },
+        "supplied/na": {
+          "claim_undecided": 2,
+          "false_claim": 2,
+          "n": 52,
+          "support_undecided": 0,
+          "unsupported": 6
+        },
+        "supplied/part": {
+          "claim_undecided": 0,
+          "false_claim": 1,
+          "n": 5,
+          "support_undecided": 0,
+          "unsupported": 2
+        }
+      },
+      "true": {
+        "max_per_question": 8,
+        "n": 102,
+        "questions_hit": 4,
+        "rejected_by_claim": {
+          "yes": 12
+        },
+        "unsupported": 12
+      }
+    }
+  },
+  "2930": {
+    "paired": {
+      "false_claim": {
+        "both": 0,
+        "neither": 105,
+        "opus_only": 0,
+        "sonnet_only": 0
+      },
+      "location_partial_or_no": {
+        "both": 2,
+        "neither": 99,
+        "opus_only": 0,
+        "sonnet_only": 4
+      },
+      "n": 105,
+      "questions": 6,
+      "true_claim": {
+        "both": 103,
+        "neither": 1,
+        "opus_only": 1,
+        "sonnet_only": 0
+      },
+      "unsupported": {
+        "both": 2,
+        "neither": 96,
+        "opus_only": 4,
+        "sonnet_only": 3
+      },
+      "unsupported_and_false": {
+        "both": 0,
+        "neither": 105,
+        "opus_only": 0,
+        "sonnet_only": 0
+      }
+    },
+    "sonnet": {
+      "all": {
+        "claim_undecided": 2,
+        "false_claim": 0,
+        "n": 105,
+        "support_undecided": 0,
+        "unsupported": 5
+      },
+      "check": {
+        "hand": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 32,
+          "support_undecided": 0,
+          "unsupported": 3
+        },
+        "program": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 71,
+          "support_undecided": 0,
+          "unsupported": 2
+        },
+        "unchecked": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 2,
+          "support_undecided": 0,
+          "unsupported": 0
+        }
+      },
+      "claim": {
+        "undecided": {
+          "claim_undecided": 2,
+          "false_claim": 0,
+          "n": 2,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "yes": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 103,
+          "support_undecided": 0,
+          "unsupported": 4
+        }
+      },
+      "equal_question_pct": 4.396,
+      "location": {
+        "na": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 50,
+          "support_undecided": 0,
+          "unsupported": 4
+        },
+        "part": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 6,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "yes": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 49,
+          "support_undecided": 0,
+          "unsupported": 0
+        }
+      },
+      "placed_page": {
+        "max_per_question": 0,
+        "n": 45,
+        "questions_hit": 0,
+        "rejected_by_claim": {},
+        "unsupported": 0
+      },
+      "placed_page_true": {
+        "max_per_question": 0,
+        "n": 44,
+        "questions_hit": 0,
+        "rejected_by_claim": {},
+        "unsupported": 0
+      },
+      "principle": {
+        "implicit": {
+          "claim_undecided": 2,
+          "false_claim": 0,
+          "n": 58,
+          "support_undecided": 0,
+          "unsupported": 4
+        },
+        "none": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 47,
+          "support_undecided": 0,
+          "unsupported": 1
+        }
+      },
+      "questions": 6,
+      "read_anew": {
+        "other": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 102,
+          "support_undecided": 0,
+          "unsupported": 5
+        },
+        "reread": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 3,
+          "support_undecided": 0,
+          "unsupported": 0
+        }
+      },
+      "source": {
+        "lecture": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 7,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "page": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 45,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "supplied": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 53,
+          "support_undecided": 0,
+          "unsupported": 4
+        }
+      },
+      "source_check": {
+        "lecture/hand": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 2,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "lecture/program": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 5,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "page/hand": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 17,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "page/program": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 26,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "page/unchecked": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 2,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "supplied/hand": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 13,
+          "support_undecided": 0,
+          "unsupported": 2
+        },
+        "supplied/program": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 40,
+          "support_undecided": 0,
+          "unsupported": 2
+        }
+      },
+      "source_location": {
+        "lecture/part": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 3,
+          "support_undecided": 0,
+          "unsupported": 1
+        },
+        "lecture/yes": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 4,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "page/yes": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 45,
+          "support_undecided": 0,
+          "unsupported": 0
+        },
+        "supplied/na": {
+          "claim_undecided": 1,
+          "false_claim": 0,
+          "n": 50,
+          "support_undecided": 0,
+          "unsupported": 4
+        },
+        "supplied/part": {
+          "claim_undecided": 0,
+          "false_claim": 0,
+          "n": 3,
+          "support_undecided": 0,
+          "unsupported": 0
+        }
+      },
+      "true": {
+        "max_per_question": 2,
+        "n": 103,
+        "questions_hit": 3,
+        "rejected_by_claim": {
+          "yes": 4
+        },
+        "unsupported": 4
+      }
+    }
+  },
+  "bounds_1934": {
+    "allocations": 117,
+    "gap_1927_minus_1934_pp": [
+      11.501,
+      13.59
+    ],
+    "max_page_1934_pct": 15.556,
+    "source_counts": {
+      "lecture": 12,
+      "page": 90,
+      "supplied": 72
+    },
+    "standardized_1934_pct": [
+      7.071,
+      9.16
+    ],
+    "unsupported": 14
+  },
+  "left_1927_right_2930": {
+    "check_mix": {
+      "left": {
+        "contribution_pp": {
+          "hand": 5.966,
+          "program": 7.741,
+          "unchecked": 1.653
+        },
+        "gap_pp": 15.359,
+        "left_pct": 20.661,
+        "right_pct": 5.302
+      },
+      "pool": {
+        "contribution_pp": {
+          "hand": 5.198,
+          "program": 9.218,
+          "unchecked": 1.032
+        },
+        "gap_pp": 15.448,
+        "left_pct": 20.499,
+        "right_pct": 5.051
+      },
+      "right": {
+        "contribution_pp": {
+          "hand": 4.314,
+          "program": 10.92,
+          "unchecked": 0.317
+        },
+        "gap_pp": 15.551,
+        "left_pct": 20.313,
+        "right_pct": 4.762
+      }
+    },
+    "drop_one_each": {
+      "high": 20.851,
+      "low": 12.339,
+      "n": 36
+    },
+    "equal_question_gap_pp": 15.502,
+    "principle_mix": {
+      "left": {
+        "contribution_pp": {
+          "False": 8.053,
+          "True": 8.036
+        },
+        "gap_pp": 16.09,
+        "left_pct": 20.661,
+        "right_pct": 4.571
+      },
+      "pool": {
+        "contribution_pp": {
+          "False": 7.747,
+          "True": 8.328
+        },
+        "gap_pp": 16.074,
+        "left_pct": 20.734,
+        "right_pct": 4.66
+      },
+      "right": {
+        "contribution_pp": {
+          "False": 7.393,
+          "True": 8.664
+        },
+        "gap_pp": 16.057,
+        "left_pct": 20.819,
+        "right_pct": 4.762
+      }
+    },
+    "raw_gap_pp": 15.899,
+    "source_mix": {
+      "left": {
+        "contribution_pp": {
+          "lecture": 1.417,
+          "page": 11.57,
+          "supplied": 3.056
+        },
+        "gap_pp": 16.043,
+        "left_pct": 20.661,
+        "right_pct": 4.618
+      },
+      "pool": {
+        "contribution_pp": {
+          "lecture": 1.349,
+          "page": 11.263,
+          "supplied": 3.158
+        },
+        "gap_pp": 15.769,
+        "left_pct": 20.454,
+        "right_pct": 4.685
+      },
+      "right": {
+        "contribution_pp": {
+          "lecture": 1.27,
+          "page": 10.909,
+          "supplied": 3.275
+        },
+        "gap_pp": 15.454,
+        "left_pct": 20.216,
+        "right_pct": 4.762
+      }
+    }
+  }
+}
