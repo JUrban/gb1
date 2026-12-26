@@ -283,7 +283,7 @@ statement, conclusion and programs untouched; six more referees get these in fol
 
 The line on checks that test less than they say is each referee's own number, and referees do not count the
 same thing: one program that leaves 16 statements uncompared is entered as 1 by the Opus referee of this table
-and as 18 and 15 by two later Sonnet referees of the same proof (see "Weak programs are not handed back" below).
+and as 18 and 15 by two later Sonnet referees of the same proof (see "Weak programs are not asked about" below).
 The entries here are small (largest 2, 2 and 3); read the line by proof and do not compare its sums.
 
 The four that were found are steps that now claim something false; each referee refutes the step with a case of
@@ -647,9 +647,10 @@ referees are a seventh of that and produce the only proofs that anyone but their
   only when the label is kept; where the referee names or cuts the step differently, a reader joins the two
   tables (`mendjoin`).  Giving the referee the labels removes that need but may make it milder (H57); the
   control, a second draw without labels on the same proofs, has not been run.
-* **Weak programs are not handed back.**  A referee is asked how many of the writer's checks test less than they
-  say; the mender is asked about the marked *steps* only.  It reads the referee's report and sometimes repairs a
-  small weak check unasked (one case read), but nothing asks for it or scores it.  In one proof of 1929/30 a dozen checks print `derived: …`
+* **Weak programs are not asked about.**  A referee is asked how many of the writer's checks test less than they
+  say; the mender is asked about the marked *steps* only.  It reads the referee's report and may repair a weak
+  check unasked (on the two 1929/30 proofs with such remarks, three of four were, by my reading), but nothing
+  asks for it, answers it line by line or scores it, and the largest case slipped through twice.  In one proof of 1929/30 a dozen checks print `derived: …`
   without comparing the statement (the table they are compared with has 10 labels).  Three of the proof's four
   referees say so, the first of them before any mending (it read the uncompared statements itself and found them
   right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.

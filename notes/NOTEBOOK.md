@@ -15495,3 +15495,12 @@ So the gap is narrower than "never mended": a mender reads the referee's report 
 check on the way; t18's table of statements, the large case, was left through two rounds.  What is missing is
 the asking and the scoring, which is what `mend --programs` adds; H60 should count, on the 13 proofs, how many
 weak programs the menders of H50 and H52 had already repaired unasked, as the baseline of its arm (a).
+
+*(Added 16:49 UTC.)*  I followed the other two remarks on t21 as well.  The mended program keeps the two lines and
+adds, in its own words, "the orders tested in K10 and K11, compared with the construction of section 2": the
+comparison the referee missed.  The Sonnet referee of the mended t21 (H54) enters 0 weak checks and *stands*.
+So on the two 1929/30 proofs that carried such remarks into round one, **three of the four remarks were mended
+unasked (all of t21's) and one was left (t18's table, 16 statements)**.  My reading of four remarks, not a
+count by script.  The first paragraph of "A gap in stage 10" claimed too much in saying such findings are "not
+handed back": they are in the report the mender reads, and this mender acted on them; they are not asked for,
+not answered line by line and not scored, and the largest one slipped through twice.
