@@ -1,0 +1,349 @@
+{
+  "isolated_edits": {
+    "repairs": [
+      {
+        "formulas": 1,
+        "op": "insert",
+        "page": 15,
+        "repeated": false,
+        "retained": [
+          null
+        ],
+        "row": 7,
+        "same_tokens": true
+      },
+      {
+        "formulas": 2,
+        "op": "formula",
+        "page": 19,
+        "repeated": false,
+        "retained": [
+          null,
+          3
+        ],
+        "row": 5,
+        "same_tokens": true
+      },
+      {
+        "formulas": 2,
+        "op": "insert",
+        "page": 19,
+        "repeated": false,
+        "retained": [
+          2,
+          null
+        ],
+        "row": 6,
+        "same_tokens": true
+      },
+      {
+        "formulas": 1,
+        "op": "formula",
+        "page": 19,
+        "repeated": false,
+        "retained": [
+          null
+        ],
+        "row": 7,
+        "same_tokens": true
+      },
+      {
+        "formulas": 3,
+        "op": "formula",
+        "page": 20,
+        "repeated": false,
+        "retained": [
+          1,
+          null,
+          null
+        ],
+        "row": 14,
+        "same_tokens": true
+      },
+      {
+        "formulas": 1,
+        "op": "formula",
+        "page": 38,
+        "repeated": false,
+        "retained": [
+          null
+        ],
+        "row": 7,
+        "same_tokens": true
+      },
+      {
+        "formulas": 1,
+        "op": "insert",
+        "page": 47,
+        "repeated": false,
+        "retained": [
+          null
+        ],
+        "row": 8,
+        "same_tokens": true
+      },
+      {
+        "formulas": 2,
+        "op": "formula",
+        "page": 50,
+        "repeated": false,
+        "retained": [
+          null,
+          5
+        ],
+        "row": 5,
+        "same_tokens": true
+      }
+    ],
+    "tested": {
+      "formula": 1165,
+      "insert": 83
+    }
+  },
+  "published": {
+    "by_source": {
+      "G1": {
+        "discrepancies": 1,
+        "literal": 14,
+        "live": 14,
+        "punctuation": 0,
+        "reported": 13,
+        "rows": 204,
+        "typed": 347,
+        "with_letters": 1
+      },
+      "G2": {
+        "discrepancies": 2,
+        "eligible": 135,
+        "eligible_different": 1,
+        "english_fits": 134,
+        "literal": 3,
+        "live": 3,
+        "punctuation": 3,
+        "reported": 1,
+        "rows": 168,
+        "typed": 268,
+        "with_letters": 0
+      },
+      "other": {
+        "literal": 0,
+        "live": 0,
+        "reported": 0,
+        "rows": 659,
+        "typed": 703
+      }
+    },
+    "english_check": [
+      [
+        102,
+        13,
+        true
+      ]
+    ],
+    "exceptions": [
+      [
+        12,
+        13,
+        "G1",
+        0,
+        1,
+        [
+          "¤falsch"
+        ]
+      ],
+      [
+        103,
+        15,
+        "G2",
+        0,
+        1,
+        [
+          "„¤“."
+        ]
+      ],
+      [
+        106,
+        15,
+        "G2",
+        0,
+        1,
+        [
+          "¤“:",
+          "„¤"
+        ]
+      ]
+    ]
+  },
+  "replay": {
+    "counts": {
+      "absent": 12,
+      "across2": 0,
+      "across4": 0,
+      "choice": 23,
+      "external": 2,
+      "matched": 190,
+      "no_fixed_word": 8,
+      "same_formula_strings": 190,
+      "scored": 190,
+      "typed": 328,
+      "with_typed": 181,
+      "word_gap": 1
+    },
+    "rows": {
+      "absent": [
+        [
+          12,
+          13
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          36,
+          13
+        ],
+        [
+          40,
+          2
+        ],
+        [
+          46,
+          8
+        ],
+        [
+          47,
+          19
+        ],
+        [
+          67,
+          20
+        ],
+        [
+          69,
+          10
+        ],
+        [
+          70,
+          8
+        ],
+        [
+          71,
+          14
+        ],
+        [
+          71,
+          20
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "choice": [
+        [
+          15,
+          6,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          41,
+          22,
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          47,
+          20,
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          49,
+          14,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          49,
+          19,
+          [
+            1
+          ]
+        ],
+        [
+          50,
+          6,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          50,
+          23,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          50,
+          26,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          58,
+          6,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          58,
+          8,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "external": [
+        [
+          48,
+          22
+        ],
+        [
+          70,
+          15
+        ]
+      ],
+      "word_gap": [
+        [
+          49,
+          19,
+          [
+            1
+          ]
+        ]
+      ]
+    }
+  }
+}

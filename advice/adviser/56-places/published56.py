@@ -1,5 +1,6 @@
 """Replay public edits on historical proposals. Audit the printed rows separately."""
 
+import argparse
 import csv
 import io
 import json
@@ -8,13 +9,14 @@ import subprocess
 import sys
 from collections import Counter, defaultdict
 from functools import lru_cache
+from importlib.abc import SourceLoader
+from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 from unittest.mock import patch
 
 SCRIPTS = Path(__file__).resolve().parents[3] / "scripts"
 sys.path[:0] = [str(SCRIPTS), str(SCRIPTS / "ms1927"), str(SCRIPTS.parent / "src")]
 import collate as c
-import gaps2930 as g
 from edition import machine
 
 from places56 import (
@@ -32,14 +34,52 @@ from places56 import (
     split,
 )
 
+FIX = "9050433dde9742785f6832a970e6ecddfae295a1"
+
+
+REPEATS = "693decbe07021b7226483886cf6a09372e78d6fe"
+
+
+class Snapshot(SourceLoader):
+    """Read only the reviewed publisher snapshots, with the checkout's support modules."""
+
+    def __init__(self, rev):
+        if rev not in (GAP, FIX, REPEATS):
+            raise ValueError("unreviewed revision")
+        self.rev = rev
+
+    def get_filename(self, fullname):
+        return str(SCRIPTS / "gaps2930.py")
+
+    def get_data(self, path):
+        if path != self.get_filename(None):
+            raise ValueError("unexpected source")
+        return source(self.rev, "scripts/gaps2930.py").encode()
+
+
+@lru_cache(None)
+def publisher(rev):
+    loader = Snapshot(rev)
+    spec = spec_from_loader("published_" + rev[:8], loader)
+    mod = module_from_spec(spec)
+    paths = sys.path[:]
+    try:
+        loader.exec_module(mod)
+    finally:
+        sys.path[:] = paths
+    return mod
+
+
+g = publisher(GAP)
 DIR = "annotations/gaps2930"
 G1 = "the edition's words, formulas from the second pass"
 G2 = "the edition's reading with the collator's changes"
 
 
-def listing():
+@lru_cache(None)
+def listing(rev=GAP):
     paths = subprocess.check_output(
-        ["git", "ls-tree", "-r", "--name-only", GAP, DIR], cwd=ROOT, text=True
+        ["git", "ls-tree", "-r", "--name-only", rev, DIR], cwd=ROOT, text=True
     ).splitlines()
     pages = {}
     edits = {}
@@ -60,11 +100,11 @@ def listing():
 
 
 @lru_cache(None)
-def published():
-    pages, _ = listing()
+def published(rev=GAP):
+    pages, _ = listing(rev)
     result = {}
     for p in sorted(pages):
-        d = json.loads(source(GAP, pages[p]))
+        d = json.loads(source(rev, pages[p]))
         if p != d["page"] or earlier(p) != (d["starting_text"] == "readings"):
             raise ValueError("page identity")
         for row, t in d["rows"].items():
@@ -100,7 +140,7 @@ def skeleton(text):
     return tuple(tuple(split(t, 1)) for t in groups)
 
 
-def audit(new):
+def audit(new, rev=GAP):
     groups = defaultdict(Counter)
     exceptions = []
     eligibility = []
@@ -113,7 +153,7 @@ def audit(new):
         )
         if int(t["page"]) in allow
     }
-    for k, d in published().items():
+    for k, d in published(rev).items():
         label = "G1" if d["how"] == G1 else "G2" if d["how"] == G2 else "other"
         s = groups[label]
         s["rows"] += 1
@@ -163,7 +203,12 @@ def parse_edits(text, row):
             }
 
 
-def align_input(words, toks):
+def align_input(words, toks, rev=GAP):
+    def mark(t):
+        return (
+            t == MARK if rev == GAP else MARK in t and not g.NORM(t.replace(MARK, ""))
+        )
+
     live = [
         t
         for t in toks
@@ -171,9 +216,9 @@ def align_input(words, toks):
         and (t["text"].startswith("$") or t["text"] == MARK or g.NORM(t["text"]))
     ]
     E = [
-        ("m",) if t["tok"] == MARK else ("w", g.NORM(t["tok"]))
+        ("m",) if mark(t["tok"]) else ("w", g.NORM(t["tok"]))
         for t in words
-        if t["tok"] == MARK or g.NORM(t["tok"])
+        if mark(t["tok"]) or g.NORM(t["tok"])
     ]
     Q = [
         ("m",)
@@ -184,11 +229,11 @@ def align_input(words, toks):
     return E, Q, live
 
 
-def recover():
+def recover(rev=GAP):
     old, new = proposals(OLD), proposals(NEW)
-    _, edits = listing()
+    _, edits = listing(rev)
     raw = {}
-    for k, d in sorted(published().items()):
+    for k, d in sorted(published(rev).items()):
         if d["how"] != G1:
             continue
         p, r = k
@@ -196,7 +241,7 @@ def recover():
             yield k, "absent", None
             continue
         if p not in raw:
-            raw[p] = source(GAP, edits[p])
+            raw[p] = source(rev, edits[p])
         e = list(parse_edits(raw[p], r))
         if any(t["op"] in {"move", "new"} for t in e):
             yield k, "external", None
@@ -209,9 +254,11 @@ def recover():
         if unplaced:
             yield k, "unplaced", None
             continue
+        if rev == FIX:
+            toks, _ = publisher(rev).repair_formula_lines(toks, e)
         words = surface(new[k])
         with patch.dict(machine._CACHE, {"tc": {}}):
-            text, counts, _, _ = g.merge_row(words, toks)
+            text, counts, _, _ = publisher(rev).merge_row(words, toks)
         if counts["formulas"] != d["formulas"]:
             yield k, "formula_count", None
         elif skeleton(text) != skeleton(d["text"]):
@@ -288,16 +335,16 @@ def shifts(toks, printed, n):
     ]
 
 
-def replay():
+def replay(rev=GAP):
     out = Counter(across2=0, across4=0)
     flags = defaultdict(list)
-    for k, state, item in recover():
+    for k, state, item in recover(rev):
         out[state] += 1
         if item is None:
             flags[state].append(k)
             continue
         words, toks = item
-        row = published()[k]
+        row = published(rev)[k]
         if "$" in c.INLINE_MATH.sub("", row["text"]):
             flags["dollar"].append(k)
             continue
@@ -308,7 +355,7 @@ def replay():
             flags["inline_count"].append([*k, complete, row["formulas"]])
             continue
         out["scored"] += 1
-        E, Q, live = align_input(words, toks)
+        E, Q, live = align_input(words, toks, rev)
         opts = alternatives(E, Q)
         typed = [j for j in opts if live[j]["text"].startswith("$")]
         if len(typed) != row["formulas"]:
@@ -340,9 +387,64 @@ def replay():
     return {"counts": out, "rows": flags}
 
 
-def run():
-    return {"published": audit(proposals(NEW)), "replay": replay()}
+def repaired_edits():
+    """Probe each single-address public edit separately with unique occurrence labels."""
+    before, after = publisher(FIX), publisher(REPEATS)
+    sites, tested = [], Counter()
+    _, edits = listing(FIX)
+    by_page = {p: source(FIX, path) for p, path in edits.items()}
+    for (p, r), row in sorted(published(FIX).items()):
+        for e in parse_edits(by_page[p], r):
+            if "$" not in e["text"] or e["op"] not in ("formula", "insert"):
+                continue
+            # Isolate one edit. A placeholder suffices for formula or insertion.
+            k = int(re.search(r"\d+", e["where"])[0]) or 1
+            base = [{"row": r, "text": MARK, "struck": False, "k": k}]
+            raw, skipped = c.apply(base, [e], rows={r})
+            if skipped:
+                raise ValueError("edit did not apply")
+            tested[e["op"]] += 1
+            for j, t in enumerate(raw):
+                t["second"] = j + 1
+            old, n = before.repair_formula_lines(raw, [e])
+            new, m = after.repair_formula_lines(raw, [e])
+            if n != m:
+                raise ValueError("repair scope changed")
+            if not n:
+                continue
+            formulas = [t for t in old if c.INLINE_MATH.fullmatch(t["text"])]
+            xs = [t["text"] for t in formulas]
+            a = [x for x, t in zip(xs, formulas, strict=True) if not t["struck"]]
+            b = c.INLINE_MATH.findall(re.sub(r"~~.*?~~", "", row["text"]))
+            if not all(x in b for x in a):
+                raise ValueError("repaired formula absent from published row")
+            sites.append(
+                {
+                    "page": p,
+                    "row": r,
+                    "op": e["op"],
+                    "formulas": len(xs),
+                    "repeated": len(xs) != len(set(xs)),
+                    "same_tokens": old == new,
+                    "retained": [t.get("second") for t in formulas],
+                }
+            )
+    return {"tested": tested, "repairs": sites}
+
+
+def run(rev=GAP):
+    report = {"published": audit(proposals(NEW), rev), "replay": replay(rev)}
+    if rev == FIX:
+        report["isolated_edits"] = repaired_edits()
+    return report
 
 
 if __name__ == "__main__":
-    print(json.dumps(run(), indent=2, ensure_ascii=False, sort_keys=True))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--repaired",
+        action="store_true",
+        help="audit the corrected release at 9050433d",
+    )
+    rev = FIX if parser.parse_args().repaired else GAP
+    print(json.dumps(run(rev), indent=2, ensure_ascii=False, sort_keys=True))

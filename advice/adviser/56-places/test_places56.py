@@ -5,13 +5,16 @@ from itertools import combinations, product
 from unittest.mock import patch
 
 from places56 import MARK, compare, fixed, split, tally
-from probe56 import core_formula, project
+from probe56 import add_bar, core_formula, passage, project
 from published56 import (
+    FIX,
     alternatives,
     c,
     g,
     machine,
     parse_edits,
+    publisher,
+    recover,
     shifts,
     surface,
     visible,
@@ -157,3 +160,24 @@ class Publication(unittest.TestCase):
         self.assertIsNone(
             machine.second_pass_english(dict(row, words_changed=True), "still? ¤")
         )
+
+    def test_fixed_punctuation(self):
+        pub = publisher(FIX)
+        for words, edit, expected in [
+            ("also ¤.", "also $X$", "also $X$."),
+            ("„¤“ bleibt", "„$z$“ bleibt", "„$z$“ bleibt"),
+        ]:
+            toks = c.new_toks(edit, 0, 90)
+            repaired, _ = pub.repair_formula_lines(
+                toks, [{"row": 0, "text": edit, "cert": 90}]
+            )
+            self.assertEqual(pub.merge_row(surface(words), repaired)[0], expected)
+
+    def test_unresolved_sites(self):
+        result = next(item for k, _, item in recover(FIX) if k == (49, 19))
+        positions = add_bar(*result, rev=FIX)
+        self.assertEqual(positions["before"]["$M$"], [4, 6])
+        self.assertEqual(
+            positions["added"], {"$M$": [4], r"$\overline{M}$": [6], "$e i o$": [12]}
+        )
+        self.assertEqual(passage(FIX)["balance"], [1, 0, 1])

@@ -19,6 +19,7 @@ from published56 import (
     machine,
     proposals,
     published,
+    publisher,
     recover,
     source,
     split,
@@ -48,10 +49,10 @@ def layout(text):
     return split(c.INLINE_MATH.sub(" ¤ ", text.replace(MARK, " ")), 1)
 
 
-def add_bar(words, toks):
+def add_bar(words, toks, rev=GAP):
     # The second reader places the barred letter after original position 4.
     # Use that part alone. The conjunction remains whatever the edition suggested.
-    edits = source(GAP, f"{DIR}/answers/wave1/f05/page049.edits.tsv")
+    edits = source(rev, f"{DIR}/answers/wave1/f05/page049.edits.tsv")
     fields = [
         l.split("\t") for l in edits.splitlines() if l.startswith("r19\tinsert\t")
     ]
@@ -62,7 +63,7 @@ def add_bar(words, toks):
     plus = toks[: at + 1] + c.new_toks(entry[3], 19, 85) + toks[at + 1 :]
 
     def destinations(t):
-        E, Q, live = align_input(words, t)
+        E, Q, live = align_input(words, t, rev)
         opts = alternatives(E, Q)
         return {
             live[j]["text"]: sorted([i + 1 for _, i in points if i is not None])
@@ -70,17 +71,17 @@ def add_bar(words, toks):
         }
 
     with patch.dict(machine._CACHE, {"tc": {}}):
-        _, _, _, assign = g.merge_row(words, plus)
+        _, _, _, assign = publisher(rev).merge_row(words, plus)
     if assign != ["$M$", entry[3], "$e i o$"]:
         raise ValueError("unexpected assignment")
     return {"before": destinations(toks), "added": destinations(plus), "placed": assign}
 
 
-def passage():
+def passage(rev=GAP):
     k = (102, 13)
     old = proposals(NEW)[k]
-    row = published()[k]
-    stem = source(GAP, "edition/pages/p102.md")
+    row = published(rev)[k]
+    stem = source(rev, "edition/pages/p102.md")
     de, en = [ln[7:] for ln in stem.splitlines() if ln.startswith("- l13: ")]
     old_en = next(
         v["english"]
@@ -93,7 +94,7 @@ def passage():
     pred = machine.second_pass_english(row, old_en)
     if de != row["text"] or pred != en or row["words_changed"]:
         raise ValueError("published lines")
-    open_part = published()[102, 12]["text"]
+    open_part = published(rev)[102, 12]["text"]
 
     def balance(s):
         return s.count("(") - s.count(")")
