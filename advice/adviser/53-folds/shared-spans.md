@@ -59,3 +59,42 @@ no loss against either single arm on either nonpilot fold, and
 zero formula additions, removals or moves relative to optical on
 all 38 pages. Count results even if the primary efficiency criterion
 fails. No changes to the production chain or either notebook.
+
+## Derivation and checks
+
+[Span builder](shared_spans.py) · [Evaluation](shared_spans_eval.py) ·
+[Alignment tests](test_shared_spans.py) · [Score checks](test_shared_spans_eval.py)
+
+A span is counted as accepted only when the replacement differs
+from its optical span. The identical-request count requires the
+same ordered body hashes through the final attempt, including a
+length retry if present. Changes to reference words are measured
+using the original scorer. Formula comparisons cover every detector
+row, including those without a usable reference.
+
+An independent enumerator of edit paths checked the mandatory
+matching positions for 3,375 triples over two words up to length
+three. The tests cover symmetry, whole-row agreement, a repeated
+word with ambiguous position, protected formula tokens, insertions,
+deletions and unscored rows. A [full synthetic run](spans_synthetic.py)
+exercises all 38 fabricated pages and 882 detector rows with model
+network calls disabled, including a corrupt derived text file.
+
+```bash
+cd advice/adviser/53-folds
+python -B -m unittest -q test_shared_spans test_shared_spans_eval
+python -B spans_synthetic.py
+```
+
+For the actual evaluation first run the [two-fold scorer](neighbours.md)
+twice and verify identical counts at `$PREVIOUS`. Then use a fresh
+private directory and the same four arguments for each fold.
+
+```bash
+args=(--fold3 "$BLIND3" "$PLAN3" "$SIZES3" "$OUT3"
+      --fold4 "$BLIND4" "$PLAN4" "$SIZES4" "$OUT4" --out "$DERIVED")
+python -B shared_spans.py "${args[@]}"
+sha256sum "$DERIVED/sealed.json" > "$DERIVED/answers.sha256"
+python -B shared_spans.py "${args[@]}" --verify
+python -B shared_spans_eval.py "${args[@]}" --data "$DATA" --previous "$PREVIOUS"
+```
