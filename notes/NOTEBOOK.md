@@ -15482,3 +15482,16 @@ Two changes to copies of the twice-mended proof's folder in my scratch area, eac
 So the comparison does its work where the table has an entry, and where it has none the program prints
 "derived" for a statement that is not the one named.  This is also the test H60 asks of a check before it is
 called sound, and it took two edits and two runs here.
+
+### A second case, read: a mender repaired a weak check without being asked (26 Dec 2026, 16:49 UTC)
+
+The other 1929/30 proof that went to a mender with a remark on its programs is t21 (the referee's entry: 3).
+One of the three: the check K08 claims that transitivity fails for two relations and tests one
+(`"tra" not in a`); that is what the line says, the referee is right.  In the once-mended proof the same line
+reads `not "tra" in a | b`: **the mender repaired it**, though the brief did not ask.  The other two remarks
+(a rule typed in by hand and never compared with the construction) I have not followed.
+
+So the gap is narrower than "never mended": a mender reads the referee's report and may repair a small weak
+check on the way; t18's table of statements, the large case, was left through two rounds.  What is missing is
+the asking and the scoring, which is what `mend --programs` adds; H60 should count, on the 13 proofs, how many
+weak programs the menders of H50 and H52 had already repaired unasked, as the baseline of its arm (a).

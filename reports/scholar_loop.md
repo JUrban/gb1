@@ -648,7 +648,8 @@ referees are a seventh of that and produce the only proofs that anyone but their
   tables (`mendjoin`).  Giving the referee the labels removes that need but may make it milder (H57); the
   control, a second draw without labels on the same proofs, has not been run.
 * **Weak programs are not handed back.**  A referee is asked how many of the writer's checks test less than they
-  say; the mender is handed the marked *steps* only.  In one proof of 1929/30 a dozen checks print `derived: …`
+  say; the mender is asked about the marked *steps* only.  It reads the referee's report and sometimes repairs a
+  small weak check unasked (one case read), but nothing asks for it or scores it.  In one proof of 1929/30 a dozen checks print `derived: …`
   without comparing the statement (the table they are compared with has 10 labels).  Three of the proof's four
   referees say so, the first of them before any mending (it read the uncompared statements itself and found them
   right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.
