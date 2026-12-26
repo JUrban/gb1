@@ -15063,3 +15063,12 @@ be given this notebook's entries on H39 and H51, nor the adviser's notes on them
 **What I expect**, for the record: the reader with the common word at 9 or 10 of *with the chain*, at 6 to 9
 of *with the draft*, and nearer the optical reader than the Opus referees in the third bin (6 or 7 of 10),
 which would fall between the bounds.
+
+### H55: the sheet is built and waits for a reader (26 Dec 2026, 15:57 UTC)
+
+`h39_expert_sheet.py build` printed: bin *with the chain* 64 places, *with the draft* 10, *against each other*
+32, in no bin 29; on the sheet 30 places, ten a bin, the third bin five from each side; seed 20261226.  The
+bins are the counts of H51.  The sheet (one page, 89 cuttings, an `answers.tsv` to fill in) is in
+`data/loop/L9/expert_sheet/sheet/`, its key beside it in `key_private.tsv`; both outside Git.  The page
+names no item, no bin and no vote (tested).  When answers come: `h39_expert_sheet.py score DEST ANSWERS`,
+counts only, against the rule above.
