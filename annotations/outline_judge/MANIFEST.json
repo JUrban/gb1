@@ -426,6 +426,6 @@
   "targets_on_test_pages": 0,
   "gallery_crops_on_test_pages": [],
   "gallery_crops_from_the_target_own_page": 0,
-  "note": "targets include development page 89 (fold 0); no test page"
+  "note": "no test page and no development page (30, 53, 89, 118) among targets or gallery pages"
  }
 }

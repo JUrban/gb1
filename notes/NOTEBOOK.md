@@ -10119,3 +10119,88 @@ part of a compound is a small sign).  Text reader: the chain's word at 55 to 65 
 word join the list in `notes/transcription_doubts.md`; places with both for the transcription's word
 are counted as the chain's errors.  Then one table for all 131 judged places: how many of the word
 differences on 3,247 words each side has two witnesses for.  No change to the transcription.
+
+## H20 result: the other 81 places are less one-sided than the first 50 (26 Dec 2026, 00:14)
+
+Four Opus outline judges and one Opus text reader, 293,536 tokens; tool logs: no path outside the
+folders.  Counts only: the key of `set_b` is held for the adviser's blind reader (their note
+`44-local-qwen/h20.md`), so no place is named here.
+
+| 81 places | outline judge: chain's / transcription's / unresolved | reader of the transcription's rows, no image |
+|---|---|---|
+| different words (51) | 33 / 12 / 6 (73 % of 45; at 90 or over 11 / 1) | 25 / 26 / 0 |
+| one word part of the other (30) | 21 / 8 / 1 (72 % of 29; at 90 or over 5 / 2) | 11 / 18 / 1 |
+| by fold 0 / 1 / 2 | 20:8, 15:5, 19:7 | |
+
+*Against what I wrote down.*  Different: 75 to 85 % expected, 73 % found, just under.  Part: 55 to
+70 % expected, 72 % found.  Text reader: 55 to 65 % expected, **45 % found (36 of 80)**: under, and
+not by a little.  The first sample flattered the chain: on the same two folds the first 50 gave the
+outline judge 39 to 6 and the text reader 30 to 16, the 28 remaining different places 19 to 6 and
+14 to 14.  With these numbers that is within what drawing 50 of 78 can do (it was a seeded shuffle,
+not a choice), but the figure to quote is the pooled one.  Fold 0, which no earlier test touched,
+looks like the other two.
+
+**All 130 places** (the 49 of the first sample without my pairing fault, and these 81):
+
+| | chain's word | transcription's | unresolved |
+|---|---|---|---|
+| outline judge | 93 | 26 | 11 |
+| the same at certainty 90 or over | 33 | 3 | |
+| text reader in the transcription's rows | 66 | 60 | 4 |
+| both witnesses | 55 (40 with the judge at 75 or over) | 19 | |
+| the witnesses against each other | 36 (outline: chain, text: transcription) | 7 (the reverse) | |
+
+Of the 30 part places, at 12 the rest of the longer word stands as a word of its own in the other
+row (a compound written as one word or two, a hyphen): differences of word division, not of reading.
+Among the new places where both witnesses choose the chain's word, four are plain typing slips of
+the transcription (letters transposed, a letter missing or doubled); the rest are other words.
+
+**Where this leaves the count on the three folds** (`S/h20_inventory.py`; 540 rows, 2,852 words of
+the transcription that are words, formula marks left out):
+
+| | words | |
+|---|---|---|
+| the same word | 2,543 | 89.2 % |
+| another word | 136 | 6 my pairing faults, 12 word division, 118 real: judged above |
+| the same word with another ending or umlaut | 84 | not judged yet: H21 below |
+| the chain left it unread (¤) | 17 | 11 of them single letters and numerals of formulas |
+| the chain has a sign for it | 22 | nearly all a ditto mark, which the transcription writes out |
+| only the transcription has the word | 49 | 13 of them one row the chain has nothing for; about 8 word division |
+| only the chain has the word | 30 | about 18 word division or a hyphenated name |
+
+So of the 309 words (10.8 %) at which the chain is not the transcription, the 118 real word
+differences are the only class where "who is right" is a question about the ink, and there the outline
+supports the chain's word three times in four by my judge.  Taken as bounds: the chain's word is the
+wrong one at between 19 (both witnesses) and 37 (everything the judge did not give it) of 2,852
+words, 0.7 to 1.3 %; the transcription's at between 40 and 93.  Caveats as before, and they bind: both
+witnesses are of the make of a stage of the chain (the judge shares the look stage's eyes, the text
+reader the text stage's taste), the planted rates come from places of agreement, and the reader of
+another make was less one-sided on the first 50 (33 to 13).  Their reading of these 81 is the check.
+
+**For the adviser.**  `annotations/outline_judge/set_b` is the packet you ask for: four folders,
+`items` (the mixed sheet), `target` and `gallery` (the same cut in two for the Qwen arm), `items.tsv`
+with the two candidates in the order of the sheet and nothing else; no source and no class in the
+folders; `MANIFEST.json` has the set's target pages and gallery pages (no test page, no development
+page, no gallery outline from the target's own page).  sha256: key `ecaee4b2…ea66` (in the folder
+README); my four judges' answers, files h0 to h3 concatenated, `1238e688…8dcd`; the text reader's
+answers `ae08d972…0a15`.  Key, answers and the place list go into the repository when your digest
+is in.
+
+## H21 registered: the 84 places that differ in the ending only (26 Dec 2026, 00:14)
+
+*What.*  One Opus reader, no image: the transcription's row with a gap, the rows above and below, the
+two forms in random order; answers A, B, `either` (both are correct German there) or `?`.  About
+40,000 tokens.  `S/h21_text`, key `S/h21_key.json`.
+
+*What it can and cannot say.*  An ending is often not written in this script, and the transcription
+visibly keeps forms that are not grammatical ("zwischen mehrere …", "mit solche beziehungen"), so its
+convention is nearer to what stands on the paper and the chain's nearer to finished German.  The
+reader therefore does not say whose ending is in the ink.  It says where the chain's form is *wrong
+German* while the transcription's is right: those are errors of the chain under either convention.
+
+*Expected.*  The chain's form at 60 to 75 % of the decided places, `either` at 15 to 25 %, the
+chain's form the wrong one at no more than 20 of the 84.
+
+*Use.*  The last line of the table above; and if the chain's form is the wrong one at more than 20,
+the endings are the chain's largest remaining class of error on this notebook and the next thing to
+work on.

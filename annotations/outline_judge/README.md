@@ -16,7 +16,7 @@ where the chain differs from the transcription in the word: 51 different, 30 whe
 other; none is a control, so nothing in it has a known answer.  Same form, same pieces (`items`, `target`,
 `gallery`), four folders.  Its key is held back until an independent reader has answered or declined; sha256
 of the key: `ecaee4b2319c445ea6def38034d53d61d560186d9cf5250bd46b800be14eea66`.  Sources as in `MANIFEST.json`: 1929/30 only, no test page, no gallery outline from the
-target's own page (development page 89 is among the targets of fold 0).
+target's own page (no development page among the targets or the gallery pages).
 
 **Results** (`python scripts/outline_score.py` prints them from the files here).  Two readers of different
 make judged every sheet blind: three Opus judges a set (`claude-opus-5-6`, 229,165 and 194,782 tokens, each in
