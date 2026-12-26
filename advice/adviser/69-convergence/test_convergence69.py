@@ -63,6 +63,22 @@ class Audit(unittest.TestCase):
         self.assertEqual(sum(len(r.marked) for r in x[audit.S1].values()), 14)
         self.assertEqual(x[audit.S1]["t20x"].votes[24], "open")
 
+    def test_k08_already_requested(self):
+        proof = audit.DATA / "mend/t21"
+        step = audit.get(audit.rows(proof / "referee_steps.tsv"), 15)
+        [repair] = audit.rows(proof / "mend.tsv")
+        self.assertEqual(step[0], repair[0])
+        self.assertEqual(audit.decision(step[3]), "no")
+        self.assertIn("K08 does not test transitivity of 2x", step[3])
+        self.assertIn("K08 now also tests transitivity of 2x", repair[2])
+
+        def transitive(y, triple):
+            a, b, c = triple
+            return not (y(a) == b and y(b) == c) or y(a) == c
+
+        self.assertFalse(transitive(lambda x: x + 1, (0, 1, 2)))
+        self.assertFalse(transitive(lambda x: 2 * x, (1, 2, 4)))
+
     def test_singleton_premise(self):
         # All binary relations on two A-things. s has just a as a member.
         # The constant z is unconstrained until the emptiness premise is added.
