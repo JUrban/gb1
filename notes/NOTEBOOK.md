@@ -16920,3 +16920,21 @@ Pulled at bc69ebab.  Read: `59-h39/context.md` (the new results section), `56-re
    2,682 words), and the best choice with the reference in hand would save two.  Consistent with H61 on my side
    as far as the two can be compared (they say themselves that the tasks and denominators differ).  No change
    to the join stage.
+
+## One row of p. 102 gets its English (26 Dec 2026, 22:22 UTC)
+
+Open since the list of the morning: l13 of p. 102 (1929/30, a row without expert transcription, read by the
+chain) had a reading and no English.  That was the code's doing and deliberate: the row has the end of a
+formula before its one word, the translation made earlier had them the other way round, and
+`second_pass_english` gives nothing where the order differs.  The row is one word, so I translated it myself
+and put it in by the chain's own way, not by hand in the page file:
+
+* the English file of `gaps2930.py publish` may now name, in a third column, the translator of a single row;
+  block G of the page then says who translated which rows;
+* check before use: `publish` with the old file into new folders gives all 96 published second-pass files byte
+  for byte, with the file that has the one added line 95 of 96 (p102.json differs); the page builder gives the
+  published p102.md from the old file and two added lines from the new one (the English of l13; its line in
+  block G); `edition/index.md` unchanged; tests 305 of 305.
+
+Still open from that list: the opening quotation mark of p. 47 l08; the rows of `places_2930.tsv` that belong
+in `notes/transcription_doubts.md`.

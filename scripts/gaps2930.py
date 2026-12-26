@@ -561,6 +561,7 @@ def cmd_publish(a):
                 e["kept"] = k["reason"]
     tsv = lambda path: dict(l.rstrip("\n").split("\t")[:2] for l in open(path, encoding="utf-8") if "\t" in l) if path else {}
     en = tsv(a.english)
+    en_by = {l.split("\t")[0]: l.rstrip("\n").split("\t")[2] for l in open(a.english, encoding="utf-8") if l.count("\t") >= 2 and l.rstrip("\n").split("\t")[2]} if a.english else {}    # a third column: the translator of that row, where it is not --english-by
     scholar = collections.defaultdict(list)             # (page, row) -> the scholar's answers on the formulas of that row
     for p_ in json.load(open(a.scholar, encoding="utf-8")) if getattr(a, "scholar", None) else []:
         scholar[(p_["page"], p_["row"])].append(p_)
@@ -643,6 +644,8 @@ def cmd_publish(a):
                         e = e.replace(f"[{f}?]", f)     # a formula that is no longer doubtful
                 if MT_FEATS(g) == MT_FEATS(e):
                     r["english"] = e; T["rows with English from the translator of this pass"] += 1
+                    if rid in en_by:
+                        r["english_by"] = en_by[rid]; T["   of these by a translator named in the file's third column"] += 1
                 else:
                     T["   English of a row dropped by the structural check"] += 1
             rows[f"{lid:02d}"] = r
@@ -700,9 +703,11 @@ def cmd_publish(a):
                         return f"the formula as before: {line}"
                     return now[e["act"]]
                 sl += [f"| l{lid:02d} | {cell(e['was'])} | {cell(e['formula'])} | {e['cert']} | {cell(e['note'])} | {now_(e)} |" for lid, e in told] + [""]
-        if any(r.get("english") for r in rows.values()):
-            tl += [f"English of {', '.join('l' + k for k in sorted(rows) if rows[k].get('english'))} in block F: {getattr(a, 'english_by', '?')}, with the edition's translation guide "
-                   "and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.", ""]
+        for by in sorted({r.get("english_by") or getattr(a, "english_by", "?") for r in rows.values() if r.get("english")}, key=lambda b: (b != getattr(a, "english_by", "?"), b)):
+            mine = [k for k in sorted(rows) if rows[k].get("english") and (rows[k].get("english_by") or getattr(a, "english_by", "?")) == by]
+            tl += [f"English of {', '.join('l' + k for k in mine)} in block F: {by}, with the edition's translation guide "
+                   "and its structural check (formulas, marks and doubt marks survive); " + ("these rows are new or changed in this pass and the edition's own translator has not seen them."
+                   if by == getattr(a, "english_by", "?") else "translated for the row as it stands after this pass, where the edition's own translation did not fit it."), ""]
         json.dump(dict(page=page, words_from=EDITION, starting_text=start, rows=rows, differences=differences, collation=table, counts=dict(cnt),
                        second=second, third=tl, scholar=sl), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         T["pages"] += 1
@@ -1042,7 +1047,7 @@ def main():
     p.add_argument("--by", default="?,?", help="the two readers' models, first,second"); p.set_defaults(f=cmd_third_doubts)
     p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest")
     p.add_argument("--scholar", help="edition_score.json of scripts/scholar.py edition-score"); p.add_argument("--scholar-by", default="?")
-    p.add_argument("--third", help="third_readings.json of `third-score`"); p.add_argument("--english", help="id TAB English, ids pNNN_lLL"); p.add_argument("--english-by", default="?")
+    p.add_argument("--third", help="third_readings.json of `third-score`"); p.add_argument("--english", help="id TAB English [TAB translator of this row, if not --english-by], ids pNNN_lLL"); p.add_argument("--english-by", default="?")
     p.add_argument("--third-keep", help="JSON list of {name, row, text, reason}: formulas that stay marked although the third reading is the first")
     p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
