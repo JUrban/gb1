@@ -90,3 +90,73 @@ page. Include a page in a subset only if it has such a component.
 python -B -m unittest -q test_visible_eval test_visible_words test_paired_adapter test_notebook_gate test_context_sources
 python -B visible_eval.py --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER" --original paired-counts.json --index "$PRIVATE_INDEX"
 ```
+
+## Results on 26 December
+
+[All counts by panel and projection](visible-counts.json)
+
+**Qwen4 strict recovered 150 more exact words in order in 1927
+and 39 more in 1934 than the optical first reading.** Its local
+sequences were slightly shorter overall. Most of the gain occurred
+in components excluded by the primary comparison. The first-reading
+word denominator here is 15,356 across both books, compared with
+1,088 in complete eligible components.
+
+| Astra first | Retained words | A1c matches | Strict matches | A1c shifted | Strict shifted |
+|---|---:|---:|---:|---:|---:|
+| 1927 | 10,941 | 8,342 (76.25%) | 8,492 (77.62%) | 1,285 | 1,290 (11.79%) |
+| 1934 | 4,415 | 3,404 (77.10%) | 3,443 (77.98%) | 431 | 435 (9.85%) |
+
+All pages had multiple linked components, including ones from
+which no Astra words remained. On the shifted control strict
+gained five and four matches. This check can show a contribution
+from matching the right physical location. It cannot certify which
+reading is right. The measure rewards exact common subsequences
+and charges nothing for extra words. There were 19,721 and 19,692
+local word runs in the two 1927 passes, 8,527 and 8,515 in 1934.
+Strict was longer than retained Astra in 1,812 components and shorter
+in 104 in 1927, longer in 1,062 and shorter in 76 in 1934.
+Editorial exclusions and unknown gap lengths contribute to this.
+
+| First reading | Components with more / same / fewer matches | Pages with more / same / fewer | Mandatory pairs A1c / strict | Newly mandatory / lost Astra positions |
+|---|---:|---:|---:|---:|
+| 1927 | 155 / 2,162 / 31 | 73 / 28 / 9 | 8,209 / 8,362 | 196 / 43 |
+| 1934 | 52 / 1,781 / 24 | 30 / 25 / 8 | 3,348 / 3,392 | 71 / 27 |
+
+Here a mandatory pair is present in every maximum alignment.
+Changing another word can resolve or create ambiguity about
+an unchanged word. The counts in the last column refer to
+positions in Astra, independent of their local indices.
+
+| Selection | Retained | A1c | Strict |
+|---|---:|---:|---:|
+| 1927 originally excluded components | 10,292 | 7,878 | 8,015 |
+| 1934 originally excluded components | 3,976 | 3,101 | 3,135 |
+| 1927 one row and one region | 8,639 | 6,749 | 6,872 |
+| 1934 one row and one region | 3,413 | 2,690 | 2,723 |
+| 1927 three audit images | 388 | 292 | 295 |
+| 1934 three audit images | 187 | 155 | 158 |
+| 1934 outside all repeated views | 3,905 | 3,020 | 3,060 |
+| 1927 same retained sequence before and after review | 5,630 | 4,279 | 4,360 |
+| 1934 same retained sequence before and after review | 2,447 | 1,834 | 1,858 |
+
+The contextual review retained 12,211 words in 1927 (9,358 A1c
+matches and 9,542 strict) and 5,056 in 1934 (3,908 and 3,965).
+The larger denominators make a difference in raw matches between
+Astra passes difficult to interpret. The last two rows above hold
+the sequence fixed. The same direction remains on those subsets.
+
+For Alice, the first-pass count gives a useful second view of
+[complete-component agreement](paired-results.md). It can help
+find passages where two readers share a sequence despite surrounding
+gaps. For a proposed word comparison I would require a determinate
+address and keep shorter, doubtful and unmatched readings visible.
+Neither procedure supplies reference truth.
+
+The two aggregate runs for `paired-visible-words` reproduced the
+source index and original comparison before returning identical
+bytes, SHA-256
+`30901341f8f70db6c07c8f39916fe287b1d127b26eeff7213127996ddb7a9dc4`.
+In the count file, `first` as a table name means Astra's first
+reading. Within any table, the `first_` fields refer to the optical
+baseline. Empty subsets and absent counters have value zero.

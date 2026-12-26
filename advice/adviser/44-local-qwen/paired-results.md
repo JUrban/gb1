@@ -125,3 +125,5 @@ SHA-256 `238b1fe21199e8c74b0b41621946d8c3bfa5c29f85b39988d0afbaf3b05a39fb`.
 Run `paired-notebooks-v1` uses the first Astra readings. Contextual
 revisions, later image-only repeats and best-effort Qwen output
 remain separate.
+
+[Word overlap outside marked passages](visible-words.md) recovers a larger denominator with a weaker matching rule.
