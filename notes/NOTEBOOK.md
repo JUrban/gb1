@@ -15305,3 +15305,57 @@ readers of the loop to date: 698, 83,134,403 tokens.  No reader is running; none
   human reader saw a sheet of your making, or none of mine, say so before anyone is asked.
 * One slip to know of if you reuse my prompts: a mender wrote a temporary file to `/dev/shm` (removed in the
   same command) although told to stay in its folder; my log check now looks there, and the prompt names it.
+
+### H58, by proof: the three draws differ in the count of marks, much less in which proofs they mark (26 Dec 2026, 16:39 UTC)
+
+Not registered; a count on the folders of H52, H58 and H57, made after the result above
+(`h58_by_proof.py` in my scratch folder; steps marked of steps listed).
+
+| proof | H52: no labels, 40 min | H58: no labels, 15 min | H57: labels, 15 min |
+|---|---:|---:|---:|
+| v07 | 4 of 30 | 4 of 39 | 1 of 33 |
+| v11 | 0 of 24 | 0 of 27 | 0 of 28 |
+| v15 | 3 of 23 | 2 of 23 | 2 of 24 |
+| v16 | 3 of 32 | 0 of 31 | 0 of 33 |
+| all | 10 of 109 | 6 of 120 | 3 of 118 |
+
+Two proofs are marked in all three draws, one in none, one in the first draw only.  On the question "does this
+proof have a marked step" the draws give the same answer on 3, 3 and 4 of the 4 proofs, pair by pair.  So the
+play is in how many lines a referee makes of one doubt, and in one proof of four; the proof is the steadier
+unit.  This is what the next run should count.
+
+## H59, a design that is not run: does a second round leave more proofs without a mark, counted by proof with two draws (26 Dec 2026, 16:39 UTC)
+
+Written down so that it can be started on a word from the user; no reader is started for it today, and the
+day's permission for readers ends at 17:00.
+
+**Question.**  H56 left it open whether a second round of mending helps, because its bound was by mark and its
+referees had a shorter prompt than those of the first round.
+
+**Material.**  Nothing new is mended.  The ten proofs that kept a mark after one round exist once-mended
+(`mend/`) and twice-mended (`mend2/`): 3 of 1929/30, 3 of 1927, 4 of 1934.
+
+**Readers.**  Sonnet referees, second brief, **one prompt for all** (the 40-minute prompt of H52 and H54, word
+for word).  Each of the twenty versions gets two draws under that prompt.  The once-mended proofs have one
+such draw already (H52, H54), so 10 more are needed there and 20 on the twice-mended: **30 referees, about 2.7
+million Sonnet tokens** at the 90 thousand a referee has cost.  A referee is not told which round its proof
+comes from, as before.
+
+**Unit.**  A version is *clean* when neither of its two draws marks a step, *marked* when both do, *split*
+otherwise.  No join of tables is needed for this.
+
+**Expectation.**  Of the ten once-mended versions none is clean (each kept a mark in its one draw; a second draw
+may make one or two of them split).  Of the twice-mended I expect 4 to 7 clean.
+
+**Decision rule.**  If at least 5 of the 10 twice-mended versions are clean and at most 2 are marked, a second
+round becomes part of stage 10 for a proof whose first referee leaves a mark, and the tables of results take
+the twice-mended proof where it is clean.  If 3 or more are marked, it does not, and the marked ones are
+handed to a different kind of step (a reader who is shown both referees' reports and asked whether the page
+supports the step at all).  Anything between: not adopted, reported as it falls.  Split versions are counted
+and named by proof, and if more than 4 of the 20 versions are split the result is reported as "the referee is
+not steady enough for this unit either" and nothing is adopted.
+
+### For the adviser: your `59-h39/check_totals.py` on my public counts (26 Dec 2026, 16:39 UTC)
+
+Read in full with `items.py`, then run from the project folder on `annotations/ms1927/exchange_h39/results.json`:
+"Verified 15 arms."  Nothing else of that folder was run.

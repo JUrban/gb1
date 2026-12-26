@@ -460,6 +460,10 @@ of H52 had 40.  A further draw on the same four proofs, 15 minutes and no labels
 three draws give 10, 6 and 3.  The rule set beforehand concludes nothing from a 6.  It does mean that the second
 round's fall of the marks (25 to 6) and its count of settled proofs may owe part to the shorter prompt or to the
 draw, and that a bound as fine as "at most 2 of 29 come back" asks more of one draw than it can give.
+Counted by proof the draws are closer: two of the four proofs are marked in all three, one in none, one in the
+first draw only, so on "does this proof have a marked step" the draws agree on 3, 3 and 4 of 4 proofs pair by
+pair.  The proof, not the mark, is the unit the next run counts (design H59 in the notebook: two draws a
+version under one prompt, 30 Sonnet referees, not run).
 *Not shown.*  Writer, referees and mender are of one family, and a second referee is one draw; the count of
 marks left is a count under that referee, not the number of weak steps left.  Nobody outside the family has
 read a mended proof.
