@@ -12556,3 +12556,26 @@ A look for places where the machine reading can serve the editors directly.  `tr
 not scored.  Of the 7 that can be compared: the blind reading has the same word at 3 (müsse, und, Anzahlen), no
 word at 3, and at one another word that mends the phrase (16.10: "der drei letzten durch die eine" for "der drei
 lauter?").  Entered in `notes/transcription_doubts.md`.  Too few places to count anything on.
+
+## A limit of H29 that its entry leaves out; where the day's tests leave the chain (26 Dec 2026, 06:13)
+
+*H29.*  My message that started the two readers on step 1 added a sentence the brief does not have: a place is
+worth a forecast only if the reader is convinced the sentence cannot have been written like that.  That is
+stricter than `config/scholar_pages.md` and may have kept the number of forecasts down (13 on four pages).  It
+does not touch what the forecasts were worth where they were made (2 of 5 at a word the score does not need),
+nor the count of 2 repaired.
+
+*The day, in one table* (all registered before the run except where the entry says otherwise):
+
+| | what | result |
+|---|---|---|
+| H27, H28 | the argument-first reader and the reader of every word against cuttings, words of 1929/30 | 3 repaired of 126 differences, 0 broken |
+| H29 | the argument-first reader, words of the notebook | 2 repaired of 96, 0 broken |
+| H30 | the same, formulas of the notebook | 73 kept; the 7 that differ from the draft are not misreadings |
+| H31 | the recogniser's frames as proposer and as judge of endings | proposer 24 of 83; judge 1 mended, 17 broken |
+| H32 | the kind of a word as a second attribute on the notebook | holds on the development blocks, not on the held-back ones |
+| H33 | joining compounds by rule | 2 mended, 9 broken by the list |
+
+655,808 tokens of Opus for H27 to H30; H31 to H33 none.  None is a stage.  What came out for the editors: the
+formula of page 7, the note in the margin of page 8, the word at 16.10, and the knowledge that the notebook's
+count charges the reading for additions in the margin.
