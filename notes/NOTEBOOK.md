@@ -10891,3 +10891,31 @@ therefore win back less than a fifth, and I do not build it.  The first reading 
 partner than a finished reading by another make, so the real share should be lower; inside rows
 on 1929/30, where the two texts are about 6 % apart, it was 13 of 118.  The count of withheld
 pairs will be printed beside every tally of the comparison, as `key` now does.
+
+## Plan: the second reading of the formulas on the earlier pages, as the other 92 have it (26 Dec 2026, 01:40; before the run)
+
+The eighteen earlier pages have the collator's formulas and no second reading, so a reader of
+`earlier_pages/` cannot tell which long formula to check against the photograph, as they can on
+the 92.  The stage is the frozen chain's stage 9, unchanged.
+
+*Pages:* by the chain's rule (the collated list holds a formula of eleven or more symbols; counted
+by script): the writer's pages **6, 7, 11, 13, 15, 16**, with 84 formulas of four or more symbols,
+28 of eleven or more.  The other twelve pages have 24 formulas of four or more and none of eleven;
+they stay without a second reading, as such pages do among the 92.
+*Readers:* three, `claude-sonnet-5-6`, two pages each (6+7, 11+13, 15+16); the collator's packet in
+its later form without any collator's or editor's answers, plus `config/formula_reader.md`; the
+prompt word for word that of the 92 pages.  `formula_check.py` then sets the second reading beside
+the first; a formula of four or more symbols without agreement is printed `[$…$?]` with both
+readings in the page's table.  No formula is moved.  If `letters.py pairs` then finds a letter
+typed differently by the two at three or more places of a page, the third look (stage 10, one
+Opus question per pair, frozen brief) is run on it; otherwise not.
+
+*Expected:* agreement at 70 to 80 % of the 84 (the 92 pages: 83 % at four to ten symbols, 71 % at
+eleven or more), so 17 to 25 formulas marked; about 290,000 Sonnet tokens.
+*What is counted, and why it is worth more than the marks:* pages 11, 13, 15, 16 carry formulas of
+the held-back transcription (H13 had only 29 such formulas of four or more symbols, on the later
+blocks; these pages should give about twice that).  `S/h2/fsec.py` as for H13, sums only: of the
+formulas of four or more symbols, how many are symbol for symbol as the draft where the two
+readings agree, and where they do not.  Expected: agreed, 70 to 90 %; not agreed, under half.
+Pages 6 and 7 are development pages and are counted apart.  The result is reported whatever it
+is, pooled with H13 and beside it.
