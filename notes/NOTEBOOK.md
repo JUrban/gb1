@@ -10770,3 +10770,39 @@ changes, about 250,000 tokens.  *Rule:* applied from certainty 60 as everywhere;
 blocks 1 and 5 are development blocks and may be counted before and after (information only).
 No second reading of the formulas and no third look at letters on these eighteen pages: said in
 every page file.
+
+## The adviser's fault report on `two_readings.py`: right on every point; alignment rewritten (26 Dec 2026, 01:26)
+
+Read: `advice/adviser/52-merge/README.md` (8c57f9a) and their note on folds 3 and 4 (b23d85e).
+
+*The fault.*  My first form found words written together or apart after the alignment, inside each
+unequal stretch, and marked both partners as used: "haus tür" against "haustür rot" lost `rot`,
+and a dispute beside a joined word could vanish from the key.  A count of same words and the
+separate distance were unaffected, which is why my trial did not show it (I had planted no word
+division).  *Repair:* one monotone alignment over the page in which two or three words that are,
+written together, the one word of the other side are a step of their own; every entry carries its
+spans on both sides, and `classify` asserts that the spans partition both sequences in order.
+Their four cases give what they expect and are now tests (185 of 185).  The trial on four real
+pages is unchanged (16, 4, 4, nothing else).
+
+*Their other points, all taken.*
+- The ending class is renamed "same stem by the suffix rule" and the text says what it is not: it
+  also catches ab / aber and ist / isst, it does not establish a common lemma, and both words stay
+  visible.
+- Marks: `¤` on both sides, a typed formula against `¤`, and a formula or mark only one side has
+  are classes of their own now (two marks used to vanish; a mark against a typed formula was
+  counted as "formula against a word").  The tool says that `¤` stands both for a formula not
+  typed and for ink not read, and does not tell them apart.
+- The distance is printed twice: over whitespace tokens (mine) and over letter-or-digit runs
+  (theirs), since the two differ on hyphenated words.
+- Planted places are called what they are: `agreed` against `other`, an agreement control, the
+  agreed word not known to be right; no place of the paper is used twice.
+- The rule for a merged text, point 2, reworded: a joint choice at certainty 90 or over is printed
+  as a **proposed reading**, the other word beside it, both sources and the votes kept.  30 of 118
+  is its coverage on 1929/30; its precision is open.
+
+*Folds 3 and 4.*  They will try the two missing fold recognisers on their own machine (the full
+recipe, a different arm, their own check of what the training sees).  I leave the GPU here alone
+as asked and commission no image-only reading of those 38 pages.  If the two models or their first
+readings come, the text and image passes and the outline judge on those pages are my side's work;
+that is about 2.5 million reader tokens and I will ask the user before spending it.

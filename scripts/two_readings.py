@@ -11,24 +11,31 @@ text, struck, pg, row, k).  SECOND is such a folder too, or a folder of plain te
 page in reading order; a formula stands between dollar signs and counts as one position; ¤ is a mark for
 something not read).  Pages are paired by NAME; a page only one side has is reported and left out.
 
-`count` aligns the two word sequences of a page (edit distance; a formula is one position) and sorts every
-position into one class:
+`count` aligns the two sequences of a page in one monotone alignment (least edits; two or three words that are,
+written together, the one word of the other side are one step) and puts every position of both sides into
+exactly one class:
 
-    same word | form only (ending or umlaut) | written together or apart | another word (a part of it / different)
-    | one-letter words | formula on both sides | formula against a word | not read (¤) on one side
+    same word | same stem by the suffix rule (ending or umlaut) | written together or apart
+    | another word (a part of it / different) | one-letter words
+    | formula typed on both sides | formula typed against a mark ¤ | mark ¤ on both sides
+    | formula or mark against a word | formula or mark only one side has
     | only the first has it / only the second has it (single words, and runs of three or more counted apart:
       a run is a passage that one reading lacks or has at another place, not a misreading)
 
-and prints the counts, the share of same words, and the word edit distance over the longer sequence (the
-measure of the second worker's comparison).  Punctuation, case and ß/ss are not compared.  Struck words of
-FIRST are left out unless --keep-struck.  Nothing here says which reading is right.
+and prints the counts, the share of same words, and the word edit distance over the longer sequence, by
+whitespace tokens and by letter-or-digit runs (the unit of the second worker's comparison).  Punctuation, case
+and ß/ss are not compared.  Struck words of FIRST are left out unless --keep-struck.  ¤ stands for a formula
+that was not typed and for ink that was not read: the readings do not tell the two apart, and neither does this.
+"Same stem by the suffix rule" means only that the two differ in one of a list of endings or in an umlaut (so
+also ab / aber, ist / isst): it does not say they are forms of one word, nor that the ink cannot tell them
+apart; both stay visible.  Nothing here says which reading is right.
 
-`key` writes the places of class "another word" (with --forms also "form only") whose word in FIRST has a row
+`key` writes the places of class "another word" (with --forms also "same stem") whose word in FIRST has a row
 address, as items for `scripts/outline_sheets.py run KEY.json OUT`: the row, the place in it, the two words on
 sides A and B drawn at random, and `role` saying which side is whose (the key is for the evaluator; the
 sheets carry no names).  --planted N adds N places where both readings have the same word, shown against the
-other word of a real dispute (true word against a decoy, both kinds of word true in turn), so that a judge's
-answers can be checked where the answer is known.
+other word of a real dispute, for both kinds of word in turn, no place of the paper twice.  Such a place is an
+agreement control: without a reference the agreed word is not known to be right.
 
 No transcription is opened.  The words of both readings stand in the key file: keep it where the readings are.
 """
@@ -36,21 +43,25 @@ from __future__ import annotations
 
 import argparse, collections, glob, json, os, random, re, sys, unicodedata
 
-FORMULA, UNREAD = "$", "¤"
+FORMULA, MARK = "$", "¤"
 END = ["", "e", "en", "er", "es", "em", "n", "s", "r", "m", "t", "te", "ten", "et", "st", "ern", "nen"]
-CLASSES = ["same word", "form only (ending or umlaut)", "written together or apart", "another word: a part of it",
-           "another word: different", "one-letter words differ", "formula on both sides", "formula against a word",
-           "not read (¤) on one side", "only the first has it: single", "only the first has it: in a run of 3 or more",
+SAME, STEM, DIV, PART, DIFF, ONE = ("same word", "same stem by the suffix rule (ending or umlaut)", "written together or apart",
+                                    "another word: a part of it", "another word: different", "one-letter words differ")
+F_BOTH, F_MARK, M_BOTH, F_WORD, F_ONE = ("formula typed on both sides", "formula typed against a mark ¤", "mark ¤ on both sides",
+                                         "formula or mark against a word", "formula or mark only one side has")
+CLASSES = [SAME, STEM, DIV, PART, DIFF, ONE, F_BOTH, F_MARK, M_BOTH, F_WORD, F_ONE,
+           "only the first has it: single", "only the first has it: in a run of 3 or more",
            "only the second has it: single", "only the second has it: in a run of 3 or more"]
 
 
 def core(text: str) -> str:
-    """The form in which two tokens are compared: '$' for a formula, '¤' for a mark of something unread,
-    lower-case letters and digits otherwise ('' for bare punctuation)."""
+    """The form in which two tokens are compared: '$' for a typed formula, '¤' for a mark (a formula that was
+    not typed, or ink that was not read: the readings use the sign for both), lower-case letters and digits
+    otherwise ('' for bare punctuation)."""
     if "$" in text:
         return FORMULA
     if "¤" in text:
-        return UNREAD
+        return MARK
     t = unicodedata.normalize("NFC", text).lower().replace("ß", "ss")
     return re.sub(r"[^a-zäöü0-9]", "", t)
 
@@ -73,7 +84,7 @@ def ending_only(a: str, b: str) -> bool:
 
 
 def is_word(c: str) -> bool:
-    return bool(c) and c not in (FORMULA, UNREAD)
+    return bool(c) and c not in (FORMULA, MARK)
 
 
 def load(folder: str, name: str, keep_struck=False):
@@ -95,7 +106,7 @@ def load(folder: str, name: str, keep_struck=False):
         if t.get("pg") is not None and t.get("row") is not None:
             r = rows[(t["pg"], t["row"])]
             addr = (t["pg"], t["row"], len(r))
-            r.append("¤" if c in (FORMULA, UNREAD) else "".join(t["text"].split()))        # one token of the row, one piece of its text
+            r.append("¤" if c in (FORMULA, MARK) else "".join(t["text"].split()))        # one token of the row, one piece of its text
         if t.get("struck") and not keep_struck:
             left += 1
             continue
@@ -127,91 +138,99 @@ def trace(a: list[str], b: list[str]):
     return ops[::-1]
 
 
+def align(a: list[str], b: list[str]):
+    """One monotone alignment of the two sequences -> steps (kind, i0, i1, j0, j1) that cover a[i0:i1] and b[j0:j1]
+    and partition both sequences in order.  Kinds: = (equal), S (one against one), D (only a), I (only b),
+    J (two or three words on one side that are, written together, the one word of the other side).  Least number
+    of S, D and I; among those, the most equal positions and joins."""
+    n, m, BIG, INF = len(a), len(b), 10 ** 6, float("inf")
+    D = [[INF] * (m + 1) for _ in range(n + 1)]
+    back = [[None] * (m + 1) for _ in range(n + 1)]
+    D[0][0] = 0
+
+    def relax(i, j, c, step):
+        if c < D[i][j]:
+            D[i][j] = c; back[i][j] = step
+
+    for i in range(n + 1):
+        Di = D[i]
+        for j in range(m + 1):
+            d = Di[j]
+            if d == INF:
+                continue
+            if i < n and j < m:
+                eq = a[i] == b[j]
+                relax(i + 1, j + 1, d + (-1 if eq else BIG), ("=" if eq else "S", i, i + 1, j, j + 1))
+                if is_word(a[i]) and is_word(b[j]) and not eq:
+                    for k in (2, 3):
+                        if i + k <= n and len(b[j]) > len(a[i]) and all(map(is_word, a[i:i + k])) and "".join(a[i:i + k]) == b[j]:
+                            relax(i + k, j + 1, d - 1, ("J", i, i + k, j, j + 1))
+                        if j + k <= m and len(a[i]) > len(b[j]) and all(map(is_word, b[j:j + k])) and "".join(b[j:j + k]) == a[i]:
+                            relax(i + 1, j + k, d - 1, ("J", i, i + 1, j, j + k))
+            if i < n:
+                relax(i + 1, j, d + BIG, ("D", i, i + 1, j, j))
+            if j < m:
+                relax(i, j + 1, d + BIG, ("I", i, i, j, j + 1))
+    steps, i, j = [], n, m
+    while (i, j) != (0, 0):
+        st = back[i][j]
+        steps.append(st); i, j = st[1], st[3]
+    return steps[::-1]
+
+
+def pair_class(x: str, y: str) -> str:
+    kinds = {FORMULA: "f", MARK: "m"}
+    kx, ky = kinds.get(x, "w"), kinds.get(y, "w")
+    if kx == ky == "f":
+        return F_BOTH
+    if kx == ky == "m":
+        return M_BOTH
+    if {kx, ky} == {"f", "m"}:
+        return F_MARK
+    if "w" not in (kx, ky) or kx != ky:
+        return F_WORD
+    if x == y:
+        return SAME
+    if ending_only(x, y):
+        return STEM
+    if len(x) < 2 or len(y) < 2:
+        return ONE
+    if x.startswith(y) or y.startswith(x) or x.endswith(y) or y.endswith(x):
+        return PART
+    return DIFF
+
+
 def classify(A: list[dict], B: list[dict]):
-    """-> [(class, i or None, j or None)] over the alignment of the two token sequences of one page."""
+    """-> [(class, i0, i1, j0, j1)]: every token of both sequences in exactly one entry, in order."""
     a, b = [t["core"] for t in A], [t["core"] for t in B]
-    ops, out, k = trace(a, b), [], 0
-    while k < len(ops):
-        if ops[k][0] == "=":
-            out.append(("formula on both sides" if a[ops[k][1]] == FORMULA else "same word" if is_word(a[ops[k][1]]) else None, ops[k][1], ops[k][2]))
-            k += 1
-            continue
-        e = k
-        while e < len(ops) and ops[e][0] != "=":
-            e += 1
-        out += window(ops[k:e], a, b)
-        k = e
-    return [o for o in out if o[0]]
-
-
-def window(W, a, b):
-    """One stretch of the alignment without an equal position."""
-    out = []
-    fi = [i for _, i, _ in W if i is not None]
-    sj = [j for _, _, j in W if j is not None]
-    fw, sw = [a[i] for i in fi], [b[j] for j in sj]
-    if fw and sw and len(fw) != len(sw) and all(map(is_word, fw + sw)) and "".join(fw) == "".join(sw):
-        return [("written together or apart", i, None) for i in fi[:-1]] + [("written together or apart", fi[-1], sj[-1])]
-    # inside a longer stretch: a neighbouring pair that is one word on the other side
-    used_i, used_j = set(), set()
-    for x in range(len(fi) - 1):
-        for j in sj:
-            if j not in used_j and fi[x] not in used_i and fi[x + 1] not in used_i and fi[x + 1] == fi[x] + 1 \
-                    and is_word(a[fi[x]]) and is_word(a[fi[x + 1]]) and a[fi[x]] + a[fi[x + 1]] == b[j]:
-                out.append(("written together or apart", fi[x], j)); used_i |= {fi[x], fi[x + 1]}; used_j.add(j)
-    for y in range(len(sj) - 1):
-        for i in fi:
-            if i not in used_i and sj[y] not in used_j and sj[y + 1] not in used_j and sj[y + 1] == sj[y] + 1 \
-                    and is_word(b[sj[y]]) and is_word(b[sj[y + 1]]) and b[sj[y]] + b[sj[y + 1]] == a[i]:
-                out.append(("written together or apart", i, sj[y])); used_j |= {sj[y], sj[y + 1]}; used_i.add(i)
-    run_d = run_i = 0
-    pend = []
-    for op, i, j in W:
-        if (i in used_i) or (j in used_j):
-            continue
-        if op == "S":
-            x, y = a[i], b[j]
-            if FORMULA in (x, y):
-                c = "formula against a word"
-            elif UNREAD in (x, y):
-                c = "not read (¤) on one side"
-            elif ending_only(x, y):
-                c = "form only (ending or umlaut)"
-            elif len(x) < 2 or len(y) < 2:
-                c = "one-letter words differ"
-            elif x.startswith(y) or y.startswith(x) or x.endswith(y) or y.endswith(x):
-                c = "another word: a part of it"
-            else:
-                c = "another word: different"
-            pend.append((c, i, j))
-        elif op == "D":
-            pend.append(("D", i, None))
-        else:
-            pend.append(("I", None, j))
-    # one-sided positions: single, or in a run of three or more on the same side (words only; marks apart)
-    k = 0
-    while k < len(pend):
-        c = pend[k][0]
-        if c not in ("D", "I"):
-            out.append(pend[k]); k += 1
-            continue
-        e = k
-        while e < len(pend) and pend[e][0] == c:
-            e += 1
-        side = "first" if c == "D" else "second"
-        seq = a if c == "D" else b
-        words = [p for p in pend[k:e] if is_word(seq[p[1] if c == "D" else p[2]])]
-        kind = "in a run of 3 or more" if len(words) >= 3 else "single"
-        for p in pend[k:e]:
-            w = seq[p[1] if c == "D" else p[2]]
-            if is_word(w):
-                out.append((f"only the {side} has it: {kind}", p[1], p[2]))
-            elif w == FORMULA:
-                out.append(("formula against a word", p[1], p[2]))
-            else:
-                out.append(("not read (¤) on one side", p[1], p[2]))
-        k = e
+    steps, out, k = align(a, b), [], 0
+    while k < len(steps):
+        kind, i0, i1, j0, j1 = steps[k]
+        if kind in ("=", "S"):
+            out.append((pair_class(a[i0], b[j0]), i0, i1, j0, j1)); k += 1
+        elif kind == "J":
+            out.append((DIV, i0, i1, j0, j1)); k += 1
+        else:                                               # a stretch that one side alone has
+            e = k
+            while e < len(steps) and steps[e][0] == kind:
+                e += 1
+            seq, side = (a, "first") if kind == "D" else (b, "second")
+            pos = lambda st: st[1] if kind == "D" else st[3]
+            run = "in a run of 3 or more" if sum(is_word(seq[pos(st)]) for st in steps[k:e]) >= 3 else "single"
+            for st in steps[k:e]:
+                out.append(((f"only the {side} has it: {run}" if is_word(seq[pos(st)]) else F_ONE),) + st[1:])
+            k = e
+    ci = cj = 0
+    for _, i0, i1, j0, j1 in out:                           # the entries partition both sequences, in order
+        assert (i0, j0) == (ci, cj) and i1 >= i0 and j1 >= j0 and (i1 > i0 or j1 > j0)
+        ci, cj = i1, j1
+    assert (ci, cj) == (len(a), len(b))
     return out
+
+
+def runs_of(tokens):
+    """Letter-or-digit runs of the word tokens, case folded (the second worker's unit: 'x-achse' is two)."""
+    return [r for t in tokens if is_word(t["core"]) for r in re.findall(r"[^\W_]+", unicodedata.normalize("NFC", t["text"]).casefold())]
 
 
 def names_of(first: str, second: str, only=None):
@@ -233,14 +252,16 @@ def compare(first, second, names, keep_struck=False):
         wa = [t["core"] for t in A if is_word(t["core"])]
         wb = [t["core"] for t in B if is_word(t["core"])]
         dist = sum(op != "=" for op, _, _ in trace(wa, wb))
-        pages.append(dict(name=n, A=A, B=B, rows=rows, classes=cl, struck=left + left_b, words_first=len(wa), words_second=len(wb), distance=dist))
+        ra, rb = runs_of(A), runs_of(B)
+        pages.append(dict(name=n, A=A, B=B, rows=rows, classes=cl, struck=left + left_b, words_first=len(wa), words_second=len(wb), distance=dist,
+                          runs_distance=sum(op != "=" for op, _, _ in trace(ra, rb)), runs_longer=max(len(ra), len(rb))))
     return pages
 
 
 def tally(pages):
     T = collections.Counter()
     for p in pages:
-        T.update(c for c, _, _ in p["classes"])
+        T.update(c[0] for c in p["classes"])
     return T
 
 
@@ -251,51 +272,57 @@ def report(pages, per_page=False):
     lines = [f"pages {len(pages)} | words: first {wf}, second {ws} | struck words left out {sum(p['struck'] for p in pages)}"]
     for c in CLASSES:
         lines.append(f"{T[c]:6d}  {c}")
-    same = T["same word"]
+    same = T[SAME]
     if wf and ws:
         lines.append(f"same word: {100 * same / wf:.1f} % of the first reading's words, {100 * same / ws:.1f} % of the second's")
         lines.append(f"word edit distance over the longer sequence, summed over pages: {d} / {longer} = {100 * d / max(1, longer):.1f} %")
+        rd, rl = sum(p["runs_distance"] for p in pages), sum(p["runs_longer"] for p in pages)
+        lines.append(f"the same over letter-or-digit runs (a hyphenated word is two): {rd} / {rl} = {100 * rd / max(1, rl):.1f} %")
     if per_page:
         for p in pages:
-            t = collections.Counter(c for c, _, _ in p["classes"])
-            lines.append(f"  {p['name']}: first {p['words_first']}, second {p['words_second']}, same {t['same word']}, another word "
-                         f"{t['another word: different'] + t['another word: a part of it']}, form {t['form only (ending or umlaut)']}, distance {p['distance']}")
+            t = collections.Counter(c[0] for c in p["classes"])
+            lines.append(f"  {p['name']}: first {p['words_first']}, second {p['words_second']}, same {t[SAME]}, another word "
+                         f"{t[DIFF] + t[PART]}, same stem {t[STEM]}, distance {p['distance']}")
     return lines, T
 
 
 def build_key(pages, run, per_judge=20, seed=34, planted=0, forms=False):
     rnd = random.Random(seed)
-    want = {"another word: different": "different", "another word: a part of it": "part"}
+    want = {DIFF: "different", PART: "part"}
     if forms:
-        want["form only (ending or umlaut)"] = "form"
+        want[STEM] = "stem"
     items, pairs, agree = [], [], collections.defaultdict(list)
     for p in pages:
-        for c, i, j in p["classes"]:
-            if i is None or p["A"][i]["addr"] is None:
+        for c, i0, i1, j0, j1 in p["classes"]:
+            if i1 - i0 != 1 or j1 - j0 != 1 or p["A"][i0]["addr"] is None:
                 continue
-            pg, row, idx = p["A"][i]["addr"]
+            pg, row, idx = p["A"][i0]["addr"]
             toks = list(p["rows"][(pg, row)])
             toks[idx] = "____"
             base = dict(page=p["name"], addr=[pg, row], index=idx, sent=" ".join(toks), run_dir=run)
             if c in want:
-                x, y = p["A"][i]["core"], p["B"][j]["core"]
+                x, y = p["A"][i0]["core"], p["B"][j0]["core"]
                 items.append(dict(base, kind=want[c], words=dict(first=x, second=y)))
-                if c != "form only (ending or umlaut)":
+                if c != STEM:
                     pairs.append((x, y))
-            elif c == "same word" and len(p["A"][i]["core"]) >= 3:
-                agree[p["A"][i]["core"]].append(base)
-    plants = []
+            elif c == SAME and len(p["A"][i0]["core"]) >= 3:
+                agree[p["A"][i0]["core"]].append(base)
+    # planted places: a word BOTH readings have (agreed; not known to be right), shown against the other word of a real dispute
+    plants, seen, used = [], set(), set()
     cand = [(x, y, "first") for x, y in pairs if agree.get(x)] + [(y, x, "second") for x, y in pairs if agree.get(y)]
     rnd.shuffle(cand)
-    seen = set()
-    for true, decoy, whose in cand:                                  # alternate the two kinds of word as far as they last
+    for agreed, other, whose in cand:                                # the two kinds of word in turn, as far as they last
         if len(plants) >= planted:
             break
-        if (true, decoy) in seen or (plants and sum(q["true_kind"] == whose for q in plants) > len(plants) / 2 and any(w != whose for _, _, w in cand)):
+        if (agreed, other) in seen or (plants and sum(q["agreed_kind"] == whose for q in plants) > len(plants) / 2 and any(w != whose for _, _, w in cand)):
             continue
-        seen.add((true, decoy))
-        base = rnd.choice(agree[true])
-        plants.append(dict(base, kind="planted", true_kind=whose, words=dict(true=true, decoy=decoy)))
+        free = [b for b in agree[agreed] if (b["page"], tuple(b["addr"]), b["index"]) not in used]      # a place of the paper is used once
+        if not free:
+            continue
+        seen.add((agreed, other))
+        base = rnd.choice(free)
+        used.add((base["page"], tuple(base["addr"]), base["index"]))
+        plants.append(dict(base, kind="planted", agreed_kind=whose, words=dict(agreed=agreed, other=other)))
     for it in items + plants:
         a, b = list(it["words"].items())
         if rnd.random() < 0.5:

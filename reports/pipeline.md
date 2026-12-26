@@ -87,17 +87,21 @@ frozen, the places where the two readings differ.  Earlier judge forms that show
 reader given the typed row and no photograph reproduced their verdicts.
 
 **Two readings of the same pages, side by side** (`scripts/two_readings.py`, 26 Dec 2026; an instrument like the
-judge, for a manuscript that has no transcription but two independent readings).  `count` aligns the two word
-sequences of each page and sorts every position into one class: same word, form only, written together or apart,
-another word, formula against a word, not read on one side, a word only one side has (single words apart from runs of
-three or more, which are passages and not misreadings).  `key` writes the places of class "another word" as items for
-`outline_sheets.py run`, with the two words on sides drawn at random, and can add planted places where both readings
-agree, shown against the other word of a real dispute, so that the judge is checked on the same sheets.  It opens no
-transcription.  Tried on four pages of the 1927 edition with sixteen words, four endings and four omissions planted
+judge, for a manuscript that has no transcription but two independent readings).  `count` aligns the two
+sequences of each page in one monotone alignment (words written together on one side and apart on the other are one
+step) and puts every position of both sides into exactly one class: same word, same stem by a suffix rule, written
+together or apart, another word, the formula and mark classes, a word only one side has (single words apart from runs
+of three or more, which are passages and not misreadings).  `key` writes the places of class "another word" as items
+for `outline_sheets.py run`, with the two words on sides drawn at random, and can add planted places where both
+readings agree, shown against the other word of a real dispute (an agreement control: without a reference the agreed
+word is not known to be right).  It opens no transcription.  The second worker found a fault in its first form (a
+joined word could take a neighbouring difference with it and so lose a dispute or hide a gap); the alignment was
+rewritten and their cases are tests.  Tried on four pages of the 1927 edition with sixteen words, four endings and four omissions planted
 into a copy: every planted difference found and classed, nothing else reported, and the sheets show the outline of
 the place named (two looked at).  The rule for a text made from two readings is written in the notebook before any
-real pair is compared: a difference is settled only where judges of two makes are both sure; elsewhere both words are
-printed.
+real pair is compared: where judges of two makes are both sure their common choice is printed as a *proposed* reading with the
+other word beside it; elsewhere both words are printed.  How often such a proposal is right is not known (30 of 118
+places reached it on 1929/30: that is its coverage, not its precision).
 
 **What a whole manuscript costs.**  The 1934 manuscript (63 page images, 61 read through every stage, 25 Dec
 2026, chain frozen beforehand) took 13.7 million tokens over 112 reader sessions: layout 1.75 million, text
