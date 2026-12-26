@@ -97,7 +97,7 @@ def collapse(a):
     return out
 
 
-def evaluate(folder):
+def evaluate(folder,trainer=fit,scorer=predict):
     g = gallery(folder)
     samples,manifest = {},[]
     for w in sorted(g):
@@ -121,8 +121,8 @@ def evaluate(folder):
                 rows = []
                 for p,x in samples[w]:
                     if p not in cache:
-                        cache[p] = fit(*data(samples,pairs,pair,p))
-                    rows.append(scores(predict(cache[p],x),side))
+                        cache[p] = trainer(*data(samples,pairs,pair,p))
+                    rows.append(scores(scorer(cache[p],x),side))
                     n += 1
                 means.append(np.mean(rows,axis=0))
             result.append(np.mean(means,axis=0))

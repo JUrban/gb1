@@ -1,0 +1,612 @@
+{
+  "images": "012583b30bffbc08ddc076a54aa44d0a5e471c835dfcf5f9ae2d8333dd16710e",
+  "schema": "h39-optional-sensitivity-v1",
+  "variants": {
+    "retain_share": {
+      "by_ending": {
+        "left": {
+          "fixed": {
+            "accuracy": 0.515026,
+            "brier": 0.252275,
+            "confidence": 0.559813,
+            "confidence_gap": 0.044787,
+            "loss": 0.697997
+          },
+          "improved": 0,
+          "optional": {
+            "accuracy": 0.507202,
+            "brier": 0.261181,
+            "confidence": 0.578355,
+            "confidence_gap": 0.071153,
+            "loss": 0.729143
+          },
+          "worsened": 4
+        },
+        "right": {
+          "fixed": {
+            "accuracy": 0.550283,
+            "brier": 0.2536,
+            "confidence": 0.595422,
+            "confidence_gap": 0.045139,
+            "loss": 0.709652
+          },
+          "improved": 0,
+          "optional": {
+            "accuracy": 0.554448,
+            "brier": 0.255681,
+            "confidence": 0.598915,
+            "confidence_gap": 0.044467,
+            "loss": 0.731346
+          },
+          "worsened": 4
+        }
+      },
+      "counts": {
+        "e": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.55117,
+              "brier": 0.254485,
+              "confidence": 0.57912,
+              "confidence_gap": 0.027951,
+              "loss": 0.703245
+            },
+            "improved": 26,
+            "optional": {
+              "accuracy": 0.527778,
+              "brier": 0.264123,
+              "confidence": 0.598149,
+              "confidence_gap": 0.070371,
+              "loss": 0.744418
+            },
+            "worsened": 31
+          },
+          "pairs": 57,
+          "queries": 251,
+          "right": {
+            "fixed": {
+              "accuracy": 0.533626,
+              "brier": 0.253503,
+              "confidence": 0.5701,
+              "confidence_gap": 0.036474,
+              "loss": 0.700996
+            },
+            "improved": 29,
+            "optional": {
+              "accuracy": 0.562865,
+              "brier": 0.256303,
+              "confidence": 0.578675,
+              "confidence_gap": 0.01581,
+              "loss": 0.715633
+            },
+            "worsened": 28
+          }
+        },
+        "n": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.50674,
+              "brier": 0.251138,
+              "confidence": 0.529549,
+              "confidence_gap": 0.022809,
+              "loss": 0.695457
+            },
+            "improved": 38,
+            "optional": {
+              "accuracy": 0.530637,
+              "brier": 0.260021,
+              "confidence": 0.56175,
+              "confidence_gap": 0.031112,
+              "loss": 0.727723
+            },
+            "worsened": 30
+          },
+          "pairs": 68,
+          "queries": 314,
+          "right": {
+            "fixed": {
+              "accuracy": 0.539216,
+              "brier": 0.256529,
+              "confidence": 0.582651,
+              "confidence_gap": 0.043435,
+              "loss": 0.707508
+            },
+            "improved": 37,
+            "optional": {
+              "accuracy": 0.534314,
+              "brier": 0.259059,
+              "confidence": 0.593973,
+              "confidence_gap": 0.059659,
+              "loss": 0.721958
+            },
+            "worsened": 31
+          }
+        },
+        "r": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.493421,
+              "brier": 0.248434,
+              "confidence": 0.588453,
+              "confidence_gap": 0.095032,
+              "loss": 0.689802
+            },
+            "improved": 5,
+            "optional": {
+              "accuracy": 0.506579,
+              "brier": 0.258599,
+              "confidence": 0.596162,
+              "confidence_gap": 0.089583,
+              "loss": 0.712068
+            },
+            "worsened": 14
+          },
+          "pairs": 19,
+          "queries": 83,
+          "right": {
+            "fixed": {
+              "accuracy": 0.618421,
+              "brier": 0.245425,
+              "confidence": 0.67325,
+              "confidence_gap": 0.054829,
+              "loss": 0.715864
+            },
+            "improved": 9,
+            "optional": {
+              "accuracy": 0.572368,
+              "brier": 0.246047,
+              "confidence": 0.648604,
+              "confidence_gap": 0.076236,
+              "loss": 0.747459
+            },
+            "worsened": 10
+          }
+        },
+        "s": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.508772,
+              "brier": 0.255044,
+              "confidence": 0.542128,
+              "confidence_gap": 0.033357,
+              "loss": 0.703483
+            },
+            "improved": 21,
+            "optional": {
+              "accuracy": 0.463816,
+              "brier": 0.26198,
+              "confidence": 0.557362,
+              "confidence_gap": 0.093546,
+              "loss": 0.732364
+            },
+            "worsened": 17
+          },
+          "pairs": 38,
+          "queries": 181,
+          "right": {
+            "fixed": {
+              "accuracy": 0.509868,
+              "brier": 0.258942,
+              "confidence": 0.555686,
+              "confidence_gap": 0.045817,
+              "loss": 0.714239
+            },
+            "improved": 18,
+            "optional": {
+              "accuracy": 0.548246,
+              "brier": 0.261314,
+              "confidence": 0.574409,
+              "confidence_gap": 0.026163,
+              "loss": 0.740335
+            },
+            "worsened": 20
+          }
+        }
+      }
+    },
+    "retain_share_covariance": {
+      "by_ending": {
+        "left": {
+          "fixed": {
+            "accuracy": 0.525383,
+            "brier": 0.251317,
+            "confidence": 0.561532,
+            "confidence_gap": 0.036148,
+            "loss": 0.695651
+          },
+          "improved": 1,
+          "optional": {
+            "accuracy": 0.529525,
+            "brier": 0.250905,
+            "confidence": 0.564217,
+            "confidence_gap": 0.034692,
+            "loss": 0.695472
+          },
+          "worsened": 3
+        },
+        "right": {
+          "fixed": {
+            "accuracy": 0.531304,
+            "brier": 0.250134,
+            "confidence": 0.580431,
+            "confidence_gap": 0.049127,
+            "loss": 0.715014
+          },
+          "improved": 0,
+          "optional": {
+            "accuracy": 0.54497,
+            "brier": 0.247496,
+            "confidence": 0.57195,
+            "confidence_gap": 0.02698,
+            "loss": 0.759177
+          },
+          "worsened": 4
+        }
+      },
+      "counts": {
+        "e": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.521199,
+              "brier": 0.252527,
+              "confidence": 0.563012,
+              "confidence_gap": 0.041813,
+              "loss": 0.69851
+            },
+            "improved": 35,
+            "optional": {
+              "accuracy": 0.535088,
+              "brier": 0.2502,
+              "confidence": 0.574309,
+              "confidence_gap": 0.039222,
+              "loss": 0.69615
+            },
+            "worsened": 22
+          },
+          "pairs": 57,
+          "queries": 251,
+          "right": {
+            "fixed": {
+              "accuracy": 0.548977,
+              "brier": 0.249527,
+              "confidence": 0.565193,
+              "confidence_gap": 0.016217,
+              "loss": 0.692796
+            },
+            "improved": 20,
+            "optional": {
+              "accuracy": 0.542398,
+              "brier": 0.249867,
+              "confidence": 0.563477,
+              "confidence_gap": 0.02108,
+              "loss": 0.6935
+            },
+            "worsened": 37
+          }
+        },
+        "n": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.549632,
+              "brier": 0.250066,
+              "confidence": 0.548812,
+              "confidence_gap": -0.00082,
+              "loss": 0.693257
+            },
+            "improved": 34,
+            "optional": {
+              "accuracy": 0.54902,
+              "brier": 0.250502,
+              "confidence": 0.552703,
+              "confidence_gap": 0.003684,
+              "loss": 0.694215
+            },
+            "worsened": 34
+          },
+          "pairs": 68,
+          "queries": 314,
+          "right": {
+            "fixed": {
+              "accuracy": 0.495098,
+              "brier": 0.25352,
+              "confidence": 0.542583,
+              "confidence_gap": 0.047485,
+              "loss": 0.700317
+            },
+            "improved": 34,
+            "optional": {
+              "accuracy": 0.509191,
+              "brier": 0.255409,
+              "confidence": 0.547008,
+              "confidence_gap": 0.037817,
+              "loss": 0.704167
+            },
+            "worsened": 34
+          }
+        },
+        "r": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.510965,
+              "brier": 0.24685,
+              "confidence": 0.580492,
+              "confidence_gap": 0.069527,
+              "loss": 0.685631
+            },
+            "improved": 8,
+            "optional": {
+              "accuracy": 0.510965,
+              "brier": 0.246968,
+              "confidence": 0.577783,
+              "confidence_gap": 0.066818,
+              "loss": 0.686101
+            },
+            "worsened": 11
+          },
+          "pairs": 19,
+          "queries": 83,
+          "right": {
+            "fixed": {
+              "accuracy": 0.583333,
+              "brier": 0.240022,
+              "confidence": 0.65571,
+              "confidence_gap": 0.072377,
+              "loss": 0.754855
+            },
+            "improved": 10,
+            "optional": {
+              "accuracy": 0.618421,
+              "brier": 0.230002,
+              "confidence": 0.619811,
+              "confidence_gap": 0.00139,
+              "loss": 0.902742
+            },
+            "worsened": 9
+          }
+        },
+        "s": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.519737,
+              "brier": 0.255825,
+              "confidence": 0.553811,
+              "confidence_gap": 0.034074,
+              "loss": 0.705208
+            },
+            "improved": 14,
+            "optional": {
+              "accuracy": 0.523026,
+              "brier": 0.25595,
+              "confidence": 0.552072,
+              "confidence_gap": 0.029045,
+              "loss": 0.705422
+            },
+            "worsened": 24
+          },
+          "pairs": 38,
+          "queries": 181,
+          "right": {
+            "fixed": {
+              "accuracy": 0.497807,
+              "brier": 0.257466,
+              "confidence": 0.558237,
+              "confidence_gap": 0.06043,
+              "loss": 0.712089
+            },
+            "improved": 21,
+            "optional": {
+              "accuracy": 0.509868,
+              "brier": 0.254706,
+              "confidence": 0.557502,
+              "confidence_gap": 0.047634,
+              "loss": 0.736297
+            },
+            "worsened": 17
+          }
+        }
+      }
+    },
+    "retain_thickness": {
+      "by_ending": {
+        "left": {
+          "fixed": {
+            "accuracy": 0.518299,
+            "brier": 0.252417,
+            "confidence": 0.558938,
+            "confidence_gap": 0.040639,
+            "loss": 0.698286
+          },
+          "improved": 0,
+          "optional": {
+            "accuracy": 0.504227,
+            "brier": 0.26216,
+            "confidence": 0.577386,
+            "confidence_gap": 0.073158,
+            "loss": 0.73107
+          },
+          "worsened": 4
+        },
+        "right": {
+          "fixed": {
+            "accuracy": 0.551653,
+            "brier": 0.253344,
+            "confidence": 0.596337,
+            "confidence_gap": 0.044683,
+            "loss": 0.709843
+          },
+          "improved": 0,
+          "optional": {
+            "accuracy": 0.547595,
+            "brier": 0.25578,
+            "confidence": 0.599579,
+            "confidence_gap": 0.051984,
+            "loss": 0.732849
+          },
+          "worsened": 4
+        }
+      },
+      "counts": {
+        "e": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.55117,
+              "brier": 0.254502,
+              "confidence": 0.579526,
+              "confidence_gap": 0.028356,
+              "loss": 0.703288
+            },
+            "improved": 26,
+            "optional": {
+              "accuracy": 0.527778,
+              "brier": 0.264118,
+              "confidence": 0.597463,
+              "confidence_gap": 0.069685,
+              "loss": 0.744194
+            },
+            "worsened": 31
+          },
+          "pairs": 57,
+          "queries": 251,
+          "right": {
+            "fixed": {
+              "accuracy": 0.52924,
+              "brier": 0.253577,
+              "confidence": 0.571506,
+              "confidence_gap": 0.042266,
+              "loss": 0.701197
+            },
+            "improved": 27,
+            "optional": {
+              "accuracy": 0.545322,
+              "brier": 0.257259,
+              "confidence": 0.579737,
+              "confidence_gap": 0.034416,
+              "loss": 0.717485
+            },
+            "worsened": 30
+          }
+        },
+        "n": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.516544,
+              "brier": 0.251188,
+              "confidence": 0.528374,
+              "confidence_gap": 0.01183,
+              "loss": 0.695558
+            },
+            "improved": 37,
+            "optional": {
+              "accuracy": 0.516544,
+              "brier": 0.262522,
+              "confidence": 0.559414,
+              "confidence_gap": 0.04287,
+              "loss": 0.73283
+            },
+            "worsened": 31
+          },
+          "pairs": 68,
+          "queries": 314,
+          "right": {
+            "fixed": {
+              "accuracy": 0.539216,
+              "brier": 0.256475,
+              "confidence": 0.582833,
+              "confidence_gap": 0.043617,
+              "loss": 0.707388
+            },
+            "improved": 37,
+            "optional": {
+              "accuracy": 0.534314,
+              "brier": 0.258959,
+              "confidence": 0.593886,
+              "confidence_gap": 0.059572,
+              "loss": 0.721725
+            },
+            "worsened": 31
+          }
+        },
+        "r": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.493421,
+              "brier": 0.248861,
+              "confidence": 0.586652,
+              "confidence_gap": 0.093231,
+              "loss": 0.690698
+            },
+            "improved": 5,
+            "optional": {
+              "accuracy": 0.506579,
+              "brier": 0.259109,
+              "confidence": 0.596109,
+              "confidence_gap": 0.08953,
+              "loss": 0.713325
+            },
+            "worsened": 14
+          },
+          "pairs": 19,
+          "queries": 83,
+          "right": {
+            "fixed": {
+              "accuracy": 0.618421,
+              "brier": 0.244339,
+              "confidence": 0.674555,
+              "confidence_gap": 0.056134,
+              "loss": 0.716076
+            },
+            "improved": 9,
+            "optional": {
+              "accuracy": 0.559211,
+              "brier": 0.245635,
+              "confidence": 0.649895,
+              "confidence_gap": 0.090684,
+              "loss": 0.751416
+            },
+            "worsened": 10
+          }
+        },
+        "s": {
+          "left": {
+            "fixed": {
+              "accuracy": 0.512061,
+              "brier": 0.255116,
+              "confidence": 0.541199,
+              "confidence_gap": 0.029138,
+              "loss": 0.703602
+            },
+            "improved": 22,
+            "optional": {
+              "accuracy": 0.466009,
+              "brier": 0.262892,
+              "confidence": 0.556557,
+              "confidence_gap": 0.090548,
+              "loss": 0.733931
+            },
+            "worsened": 16
+          },
+          "pairs": 38,
+          "queries": 181,
+          "right": {
+            "fixed": {
+              "accuracy": 0.519737,
+              "brier": 0.258984,
+              "confidence": 0.556453,
+              "confidence_gap": 0.036716,
+              "loss": 0.714711
+            },
+            "improved": 18,
+            "optional": {
+              "accuracy": 0.551535,
+              "brier": 0.261265,
+              "confidence": 0.574797,
+              "confidence_gap": 0.023262,
+              "loss": 0.74077
+            },
+            "worsened": 20
+          }
+        }
+      }
+    }
+  }
+}
