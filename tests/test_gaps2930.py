@@ -69,3 +69,20 @@ def test_a_kept_word_keeps_the_class_of_the_reading_it_comes_from():
     assert G.row_text([dict(text="ist", k=1, row=7, struck=False), dict(text="wahr", k=2, row=7, struck=False)], words) == "[ist?] wahr"
     text, st, diffs, _ = G.merge_row(words, [T("und"), T("wahr")])        # another starting text, word untouched by the collator
     assert text == "[ist?] wahr" and not diffs and not st["words of the edition now printed as doubtful"]
+
+
+def test_a_formula_line_with_a_label_or_a_struck_part_is_typed_again():
+    assert G.split_formula_line(r"1) $a_{k+n} \to a_k$") == [("1)", False), (r"$a_{k+n} \to a_k$", False)]
+    assert G.split_formula_line(r"~~$A$~~ $C, D$") == [("$A$", True), ("$C, D$", False)]
+    broken = [dict(text="$1) $", cert=88, struck=False, k=1, row=7), dict(text="a_{k+n}", cert=88, struck=False, k=None, row=7),
+              dict(text=r"\to", cert=88, struck=False, k=None, row=7), dict(text="a_k$$", cert=88, struck=False, k=None, row=7)]
+    toks, n = G.repair_formula_lines(broken, [dict(row=7, op="formula", where="1", text=r"1) $a_{k+n} \to a_k$", cert=88)])
+    assert n == 1 and [t["text"] for t in toks] == ["1)", r"$a_{k+n} \to a_k$"] and toks[1]["uncompared"] and toks[0]["k"] == 1
+    assert G.formula_doubt(toks[1]) and G.row_text(toks, []) == r"1) [$a_{k+n} \to a_k$?]"
+    whole = [dict(text="$a = b$", cert=90, struck=False, k=1, row=3)]
+    assert G.repair_formula_lines(whole, []) == (whole, 0)
+
+
+def test_a_mark_inside_quotation_marks_takes_the_formula_and_keeps_them():
+    text, st, _, at = G.merge_row([W("„¤“", "L"), W("stehen.")], [T("„"), T("$f$", 82), T("“"), T("stehen.")])
+    assert text == "„$f$“ stehen." and st["formulas at a mark of the edition"] == 1 and not st["formulas put between words"], text

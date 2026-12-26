@@ -114,11 +114,15 @@
   "18": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "das Schlußschema liefert $\\mathfrak{A} \\to \\mathfrak{B}$, und da $\\mathfrak{A}$ schon abgeleitet ist, auch $\\mathfrak{B}$ ¤.",
+   "text": "das Schlußschema liefert $\\mathfrak{A} \\to \\mathfrak{B}$, und da $\\mathfrak{A}$ schon abgeleitet ist, auch $\\mathfrak{B}$.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$\\mathfrak{A} \\to \\mathfrak{B}$",
+    "$\\mathfrak{A}$",
+    "$\\mathfrak{B}$"
+   ],
    "words_changed": false
   }
  },

@@ -42,9 +42,9 @@
   "05": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "$IV. $ \\overline{P} \\to \\overline{M}$ $P \\to M$ $",
-   "formulas": 3,
-   "doubtful_formulas": 0,
+   "text": "IV. [$\\overline{P} \\to \\overline{M}$?] $P \\to M$",
+   "formulas": 2,
+   "doubtful_formulas": 1,
    "marks_left": 0,
    "formulas_only": false
   },
@@ -112,11 +112,15 @@
   "12": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "oder durch Vertauschung von $S$ und $P$ ¤: $+(P \\& M)$",
+   "text": "oder durch Vertauschung von $S$ und $P$: $+(P \\& M)$",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$S$",
+    "$P$",
+    "$+(P \\& M)$"
+   ],
    "words_changed": false
   },
   "13": {
@@ -173,11 +177,15 @@
   "22": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$M \\to S$ liefert zunächst $P \\to S$ ¤, daraus ergibt sich $+(P \\& S)$ und",
+   "text": "$M \\to S$ liefert zunächst $P \\to S$, daraus ergibt sich $+(P \\& S)$ und",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$M \\to S$",
+    "$P \\to S$",
+    "$+(P \\& S)$"
+   ],
    "words_changed": false
   },
   "23": {

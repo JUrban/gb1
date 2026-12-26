@@ -27,9 +27,9 @@
   "07": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "$1) $ a_{k+n} \\to a_k$$",
+   "text": "1) [$a_{k+n} \\to a_k$?]",
    "formulas": 1,
-   "doubtful_formulas": 0,
+   "doubtful_formulas": 1,
    "marks_left": 0,
    "formulas_only": false
   },

@@ -132,11 +132,14 @@
   "20": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "für $B$ Einsetzen $(A \\to \\overline{\\overline{A}})$ ¤.",
+   "text": "für $B$ Einsetzen $(A \\to \\overline{\\overline{A}})$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$B$",
+    "$(A \\to \\overline{\\overline{A}})$"
+   ],
    "words_changed": false
   }
  },

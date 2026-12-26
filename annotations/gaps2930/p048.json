@@ -37,11 +37,14 @@
   "05": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "der zweite und dritte Fall unterscheiden sich nur durch Vertauschung von $M$ [mit?] $\\overline{M}$ [¤.?] so",
+   "text": "der zweite und dritte Fall unterscheiden sich nur durch Vertauschung von $M$ [mit?] $\\overline{M}$. so",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$M$",
+    "$\\overline{M}$"
+   ],
    "words_changed": false
   },
   "07": {
@@ -74,21 +77,32 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "setzen wir in der ersten $P$ für $B$ ¤, $S$ für $\\overline{A}$, so bekommen wir",
+   "text": "setzen wir in der ersten $P$ für $B$, $S$ für $\\overline{A}$, so bekommen wir",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$P$",
+    "$B$",
+    "$S$",
+    "$\\overline{A}$"
+   ],
    "words_changed": false
   },
   "11": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$M \\to P$ setzen wir in der zweiten $P$ für $A$ und $S$ für $B$ ¤, so",
+   "text": "$M \\to P$ setzen wir in der zweiten $P$ für $A$ und $S$ für $B$, so",
    "formulas": 5,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$M \\to P$",
+    "$P$",
+    "$A$",
+    "$S$",
+    "$B$"
+   ],
    "words_changed": false
   },
   "12": {

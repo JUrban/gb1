@@ -117,21 +117,26 @@
   "25": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "oder den Wert 0, oder es ist $B \\geq C \\geq A$ ¤, und der Ausdruck hat den Wert",
+   "text": "oder den Wert 0, oder es ist $B \\geq C \\geq A$, und der Ausdruck hat den Wert",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$B \\geq C \\geq A$"
+   ],
    "words_changed": false
   },
   "26": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$C - A$ ¤. dann aber ergibt der gesamte Ausdruck 0, da $B - A \\geq C - A$ ¤.)",
+   "text": "$C - A$. dann aber ergibt der gesamte Ausdruck 0, da $B - A \\geq C - A$.)",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$C - A$",
+    "$B - A \\geq C - A$"
+   ],
    "words_changed": false
   }
  },

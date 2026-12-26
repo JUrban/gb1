@@ -28,12 +28,12 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "zunächst soll es nun darauf ankommen aus zwei Sätzen, (besser statt dessen [mit?] ¤“!)",
-   "formulas": 0,
+   "text": "zunächst soll es nun darauf ankommen aus zwei Sätzen, (besser statt dessen mit $\\to$“!)",
+   "formulas": 1,
    "doubtful_formulas": 0,
-   "marks_left": 1,
+   "marks_left": 0,
    "at_marks": [
-    null
+    "$\\to$"
    ],
    "words_changed": false
   },
@@ -171,7 +171,6 @@
   }
  },
  "differences": [
-  "| l08 | mit | „$\\to$“!) | 88 |",
   "| l13 | Beispiel: | bzw.: | 75 |",
   "| l20 | (no word) | ersetzung | 60 |",
   "| l20 | (no word) | durch | 75 |"

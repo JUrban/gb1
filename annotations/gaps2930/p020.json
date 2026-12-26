@@ -87,9 +87,9 @@
   "14": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "$(A \\sim B) \\to (\\overline{A} \\sim \\overline{B})$ ~~$A \\to B$ durch [$\\overline{A} \\vee B$?] ~~",
-   "formulas": 2,
-   "doubtful_formulas": 1,
+   "text": "$(A \\sim B) \\to (\\overline{A} \\sim \\overline{B})$ ~~$A \\to B$ durch [$\\overline{A} \\vee B$?]~~",
+   "formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },

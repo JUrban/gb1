@@ -6,11 +6,13 @@
   "06": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Beziehung von III zu dem vorher betrachteten System [¤.?]",
+   "text": "Beziehung von III zu dem vorher betrachteten System ¤.",
    "formulas": 0,
    "doubtful_formulas": 0,
-   "marks_left": 0,
-   "at_marks": [],
+   "marks_left": 1,
+   "at_marks": [
+    null
+   ],
    "words_changed": false
   },
   "07": {
@@ -95,11 +97,14 @@
   "16": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$(A \\to C) \\to (B \\to C) \\to (A \\circ B \\to C)$ drei Formeln für $\\lor$ ¤.",
+   "text": "$(A \\to C) \\to (B \\to C) \\to (A \\circ B \\to C)$ drei Formeln für $\\lor$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$(A \\to C) \\to (B \\to C) \\to (A \\circ B \\to C)$",
+    "$\\lor$"
+   ],
    "words_changed": false
   },
   "17": {
@@ -153,7 +158,7 @@
   }
  },
  "differences": [
-  "| l06 | ¤. | I | 88 |"
+  "| l06 | (no word) | I | 88 |"
  ],
  "collation": [],
  "counts": {

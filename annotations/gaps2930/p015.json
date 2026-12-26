@@ -55,11 +55,13 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[„¤“?] stehen.",
-   "formulas": 0,
+   "text": "„$f$“ stehen.",
+   "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": [],
+   "at_marks": [
+    "$f$"
+   ],
    "words_changed": false
   },
   "08": {
@@ -126,9 +128,7 @@
    "formulas_only": true
   }
  },
- "differences": [
-  "| l07 | „¤“ | „$f$“ | 82 |"
- ],
+ "differences": [],
  "collation": [],
  "counts": {
   "applied": 14,

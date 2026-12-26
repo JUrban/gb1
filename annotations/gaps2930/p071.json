@@ -30,11 +30,18 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\mathfrak{T}$ aus $\\mathfrak{S}$ ¤, indem überall $\\mathfrak{A}$ durch $\\mathfrak{B}$ ersetzt wird, so ist $\\mathfrak{S}$ in $\\mathfrak{T}$ überführbar.",
+   "text": "$\\mathfrak{T}$ aus $\\mathfrak{S}$, indem überall $\\mathfrak{A}$ durch $\\mathfrak{B}$ ersetzt wird, so ist $\\mathfrak{S}$ in $\\mathfrak{T}$ überführbar.",
    "formulas": 6,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$\\mathfrak{T}$",
+    "$\\mathfrak{S}$",
+    "$\\mathfrak{A}$",
+    "$\\mathfrak{B}$",
+    "$\\mathfrak{S}$",
+    "$\\mathfrak{T}$"
+   ],
    "words_changed": false
   },
   "09": {

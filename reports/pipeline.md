@@ -36,7 +36,7 @@ pages take about twenty minutes when the readers of a stage work side by side (f
 **26 Dec 2026: stages 8 to 10 on the rows of the 1929/30 manuscript that have no transcription**
 (`reports/gaps2930.md`, `scripts/gaps2930.py`).  The rows are scattered between transcribed ones, so there is no
 editor stage; the reader gets the expert's transcription of the other rows of the page as context, and
-transcribed rows hidden among the work serve as controls.  1,321 formulas typed on 92 pages at about 63,000
+transcribed rows hidden among the work serve as controls.  1,319 formulas typed on 92 pages at about 63,000
 reader tokens a page; of 80 control formulas of four or more symbols that both readers typed alike, 79 hold.
 
 **What each part is worth** was measured on a notebook the recogniser has no page of (the 1927 notebook,

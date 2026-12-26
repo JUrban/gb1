@@ -6,11 +6,14 @@
   "04": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$a<c$ „¤“ durch $(Ex)\\alpha(a,x,c)$",
+   "text": "„$a<c$“ durch $(Ex)\\alpha(a,x,c)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "at_marks": null,
+   "at_marks": [
+    "$a<c$",
+    "$(Ex)\\alpha(a,x,c)$"
+   ],
    "words_changed": false
   },
   "06": {

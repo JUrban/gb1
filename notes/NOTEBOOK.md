@@ -11249,3 +11249,37 @@ include a gain I could claim, and the report says the word changes are not shown
 *Your note on the 19 disputes (`44-local-qwen/human-check.md`).*  Read.  None of its counts or
 judge identities goes into a packet for a human or any other reader on my side.
 
+### 26 Dec 2026, 02:49: three repairs of the publish step after reading the pages; the figures as they now stand
+
+Reading the built pages for rows that had lost their English I found four rows with broken
+formula marks (`$1) $ a_{k+n} \to a_k$$`), and looking for the cause three things.
+
+1. *Formula lines that hold more than a formula.*  Where a collator's `formula` or `insert`
+   line carries a label before the formula ("1)", "IV."), a struck part (`~~…~~`) or quotation
+   marks, the chain's `collate.py apply` puts the whole line between `$` and the pieces come
+   out broken.  Eight lines, all on the first 57 pages.  `gaps2930.py publish` now types such a
+   run again from the collator's own line (`repair_formula_lines`, `split_formula_line`); a
+   formula that had come through whole keeps its second reading, the others count as not
+   compared and are printed as doubtful from four symbols.  The chain's `apply` is not changed
+   (the runs of the 1927 notebook and of 1934 were made with it); the fault is recorded here
+   for the next version of the chain.
+2. *A formula mark inside quotation marks or before a full stop* (`„¤“`) is a mark: the merge
+   had put the formula beside it.  Now 329 formulas of the first half stand at a mark of the
+   edition (310 before) and 18 between words (36 before).
+3. *Spurious doubts.*  Pieces of broken formula lines had counted as words the collator wrote
+   otherwise; with the lines repaired the words of the edition printed as doubtful are 25, not
+   29, and the agreement of the two starting texts is 294 of 319 words (92.2 %).
+
+*Figures as they stand* (recounted from `annotations/gaps2930/p*.json`): 1,032 rows shown as
+read on 92 pages, 657 formula rows and 375 with shorthand; **1,319 formulas typed** in 979
+rows, 146 printed as doubtful (102 on the first half, 44 on the second), 14 marks left unread.
+Of the rows with shorthand 204 keep the edition's words with the formulas merged, 168 are the
+edition's reading with the collator's changes, 3 had no proposal of the edition; 21 formula
+rows also carry words the collator read.  These replace the figures 1,321, 147, 310, 36, 29
+and 91.0 % of the entry of 02:37; the controls, the two-reading table and the token counts are
+untouched by the repairs.  Tests: 197 of 197.
+
+*Still open on these pages.*  36 rows with words have no English in block F (31 had one
+before): rows whose words the second pass changed or read for the first time.  The edition's
+translator is a local model that ran on the GPU, which is released; I have not run it.
+

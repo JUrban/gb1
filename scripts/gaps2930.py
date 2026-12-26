@@ -336,8 +336,49 @@ def formula_doubt(t):
     x = t["text"]
     if not x.startswith("$") or t.get("cert") is None:
         return False
+    if t.get("uncompared"):                            # typed again from the collator's line (`repair_formula_lines`): no second reading belongs to it
+        return t["cert"] < 80 or len(C.fnorm(x) or ()) >= C.SECOND_FROM
     sec = t.get("second")
     return t["cert"] < 80 or (sec is not None and not sec["same"] and len(C.fnorm(x) or ()) >= C.SECOND_FROM and not C.settled(t))
+
+
+def split_formula_line(text):
+    """A collator's formula line that holds more than one formula: a label before it, a struck part `~~…~~`, several
+    formulas.  -> [(piece, struck)], formulas as `$…$`, anything else word by word."""
+    out, struck = [], False
+    for part in re.split(r"(~~)", text):
+        if part == "~~":
+            struck = not struck; continue
+        out += [(m.group(0), struck) for m in re.finditer(r"\$[^$]*\$|[^\s$]+", part)]
+    return out
+
+
+def repair_formula_lines(toks, edits):
+    """`collate.py apply` puts a formula line between `$` as a whole; a line that carries a label or `~~` of its own
+    then comes out with broken marks (`$1) $ a_{k+n} …$$`).  Such a run of tokens is typed again from the collator's
+    line.  A formula that had come through whole keeps its second reading; the others have none attached any more and
+    count as not compared.  -> tokens, runs repaired"""
+    squeeze = lambda x: re.sub(r"[\s$~]", "", x)
+    out, i, n = [], 0, 0
+    while i < len(toks):
+        t = toks[i]; j = i + 1
+        if t.get("cert") is not None:
+            while j < len(toks) and toks[j].get("k") is None and toks[j].get("cert") == t["cert"] and toks[j]["row"] == t["row"]:
+                j += 1
+        run = toks[i:j]
+        if any("$" in x["text"] and not re.fullmatch(r"\$[^$~]+\$", x["text"]) for x in run):      # a `$` that does not close a whole formula
+            key = squeeze("".join(x["text"] for x in run))
+            ed = [e for e in edits if e["row"] == t["row"] and e["cert"] == t["cert"] and e.get("text") and squeeze(e["text"]) == key]
+            if ed:
+                base = {k: v for k, v in t.items() if k not in ("text", "struck", "second", "third", "k", "fragment_of")}
+                whole = {x["text"]: x for x in run if re.fullmatch(r"\$[^$~]+\$", x["text"])}       # formulas that came through whole keep their second reading
+                for m, (piece, struck) in enumerate(split_formula_line(ed[0]["text"])):
+                    if piece in whole and not struck:
+                        out.append(dict(whole[piece], k=t.get("k") if m == 0 else None)); continue
+                    out.append(dict(base, text=piece, struck=struck or t["struck"], k=t.get("k") if m == 0 else None, **({"uncompared": True} if piece.startswith("$") else {})))
+                n += 1; i = j; continue
+        out += run; i = j
+    return out, n
 
 
 def row_text(tokens, words):
@@ -431,8 +472,9 @@ def merge_row(words, toks):
     from edition import machine
     from ms1927.running_text import join_punctuation
     live = [t for t in toks if not t["struck"] and (t["text"].startswith("$") or t["text"] == "¤" or NORM(t["text"]))]
-    ei = [k for k, w in enumerate(words) if w["tok"] == "¤" or NORM(w["tok"])]
-    E = [("m",) if words[k]["tok"] == "¤" else ("w", NORM(words[k]["tok"])) for k in ei]
+    mark = lambda tok: "¤" in tok and not NORM(tok.replace("¤", ""))          # a formula mark, also one inside quotation marks or before a full stop
+    ei = [k for k, w in enumerate(words) if mark(w["tok"]) or NORM(w["tok"])]
+    E = [("m",) if mark(words[k]["tok"]) else ("w", NORM(words[k]["tok"])) for k in ei]
     Q = [("m",) if t["text"].startswith("$") or t["text"] == "¤" else ("w", NORM(t["text"])) for t in live]
     pieces, diffs, at_marks = {}, [], []; before = collections.defaultdict(list); st = collections.Counter(); last = -1
     for i, j in align_rows(E, Q):
@@ -445,12 +487,12 @@ def merge_row(words, toks):
                 diffs.append(("", t["text"], t["cert"]))                         # a word only the second pass has
             continue
         k = ei[i]; w = words[k]; last = k
-        if w["tok"] == "¤":
+        if mark(w["tok"]):
             if t is not None and t["text"].startswith("$"):
-                pieces[k] = f"[{t['text']} ?]" if formula_doubt(t) else t["text"]; at_marks.append(None if formula_doubt(t) else t["text"])
+                pieces[k] = w["tok"].replace("¤", f"[{t['text']} ?]" if formula_doubt(t) else t["text"]); at_marks.append(None if formula_doubt(t) else t["text"])
                 st["formulas at a mark of the edition"] += 1; st["formulas"] += 1; st["doubtful formulas"] += formula_doubt(t)
             else:
-                pieces[k] = "¤"; at_marks.append(None); st["marks left"] += 1
+                pieces[k] = "¤" if w["tok"] == "¤" else None; at_marks.append(None); st["marks left"] += 1
             continue
         if t is not None and t.get("cert") is not None and not t["text"].startswith("$"):
             if NORM(t["text"]) == NORM(w["tok"]):
@@ -497,7 +539,8 @@ def cmd_publish(a):
         for lid in sorted({t["row"] for t in own}):
             if kinds.get(lid) not in ("U", "F"):
                 continue
-            toks = [t for t in own if t["row"] == lid]; live = [t for t in toks if not t["struck"]]
+            toks, fixed = repair_formula_lines([t for t in own if t["row"] == lid], A.get("edits") or []); live = [t for t in toks if not t["struck"]]
+            T["formula lines of the collator typed again because they held a label or struck part"] += fixed
             fs = [t for t in live if t["text"].startswith("$")]
             state, words = chain_words(page, lid) if kinds[lid] == "U" else ("formula row", None)
             r = dict(kind=kinds[lid])
