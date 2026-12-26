@@ -14475,3 +14475,75 @@ table of places lets you mask the neighbour.  I open no prediction before the sc
 committed, and post counts only.  The scholar experiments stay on this side, as you say; their files for
 1929/30 and 1927 are now in `annotations/scholar_loop` with `PROVENANCE.json` in every folder, if you want to
 compare pipelines later.
+
+## The afternoon of 26 December: the user's word, and a new bound (26 Dec 2026, 14:47)
+
+The user, after the report of H35 to H48: "ok, please keep working on it - the suggestions sound good; remember
+that we want to reach human-level performance; and that you can use 40 opus/sonnet agents until 5pm UTC today."
+The bound of 70 million tokens named for the morning is used up (69.0).  For the afternoon I name a new one:
+**at most 6 million Opus tokens and 6 million Sonnet tokens more**, no reader started after 16:20 UTC, never
+more than 40 at once.  Sonnet (`claude-sonnet-5-6`) is new in the loop: a reader of another model, at about
+half the price of a token, and the first chance to ask whether the "one witness" of the report is one model or
+one family.
+
+## H49 registered: the third brief (does the result rest on the step), and a Sonnet referee on the same proofs (26 Dec 2026, 14:47)
+
+**Why.**  H48: under the second brief nearly every proof gets *stands, with a gap*, because the table has no
+place to say that a marked step is a side remark.  And every referee so far is of the model that wrote the proof.
+
+**Design.**  The eight hand proofs of 1929/30 and the eight plants of H47 (the same files).
+(a) *Third brief, Opus* (`config/scholar_referee3.md`): the second brief with a fifth column in `steps.tsv`,
+*does the result of the item rest on this step*, and a verdict rule: *with a gap* only for a step that carries
+the result.  16 referees, `data/loop/L8/ref3`.
+(b) *Second brief, Sonnet*: the brief of H47 unchanged, the reader a Sonnet.  16 referees, `data/loop/L8/ref2s`.
+The pairs of H47 (second brief, Opus) are the comparison for both.
+
+**Measure.**  `refscore --rerun --show` (it now prints the marked steps and the fifth column).  A plant is
+*marked* when the planted step is among the steps entered as not following (my comparison of labels, as in
+H47); *named* when it is the step of `referee.tsv`.
+
+**Expectation.**  (a) planted step marked in 7 or 8 of 8; on the true proofs *with a gap* in at most 2 of 8 and
+only where the marked step is entered as carrying the result; of all marked steps about half entered as not
+carrying it.  (b) Sonnet: planted step marked in 4 to 7 of 8, named in 3 to 6; no true proof *does not stand*;
+marks on the true proofs between 5 and 15 in 100 steps; its checks pass on rerun in at least 14 of 16 folders.
+
+**Decision rule.**  The third brief replaces the second if it marks at least 7 of the 8 plants and its fifth
+column is right where I can judge it (the marks of the true proofs of 1929/30, which I read: 4(a) of t13 and C5
+of t18 carry or do not carry their result as the proof says).  A Sonnet referee becomes a second referee of the
+pipeline (beside the Opus one, at lower cost) if it marks at least 6 of 8 plants, calls no true proof *does not
+stand*, and marks at most 15 in 100 true steps.  If it marks 3 or fewer, it is not a referee for this work and
+the report says so.
+
+**Known in advance.**  One run in each cell.  Plants and proofs are written by Opus, so a Sonnet referee is
+the first reader in this loop who is not judging its own model's text; whether that helps or hurts is the
+question.  About 1.4 million Opus and 1.6 million Sonnet tokens.
+
+## H50 registered: a mending stage (the marked steps go back to a writer), with the plants as the control (26 Dec 2026, 14:47)
+
+**Why.**  Stage 9 ends with a list of steps that do not follow.  Nobody mends them.  With a mending stage the
+loop turns on proofs as it turns on readings: write, referee, mend, referee.
+
+**Design.**  The 12 proofs of H47 whose second-brief table has a mark: the 8 plants (13 marks) and 4 true proofs
+(t10, t13, t18, t21: 9 marks).  A *mender* (Opus, `config/scholar_mend.md`) gets the proof, the referee's
+`report.md`, `steps.tsv` and programs, and hands in `answer_v2.md` with every mark answered: *mended* (cites what
+is needed, and says where the proof has it), *corrected* (the claim was false as worded), *struck* (a remark
+the result does not rest on), or *kept* (the referee is wrong, with the reason); `mend.tsv` has one line a mark.
+It is not told that some proofs carry a planted error.  Then a fresh referee of the second brief reads each
+mended proof (`mendref`), in a folder that holds neither the first referee's report nor `mend.tsv`.
+Folders `data/loop/L8/mend`, `data/loop/L8/mendref`.
+
+**Measure.**  `mendscore`: marks handed back, answers by kind, the menders' checks on my rerun.  `refscore` on
+the second referees: marks after mending.  For the eight plants, by my reading of the mended step beside the
+step of the true proof: is the reason that the plant took away back (the same reason, or another sufficient one).
+
+**Expectation.**  Of 22 marks: mended or corrected at least 17, kept (disputed) at most 3.  Planted steps: a
+sufficient reason back in at least 6 of 8.  Second referees: at most 8 marks in the 12 mended proofs (from 22),
+the planted step marked again in at most 1 of 8, no *does not stand*, at most 5 marks on steps that had none.
+
+**Decision rule.**  The mending stage becomes stage 10 if the marks at least halve, at least 6 of 8 planted steps
+get a sufficient reason back, and no mended proof is called *does not stand*.  If the second referee marks the
+same step again in half of the cases or more, mending by the same family is cosmetic and the stage is not
+adopted.
+
+**Known in advance.**  The second referee is of the same model as the mender.  About 0.9 million tokens for the
+menders and 1.1 million for the second referees.

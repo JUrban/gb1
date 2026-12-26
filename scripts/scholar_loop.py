@@ -2024,6 +2024,14 @@ def cmd_refscore(a):
         if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
             st = [l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3]
             T[f"{g}: steps listed"] += len(st); T[f"{g}: steps said not to follow from what they cite"] += sum(q[3].strip().lower().startswith("no") for q in st)
+            T[f"{g}: steps whose claim is entered as not true"] += sum(bool(re.match(r"no(?!t)", q[1].strip().lower())) for q in st)
+            marked = [q for q in st if q[3].strip().lower().startswith("no")]
+            if any(len(q) >= 5 for q in st):            # the third brief: column 5 says whether the result of the item rests on the step
+                T[f"{g}: marked steps on which the result rests"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("yes") for q in marked)
+                T[f"{g}: marked steps on which the result does not rest"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("no") for q in marked)
+                T[f"{g}: steps on which the result is said to rest"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("yes") for q in st)
+            if getattr(a, "show", False):
+                print(f"   {x['reader']}: marked " + "; ".join(f"[{q[0][:44]}]" + (f" rests: {q[4].strip()[:3]}" if len(q) >= 5 else "") for q in marked))
         if a.rerun and os.path.exists(f"{d}/checks/run_all.py"):
             try:
                 o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=d, capture_output=True, text=True, timeout=180).stdout
