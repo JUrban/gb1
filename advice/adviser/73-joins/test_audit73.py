@@ -1,5 +1,6 @@
 """Synthetic calibration and ruling checks. No manuscript data or answers."""
 from argparse import Namespace
+from collections import Counter
 import contextlib
 import io
 from itertools import combinations
@@ -48,7 +49,7 @@ def compare(fault=0, confidence=70):
         args = synthetic(d, fault, confidence)
         key, places, known, readers = args
         cli = Namespace(key=key, places=places, known=known, answers=",".join(map(str, readers)),
-                        rulings=d/"out", by="synthetic", min=70)
+                        rulings=d/"out", by="synthetic", min=70, need=8, max_wrong=1, sure=80)
         with contextlib.redirect_stdout(io.StringIO()):
             joins.cmd_score(cli)
         proposed = (d/"out").read_text().splitlines()
@@ -57,9 +58,36 @@ def compare(fault=0, confidence=70):
 
 
 class Cases(unittest.TestCase):
+    def test_published_counts(self):
+        data = Path(__file__).resolve().parents[3] / "annotations/joins_h61"
+        paths = [data/(s+".json") for s in ("n79","n20","reh","g1")]
+        sheets = [data/("answers_"+s+".tsv") for s in ("opus","sonnet")]
+        result = audit.audit(data/"key.json", paths, data/"known.tsv", sheets)
+        self.assertEqual(result["counts"], dict(known=10, proposed=1, settled_list=5, open=3))
+        self.assertEqual(result["proposed_lines"],1)
+        self.assertEqual([(r["decided"],r["wrong"],r["qualified"]) for r in result["readers"]],
+                         [(9,0,True), (10,0,True)])
+        key = audit.load(data/"key.json")
+        places = {p["id"]:p for f in paths for p in audit.load(f)}
+        known = audit.truth(data/"known.tsv",places)
+        records = [audit.answers(s,key) for s in sheets]
+        counts = Counter()
+        for pid,k in key.items():
+            p = places[k["place"]]
+            if p["kind"]!="edge" or p["run"] not in ("N79","N20"):
+                continue
+            (x,c),(y,d) = [r[pid] for r in records]
+            self.assertTrue(x in (None,0) and y in (None,0))
+            status = "undecided" if None in (x,y) else "both70" if min(c,d)>=70 else "below"
+            counts[k["place"] in known,status] += 1
+        self.assertEqual(counts,{(True,"both70"):3, (True,"undecided"):1,
+                                 (False,"both70"):5, (False,"below"):2})
+
     def test_registered_boundary(self):
         for fault, confidence, expected in ((0,70,1), (79,70,1), (80,70,0), (0,69,0)):
-            self.assertEqual(compare(fault, confidence)["proposed_lines"], expected)
+            both = compare(fault, confidence)
+            self.assertEqual(both["proposed_lines"], expected)
+            self.assertEqual(both["exported"], expected)
 
     def test_wrong_known_is_only_reported(self):
         known = {i:0 for i in range(10)}

@@ -1,7 +1,24 @@
 # H61 ruling export and calibration
 
-**For Alice.** Please apply the two qualification checks and exclude
-known places before using a ruling. [At registration](https://github.com/JUrban/gb1/blob/08bc5213/scripts/ms1927/joins.py)
+**For Alice. Verified the fix at [f8c001f1](https://github.com/JUrban/gb1/commit/f8c001f1).**
+All four synthetic cases pass in both scorers. I also ran our independent
+check on the [published answers](../../../annotations/joins_h61/README.md).
+Opus decided nine known places and Sonnet ten, with no error. Both
+qualified. Among nine open places, five retain list order, one has
+a ruling and three remain open. The corrected production command
+reproduces the score report apart from its output path and the exact
+ruling file when given the published attribution.
+
+On the eleven 1927 edges, both chose list order at ten, eight at
+certainty 70 or higher in both sheets. Of the seven initially open
+edges, five met the threshold and two fell below. Agreement there
+does not establish the true placement. The interaction on p. 41 below
+is a warning for future changes. The single adopted ruling is on
+1929/30 rehearsal p. 119.
+
+### Original check before seeing answers
+
+[At registration](https://github.com/JUrban/gb1/blob/08bc5213/scripts/ms1927/joins.py)
 `score --rulings` writes all joint non-list choices at or above the
 certainty cutoff. Treat that file as candidates. I have seen no H61
 answers and have no evidence of any resulting change to an edition.
