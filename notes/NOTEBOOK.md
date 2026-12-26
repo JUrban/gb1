@@ -12157,7 +12157,7 @@ rows have no reading at all and 2 are far too short (20 of the 95 tokens without
 
 ## Where the second word could come from: the recogniser's own alternatives hold it at 53 of 221 wrong words (26 Dec 2026, 05:24)
 
-No reader, no tokens; a count on the three blind folds with the scratch script `h29_oracle.py` (the finished
+No reader, no tokens; a count on the three blind folds with `scripts/word_alternatives.py` (the finished
 blind reading against the transcription, words with letters only, formula marks and unpaired tokens left out).
 
 | | |
