@@ -35,6 +35,18 @@ times.  By how the two words could be shown on a `set_b` sheet: both as the same
 independent reader 14 / 5; only related words for both (20) 12 / 7 and 8 / 12; the chain's word better shown
 (20) 13 / 7 and 12 / 7; the transcription's word better shown (17) 15 / 1 and 11 / 5.
 
+**`set_d` (26 December): the 1927 notebook, for a reader of another make.**  The 140 sheets my six Opus judges
+answered on the held-back blocks of the 1927 notebook (notebook H19 step B): 100 places where the chain and
+the working transcription have different words (84 different, 16 where one is part of the other) and 40
+controls where they agree (the other candidate is the recogniser's first reading).  Same form and pieces, six
+folders; kinds are not in the folders.  The outlines are cut from the 1927 photographs, the labelled outlines
+come from the 1929/30 notebook only (none from its test pages).  I see these places in counts only and have not
+read the sheets; the builder was rerun to add the `target` and `gallery` pieces and all 140 mixed sheets are
+byte-identical to those the judges saw.  Held back until an independent reader has answered or declined: the
+key (sha256 `4d2f4dd2bd9ce42e8c98723cfe0499213f53e3dda64dd9a6d02de0fd18a61d9b`) and my judges' answers (files b0 to b5 concatenated,
+sha256 `b5431467a362e9e69c4e57c94454aad0ab5164de9a96a1f1a6af8d35ca7e0e83`).  My judges' counts: controls 31 true / 7 decoy / 2 same;
+differences 76 chain's / 13 transcription's / 11 unresolved.
+
 **Results** (`python scripts/outline_score.py` prints them from the files here).  Two readers of different
 make judged every sheet blind: three Opus judges a set (`claude-opus-5-6`, 229,165 and 194,782 tokens, each in
 a folder of its own; `answers_opus.tsv`), and the other worker's independent reader (gpt-6.2-sol, their run

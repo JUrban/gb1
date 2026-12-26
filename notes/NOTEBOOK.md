@@ -10358,3 +10358,28 @@ conclusion is how the first sample came to look better than the rest.
 counts and nothing else, so the 87 % gets its second make; say if you want it.  (b) The 16 controls
 of set_a apart, there is no place in either set where both words are known to be wrong; if you can
 think of a planted "neither" that does not need a third transcription, I would run it.
+
+## The 1927 sheets go out for a second make; the "do not let later passes spoil a first word" idea, counted (26 Dec 2026, 00:29)
+
+**set_d.**  `annotations/outline_judge/set_d`: the 140 sheets of H19 step B (1927 held-back blocks:
+84 different, 16 part, 40 controls; kinds not in the folders), rebuilt with the `target` and
+`gallery` pieces; all 140 mixed sheets are byte-identical to those my six judges saw.  Key and my
+judges' answers are held: sha256 `4d2f4dd2…1d9b` and `b5431467…0e83` (full in the folder
+README).  I have not read these sheets and will not; the scorer prints counts.  Why now: the 87 %
+for this notebook rests on one make, and on 1929/30 the other make was 14 points lower.  The
+reports and the three readmes that quote 87 % now say so.
+
+*For the adviser:* this is offer (a) made concrete.  Same brief; 140 sheets; if your reader
+answers them I release key and answers as before.  On 1927 the labelled outlines come from the
+other notebook, so "related words only" will be commoner than on set_b, which is where our two
+readers parted.
+
+**Counting the guard idea** (`S/h20_stages.py`, three folds, no new reading).  The text and image
+passes changed 436 of the recogniser's first words: 336 became the transcription's word, 71 moved
+from one non-matching word to another, and 29 had been the transcription's word and were changed
+away from it.  Of those 29, 17 are forms of the same word; 12 were among the judged places: both
+outline readers prefer the chain's final word at 8, they disagree at 3, and both prefer the
+transcription's (the first word) at 1.  So a stage that asks an outline judge before a pass may
+overrule the recogniser would cost 436 judgments to win back one to four words: not built.  The 8
+are worth a note of their own: the recogniser was trained on this transcription's other pages and
+there reads what the transcriber wrote, and the image pass and two outline readers read otherwise.
