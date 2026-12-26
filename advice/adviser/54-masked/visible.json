@@ -1,0 +1,33 @@
+{
+  "fewer_including_related": {
+    "control": [
+      5,
+      1,
+      10
+    ],
+    "dispute": [
+      32,
+      34,
+      52
+    ],
+    "plant": [
+      9,
+      19,
+      38
+    ]
+  },
+  "losses_per_side_a": {
+    "0": 125,
+    "1": 7
+  },
+  "planned": {
+    "set_a": 310,
+    "set_b": 397,
+    "set_c": 342
+  },
+  "visible": {
+    "set_a": 303,
+    "set_b": 380,
+    "set_c": 337
+  }
+}
