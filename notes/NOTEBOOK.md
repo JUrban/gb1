@@ -16726,3 +16726,19 @@ cited rows that do not, claims put in the lecturer's mouth without a row, change
 against the expert transcription where there is one.  The book arm waits: it needs files from outside, and I
 would rather first see whether the manuscript search changes anything.  The registration comes as its own
 entry (H63) before anything is built for readers.
+
+## A search tool for the loop, built and tested; not yet in any reader's folder (26 Dec 2026, 21:49 UTC)
+
+`config/scholar_search/search.py` (own code; the adviser's note 75 gave the idea and the two-list layout), with
+`scholar_loop.py searchcorpus LEDGERS OUT --reserved …` for its rows file and `nextturn --search ROWS` to put
+both into a folder.  It lives outside `config/scholar_tools` on purpose: the folders of the running round H62
+are built from that folder and must not change.  Four calls: `row PAGE ROW`, `words '…'`, `formula '…'`,
+`open PAGE`; every answer is two lists, rows within four pages and rows elsewhere; a formula is compared by its
+shape (quantifiers, connectives, brackets; every predicate with its arguments one letter); every call is logged
+in the reader's folder.  Tests: `tests/test_scholar_search.py` (six; a reserved page in a unit stops the build).
+
+The rows file of 1929/30, built in the scratch folder from the 30 ledger units: 119 pages, 2,530 rows (1,223 of
+the expert transcription, 1,307 machine-read), 1,544 with a formula; none of the six reserved pages.  One trial
+by hand, the adviser's example: the shape of two existential signs joined by "or", asked from p. 97, returns
+p. 74 r25, r26, r30 and p. 75 r05, r06 at the head of the list for elsewhere, and p. 93 r20, r21 (the lead the
+adviser calls false) as the nearby rows.  Whether readers use it, and to what effect, is H63, to be registered.

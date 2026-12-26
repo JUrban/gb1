@@ -1,0 +1,84 @@
+"""config/scholar_search/search.py (the search tool of a loop reader, H63) and its rows file (scholar_loop.py searchcorpus)."""
+import contextlib, importlib.util, io, json, os, sys, tempfile
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [os.path.join(HERE, "scripts")]
+spec = importlib.util.spec_from_file_location("scholar_search", os.path.join(HERE, "config", "scholar_search", "search.py"))
+S = importlib.util.module_from_spec(spec); spec.loader.exec_module(S)
+
+ROWS = [("c1", 10, "r01", "T", "1:Die 2:Regel 3:der 4:Einsetzung 5:lautet"),
+        ("c1", 10, "r02", "M", r"1:$(Ex) A(x) \vee (Ex) B(x) \to (Ex)(A(x) \vee B(x))$"),
+        ("c1", 12, "r05", "T", r"1:Nach 2:den 3:Regeln 4:der 5:Einsetzungen 6:$(Ex) A(x) \,\&\, (Ex) B(x)$"),
+        ("c2", 40, "r03", "M", r"1:$(Ey) \mathfrak{A}(a,y) \vee (Ey) \mathfrak{B}(a,y)$ 2:folgt"),
+        ("c2", 40, "r04", "T", "1:Die 2:Bildung 3:der 4:Negation"),
+        ("c2", 41, "r09", "T", r"1:hier 2:$(x) A(x) \vee (x) B(x)$ 3:Negation")]
+
+
+def corpus(d):
+    f = os.path.join(d, "lecture_rows.tsv")
+    open(f, "w", encoding="utf-8").write("unit\tpage\trow\tlayer\ttext\n" + "".join("\t".join(map(str, r)) + "\n" for r in ROWS))
+    return f
+
+
+def run(d, *argv):
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        S.main(list(argv), corpus=corpus(d) if not os.path.exists(os.path.join(d, "lecture_rows.tsv")) else os.path.join(d, "lecture_rows.tsv"), folder=d)
+    return buf.getvalue().split("\n")
+
+
+def test_the_shape_of_a_formula_keeps_signs_and_forgets_letters():
+    sh = lambda t: " ".join(S.shape(t))
+    assert sh(r"(Ex) A(x) \vee (Ex) B(x)") == "∃ P ∨ ∃ P" == sh(r"(Ey) \mathfrak{A}(a,y) \lor (Ey) \mathfrak{B}(a,y)")
+    assert sh(r"(Ex)(A(x) \vee B(x))") == "∃ ( P ∨ P )"                     # the merged sign is another shape
+    assert sh(r"(x)(Ey) R(x,y) \to (Ey)(x) R(x, y)") == "∀ ∃ P → ∃ ∀ P"      # (x) after a quantifier is a quantifier, after a letter an argument
+    assert sh(r"\overline{(x) A_1(x)} \sim (Ex) \overline{A_1(x)}") == "¬ ∀ P ↔ ∃ ¬ P"
+    assert sh(r"A \,\&\, B") == "P ∧ P" != sh(r"A \vee B")
+
+
+def test_words_are_compared_without_their_endings_and_formulas_are_set_apart():
+    words, formulas = S.split_row(r"1:Nach 2:den 3:Regeln 4:der 5:Einsetzungen 6:$(Ex) A(x)$")
+    assert words == ["regel", "einsetzung"] and formulas == ["(Ex) A(x)"]
+
+
+def test_a_formula_search_finds_the_shape_whatever_the_letters_and_keeps_near_and_far_apart():
+    with tempfile.TemporaryDirectory() as d:
+        out = run(d, "formula", r"(Ex) F(x) \vee (Ex) G(x)", "--from", "12")
+        near = out[out.index(next(l for l in out if l.startswith("## NEAR"))):out.index(next(l for l in out if l.startswith("## ELSEWHERE")))]
+        far = out[out.index(next(l for l in out if l.startswith("## ELSEWHERE"))):]
+        assert any(l.startswith("p. 10 r02") for l in near) and not any(l.startswith("p. 40") for l in near)
+        assert any(l.startswith("p. 40 r03") for l in far)
+        assert not any("r05" in l or "r09" in l for l in out)                   # ∃ with and, ∀ with or: other shapes
+        log = open(os.path.join(d, "search_log.tsv"), encoding="utf-8").read().split("\t")
+        assert log[0] == "formula" and log[2] == "12" and log[3] == "1" and log[4].strip() == "1"     # every call is logged with its two counts
+
+
+def test_a_row_search_leaves_its_own_page_out_and_uses_the_neighbours():
+    with tempfile.TemporaryDirectory() as d:
+        out = run(d, "row", "10", "r02")
+        assert not any(l.startswith("p. 10 ") for l in out)
+        assert any(l.startswith("p. 12 r05") for l in out)                      # through the words of r01, the neighbour
+        assert any(l.startswith("p. 40 r03") for l in out)                      # through the shape
+        assert run(d, "row", "99", "r01")[0] == "p. 99 r01 is not in the file"
+
+
+def test_a_word_search_puts_the_row_with_more_of_the_words_first():
+    with tempfile.TemporaryDirectory() as d:
+        out = [l for l in run(d, "words", "Bildung Negation") if l.startswith("p. ")]
+        assert out[0].startswith("p. 40 r04") and out[1].startswith("p. 41 r09")
+        assert run(d, "open", "40")[:2] == ["p. 40 r03 [M] " + ROWS[3][4], "p. 40 r04 [T] " + ROWS[4][4]]
+        assert "held back" in run(d, "open", "25")[0]
+
+
+def test_the_rows_file_is_made_from_the_units_and_a_reserved_page_stops_it():
+    import scholar_loop as SL
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(f"{d}/led/readers/c01/page010"); os.makedirs(f"{d}/led/readers/c01/page011")
+        json.dump([dict(reader="c01", pages=[dict(pid="page010", name="p010", number=10), dict(pid="page011", name="p011", number=11)])], open(f"{d}/led/readers/index.json", "w"))
+        open(f"{d}/led/readers/c01/page010/text.md", "w", encoding="utf-8").write("# Page 10, as it stands\n\nr00 | – | (not text)\n      note: page number\nr01 | T | 1:Die 2:Regel\nr02 | M | 1:$A \\to B$\n")
+        open(f"{d}/led/readers/c01/page011/text.md", "w", encoding="utf-8").write("r01 | T | 1:weiter\n")
+        rows = SL.search_rows([f"{d}/led"])
+        assert rows == [("c01", 10, "r01", "T", "1:Die 2:Regel"), ("c01", 10, "r02", "M", "1:$A \\to B$"), ("c01", 11, "r01", "T", "1:weiter")]
+        try:
+            SL.search_rows([f"{d}/led"], reserved={11}); raise SystemExit("a reserved page went through")
+        except AssertionError:
+            pass

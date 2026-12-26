@@ -1555,7 +1555,9 @@ def main():
     p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
     p.add_argument("--sections", default="a,c", help="sections of open_v3.md to build folders for; b = claims no program decides (kind argue, brief config/scholar_argue.md)")
-    p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
+    p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true")
+    p.add_argument("--search", help="a rows file made by `searchcorpus`: the folder gets tools/search.py and tools/lecture_rows.tsv"); p.add_argument("--brief", help="another brief of config/ as TASK.md"); p.set_defaults(f=cmd_nextturn)
+    p = sub.add_parser("searchcorpus"); p.add_argument("ledgers"); p.add_argument("out"); p.add_argument("--reserved", default=""); p.set_defaults(f=cmd_searchcorpus)
     p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
@@ -1858,6 +1860,36 @@ def next_items(path, sections=("a", "c")):
     return items
 
 
+def search_rows(ledgers, reserved=()):
+    """The rows of every page of the ledger units, as their readers were given them: (unit, page, row, layer, text),
+    in page order.  It is the file the search tool of a reader reads (config/scholar_search/search.py).  A page in
+    `reserved` stops the build: no such page may be in a unit."""
+    rows = []; seen = set()
+    for led in ledgers:
+        for x, rd in units(led):
+            for pg in x["pages"]:
+                n = pg["number"]; f = f"{rd}/{pg['pid']}/text.md"
+                assert n not in reserved, f"page {n} is reserved and stands in unit {x['reader']}"
+                if n in seen or not os.path.exists(f):
+                    continue
+                seen.add(n)
+                for l in open(f, encoding="utf-8", errors="replace"):
+                    m = re.match(r"(r\d+)\s*\|\s*(\S+)\s*\|\s*(.*)$", l.rstrip("\n"))
+                    if m and m.group(3).strip() not in ("", "(not text)"):
+                        rows.append((x["reader"], n, m.group(1), m.group(2), re.sub(r"\s+", " ", m.group(3).strip())))
+    return sorted(rows, key=lambda r: (r[1], r[2]))
+
+
+def cmd_searchcorpus(a):
+    """LEDGERS (comma-separated) -> OUT: the rows file of the search tool."""
+    rows = search_rows(a.ledgers.split(","), {int(x) for x in a.reserved.split(",") if x})
+    assert not os.path.exists(a.out), f"{a.out} exists"
+    with open(a.out, "w", encoding="utf-8") as f:
+        f.write("unit\tpage\trow\tlayer\ttext\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows))
+    by = collections.Counter(r[3] for r in rows)
+    print(f"pages: {len({r[1] for r in rows})}; rows: {len(rows)}; by layer: " + ", ".join(f"{k} {v}" for k, v in sorted(by.items())) + f"; rows with a formula: {sum('$' in r[4] for r in rows)}")
+
+
 def cmd_nextturn(a):
     """One folder for every open matter of a results reader (RES/open_v3.md, sections (a) = a place for the ink and
     (c) = a calculation nobody has made): DEST/readers/tNN with ITEM.md, the ledger readers' folders of the units
@@ -1899,7 +1931,9 @@ def cmd_nextturn(a):
         for u in us:
             shutil.copytree(next(rd for r, rd in where.values() if r == u), f"{d}/units/{u}", ignore=shutil.ignore_patterns("TASK.md", "NOTE.md", "__pycache__"))
         shutil.copytree(os.path.join(cfg, "scholar_tools"), f"{d}/tools", ignore=shutil.ignore_patterns("__pycache__"))
-        shutil.copy(os.path.join(cfg, "scholar_argue.md" if kind == "argue" else "scholar_next.md"), f"{d}/TASK.md")
+        shutil.copy(os.path.join(cfg, a.brief or ("scholar_argue.md" if kind == "argue" else "scholar_next.md")), f"{d}/TASK.md")
+        if a.search:                    # H63: the search tool and the rows of the whole manuscript as the units hold them
+            shutil.copy(os.path.join(cfg, "scholar_search", "search.py"), f"{d}/tools/search.py"); shutil.copy(a.search, f"{d}/tools/lecture_rows.tsv")
         if os.path.exists(f"{a.res}/lecture_v3.md"):
             shutil.copy(f"{a.res}/lecture_v3.md", f"{d}/lecture_v3.md")
         os.makedirs(f"{d}/tables")              # added after the first run (H45): readers had to take line numbers from the account
