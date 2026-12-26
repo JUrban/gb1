@@ -1,0 +1,72 @@
+{
+  "judges": {
+    "j_opus": {
+      "half_shorter": {
+        "controls": 3,
+        "outcomes": {
+          "C1": true,
+          "C2": true,
+          "N1": true,
+          "N2": false,
+          "P1": true,
+          "P2": true,
+          "P3": true
+        },
+        "qualified": true,
+        "signs_expected": 14,
+        "signs_found": 13
+      },
+      "half_union": {
+        "controls": 3,
+        "outcomes": {
+          "C1": true,
+          "C2": true,
+          "N1": true,
+          "N2": false,
+          "P1": true,
+          "P2": true,
+          "P3": true
+        },
+        "qualified": true,
+        "signs_expected": 14,
+        "signs_found": 13
+      }
+    },
+    "j_sonnet": {
+      "half_shorter": {
+        "controls": 3,
+        "outcomes": {
+          "C1": true,
+          "C2": true,
+          "N1": true,
+          "N2": false,
+          "P1": true,
+          "P2": true,
+          "P3": true
+        },
+        "qualified": true,
+        "signs_expected": 14,
+        "signs_found": 14
+      },
+      "half_union": {
+        "controls": 3,
+        "outcomes": {
+          "C1": true,
+          "C2": true,
+          "N1": true,
+          "N2": false,
+          "P1": true,
+          "P2": true,
+          "P3": true
+        },
+        "qualified": true,
+        "signs_expected": 14,
+        "signs_found": 13
+      }
+    }
+  },
+  "panel": {
+    "candidate_slots": 18,
+    "distinct_rows": 11
+  }
+}

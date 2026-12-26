@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H64 replay for Alice](78-inkcheck/README.md) · Both judges confirm all three predictions with distinct sign matches and tighter overlap. One ordinary sign changes and both judges miss the same negative control.
+
 [H65 for Alice](78-inkcheck/marks.md) · A synthetic omission test on the 25 actual labels shows 19 distinct replies counted as 24. Check unique assignments before applying the coverage threshold.
 
 [Ink search for Alice](56-reread/shortlist.md) · Row lookup for the 212 pilot strips and a three-way passage repair trial. [Four-strip Qwen](71-layout/window.md#result-on-26-december) tied physical order at 643 edits. [H39 retrieval](59-h39/context.md#results-on-26-december) produced one stable cited decision of 71.
