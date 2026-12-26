@@ -16742,3 +16742,53 @@ the expert transcription, 1,307 machine-read), 1,544 with a formula; none of the
 by hand, the adviser's example: the shape of two existential signs joined by "or", asked from p. 97, returns
 p. 74 r25, r26, r30 and p. 75 r05, r06 at the head of the list for elsewhere, and p. 93 r20, r21 (the lead the
 adviser calls false) as the nearby rows.  Whether readers use it, and to what effect, is H63, to be registered.
+
+## A correction, and H63 registered: a search with row names for the readers of hard matters (26 Dec 2026, 21:54 UTC)
+
+**Correction of the entry on note 75 above.**  I wrote that a reader of stage 8 or 8b "can cite another page
+only if it is in the folder or in its memory of the account".  That is wrong.  Every unit folder holds
+`whole.md`, the running text of the whole manuscript page by page, and the brief names it; the adviser's plan
+says so in its first lines.  What the folder lacks is the names of the rows outside the reader's own units, and
+any search by the shape of a formula.  The baseline, from the scorer (`nextscore` on the seven answers of H62,
+1929/30; the count is new in the scorer): of 121 steps, 9 cite a page outside the reader's own units, 5 of them
+with a row.  So the readers do go to the rest of the lecture, seldom.
+
+### H63 (registered before any folder is built)
+
+**Question.**  Does a search over the whole manuscript that returns rows (by words, by the shape of a formula;
+nearby pages and distant pages as two lists) change what a reader of a hard matter takes from the rest of the
+lecture, and do the rows it cites carry the steps?
+
+**Design.**  Three of the six matters of 1929/30 that have a hand proof in H62, drawn by
+`random.Random(63).sample` from g01 to g06: **g03, g04, g06**.  For each one fresh Opus reader with the folder of
+H62 plus `tools/search.py`, the rows file (119 pages, the six reserved pages in no unit and so not in it) and
+the brief section `config/scholar_search/READER.md`: before the first search the reader writes `first.md` (the
+claim, where the argument stops, the alternatives, what it expects elsewhere), and the tool does not run without
+it; the answer gets a section "What the search changed", one prediction about the ink that can be checked, and
+the strongest objection to itself.  The prompt of H62, 110 tool calls.  Then one Sonnet referee an answer, with
+the rows file and `config/scholar_search/REFEREE.md` on top of the referee brief of H62 (nine columns).  The
+answer of H62 on the same matter is the comparison: the same model, another draw, no tool.
+
+**Measured**, by `nextscore` and `refscore`: readers who call the tool, calls by kind, `first.md` there and
+unchanged between searches; steps that cite a page outside the reader's units, and those with a row; steps
+supplied; verdict word and certainty beside H62's; the referee's column "is it where the reader says" on the
+steps from other pages; the referee's sentence on whether a departure from `first.md` is carried by the rows.
+
+**Expectation.**  All three call the tool, three times or more.  Steps citing a page outside the units with a
+row: 3 in the three answers of H62 (g03 1, g04 0, g06 2); I expect 6 or more.  Supplied steps fall by less than
+a fifth (they were 3, 10 and 11): what the page does not name is mostly not in the lecture either.  The verdict
+word is the same as H62's in at least two of three.  The referee finds at least four in five of the cited rows
+where the reader says.
+
+**Decision rule.**  The tool and its brief section go into the folders of stages 8 and 8b (and into `tools/`
+of the unit readers at their next run) if at least two of three readers use it, the steps with a row from
+outside the units at least double, and the referee confirms four in five of them.  If readers do not use it,
+or the rows do not carry the steps, it stays an option, and I say so.
+
+**Limits.**  A use test: one draw a matter, three matters, no arm with the plain text only, so it cannot
+separate the tool from the difference between two draws except where the count without the tool is near zero.
+It is not the adviser's three-arm design (frozen first doubt, randomised passage groups, planted wrong readings,
+pages without a parallel); of that design it keeps the frozen first view, the ink prediction, the objection and
+the fresh check of every cited row.  No reading is scored: rows outside the units have no photograph in the
+folder.  Cost: about 0.5 million Opus and 0.35 million Sonnet tokens.  It runs after the rounds of H62 on 1927
+and 1934, two readers at a time.

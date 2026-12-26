@@ -82,3 +82,40 @@ def test_the_rows_file_is_made_from_the_units_and_a_reserved_page_stops_it():
             SL.search_rows([f"{d}/led"], reserved={11}); raise SystemExit("a reserved page went through")
         except AssertionError:
             pass
+
+
+def test_the_tool_waits_for_the_first_view_where_the_folder_asks_for_it():
+    import shutil
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(f"{d}/tools"); shutil.copy(os.path.join(HERE, "config", "scholar_search", "search.py"), f"{d}/tools/search.py")
+        shutil.copy(corpus(d), f"{d}/tools/lecture_rows.tsv"); open(f"{d}/tools/NEED_FIRST", "w").write("x")
+        sp = importlib.util.spec_from_file_location("search_in_folder", f"{d}/tools/search.py"); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            assert T.main(["words", "Negation"]) is None                       # no first.md: refused, and the refusal is logged
+        assert "first.md" in buf.getvalue() and open(f"{d}/search_log.tsv").read().startswith("refused\twords")
+        open(f"{d}/first.md", "w").write("too short")
+        with contextlib.redirect_stdout(io.StringIO()):
+            assert T.main(["words", "Negation"]) is None
+        open(f"{d}/first.md", "w").write("The claim, the stop, the alternatives. " * 10)
+        with contextlib.redirect_stdout(io.StringIO()):
+            assert T.main(["words", "Negation"]) is not None
+        last = open(f"{d}/search_log.tsv").read().strip().split("\n")[-1].split("\t")
+        assert last[0] == "words" and len(last[5]) == 12                        # the call carries the mark of first.md as it was
+
+
+def test_the_folder_builders_and_the_scorer_know_the_search():
+    import scholar_loop as SL, argparse, collections
+    src = open(os.path.join(HERE, "scripts", "scholar_loop.py"), encoding="utf-8").read()
+    assert 'open(f"{d}/tools/NEED_FIRST", "w")' in src and "scholar_search" in src and "REFEREE.md" in src
+    for f in ("READER.md", "REFEREE.md", "search.py"):
+        assert os.path.exists(os.path.join(HERE, "config", "scholar_search", f))
+    assert not os.path.exists(os.path.join(HERE, "config", "scholar_tools", "search.py"))     # folders of other rounds do not get it
+
+
+def test_pages_a_step_names_are_read_with_their_rows():
+    import scholar_loop as SL
+    assert SL.cited_pages("from the lecture (p074 r26)") == [(74, True)]
+    assert SL.cited_pages("from the lecture (pp. 95-97)") == [(95, False), (96, False), (97, False)]
+    assert SL.cited_pages("p125 r04-r07 ; from the lecture (page 111)") == [(125, True), (111, False)]
+    assert SL.cited_pages("supplied") == []

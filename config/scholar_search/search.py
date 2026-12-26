@@ -14,7 +14,7 @@ away; with `words` and `formula` give `--from PAGE`), and rows ELSEWHERE.  A nea
 a distant one is where a rule was introduced.  `-n` sets how many rows a list shows (8).  Each call is written to
 `search_log.tsv` in your folder, so that it can be counted afterwards which of your citations came from a search.
 """
-import argparse, collections, math, os, re, sys
+import argparse, collections, hashlib, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STOP = set("""der die das des den dem ein eine einer einen einem eines und oder aber auch nicht ist sind war wird werden wir man es er sie
@@ -134,6 +134,13 @@ class Corpus:
 def main(argv=None, corpus=None, folder=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); ap.add_argument("what", choices=("row", "words", "formula", "open")); ap.add_argument("args", nargs="+")
     ap.add_argument("--from", dest="page", type=int); ap.add_argument("-n", type=int, default=8); a = ap.parse_args(argv)
+    top = folder or os.path.dirname(HERE); first = os.path.join(top, "first.md"); mark = ""
+    if os.path.exists(os.path.join(HERE, "NEED_FIRST")):          # a reader writes down its first view before it searches
+        body = open(first, encoding="utf-8", errors="replace").read() if os.path.exists(first) else ""
+        if len(body.strip()) < 300:
+            print("Write first.md first (the claim as you read it, where the argument stops, the alternatives, what you expect elsewhere; at least 300 characters).  See TASK.md.")
+            _log(top, ["refused", a.what, "", "", "", ""]); return None
+        mark = hashlib.sha256(body.encode()).hexdigest()[:12]
     C = Corpus(corpus or os.path.join(HERE, "lecture_rows.tsv")); out = []; near = far = 0
     if a.what == "open":
         p = int(a.args[0]); lo, hi = (a.args[1], a.args[2]) if len(a.args) >= 3 else ("", "~")
@@ -169,12 +176,16 @@ def main(argv=None, corpus=None, folder=None):
         q = shape(" ".join(a.args)); out.append("# rows with a formula of the shape: " + " ".join(q))
         near, far = C.show(C.by_shape(q), a.page, a.n, out)
     print("\n".join(out))
+    _log(top, [a.what, " ".join(a.args), str(a.page or ""), str(near), str(far), mark])
+    return out
+
+
+def _log(top, fields):
     try:
-        with open(os.path.join(folder or os.path.dirname(HERE), "search_log.tsv"), "a", encoding="utf-8") as f:
-            f.write("\t".join([a.what, " ".join(a.args), str(a.page or ""), str(near), str(far)]) + "\n")
+        with open(os.path.join(top, "search_log.tsv"), "a", encoding="utf-8") as f:
+            f.write("\t".join(fields) + "\n")
     except OSError:
         pass
-    return out
 
 
 if __name__ == "__main__":

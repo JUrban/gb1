@@ -1934,6 +1934,9 @@ def cmd_nextturn(a):
         shutil.copy(os.path.join(cfg, a.brief or ("scholar_argue.md" if kind == "argue" else "scholar_next.md")), f"{d}/TASK.md")
         if a.search:                    # H63: the search tool and the rows of the whole manuscript as the units hold them
             shutil.copy(os.path.join(cfg, "scholar_search", "search.py"), f"{d}/tools/search.py"); shutil.copy(a.search, f"{d}/tools/lecture_rows.tsv")
+            open(f"{d}/tools/NEED_FIRST", "w").write("the search runs once first.md is written\n")
+            with open(f"{d}/TASK.md", "a", encoding="utf-8") as f:
+                f.write(open(os.path.join(cfg, "scholar_search", "READER.md"), encoding="utf-8").read())
         if os.path.exists(f"{a.res}/lecture_v3.md"):
             shutil.copy(f"{a.res}/lecture_v3.md", f"{d}/lecture_v3.md")
         os.makedirs(f"{d}/tables")              # added after the first run (H45): readers had to take line numbers from the account
@@ -1964,6 +1967,15 @@ def cmd_nextturn(a):
     if a.show:
         for x in index:
             print(x["reader"], x["kind"], f"({x['section']}){x['number']}", ",".join(x["units"]), x["pages"])
+
+
+def cited_pages(text):
+    """The pages a step names, each with whether a row is named with it: `p074 r26`, `pp. 95-97`, `page 111`."""
+    out = []
+    for m in re.finditer(r"\bpp?\.?\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?((?:\s*,?\s*r\d+(?:\s*[-–]\s*r?\d+)?)?)", text):
+        lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) and 0 < int(m.group(2)) - lo < 12 else lo
+        out += [(n, bool(m.group(3).strip())) for n in range(lo, hi + 1)]
+    return out + [(int(m.group(1)), False) for m in re.finditer(r"\bpages?\s+(\d{1,3})", text)]
 
 
 def cmd_nextscore(a):
@@ -2012,6 +2024,22 @@ def cmd_nextscore(a):
                 T[f"{k}: steps said to be on the page that name no row"] += cat.startswith("on the page") and not re.search(r"r\d", r[1])
                 how = r[5].lower()
                 T[f"{k}: steps checked: " + ("by program" if "program" in how or re.search(r"\bk\d", how) else "by hand" if "hand" in how else "not checked" if "not" in how else "another wording")] += 1
+        if k == "argue" and os.path.isdir(f"{d}/units") and os.path.exists(f"{d}/steps.tsv"):       # what the answer takes from pages outside its own units
+            mine = {int(m.group(1)) for u in os.listdir(f"{d}/units") for f in os.listdir(f"{d}/units/{u}") if (m := re.match(r"page(\d+)$", f))}
+            for r in (l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace")):
+                if len(r) >= 4:
+                    cp = [(n, w) for n, w in cited_pages(r[1] + " ; " + r[3]) if n not in mine]
+                    T[f"{k}: steps that cite a page outside the reader's units"] += bool(cp); T[f"{k}: steps that cite a page outside the reader's units, with a row"] += any(w for _, w in cp)
+        if os.path.exists(f"{d}/tools/search.py"):                 # H63: the search tool in the folder
+            log = [l.rstrip("\n").split("\t") for l in open(f"{d}/search_log.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/search_log.tsv") else []
+            T[f"{k}: search: readers with the tool"] += 1; T[f"{k}: search: readers who called it"] += bool([l for l in log if l[0] != "refused"])
+            T[f"{k}: search: readers with first.md"] += os.path.exists(f"{d}/first.md")
+            for l in log:
+                T[f"{k}: search: calls: {l[0]}"] += 1
+            marks = {l[5] for l in log if len(l) > 5 and l[0] != "refused" and l[5]}
+            T[f"{k}: search: readers whose first.md changed between searches"] += len(marks) > 1
+            lec = [r for r in (l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace")) if len(r) >= 4 and "lecture" in r[3].lower()] if os.path.exists(f"{d}/steps.tsv") else []
+            T[f"{k}: search: steps from the lecture that name a row"] += sum(bool(re.search(r"p\.?\s*\d+\s*,?\s*r\d+", r[3] + " " + r[1])) for r in lec)
         each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
     rfolders = a.referee.split(",") if a.referee else []        # several folders (one a referee model): every one must have a verdict
@@ -2097,6 +2125,14 @@ def cmd_referee(a):
             if f.endswith((".py", ".txt", ".json", ".png")) and f != "done.txt" and os.path.getsize(f"{src}/{f}") < 3_000_000:
                 shutil.copy(f"{src}/{f}", f"{d}/proof/{f}")
         shutil.copy(os.path.join(cfg, brief), f"{d}/TASK.md")
+        if os.path.exists(f"{d}/tools/search.py"):      # the reader had the search (H63): the referee has it too, and sees what the reader wrote before searching
+            if os.path.exists(f"{d}/tools/NEED_FIRST"):
+                os.remove(f"{d}/tools/NEED_FIRST")
+            for f in ("first.md", "search_log.tsv"):
+                if os.path.exists(f"{src}/{f}"):
+                    shutil.copy(f"{src}/{f}", f"{d}/proof/{f}")
+            with open(f"{d}/TASK.md", "a", encoding="utf-8") as f:
+                f.write(open(os.path.join(cfg, "scholar_search", "REFEREE.md"), encoding="utf-8").read())
 
     for x in idx:
         src = f"{a.next}/readers/{x['reader']}"
