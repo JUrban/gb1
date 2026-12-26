@@ -152,3 +152,15 @@ answers, another model or the edited revisions of neighbouring pages.
 These are contextual readings within the same Astra pipeline. Session
 boundaries may affect both stages. The primary comparison still uses
 only the first diplomatic layer against strict local readings.
+
+[Contextual recording helper](context_record.py) · [Synthetic checks](test_context_record.py)
+
+The helper applies explicit, reader-supplied changes to the first
+reading. It records the reviewed regions, page assessment, contextual
+source hashes, any added regions with image coordinates and insertion
+points, and the original physical addresses. Supplemental regions
+stay in a separate list. Context can support a conjecture without
+changing the diplomatic text. The helper also replays an unchanged
+review, checks its parent and refuses to replace a saved revision.
+Validation checks structure and file identity. Readers must still
+visually check the manuscript. This helper has no generation path.
