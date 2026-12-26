@@ -1,0 +1,85 @@
+{
+  "binding": {
+    "damaged bar": {
+      "became tautology": 0,
+      "changed function": 0,
+      "changed parse": 0,
+      "lost tautology": 0,
+      "total": 366
+    },
+    "damaged letter": {
+      "became tautology": 0,
+      "changed function": 0,
+      "changed parse": 0,
+      "lost tautology": 0,
+      "total": 307
+    },
+    "damaged sign": {
+      "became tautology": 0,
+      "changed function": 12,
+      "changed parse": 29,
+      "lost tautology": 0,
+      "total": 298
+    },
+    "eligible tautologies": {
+      "became tautology": 0,
+      "changed function": 0,
+      "changed parse": 0,
+      "lost tautology": 0,
+      "total": 113
+    },
+    "parsed": {
+      "became tautology": 1,
+      "changed function": 2,
+      "changed parse": 2,
+      "lost tautology": 0,
+      "total": 736
+    }
+  },
+  "local comparisons": {
+    "7": {
+      "14": {
+        "as given": true,
+        "forced edit": false
+      },
+      "15": {
+        "as given": true,
+        "forced edit": false
+      },
+      "6": {
+        "as given": true,
+        "forced edit": false
+      },
+      "edits agree with each other": true
+    },
+    "default": {
+      "10.13 same as 10.12 first": false,
+      "14.05 antecedent same as 14.06": false,
+      "14.05 antecedent same as forced 14.06 edit": false,
+      "14.05 counterexample": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false
+      },
+      "14.05 tautology": false,
+      "14.06 same as 14.08 antecedent": true
+    },
+    "or first": {
+      "10.13 same as 10.12 first": true,
+      "14.05 antecedent same as 14.06": true,
+      "14.05 antecedent same as forced 14.06 edit": false,
+      "14.05 counterexample": null,
+      "14.05 tautology": true,
+      "14.06 same as 14.08 antecedent": true
+    }
+  },
+  "unplanted large nonidentities": {
+    "any": 18,
+    "any broader": 22,
+    "single": 9,
+    "single broader": 6,
+    "single loses uniqueness": 3,
+    "total": 104
+  }
+}
