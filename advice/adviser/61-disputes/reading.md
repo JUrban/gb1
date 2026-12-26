@@ -1,0 +1,3 @@
+# Readings before using the evaluator
+
+[One row](row.json). Null means leave open. The past participle *gewonnen* in 44 needs more context. I expect a singular subject in 37 and 41 but a coordinated or polite plural in 4. In 29 *unsere* makes grammatical sense where *der* would need a different construction. In 1 I guessed a plural heading, allowing an unexpressed article as a competing reading. The two formulas in 16 and 19 suggest the same nominalized *Sein*. I cannot identify the number of a formula from a trailing 3 alone. I know some rows including ones on the Hertz passage from prior work. The predictions have no page identifiers or true readings attached. The [generator](panel61.py) presents 60 slots including controls.
