@@ -13875,3 +13875,104 @@ Restored 50 % and more: **the ledger is a fixed stage for formula rows**, and a 
 by calculation and shown in the ink*.  The second half of that mark is one family's testimony.  On pages without a
 transcription the ledger does not improve agreement with a key (c); its products there are the proofs, the faults
 on the paper and the column that separates required repairs from merely allowed ones.
+
+## H43 result: three tables of results.  H45 registered: the tables' own agenda goes round once more (26 Dec 2026, 13:13)
+
+### H43, as `resultscore` prints it
+
+Three results readers, one a manuscript (143,688, 364,684 and 134,758 tokens; logs without a path outside the
+folder).  The 1927 and 1934 tables I know by these counts only.
+
+| | 1929/30 | 1927 | 1934 |
+|---|---:|---:|---:|
+| results | 294 | 237 | 196 |
+| proved on the page | 104 | 83 | 80 |
+| proved on the page with a repair | 89 | 25 | 20 |
+| stated, proof supplied by a reader | 73 | 53 | 54 |
+| stated, tested only | 8 | 49 | 25 |
+| stated, not checked | 2 | 12 | 6 |
+| fails as written | 11 | 11 | 5 |
+| left open by the page | 7 | 4 | 6 |
+| ledger lines cited (all exist) | 1,629 | 1,210 | 272 |
+| statements given in checker syntax, all read | 138 | 51 | 102 |
+| of these propositional and called proved: an identity | 40 of 40 | 10 of 10 | 22 of 22 |
+| faults on the paper | 55 | 44 | 41 |
+| the same, computed a second time by the results reader | 45 | 40 | 38 |
+| corrections of the lecture account | 22 | 22 | 29 |
+| matters across units | 70 | 50 | 53 |
+| of these: agree / one unit right / both stand / open | 64 / 3 / 1 / 2 | 41 / 0 / 5 / 4 | 49 / 1 / 2 / 1 |
+| the reader's own checks on my rerun, PASS | 109 | 60 | 94 |
+| results called proved without a repair that cite a FAIL line | 2 | 7 | 3 |
+
+Against the registration (1929/30): 150 to 300 results expected, 294 found; cited lines exist, expected 95 % and
+more, found all; every propositional statement called proved an identity: 40 of 40; faults on the paper expected
+20 to 50, found 55.  Neither condition of the decision rule for "draft" is met: **the table is published as the
+table of results.**
+
+What that does not cover, and goes into the report with it:
+
+* "Proved on the page" follows the unit ledgers' verdicts.  The results reader did not prove the results again one
+  by one (it says so) and I have checked no statement.  The prose statements are one reader's.
+* 2, 7 and 3 results are called proved without a repair and cite a ledger line that fails.  The two of 1929/30 I
+  looked at: one cites a line "holds with a change" (so it belongs under "with a repair"), the other a fault on
+  the paper that concerns a neighbouring formula.  The label is the reader's; the count is in the table above.
+* The 1934 reader cites 272 ledger lines for 196 results where the others cite five a result; it rests each
+  result on fewer lines, which makes its table thinner evidence, not wrong.
+* Three readers independently added the remark that the brief speaks of three traps of the checker where the file
+  names four (mended), and one that the brief has no verdict for "right, but can be sharpened" (added).
+
+The faults on the paper are the most checkable product: 123 of 140 computed twice, by the unit's ledger reader
+and by the results reader, who is of the same family and had the first one's program before it.
+
+### H43b registered: is the table reproducible?
+
+One more results reader for 1929/30, from a folder built by the same command, without the first one's output.
+Compared by `scholar_loop.py resultscompare` (written before the reader is started; a fault is "the same" when
+the two tables name the same page and a common row, or the same page where one names no row).
+
+Expectation: the number of results within a quarter of 294 (220 to 370); of the first table's 55 faults on the
+paper, 60 % and more also in the second; of the second table's faults, 60 % and more also in the first.
+Decision: where less than half of one table's faults are in the other, the list of faults is published as
+"found by one reader" with those found twice marked; otherwise both tables are published and the faults found
+twice form the list.
+
+### H45: the next turn
+
+Each results reader ends with `open_v3.md`: (a) places where only a look at the ink can decide and the
+mathematics depends on it, (b) claims no program of this kind decides, (c) what a next round should compute.
+The 1929/30 list has 11 items under (a) and 14 under (c): an independence that is claimed and nobody tabulated,
+a derivation that was found only with an axiom the page does not name, a theorem tested on 300 samples that wants
+an induction.  This is the loop's own agenda, written by the stage that saw everything, and so far nobody has
+run it.  It is also the first stage in which a reader is given **one question** and the whole budget for it.
+
+**Design.**  `scholar_loop.py nextturn RES DEST --ledgers … --broad 5`: one folder for each item of (a) and (c)
+that names at most five pages and at least one page of a unit; the folder holds the item with the lines of the
+tables it cites, the ledger readers' folders of at most two units (pages, photographs, first reader, ledger,
+programs), the account, the checker.  Brief `config/scholar_next.md`: a `compute` item is to be carried as far
+as it goes (finite cases completely, a derivation checked step by step by program, an independence by a model
+confirmed in both halves, an induction by hand with every calculation checked, a false statement by a
+countermodel and then a look at the ink); an `ink` item first says what each reading would mean for the results
+and then looks.  Hand-in: `answer.md`, `checks/run_all.py`, one line of `verdict.tsv` (verdict, certainty, how
+established, result lines whose status changes), `changes.tsv` where a reading is at stake.  Scorer:
+`nextscore --rerun`.  1929/30: every eligible item.  1927 and 1934: every compute item and up to six ink items;
+I see those by counts only, and the 1934 folders stay under `data/ms1934`.  The held-back pages of 1929/30 are in
+no folder (the item that asks for them is dropped by the page rule).  About 55 readers, at most 40 at a time,
+about 6 million tokens expected.
+
+**Expectation.**  Compute items: a proof or a refutation that my rerun reproduces for 40 to 60 %; "partly" or
+"not reached" for the rest (several items ask for inductions or for statements about all models).  At least a
+third of the compute items change the status of a line of the table of results.  Ink items: one reading at
+certainty 85 and more for about half; these readers are of the family that read the place before, so an answer
+here is a second reading of that family and is marked so.  At least two compute items come back **refuted**: a
+claim of the page, or of an earlier reader, that does not hold.
+
+**Decision rule.**  If a third or more of the compute items come back proved or refuted with every check passing
+on my rerun, the agenda turn becomes the last stage of the pipeline, and the tables of results are amended by
+script from the verdict lines (the amendment marked with the reader).  If fewer, the agendas are published as
+lists and the stage is described as tried.  Ink items do not change the table whatever they say; they go to the
+doubts list as "asked from the table of results".
+
+**Known in advance.**  The item texts are prose; the page rule that chooses the units reads page numbers out of
+them and may give a reader a folder without the axioms it needs (the running text of the manuscript is in every
+unit folder).  A reader that needs a third unit says so.  The proof of an induction "by hand" is checked by
+nobody but its writer; the verdict `proved by hand` is counted apart from `proved`.

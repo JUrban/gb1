@@ -722,6 +722,17 @@ def cmd_maskfscore(a):
             if got and got[0]["verdict"] == "open":
                 T["entered as open"] += 1
             each.append(dict(x, reader=r, result=res, second=res2, keykind=keykind, reading=new, certainty=cert, differ=d))
+    if a.other and os.path.exists(f"{a.other}/maskfscore.json"):     # the same hidden formulas read by another arm
+        arrow = lambda z: re.sub(r"\\(to|rightarrow)(?![A-Za-z])", r"\\seq", z)
+        body = lambda z: (re.search(r"\$([^$]+)\$", z or "") or re.match(r"(.*)", z or "")).group(1).strip()
+        O = {(x["reader"], x["pid"], x["token"]): x for x in json.load(open(f"{a.other}/maskfscore.json"))["each"]}
+        for x in each:
+            y = O.get((x["reader"], x["pid"], x["token"]))
+            if not y or not x["reading"] or not y["reading"]:
+                T["two arms | one of them wrote nothing"] += 1; continue
+            same = fnorm(arrow(body(x["reading"]))) == fnorm(arrow(body(y["reading"])))
+            key = x["second"] == "the same sign for sign", y["second"] == "the same sign for sign"
+            T["two arms | " + ("the same formula" if same else "two formulas") + " | " + ("both as the transcription" if all(key) else "one as the transcription" if any(key) else "neither as the transcription")] += 1
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(counts=dict(T), each=each), open(f"{a.out}/maskfscore.json", "w"), indent=1, ensure_ascii=False)
@@ -1511,7 +1522,12 @@ def main():
     p.add_argument("--plain", required=True); p.add_argument("--ledger"); p.add_argument("--md"); p.add_argument("--tsv"); p.set_defaults(f=cmd_doubts)
     p = sub.add_parser("results"); p.add_argument("syn"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--note"); p.set_defaults(f=cmd_results)
     p = sub.add_parser("resultscore"); p.add_argument("dest"); p.set_defaults(f=cmd_resultscore)
-    p = sub.add_parser("maskfscore"); p.add_argument("out"); p.set_defaults(f=cmd_maskfscore)
+    p = sub.add_parser("maskfscore"); p.add_argument("out"); p.add_argument("--other", help="the folder of another arm, scored before"); p.set_defaults(f=cmd_maskfscore)
+    p = sub.add_parser("resultscompare"); p.add_argument("a"); p.add_argument("b"); p.set_defaults(f=cmd_resultscompare)
+    p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
+    p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
+    p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
 
@@ -1694,12 +1710,12 @@ def cmd_resultscore(a):
         return [c + ["-"] * (n - len(c)) for c in ([x.strip() for x in l.rstrip("\n").split("\t")] for l in open(p, encoding="utf-8", errors="replace")) if len(c) >= 3] if os.path.exists(p) else []
     for c in rows("results.tsv", 9):
         st = c[6].lower(); st = next((k for k in ("proved on the page with a repair", "proved on the page", "stated, proof supplied", "stated, tested only", "stated, not checked", "fails as written", "left open") if st.startswith(k)), "other status")
-        T["results"] += 1; T[f"results: {st}"] += 1; cited = [(m.group(1), i) for m in re.finditer(r"(\w+):\s*((?:L\d+[a-z]?[,\s]*)+)", c[7]) for i in re.findall(r"L\d+[a-z]?", m.group(2))]
+        T["results"] += 1; T[f"results: {st}"] += 1; nofail = len(T); cited = [(m.group(1), i) for m in re.finditer(r"(\w+):\s*((?:L\d+[a-z]?[,\s]*)+)", c[7]) for i in re.findall(r"L\d+[a-z]?", m.group(2))]
         T["results that cite no ledger line"] += not cited
         for r, i in cited:
             T["ledger lines cited"] += 1; T["ledger lines cited: " + ("no such line" if i not in led.get(r, {}) else led[r][i])] += 1
             if st.startswith("proved on the page") and led.get(r, {}).get(i) == "FAIL":
-                T["cited as proved, FAIL in the ledger"] += 1
+                T["FAIL lines cited by a result called proved " + ("with a repair" if "repair" in st else "on the page, without a repair")] += 1
         if c[5] not in ("-", ""):
             T["statements in checker syntax"] += 1
             try:
@@ -1727,6 +1743,164 @@ def cmd_resultscore(a):
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(T), open(f"{a.dest}/resultscore.json", "w"), indent=1, sort_keys=True)
+
+
+def cmd_resultscompare(a):
+    """Two tables of results of one lecture, made by two readers who did not see each other's work: results a unit
+    and by status, and the faults on the paper of each that the other has too (the same page and a common row, or
+    the same page where one of them names no row)."""
+    def rows(d, f, n):
+        p = f"{d}/{f}"
+        return [c + ["-"] * (n - len(c)) for c in ([x.strip() for x in l.rstrip("\n").split("\t")] for l in open(p, encoding="utf-8", errors="replace")) if len(c) >= 3] if os.path.exists(p) else []
+    T = collections.Counter(); R = [rows(d, "results.tsv", 9) for d in (a.a, a.b)]; S = [rows(d, "slips.tsv", 10) for d in (a.a, a.b)]
+    units = sorted({c[1] for r in R for c in r})
+    per = [collections.Counter(c[1] for c in r) for r in R]
+    T["results, first table"] = len(R[0]); T["results, second table"] = len(R[1])
+    T["units where the two counts differ by more than half of the larger"] = sum(abs(per[0][u] - per[1][u]) > max(per[0][u], per[1][u]) / 2 for u in units)
+    pagerows = lambda c: ({int(x) for x in re.findall(r"\d+", c[2])}, {int(x) for x in re.findall(r"r(\d+)", c[3])})
+    def has(c, other):
+        pg, rw = pagerows(c)
+        return any(pg & p2 and (not rw or not r2 or any(abs(x - y) <= 1 for x in rw for y in r2)) for p2, r2 in map(pagerows, other))
+    for i, name in ((0, "first"), (1, "second")):
+        T[f"faults on the paper, {name} table"] = len(S[i])
+        for c in S[i]:
+            both = has(c, S[1 - i]); T[f"faults of the {name} table that the other has too"] += both
+            T[f"faults of the {name} table | {c[4].lower()[:28]} | " + ("in both" if both else "in this one only")] += 1
+            T[f"faults of the {name} table | {c[7].lower()[:28]} | " + ("in both" if both else "in this one only")] += 1
+    for f, name in (("corrections.tsv", "corrections"), ("cross.tsv", "matters across units")):
+        T[f"{name}, first table"] = len(rows(a.a, f, 5)); T[f"{name}, second table"] = len(rows(a.b, f, 5))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.b}/resultscompare.json", "w"), indent=1, sort_keys=True)
+
+
+NEXT_ELEM = r"\d{1,3}(?:\s*,?\s*r\d+(?:\.\d+)?(?:\s*[-–]\s*r?\d+(?:\.\d+)?)?(?:\s+and\s+r\d+(?:\.\d+)?)?)?(?:\s*\([^)]*\))?"
+NEXT_LIST = re.compile(r"(?i)\b(?:pages?|pp?\.?)\s*(" + NEXT_ELEM + r"(?:\s*(?:,|;|and|to|with|[-–])\s*" + NEXT_ELEM + r")*)")
+
+
+def next_pages(text):
+    """The page numbers an item of open_v3.md names, in order of first mention."""
+    out = []
+    for m in NEXT_LIST.finditer(text):
+        z = re.sub(r"\([^)]*\)", " ", m.group(1)); z = re.sub(r"r\d+(?:\.\d+)?(?:\s*[-–]\s*r?\d+(?:\.\d+)?)?", " ", z)
+        for a, b in re.findall(r"(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?", z):
+            rng = range(int(a), int(b) + 1) if b and 0 < int(b) - int(a) <= 5 else [int(a)] + ([int(b)] if b else [])
+            out += [n for n in rng if n not in out]
+    return out
+
+
+def next_items(path):
+    """open_v3.md -> [(section letter, number, text)] for the sections (a) and (c): numbered paragraphs or the rows of
+    a table."""
+    sec = None; items = []
+    for l in open(path, encoding="utf-8", errors="replace").read().split("\n"):
+        m = re.match(r"##\s*\(([a-z])\)", l)
+        if m:
+            sec = m.group(1); continue
+        if sec not in ("a", "c") or not l.strip():
+            continue
+        if re.match(r"\d+\.\s", l) or (l.startswith("|") and not re.match(r"\|\s*-{2,}", l) and not re.match(r"\|\s*(place|page\s*\|)", l, re.I) and re.search(r"\d", l)):
+            items.append([sec, sum(1 for i in items if i[0] == sec) + 1, l.strip()])
+        elif items and items[-1][0] == sec and not l.startswith("#"):
+            items[-1][2] += "\n" + l.strip()
+    return items
+
+
+def cmd_nextturn(a):
+    """One folder for every open matter of a results reader (RES/open_v3.md, sections (a) = a place for the ink and
+    (c) = a calculation nobody has made): DEST/readers/tNN with ITEM.md, the ledger readers' folders of the units
+    whose pages the item names (units/UNIT), the account, the checker, and the brief config/scholar_next.md."""
+    here = os.path.dirname(os.path.abspath(__file__)); cfg = os.path.join(os.path.dirname(here), "config")
+    where = {}; pages_of = {}
+    for led in a.ledgers.split(","):
+        for x, rd in units(led):
+            if os.path.exists(f"{rd}/ledger.tsv"):
+                pages_of[x["reader"]] = [p["number"] for p in x["pages"]]
+                for p in x["pages"]:
+                    where.setdefault(p["number"], (x["reader"], rd))
+    tab = {f: [l.rstrip("\n") for l in open(f"{a.res}/{f}", encoding="utf-8", errors="replace")] if os.path.exists(f"{a.res}/{f}") else [] for f in ("results.tsv", "slips.tsv", "cross.tsv")}
+    T = collections.Counter(); index = []; os.makedirs(f"{a.dest}/readers", exist_ok=True); per = collections.Counter()
+    for sec, num, text in next_items(f"{a.res}/open_v3.md"):
+        kind = "ink" if sec == "a" else "compute"; T[f"items, {kind}"] += 1
+        pages = next_pages(text); inside = [p for p in pages if p in where]
+        us = []
+        for p in inside:
+            if where[p][0] not in us:
+                us.append(where[p][0])
+        if not inside:
+            T[f"{kind}: skipped, names no page of a unit"] += 1; continue
+        if len(pages) > a.broad:
+            T[f"{kind}: skipped, names more than {a.broad} pages"] += 1; continue
+        if per[kind] >= (a.max_ink if kind == "ink" else a.max_compute):
+            T[f"{kind}: skipped, over the number asked for"] += 1; continue
+        per[kind] += 1; us = us[:a.maxunits]; name = f"{a.prefix}{len(index) + 1:02d}"; d = f"{a.dest}/readers/{name}"
+        os.makedirs(f"{d}/units"); os.makedirs(f"{d}/checks")
+        for u in us:
+            shutil.copytree(next(rd for r, rd in where.values() if r == u), f"{d}/units/{u}", ignore=shutil.ignore_patterns("TASK.md", "NOTE.md", "__pycache__"))
+        shutil.copytree(os.path.join(cfg, "scholar_tools"), f"{d}/tools", ignore=shutil.ignore_patterns("__pycache__"))
+        shutil.copy(os.path.join(cfg, "scholar_next.md"), f"{d}/TASK.md")
+        if os.path.exists(f"{a.res}/lecture_v3.md"):
+            shutil.copy(f"{a.res}/lecture_v3.md", f"{d}/lecture_v3.md")
+        ids = set()
+        for pre, x, y in re.findall(r"\b([RSX])(\d{2,3})(?:\s*[-–]\s*[RSX]?(\d{2,3}))?", text):
+            for n in (range(int(x), int(y) + 1) if y and 0 < int(y) - int(x) <= 12 else [int(x)]):
+                ids.add((pre, n))
+        cited = {f: [l for l in tab[f] if (m := re.match(r"([RSX])0*(\d+)\t", l)) and (m.group(1), int(m.group(2))) in ids] for f in tab}
+        have = [p for p in pages if p in where and where[p][0] in us]
+        body = [f"# Your item", "", f"kind: {kind}", f"from: section ({sec}), number {num} of the results reader's list of what is still open",
+                "units in your folder: " + "; ".join(f"{u} (pages {', '.join(map(str, pages_of[u]))})" for u in us),
+                "pages the item names that are in your folder: " + (", ".join(map(str, have)) or "none"),
+                "pages it names that are not in your folder (held back, or in a unit that was not copied): " + (", ".join(str(p) for p in pages if p not in have) or "none"),
+                "", "## The item, as the results reader wrote it", "", text, "", "## The lines it cites", ""]
+        for f, head in (("results.tsv", "id, unit, pages, title, statement, statement for the checker, status, ledger lines, note"),
+                        ("slips.tsv", "faults on the paper"), ("cross.tsv", "matters across units")):
+            if cited[f]:
+                body += [f"### {f} ({head})", ""] + ["    " + l for l in cited[f]] + [""]
+        open(f"{d}/ITEM.md", "w", encoding="utf-8").write("\n".join(body) + "\n")
+        index.append(dict(reader=name, kind=kind, section=sec, number=num, units=us, pages=have, cited=sorted(f"{p}{n:03d}" for p, n in ids)))
+        T[f"{kind}: folders"] += 1; T[f"{kind}: folders with {len(us)} unit{'s' if len(us) > 1 else ''}"] += 1; T[f"{kind}: lines cited that were found"] += sum(map(len, cited.values()))
+    json.dump(index, open(f"{a.dest}/readers/index.json", "w"), indent=1)
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    if a.show:
+        for x in index:
+            print(x["reader"], x["kind"], f"({x['section']}){x['number']}", ",".join(x["units"]), x["pages"])
+
+
+def cmd_nextscore(a):
+    """What the readers of the open matters handed in: verdicts by kind, how established, result lines whose status
+    changes, readings at stake, and with --rerun what checks/run_all.py prints now."""
+    T = collections.Counter(); each = []
+    for x in json.load(open(f"{a.dest}/readers/index.json")):
+        d = f"{a.dest}/readers/{x['reader']}"; k = x["kind"]; T[f"{k}: readers"] += 1
+        if not os.path.exists(f"{d}/done.txt"):
+            T[f"{k}: not handed in"] += 1; continue
+        c = []
+        if os.path.exists(f"{d}/verdict.tsv"):
+            c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/verdict.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
+        c += ["-"] * (8 - len(c)); verdict = c[1].lower().strip("`* ") or "-"; cert = int(m.group()) if (m := re.search(r"\d+", c[2])) else -1
+        T[f"{k}: verdict: {verdict[:40]}"] += 1; T[f"{k}: how established: {c[3].lower()[:40]}"] += 1
+        T[f"{k}: certainty " + ("95 and more" if cert >= 95 else "85 to 94" if cert >= 85 else "below 85")] += 1
+        moved = re.findall(r"R\d+[a-z]?\s*:\s*([^;,]+)", c[4]); T[f"{k}: result lines whose status changes"] += len(moved)
+        for st in moved:
+            T[f"new status: {st.strip().lower()[:44]}"] += 1
+        T[f"{k}: with a reading at stake"] += c[5].strip() not in ("-", "")
+        ch = [l.split("\t") for l in open(f"{d}/changes.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/changes.tsv") else []
+        for l in ch:
+            if len(l) >= 4 and l[2].strip() in ("change", "doubt", "open"):
+                T[f"{k}: tokens entered: {l[2].strip()}"] += 1
+        ok = bad = 0
+        if a.rerun and os.path.exists(f"{d}/checks/run_all.py"):
+            try:
+                o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=d, capture_output=True, text=True, timeout=180).stdout
+            except subprocess.TimeoutExpired:
+                o = ""; T[f"{k}: rerun ran out of time"] += 1
+            ok = len(re.findall(r"(?m)^\S+\s+PASS\b", o)); bad = len(re.findall(r"(?m)^\S+\s+FAIL\b", o))
+            T[f"{k}: checks on my rerun: PASS"] += ok; T[f"{k}: checks on my rerun: FAIL"] += bad; T[f"{k}: readers whose rerun prints no line"] += (ok + bad == 0)
+        each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(counts=dict(T), each=each), open(f"{a.dest}/nextscore.json", "w"), indent=1)
 
 
 def cmd_export(a):

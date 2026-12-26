@@ -54,6 +54,76 @@ def prov(folder, **kw):
     json.dump(kw, open(os.path.join(folder, "PROVENANCE.json"), "w"), indent=1, ensure_ascii=False)
 
 
+def doubts_tables(dst, env):
+    """ms2930/doubts.md and .tsv (the question round's places with both arms' readings and the calculation), and
+    formula_doubts.tsv: every formula of a transcribed row that a reader of any stage reads otherwise, with who
+    proposes it and whether a ledger line fails with the formula as typed."""
+    import collections, re
+    sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
+    import scholar_loop as SL
+    from formulas import fnorm
+    P = lambda x: os.path.join(HERE, x)
+    cmd = [sys.executable, "-B", "-W", "ignore", P("scripts/scholar_loop.py"), "doubts", "--questions", P(f"{D}/L1/syn2930/questions.tsv"), "--judge", P(f"{D}/L3/judge2930"),
+           "--informed", P(f"{D}/L3/q2930/questions"), "--plain", P(f"{D}/L3/q2930/questions_plain"), "--ledger", P(f"{D}/L4/ledger/p2930"),
+           "--md", os.path.join(dst, "doubts.md"), "--tsv", os.path.join(dst, "doubts.tsv")]
+    open(os.path.join(dst, "doubts_counts.txt"), "w").write(subprocess.run(cmd, env=env, capture_output=True, text=True, cwd=HERE).stdout)
+    arrow = lambda z: re.sub(r"\\(to|rightarrow)(?![A-Za-z])", r"\\seq", z)
+    norm = lambda z: tuple(fnorm(arrow(z.replace("$", " "))))
+    rows = {}
+
+    def add(page, tok, typed, new, who, calc=""):
+        r = rows.setdefault((page, tok), dict(typed=typed, props={}, calc=set()))
+        r["props"].setdefault(norm(new), [new, []])[1].append(who)
+        if calc:
+            r["calc"].add(calc)
+
+    def ledger_side(out, who, skip=()):
+        for u, rd in SL.units(P(out)):
+            L = {d["id"]: d for d in SL.read_ledger(rd)}
+            for pg in u["pages"]:
+                base = json.load(open(P(f"{out}/base/{pg['name']}.json"), encoding="utf-8")); ids = json.load(open(P(f"{out}/ids/{pg['name']}.json")))
+                f = f"{rd}/{pg['pid']}/changes.tsv"; raw = open(f, encoding="utf-8", errors="replace").read().split("\n") if os.path.exists(f) else []
+                for c in SL.read_changes(f"{rd}/{pg['pid']}"):
+                    if c["verdict"] == "keep" or c["ins"] or c["id"] not in ids or (u["reader"], pg["pid"], c["id"]) in skip:
+                        continue
+                    t = base[ids[c["id"]]]
+                    if t.get("layer") != "T" or "$" not in t["text"] or "$" not in c["new"]:
+                        continue
+                    res = {L[i]["result"] for i in re.findall(r"L\d+[a-z]?", next((l for l in raw if l.startswith(c["id"] + "\t")), "")) if i in L}
+                    add(pg["number"], c["id"], t["text"], c["new"].split(" | ")[0], who, "fails as typed" if "FAIL" in res else "")
+
+    hid = lambda out, key: {(os.path.basename(f)[:-5], x["pid"], x["token"]) for f in (os.path.join(P(out), key, y) for y in os.listdir(os.path.join(P(out), key))) for x in json.load(open(f))}
+    ledger_side(f"{D}/L4/ledger/ctl2930", "ledger, bare folder", hid(f"{D}/L4/ledger/ctl2930", "plants"))
+    ledger_side(f"{D}/L4/unread/ledger", "ledger, bare folder", hid(f"{D}/L4/unread/ledger", "masks"))
+    ledger_side(f"{D}/L4/ledger/p2930", "ledger")
+    for arm, who in (("ledger", "hidden, ledger"), ("plain", "hidden, eye and argument")):
+        f = P(f"{D}/L4/unread/{arm}/maskfscore.json")
+        for x in json.load(open(f))["each"] if os.path.exists(f) else []:
+            if x["second"] == "another formula" and x["keykind"] != "only a brace or a mark":
+                add(int(x["pid"][4:]), x["token"], x["original"], x["reading"], who)
+    for ln in open(os.path.join(dst, "doubts.tsv"), encoding="utf-8"):
+        c = ln.rstrip("\n").split("\t")
+        if len(c) >= 9 and c[3] == "T" and "$" in c[4]:
+            for j, who in ((5, "question, informed"), (6, "question, plain")):
+                m = re.match(r"(.*) \((\d+)\)$", c[j])
+                if m and "$" in m.group(1):
+                    add(int(c[1]), c[2], c[4], m.group(1), who, "fails as typed" if "required" in c[8] else "")
+    T = collections.Counter()
+    out = ["# Formulas of transcribed rows of 1929/30 that a reader of the loop reads otherwise.  Made by scripts/scholar_publish.py.",
+           "# page, token, as typed in the transcription, proposed reading, who proposes it, different proposals, calculation, is the typed token a formula"]
+    for (page, tok), r in sorted(rows.items()):
+        props = sorted(r["props"].values(), key=lambda v: -len(v[1])); best = props[0]; who = sorted(set(best[1]))
+        wf = all(r["typed"].count(x) == r["typed"].count(y) for x, y in ("()", "[]")) and r["typed"].isascii()
+        T["places"] += 1; T["proposed by " + ("one kind of reader" if len(who) == 1 else "two kinds" if len(who) == 2 else "three kinds and more")] += 1
+        T["a ledger line fails with the formula as typed"] += bool(r["calc"]); T["the typed token is no formula (brackets, a foreign sign)"] += not wf
+        T["more than one proposal"] += len(props) > 1
+        T["proposed (also) by a reader who had no earlier proposal before it"] += any(w in ("ledger, bare folder", "hidden, ledger", "hidden, eye and argument") for w in who)
+        out.append("\t".join([f"{page:03d}", tok, r["typed"], best[0], "; ".join(who), str(len(props)), "; ".join(sorted(r["calc"])) or "-", "yes" if wf else "no"]))
+    open(os.path.join(dst, "formula_doubts.tsv"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+    counts = "".join(f"{k}: {v}\n" for k, v in sorted(T.items()))
+    open(os.path.join(dst, "formula_doubts_counts.txt"), "w").write(counts); print("formula doubts:\n" + counts, end="")
+
+
 def main():
     if os.path.exists(DEST):
         sys.exit(f"{DEST} exists: publish into a fresh tree")
@@ -98,6 +168,7 @@ def main():
             prov(dst, manuscript=ms, stage="results", brief="config/scholar_results.md", registered_and_reported="H43", readers=1,
                  readers_had="the lecture account (second version), every unit's ledger, proofs, method and check programs, a digest made by script; no photographs",
                  sources=[res], tokens=tokens.get(f"{ms}/results", "see the notebook"))
+    doubts_tables(os.path.join(DEST, "ms2930"), env)
     n = sum(len(fs) for _, _, fs in os.walk(DEST)); size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DEST) for f in fs)
     print(f"{DEST.replace(HERE + '/', '')}: {n} files, {size / 1e6:.1f} MB")
 

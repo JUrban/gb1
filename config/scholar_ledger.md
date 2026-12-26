@@ -66,7 +66,15 @@ is anything the page asserts that a calculation could confirm or refute:
 Also list **every formula the first reader changed, doubted or left open** (`first/pageNNN/changes.tsv` lines whose
 third column holds a formula) and **every formula in `asked/pageNNN.tsv`**: each is a claim that one reading is
 right.  A definition or a remark about method
-is not a claim; a formula that is only named, with nothing said of it, is not one either.
+is not a claim; a formula that is only named, with nothing said of it, is not one either.  A page without a
+formula and without a count has no claims: say so in one line of `method.md` and go on.
+
+Three things that earlier readers of this brief got wrong at first.  Bernays binds "or" closer than "and" (as
+Hilbert and Ackermann do), so an unbracketed row of his is not what a modern reader takes it for: bracket it his
+way or set `logic.OR_FIRST = True`.  A formula that passes is consistent with the page; it is not thereby the
+formula the ink has, so where a row can be tested for sensitivity (does a neighbouring letter or sign pass as
+well?), test it and say so in the note.  And a brace, a bar or a stroke that joins rows is layout, not a formula:
+describe it in the note of the row and do not enter it as a reading.
 
 **2. Write the claim down for the program before you run anything.**  Put the formula into the syntax of
 `tools/logic.py` (or into plain Python for arithmetic), exactly as the page has it *as read*: do not repair it

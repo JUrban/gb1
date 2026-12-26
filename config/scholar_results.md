@@ -28,7 +28,7 @@ background.  Never print a whole file of more than 60 lines: search, or read in 
 * `digest.md`: made by a script from all ledgers, to find your way: for each unit its count line, every FAIL,
   every "not checkable", every earlier decision the calculation contradicts, and every ledger line or paragraph
   of `proofs.md` that names the lecture account.
-* `tools/logic.py`: the small checker the ledger readers had.  Read its head before you use it (three traps).
+* `tools/logic.py`: the small checker the ledger readers had.  Read its head before you use it (it names the traps).
 
 ## What the ledgers are worth
 
@@ -72,7 +72,8 @@ background.  Never print a whole file of more than 60 lines: search, or read in 
    and the ink shows the right thing is not a fault on the paper: it belongs to the doubts, not here.
 5. **Corrections to the account** (`corrections.tsv`).  Every statement of `lecture/lecture.md` that a ledger
    contradicts or sharpens: section of the account, what it says, what the calculation shows (unit and lines),
-   your verdict (`the account is wrong`, `the account is too strong`, `the ledger is wrong` with the reason,
+   your verdict (`the account is wrong`, `the account is too strong`, `the account is right and can be sharpened`,
+   `the ledger is wrong` with the reason,
    `undecided`), the corrected sentence.
 6. **The account, revised** (`lecture_v3.md`).  `lecture/lecture.md` rewritten where the corrections require it
    and no further: the same sections, the same marks (`[doubt Qn]`, `[answer Qn]`) kept, each mathematical
