@@ -1,0 +1,205 @@
+{
+  "all_assignments": 800,
+  "left_associative": 0,
+  "reported_long_as_root": 1,
+  "reported_long_never_root": 0,
+  "right_associative": 0,
+  "root_patterns": [
+    [
+      1,
+      2,
+      2,
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "alone": 4,
+      "joint_roots": [
+        1
+      ],
+      "operands": "AA",
+      "operators_alone": [
+        "1000",
+        "1010",
+        "1100",
+        "1110"
+      ],
+      "parses": [
+        [
+          "1110",
+          "(A/A)",
+          1,
+          "1100"
+        ]
+      ],
+      "row": 10,
+      "target": "1100",
+      "without_target_operators": [
+        "1110"
+      ],
+      "without_target_values": [
+        "1100"
+      ]
+    },
+    {
+      "alone": 6,
+      "joint_roots": [
+        2
+      ],
+      "operands": "ABAB",
+      "operators_alone": [
+        "0001",
+        "1110"
+      ],
+      "parses": [
+        [
+          "1110",
+          "(A/(B/(A/B)))",
+          1,
+          "1100"
+        ],
+        [
+          "1110",
+          "(A/((B/A)/B))",
+          1,
+          "1100"
+        ],
+        [
+          "1110",
+          "((A/B)/(A/B))",
+          2,
+          "0001"
+        ],
+        [
+          "1110",
+          "((A/(B/A))/B)",
+          3,
+          "1010"
+        ],
+        [
+          "1110",
+          "(((A/B)/A)/B)",
+          3,
+          "1010"
+        ]
+      ],
+      "row": 11,
+      "target": "0001",
+      "without_target_operators": [
+        "1110"
+      ],
+      "without_target_values": [
+        "0001",
+        "1010",
+        "1100"
+      ]
+    },
+    {
+      "alone": 8,
+      "joint_roots": [
+        2
+      ],
+      "operands": "AABB",
+      "operators_alone": [
+        "0111",
+        "1011",
+        "1101",
+        "1110"
+      ],
+      "parses": [
+        [
+          "1110",
+          "(A/(A/(B/B)))",
+          1,
+          "1110"
+        ],
+        [
+          "1110",
+          "(A/((A/B)/B))",
+          1,
+          "1100"
+        ],
+        [
+          "1110",
+          "((A/A)/(B/B))",
+          2,
+          "0111"
+        ],
+        [
+          "1110",
+          "((A/(A/B))/B)",
+          3,
+          "1010"
+        ],
+        [
+          "1110",
+          "(((A/A)/B)/B)",
+          3,
+          "1110"
+        ]
+      ],
+      "row": 12,
+      "target": "0111",
+      "without_target_operators": [
+        "1110"
+      ],
+      "without_target_values": [
+        "0111",
+        "1010",
+        "1100",
+        "1110"
+      ]
+    },
+    {
+      "alone": 1,
+      "joint_roots": [
+        1
+      ],
+      "operands": "ABB",
+      "operators_alone": [
+        "1110"
+      ],
+      "parses": [
+        [
+          "1110",
+          "(A/(B/B))",
+          1,
+          "1101"
+        ],
+        [
+          "1110",
+          "((A/B)/B)",
+          2,
+          "1011"
+        ]
+      ],
+      "row": 13,
+      "target": "1101",
+      "without_target_operators": [
+        "1110"
+      ],
+      "without_target_values": [
+        "1011",
+        "1101"
+      ]
+    }
+  ],
+  "solutions": [
+    [
+      "1110",
+      "(A/A)",
+      "((A/B)/(A/B))",
+      "((A/A)/(B/B))",
+      "(A/(B/B))"
+    ]
+  ],
+  "target_permutations_admitting_exact_solution": [
+    [
+      "1100",
+      "0001",
+      "0111",
+      "1101"
+    ]
+  ]
+}
