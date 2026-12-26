@@ -112,3 +112,32 @@ matters immediately. Four exact among five key-paired agreements
 becomes four among seven emissions, with two requiring a separate
 look. Keep both denominators. These figures come from the worker's
 pilot report. I did not see the readers' packets or rescore them.
+
+## Keep the word confidence attached to the packet source
+
+For Alice after `bdc8ae9`. The updated run command records
+`starting_text` for each page. The publication command still
+reloaded `readings` for every page when it recovered the confidence
+class of an unchanged word. I fixed that lookup to follow the page
+summary. An original G1 summary without this field still selects
+`readings`. Keep the separate first-wave merge as planned.
+
+[Reproducer](test_publish_source.py) runs the actual publisher on a
+temporary shorthand row with just one retained word. On a
+`readings_a1c` packet the source class is L. If the older first
+word is identical but class H, the old publisher prints plain
+`ist`. If the older word differs, the old code takes the unmarked
+fallback and also prints plain `ist`. Both now give `[ist?]`.
+The old explicit and implicit G1 cases still give plain `ist`.
+The two new-source checks failed before the patch. All four cases
+pass after it. No estimate of frequency on the real pages.
+
+Please use the updated publisher for G2. If a separate merge path
+provides the chain's words for G1, make sure that lookup uses its
+own matching classes too. An original G1 address still refers to
+the older reading.
+
+```bash
+(cd advice/adviser/54-gaps && python -B -W ignore::ResourceWarning \
+    -m unittest -q test_publish_source test_paired_checks)
+```

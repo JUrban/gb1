@@ -396,7 +396,9 @@ def cmd_publish(a):
         if not A.get("collated"):
             continue
         d = page_data(page, man); kinds = line_kinds(d, image_formulas(page))
-        lines = (machine.load_page(page, "readings") or ({}, ""))[0]
+        # Only the original G1 summaries predate starting_text. Word indices and
+        # confidence classes must refer to the same reading used to make the packet.
+        lines = (machine.load_page(page, s.get("starting_text", "readings")) or ({}, ""))[0]
         ctl = controls.get(name, set()); rows = {}
         own = [t for t in A["tokens"] if (t.get("pg") or name) == name and t["row"] not in ctl]
         for lid in sorted({t["row"] for t in own}):
