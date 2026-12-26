@@ -32,7 +32,8 @@ file-reading tool.  Write `ledger.tsv` as you go, page by page.
 * `pageNNN/text.md`: your pages, one line a row, every token numbered: `r07 | 1:wenn 2:man 3:$a+b=c$ 4:hat?`.
   `r07.3` names token 3 of row 7.  `$…$` a typed formula, `¤` a formula nobody read, `~~…~~` struck out on the
   paper.  If the rows carry `T` and `M`, `NOTE.md` says what they mean.  `pageNNN/overview.jpg` and
-  `pageNNN/rows/rNN_a` (and `_b`): the photographs.
+  `pageNNN/rows/rNN_a` (and `_b`; `.png` or `.jpg`, as your folder has them): the photographs.  Some folders also
+  have `pageNNN/sheet_…png`, the rows of a page a few at a time.
 * `first/`: the first reader's `outline.md`, `unit.md`, and for each page `argument.md` (numbered steps),
   `changes.tsv` (its changes, doubts and open places) and `loop.tsv`.
 * `lecture/lecture.md`, `lecture/notation.md`: the whole lecture in order, and what each sign and letter means in
@@ -45,9 +46,10 @@ file-reading tool.  Write `ledger.tsv` as you go, page by page.
   propositional formula of `text.md` into the checker's syntax.  `tools/compare.py` and `gallery/` (cuttings of
   words: `gallery/index.json`, spelling → files) for the few words you need to check:
 
-      /project/rocm-venv/bin/python -I -B tools/compare.py look.png pageNNN/rows/r07_a.jpg 0.30 0.55 wort1 wort2
+      /project/rocm-venv/bin/python -I -B tools/compare.py look.png pageNNN/rows/r07_a.png 0.30 0.55 wort1 wort2
 
-  puts the piece of the row between 30 % and 55 % of its width, enlarged, above the cuttings of each word.
+  (with the row file as it is named in your folder) puts the piece of the row between 30 % and 55 % of its width,
+  enlarged, above the cuttings of each word.
 
 ## What to do
 

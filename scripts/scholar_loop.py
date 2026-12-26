@@ -606,7 +606,7 @@ def cmd_round2(a):
                         f"{k}\t{x.get(0, ('-', ''))[0]}\t{x.get(0, ('', '-'))[1]}\t{x.get(1, ('-', ''))[0]}\t{x.get(1, ('', '-'))[1]}\n" for k, x in sorted(asked.items())))
                     nasked += len(asked)
                 if os.path.isdir(f"{rd}/first/{pid}"):
-                    taken.update((name, c["id"]) for c in read_changes(f"{rd}/first/{pid}"))
+                    taken.update((name, c["id"]) for c in read_changes(f"{rd}/first/{pid}") if c["verdict"] != "keep")
         if v == "ledger" and a.plant:
             nplant = len(plant(a, reader, u, rd, random.Random(f"{a.seed}:{reader}"), taken))
         if v == "masked":

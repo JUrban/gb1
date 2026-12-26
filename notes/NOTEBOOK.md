@@ -13500,3 +13500,21 @@ completion notices (the registered bound for the day is 70).
 
 Private as before: everything of 1934 stays in `data/ms1934/loop`, counts only here; nothing of the held-back
 1927 blocks is printed.
+
+### H41, amended before the start (26 Dec 2026, 12:16)
+
+The folders are built (`round2 … --variant ledger --plant 3 --seed 41`).  Two points of the registration made
+exact, before any reader has run:
+
+* "Rows that carry a first-round decision" means a `change`, `doubt` or `open` of the first reader; a row where
+  the first reader only wrote `keep` can carry a plant.  (With `keep` counted as a decision only 19 plants in 8
+  units were possible, all on transcribed rows.)
+* The build gives **26 plants in 11 units**: 20 on transcribed rows (letter 6, bar 6, sign 8) and 6 on machine-read
+  rows (letter 3, bar 2, sign 1).  The other 19 units hold no free tautology.  For 25 plants `whole.md` shows the
+  planted formula as `text.md` does; for one (p. 21, r17.1) the row could not be matched in `whole.md`, which still
+  shows the original there: that plant is reported separately.  On a machine-read row "the original" is the
+  chain's formula, which the first reader kept.
+* 52 formula answers of H40 are in the `asked/` files.
+
+The three first readers (one unit of each manuscript) are a pilot: if their folders show a fault of the brief,
+the brief is corrected and they are counted apart.
