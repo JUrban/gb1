@@ -364,36 +364,56 @@ own reading, are reported below as they come in.
 *Cost.*  Readers 1,177,961 tokens (seven, 125 to 229 thousand each); referees 676,722 (Opus, six) and 638,827
 (Sonnet, six); 2,493,510 in all, at most two readers at a time.
 
-*The same on our own reading: the 1927 notebook* (six matters; every row a machine reading; I saw this round by
-counts only, because half the items touch pages on which readings are measured).  One Opus reader a matter, one
-Sonnet referee an answer, and an Opus referee where the script rule calls one (the step the first referee names
-is cited by another step of its table): one answer of six.
+*The same on our own reading: the 1927 notebook and the 1934 manuscript* (six and eight matters; every row a
+machine reading; I saw both rounds by counts only: half the items of 1927 touch pages on which readings are
+measured, and nothing of the 1934 text is public).  One Opus reader a matter, one Sonnet referee an answer, and
+an Opus referee where the script rule calls one (the step the first referee names is cited by another step of
+its table): one answer of six, two of eight.
 
-| | 1927 | 1929/30 |
-|---|---:|---:|
-| answers with a table of steps | 6 of 6 | 7 of 7 |
-| verdicts | sound with a supplement 3; stated without proof 2; gap 1 | posed as a question 3; sound with a supplement 1; stated without proof 2; two senses stand 1 |
-| steps: on the page (read anew) / from the lecture / supplied | 55 (7) / 9 / 57 | 51 (5) / 9 / 61 |
-| steps said to be on the page that name no row | 3 | 0 |
-| steps checked by nothing | 12 | 2 |
-| readings entered: kept / left open / changed | 39 / 3 / 8 | 28 / 6 / 2 |
-| certainty | 66 to 84 | 74 to 91 |
-| Sonnet referee: stands / with a gap / does not stand | 1 / 5 / 0 | 2 / 4 / 0 |
-| Sonnet referee: steps that do not follow from what they cite | 25 of 121 | 5 of 105 |
-| Sonnet referee: steps on the page only in part where the reader says | 16 | 6 |
-| Sonnet referee: checks of the reader that test less than claimed | 26 of 62 | 15 of 57 |
-| Sonnet referee: the reader's verdict is the right word | 5 of 6 | 6 of 6 |
-| Sonnet referee: the statuses the reader proposes are right | 2 of 6 | not asked |
-| status changes proposed / applied | 11 / 7 | 4 / 2 |
+| | 1934 | 1927 | 1929/30 |
+|---|---:|---:|---:|
+| answers with a table of steps | 8 of 8 | 6 of 6 | 7 of 7 |
+| verdicts | stated without proof 5; sound with a supplement 2; sound as written 1 | sound with a supplement 3; stated without proof 2; gap 1 | posed as a question 3; sound with a supplement 1; stated without proof 2; two senses stand 1 |
+| steps: on the page (read anew) / from the lecture / supplied | 90 (2) / 12 / 72 | 55 (7) / 9 / 57 | 51 (5) / 9 / 61 |
+| steps said to be on the page that name no row | 0 | 3 | 0 |
+| steps checked by nothing | 5 | 12 | 2 |
+| readings entered: kept / doubted or left open / changed | 48 / 5 / 9 | 39 / 3 / 8 | 28 / 6 / 2 |
+| certainty | 80 to 92 | 66 to 84 | 74 to 91 |
+| checks of the readers on my rerun, PASS / FAIL | 90 / 0 | 62 / 0 | 70 / 0 |
+| Sonnet referee: stands / with a gap / does not stand | 4 / 4 / 0 | 1 / 5 / 0 | 2 / 4 / 0 |
+| Sonnet referee: steps that do not follow from what they cite | 14 of 174 | 25 of 121 | 5 of 105 |
+| Sonnet referee: steps on the page only in part where the reader says | 19 of 113 | 16 of 69 | 6 of 55 |
+| Sonnet referee: steps whose claim is entered as not true | 5 | 7 | 0 |
+| Sonnet referee: checks of the reader that test less than claimed | 21 of 90 | 26 of 62 | 15 of 57 |
+| Sonnet referee: the statement is the page's, yes / in part | 5 / 3 | 2 / 4 | 4 / 2 |
+| Sonnet referee: the reader's verdict is the right word | 8 of 8 | 5 of 6 | 6 of 6 |
+| Sonnet referee: the proposed statuses are right, yes / no / none proposed | 2 / 3 / 3 | 2 / 4 / 0 | not asked |
+| Sonnet referee: own checks, PASS / FAIL | 64 / 0 | 47 / 0 | 44 / 0 |
+| status changes proposed / applied | 11 / 8 | 11 / 7 | 4 / 2 |
 
-No proof falls here either, and the tables are as complete as on the expert transcription.  What changes is
-everything a referee measures: five times as many steps that do not follow from what they cite, more than twice
-as many steps that are only partly where the reader says, a wrong verdict word once, and four of six answers
-proposing a status the referee calls the wrong word (those four lines are not amended; seven are).  The second
-referee of the one answer the rule sent on (Opus) agrees with the first on the verdict and names another step.
-Two things differ between the columns and cannot be told apart from these counts: the reading under the
-argument (a machine reading against an expert's) and the notebook itself (earlier, rougher, more left to the
-audience).  Cost: readers 1,118,122, Sonnet referees 691,490, the Opus referee 118,050; 1,927,662 in all.
+No proof falls in either manuscript, every answer has its table, and the tables are as complete as on the expert
+transcription (one answer of fourteen has steps on the page that name no row).  What differs is what a referee
+finds in them, and it differs between the two manuscripts that were both read by machine.  On the 1927
+notebook one step in five does not follow from what it cites (25 of 121), a quarter of the steps said to be on
+the page are there only in part, four checks in ten test less than claimed, and one verdict is the wrong word.
+On the 1934 manuscript the same counts are 14 of 174, 19 of 113 and 21 of 90, close to those of the expert
+transcription (5 of 105, 6 of 55, 15 of 57), and every verdict is the right word.  So a machine reading under
+the argument does not by itself make the argument worse; the 1927 notebook does, whether by its text (earlier,
+rougher, more left to the audience) or by the quality of its reading, which these counts cannot tell apart.
+The second referees (Opus, three answers in all) give the first referee's verdict twice and a milder one once
+("stands" where the first found a gap); where both name a step it is the neighbouring one (S11 and S12; S17
+and S16), never the same.
+
+*Amendments, and a rule corrected.*  A status changes where no referee says "does not stand" and no referee
+objects to that line's status.  As first written, the script held every line that a referee's "no" names; on
+1934 two referees wrote the lines they object to and then the lines that are right, and five right lines were
+held (3 of 11 applied).  The rule now holds the lines of a clause that objects and not those of a clause that
+only confirms (a clause with any word of objection keeps its lines): 8 of 11 applied on 1934, and the 1927
+table is the same as before (7 of 11; no confirming clause there).  The brief now asks for the wrong lines
+only.
+
+Cost: 1927: readers 1,118,122, Sonnet referees 691,490, the Opus referee 118,050; 1,927,662 in all.  1934:
+readers 1,255,189, Sonnet referees 873,936, two Opus referees 213,195; 2,342,320 in all.
 
 ### Stage 9: the referee, and its control (H46 to H48)
 

@@ -2056,8 +2056,8 @@ def cmd_nextscore(a):
             if c:
                 v = c[0].lower().strip("`* "); c += ["-"] * 4
                 ws = argue_verdict_columns(c + ["-"] * 5)[2] if x.get("brief") == "scholar_referee_argue.md" else ""
-                if ws.lower().startswith("no"):         # the lines the referee names are held; a "no" that names none holds every line of the answer
-                    named = set(re.findall(r"\b[RSX]\d{2,3}\b", ws))
+                if ws.lower().startswith("no"):         # the lines the referee objects to are held; a "no" that names none holds every line of the answer
+                    named = objected_lines(ws)
                     wrong_status[x["of"]] |= named
                     if not named:
                         wrong_all.add(x["of"])
@@ -2561,6 +2561,19 @@ def cmd_mendscore(a):
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(T), open(f"{a.mend}/mendscore.json", "w"), indent=1)
+
+
+def objected_lines(ws):
+    """The lines that a referee's "no" in the ninth column objects to: every line it names, but not those of a clause
+    that only confirms them ("R103 should stay as it is; R031, R143 are right" objects to R103 alone).  A clause
+    with any word of objection keeps its lines; so the doubt goes to holding."""
+    out = set()
+    for clause in re.split(r";\s*|\.\s+", ws):
+        labels = set(re.findall(r"\b[RSX]\d{2,3}\b", clause))
+        confirms = re.search(r"\b(is|are|stays?|remains?) (right|correct|fine)\b|\bas proposed\b", clause) and not re.search(r"\b(should|wrong|not|instead|rather|but)\b", clause)
+        if not confirms:
+            out |= labels
+    return out
 
 
 def argue_verdict_columns(c):

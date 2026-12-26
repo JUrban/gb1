@@ -371,3 +371,15 @@ def test_a_formula_stands_elsewhere_only_as_a_formula_of_its_own():
     assert SL.stands_elsewhere("$A$", text) == (0, 3)                 # the letter A in running text is no formula
     assert text.count("A") == 5                                       # what the count of the bare string would have said
     assert SL.stands_elsewhere("$X$", text) == (0, 0)
+
+
+def test_a_no_holds_the_lines_it_objects_to_and_not_those_it_confirms():
+    """The ninth column of a referee: "no" with lines.  Lines in a clause that only says they are right are not held."""
+    f = SL.objected_lines
+    assert f("no: R103 should stay stated, not checked until S26 is mended; R031, R143, R144 are right") == {"R103", "S26"}
+    assert f("no: R181 should read argued on the page; R182 and R183 are correct") == {"R181"}
+    assert f("no: R126 should stay 'stated, tested only'") == {"R126"}
+    assert f("no: R097 stated, tested only; R102 left open by the page") == {"R097", "R102"}
+    assert f("no: R050 is right but R051 is not") == {"R050", "R051"}          # a word of objection in the clause: both held
+    assert f("no") == set()                                                     # names none: the caller holds every line
+

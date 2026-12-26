@@ -16956,3 +16956,45 @@ unchanged; a test for the rule and for its two non-cases (nothing closes the mar
 itself); tests 306 of 306.
 
 Left of the list: the rows of `places_2930.tsv` that belong in `notes/transcription_doubts.md`.
+
+## H62 on 1934, the referees; the amendment rule corrected; H62 closed (26 Dec 2026, 22:40 UTC)
+
+Eight Sonnet referees (one an answer) and two Opus referees, called by the script rule for g01 and g05.  All
+private (`data/ms1934/loop/L11/argue_ref`); counts only.  Tool logs: no path outside a folder in any of the
+ten.  Tokens: Sonnet 873,936 (91,716 to 130,006), Opus 213,195; with the readers' 1,255,189 the round on 1934
+cost 2,342,320.
+
+`refscore --rerun`, Sonnet: stands 4, stands with a gap 4, does not stand 0; 174 steps listed, 14 said not to
+follow, 5 whose claim is entered as not true; of 113 steps said to be on a page 94 are where the reader says
+and 19 in part; the statement is the page's in 5 answers and in part in 3; the reader's verdict is the right
+word in 8 of 8; proposed statuses right: yes 2, no 3, none proposed 3; 21 of the readers' 90 checks test less
+than claimed; the referees' own checks 64 PASS, 0 FAIL.  The two Opus referees: "stands" (76) where the first
+found a gap, and "stands, with a gap" (88) at the step next to the first referee's.
+
+**Against my note of this morning**: I wrote that the 1934 round "will not decide" whether the worse referee
+counts on 1927 come from the machine reading or from the notebook.  It says more than I expected.  1934 is a
+machine reading too, and its counts are near those of the expert transcription: steps that do not follow 14 of
+174 (1927: 25 of 121; 1929/30: 5 of 105), steps only partly where the reader says 19 of 113 (16 of 69; 6 of
+55), weak checks 21 of 90 (26 of 62; 15 of 57).  So "read by machine" is not the cause by itself.  What is
+left is the 1927 notebook: its text or the quality of its reading, which these counts cannot separate.
+
+**A slip of mine.**  Looking for the folder names of the answers that need a second referee, I printed the
+ninth column of the eight referee lines of 1934, which I had said I would see by counts only.  It holds line
+labels and status words, and in three lines a few words on why.  Nothing of it is in this notebook or in Git.
+
+**The amendment rule corrected, after its first result.**  By the rule as written this morning ("a referee's
+no holds the lines it names") the script applied 3 of the 11 proposed changes and held 8.  The slip above
+showed why: two referees wrote the line they object to and then, in a clause of its own, the lines that are
+right, and the script held every label in the column.  Counted by script without printing the words: of the 8
+held lines the referees object to 3 and confirm 5.  The rule now holds the lines of a clause that objects, and
+not those of a clause that only confirms them; a clause with any word of objection keeps its lines, and a "no"
+that names nothing still holds every line (`objected_lines`, with a test).  With it: 1934, 8 applied (4 from
+"stated, not checked", 3 from "stated, tested only", 1 from "left open by the page", all to "stated, proof
+supplied by a reader"), 3 held.  1927: the table and the score file are byte for byte the published ones (no
+confirming clause there).  This is a change of a rule after seeing a result; both outcomes are stated here and
+in the report.  The brief's ninth column now asks for the wrong lines only, each with the status it should
+have, "and no line that is right".  H63's referees get this wording (all three folders are
+built after the change; H63 has no amendment, so nothing it measures hangs on that column).
+
+**H62 is closed.**  21 answers on three manuscripts, 29 referee reports (12, 7, 10), no proof fallen, 17 status
+lines amended (2, 7, 8).  The report has the three-manuscript table under stage 8b.  Tests: 307 of 307.

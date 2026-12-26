@@ -87,7 +87,7 @@ invents a gap.  If you call a step wrong, show why (a counterexample to the step
 * `checks/run_all.py`: your own checks, one line each, `J01 PASS …` or `J01 FAIL …`; under a minute.
 * `referee.tsv`, tab-separated, no header, exactly one line with nine columns, in this order:
 
-      verdict (stands; stands, with a gap; does not stand)<TAB>certainty 0 to 100<TAB>the first step that does not follow or the gap, by its label (`-` if none)<TAB>is the statement proved the statement of the page (yes; in part; no)<TAB>checks of the first reader that test less than claimed (number)<TAB>your own checks (number)<TAB>one sentence<TAB>is the reader's verdict the right word (yes; no: which word is)<TAB>are the statuses the reader proposes for lines of the table the right ones (yes; no: which line and which status; `-` if none is proposed)
+      verdict (stands; stands, with a gap; does not stand)<TAB>certainty 0 to 100<TAB>the first step that does not follow or the gap, by its label (`-` if none)<TAB>is the statement proved the statement of the page (yes; in part; no)<TAB>checks of the first reader that test less than claimed (number)<TAB>your own checks (number)<TAB>one sentence<TAB>is the reader's verdict the right word (yes; no: which word is)<TAB>are the statuses the reader proposes for lines of the table the right ones (yes; no: then only the lines whose proposed status is wrong, each with the status it should have, as in `no: R097 stated, tested only; R102 left open by the page`, and no line that is right; `-` if none is proposed)
 
 * `steps.tsv`, tab-separated, no header, one line for every step of `proof/steps.tsv` in its order, five columns:
 
