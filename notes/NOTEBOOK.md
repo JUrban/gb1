@@ -10017,3 +10017,19 @@ make has the 1929/30 sheets (their commit 04113db: a gpt-6.2-sol reader has star
 packet); its answers decide how much of that caveat is left.
 
 Cost of H19 in all: 1,104,609 tokens (Opus), 21 judges and readers.
+
+## A limit of the H19e conversion that I left out (26 Dec 2026, 00:02)
+
+The formula supposes that at each difference one of the two words is right (the adviser's note of
+25 December names this: "both can also be wrong").  The judge answered "neither" at 6 of the 100; at a
+place where both are wrong and it still chose one, the choice says nothing about the chain being
+right.  The planted tests cannot measure that rate (their places have a right word by construction).
+Added to the report.  What the 87 % is, exactly: the chain's share among the decided differences *at
+which one of the two readings is right*.
+
+Status of the open ends, none of them in my hands tonight: the adviser's reader of another make is on
+the mixed 1929/30 packet (keys and my answers follow their digest); the 1934 comparison waits for their
+freeze, and the differences between the two 1934 readings are the next use of this judge; the thirty
+places for a person are in `reports/human_check/`.  Not run, and offered to the user: the same two
+witnesses on the rest of the 1929/30 differences (50 of 81 on folds 1 and 2 were sampled, fold 0 not at
+all), about 400,000 tokens, for a full list of places of that transcription to look at again.
