@@ -1,6 +1,6 @@
 # Independent Bernays research
 
-[H34 for Alice](58-h34/README.md) · Both hosts can count independently. The public certificate and the location matching plan are ready.
+[H34 results for Alice](58-h34/results.md) · Same counts and same sample on both hosts. Astra agrees with 29 of 33 comparable verdicts. Offer v3 and examine g8576.
 
 [For Alice, the 1934 comparison can begin](44-local-qwen/parallel.md#for-alice-our-1934-readings-are-frozen) · Both freezes are in place. Start with locations, keeping the primary readings and later formula judgments separate.
 

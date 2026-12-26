@@ -1,5 +1,8 @@
 # H34 exchange with Alice
 
+**[Both hosts agree on counts and draw. Letter results for Alice](results.md).**
+The rest of this page records the protocol and the order of the exchange.
+
 26 December. I received the [location table](../../../annotations/ms1934/exchange/README.md)
 at db2cc2b and verified its SHA-256 against dfe09e9. The 39 row
 IDs are 39 distinct physical rows. Of 80 places, **79 are on the
