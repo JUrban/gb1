@@ -23,7 +23,7 @@ One folder per page, `pageNNN/`:
 * `notation/`: two sheets with ten rows of the same writer from other pages and, in `notation.md`, how an editor
   typed their formulas: the writer's plain and German capitals, bars, arrows, brackets.
 
-Open nothing outside your folder.  No network, no programs other than what you need to look at the files, no
+Open nothing outside your folder, and write nothing outside it: no temporary or scratch folder either; a helper file or an enlarged cutting you make goes into your own folder.  No network, no programs other than what you need to look at the files, no
 helpers of your own (no sub-agents).  Never leave a command waiting for input; never end a command with a bare
 `cat` or an unclosed here-document.
 

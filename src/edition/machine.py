@@ -525,6 +525,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                 G += ["| row | what | where | text | certainty | what the reader saw | |", "|---|---|---|---|---|---|---|"] + sp["collation"] + [""]
         G += sp.get("second") or []
         G += sp.get("third") or []
+        G += sp.get("scholar") or []
     # evidence for the expert transcription
     n_w = n_1 = 0
     weak = []

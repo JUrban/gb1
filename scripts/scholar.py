@@ -266,8 +266,77 @@ def cmd_score(a):
     json.dump(lines, open(f"{a.out}/score_{a.arm}_{a.min}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def edition_places(out, arm="d"):
+    """The formulas of the edition packets with the three earlier readings of those that two readers typed
+    differently: [{page, row, n, first, second, third, same_as, mark}] (n = number of the formula in its row)."""
+    R = json.load(open(f"{HERE}/annotations/gaps2930/answers/third/third_readings.json", encoding="utf-8"))["pages"]; places = []
+    for x in json.load(open(f"{out}/readers/{arm}_index.json")):
+        name = f"p{x['page']:03d}"; rows = {int(k): v for k, v in json.load(open(f"{HERE}/annotations/gaps2930/{name}.json", encoding="utf-8"))["rows"].items()}
+        for lid in x["rows"]:
+            raw = rows[lid]["text"]; text = " ".join(re.sub(r"\[(\$[^$]*\$)\?\]", r"\1", raw.replace("<sup>?</sup>", "")).split())
+            fs = re.findall(r"\$[^$]*\$", text); used = {}
+            for e in R.get(name, {}).get(f"{lid:02d}", []):
+                j = next((j for j, f in enumerate(fs) if j not in used and f == e["text"]), None)
+                if j is not None:
+                    used[j] = e
+            for j, f in enumerate(fs):
+                e = used.get(j)
+                places.append(dict(page=x["page"], row=lid, n=j + 1, first=f, second=e["second"] if e else None, third=e["third"] if e else None,
+                                   same_as=e["same_as"] if e else "never doubtful", mark=("[" + f + "?]") in raw))
+    return places
+
+
+def cmd_edition_score(a):
+    """The scholar's answers on the edition's rows against the three earlier readings of each formula.  Writes
+    OUT/edition_score.json: every formula with the scholar's verdict and what the registered rule does with it."""
+    import formula_check as FC
+    sy = lambda t: tuple(FC.symbols(t) or ()) if t else None
+    ans = read_answers([d for d in a.folders.split(",") if d]); T = collections.Counter(); out = []
+    names = {"second": "second and third reader alike, the printed formula another", "collator": "third reader as the printed formula (mark taken off earlier)",
+             "neither": "three readers, three formulas", "none": "third reader typed none", "never doubtful": "two readers alike from the start (control)"}
+    for p in edition_places(a.out, a.arm):
+        an = ans.get((p["page"], p["row"], p["n"])); cl = names[p["same_as"]]
+        if an is None:
+            T[(cl, "no answer")] += 1; continue
+        f1, f2, f3, fs = sy(p["first"]), sy(p["second"]), sy(p["third"]), sy(an["formula"])
+        if an["verdict"].startswith("open"):
+            v = "open"
+        elif not an["verdict"].startswith("change") or fs == f1 or an["cert"] < a.min:
+            v = "keeps the printed formula"
+        elif fs == f2 and fs == f3:
+            v = "changes to the formula of both other readers"
+        elif fs == f2:
+            v = "changes to the second reader's formula"
+        elif fs == f3:
+            v = "changes to the third reader's formula"
+        else:
+            v = "changes to a formula no reader typed"
+        # the registered rule (notebook H26b): a formula changes in print only when two independent looks at the ink agree on it
+        changed = v.startswith("changes")
+        if changed and p["same_as"] in ("collator", "never doubtful"):          # against two blind readings: the printed formula stays, with a mark
+            act = "set the doubt mark, the scholar's formula to block G"
+        elif v == "changes to the formula of both other readers":
+            act = "print the scholar's formula, no mark"
+        elif v in ("changes to the second reader's formula", "changes to the third reader's formula"):
+            act = "print the scholar's formula with the doubt mark"
+        elif changed:
+            act = "block G only"
+        elif v == "open":
+            act = "note in block G"
+        else:
+            act = "nothing"
+        T[(cl, v)] += 1; T[(cl, "all")] += 1; T[("what is done", act)] += 1
+        out.append(dict(p, verdict=v, act=act, cert=an["cert"], answer=an["formula"], note=an["note"]))
+    for cl in names.values():
+        if T[(cl, "all")] or T[(cl, "no answer")]:
+            print(f"{cl:66s}", {k[1]: v for k, v in sorted(T.items()) if k[0] == cl})
+    print({k[1]: v for k, v in sorted(T.items()) if k[0] == "what is done"})
+    json.dump(out, open(f"{a.out}/edition_score.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("edition-score"); p.add_argument("out"); p.add_argument("folders"); p.add_argument("--arm", default="d"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_edition_score)
     p = sub.add_parser("places"); p.add_argument("out"); p.set_defaults(f=cmd_places)
     p = sub.add_parser("packets"); p.add_argument("out"); p.add_argument("--readers", type=int, default=4); p.add_argument("--arm", default="d"); p.add_argument("--no-ink", action="store_true")
     p.add_argument("--pages"); p.add_argument("--edition", action="store_true", help="rows of annotations/gaps2930 (the edition's machine-read rows) in place of the test rows")

@@ -336,6 +336,11 @@ def formula_doubt(t):
     x = t["text"]
     if not x.startswith("$") or t.get("cert") is None:
         return False
+    act = (t.get("scholar") or {}).get("act") or ""    # a reader who followed the page's argument and went back to the ink (scripts/scholar.py)
+    if act == "print the scholar's formula, no mark":  # its formula is the one two blind readers typed: three looks against one
+        return False
+    if act in ("print the scholar's formula with the doubt mark", "set the doubt mark, the scholar's formula to block G"):
+        return True
     th = t.get("third_reading") or {}
     if th.get("same_as") == "collator" and not th.get("kept"):            # a third, blind reader typed the collator's formula symbol for symbol
         return False                                                      # ("kept": a look at the photograph found a reason to keep the mark)
@@ -543,6 +548,9 @@ def cmd_publish(a):
                 e["kept"] = k["reason"]
     tsv = lambda path: dict(l.rstrip("\n").split("\t")[:2] for l in open(path, encoding="utf-8") if "\t" in l) if path else {}
     en = tsv(a.english)
+    scholar = collections.defaultdict(list)             # (page, row) -> the scholar's answers on the formulas of that row
+    for p_ in json.load(open(a.scholar, encoding="utf-8")) if getattr(a, "scholar", None) else []:
+        scholar[(p_["page"], p_["row"])].append(p_)
     for s in json.load(open(f"{a.out}/summary.json")):
         page, name = s["page"], s["name"]; p = f"{a.applied}/{name}.json"; start = s.get("starting_text", "readings")
         if not os.path.exists(p):
@@ -554,7 +562,7 @@ def cmd_publish(a):
         # The words of a row and their confidence classes come from one reading (`chain_words`): the edition's.  For a
         # packet that started from it (starting_text) that is also the reading the collator's word numbers refer to;
         # for the first run folder, which started from the older reading, the rows are merged (`merge_row`).
-        ctl = controls.get(name, set()); rows = {}; differences = []; tlines = collections.defaultdict(list)
+        ctl = controls.get(name, set()); rows = {}; differences = []; tlines = collections.defaultdict(list); slines = collections.defaultdict(list)
         own = [t for t in A["tokens"] if (t.get("pg") or name) == name and t["row"] not in ctl]
         for lid in sorted({t["row"] for t in own}):
             if kinds.get(lid) not in ("U", "F"):
@@ -565,6 +573,8 @@ def cmd_publish(a):
             if votes:
                 apply_third(toks, votes, name, lid)
                 tlines[lid].extend(votes)
+            if scholar.get((page, lid)):
+                slines[lid].extend(apply_scholar(toks, scholar[(page, lid)], name, lid))
             fs = [t for t in live if t["text"].startswith("$")]
             state, words = chain_words(page, lid) if kinds[lid] == "U" else ("formula row", None)
             r = dict(kind=kinds[lid])
@@ -610,6 +620,11 @@ def cmd_publish(a):
             rid = f"{name}_l{lid:02d}"
             if rid in en:                               # English from the translator of this pass, for a row whose words changed
                 g = FOR_MT(r["text"]); e = en[rid]
+                for sc in slines.get(lid, []):          # a formula the scholar's pass put in print stands in the English as well
+                    if sc["act"].startswith("print the scholar's formula"):
+                        e = e.replace(sc["was"], sc["formula"])
+                        if f"[{sc['formula']}?]" in g and f"[{sc['formula']}?]" not in e:
+                            e = e.replace(sc["formula"], f"[{sc['formula']}?]", 1)
                 for f in re.findall(r"\$[^$]*\$", g):
                     if f"[{f}?]" not in g:
                         e = e.replace(f"[{f}?]", f)     # a formula that is no longer doubtful
@@ -646,11 +661,29 @@ def cmd_publish(a):
                   "| row | first reading (printed) | second reading | third reading | now |", "|---|---|---|---|---|"]
             tl += [f"| l{lid:02d} | {cell(e['text'])} | {cell(e['second']) if e['second'] else 'none or not compared'} | {cell(e['third']) if e['third'] else 'no formula typed at this place'} | "
                    f"{'marked as doubtful (' + e['kept'] + ')' if e.get('kept') else 'printed plain' if e['same_as'] == 'collator' else 'marked as doubtful'} |" for lid, e in shown] + [""]
+        sl = []; sshown = [(lid, e) for lid in sorted(slines) if f"{lid:02d}" in rows for e in slines[lid]]
+        for _, e in sshown:
+            T[f"scholar: {e['verdict']}"] += 1; T[f"   what is done: {e['act']}"] += 1
+        told = [(lid, e) for lid, e in sshown if e["act"] != "nothing"]
+        if sshown:
+            sl = [f"**A reader who followed the argument** ({getattr(a, 'scholar_by', '?')}; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole "
+                  f"page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the {len(sshown)} formulas of the rows concerned in "
+                  "the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this "
+                  "reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and "
+                  f"carries a doubt mark.  On this page it kept {sum(e['verdict'] == 'keeps the printed formula' for _, e in sshown)} formulas as printed"
+                  + (".  Where this table and the one above differ, this one says what is printed now." if told else " and changed none."), ""]
+            if told:
+                sl += ["| row | formula before | this reader's formula | certainty | what it saw; what the argument needs | now |", "|---|---|---|---|---|---|"]
+                now = {"print the scholar's formula, no mark": "this reader's formula, printed plain (two blind readers typed the same)",
+                       "print the scholar's formula with the doubt mark": "this reader's formula, marked as doubtful (one blind reader typed the same)",
+                       "set the doubt mark, the scholar's formula to block G": "the formula as before, now marked as doubtful",
+                       "block G only": "the formula as before (no other reader typed this one)", "note in block G": "the formula as before (left open by this reader)"}
+                sl += [f"| l{lid:02d} | {cell(e['was'])} | {cell(e['formula'])} | {e['cert']} | {cell(e['note'])} | {now[e['act']]} |" for lid, e in told] + [""]
         if any(r.get("english") for r in rows.values()):
             tl += [f"English of {', '.join('l' + k for k in sorted(rows) if rows[k].get('english'))} in block F: {getattr(a, 'english_by', '?')}, with the edition's translation guide "
                    "and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.", ""]
         json.dump(dict(page=page, words_from=EDITION, starting_text=start, rows=rows, differences=differences, collation=table, counts=dict(cnt),
-                       second=second, third=tl), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                       second=second, third=tl, scholar=sl), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         T["pages"] += 1
     for k, v in T.items():
         print(f"{k}: {v}")
@@ -761,6 +794,22 @@ def apply_third(toks, votes, name, lid):
         raise ValueError(f"{name} row {lid}: third readings no longer match the doubtful formulas. Repeat third-score.")
     for i, e in zip(indices, votes):
         toks[i]["third_reading"] = e
+
+
+def apply_scholar(toks, places, name, lid):
+    """Attach the scholar's answers (scripts/scholar.py edition-score: the formulas of a printed row in order) to the
+    row's formula tokens, and put its formula in print where the registered rule says so (notebook H26b: only where a
+    blind reader had typed the same formula).  Returns the places attached."""
+    fs = [t for t in toks if not t["struck"] and t["text"].startswith("$")]; left = list(fs); out = []
+    for p in sorted(places, key=lambda p: p["n"]):
+        t = next((t for t in left if t["text"] == p["first"]), None)
+        if t is None:
+            raise ValueError(f"{name} row {lid}: the scholar's formula {p['n']} ({p['first']}) is not among the row's formulas. Repeat edition-score.")
+        left.remove(t); t["scholar"] = dict(verdict=p["verdict"], act=p["act"], formula=p["answer"], cert=p["cert"], note=p["note"], was=t["text"])
+        if p["act"].startswith("print the scholar's formula"):
+            t["text"] = p["answer"]
+        out.append(t["scholar"])
+    return out
 
 
 def cmd_third_score(a):
@@ -956,6 +1005,7 @@ def main():
     p.add_argument("--judged", help="JSON list of {page, row, kind, seen, looked_at}. Include mark (word number) for multiple findings on a row"); p.add_argument("--dest", help="the list for the edition builder")
     p.add_argument("--by", default="?,?", help="the two readers' models, first,second"); p.set_defaults(f=cmd_third_doubts)
     p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest")
+    p.add_argument("--scholar", help="edition_score.json of scripts/scholar.py edition-score"); p.add_argument("--scholar-by", default="?")
     p.add_argument("--third", help="third_readings.json of `third-score`"); p.add_argument("--english", help="id TAB English, ids pNNN_lLL"); p.add_argument("--english-by", default="?")
     p.add_argument("--third-keep", help="JSON list of {name, row, text, reason}: formulas that stay marked although the third reading is the first")
     p.set_defaults(f=cmd_publish)

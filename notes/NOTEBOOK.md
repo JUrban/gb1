@@ -11836,3 +11836,94 @@ ink agree on it):
    "keep" is evidence).  `open`: as keep, and noted in block G.
 The transcription is not touched.  If more than 8 of the 68 or more than 2 of the 45 are changed, I look at
 those places in the photographs before anything is applied and report what I find.
+
+## H26b result: 8 formulas change in print, none of the control touched; most "disagreements" were typing (26 Dec 2026, 04:47)
+
+Eight Opus readers (claude-opus-5-6, sessions `sch_e01` to `sch_e08` in the agent table; 724,550 tokens, 23 to
+47 tool calls each), 53 pages, 124 rows, 191 formulas, every formula answered.  Scorer:
+`scripts/scholar.py edition-score data/scholar/P1 FOLDERS` (new; writes `edition_score.json`).
+
+| class (what the three earlier readers had typed) | formulas | kept | changed to both others' | to the third's | to the second's | to one nobody typed | open |
+|---|---|---|---|---|---|---|---|
+| second and third reader alike, printed formula another | 31 | 27 | 3 | | | 1 | |
+| third reader as printed (mark taken off earlier) | 69 | 66 | | | | | 3 |
+| three readers, three formulas | 37 | 28 | | 4 | 1 | 3 | 1 |
+| third reader typed none | 9 | 9 | | | | | |
+| never doubtful (control) | 45 | 45 | | | | | |
+
+*Against the registered expectations.*  Of the 31: changed to the other two readers' formula at 3, expected 12
+to 22: **not met.**  Of the 69 (68 without a mark and one with): 0 changed, expected at most 8: met.  Of the
+45: 0 changed, expected at most 2: met.  Formulas no reader had typed: 4, expected 15 to 30: **not met.**  The
+reader changes far less than I thought it would.
+
+*Why the 31 gave 3.*  I read the 31 lines (`h26c_prep.py`, table of my reading): at 24 of them the two blind
+readers do not differ from the printed formula in any sign of the ink.  They split a formula over two rows
+otherwise (pages 42, 78, 87, 104), typed a label into the formula (`: \mathfrak{P}_1` on page 35, four times),
+an underline (page 44, three times), `\triangle` for `\Delta` (page 13, three times), lost a bracket at the
+cut, or the place holds another formula of the same row.  The scholar kept 23 of the 24 and changed one (dots
+or no dots after an equals sign, page 12; block G only).  At 7 a sign differs: the scholar went to the two
+readers' formula at 3 (German D for N on page 104, German B(b) for C(b) on page 66, the index 7/8 on page 39)
+and kept the printed one at 4, each time with something seen: an A written over an earlier B and a formula
+that holds for two and three individuals and fails for four only with A (page 101), s as in "s = r+1" at the
+end of the row against a sigma (page 87, twice), an E that is legible in a quantifier (page 78).  So the
+count "two blind readers against the collator: 31" was the same artefact as the one corrected in H26: a
+comparison mark by mark counts another way of typing as another reading.  Real sign disagreements of that
+kind: 7.
+
+*What the reader did that no blind reader could.*  Page 39: `a_{3/4} \to a` became `a_{3/4} \to a_{7/8}`
+because row 16 gives the schema with two indexed letters and the reader then found the 7/8 hanging low at the
+edge of the cutting (the line cutter had made a row of its own of it).  Page 59: the double sum got its upper
+limits 100 and k, which the cutter had likewise cut off as a row, because "the equality with row 6 needs m up
+to 100 and n up to k".  Page 104: "the letter names the intersection (Durchschnitt) just described".  Pages 49
+and 50: see H26c below.  (The cut-off rows l18 of page 39 and l07 of page 59 stay as rows; their ink is now
+also typed where it belongs.  Not repaired: it would need a way to join rows in the page files.)
+
+*Applied by the registered rule* (`gaps2930.py publish --scholar`, new): 3 formulas printed in place of the
+old one without a mark (pages 39, 66, 104), 5 with the doubt mark (pages 49, 50 three times, 59), 4 to block
+G only, 4 `open` noted in block G, 175 unchanged.  A run of `publish` without the new input reproduces the 96
+published page files exactly.
+
+*Tool logs.*  Four readers kept to their folders.  Three wrote helper files of their own answers or a montage
+of their own images into the session's scratch folder (`sch_e01`, `sch_e02`, `sch_e06`): against the brief,
+no outside data read.  One (`sch_e05`) opened two old image files of mine in the scratch folder (word
+cuttings of 23 Dec, not of its pages), said so itself and says it used neither; its answers are formulas.
+The next brief names the scratch folder as off limits.
+
+*Limits.*  A "keep" is still not evidence (rule 4 stands).  The reader saw the printed formula, so its
+agreement with it is not independent.  There is no arm with the ink and equal effort but without the page's
+argument (the adviser's point in `56-reread/proof.md`); the earlier blind third reading is the nearest thing.
+
+## H26c registered: the ruled line of an inference typed as a negation bar, pages 49 to 51 (26 Dec 2026, 04:47; nothing run yet)
+
+*What H26b turned up.*  Pages 49 to 51 are the tables of syllogisms: premises, a ruled line, the conclusion.
+The first reader (the collator) typed that line as `\overline{…}` over the conclusion, and in this text a bar
+over a formula is negation.  21 formulas on the three pages are printed with a bar over the whole
+(`h26c_prep.py`).  The readers of H26b had 11 of them among their rows, three readers on three pages, none
+told of this: all 11 were described as the line of the inference (7 changed to the formula without the bar;
+on page 51 the reader kept 4 at certainty 62 and wrote "an inference line typed as an overline; without it
+the formula is …").  The reasons are of both kinds: the stroke runs past the formula on both sides and lies
+under the premise; and the mood (e.g. bamalip) gives the conclusion, not its negation.  The blind third reader
+had typed the same strokes as `\underline{premise}` and the conclusion plain; the second blind reader mostly
+as a bar.  So every reader saw the stroke; they differ in which of two things it is.  That is a choice
+between two readings the ink allows, which the argument may make.  The transcription itself types ruled
+lines under formulas as `\underline{…}` (17 places).
+
+By rule 1 of H26b four of the 11 are now printed without the bar (with the doubt mark).  Three go to block G
+only because the third reader's formula at that mark was another one of the row (my pairing by mark), and
+four were kept with the note.  Ten were in no reader's rows: the first and the second reader both typed the
+bar, so they were never doubtful.
+
+*Run.*  One more Opus reader, same brief (plus: the scratch folder is off limits), not told of the bar, on
+the rows of pages 49 to 51 that hold those ten (`data/scholar/P2`; rows 13, 17, 25, 29, 30, 32 of page 49,
+row 7 of page 50, row 4 of page 51).  The packets are built from the page files as they were before H26b was
+applied, as for the earlier readers.  Estimated cost 60 to 90 thousand tokens.
+
+*Rule, fixed now.*  On pages 49, 50 and 51 a formula printed with a bar over the whole of it is printed
+without that bar, **with the doubt mark**, where a reader who looked at it in the photograph says the stroke
+is the ruled line of the inference: by a `change` to exactly the formula without the bar at certainty 60 or
+more, or (the four of page 51) by a `keep` whose note says so in words and gives the formula without the
+bar.  Block G says what was done and shows the formula as typed before.  A formula the reader keeps as a
+negation stays as it is.  No underline is added to the premise above: nobody was asked to type that.
+
+*Expected.*  The new reader changes at least 7 of the 10 to the formula without the bar.  If it keeps 4 or
+more as negations I look at those in the photographs and report before applying anything.
