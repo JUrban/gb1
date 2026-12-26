@@ -1,0 +1,84 @@
+{
+  "c06/p024/r28.2": {
+    "candidates": [
+      "A -> (A | B)",
+      "A | (A -> B)",
+      "A | (~A | B)",
+      "~A | (A | B)"
+    ],
+    "damaged": "A | (A | B)",
+    "local choice": "A -> (A | B)",
+    "source": "A | (A -> B)",
+    "survivors": {
+      "next token is an instance": [
+        "A | (A -> B)"
+      ]
+    },
+    "verbatim tree locations in unit": [
+      [
+        22,
+        7,
+        4
+      ]
+    ]
+  },
+  "c07/p028/r04.6": {
+    "candidates": [
+      "A -> (B -> A)",
+      "B -> (A -> A)",
+      "B -> (~B -> A)",
+      "~B -> (B -> A)"
+    ],
+    "damaged": "B -> (B -> A)",
+    "local choice": "~B -> (B -> A)",
+    "source": "A -> (B -> A)",
+    "survivors": {
+      "one of group I": [
+        "A -> (B -> A)"
+      ]
+    },
+    "verbatim tree locations in unit": [
+      [
+        26,
+        17,
+        5
+      ]
+    ]
+  },
+  "c07/p028/r08.1": {
+    "candidates": [
+      "B -> (A -> B)",
+      "~A -> (A -> B)",
+      "~B -> (A -> A)",
+      "~B -> (A -> ~B)",
+      "~~B -> (A -> B)"
+    ],
+    "damaged": "~B -> (A -> B)",
+    "local choice": "B -> (A -> B)",
+    "source": "~A -> (A -> B)",
+    "survivors": {
+      "later rows without pairing": [
+        "B -> (A -> B)",
+        "~A -> (A -> B)"
+      ],
+      "paired with 28.09": [
+        "~A -> (A -> B)"
+      ],
+      "paired with the other projection instead": [
+        "B -> (A -> B)"
+      ]
+    },
+    "verbatim tree locations in unit": [
+      [
+        26,
+        5,
+        1
+      ],
+      [
+        28,
+        9,
+        1
+      ]
+    ]
+  }
+}
