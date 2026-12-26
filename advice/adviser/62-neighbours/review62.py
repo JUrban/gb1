@@ -1,6 +1,7 @@
 """A masked page reading. Project away target references before selecting places."""
 
 import argparse
+import hashlib
 import json
 import random
 from collections import Counter, defaultdict
@@ -113,7 +114,7 @@ def display(test, panel, reveal):
         for k in sorted(test):
             if k[0] != p:
                 continue
-            if last and k[1] > last + 1:
+            if last is not None and k[1] > last + 1:
                 yield "..."
             last = k[1]
             text = test[k].final
@@ -170,6 +171,9 @@ if __name__ == "__main__":
     rows = load()
     train, test = split(rows)
     panel = cards(train, test)
+    signature = hashlib.sha256(json.dumps(panel).encode()).hexdigest()
+    if signature != "b28b4fa98053660ff48808cc3d80c90b78d5971a7ae9d7687ccfae68a669509d":
+        raise ValueError("Panel or ordering changed")
     if args.sheet:
         if args.sheet.resolve().is_relative_to(ROOT):
             raise ValueError("Use a private directory outside the repository")
