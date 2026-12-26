@@ -16856,3 +16856,41 @@ What I do not know: whether the worse referee counts come from the reading (a ma
 argument) or from the notebook (earlier, rougher).  The 1934 round, also on our own reading, will not decide it
 either; a re-run of one 1929/30 matter on the machine reading of its pages would, and is noted as a possible
 control, not registered.
+
+## H62 on 1934, the readers' round; and the expectation for the fourteen answers on our own reading (26 Dec 2026, 22:14 UTC)
+
+Eight Opus readers, one a matter, two at a time; the folders, answers and counts by matter stay private
+(`data/ms1934/loop/L11/argue`), counts only here.  Tool logs: no path outside a reader's folder in any of the
+eight.  Tokens 1,255,189 (132,818 to 181,278 a reader), 25 to 54 tool calls.  `nextscore --rerun`:
+
+| | 1934 | 1927 | 1929/30 |
+|---|---:|---:|---:|
+| answers with a table of steps | 8 of 8 | 6 of 6 | 7 of 7 |
+| verdicts | stated without proof 5; sound with a supplement 2; sound as written 1 | sound with a supplement 3; stated without proof 2; gap 1 | posed as a question 3; sound with a supplement 1; stated without proof 2; two senses stand 1 |
+| steps | 174 | 121 | 121 |
+| on the page (of these read anew) / from the lecture / supplied | 90 (2) / 12 / 72 | 55 (7) / 9 / 57 | 51 (5) / 9 / 61 |
+| steps on the page that name no row | 0 | 3 | 0 |
+| steps that use something the page does not name | 75 | 62 | 65 |
+| steps checked by program / by hand / not checked | 131 / 38 / 5 | 58 / 51 / 12 | 85 / 34 / 2 |
+| checks on my rerun, PASS / FAIL | 90 / 0 | 62 / 0 | 70 / 0 |
+| readings entered: kept / doubted or left open / changed | 48 / 5 / 9 | 39 / 3 / 8 | 28 / 6 / 2 |
+| certainty | 80 to 92 | 66 to 84 | 74 to 91 |
+| status changes proposed | 11 | 11 | 4 |
+| steps that cite a page outside the reader's units (with a row) | 4 (1) | 11 (3) | 9 (5) |
+
+**The registered expectation for the fourteen answers of 1927 and 1934, point by point** (counts by script):
+
+* all fourteen hand in a table of steps: **14 of 14**;
+* at most two say "sound as written": **1** (1934);
+* at least ten name something the page does not name: **14** (every answer has such a step);
+* the share of steps on the page is smaller than on 1929/30 (51 of 121): **not so**: 145 of 295, and larger in
+  both manuscripts (55 of 121; 90 of 174).  I expected readers to find less of the argument on a page read by
+  machine.  They find as much; what differs is what the referees then say about those steps (1927, above);
+* at least four certainties below 80: **5**, all on 1927; none on 1934, where the lowest is 80.
+
+**The decision rule**: fewer than ten of fourteen with a fully anchored table and passing checks would have marked
+the kind `argue` as tested on an expert transcription only.  Thirteen of fourteen are fully anchored (one
+answer of 1927 has three steps on the page that name no row), and all checks pass in all fourteen.  So the kind
+stands for our own readings too, with the referee counts of 1927 beside it as the caution.
+
+Next: eight Sonnet referees on 1934 (all eight claim a hand proof), an Opus referee where the rule calls one.
