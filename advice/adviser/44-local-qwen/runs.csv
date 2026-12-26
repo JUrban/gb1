@@ -175,3 +175,7 @@ q4-cross-paired,image-repeatability,crossover_eval.py,7641b46,1929-30,interleave
 a1c-amd-full4,fold-train-amd,../53-folds/fold_train.py,25182db,1929-30,full optical training with fold 4 and reserved pages excluded,,a1c-projection4,../53-folds/README.md
 a1c-read3,fold-read-cpu,../53-folds/fold_read.py,d3d0e15,1929-30,blind optical fold 3 development pages,,a1c-lm3 a1c-images3 a1c-amd-full3,../53-folds/README.md
 a1c-read4,fold-read-cpu,../53-folds/fold_read.py,d3d0e15,1929-30,blind optical fold 4 development pages,,a1c-lm4 a1c-images4 a1c-amd-full4,../53-folds/README.md
+repeat-r1-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r1 separate image-only diplomatic readings,,,astra-repeat.md
+repeat-r2-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r2 separate image-only diplomatic readings,,,astra-repeat.md
+repeat-r3-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r3 separate image-only diplomatic readings,,,astra-repeat.md
+repeat-r4-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r4 separate image-only diplomatic readings,,,astra-repeat.md
