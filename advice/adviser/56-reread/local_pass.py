@@ -104,7 +104,7 @@ def sizes(base,stage,passage,server,plan):
     return dict(requests=ncall,rows=rows,images=images,prompt=total,peak=peak,context=ctx)
 
 
-def one(client,work,passage,p,targets,req,pins,recorded):
+def one(client,work,passage,p,targets,req,pins,recorded,validator=validate):
     check(identity(client,req)==pins)
     witness = work/"decisions"/(pins[0]+".json")
     prev = decode(witness.read_bytes()) if witness.exists() else None
@@ -134,7 +134,7 @@ def one(client,work,passage,p,targets,req,pins,recorded):
             check(call["sha256"]==pins[int(retry)])
             response = digest((work/"requests"/(call["sha256"]+".json")).read_bytes())
             try:
-                changes = validate(passage,p,targets,req,reply)
+                changes = validator(passage,p,targets,req,reply)
                 status = "read"
             except ValueError:
                 status = "validation"

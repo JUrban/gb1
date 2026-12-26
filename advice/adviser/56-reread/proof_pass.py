@@ -116,8 +116,12 @@ def validate(answer,p,now,predicted=None):
     if predicted is not None:
         check(rows.keys()==predicted.keys())
     for key,row in rows.items():
-        check(type(row) is dict and all(type(v) is str and v.isprintable() and len(v)<=1200
-              and (k=="conjecture" or v.strip()) for k,v in row.items()))
+        # A discretionary hyphen in an evidence note is harmless. Preserve the original.
+        check(type(row) is dict and all(type(v) is str and len(v)<=1200
+              and (v.isprintable() or (k in {"constraint","expect","against","seen"}
+                   and v.replace("\u00ad","").isprintable() and v.replace("\u00ad","").strip()))
+              and (k=="conjecture" or v.strip() or (k=="final" and v==now[key]==""))
+              for k,v in row.items()))
         if predicted is None:
             check(set(row)=={"prediction","kind","constraint","expect","against"} and
                   row["kind"] in {"math","language"} and row["expect"]!=row["against"])
