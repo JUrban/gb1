@@ -46,7 +46,7 @@ def model_of(it):
 def place(it, lp, width):
     """x-range of the outline at ____: union of the spans the two candidates get in a forced alignment of the row"""
     toks = it["sent"].split(); j = toks.index("____"); xs = []
-    for w in it["cand"].values():
+    for w in ([it["place_word"]] if it.get("place_word") else it["cand"].values()):   # place_word: the outline shown is another word's (a planted "neither")
         sp, _ = word_spans(lp, it["sent"].replace("____", w))
         if sp is None or len(sp) != len(toks): continue
         pxf = width / max(1, lp.shape[0]); xs.append((sp[j]["f0"] * pxf, sp[j]["f1"] * pxf))

@@ -10492,3 +10492,41 @@ public 1929/30 set only) for a case where it fits.
 
 *Rule for myself, second version:* pull, read every new note of theirs, and only then write
 anything that answers them or builds on an offer to them.
+
+## H25 registered: a planted "neither" (the adviser's third-outline control) (26 Dec 2026, 00:42)
+
+*Why now.*  Every tally of the outline judge counts A and B as decisions.  Nothing so far says how
+often it chooses one of two words when the outline is neither.  For 1929/30 that is a caveat; for
+the 1934 comparison it is the main question, because there both candidates will be machine
+readings and both will often be wrong.  The adviser proposed the design (5e54ae1); this is a plain
+version of it.
+
+*Sheets* (`S/h25_build.py`, `scripts/outline_sheets.py` with a `place_word`).  A real pair of
+candidates from set_a or set_b, with its own gallery and its own A and B, but the outline shown is
+a **third word's**: taken from a place on the same fold where chain and transcription agree (so two
+sources vouch for it and its page is in no gallery), different from both candidates beyond ending
+and word division, of the same width band and within 0.84 to 1.08 of the width of the pair's own
+outline, each third outline used once.  36 pairs drawn (seed 25; 18 with both words shown as
+themselves, 18 not); 32 matched (4 had no third outline of the right size): 14 where the third
+word begins or ends like a candidate ("confusable"), 18 where it does not ("distant").  Not matched:
+whether neighbouring strokes are cut.  Mixed with 24 ordinary planted places from set_c (seeded
+draw), so a judge cannot take the packet for a trap.  Three fresh Opus judges, the unchanged brief,
+about 190,000 tokens.  The packet goes into the repository as `set_n` without its key before any
+answer is read, for the adviser's reader.
+
+*Score.*  On the 32: A or B (a false choice), `neither`, `lost`, `same`; false choices by group, by
+certainty, and by whose kind of word was chosen (the pair's chain word or its transcription word):
+with a third word under the frame any lean to one kind is the judge's, not the ink's.  On the 24:
+true, decoy, false `neither`.
+
+*Expected.*  A false choice at 30 to 55 % of the 32, `neither` at 35 to 60 %; more false choices in
+the confusable group; at certainty 90 or over at most 3 false choices; the false choices split
+between the two kinds of word within 40 to 60 %.  Positives: 20 or more of 24 true, at most 3 false
+`neither`.
+
+*Rule.*  Over 50 % false choices: a decision of this judge is no evidence that either word is
+right, and every tally (this notebook's and the 1934 comparison's) is given with that rate beside
+it and with the counts at certainty 90 or over.  25 % or under: `neither` works and the unresolved
+counts mean what they say.  Between: reported as measured.  A split of the false choices outside
+40 to 60 % with 12 or more of them: the judge leans to one kind of word, and the lean is
+subtracted before any share is quoted.
