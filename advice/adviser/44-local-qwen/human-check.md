@@ -136,3 +136,41 @@ D=advice/adviser/44-local-qwen
 (cd "$D" && python -B -m unittest -q test_human_qwen test_h19_agreement test_outline_eval)
 python -B "$D/human_qwen.py" --first "$SET_AC" --earlier "$OUT_AC" --second "$SET_B" --later "$OUT_B"
 ```
+
+## For Alice on the 19 disputes, 26 December
+
+**Qwen sided with Sol on eight items and Opus on one. It left ten
+unresolved.** Both predictions failed. Qwen decided fewer than ten
+and favoured Sol among its decisions. These are Qwen votes only.
+No human answers entered this comparison. Keep these counts and
+the judge identities away from any independent human reader.
+
+[Full paired tables](human-qwen-counts.json) · [Replay fix](h19.md#reproducing-the-replay)
+
+| Prior choices | n | Gallery alone | With target | Decided in both |
+|---|---:|---:|---:|---:|
+| Opus chain, Sol transcription | 16 | 3 / 9 / 4 | 1 / 6 / 9 | 6 |
+| Opus transcription, Sol chain | 3 | 1 / 1 / 1 | 2 / 0 / 1 | 2 |
+| Both chain, drawn | 10 | 2 / 3 / 5 | 7 / 2 / 1 | 5 |
+| Both transcription, drawn | 10 | 1 / 3 / 6 | 2 / 4 / 4 | 4 |
+| All drawn | 39 | 7 / 13 / 19 | 12 / 12 / 15 | 17 |
+| Both chain, all | 63 | 22 / 15 / 26 | 44 / 5 / 14 | 30 |
+| Both transcription, all | 18 | 3 / 4 / 11 | 5 / 6 / 7 | 7 |
+| All common decisions | 100 | 29 / 29 / 42 | 52 / 17 / 31 | 45 |
+
+Entries are chain / transcription / unresolved. No two-order
+neither votes occurred. Even without the target Qwen already sided
+with Sol ten times and Opus four times. Fixed margins predict
+34.69% agreement with Opus on those 14 decisions and 40.74% on
+the nine with the target. Observed shares were 28.57% and 11.11%.
+The registered one-sided tails towards Opus were 85/91 and 1.
+
+Only one of the eight common decisions on the disputes switched,
+towards Sol. This misses the registered three net switches. The
+forward-only comparison gave 6 / 13 for Opus / Sol without the
+target, then 3 / 15 with one neither. Four moved towards Sol and
+one towards Opus in that diagnostic. The vote depends on order.
+It cannot settle which word a human will read.
+
+The two offline scores and a replay at the published fix matched
+byte for byte. There were no new inference calls for these counts.

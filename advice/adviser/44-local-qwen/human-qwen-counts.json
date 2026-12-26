@@ -1,0 +1,902 @@
+{
+  "matched": {
+    "all_votes": {
+      "both": {
+        "common": 45,
+        "common_net": 8,
+        "matrix": [
+          [
+            23,
+            1,
+            0,
+            5
+          ],
+          [
+            9,
+            12,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            20,
+            4,
+            0,
+            18
+          ]
+        ],
+        "n": 100,
+        "overall_net": 23
+      },
+      "failures": {},
+      "forward": {
+        "common": 98,
+        "common_net": 15,
+        "matrix": [
+          [
+            37,
+            9,
+            0,
+            0
+          ],
+          [
+            24,
+            28,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "n": 100,
+        "overall_net": 16
+      },
+      "opposite_word": {
+        "gallery": 41,
+        "target": 30
+      },
+      "order": [
+        "primary",
+        "secondary",
+        "other",
+        "unresolved"
+      ]
+    },
+    "by_stratum": {
+      "both_chain": {
+        "both": {
+          "common": 30,
+          "common_net": 7,
+          "matrix": [
+            [
+              19,
+              1,
+              0,
+              2
+            ],
+            [
+              8,
+              2,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              2,
+              0,
+              7
+            ]
+          ],
+          "n": 63,
+          "overall_net": 22
+        },
+        "failures": {},
+        "forward": {
+          "common": 63,
+          "common_net": 18,
+          "matrix": [
+            [
+              29,
+              4,
+              0,
+              0
+            ],
+            [
+              22,
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 63,
+          "overall_net": 18
+        },
+        "opposite_word": {
+          "gallery": 26,
+          "target": 14
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      },
+      "both_transcription": {
+        "both": {
+          "common": 7,
+          "common_net": 0,
+          "matrix": [
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              7
+            ]
+          ],
+          "n": 18,
+          "overall_net": 2
+        },
+        "failures": {},
+        "forward": {
+          "common": 17,
+          "common_net": 0,
+          "matrix": [
+            [
+              5,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 18,
+          "overall_net": 1
+        },
+        "opposite_word": {
+          "gallery": 10,
+          "target": 7
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      },
+      "opus_chain": {
+        "both": {
+          "common": 6,
+          "common_net": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              6,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "n": 16,
+          "overall_net": -2
+        },
+        "failures": {},
+        "forward": {
+          "common": 15,
+          "common_net": -3,
+          "matrix": [
+            [
+              2,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 16,
+          "overall_net": -3
+        },
+        "opposite_word": {
+          "gallery": 4,
+          "target": 8
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      },
+      "sol_chain": {
+        "both": {
+          "common": 2,
+          "common_net": 1,
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n": 3,
+          "overall_net": 1
+        },
+        "failures": {},
+        "forward": {
+          "common": 3,
+          "common_net": 0,
+          "matrix": [
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 3,
+          "overall_net": 0
+        },
+        "opposite_word": {
+          "gallery": 1,
+          "target": 1
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      }
+    }
+  },
+  "opposing": {
+    "both": {
+      "gallery": {
+        "against_opus": {
+          "both_transcription": 1,
+          "common": 14,
+          "exact_upper": "85/91",
+          "excess": -0.061224,
+          "expected": 0.346939,
+          "matches": 4,
+          "observed": 0.285714,
+          "table": [
+            [
+              3,
+              9
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "upper": 0.93406593
+        },
+        "opus": 4,
+        "other": 0,
+        "sol": 10,
+        "unresolved": 5
+      },
+      "net_to_opus": -1,
+      "reaches_three": false,
+      "switches": {
+        "opus": 0,
+        "sol": 1
+      },
+      "target": {
+        "against_opus": {
+          "both_transcription": 0,
+          "common": 9,
+          "exact_upper": "1",
+          "excess": -0.296296,
+          "expected": 0.407407,
+          "matches": 1,
+          "observed": 0.111111,
+          "table": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "upper": 1.0
+        },
+        "opus": 1,
+        "other": 0,
+        "sol": 8,
+        "unresolved": 10
+      }
+    },
+    "forward": {
+      "gallery": {
+        "against_opus": {
+          "both_transcription": 1,
+          "common": 19,
+          "exact_upper": "934/969",
+          "excess": -0.094183,
+          "expected": 0.409972,
+          "matches": 6,
+          "observed": 0.315789,
+          "table": [
+            [
+              5,
+              11
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "upper": 0.96388029
+        },
+        "opus": 6,
+        "other": 0,
+        "sol": 13,
+        "unresolved": 0
+      },
+      "net_to_opus": -3,
+      "reaches_three": true,
+      "switches": {
+        "opus": 1,
+        "sol": 4
+      },
+      "target": {
+        "against_opus": {
+          "both_transcription": 1,
+          "common": 18,
+          "exact_upper": "203/204",
+          "excess": -0.148148,
+          "expected": 0.314815,
+          "matches": 3,
+          "observed": 0.166667,
+          "table": [
+            [
+              2,
+              13
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "upper": 0.99509804
+        },
+        "opus": 3,
+        "other": 1,
+        "sol": 15,
+        "unresolved": 0
+      }
+    }
+  },
+  "sample": {
+    "all_votes": {
+      "both": {
+        "common": 17,
+        "common_net": 3,
+        "matrix": [
+          [
+            4,
+            0,
+            0,
+            3
+          ],
+          [
+            3,
+            10,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            2,
+            0,
+            9
+          ]
+        ],
+        "n": 39,
+        "overall_net": 5
+      },
+      "failures": {},
+      "forward": {
+        "common": 37,
+        "common_net": -1,
+        "matrix": [
+          [
+            9,
+            6,
+            0,
+            0
+          ],
+          [
+            5,
+            17,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "n": 39,
+        "overall_net": 0
+      },
+      "opposite_word": {
+        "gallery": 15,
+        "target": 14
+      },
+      "order": [
+        "primary",
+        "secondary",
+        "other",
+        "unresolved"
+      ]
+    },
+    "by_stratum": {
+      "both_chain": {
+        "both": {
+          "common": 5,
+          "common_net": 2,
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              1
+            ]
+          ],
+          "n": 10,
+          "overall_net": 5
+        },
+        "failures": {},
+        "forward": {
+          "common": 10,
+          "common_net": 3,
+          "matrix": [
+            [
+              4,
+              1,
+              0,
+              0
+            ],
+            [
+              4,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 10,
+          "overall_net": 3
+        },
+        "opposite_word": {
+          "gallery": 5,
+          "target": 1
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      },
+      "both_transcription": {
+        "both": {
+          "common": 4,
+          "common_net": 0,
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              4
+            ]
+          ],
+          "n": 10,
+          "overall_net": 1
+        },
+        "failures": {},
+        "forward": {
+          "common": 9,
+          "common_net": -1,
+          "matrix": [
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 10,
+          "overall_net": 0
+        },
+        "opposite_word": {
+          "gallery": 5,
+          "target": 4
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      },
+      "opus_chain": {
+        "both": {
+          "common": 6,
+          "common_net": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              6,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "n": 16,
+          "overall_net": -2
+        },
+        "failures": {},
+        "forward": {
+          "common": 15,
+          "common_net": -3,
+          "matrix": [
+            [
+              2,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 16,
+          "overall_net": -3
+        },
+        "opposite_word": {
+          "gallery": 4,
+          "target": 8
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      },
+      "sol_chain": {
+        "both": {
+          "common": 2,
+          "common_net": 1,
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n": 3,
+          "overall_net": 1
+        },
+        "failures": {},
+        "forward": {
+          "common": 3,
+          "common_net": 0,
+          "matrix": [
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n": 3,
+          "overall_net": 0
+        },
+        "opposite_word": {
+          "gallery": 1,
+          "target": 1
+        },
+        "order": [
+          "primary",
+          "secondary",
+          "other",
+          "unresolved"
+        ]
+      }
+    }
+  }
+}
