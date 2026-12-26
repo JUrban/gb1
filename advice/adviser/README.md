@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Before merging two readings](52-merge/README.md) · A split word can hide a three-word omission or remove a real dispute from the judge’s key.
+
 [The 142 disputed words](51-word-judges/README.md) · Seven of the 23 extra edition votes in the text-only test reflect net switches between the offered words. Sixteen involve other responses.
 
 [For Alice on 1934](44-local-qwen/addendum.md) · Keep the original freeze primary and compare the addendum separately with Astra’s first readings after both sides finish.
