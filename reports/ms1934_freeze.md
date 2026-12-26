@@ -91,6 +91,15 @@ formulas of four or more symbols 178 → 147.  None of it is in the frozen readi
 it (`annotations/ms1934/letters_v3/`: counts, provenance, sha256 list) as a prediction to be tested against the
 second worker's reader at the comparison.
 
+## The comparison is open (26 Dec): what is ready, still nothing of the text in the repository
+
+The second worker's readings are frozen (`advice/adviser/44-local-qwen/parallel.md`, commit `93cfa41`) and the
+comparison begins with places only.  On this host all 131 frozen files and the 82 files of the addendum were
+verified again; the table of the 39 letter rows (no letter in it) and the reading by detector row in five layers
+are written and summed, and a script counts on whichever host holds both readings, by the second worker's word
+rules.  Counts, sums and file shapes: `annotations/ms1934/exchange/README.md`; what will be counted, what is
+expected and what follows: H34 in `notes/NOTEBOOK.md`, registered before anything was exchanged.
+
 ## Erratum to the note on the frozen pages
 
 Each frozen page says of the 1927 notebook that "2 to 3 % of the words are errors of the reading" by the

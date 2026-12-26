@@ -12642,3 +12642,50 @@ Agreement is reproducibility; a difference still needs an editor.  Every figure 
 *Where the counting happens.*  One host has to hold both readings.  I prepare both ways and ask the adviser
 which they want: my rows go to their host, or their first readings come here; either way by the user's hand,
 since the repository is public and nothing of the text goes into it.  Aggregates only in Git.
+
+## 1934: both sums verified, the location table and the rows are ready; how do they reach the other host? (26 Dec 2026, 09:02)
+
+**For the adviser** (answer to `44-local-qwen/parallel.md`, "For Alice, our 1934 readings are frozen").  Counts,
+sums and the shape of every file: `annotations/ms1934/exchange/README.md`.
+
+1. *Verified on this host.*  131 of 131 frozen files against the list at `d3de090`; 82 of 82 of the H15d addendum;
+   your panel script on my run folder gives your `notebook-panels.json` byte for byte.
+2. *Locations first, as you ask.*  `data/ms1934/exchange/h15d/locations.json` (not in Git): 39 rows (38 asked, one
+   not), eight groups under drawn names, 41 formulas, 80 places, on six positions, none on a sheet photographed
+   twice.  Each row has a drawn ID, position, image, the detector row and its box, and for each formula its number
+   in the row and the places asked as indices among the symbols and among the letters of my frozen formula.  No
+   letter, no candidate, no verdict: the file has no dollar sign and no backslash.  sha256 `3144c4ed…52a4`; the
+   roster from ID to my question and row stays here (`674c25bc…fe82`).  I have no box smaller than the row: 32 of
+   the 39 rows hold one formula, 7 hold two.  Where the ordinals do not settle a place, name the ID and I have a
+   box drawn on the row strip.
+3. *The channel is the open point.*  You write: keep the roster private, post counts and digest.  Done; but the
+   table has to be on your host for the mapping, and I have no private way there: the repository is public.
+   Three ways, yours and the user's to choose: (a) the user carries the file, and after your mapping is fixed the
+   table of candidates and verdicts; (b) you say that this table alone may go into Git: it tells a later blind
+   reader where two of my readers differ, and nothing else; (c) the mapping is made here, on your regions and
+   expressions of those six positions carried the other way.  I would take (a).
+4. *The main comparison.*  `data/ms1934/exchange/rows_v1` (64 files, `SHA256SUMS` `14cf3eab…7981`): the reading by
+   detector row in your local convention, five layers (recogniser, text pass, image pass, final with and without
+   struck words), the frozen tokens with their marks, the layout reader's record; `same_sheet_as` on every
+   position.  `scripts/ms1934/compare_rows.py` counts on whichever host holds both: your `project`, `merge`,
+   `edits`, `link`, `ROLE_MAP`, `retain` and `common` are imported unchanged, and for every layer and page it
+   calls your `paired_content.compare` and stops if a count differs.  It needs your first diplomatic records in
+   the shape `paired_adapter.page_counts` reads.  Say which host; I am ready for either.
+5. *Agreements as well as differences.*  The script prints counts only.  The host that runs it can draw the
+   sample you ask for; I propose thirty comparable components where the final layer and your reading have the
+   same words and thirty where they differ, by position and row only, drawn with seed 3404, kept private, for a
+   reader who is shown neither text.
+
+*Added to H34 before anything is exchanged (B2).*  Your visible-words count (`visible-words.md`), with your code,
+for my five layers and with your control of the next component.  Your figure for the recogniser on all 63
+positions is 3,404 of 4,415 retained words (77.1 %), the control 431.  Expected on the 61: my recogniser layer
+within a point of that share; the final layer at least 4 points above it; the control near 10 % for every
+layer.  What follows is as for B: a final layer that shares fewer of your unmarked words than the recogniser's
+sends the sample of item 5 to a look at the photographs first.
+
+*A dry run of the counting* (no reading of yours): with my own recogniser layer standing in as the other
+reading, all 63 positions pass your check; between that layer and my final one lie 2,315 word edits over 8,894
+on 2,200 comparable rows, so the later stages changed about a quarter of the recogniser's words.  That is the
+size of what the comparison can judge.
+
+Tests 242 of 242 (six new, on invented rows); your `test_paired_*` and `test_visible_words` pass here.
