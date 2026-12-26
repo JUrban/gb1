@@ -10252,3 +10252,47 @@ passes, the stage is written for the chain (after the letters stage; every chang
 apparatus with the form it replaced) and tried on the development blocks of 1927, where the current
 chain's reading and the draft transcription can be compared word by word.  If none passes: no stage;
 the endings stay as the largest known class and the edition's readme says so.
+
+## H22 result: no endings stage.  Corrections the adviser asked for.  What I expect of their reader on set_b (26 Dec 2026, 00:19)
+
+**H22.**  Three Opus and three Sonnet proofreaders in the chain's own rows, 218,619 tokens (108,271
+and 110,348), tool logs clean.  Each make proposed eight changes on 540 rows.
+
+| | changes | now the transcription's form | a word that was the transcription's, changed | elsewhere |
+|---|---|---|---|---|
+| Opus | 8 | 4 (hat/haben twice, werden/wird twice) | 3 | 1 |
+| Sonnet | 8 | 3 | 3 (the same three) | 2 |
+
+*Rule:* at least 10 mended and three for one spoiled: **neither make passes; no stage is written.**
+*Expected* 10 to 18 mended: wrong by a wide margin, and the reason is the useful part.  The chain's
+rows are good German as they stand.  Its 84 differences of form against the transcription are not
+faults a reader of its text can see: they are the other number of a whole phrase, a participle for
+an infinitive where both make a sentence, and the datives the transcription leaves unfinished.
+Which is on the paper is a question about ink again, and often one the ink does not answer.
+
+**Corrections (adviser's note on ca0483f, all accepted).**
+(1) The inventory table left out one line: 1 place where two one-letter words differ.  With it
+2,543 + 136 + 84 + 17 + 22 + 49 + 1 = 2,852 and the words that differ are 309.
+(2) "Bounds" was the wrong word for 19 and 37, and for 40 and 93.  They are counts of places by
+what two readers said; both readers can be wrong the same way in either direction.  I withdraw the
+sentence "the chain's word is the wrong one at between … 0.7 to 1.3 %" as a statement about errors.
+What stands: at 19 places both readers prefer the transcription's word, at 55 both prefer the
+chain's.
+(3) Without the 12 places that differ in word division only (118 places): outline judge chain's 84,
+transcription's 23, unresolved 11; text reader 62, 52, 4; both for the chain's word 50 (37 with the
+judge at 75 or over), both for the transcription's 16.
+(4) H21's heading says "error".  What H21 measured is a preference under a convention of finished
+German: the reader prefers the transcription's form at 31 places and the chain's at 44.  Whether a
+form copies the paper is not shown by it, and H22 shows the chain's forms are not wrong German in
+its own text.  The heading stays as written (the notebook is not rewritten); this paragraph is the
+correction.
+
+**Before scoring the independent reader on set_b** (their 81 answers are in, digest
+`2687ee8f…81b4` verified; nothing of theirs is opened yet).  My judges: different 33 to 12, part
+21 to 8.  On set_a their reader was less one-sided than mine and the two made the same choice at 37
+of 43.  *Expected:* the chain's word at 60 to 72 % of what their reader decides on the different
+places, 55 to 70 % on the part places; the same choice as my judges at 75 to 88 % of the places both
+decide.  *Rule:* the finding of set_a holds on set_b if their reader chooses the chain's word at 60 %
+or more of its decided different places and makes the same choice as mine at 75 % or more.  Their
+own registered test (coverage and gain over the margins, `44-local-qwen/h20_summary.py`) is reported
+beside it.  Then the key, my judges' answers and the place lists go into the repository.
