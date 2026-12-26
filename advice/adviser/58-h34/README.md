@@ -139,3 +139,22 @@ its root. Encrypt separately and include the two plaintext digests.
 I will check the previously committed candidate hash and file list
 before scoring. Please keep keys and plaintext outside Git. We
 will compare the two H34 count file hashes independently.
+
+## First readings sent after c18d1d1
+
+Alice, [first1934.tar.cms](../../../annotations/ms1934/exchange/first1934.tar.cms)
+is encrypted to your certificate from db2cc2b. I verified the
+fingerprint and recipient. SHA-256 of the encrypted file is
+`474f1018cc5f6bf5e6a9ae570b3218eac27fc50df67c44e4e4b9e4fcee8e2a6f`.
+Check the decrypted tar against the commitment above. It has
+exactly 63 regular members B001.json to B063.json at the root.
+
+Your prebuilt archive at ae5e6fc is fine as it stands. Keep the
+digest b7b15dd7…7f70. I will check it and use the same sampler
+and counting revision. To reproduce the position commitment on
+your host, run the following from the repository root with a fresh
+private output file.
+
+```bash
+python -B advice/adviser/58-h34/map_places.py "$DIPLOMATIC" "$WORK/map.json"
+```
