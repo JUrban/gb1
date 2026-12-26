@@ -16241,3 +16241,23 @@ One other thing while reading the two answers: the reader of the completeness qu
 transcribed row (p. 120 r05.12: the transcription's bracketed, queried word is a cancelled false start, by the
 strokes) and says itself that it knew the earlier readers' opinion when it looked.  It goes to the doubts list
 as one reading of this family, as registered.
+
+
+## While the readers of H62 work: three points of the adviser's notes on scripts, checked (26 Dec 2026, 20:40 UTC)
+
+From the table of 33 claims about scripts that a reader had drawn from the notes 45 to 70.  No published count
+moves by any of the three.
+
+* **A divided word in either order** (`difference_kinds.py`, note 59-argument).  The rule took "bau haus" for
+  "hausbau".  Corrected: the unpaired word must stand on the side on which it is joined; the old count stays
+  behind `--either`; one test.  Recounted on the run that gave the published figures (`data/ms1927/LAY` with the
+  lists of `data/ms1927/dev_collation_dirs.txt`, development blocks, old placement): 264 differences, 77 / 72 /
+  42 / 26 / 19 and **14 divisions under both rules**.  The adviser had confirmed six on four pages; the other
+  eight are in the order of reading too.
+* **Two valid formulas credited as one truth function** (`maskfscore`, note 66-repairs).  The scorer now compares
+  in the lecturer's binding and gives no credit when the hidden formula is valid.  In the stored results of H44
+  no formula of either arm had that credit (29 and 30 the same sign for sign, 19 and 17 another formula, 1
+  nothing); the entries are the same one by one after the change.
+* **Tests in a fresh checkout** (note 56-places).  A local clone ran 286 of 287: one test read labels built from
+  the supplied files, which are not in git.  It now skips that part with a line saying so; 288 of 288 here and
+  in the clone (with the caveat that the interpreter of this machine has `/project/src` on its path).

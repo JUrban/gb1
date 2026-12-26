@@ -703,12 +703,17 @@ def cmd_maskfscore(a):
                 res = "the same sign for sign"
             else:
                 res = "another formula"
-                try:
+                was = lg.OR_FIRST
+                try:                                        # in the lecturer's binding ("or" closer than "and"); two valid formulas are not thereby the same (the adviser's note 66-repairs)
+                    lg.OR_FIRST = True
                     f, g = lg.from_tex("$" + orig + "$"), lg.from_tex("$" + body + "$")
                     if f and g and lg.equiv(f, g):
-                        res = "the same truth function, written otherwise"
+                        res = "another formula" if lg.equiv(f, "A | ~A") else "the same truth function, written otherwise"
+                        T["another formula that is valid like the hidden one (no credit)"] += res == "another formula"
                 except Exception:
                     pass
+                finally:
+                    lg.OR_FIRST = was
             d = dist(fnorm(body), fnorm(orig)) if res == "another formula" else 0
             # a second count, made after the first reading of the results (the first stays as registered): the
             # arrow under its two names is one sign; a hidden token that is no formula as typed, or only a brace
