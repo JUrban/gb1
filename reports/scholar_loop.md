@@ -42,6 +42,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does a second round close what the first left? | Mostly, and not by the bound set beforehand.  Every mark of the referee of the once-mended proofs handed back, 29 in 10 proofs: all answered by a change, 240 checks pass, no proof is called *does not stand*; a new Sonnet referee lets 26 follow and marks 3 again, all in two proofs of 1934, and finds 4 new ones.  1929/30 and 1927: 0 of 14 come back, all six proofs settled.  The bound was 2 for the three manuscripts together, so two rounds are not made the standard and the tables stay. | H56 |
 | Can the join of two referees' tables be had without a reader? | By giving the referee the first table's labels, yes: all 16 marks of four proofs are found by the script (2 of 16 without the labels).  But those referees mark 3 steps where the ones without labels marked 10, and four proofs do not say whether that is the list or the draw.  Not adopted until a second draw without labels has been made. | H57 |
 | How far apart are two draws of one referee? | On the same four proofs three Sonnet draws mark 10, 5 and 3 steps (40 minutes; 15 minutes; 15 minutes with the labels).  By the rule set beforehand nothing is concluded about the time limit or the labels; differences of a few marks between arms of four proofs are inside the spread. | H58 |
+| Can the matters that no program decides be worked out, and checked? | 1929/30, seven matters (completeness, infinity, Löwenheim, the class axioms, and others): every reader hands in the argument as a table of steps, 121 in all, 51 on the page and 61 supplied; none finds the page's claim proved as written.  Two referees for each of the six supplied proofs, one of each model: none falls, 7 of 12 reports name a gap, and in two answers both referees name the same step, once with the same counterexample. | H62 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -74,9 +75,11 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 7 | table of results | `scholar_results.md` | `results` | `results.tsv`, `slips.tsv`, `corrections.tsv`, `cross.tsv`, `lecture_v3.md`, `open_v3.md` | `resultscore` |
 | 7b | a second table, made without the first | the same | `results` again | the same | `resultscompare` |
 | 8 | agenda turn: one reader for each open matter of the table | `scholar_next.md` | `nextturn` | `answer.md`, `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun --amend --referee` |
+| 8b | the matters no program decides: one reader for each item of section (b) of that list (H62) | `scholar_argue.md` | `nextturn --sections b` | `answer.md`, `steps.tsv` (the argument step by step), `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun` |
 | 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
 | 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
 | 9b | a second referee of the other model (H49) | the same brief, reader `claude-sonnet-5-6` | `referee --brief scholar_referee2.md` into a second folder | the same | `refscore` |
+| 9d | two referees of each argued matter, one of each model (H62) | `scholar_referee_argue.md` | `referee --brief scholar_referee_argue.md`, once a model | as stage 9; `steps.tsv` says of each step whether it is where the reader says | `refscore --rerun`; `nextscore --amend RES --referee A,B [--hold LINES]` |
 | 10 | mender: the writer answers every marked step (H50) | `scholar_mend.md` | `mend` | `answer_v2.md`, `mend.tsv`, `checks/run_all.py` | `mendscore --rerun --show` |
 | 10b | referee of the mended proof | `scholar_referee2.md` | `mendref` | as stage 9 | `mendscore --after`, `refscore` |
 | 10c | control: one false mark in a true proof's table (H53) | `scholar_falsemark.md` (writers) | `falsemark`, then `mend --false` | `steps_false.tsv`, `report_false.md`, `false.tsv` | `mendscore` |
@@ -262,6 +265,104 @@ a sharpened statement after finding that the page's sentence fails; the table ke
 sentence.  And 22 of the 34 proofs are prose whose calculations, not whose argument, a program checks.  Hence
 stage 9.  The answers to the ink items are a further reading by the same family: they go to the doubts list as
 "asked from the table of results" and change no table.
+
+### Stage 8b: the matters no program decides (H62)
+
+The list of open matters has a third section that the agenda turn left out: claims "that no such program can
+decide".  In 1929/30 these are the seven large questions of the lecture (is the calculus complete; are the two
+definitions of infinity equivalent; Löwenheim's theorem; what the class axioms achieve and whether the system is
+consistent; an underivability "without the number series"; whether an independent axiom system can always be had;
+what the lecturer meant at two places).  They get a kind of their own, `argue`, and a brief of their own
+(`config/scholar_argue.md`).
+
+*In.*  One item, with the lines of the tables it cites; the folders of up to four units; the account; the checker.
+*Does.*  Six steps: (1) the claim, in its senses; (2) the page's own argument, row by row, before anything is
+improved; (3) a complete proof, with every principle the page does not name; (4) a test of whatever can be
+tested; (5) back to the ink wherever the argument stops, with a log of the rounds; (6) a verdict from a closed
+list (`sound as written`, `sound with a supplement`, `gap`, `claim fails`, `stated without proof`, `posed as a
+question`, `one sense`, `two senses stand`, `not reached`).  The hand-in adds one file to the agenda turn's: a
+**table of steps**, one line a step: where it is (rows of the page, elsewhere in the lecture, or supplied by the
+reader), what it uses that the page does not name, and how it was checked.  The table is what makes the answer
+checkable by a referee and countable by a script.
+*Measured (1929/30, seven readers, Opus).*
+
+| | |
+|---|---:|
+| answers with a table of steps | 7 of 7 |
+| verdicts | posed as a question 3; sound with a supplement 1; stated without proof 2; two senses stand 1 |
+| steps | 121 |
+| on the page (read anew) / from elsewhere in the lecture / supplied by the reader | 51 (5) / 9 / 61 |
+| steps said to be on the page that name no row | 0 |
+| steps that use something the page does not name | 65 |
+| checks on my rerun, PASS / FAIL | 70 / 0 |
+| readings entered: kept / doubted / changed | 28 / 6 / 2 |
+| certainty | 74 to 91 |
+
+None of the seven says the page proves its claim as written, and none says "not reached": three find that the
+page asks a question and answer it themselves, two that the page states without proof, one that the page's proof
+is sound once a principle of choice is named, one that two senses stand.  Half of all steps are supplied by the
+reader.  That is the stage's value and its risk in one figure: a supplied proof for a lecture of 1929/30 is where
+a model can write what it knows from the later literature.  The brief makes the reader mark it ("from memory"),
+and the referee is told to doubt.
+
+*The ink, from the argument.*  Eight places went to the doubts list as "asked from an argument"; four are new.
+In two matters the look at the photograph changed the argument and not the reading: the sense wanted a word the
+ink does not have (p. 40), and a contradiction the reader had derived needed a row that is not on the page
+(p. 111), so it was made conditional.  The rule held in the direction that matters: the mathematics asked, the ink
+answered no, and the reader gave way.
+
+*The referees* (stage 9 with the brief `config/scholar_referee_argue.md`: for every step, is it where the reader
+says, is it true, does it follow from exactly what it cites; and is the reader's verdict the right word).  Every
+answer with a hand proof, six of the seven, went to two referees, one of each model.
+
+| | Opus referee | Sonnet referee |
+|---|---:|---:|
+| stands / stands, with a gap / does not stand | 3 / 3 / 0 | 2 / 4 / 0 |
+| steps entered | 105 | 105 |
+| steps said not to follow from what they cite | 6 | 5 |
+| steps where the reader says: yes / in part / no | 51 / 2 / 0 | 49 / 6 / 0 |
+| the reader's verdict is the right word: yes / no / not said | 6 / 0 / 0 | 6 / 0 / 0 |
+| checks of the reader that test less than claimed | 11 | 15 |
+| the referees' own checks on my rerun, PASS / FAIL | 60 / 0 | 44 / 0 |
+
+The two referees of an answer give the same verdict word in 5 of 6 answers, and name the same step in 2:
+
+| answer | reader's verdict | Opus referee | Sonnet referee |
+|---|---|---|---|
+| g01 completeness | posed as a question | stands, with a gap: S16 | stands, with a gap: S16 |
+| g02 two definitions of infinity | posed as a question | stands | stands |
+| g03 Löwenheim | sound with a supplement | stands | stands |
+| g04 class axioms, consistency | stated without proof | stands, with a gap: a closing sentence | stands, with a gap: S13 |
+| g05 underivability without the number series | stated without proof | stands, with a gap: S12 | stands, with a gap: S12 |
+| g06 independent axiom systems | posed as a question | stands | stands, with a gap: S15 |
+
+No proof falls, and no step said to be on the page is found elsewhere.  What the referees did find is the kind
+of thing a second logician finds.  In g01 both mark the same side remark: "the question has no finitary answer"
+needs the premise that every finitary argument can be carried out in the system, which the reader did not state;
+the proofs of the two questions stand.  In g05, the supplied finite proof, both mark the substitution step and
+both give a counterexample of the same kind (the formula put in for a formula variable may contain the very
+letter that is replaced); both write out the closure, a fresh letter.  In g04 the two find different things: the
+Sonnet referee that the induction over formulas leaves out four kinds of atom, the Opus referee that a closing
+sentence is false (the class axioms are as indispensable as the others, by a model it gives) and that a row of
+p. 108 nearly states the purpose which the reader says the page does not give.  Both referees of g06 say that the
+reader's proposed status for one result line uses the wrong word: the page only suggests what the reader calls
+"stated".  So two referees are not two copies: they agree on the verdict word five times in six and on the step
+twice.
+
+*Into the table of results.*  By the rule set beforehand (a line is amended only where neither referee says the
+proof does not stand) two lines change: R208 from "left open by the page" to "stated, proof supplied by a
+reader" (with the step both referees closed), R253 from "stated, not checked" to "stated, tested only".  A third,
+R097, would have changed under the rule and is held back: both referees object to the status word.  The rule had
+not asked them; the referee's brief now does (a question on each status the reader proposes), from the next
+round on.
+*Limits.*  (1) The remarks on what was known in 1929/30 are the readers' memory of the literature; both
+referees of g05 say they did not judge them, and nobody has.  They are marked in the answers and belong to no
+step.  (2) The readers' programs support and do not prove: the referees count 11 and 15 checks that test less
+than the step citing them, of 57 in the six refereed answers.  (3) An item of the list can bundle several claims; the verdict word then fits one of them.
+(4) Seven matters of one lecture on an expert transcription; the rounds on 1927 and 1934, where every row is our
+own reading, are reported below as they come in.
+*Cost.*  Readers 1,177,961 tokens (seven, 125 to 229 thousand each); referees 676,722 (Opus, six) and 638,827
+(Sonnet, six); 2,493,510 in all, at most two readers at a time.
 
 ### Stage 9: the referee, and its control (H46 to H48)
 
@@ -521,6 +622,12 @@ scholar_loop.py results SYN RES --ledgers LED ; scholar_loop.py resultscore RES
 scholar_loop.py results SYN RES2 --ledgers LED ; scholar_loop.py resultscompare RES RES2
 # 8. the agenda turn: one reader for each open matter of RES/open_v3.md (brief config/scholar_next.md)
 scholar_loop.py nextturn RES NEXT --ledgers LED --broad 5
+# 8b. the matters no program decides (section (b) of the same list; brief config/scholar_argue.md), and their referees
+scholar_loop.py nextturn RES ARG --ledgers LED --sections b --broad 8 --maxunits 4 --prefix g ; scholar_loop.py nextscore ARG --rerun
+scholar_loop.py referee ARG REFA --brief scholar_referee_argue.md ; scholar_loop.py referee ARG REFB --brief scholar_referee_argue.md   # one folder a referee model
+scholar_loop.py refscore REFA --rerun ; scholar_loop.py refscore REFB --rerun
+scholar_loop.py nextscore ARG --rerun --amend RES --referee REFA,REFB [--hold R097]     # a line changes only where no referee says: does not stand
+python scripts/scholar_publish_argue.py ARG DEST --manuscript … --entry … --tokens TOKENS.json --referee opus=REFA=opus --referee sonnet=REFB=sonnet
 # 9. two referees for each proof (one Opus, one Sonnet: build REF twice), with planted errors as the control
 #    (briefs scholar_referee2.md, scholar_flaw_reason.md)
 scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flawbrief scholar_flaw_reason.md --flaw NAME,NAME,…            # folders for referees, and for writers of an error
@@ -593,6 +700,8 @@ Tokens (readers).  Not in the table:
 **All readers of the loop: 698, 83,134,403 tokens**: `claude-opus-5-6` 598 readers, 75,316,942; `claude-sonnet-5-6` 100 readers, 7,817,461.
 Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 100 readers, 7,817,461.
 <!-- /tokens -->
+
+Not in the table (the evening of 26 December, H62, the argued matters of 1929/30): `claude-opus-5-6` 13 readers, 1,854,683 tokens (seven readers, six referees); `claude-sonnet-5-6` 6 referees, 638,827.
 
 For a manuscript of 120 pages (30 units) the stages that are kept cost about: units 9.5 million, whole lecture
 0.2, questions in two arms 5.1, false-question control 1.6, ledger 3.8, ledger control 1.2, results 0.15 to
@@ -684,6 +793,12 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * **How a lecture is cut into results is not reproducible** (stage 7): compare statuses of named results, never
   counts.
 
+* **The argued matters (stage 8b) rest on supplied proofs.**  Half the steps are the reader's own, and the
+  remarks on the literature are memory; the referees check the steps and say they do not judge the history.  The
+  amendment rule did not ask the referees whether a proposed status is the right word (one line was held back by
+  hand for that); the brief asks it from the next round on.  The verdict line's last two columns were written in
+  the other order by one referee of twelve; the scorer reads both.
+
 ## 6. Where things are
 
 * `config/scholar_*.md`: the briefs.  `config/scholar_tools/`: checker and compare tool.
@@ -696,7 +811,9 @@ referees are a seventh of that and produce the only proofs that anyone but their
   second brief, with `steps.tsv`; `referee_second_brief_sonnet/`, `referee_third_brief/` (H49); `mend/` the
   mended proofs with `mend.tsv` and the table each mender was given, `mendref/` and `mendref_sonnet/` the new
   referees on them, `mend_false_mark/` the control with `false.tsv`; `ms2930/agenda_doubts.tsv` what the readers
-  of stage 8 entered at the ink.
+  of stage 8 entered at the ink; `ms2930/argue/` the seven argued matters (answer, table of steps, programs,
+  `results_amended.tsv`), `ms2930/argue_referee_opus/` and `argue_referee_sonnet/` their referees' reports
+  (export: `scripts/scholar_publish_argue.py`).
 * `annotations/ms1927/exchange_h39/`: the exchange with the adviser on the 135 places of H39 (encrypted items,
   the scorer's commitment, `RESULTS.md` with counts only); `scripts/h39_exchange_score.py`,
   `scripts/h39_witnesses.py`.

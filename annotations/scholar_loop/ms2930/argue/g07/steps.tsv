@@ -1,0 +1,16 @@
+S1	p115 r17	"Our previous lemma now holds again too": the lemma is not named and no formula stands beside it.	on the page, read anew	which lemma is meant	by hand (ink)
+S2	p095 r06-r12; p098 r08	The only thing the pages at hand call Hilfssatz: (x)F(x) and (x)(F(x)->A(x))->(x)A(x) are deductively equal, A not in F; likewise with a prefix (r13-r17).	from the lecture (page 95, name on page 98)	-	program K01, K05
+S3	p115 r01-r04	The rules for (X), (EX) are the same as those for (x), (Ex): bind, drop the all-sign, prefix on both sides of an implication.	on the page	-	program K01, K02 (used in every derivation)
+S4	-	From left to right: (x)F(x) -> [(x)(F(x)->A(x)) -> (x)A(x)]; A is not in the antecedent, so bind it: (x)F(x) -> (X)[(x)(F(x)->X(x)) -> (x)X(x)].	supplied	-	program K01
+S5	-	From right to left: drop (X), put F(c) for A(c); (x)(F(x)->F(x)) is derivable and falls away; (x)F(x) remains.	supplied	substitution for A also of formulas F that contain bound formula variables (comprehension)	program K01
+S6	p115 r09-r16	(X)(x) and (x)(X) may be exchanged.	on the page	the equivalence itself needs one more binding with the other formula as antecedent	program K02 (used there)
+S7	-	With S6 the lemma also works under a leading all-sign: (u)(Ex)(y)B(u,x,y) ~ (X)(u)[(x)(y)(B(u,x,y)->X(x,y)) -> (Ex)(y)X(x,y)].	supplied	-	program K02; small cases K07
+S8	p116 r10-r15	Page 116 puts a=c for A(c) and lets the derivable a=a fall away; this is the substitution of S5.	from the lecture (page 116)	-	program K03: r15 derived from the lemma without prefix
+S9	p114 r03-r06	A literal copy with (X) for (x) would contain a formula variable with a formula variable as argument, which page 114 forbids; so only the forms S4-S7 can be meant.	supplied	-	program K04
+S10	p094	The rival, that validity for more things gives validity for fewer, does not hold again on the second stage: (EX)(Ex)(Ey)(X(x)&~X(y)).	supplied	-	small cases K06
+S11	p101 r13-r16	Identity is added; the formula of r13 is valid for at least two things, that of r14 for at most two.	on the page	how the sentence is divided between the formulas	small cases K10
+S12	p101 r14	He first wrote (z) in the prefix after (Ey), blotted it out and set (z) above the line before A(z).	on the page, read anew	-	by hand (ink); small cases K10
+S13	p101 r17	(x)(Ey)(A(x) & A(y) -> x=y), without a word of comment.	on the page	what it is an example of	by hand (ink)
+S14	-	The formula of r17 is derivable from a=a (take y=x) and so valid for every number of things.	supplied	-	program K08
+S15	-	Sense 1: with (x)(y) or (Ex)(y) before the same matrix it would be valid for exactly one thing and continue the series of r13 and r14.	supplied	a slip of the pen in the prefix	small cases K09, K13
+S16	-	Sense 2: as it stands it is an example of a formula with identity that is valid without regard to number, decided on one thing by the rule of page 94.	supplied	that the rule of page 94 survives identity for this prefix (a counterexample x is itself a one-thing counterexample)	by hand; small cases K11, K12

@@ -1,0 +1,174 @@
+{
+ "counts": {
+  "argue: readers": 7,
+  "argue: verdict: posed as a question": 3,
+  "argue: how established: hand proof, steps computed": 6,
+  "argue: certainty 85 to 94": 4,
+  "argue: result lines whose status changes": 4,
+  "argue: with a reading at stake": 4,
+  "argue: tokens entered: doubt": 6,
+  "argue: tokens entered: keep": 28,
+  "argue: checks on my rerun: PASS": 70,
+  "argue: checks on my rerun: FAIL": 0,
+  "argue: readers whose rerun prints no line": 0,
+  "argue: with a table of steps": 7,
+  "argue: steps: on the page": 46,
+  "argue: steps that use what the page does not name": 65,
+  "argue: steps said to be on the page that name no row": 0,
+  "argue: steps checked: by hand": 34,
+  "argue: steps checked: not checked": 2,
+  "argue: steps: on the page, read anew": 5,
+  "argue: steps: from the lecture": 9,
+  "argue: steps checked: by program": 85,
+  "argue: steps: supplied": 61,
+  "argue: certainty below 85": 3,
+  "argue: tokens entered: change": 2,
+  "argue: verdict: sound with a supplement": 1,
+  "argue: verdict: stated without proof": 2,
+  "new status: stated, tested only": 1,
+  "new status: stated, proof supplied by a reader": 3,
+  "argue: verdict: two senses stand": 1,
+  "argue: how established: ink and argument": 1,
+  "amendment applied": 2,
+  "amendment applied: stated, not checked -> stated, tested only": 1,
+  "amendment applied, the referee: stands, with a gap (stands, with a gap / stands, with a gap)": 2,
+  "amendment applied: left open by the page -> stated, proof supplied by a reader": 1,
+  "amendment not applied: held back by hand (the reason is in the notebook)": 1,
+  "amendment not applied: the verdict is not a proof or a refutation": 1
+ },
+ "each": [
+  {
+   "reader": "g01",
+   "kind": "argue",
+   "units": [
+    "c22",
+    "c25",
+    "c29"
+   ],
+   "verdict": "posed as a question",
+   "certainty": 90,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 9,
+   "failed": 0,
+   "steps": {
+    "on the page": 4,
+    "on the page, read anew": 1,
+    "from the lecture": 2,
+    "supplied": 9
+   }
+  },
+  {
+   "reader": "g02",
+   "kind": "argue",
+   "units": [
+    "c29",
+    "c30"
+   ],
+   "verdict": "posed as a question",
+   "certainty": 82,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 10,
+   "failed": 0,
+   "steps": {
+    "on the page": 5,
+    "from the lecture": 1,
+    "supplied": 9
+   }
+  },
+  {
+   "reader": "g03",
+   "kind": "argue",
+   "units": [
+    "c24"
+   ],
+   "verdict": "sound with a supplement",
+   "certainty": 77,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 8,
+   "failed": 0,
+   "steps": {
+    "from the lecture": 1,
+    "on the page": 11,
+    "supplied": 3
+   }
+  },
+  {
+   "reader": "g04",
+   "kind": "argue",
+   "units": [
+    "c26",
+    "c27"
+   ],
+   "verdict": "stated without proof",
+   "certainty": 88,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 8,
+   "failed": 0,
+   "steps": {
+    "on the page": 11,
+    "supplied": 10,
+    "from the lecture": 2
+   }
+  },
+  {
+   "reader": "g05",
+   "kind": "argue",
+   "units": [
+    "c21"
+   ],
+   "verdict": "stated without proof",
+   "certainty": 91,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 11,
+   "failed": 0,
+   "steps": {
+    "on the page": 4,
+    "supplied": 11
+   }
+  },
+  {
+   "reader": "g06",
+   "kind": "argue",
+   "units": [
+    "c10"
+   ],
+   "verdict": "posed as a question",
+   "certainty": 88,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 11,
+   "failed": 0,
+   "steps": {
+    "on the page": 7,
+    "on the page, read anew": 2,
+    "supplied": 11,
+    "from the lecture": 1
+   }
+  },
+  {
+   "reader": "g07",
+   "kind": "argue",
+   "units": [
+    "c28",
+    "c24"
+   ],
+   "verdict": "two senses stand",
+   "certainty": 74,
+   "how": "ink and argument",
+   "moved": 1,
+   "passed": 13,
+   "failed": 0,
+   "steps": {
+    "on the page, read anew": 2,
+    "from the lecture": 2,
+    "on the page": 4,
+    "supplied": 8
+   }
+  }
+ ]
+}

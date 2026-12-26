@@ -1,0 +1,16 @@
+S1	yes	deduction theorem (induction over derivations; basic predicates held fixed)	yes	yes
+S2	yes	definition of the wider sense of dependence	yes	yes
+S3	yes	the page's words	yes	yes
+S4	yes	the page's words	yes	yes
+S5	yes	p. 120 wording plus p. 118 (provability put for validity)	yes	yes
+S6	yes	the lecture's treatment of these prefixes and of one-place predicates	yes	in part: pp. 92-93, 97 give validity criteria with derivability only implicit; p. 94 derives; p. 100 states derivability for one-place
+S7	yes	Skolem's theorem, pp. 95-96 (prenex form first; vacuous quantifiers)	yes	yes
+S8	yes	rules preserve truth for all logical functions in every domain	yes	-
+S9	yes	a definition	yes	in part: order of tuples is on p. 98, naming new things by unused numbers on p. 99
+S10	yes	D_n identity (so derivable propositionally), all-schema with fresh variables, being-schema, contraction	yes	in part: p. 94 does the case without inner all-signs
+S11	yes	Koenig's lemma and excluded middle over nested disjunctions D_n	yes	-
+S12	yes	S9 and S11: every r-tuple is some t_n	yes	-
+S13	yes	S7, S8, S10-S12; p. 102 (dualised, stated generally) for identity	yes	-
+S14	yes	full interpretation of (X); induction over the rules of pp. 114-115 (p. 113 not available)	yes	-
+S15	yes	S14 and S13	yes	-
+S16	not decided	unrestricted substitution, Goedel's second theorem, finitary underivability on the first stage	no: needs that every finitary argument can be formalized in the second stage with the axioms of p. 117 (Goedel II excludes only proofs formalizable there)	-

@@ -1,0 +1,15 @@
+S1	yes	p121 r02 heading	yes	yes
+S2	yes	p124 r09-r10 (Ord from r01)	yes: also p120 r10-r12 writes it out without connexity	yes
+S3	yes	p124 r11-r13	yes	yes
+S4	yes	p124 r14-r17; K02	yes as report of the page; K02 gives only Umkeind to W, the replacement itself rests on S10-S13 (choice)	yes
+S5	yes	p124 r18-r23 footnote	yes	yes
+S6	yes	chain of p125, p117 (definition)	yes	in part: chain on p125/p117; this definition of < is supplied
+S7	yes	chains are closed	yes (with minimality of the chain)	-
+S8	yes	induction along chain; W	yes	-
+S9	yes	nothing cited: S6 and totality of Y	yes	-
+S10	yes	S6-S9, outside things put below N	yes	-
+S11	yes	a principle of choice on D1	yes (countable-choice remark is only the sketch of answer.md, set-theoretic)	-
+S12	yes	induction	yes: chain comparability, then irreflexivity of the order	-
+S13	yes	S12; with S10	yes	-
+S14	yes	rationals model, finite supports	yes	-
+S15	yes	layers of pairs model	yes	-

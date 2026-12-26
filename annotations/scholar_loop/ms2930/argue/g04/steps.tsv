@@ -1,0 +1,23 @@
+S1	p109 r25-r27	Group III is about classes; the basic relation is eta, with members A- or B-things	on the page	-	by hand
+S2	p109 r28-r30	Axiom 1): every A-thing has a unit class	on the page	only A-things; unpaired B-things get none	program K07
+S3	p110 r01	"Menge" is from now on said for class, "Paar" for B-thing	on the page	-	by hand
+S4	p110 r03-r04	Axiom 2): union, intersection, remainder of a subclass	on the page	-	program K01
+S5	p110 r05-r06	Axiom 3): the class of all (x,x), x an A- or B-thing	on the page	-	program K01
+S6	p110 r07	Axiom 4): the class of all (x,y) with x eps y	on the page	-	program K01
+S7	p110 r08-r10	Axiom 5): domain and converse of a class of pairs	on the page	-	program K08
+S8	p110 r10-r11	Axiom 6): the product of two classes	on the page	-	program K01
+S9	p110 r12-r13	Axiom 7): from a class of ((x,y),z) the classes of the (x,z) and of the (y,z)	on the page	-	program K08
+S10	p110 r14-r16	Axiom 8): from a class of ((x,y),z) those with (x,z), and those with (y,z), in a class m of pairs	on the page	-	program K08
+S11	p110 r18-r19	Axiom 9): a class of pairs with every A-thing other than 0 once as first member x, and y eps x	on the page	a choice for all sets at once; the page calls it Auswahl	small cases K06
+S12	p110 r02	The struck class of all A-things is the domain of the class of 4); V is the domain of that of 3)	supplied	x eps (x), from group I	program K03
+S13	-	Class theorem: 1)-8) give the class of tuples for every formula without bound class variable, parameters being classes or A-things	supplied	induction over formulas; uniqueness of the pair (group II)	small cases K01, K02; general proof by hand
+S14	-	Given a domain for I and II, taking all totalities as classes makes III true, 9) by choice; so I-III are satisfiable if I and II are	supplied	all totalities of an infinite domain; axiom of choice in the metatheory	by hand
+S15	p111 r03-r10	Axiom IV 1): a class included in a set has the members of a set	from the lecture (page 111)	-	small cases K06
+S16	-	Russell's class exists by III; by IV 1) it is included in no set, so the paradox does not arise this way	supplied	-	program K03
+S17	p111 r11-r16	Axiom IV 2): the range of a single-valued class whose domain is a set is a set	from the lecture (page 111)	that the second members are A-things	small cases K06
+S18	p108 r11, p108 r22, p111 r11-r15	The class with the one pair (0,(0,0)) and IV 2) as worded give A((0,0)): a contradiction if the sorts are disjoint	supplied	disjointness of the sorts, nowhere an axiom	program K04
+S19	-	I without 5), II, III, IV hold in the hereditarily finite sets with all totalities as classes	supplied	a fixed enumeration for the choice; an infinite totality of classes	small cases K05, K06; general proof by hand
+S20	-	Dropping IV 2) or the power set, models are the sets of rank below omega+omega and the hereditarily countable sets	supplied	usual set theory with choice	by hand
+S21	-	The repaired I-IV hold in the sets of rank below an inaccessible number with all totalities as classes	supplied	existence of a strongly inaccessible number; choice	by hand
+S22	-	If ZF is consistent so are the repaired I-IV: definable classes over a model with V=L	supplied	Goedel's constructible sets (1938), not to be had in 1929/30	by hand
+S23	-	Conversely the repaired I-IV give separation and replacement for all formulas about sets, so they are as strong as ZF and their consistency has no proof within them	supplied	S13; relative consistency of foundation (von Neumann 1929); Goedel's second theorem (1931), all from memory	by hand

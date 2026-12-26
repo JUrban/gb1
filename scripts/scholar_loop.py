@@ -1556,7 +1556,7 @@ def main():
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
     p.add_argument("--sections", default="a,c", help="sections of open_v3.md to build folders for; b = claims no program decides (kind argue, brief config/scholar_argue.md)")
     p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
-    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
@@ -1981,7 +1981,7 @@ def cmd_nextscore(a):
         each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
     rfolders = a.referee.split(",") if a.referee else []        # several folders (one a referee model): every one must have a verdict
-    several = collections.defaultdict(list)
+    several = collections.defaultdict(list); wrong_status = set()
     for rf in rfolders:
         for x in json.load(open(f"{rf}/readers/index.json")):
             d = f"{rf}/readers/{x['reader']}"
@@ -1990,6 +1990,8 @@ def cmd_nextscore(a):
             c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
             if c:
                 v = c[0].lower().strip("`* "); c += ["-"] * 4
+                if x.get("brief") == "scholar_referee_argue.md" and argue_verdict_columns(c + ["-"] * 5)[2].lower().startswith("no"):
+                    wrong_status.add(x["of"])
                 several[x["of"]].append(("does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording", c[3].lower()[:8]))
     worst = ["does not stand", "another wording", "stands, with a gap", "stands"]
     for r, vs in several.items():
@@ -1997,13 +1999,14 @@ def cmd_nextscore(a):
             ref[r] = (min((v for v, _ in vs), key=worst.index), vs[0][1]) if len(vs) == 1 else (min((v for v, _ in vs), key=worst.index) + " (" + " / ".join(v for v, _ in vs) + ")", " / ".join(q for _, q in vs))
     if a.amend:                 # the table of results with the status changes of the compute items whose checks all pass on the rerun
         rows = [l.rstrip("\n").split("\t") for l in open(f"{a.amend}/results.tsv", encoding="utf-8", errors="replace")]
-        at = {r[0].strip(): r for r in rows if len(r) >= 7}; new = {}
+        at = {r[0].strip(): r for r in rows if len(r) >= 7}; new = {}; held = set((getattr(a, "hold", None) or "").replace(" ", "").split(",")) - {""}
         for e in each:
             for i, st in e["pairs"]:
-                why = ("an ink item" if e["kind"] == "ink" else "the verdict is not a proof or a refutation" if not (e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) or e["kind"] == "argue" and e["how"].lower().startswith("hand proof")) else
+                why = ("held back by hand (the reason is in the notebook)" if i in held else "an ink item" if e["kind"] == "ink" else "the verdict is not a proof or a refutation" if not (e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) or e["kind"] == "argue" and e["how"].lower().startswith("hand proof")) else
                        "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] and e["kind"] != "argue" else      # an argument no program decides may have nothing to run
                        "no referee's verdict" if a.referee and e["reader"] not in ref else
-                       "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else "no such line in the table" if i not in at else
+                       "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else
+                       "a referee calls a proposed status the wrong word" if e["reader"] in wrong_status else "no such line in the table" if i not in at else
                        "another wording than the seven statuses" if st == "another wording" else "the line has that status already" if at[i][6].strip().lower() == st else "")
                 if why:
                     T[f"amendment not applied: {why}"] += 1
@@ -2480,6 +2483,19 @@ def cmd_mendscore(a):
     json.dump(dict(T), open(f"{a.mend}/mendscore.json", "w"), indent=1)
 
 
+def argue_verdict_columns(c):
+    """The last three columns of a referee's verdict line on an argued matter, whatever order the referee wrote
+    them in: (the sentence, is the reader's verdict the right word, are the proposed statuses right).  The sentence
+    is the one that is neither a yes, a no nor a dash; lines of the first round have no third column."""
+    rest = [x.strip() for x in c[6:9]]; rest += ["-"] * (3 - len(rest))
+    short = lambda z: bool(re.match(r"(yes|no)\b", z.lower())) or z in ("-", "")
+    long = [i for i, z in enumerate(rest) if not short(z)]
+    if len(long) != 1:
+        return rest[0], rest[1], rest[2], False
+    k = long[0]; others = [z for i, z in enumerate(rest) if i != k]
+    return rest[k], others[0], others[1], k != 0
+
+
 def cmd_refscore(a):
     """The referees' verdicts: on the proofs as handed in, and on the proofs with a planted error (found = the
     referee does not say `stands`; the step it names is printed beside the planted one for the eye)."""
@@ -2489,15 +2505,15 @@ def cmd_refscore(a):
         if not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/referee.tsv"):
             T[f"{g}: not handed in"] += 1; continue
         c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
-        c += ["-"] * (8 - len(c)); v = c[0].lower().strip("`* ")
+        c += ["-"] * (9 - len(c)); v = c[0].lower().strip("`* ")
         v = "does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording"
         T[f"{g}: {v}"] += 1; T[f"{g}: the statement is the page's: {c[3].lower()[:8]}"] += 1
         T[f"{g}: checks of the first reader that test less than claimed"] += int(m.group()) if (m := re.search(r"\d+", c[4])) else 0
         if x.get("brief") == "scholar_referee_argue.md":
-            yn = lambda z: bool(re.match(r"(yes|no)\b", z.strip().lower()))
-            if not yn(c[7]) and yn(c[6]):               # a referee who put the sentence last and the yes or no before it
-                c[6], c[7] = c[7], c[6]; T[f"{g}: referees who wrote the last two columns in the other order"] += 1
+            c[6], c[7], c[8], moved = argue_verdict_columns(c)      # a referee may have put the sentence last
+            T[f"{g}: referees who wrote the last two columns in the other order"] += moved
             T[f"{g}: the reader's verdict is the right word: " + ("yes" if c[7].lower().startswith("yes") else "no" if c[7].lower().startswith("no") else "not said")] += 1
+            T[f"{g}: the statuses the reader proposes are the right ones: " + ("yes" if c[8].lower().startswith("yes") else "no" if c[8].lower().startswith("no") else "not said or none proposed")] += 1
         ok = bad = 0; second = None
         if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
             st = [l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3]
@@ -2532,7 +2548,7 @@ def cmd_refscore(a):
             T[f"{g}: the referees' own checks on my rerun: PASS"] += ok; T[f"{g}: the referees' own checks on my rerun: FAIL"] += bad
         e = dict(reader=x["reader"], of=x["of"], planted=x["planted"], first=x["verdict"], verdict=v, certainty=c[1], step=c[2][:80], passed=ok, failed=bad)
         if x.get("brief") == "scholar_referee_argue.md":
-            e["right_word"] = c[7][:80]; e["second_referee"] = second
+            e["right_word"] = c[7][:80]; e["right_status"] = c[8][:120]; e["second_referee"] = second
         if x["planted"]:
             f = f"{x.get('flaw') or a.dest + '/flaw/' + x['of']}/flaw.tsv"
             e["planted_step"] = open(f, encoding="utf-8", errors="replace").read().split("\t")[0].strip()[:80] if os.path.exists(f) else "?"

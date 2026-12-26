@@ -312,6 +312,11 @@ def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_co
         rc = referee("rc", "does not stand\t80\tS2\tyes\t0\t2\tS2 is false\tno\n")
         c, text = amended(f"{ra},{rc}")
         assert "amendment applied" not in c and c["amendment not applied: the referee does not let the proof stand"] == 1
+        re9 = referee("re", "stands\t90\t-\tyes\t0\t2\tfine\tyes\tno: R001 is only suggested on the page\n")     # nine columns: the status is the wrong word
+        c, text = amended(f"{ra},{re9}")
+        assert "amendment applied" not in c and c["amendment not applied: a referee calls a proposed status the wrong word"] == 1
+        assert SL.argue_verdict_columns("stands\t90\t-\tyes\t0\t2\tyes\tno: R1\tA sentence here.".split("\t")) == ("A sentence here.", "yes", "no: R1", True)
+        assert SL.argue_verdict_columns("stands\t90\t-\tyes\t0\t2\tA sentence here.\tyes".split("\t")) == ("A sentence here.", "yes", "-", False)
         rd0 = referee("rd", "")                                                               # the second referee has not handed in
         c, text = amended(f"{ra},{rd0}")
         assert "amendment applied" not in c and c["amendment not applied: no referee's verdict"] == 1

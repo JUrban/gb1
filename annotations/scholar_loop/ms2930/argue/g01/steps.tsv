@@ -1,0 +1,16 @@
+S1	p90 r15-r18; p92 r15-r18	S is derivable from closed axioms A1..Ak iff A1&...&Ak -> S is derivable.	on the page	deduction theorem (induction over derivations); stated without proof	by hand
+S2	p90 r19-r23; p92 r19-r21	In a wider sense S depends on the axioms iff the implication, with variables for the basic relations, is valid.	on the page	-	by hand
+S3	p90 r25-r26	Question whether the rules are complete; tried out only empirically, on the inferences of elementary geometry.	on the page	-	not checked
+S4	p103 r02-r06	A system is categorical iff A->F or A->not-F is valid; there remains the question whether every valid formula is derivable (Q1).	on the page	-	by hand
+S5	p120 r04-r08	The former problem made precise: is a first-stage formula with free formula variables that is provable on the second stage provable on the first (Q2)?	on the page, read anew	that provability on the second stage may stand for validity (p. 118)	by hand
+S6	-	For the prefixes all...all, being...being, all...all being...being and for one-place predicates the valid formulas are derived.	from the lecture (pp. 92-94, 97, 100)	-	by hand
+S7	-	Every formula F is deductively equal to a formula F* of the form (Ex..)(y..)A with A free of quantifiers.	from the lecture (pp. 95-96)	-	small cases K07
+S8	-	If F is valid so is F*, because the rules preserve truth for all logical functions in every domain.	supplied	soundness in infinite domains (proved p. 84 for finite ones, used p. 87)	by hand
+S9	-	Number the r-tuples by highest number, then lexicographically (order of p. 98); let A_n take the n-th tuple for x and fresh numbers for y; D_n is the disjunction of A_1..A_n.	supplied	-	small cases K01
+S10	-	If some D_n is a propositional identity, binding the fresh variables and then the others, from the last member backwards, derives F*.	supplied	disjunctions of instances are on p. 94, the all-signs in between are not	small cases K02, K05
+S11	-	If no D_n is an identity, values for the prime formulas can be chosen one after another so that one system of functions on the numbers falsifies every A_n.	supplied	Koenig's lemma (infinite selection) and excluded middle for an infinite totality; not in the lecture, known 1929/30 (from memory)	small cases K03, K04, K06
+S12	-	Every tuple occurs in the numbering, so F* is false for these functions in the domain of the numbers and is not valid.	supplied	-	by hand
+S13	-	Hence every valid F has a derivable F* and is itself derivable: the answer to Q1 is yes; identity is handled by p. 102.	supplied	-	by hand
+S14	-	The rules of the second stage preserve truth in every domain if (X) runs over all logical functions, also for substituted formulas that bind (X).	supplied	the totality of all sets of an infinite domain (standpoint named p. 116)	small cases K08
+S15	-	Hence a first-stage formula provable on the second stage is valid, and by S13 provable on the first: the answer to Q2 is yes.	supplied	-	by hand
+S16	-	A finitary answer to Q2 is impossible: it would give the consistency of the second stage with the axioms of p. 117.	supplied	unrestricted substitution for formula variables; Goedel's second theorem (1931, from memory); finitary underivability on the first stage	by hand; small cases K09

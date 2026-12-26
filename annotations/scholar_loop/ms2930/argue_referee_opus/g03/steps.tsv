@@ -1,0 +1,15 @@
+S1	yes	dual of the theorem of pp. 95-97, same domain, K06	yes	yes
+S2	yes	the hypothesis of the page	yes	yes
+S3	yes	theorem of p. 94 for satisfiability, no identity	yes	-
+S4	yes	the domain is not empty	yes	yes
+S5	yes	truth of the formula (S2) and the axiom of choice	yes	yes
+S6	yes	definition of the order; K01	yes	yes
+S7	yes	closing lemma S9 for one thing, no finite model (S2)	yes	yes
+S8	yes	rule of naming; 2 and 3 is an assumed case	yes	yes
+S9	yes	A has no quantifiers	yes	-
+S10	yes	closing lemma S9 for three things, S2, in the case 2,3 of S8	yes	yes
+S11	yes	closing lemma S9 for k things, S2	yes	yes
+S12	yes	induction along the stages, from S11	no: also S8 (numbers without gaps), which the proof has and answer.md names	yes
+S13	yes	definition; every number names one thing (S8, S12)	yes	yes
+S14	yes	nothing in the table; answer.md: order, pair, definition of the functions	no: S13 alone does not give it; needs S5, S6, S8, S12 and a matrix without quantifiers, all available and used in answer.md	-
+S15	yes	S14, for arbitrary k,l,m	yes	yes

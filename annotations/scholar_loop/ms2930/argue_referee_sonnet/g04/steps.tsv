@@ -1,0 +1,23 @@
+S1	yes	rows p109 r25-r27	yes	yes
+S2	yes	rows p109 r28-r30 (axiom 1)	yes	yes
+S3	yes	row p110 r01	yes	yes
+S4	yes	rows p110 r03-r04	yes	yes
+S5	yes	rows p110 r05-r06	yes	yes
+S6	yes	row p110 r07	yes	yes
+S7	yes	rows p110 r08-r10	yes	yes
+S8	yes	rows p110 r10-r11	yes	yes
+S9	yes	rows p110 r12-r13	yes	yes
+S10	yes	rows p110 r14-r16	yes	yes
+S11	yes	rows p110 r18-r19	yes	yes
+S12	yes	III 4), 5), 3); unit set (x) from group I	yes	-
+S13	yes	III 1)-8), group II uniqueness, induction over formulas	no: base cases x=a, a eps x, Phi with parameter, eta are missing (close by {a}+domain; eta needs no thing a class)	-
+S14	yes	all totalities as classes; choice for 9)	yes	-
+S15	yes	row p111 r03-r10	yes	yes
+S16	yes	III (Russell class) and IV 1)	yes	-
+S17	yes	rows p111 r11-r16	yes	yes
+S18	yes	p108 r11, r22; p111 r11-r15; III 1), 6); disjoint sorts	yes	-
+S19	yes	hereditarily finite sets, all totalities, enumeration	yes	-
+S20	yes	V(omega+omega) and hereditarily countable sets, usual set theory	yes	-
+S21	yes	rank below an inaccessible, choice	yes	-
+S22	yes	definable classes over a model of ZF with V=L	yes	-
+S23	yes	S13, consistency of foundation, Goedel 1931	no: also needs the class of all A-things (S12) to relativise quantifiers, and IV 1), 2)	-

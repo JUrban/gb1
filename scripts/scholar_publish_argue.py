@@ -44,8 +44,9 @@ def main():
         copy_some(os.path.join(a.next, "readers", x["reader"]), os.path.join(a.dest, x["reader"]), ("ITEM.md", "answer.md", "steps.tsv", "verdict.tsv", "changes.tsv", "done.txt"))
         rows.append(f"{x['reader']}\t{x['kind']}\t({x['section']}) {x['number']}\t{', '.join(x['units'])}\t{', '.join(map(str, x['pages']))}")
     open(os.path.join(a.dest, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
-    if os.path.exists(os.path.join(a.next, "nextscore.json")):
-        shutil.copyfile(os.path.join(a.next, "nextscore.json"), os.path.join(a.dest, "nextscore.json"))
+    for f in ("nextscore.json", "results_amended.tsv"):
+        if os.path.exists(os.path.join(a.next, f)):
+            shutil.copyfile(os.path.join(a.next, f), os.path.join(a.dest, f))
     t = tok.get("readers", {})
     prov(a.dest, manuscript=a.manuscript, model=MODELS["opus"], stage="argue: one reader for each matter of the table of results that no program decides",
          brief="config/scholar_argue.md", registered_and_reported=a.entry, readers=len(idx),

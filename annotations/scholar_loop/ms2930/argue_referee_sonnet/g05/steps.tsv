@@ -1,0 +1,15 @@
+S1	yes	pp. 86-87 (formula identical in every finite domain, not in an infinite one)	yes	yes
+S2	yes	the text of r02 itself	yes	yes
+S3	yes	the announcement; its proof is S5-S14	yes (by S14; the page gives none)	yes
+S4	yes	S15 and pp. 86-87 (no finite model)	yes	yes
+S5	yes	deduction step for closed premises (p. 90); negation through quantifiers (cited p. 79)	yes (the negation rule stands at p. 76; the p. 79 transcription does not show it)	-
+S6	yes	definition; finiteness of each evaluation	yes (the table for equivalence is not named, harmless)	-
+S7	yes	explicit placing: same place, or directly after the left neighbour, or first	yes	-
+S8	yes	induction over formulas with S7 in the quantifier case	yes	-
+S9	yes	induction over formulas; bound letters kept apart	yes	-
+S10	yes	truth tables; S9 and S8 for the two quantifier formulas	yes	-
+S11	yes	S8; premises true everywhere; a not in the first formula nor, after renaming, in the put-in formulas	yes (renaming inside put-in formulas is only mentioned)	-
+S12	yes	composition of replacements; S9 with a at b's place	no: if a put-in formula contains a, (A[b/a]) after replacement is not (A after replacement)[b/a]; first rename that a to a fresh letter, substitute, then identify the letters again by S9 (J06, J07)	-
+S13	yes	induction over the derivation using S10-S12	yes, given S12 mended; the rule of renaming bound variables (p. 59) is not listed as a case (trivial)	-
+S14	yes	S13; R put for A; evaluation at the empty arrangement	yes	-
+S15	yes	the same argument as S13-S14	yes (with R held fixed: by p. 90 the derivation from closed premises becomes a derivable implication, then S13)	-

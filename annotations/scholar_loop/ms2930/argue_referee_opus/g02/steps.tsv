@@ -1,0 +1,15 @@
+S1	yes	the row itself	yes	yes
+S2	yes	the rows themselves; K01 shows only that D1 has no model with 1-4 things and tests no reading	yes	yes
+S3	yes	the rows themselves; K01 as for S2	yes	yes
+S4	yes	the rows themselves; that one-to-one implies the clause (K02)	yes	yes
+S5	yes	the footnote	yes	yes
+S6	yes	a definition with the chain of p125 and p117	yes	yes
+S7	yes	chains are closed along Y	yes	-
+S8	yes	induction along the chain, the clause W used once in each direction, e without predecessor	yes	-
+S9	yes	every thing has a Y-successor, and it lies in its own chain	yes	-
+S10	yes	S7-S9 and the placing of the outside things below N	yes (the chain is not empty); in the calculus also substitution of formulas with bound formula variables, said in answer.md but not in this line	-
+S11	yes	a principle of choice, with the remark that dependent or countable choice suffices	yes from the principle (AC) of answer.md; no from dependent or countable choice alone, which give only an ascending sequence, not f for every x; the sequence is enough for S13	-
+S12	yes	induction along the chain of a, f a function with x<f(x), '<' irreflexive and transitive	yes	-
+S13	yes	S11, S12, f maps the chain into itself; S10 for the converse	yes	-
+S14	yes	the model of the rational numbers, W, the layers of successors	yes	-
+S15	yes	the model of pairs, a one-one allowed function keeps every unexceptional pair	yes	-

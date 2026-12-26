@@ -72,6 +72,11 @@ images with your file-reading tool.
    report).  `does not stand`: a step is wrong and you cannot mend it, or the statement is false, or what is
    proved is not what the page says, or the argument given as the page's is not the page's.
 
+6. **The table of results.**  Column 5 of `proof/verdict.tsv` names lines of the table of results and the status
+   the reader would give each.  For each: is that status the right word for what the page does and what the
+   reader has shown?  (A statement the page only suggests is not `stated`; a proof with an open step is not
+   `proved`.)  This question is separate from your verdict on the proof.
+
 Do not be polite and do not be contrary: a referee who waves a wrong step through has failed, and so has one who
 invents a gap.  If you call a step wrong, show why (a counterexample to the step, or the case it misses).
 
@@ -80,9 +85,9 @@ invents a gap.  If you call a step wrong, show why (a counterexample to the step
 * `report.md`, at most 700 words: the statement and whether it is the page's; the steps you checked and what
   you found at each doubtful one; what the programs really test; what your own program tested.
 * `checks/run_all.py`: your own checks, one line each, `J01 PASS …` or `J01 FAIL …`; under a minute.
-* `referee.tsv`, tab-separated, no header, exactly one line with eight columns:
+* `referee.tsv`, tab-separated, no header, exactly one line with nine columns, in this order:
 
-      verdict (stands; stands, with a gap; does not stand)<TAB>certainty 0 to 100<TAB>the first step that does not follow or the gap, by its label (`-` if none)<TAB>is the statement proved the statement of the page (yes; in part; no)<TAB>checks of the first reader that test less than claimed (number)<TAB>your own checks (number)<TAB>one sentence<TAB>is the reader's verdict the right word (yes; no: which word is)
+      verdict (stands; stands, with a gap; does not stand)<TAB>certainty 0 to 100<TAB>the first step that does not follow or the gap, by its label (`-` if none)<TAB>is the statement proved the statement of the page (yes; in part; no)<TAB>checks of the first reader that test less than claimed (number)<TAB>your own checks (number)<TAB>one sentence<TAB>is the reader's verdict the right word (yes; no: which word is)<TAB>are the statuses the reader proposes for lines of the table the right ones (yes; no: which line and which status; `-` if none is proposed)
 
 * `steps.tsv`, tab-separated, no header, one line for every step of `proof/steps.tsv` in its order, five columns:
 

@@ -1,0 +1,15 @@
+S1	yes	pp. 86-87 (finite identity, not derivable)	yes	yes
+S2	yes	the page's own remark on the proof of p. 87	yes	yes
+S3	yes	nothing on the page; the reader's S5-S14	yes (S6-S14 suffice, once S12 is completed; S5 is not needed)	yes
+S4	yes (as the remark 'gewissermassen' that it is)	S15; no finite model, pp. 86-87	yes	yes
+S5	yes	derived implication p. 90; negation of quantifiers p. 79	yes (R in the three formulas is a fixed predicate symbol, A in F a variable; p. 75 r23 has the exact exchange)	- (the three formulas together stand on p. 120, there as definition of infinity)
+S6	yes	definition	yes (a value that does not depend on the names of bound letters)	-
+S7	yes	the definition S6; two directions given	yes	-
+S8	yes	induction over formulas, S7	yes	-
+S9	yes	induction over formulas	yes	-
+S10	yes	S8, S9: new letter at a's place	yes (also when a occurs in what is put for A)	-
+S11	yes	S8; a renamed in what is put in	yes	-
+S12	yes	composition of replacements; 'S9 with a at b's place'	no: if the formula put in contains a, replacing and 'b for a' do not commute; needed: a fresh letter in place of that a (as in S11), and S8 to drop or add letters; both are available	-
+S13	yes	S10-S12, induction over the derivation	no: the lecture's rule of renaming bound variables (p. 59) has no case; immediate from S6	- (pattern: p. 84 r01-r06, as the reader says)
+S14	yes	S6, S13, a place after the last letter	yes	-
+S15	yes	'the same argument' as S10-S13	yes (with the symbol R kept fixed and only formula variables replaced, as steps.tsv S10 has it; also from S5 and S14)	-

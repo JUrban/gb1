@@ -1,0 +1,15 @@
+S1	yes	pp. 95-97 dual Skolem step, same domain	yes (the joining of the two conjuncts under one prefix is left unwritten, standard; other prefix lengths are given in section 3)	yes
+S2	yes	p98 r09-r13 itself (hypothesis)	yes	yes
+S3	yes	p. 94: satisfiable on k things, so on more	yes (empties the case for "some countable model" only, not for a countable part of the given model)	-
+S4	yes	p98 r15-r16	yes	yes
+S5	yes	hypothesis S2 plus a choice principle	yes	yes
+S6	yes	definition on p98 r19-r21	yes	yes
+S7	yes	S9 and the assumption of no finite model (S2)	yes	yes
+S8	yes	naming rule of p99 r08-r11, "say 2 and 3" an example case	yes (the other cases are covered by the general induction in section 3)	yes
+S9	yes	the matrix has no quantifiers	yes	-
+S10	yes	S9, S2	yes (also when u111, v111 give only one new number)	yes
+S11	yes	S9, S2	yes (needs satisfiable, as the reader says; page's word identisch is wrong)	yes
+S12	yes	induction along the stages over S7, S10, S11	yes	yes
+S13	yes	definition on p100 r01-r07; one thing per number from S8, S12	yes	yes
+S14	yes	S12, S5, S13, matrix without quantifiers or identity	yes	-
+S15	yes	S14	yes	yes

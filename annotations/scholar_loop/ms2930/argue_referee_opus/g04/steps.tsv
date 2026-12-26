@@ -1,0 +1,23 @@
+S1	yes	rows p109 r25-r27	yes	yes
+S2	yes	rows p109 r28-r30 (plain Latin A confirmed in the photograph)	yes	yes
+S3	yes	row p110 r01	yes	yes
+S4	yes	rows p110 r03-r04 (its program K01 never forms a union)	yes	yes
+S5	yes	rows p110 r05-r06	yes	yes
+S6	yes	row p110 r07	yes	yes
+S7	yes	rows p110 r08-r10 (its program K08 never forms a converse)	yes	yes
+S8	yes	rows p110 r10-r11	yes	yes
+S9	yes	rows p110 r12-r13	yes	yes
+S10	yes	rows p110 r14-r16 (its program K08 tests the first half only)	yes	yes
+S11	yes	rows p110 r18-r19	yes	yes
+S12	yes	x eps (x), 3), 4), 5), typing of eps	yes	-
+S13	yes	1)-8), group II, induction on the formula	yes (constants in other places, a eps x, x = a, are not treated; closed by {a} and the bound variable)	-
+S14	yes	I, II do not mention classes; all totalities; choice	yes	-
+S15	yes	rows p111 r03-r10	yes	yes
+S16	yes	class by III; IV 1)	yes (the two-line diagonal argument is left to the reader of it; K03 tests the existence of the class only)	-
+S17	yes	rows p111 r11-r16	yes	yes
+S18	yes	I 2), III 1), 6), IV 2), typing p108 r22 and p109 r17, disjoint sorts	yes	-
+S19	yes	subsets and one-valued images of finite sets are finite	yes	-
+S20	yes	ranks below omega+omega; hereditarily countable sets	yes	-
+S21	yes	strongly inaccessible number, choice	yes	-
+S22	yes	Con(ZF) gives Con(ZF+V=L); definable classes; definable well-ordering	yes	-
+S23	yes	S13 with IV; ZF without foundation interprets ZF; Goedel's second theorem	yes (last clause only if they are consistent, as answer.md says)	-

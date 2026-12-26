@@ -1,0 +1,15 @@
+S1	p121 r02	The equivalence of the different definitions of infinity is put as a question	on the page	-	by hand
+S2	p124 r09-r10	D1: there is an irreflexive transitive relation in which everything has a later thing	on the page	-	program K01
+S3	p124 r11-r13	D2: there is a one-to-one mapping of the domain that omits some thing as value	on the page	-	program K01
+S4	p124 r14-r17	One-to-one may be replaced by the weaker clause W, without identity (D2w)	on the page	-	program K02
+S5	p124 r18-r23	The passage from D2 to D1 amounts to introducing Dedekind's '<'	on the page	the definition of '<' and its proof	by hand
+S6	-	With N the chain of a thing e without predecessor, put x<y for x,y in N if y is in the chain of a successor of x	from the lecture (p125 r04-r07, p117: chain)	-	program K03
+S7	-	'<' is transitive, because chains are closed	supplied	-	small cases K03
+S8	-	'<' is irreflexive on N, by induction along the chain and W (or one-to-one-ness)	supplied	induction (p117)	small cases K03, K05
+S9	-	Every x in N has a later thing, its successor	supplied	-	small cases K04
+S10	-	The things outside N are put below all things of N; this orders the whole domain without a last thing, so D2 and D2w give D1	supplied	that there may be things outside the chain	small cases K04, K06
+S11	-	From D1 choose a function f with x<f(x) for every x	supplied	a principle of choice (dependent or countable choice suffices); lecture: p98-99, p110, not among the rules p114-115	by hand
+S12	-	On the chain of any a under f all things are comparable, f is one-one and a is no value	supplied	induction (p117)	small cases K08
+S13	-	f on that chain and identity elsewhere is a one-to-one mapping that omits a, so D1 gives D2, and with S10 the equivalence holds	supplied	-	small cases K08
+S14	-	Without choice D1 to D2 (even D1 to D2w) is not derivable: rational numbers with the relations unchanged by order automorphisms fixing finitely many things	supplied	a model with restricted range of the formula variables	by hand; one parameter: program K09
+S15	-	Without choice D2w to D2 is not derivable either: layers of pairs	supplied	a model with restricted range of the formula variables	by hand; small cases K10

@@ -1,0 +1,16 @@
+S1	yes	deduction theorem, induction over derivations	yes	yes
+S2	yes	nothing (it is the page's definition of the wider sense)	yes	yes
+S3	yes	nothing (report of the page)	yes	yes
+S4	yes	definition of categorical (p. 102) and duality	yes	yes
+S5	yes	p. 118: provability of the closure in place of validity	yes	yes
+S6	yes	pp. 92-94, 97, 100	yes	yes
+S7	yes	normal form and Skolem's theorem, pp. 95-96	yes	yes
+S8	yes	S7 and soundness of the rules in every domain	yes	-
+S9	yes	order of p. 98; count of the new numbers	yes	-
+S10	yes	S9 (fresh numbers), schema of the all-sign, A(a)->(Ex)A(x), contraction	yes	-
+S11	yes	S9, infinite selection, excluded middle for an infinite totality	yes	-
+S12	yes	S9 and S11 (prime formulas that occur in no A_n get any value)	yes	-
+S13	yes	S7, S8, S10-S12; p. 102 for identity	yes	-
+S14	yes	(X) ranges over all logical functions of the domain	yes	-
+S15	yes	S14 and S13	yes	-
+S16	not decided	S1, unrestricted substitution, Goedel's second theorem, finitary underivability of not-D on the first stage	no: also needed that every finitary proof can be carried out in the second stage with D; without it only 'not provable in that system' follows	-

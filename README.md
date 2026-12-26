@@ -245,6 +245,11 @@ Working notes with every experiment, dead end and decision are in
   second round settles 8 of 10 proofs (26 of 29 marks; the three that come back are in two proofs of 1934),
   one mark more than the bound set for adopting it; three draws of one referee on the same four proofs
   mark 10, 5 and 3 steps, so counts like these carry that much play.
+  The matters of a lecture that no program decides (is the calculus complete, are the two definitions of
+  infinity equivalent, what do the class axioms achieve) are argued step by step by one reader each, with a
+  table that says for every step whether it is on the page or supplied, and refereed by two readers, one of
+  each model: on 1929/30 seven matters, 121 steps (51 on the page, 61 supplied), no proof falls, 7 of 12
+  reports name a gap, and twice both referees name the same step (`annotations/scholar_loop/ms2930/argue/`).
 
 ## Ground rules of the edition
 

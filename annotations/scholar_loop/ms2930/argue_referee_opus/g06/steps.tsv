@@ -1,0 +1,21 @@
+S1	yes	least set respecting the axioms; K01	yes	yes (r06-r10 with a_0->a_k beside r07 and 'und' in r08, as the ink shows; that nothing else is derivable is asserted, not argued)
+S2	yes	the two sentences named, chain inference	yes	yes
+S3	yes	striking out by S2; K04 (they cannot be struck)	yes	yes (photograph: index k+1, a plain 1; reading already on record in the unit's changes)
+S4	yes	the set {0}	yes	yes (the claim; the refuting set is supplied)
+S5	yes	S1; the least set around K is the union of those around its elements	yes	-
+S6	yes	the set {1..k-1,k+1}	yes (with S5, which stands directly before it in the proof)	- (r14 says only what remains)
+S7	yes	the set {0..m0}	yes (with S5; if no a_0->a_m is in A at all, take {0})	-
+S8	yes	S6, S7 and the chain a_M->...->a_m	yes	in part (r12-r13 have the dependence; the statement for every system is supplied, as the reader says)
+S9	yes	induction on k	yes	yes (stated there; the induction is supplied)
+S10	yes	the set {0,...,4}	yes	yes (the set {k+1} for the other family is supplied)
+S11	yes	density: the midpoint	yes	yes (result r19; density is not named)
+S12	yes	an intermediate z; chains only go upward	yes (inabundant = one premise here too, by the union argument of S5)	-
+S13	yes	nothing: asserted on the page, left unchecked by the reader	no: completeness and refuting sets are needed; supplied in my report, not used by any proof	yes
+S14	yes	the words r09-r14	yes	yes (Abundanz without prefix; Verzicht probable)
+S15	yes	finiteness; striking out ends	yes	in part (p37 r17 states the existence; it does not state the condition 'finitely many')
+S16	yes	S8 or S12	yes	-
+S17	yes	the generators of T	yes	-
+S18	yes	{x_n,x_{n+1},...} respects T	yes	-
+S19	yes	{z,x_N,x_{N+1},...} would respect A	yes (with S17)	-
+S20	yes	S18, S19	yes	-
+S21	yes	the set {x_{n+1},...,z}; K10	yes (A is regained with the help of the x-sentences)	- (the device itself is on p37 r20-r24)

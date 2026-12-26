@@ -16556,3 +16556,59 @@ registered above, whatever the twelfth says.  The first reader of 1927 has been 
 A flaw of the referee's hand-in found on the way: the brief lists the one-sentence column before the yes-or-no
 column "is the reader's verdict the right word", and one referee wrote them the other way round.  The scorer now
 reads either order (test added) and counts how often that happened.
+
+## H62, the referees' round on 1929/30: no proof falls; two referees are not two copies (26 Dec 2026, 21:26 UTC)
+
+Twelve referees, two for each of the six answers with a hand proof (g07 claims none and gets none, by the rule),
+one of each model, two at a time, brief `config/scholar_referee_argue.md`.  Tool logs: no path outside a
+referee's folder in any of the twelve.  Tokens: Opus referees 676,722 (six; 90,851 to 143,933), Sonnet referees
+638,827 (six; 98,534 to 113,889); with the readers' 1,177,961 the round cost 2,493,510.  Counts from
+`refscore --rerun` on the two folders and from `S/h62/table.py`.
+
+| | Opus referees | Sonnet referees |
+|---|---|---|
+| stands / stands, with a gap / does not stand | 3 / 3 / 0 | 2 / 4 / 0 |
+| steps entered | 105 | 105 |
+| steps said not to follow from what they cite | 6 | 5 |
+| steps on the page where the reader says: yes / in part / no | 51 / 2 / 0 | 49 / 6 / 0 |
+| the statement is the page's: yes / in part | 5 / 1 | 4 / 2 |
+| the reader's verdict is the right word | 6 of 6 | 6 of 6 |
+| checks of the reader that test less than claimed | 11 | 15 |
+| own checks on my rerun, PASS / FAIL | 60 / 0 | 44 / 0 |
+
+The same verdict word from both referees in 5 of the 6 answers; the same step named in 2 (g01: S16; g05: S12).
+
+* g01 (completeness): both mark S16, a side remark (that the second question has no finitary answer), for the
+  same reason: it needs the premise that every finitary argument can be carried out in the system of p. 117.
+  The proofs of the two questions stand.
+* g02 (infinity), g03 (Löwenheim): stand for both.  The Opus referee of g03 corrects a page number and an
+  example that lies outside the page's hypothesis.
+* g04 (class axioms): both "with a gap", two different gaps.  Sonnet: the induction over formulas leaves out
+  four kinds of atom.  Opus: a closing sentence is false (it says the strength lies not in the class axioms; the
+  referee gives a model of the other groups without them), and a row of p. 108 nearly states the purpose of the
+  group, which the reader says the page does not give.
+* g05 (the supplied finite proof): both mark S12, the substitution step, each with a counterexample of the same
+  kind (the formula put in may contain the letter that is replaced), and each writes the closure (a fresh
+  letter).  Both add that the rule of renaming bound variables has no case in the induction.
+* g06 (independent axiom systems): Opus "stands" (it closed a step the reader had left unchecked and tried to
+  break the counterexample), Sonnet "with a gap" at a side step on the finite case.  Both say the status the
+  reader proposes for R097 uses the wrong word: the page suggests, it does not state.
+
+**Decision rule (2), applied** (`nextscore --rerun --amend … --referee OPUS,SONNET`): R208 "left open by the
+page" becomes "stated, proof supplied by a reader" (g05; both referees: stands, with a gap, and both close it);
+R253 "stated, not checked" becomes "stated, tested only" (g04).  g07's proposal for R264 is not applied (no proof
+claimed).  **A departure:** R097 would have been amended under the rule ("proved on the page with a repair" to
+"stated, proof supplied by a reader") and I hold it back (`--hold R097`), because both referees say in their
+reports that the word is wrong.  The rule asked the referees whether the proof stands, not whether the proposed
+status is right.  From the next round on the brief asks it (a sixth point, and a ninth column of the verdict
+line), and a referee's "no" there stops the amendment in the scorer (test added).  The folders of 1929/30 were
+refereed with the brief as it was.
+
+**The economy for 1927 and 1934** (registered above): the same verdict word in at least five of six answers:
+five.  So those answers get one Sonnet referee each, and an Opus referee where the script rule calls one.  On
+1929/30 that rule would have called a second referee for 2 of the 6 Sonnet reports.  What the economy gives up is
+visible in g04: the false closing sentence and the row of p. 108 were found by the Opus referee only.
+
+**Published:** `annotations/scholar_loop/ms2930/argue/` (seven answers with tables of steps and programs,
+`results_amended.tsv`), `argue_referee_opus/`, `argue_referee_sonnet/` (reports, tables, programs), each with
+`PROVENANCE.json`; `reports/scholar_loop.md` has the stage as 8b and 9d, with a row in the first table.
