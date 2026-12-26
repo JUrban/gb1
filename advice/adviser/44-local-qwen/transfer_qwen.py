@@ -85,12 +85,15 @@ class Client(Server):
         return result
 
 
-def decide(folder, server, target, request):
+def decide(folder, server, target, request, *, recorded=False):
     """Keep local failures separate from usable answers and from cache integrity errors."""
     key = sha(encoded(request))
     marker = folder / "decisions" / (key + ".json")
-    prior = load(marker) if marker.exists() else None
-    if server.replay and prior is None:
+    prior = None
+    if marker.exists():
+        prior = load(marker)
+        require(isinstance(prior, dict), "damaged decision")
+    if (server.replay or recorded) and prior is None:
         raise FileNotFoundError("missing group decision")
     if prior is not None:
         require(prior["group"] == key and prior["targets"] == list(target)
@@ -100,7 +103,7 @@ def decide(folder, server, target, request):
             require(prior["call"] is None and (prior["status"] != "length" or prior["retry"]),
                     "missing failure marker")
             return {}, prior
-    ask = Ask(server, folder / "requests")
+    ask = Ask(server, folder / "requests", cache_only=prior is not None)
     retry = prior["retry"] if prior else False
     changes = {}
     while True:
@@ -138,8 +141,12 @@ def process(key, raw, expected, folder, server):
     require(sha(raw) == expected, "changed optical projection")
     page = decode(raw)
     changes, decisions, status = {}, [], {}
+    # All decisions precede the first layer write. Missing layers alone
+    # can be reconstructed from them until the run is sealed.
+    recorded = any((folder / layer / (key + ".json")).exists()
+                   for layer in ("calls", "strict", "best"))
     for target, request in groups(key, page):
-        edits, info = decide(folder, server, target, request)
+        edits, info = decide(folder, server, target, request, recorded=recorded)
         require(not status.keys() & target.keys(), "repeated group")
         status.update(dict.fromkeys(target, info["status"]))
         changes.update(edits)
@@ -187,7 +194,7 @@ def run(source, digest, out, mode, timeout=600):
     print("Validated", total, "rows,", targets, "targets,", calls, "requests", flush=True)
     if mode == "plan":
         return
-    server = Client(mode == "replay", timeout=timeout)
+    server = Client(mode == "replay" or (out / "sealed.json").exists(), timeout=timeout)
     settings = dict(model=ALIAS, input_sha256=digest, prompt=sha(template().encode()),
                     budget=BUDGET, spacing=True, context="page", n_alts=8,
                     targets=targets, calls=calls, batch=5)

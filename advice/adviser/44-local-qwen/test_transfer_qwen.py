@@ -75,6 +75,78 @@ class TransferQwen(unittest.TestCase):
             with self.assertRaises(ValueError):
                 q.process(*args, q.Client(True))
 
+    def test_resume_missing_records(self):
+        raw = q.encoded(fixture())
+        for item, error in (("request", FileNotFoundError), ("failure", FileNotFoundError),
+                            ("null", ValueError)):
+            with self.subTest(item=item), TemporaryDirectory() as d, redirect_stdout(StringIO()):
+                root = Path(d)
+                args = ("A018", raw, q.sha(raw), root)
+                q.process(*args, Mock())
+                path, = list((root / "requests").glob("*.json"))
+                failed, = [f for f in (root / "decisions").glob("*.json") if q.load(f)["status"] == "length"]
+                if item == "null":
+                    failed.write_text("null")
+                else:
+                    (path if item == "request" else failed).unlink()
+                def snapshot():
+                    return {p: p.read_bytes() for p in root.rglob("*.json")}
+                before = snapshot()
+                server = Mock()
+                with self.assertRaises(error):
+                    q.process(*args, server)
+                self.assertEqual(server.calls, [])
+                self.assertEqual(snapshot(), before)
+
+    def test_resume_partial(self):
+        raw = q.encoded(fixture())
+        with TemporaryDirectory() as d, redirect_stdout(StringIO()):
+            root = Path(d)
+            args = ("A018", raw, q.sha(raw), root)
+            sealed = q.process(*args, Mock())
+            (root/"best/A018.json").unlink()
+            server = Mock()
+            self.assertEqual(sealed, q.process(*args, server))
+            self.assertEqual(server.calls, [])
+            for k in ("calls", "strict", "best"):
+                (root/k/"A018.json").unlink()
+            path, = list((root / "requests").glob("*.json"))
+            saved = path.read_bytes()
+            path.unlink()
+            with self.assertRaises(FileNotFoundError):
+                q.process(*args, server)
+            self.assertEqual(server.calls, [])
+            path.write_bytes(saved)
+            failed, = [f for f in (root / "decisions").glob("*.json") if q.load(f)["status"] == "length"]
+            failed.unlink()
+            self.assertEqual(sealed, q.process(*args, server))
+            self.assertEqual(server.calls, [4648, 6144])
+
+    def test_resume_sealed_run_works_entirely_offline(self):
+        key = "A018"
+        data = fixture()
+        tasks = list(q.groups(key, data))
+        data["lines"].extend(dict(line=i, lm_text="") for i in range(len(data["lines"]), 5018))
+        raw = q.encoded(data)
+        with TemporaryDirectory() as d, redirect_stdout(StringIO()), \
+                patch.object(q, "order", return_value=[key]), patch.object(q, "groups", return_value=tasks):
+            root = Path(d)
+            out = root/"destination"
+            q.save_new(root/"readings"/(key+".json"), data)
+            optical = (root/"readings"/(key+".json")).read_bytes()
+            self.assertEqual(q.decode(optical), q.decode(raw))
+            q.save_new(root/"sealed.json", {key:q.sha(optical)})
+            args = (root, q.sha((root/"sealed.json").read_bytes()), out, "read")
+            with patch.object(q, "Client", return_value=Mock()), patch.object(Mock, "check"):
+                q.run(*args)
+            with patch.object(q.Client, "request", side_effect=AssertionError):
+                q.run(*args)
+                layer = out/"A/best/A018.json"
+                layer.unlink()
+                with self.assertRaises(FileNotFoundError):
+                    q.run(*args)
+                self.assertFalse(layer.exists())
+
     def test_timeout_does_not_change_cache_or_success_policy(self):
         for value in (0, -1, True):
             with self.assertRaises(ValueError):

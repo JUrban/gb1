@@ -337,3 +337,31 @@ PYTHONPATH="$PINNED/$D" python -Bu "$WORK/replay.py" --source "$OPTICAL" \
 python -B "$D/transfer_cost.py" "$LIVE_LOG" "$WORK/replay.log" > "$WORK/cost.json"
 cmp "$D/transfer-cost.json" "$WORK/cost.json"
 ```
+
+## Resume check on 26 December
+
+On a synthetic page, deleting the saved request after a decision led
+the previous `read` path to generate another response. Deleting a
+record of a twice-truncated group after page completion led to two
+further calls. This mattered even though an intact run replayed cleanly.
+
+The [reader](transfer_qwen.py) now requires the original cached reply
+for every recorded success or validation failure. Once any page layer
+exists, every decision on that page must exist. On a partial unsealed
+run, missing derived layers can still be rebuilt from the decisions.
+A page interrupted before its first layer can continue unfinished groups.
+A run with a final seal always uses strict offline verification, including
+when invoked as `read`. Restore missing original evidence from the private
+archive or give any new generation a separate directory and run ID.
+
+The [synthetic tests](test_transfer_qwen.py) now produce zero new calls
+on either deletion and reject a null marker. The interrupted group
+without a page layer still takes its two planned attempts. I also ran
+`read` on all 173 sealed pages with the network method and file writers
+replaced by exceptions. All 796 requests and 173 page records verified.
+Both original seals passed before and after the check. The original
+generation stays attributed to `4958c65`.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_transfer_qwen test_transfer)
+```
