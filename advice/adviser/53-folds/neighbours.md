@@ -131,3 +131,35 @@ sha256sum "$OUT/sealed.json" > "$OUT/answers.sha256"
 python -B "$V/neighbour_read.py" replay "${args[@]}" --out "$OUT"
 sha256sum --quiet -c "$OUT/answers.sha256"
 ```
+
+## Score only after both folds
+
+[Scorer](neighbour_eval.py) · [Checks](test_neighbour_eval.py)
+
+Check each optical and Qwen seal against the first entry in its
+own `answers.sha256`. Reconstruct the paired requests and replay
+both folds before opening a scoring page. Each reference page
+must have the same detector IDs in order. Select nonempty hand
+text without the approximate flag. Keep the two 35-page subsets
+of 23 and 12 pages and the three overlap pages distinct.
+Errors named `first` refer to strict Qwen with first neighbours.
+The unchanged recogniser is named `optical`. Time summaries use
+only attempts with recorded durations. The token totals also
+charge failed attempts. Blank or untargeted rows still contribute
+their optical reading wherever scored.
+
+The boundary checks include equality at all three budget and error
+limits and rejection one unit over each. A local integration test
+used 38 synthetic pages and 882 artificial rows, two conditions
+and a forced length retry on every group. The resulting 760 fake
+attempts gave exactly the expected word costs on all rows, including
+the 76 untargeted rows. Changing one reply in the second fold then
+blocked scoring before any reference opened. No server or real
+reference was used for this test.
+
+```bash
+(cd "$V" && python -B -m unittest -q test_neighbour_eval test_neighbour_read test_neighbours)
+python -B "$V/neighbour_eval.py" --data "$DATA" \
+    --fold3 "$BLIND3" "$PLAN3" "$SIZES3" "$OUT3" \
+    --fold4 "$BLIND4" "$PLAN4" "$SIZES4" "$OUT4"
+```
