@@ -327,6 +327,11 @@
     "protocol": "original matched components after both volumes, six layers and offline replay",
     "inference": false
   },
+  "notebook-repeats": {
+    "model": "frozen gpt-6.3-astra first and repeat with Qwen4 Q5 strict",
+    "protocol": "paired readings on common physical components after queue closure, full primary replay and repeat receipt verification",
+    "inference": false
+  },
   "notebook-words": {
     "model": "frozen gpt-6.3-astra first and context, A1c optical and Qwen4 Q5 strict",
     "protocol": "exact word subsequences and mandatory positions outside editorial brackets, with shifted controls",
