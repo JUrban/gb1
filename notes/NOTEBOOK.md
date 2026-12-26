@@ -13558,3 +13558,33 @@ pages are public and are no test pages).  A false reason may be weaker than the 
 certainties with those of H40.
 
 Cost: 15 writers at about 50 thousand tokens and 15 readers at about 90 thousand: about 2 million.
+
+### H41, second amendment after the pilot, before the main run (26 Dec 2026, 12:27)
+
+The three pilot readers are back.  c05 (1929/30, with three plants): 64 claims, 52 PASS, 10 FAIL, 2 not checkable;
+my rerun of its `checks/run_all.py` prints the same result for 62 of 62.  d02 (1927): 53 claims, 50 PASS, 1 FAIL,
+2 not checkable; rerun the same for 51 of 51; no change entered (the one FAIL is a premise the page does not
+name, and the ink shows the page as read).  s07 (1934): handed in, counts with the others.  Tokens 129,691,
+120,855 and 164,438.
+
+**A fault of my control, found by the pilot reader of c05.**  In a planted folder the first reader's files
+still showed the original formula: its `changes.tsv` has `keep` lines with the formula as it stood.  The reader
+restored all three plants, but could have done so by comparing two files.  That is the consequence of my first
+amendment (rows with a mere `keep` may carry a plant).  Changed before the main run:
+
+* **Control and product are separated.**  Control: the 11 units with plants, in *bare* folders
+  (`round2 … --variant ledger --plant 3 --bare`, `data/loop/L4/ledger/ctl2930`): the page text with the plants,
+  the photographs, the notation samples, the cuttings, the running text with the plants, the checker; **no**
+  `first/`, no `lecture/`, no `asked/`.  26 plants: 12 on transcribed rows (letter 5, bar 1, sign 6), 14 on
+  machine-read rows (letter 6, bar 3, sign 5), as the build prints them; a plant that cannot be shown in the
+  running text as well is no longer made, so all 26 show there.  Product: all 30 units on the text as it stands
+  (`data/loop/L4/ledger/p2930`), with `first/`, `lecture/` and the 52 asked formulas.
+* The pilot ledger of c05 (planted text, with the leak) is set aside and counted neither as control nor as
+  product.  d02 and s07 count as product readers; the brief they had differs from the final one by one sentence
+  (a folder may lack `first/`, `lecture/` or `asked/`).
+* One rule more in the prompt after the report of s07, whose long search was moved to the background by the
+  tool: no command longer than a minute, every search bounded.
+
+The expectation for the control stays (50 to 80 % restored).  It is now a measure of calculation and ink alone,
+without an argument written by an earlier reader, so if it moves it moves down.  Cost: 71 product readers and 11
+control readers at about 130 thousand tokens: about 10.7 million.

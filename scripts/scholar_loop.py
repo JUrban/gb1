@@ -474,15 +474,16 @@ def plant(a, reader, u, rd, rng, taken):
         hit = [j for j, ln in enumerate(lines) if re.match(rf"r{t['row']:02d} \|", ln) and re.search(pat, ln)]
         if len(hit) != 1:
             continue
-        j = hit[0]; lines[j] = re.sub(pat, lambda m: f"{m.group(1)}{n}:{new}{m.group(2)}", lines[j], count=1)
-        open(f, "w", encoding="utf-8").write("\n".join(lines))
         inwhole = False
-        if whole is not None:
+        if whole is not None:                                    # a plant must show in the running text too, or it is not made
             texts = [json.load(open(f"{a.out}/base/{pg['name']}.json", encoding="utf-8"))[ii]["text"] for _, _, ii in row]
             old = " ".join(texts); neu = " ".join(new if ii == i else x for x, (_, _, ii) in zip(texts, row))
             sec = re.search(rf"(?ms)^## Page {pg['number']}\n.*?(?=^## Page |\Z)", whole)
-            if sec and sec.group(0).count(old) == 1:
-                whole = whole[:sec.start()] + sec.group(0).replace(old, neu, 1) + whole[sec.end():]; inwhole = True
+            if not (sec and sec.group(0).count(old) == 1):
+                continue
+            whole = whole[:sec.start()] + sec.group(0).replace(old, neu, 1) + whole[sec.end():]; inwhole = True
+        j = hit[0]; lines[j] = re.sub(pat, lambda m: f"{m.group(1)}{n}:{new}{m.group(2)}", lines[j], count=1)
+        open(f, "w", encoding="utf-8").write("\n".join(lines))
         bare = t["text"].strip().strip(".,;:").strip("$").strip(); quoted = 0
         for sub in ("first", "lecture"):
             for dp, _, fs in os.walk(f"{rd}/{sub}"):
@@ -505,7 +506,7 @@ def cmd_round2(a):
     ixf = f"{a.out}/readers/index.json"; index = json.load(open(ixf)) if os.path.exists(ixf) else []
     for sub in ("base", "ids"):
         os.makedirs(f"{a.out}/{sub}", exist_ok=True)
-    v = a.variant; withfirst = v in ("referee", "continue", "questions", "ledger")
+    v = a.variant; withfirst = v in ("referee", "continue", "questions", "ledger") and not a.bare
     brief = dict(proof="scholar_loop_proof.md", repeat="scholar_loop.md", masked="scholar_loop_masked.md", questions="scholar_loop_questions.md",
                  questions_plain="scholar_loop_questions.md", ledger="scholar_ledger.md").get(v, "scholar_loop_round2.md")
     wanted = a.units.split(",")
@@ -558,9 +559,11 @@ def cmd_round2(a):
         os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
         if v == "ledger":
             # the computed ledger: the checker, and the whole-lecture reader's account and notation
-            shutil.copyfile(f"{HERE}/config/scholar_tools/logic.py", f"{rd}/tools/logic.py"); os.makedirs(f"{rd}/lecture"); os.makedirs(f"{rd}/checks")
+            shutil.copyfile(f"{HERE}/config/scholar_tools/logic.py", f"{rd}/tools/logic.py"); os.makedirs(f"{rd}/checks")
+            if not a.bare:
+                os.makedirs(f"{rd}/lecture")
             for f, g in (("lecture_v2.md", "lecture.md"), ("lecture.md", "lecture.md"), ("notation.md", "notation.md")):
-                if a.lecture and os.path.exists(f"{a.lecture}/{f}") and not os.path.exists(f"{rd}/lecture/{g}"):
+                if a.lecture and not a.bare and os.path.exists(f"{a.lecture}/{f}") and not os.path.exists(f"{rd}/lecture/{g}"):
                     shutil.copyfile(f"{a.lecture}/{f}", f"{rd}/lecture/{g}")
         if withfirst:
             os.makedirs(f"{rd}/first")
@@ -600,13 +603,12 @@ def cmd_round2(a):
                         for c in read_changes(f"{o}/readers/{reader}/{pid}"):
                             if "$" in c["new"] and c["verdict"] in ("change", "doubt", "open"):
                                 asked.setdefault(c["id"] + ("+" if c["ins"] else ""), {})[arm] = (c["new"], c["cert"]); taken.add((name, c["id"]))
-                if asked:
+                if asked and not a.bare:
                     os.makedirs(f"{rd}/asked", exist_ok=True)
                     open(f"{rd}/asked/{pid}.tsv", "w", encoding="utf-8").write("".join(
                         f"{k}\t{x.get(0, ('-', ''))[0]}\t{x.get(0, ('', '-'))[1]}\t{x.get(1, ('-', ''))[0]}\t{x.get(1, ('', '-'))[1]}\n" for k, x in sorted(asked.items())))
                     nasked += len(asked)
-                if os.path.isdir(f"{rd}/first/{pid}"):
-                    taken.update((name, c["id"]) for c in read_changes(f"{rd}/first/{pid}") if c["verdict"] != "keep")
+                taken.update((name, c["id"]) for c in read_changes(f"{src}/{pid}") if c["verdict"] != "keep")
         if v == "ledger" and a.plant:
             nplant = len(plant(a, reader, u, rd, random.Random(f"{a.seed}:{reader}"), taken))
         if v == "masked":
@@ -1376,7 +1378,8 @@ def main():
     p.add_argument("--weight", type=int, default=2); p.add_argument("--every", type=int, default=4); p.add_argument("--offset", type=int, default=2)
     p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain", "ledger")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.add_argument("--others", help="OUT1 folders whose pages a question may name"); p.add_argument("--extra", type=int, default=6); p.add_argument("--note"); p.add_argument("--lecture", help="the whole-lecture reader's folder (for the ledger)")
     p.add_argument("--asked", help="question-round folders whose formula answers the ledger computes"); p.add_argument("--plant", type=int, default=0)
-    p.add_argument("--seed", default="41"); p.set_defaults(f=cmd_round2)
+    p.add_argument("--seed", default="41")
+    p.add_argument("--bare", action="store_true", help="no first/, lecture/ or asked/: the page, the photographs and the checker only"); p.set_defaults(f=cmd_round2)
     p = sub.add_parser("synth"); p.add_argument("out"); p.add_argument("--outs", required=True); p.add_argument("--whole"); p.set_defaults(f=cmd_synth)
     p = sub.add_parser("edition2930"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="c"); p.add_argument("--first", type=int, default=1)
     p.add_argument("--gallery", default=GALLERY); p.set_defaults(f=cmd_edition2930)

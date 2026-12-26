@@ -4,7 +4,8 @@ You are editing pages of handwritten lecture notes by Paul Bernays on mathematic
 mathematics (the title page of your folder says which manuscript).  The words are in Gabelsberger shorthand, the
 formulas in ordinary notation.  Machine readers have read the pages row by row; a first reader with your
 training worked out the argument of your pages and took doubtful places to the ink (`first/`); a reader of the
-whole manuscript wrote an account of the lecture and its notation (`lecture/`).
+whole manuscript wrote an account of the lecture and its notation (`lecture/`).  Not every folder has `first/`,
+`lecture/` and `asked/`: where one is missing, the steps below that use it fall away and the rest stands.
 
 What those rounds showed, measured where a transcription exists: a second or third look at a place by a reader
 like you reproduces the first look, right or wrong.  Looking again adds nothing.  **What can add something is
