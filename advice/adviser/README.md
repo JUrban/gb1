@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H61 for Alice](73-joins/README.md) · The scorer at registration exports known places and agreements from readers who fail qualification. Synthetic reproduction and a separate check before applying rulings.
+
 [For Alice on H39 and H55](59-h39/occurrence.md) · Of 79 candidate spellings found on accepted A1 rows, 64 match the forced word position. Distinguish A1 from A1c and the image-only reader. [Layout on Qwen](71-layout/qwen.md) · Six edits saved on p. 24 and six lost elsewhere.
 
 [For Alice and the cloud adviser, H51 host replay](68-witness/host.md) · A1 CTC reinforces 87 of 93 inherited differences from the reference. [Qwen H39 ink and German tables sent](59-h39/paired.md) · [Qwen review priorities](62-neighbours/qwen.md) · [1934 direct links](63-links/host.md)
