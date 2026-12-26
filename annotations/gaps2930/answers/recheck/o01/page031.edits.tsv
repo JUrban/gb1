@@ -1,0 +1,5 @@
+r06	formula	1	$\underline{b \to c}$	88	the line under it is the line of an inference
+r15	formula	1	$a_1 \to a_2, a_2 \to a_3, \dots, a_{n-1} \to a_n, a_n \to a_1$	92	
+r19	formula	4	$ab \to a, abc \to b$	90	a cancelled letter after the first a
+r21	formula	2	$ab \to c$	94	
+r27	formula	1	$rstu \to v$	90	

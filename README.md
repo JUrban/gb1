@@ -33,8 +33,12 @@ Working notes with every experiment, dead end and decision are in
   transcription (`notes/transcription_doubts.md`), 2 another way of typing the same ink and 1 a reader's miss.
   The same pass's changes to the *words* are not shown to help on the controls and are marked as one reader's.
   The 36 rows whose words changed have English again.  Nobody has checked these rows against the manuscript.
-  5.97 million reader tokens and 0.10 million for a third look at letters, 1.15 million for the third reading
-  and 0.04 million for the English; no GPU.
+  The same readers, given 241 rows the expert *has* transcribed, list 45 formulas that two readers of two models
+  typed alike and not as the transcription: 27 are slips of the transcription (15 seen in the photograph, 12
+  unbalanced or garbled as typed), 12 another way of typing, 6 undecided; about one formula in nine of four or
+  more symbols has a slip (`notes/transcription_doubts.md`, block G of 29 pages).
+  5.97 million reader tokens and 0.10 million for a third look at letters, 1.15 million for the third reading,
+  0.04 million for the English and 0.12 million for the second reader of the transcribed rows; no GPU.
 * **Does another training target help?  No** (`reports/probe_targets.md`): small readers on frozen features of
   another hand's recogniser, asked for a written-form key in place of the spelling, do not learn Bernays's hand
   from fewer lines and name fewer of the unseen words (spelling 16 %, consonant key 11 %); what moves unseen

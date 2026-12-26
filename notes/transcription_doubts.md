@@ -454,3 +454,93 @@ The transcription types the same letter form as a Latin capital on page 7 row 7,
 not typed one way throughout.
 
 On the 22 control rows of the other 39 pages all 11 agreed formulas of four or more symbols are the transcription's.
+
+## Formulas of transcribed rows read by two blind readers of two models (26 Dec 2026)
+
+Notebook, entries of 26 Dec 2026 on the third reading; `reports/gaps2930.md`, "A search for slips in the
+transcription's own formulas"; data in `annotations/gaps2930/transcription_formulas.json` and, per page, in block G
+of the edition.  241 transcribed rows with a formula of four or more symbols, on the pages of the second pass and
+outside the six test pages, were given to a reader (`claude-sonnet-5-6`) with the enlarged photograph of the row, the
+words of the row and a mark where each formula stands.  In 223 rows that could be scored the reader typed 178 of 243
+such formulas symbol for symbol as the transcription.  The 64 rows with one of the other 65 went to a second reader
+of another model (`claude-opus-5-6`), who saw neither the first reading nor the transcription's formula, mixed with
+64 rows on which the first reader had the transcription's formulas.  On those the second reader has the
+transcription's formula at 71 of 73 places.  On the 65: the transcription's at 14, a third formula at 6, and **at
+45 places on 29 pages the first reader's formula, symbol for symbol.**  These are listed here, sorted by what a look
+showed.  The transcription is not changed.  The column "transcription" gives the formula with the transcription's
+own commands written out (`\rightarrow` for its `\seq`, and so on).
+
+**15 places where the photograph has what the two readers typed.**  I looked at each.
+
+| page | row | transcription | both readers, independently | photograph |
+|---|---|---|---|---|
+| 10 | 12 | `\overline{A}\lor B)\,\&\,(C \lor \overline{C})` | `\overline{A} \lor B \lor (C \& \overline{C})` | ∨ before the bracket and & inside it; a bracket after B is struck out |
+| 22 | 12 | `(A \rightarrow B) \rightarrow ((B \rightarrow A) \rightarrow (A \sim C))` | `(A \to B) \to ((B \to A) \to (A \sim B))` | the last letter is B |
+| 28 | 3 | `A \rightarrow (B \rightarrow A \lor B)` | `A \to (B \to A \& B)` | the sign between A and B is & |
+| 53 | 1 | `(A \rightarrow B) \rightarrow (\overline{B} \rightarrow \overline{A(a)})` | `(A \to B) \to (\overline{B} \to \overline{A})` | the last term is A under a bar, without (a) |
+| 53 | 3 | `(A(a) \rightarrow B(a)) \rightarrow (\overline{B(a)} \rightarrow \overline{A})` | `(A(a) \to B(a)) \to (\overline{B(a)} \to \overline{A(a)})` | the last term is A(a) under one bar; the endings of rows 1 and 3 are exchanged in the transcription |
+| 60 | 5 | `(x)(Ex)(x < y)` | `(x)(Ey)(x < y)` | the second quantifier is (Ey) |
+| 66 | 14 | `(y)A(y) \rightarrow A(c)` | `(y)A(y) \to A(b)` | the argument is b |
+| 81 | 17 | `\,\&\,{\it Inc}(x,u)\,\&\,{\it Inc}(y,u) \rightarrow z = u` | `\& {\it Inc}(x,u) \& {\it Inc}(y,u) \to z = u)` | a closing bracket after u |
+| 117 | 19 | `Z(a)\,\&\, Sq(a,b) \rightarrow Z(b))` | `Z(a) \& Sq(a,b) \to Z(b)` | one closing bracket after b, then a full stop |
+| 118 | 8 | `(y)A(y) \rightarrow (EX)(x)X(x)` | `(y)A(y) \to (EX)(y)X(y)` | (y) X(y) after (EX) |
+| 119 | 11 | `\rightarrow (Ex)(A(x) \lor \overline{A(x)})` | `\to (Ex)(A(x) \& \overline{A(x)})` | the sign between the two terms is & (cramped) |
+| 120 | 3 | `(X)(EY)(x)(\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(a) \o9r Y(a))` | `(X)(EY)(x)((\overline{X(x)} \lor \overline{Y(x)}) \& (X(x) \lor Y(x)))` | x in both last terms and ∨ between them, two opening brackets after (x); the transcription has a garbled command there |
+| 120 | 12 | `\&\,(x)(Ey)Y(x,y))]` | `\& (x)(Ey)Y(x,y)]` | one closing bracket before the square bracket |
+| 123 | 10 | `(x)(y)(A(x,y) \sim B(x,y))` | `(x)(y)(A(x,y) \sim B(y,x))` | B(y, x) |
+| 123 | 11 | `(x)(y)(ABx,y) \sim A(x,y))` | `(x)(y)(B(x,y) \sim A(x))` | B(x,y) ∼ A(x); the transcription's (ABx,y) is garbled |
+
+**12 places where the transcription's formula is unbalanced or garbled as it is typed.**  Sorted from the typed
+formulas alone; I did not look at these photographs.  Both readers typed the formula with the bracket, or the
+figure, in question.
+
+| page | row | transcription | both readers, independently | what is wrong as typed |
+|---|---|---|---|---|
+| 6 | 12 | `(A\,\&\,B)\lor C)` | `(A \& B) \lor C` | a closing bracket too many |
+| 10 | 17 | `A\underbrace{\lor B)\,\&\,(A \lor \overline{B})\,\&\,(\overline{A} \lor \overline{B}})` | `(A \lor B) \& (A \lor \overline{B}) \& (\overline{A} \lor \overline{B})` | the opening bracket is missing (the brace under the formula is the transcription's) |
+| 16 | 13 | `A \rightarrow \overline{A} \rightarrow B)` | `A \to (\overline{A} \to B)` | the opening bracket is missing |
+| 26 | 12 | `\underline{\overline{A} \rightarrow \overline{\overline{A}}) \rightarrow \overline{\overline{A}}}` | `(\overline{A} \to \overline{\overline{A}}) \to \overline{\overline{A}}` | the opening bracket is missing (the underline is the transcription's mark for a premise) |
+| 38 | 1 | `a_o,a_1\,a_2,a_3 \dots` | `a_0, a_1 \ a_2, a_3 \dots` | the letter o as an index where both readers have the figure 0 |
+| 52 | 2 | `A, A(a), A(a,b,` | `A, A(a), A(a,b)` | the closing bracket is missing |
+| 57 | 16 | `A)r) \ : \ r = c` | `A(r) : r = c` | a closing bracket where both readers have an opening one |
+| 65 | 14 | `(\overline{ \mathfrak A } \lor \mathfrak B ) \& (\overline{ \mathfrak B } \lor \mathfrak A` | `(\overline{\mathfrak{A}} \lor \mathfrak{B}) \& (\overline{\mathfrak{B}} \lor \mathfrak{A})` | the closing bracket is missing |
+| 114 | 4 | `x)A(x) \rightarrow A(a)` | `(x)A(x) \to A(a)` | the opening bracket is missing |
+| 118 | 2 | `(x)(A(x) \lor \overline{A(x)}` | `(x)(A(x) \lor \overline{A(x)})` | the closing bracket is missing |
+| 118 | 3 | `(X)(x)(X(x) \lor \overline{X(x)}` | `(X)(x)(X(x) \lor \overline{X(x)})` | the closing bracket is missing |
+| 118 | 10 | `(y)(A(y) \lor \overline{A(y)}` | `(y)(A(y) \lor \overline{A(y)})` | the closing bracket is missing |
+
+**12 places that are another way of typing the same ink, and no doubt about the transcription.**  Two of them I
+looked at (page 22 row 11, page 44 row 26); the others are sorted from the typed formulas.
+
+| page | row | transcription | both readers, independently | the difference |
+|---|---|---|---|---|
+| 5 | 22 | `\&, \lor, \rightarrow , \stackrel{\textstyle -}{\ }` | `\&, \lor, \to, ^-` | a bare bar of negation |
+| 22 | 11 | `(A \sim B) \rightarrow (B \rightarrow A)` | `\dots \to (B \to A)` | the ink has dots for the first part, which the transcription writes out |
+| 26 | 6 | `\underline{ \mathfrak B \rightarrow \mathfrak C }` | `\mathfrak{B} \to \mathfrak{C}` | the transcription underlines a premise; the readers do not type the line |
+| 31 | 27 | `\underline{ r\,s\,t\,u \rightarrow v}` | `rstu \to v` | the transcription underlines a premise; the readers do not type the line |
+| 32 | 8 | `\underline{ r\,e\,f \rightarrow t}` | `ref \to t` | the transcription underlines a premise; the readers do not type the line |
+| 32 | 13 | `\underline{ r\,s\,t\,u \rightarrow v}` | `rstu \to v` | the transcription underlines a premise; the readers do not type the line |
+| 32 | 25 | `\underline{ a\,b \rightarrow c}` | `ab \to c` | the transcription underlines a premise; the readers do not type the line |
+| 44 | 26 | `\overline{\overline{B} \rightarrow \overline{A}}` | `\overline{B} \to \overline{A}` | bars over B and over A; the long line above is the stroke of the inference, which the transcription types as a bar over the whole (as on row 31 of the page) |
+| 63 | 5 | `\underline{ \mathfrak A \rightarrow \mathfrak B }` | `\frac{\mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}` | the readers type premise and conclusion as a fraction; the transcription underlines the premise |
+| 123 | 15 | `\mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)` | `\mathfrak{Eind}._{x y} A(x,y)` | a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same |
+| 123 | 16 | `\mathfrak U \mathfrak m \mathfrak k \mathfrak e \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y) \sim \mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)\,\&\, \mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(y,x)` | `\mathfrak{Umkeind}._{x,y} A(x,y) \sim \mathfrak{Eind}._{x,y} A(x,y) \& \mathfrak{Eind}_{x,y} A(y,x)` | a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same |
+| 123 | 17 | `\mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)` | `\mathfrak{Eind}_{x,y} A(x,y) \& (x)(Ey)A(x,y)` | a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same |
+
+**6 places I looked at and could not decide.**
+
+| page | row | transcription | both readers, independently | photograph |
+|---|---|---|---|---|
+| 23 | 16 | `\mathfrak P _1 \rightarrow ( \mathfrak P _2 \rightarrow \dots \rightarrow ( \mathfrak P _t \rightarrow \mathfrak P _k)` | `(\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_k \to \mathfrak{P}_h)` | the indices of the last two letters are hard to tell; an opening bracket stands before the first letter |
+| 39 | 4 | `\rightarrow a_k` | `a_k` | no arrow stands before the term in this row; it may belong to the row beside it |
+| 51 | 27 | `(f(a) + g(a))(f(a) - g(a)) = f^2(a) - g^2(a)` | `(f(u) + g(u))(f(u) - g(u)) = f^2(u) - g^2(u)` | the six small letters in the brackets: a or u |
+| 60 | 17 | `c = 0 \rightarrow (Ex)(x = 0)` | `a = 0 \to (Ex)(x = 0)` | the first letter is written over another |
+| 88 | 12 | `\psi(a)` | `\Phi(a)` | to my eye a small phi, not a psi; both readers typed a capital Phi |
+| 119 | 9 | `\overline{(X)(Y)(X\,\&\,Y) \rightarrow A}` | `(X)(Y)(X \& Y) \to A` | a long line above the formula: a bar over the whole, or the stroke of an inference |
+
+Nowhere among the 23 places I looked at does the photograph have the transcription's formula against both
+readers.  Counting the first two groups, 27 of the 243 formulas of four or more symbols on the 223 rows have a slip in
+the transcription, about one in nine; on the hidden control rows of the second pass it was 8 of 80.  The rows that
+were not read this way are the 18 that could not be scored, the six test pages, rows with struck or doubtful
+tokens or an unsure alignment, and the 87 earlier control rows.
+

@@ -1,0 +1,2 @@
+r01	formula	2	$(A \to B) \to (\overline{B} \to \overline{A})$	96	
+r03	formula	1	$(A(a) \to B(a)) \to (\overline{B(a)} \to \overline{A(a)})$	94	

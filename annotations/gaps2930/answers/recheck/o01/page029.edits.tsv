@@ -1,0 +1,3 @@
+r02	formula	1	$(A \to (A \to B)) \to (A \to B)$	96	
+r11	formula	1	$A \lor B = {\rm Min}(A, B)$	93	
+r12	formula	1	$A \sim B = |A - B|$	93	

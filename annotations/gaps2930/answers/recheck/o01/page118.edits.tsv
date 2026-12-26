@@ -1,0 +1,7 @@
+r02	formula	5	$(x)(A(x) \lor \overline{A(x)})$	94	
+r03	formula	6	$(X)(x)(X(x) \lor \overline{X(x)})$	90	both X written heavily over an earlier A
+r08	formula	1	$(y)A(y) \to (EX)(y)X(y)$	94	
+r09	formula	2	$A(r)$	70	small letter could be c
+r09	formula	7	$A(r) \lor \overline{A(r)}$	70	small letter could be c
+r10	formula	1	$(y)(A(y) \lor \overline{A(y)})$	94	
+r18	formula	2	$(X)(Y)(x)\mathfrak{A}(X,Y,x) \sim (X)(Y)(Z)(x)(y)\mathfrak{B}(X,Y,Z,x,y)$	88	(x)(y) written above the row, a bracket mark places it before \mathfrak{B}

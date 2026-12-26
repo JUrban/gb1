@@ -1,0 +1,8 @@
+r05	formula	2	$\frac{\mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}$	75	brace on the left of the whole scheme; its upper premise stands in the frame of r04; a blotted sign is cancelled
+r07	formula	1	$(x)A(x) \to A(a), A(a) \to (Ex)A(x)$	93	
+r09	formula	1	$\mathfrak{A} \to (x)\mathfrak{B}(x) \quad (Ex)\mathfrak{B}(x) \to \mathfrak{A}$	90	two formulas side by side
+r20	formula	3	$\to, \&, \lor, ^-, \sim$	92	the bar stands alone as a sign
+r21	formula	2	$\mathfrak{A}(a)$	93	
+r21	formula	7	$x$	90	
+r21	formula	12	$(x)\mathfrak{A}(x)$	93	
+r21	formula	14	$(Ex)\mathfrak{A}(x)$	93	

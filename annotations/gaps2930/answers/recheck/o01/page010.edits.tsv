@@ -1,0 +1,7 @@
+r08	formula	3	$\overline{A} \to \overline{A} \lor \overline{B}$	93	
+r11	formula	2	$(\overline{A} \lor B) \& (\overline{B} \lor C) \& (\overline{C} \lor A)$	95	
+r12	formula	1	$\overline{A} \lor B$	96	
+r12	formula	6	$\overline{A} \lor B \lor (C \& \overline{C})$	92	a cancelled bracket after B
+r13	formula	3	$\overline{A} \lor B \lor C \& \overline{A} \lor B \lor \overline{C}$	92	no brackets on the paper
+r17	formula	2	$(A \lor B) \& (A \lor \overline{B}) \& (\overline{A} \lor \overline{B})$	95	
+r19	formula	1	$(A \& \overline{A}) \lor (A \& \overline{B}), A \& \overline{B}$	88	two formulas under one mark

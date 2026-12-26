@@ -1,0 +1,10 @@
+r04	formula	2	$\&, \lor, ^-$	92	the bar stands alone as a sign
+r10	formula	1	$\overline{A} \lor \overline{B} \quad A/B \quad \overline{A}$	82	three formulas side by side under one mark
+r10	formula	4	$A/A$	93	
+r11	formula	1	$\overline{A} \& \overline{B} \quad A \circ B \quad A \& B$	78	three formulas side by side under one mark; the middle sign is a small circle
+r11	formula	4	$A/B \,\big/\, A/B$	90	middle stroke longer than the outer ones
+r12	formula	1	$A \lor B$	96	
+r12	formula	4	$A/A \,\big/\, B/B$	90	middle stroke longer
+r13	formula	1	$A \to B$	96	
+r13	formula	4	$A \,\big/\, B/B$	90	first stroke longer
+r14	formula	3	$(A \lor \overline{A}) \& (B \lor \overline{B}) \& (C \lor \overline{C})$	95	

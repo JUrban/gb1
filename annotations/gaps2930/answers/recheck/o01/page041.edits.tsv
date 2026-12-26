@@ -1,0 +1,5 @@
+r07	formula	1	$A \to (B \to A \& B)$	97	
+r12	formula	1	$(p \& (q \lor r)) \to (p \& q) \lor (p \& r)$	94	
+r15	formula	3	$w, f, a, b, c$	92	
+r15	formula	9	$w$	93	
+r24	formula	1	$A \to w, f \to A, w \to A \lor \overline{A}, A \& \overline{A} \to f$	92	

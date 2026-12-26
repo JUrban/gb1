@@ -1,0 +1,13 @@
+r09	formula	2	$\mathfrak{A} \to (\mathfrak{B} \lor \mathfrak{C})$	92	
+r09	formula	4	$(\mathfrak{A} \to \mathfrak{B}) \lor (\mathfrak{A} \to \mathfrak{C})$	92	
+r10	formula	2	$\mathfrak{A} \lor \mathfrak{B} \to \mathfrak{C}$	92	
+r10	formula	4	$(\mathfrak{A} \to \mathfrak{C}) \& (\mathfrak{B} \to \mathfrak{C})$	90	a square bracket ] at the end of the row closes the passage opened in r08, not typed
+r13	formula	2	$\mathfrak{A} \sim \mathfrak{B}$	94	
+r13	formula	4	$(\mathfrak{A} \to \mathfrak{B}) \& (\mathfrak{B} \to \mathfrak{A})$	93	
+r14	formula	3	$(\overline{\mathfrak{A}} \lor \mathfrak{B}) \& (\overline{\mathfrak{B}} \lor \mathfrak{A})$	93	
+r15	formula	1	$(\mathfrak{A} \& \mathfrak{B}) \lor (\overline{\mathfrak{A}} \& \overline{\mathfrak{B}})$	90	the last bracket lies just outside the frame
+r16	formula	3	$\mathfrak{A} \sim \mathfrak{B}$	93	
+r16	formula	5	$\mathfrak{B} \sim \mathfrak{A}$	90	an underline is cancelled by a wavy line
+r16	formula	8	$\mathfrak{A} \sim \overline{\mathfrak{B}}$	92	
+r16	formula	10	$\overline{\mathfrak{A} \sim \mathfrak{B}}$	92	
+r16	formula	12	$\overline{\mathfrak{A}} \sim \mathfrak{B}$	92	

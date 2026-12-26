@@ -1,0 +1,839 @@
+[
+ {
+  "page": 5,
+  "name": "p005",
+  "row": 22,
+  "given": "einführung von ¤ als wahrheitsfunktionen.",
+  "formulas": [
+   {
+    "mark": 3,
+    "transcription": "\\&, \\lor,  \\rightarrow , \\stackrel{\\textstyle -}{\\ }",
+    "third": "$\\&, \\lor, \\to, ^-$"
+   }
+  ]
+ },
+ {
+  "page": 6,
+  "name": "p006",
+  "row": 12,
+  "given": "¤ stellt dieselbe wahrheitsfunktion dar wie ¤ .",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(A\\,\\&\\,B)\\lor C)",
+    "third": "$(A \\& B) \\lor C$"
+   }
+  ]
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 10,
+  "given": "¤ dasselbe wie ¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\overline{A}\\lor \\overline{B} A\\, \\vert \\,B \\overline{A}",
+    "third": "$\\overline{A} \\lor \\overline{B}$"
+   }
+  ]
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 11,
+  "given": "¤ dasselbe wie ¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\overline{A}\\,\\&\\, \\overline{B} A \\circ\\! B A \\,\\&\\, B",
+    "third": "$\\overline{A} \\& \\overline{B}$"
+   },
+   {
+    "mark": 4,
+    "transcription": "A \\vert B\\, {\\Big \\vert} A \\vert B",
+    "third": "$A \\circ B$"
+   }
+  ]
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 12,
+  "given": "¤ dasselbe wie ¤",
+  "formulas": [
+   {
+    "mark": 4,
+    "transcription": "A \\vert A {\\Big \\vert} \\,B \\vert B",
+    "third": "$A/A / B/B$"
+   }
+  ]
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 13,
+  "given": "¤ dasselbe wie ¤",
+  "formulas": [
+   {
+    "mark": 4,
+    "transcription": "A {\\Big \\vert} \\,B \\vert B",
+    "third": "$A / B/B$"
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 12,
+  "given": "¤ ist dieselbe wahrheitsfunktion wie ¤",
+  "formulas": [
+   {
+    "mark": 6,
+    "transcription": "\\overline{A}\\lor B)\\,\\&\\,(C \\lor \\overline{C})",
+    "third": "$\\overline{A} \\lor B \\lor (C \\& \\overline{C})$"
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 17,
+  "given": "sowie ¤",
+  "formulas": [
+   {
+    "mark": 2,
+    "transcription": "A\\underbrace{\\lor B)\\,\\&\\,(A \\lor \\overline{B})\\,\\&\\,(\\overline{A} \\lor \\overline{B}})",
+    "third": "$(A \\lor B) \\& (A \\lor \\overline{B}) \\& (\\overline{A} \\lor \\overline{B})$"
+   }
+  ]
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 13,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "A  \\rightarrow  \\overline{A}  \\rightarrow  B)",
+    "third": "$A \\to (\\overline{A} \\to B)$"
+   }
+  ]
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 11,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(A \\sim B) \\rightarrow  (B  \\rightarrow  A)",
+    "third": "$\\dots \\to (B \\to A)$"
+   }
+  ]
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 12,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(A  \\rightarrow  B)  \\rightarrow  ((B  \\rightarrow  A)  \\rightarrow  (A \\sim C))",
+    "third": "$(A \\to B) \\to ((B \\to A) \\to (A \\sim B))$"
+   }
+  ]
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 7,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "A  \\rightarrow  B, A  \\rightarrow  (B  \\rightarrow  C)",
+    "third": "$A \\to B$"
+   }
+  ]
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 16,
+  "given": "¤ und i sind auch",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\mathfrak P _1  \\rightarrow  ( \\mathfrak P _2  \\rightarrow  \\dots  \\rightarrow  ( \\mathfrak P _t  \\rightarrow   \\mathfrak P _k)",
+    "third": "$(\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to \\dots \\to (\\mathfrak{P}_k \\to \\mathfrak{P}_h)$"
+   }
+  ]
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 15,
+  "given": "¤ ausdrückbaren identischen formeln abgeleitet werden.",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\rightarrow ,\\&, \\lor, \\sim,^-",
+    "third": "$\\to, \\&, \\lor, \\sim, \\overline{\\ }$"
+   }
+  ]
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 21,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "A  \\rightarrow  A = w f  \\rightarrow  A = w",
+    "third": "$A \\to A = w$"
+   }
+  ]
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 25,
+  "given": "die aus i, ii, iii, iv ¤",
+  "formulas": [
+   {
+    "mark": 7,
+    "transcription": "A \\& f = f, A \\lor w = w",
+    "third": "$A \\& f = f$"
+   }
+  ]
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 6,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{ \\mathfrak B   \\rightarrow   \\mathfrak C }",
+    "third": "$\\mathfrak{B} \\to \\mathfrak{C}$"
+   }
+  ]
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 12,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{\\overline{A}  \\rightarrow  \\overline{\\overline{A}})  \\rightarrow  \\overline{\\overline{A}}}",
+    "third": "$(\\overline{A} \\to \\overline{\\overline{A}}) \\to \\overline{\\overline{A}}$"
+   }
+  ]
+ },
+ {
+  "page": 28,
+  "name": "p028",
+  "row": 3,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "A  \\rightarrow  (B  \\rightarrow  A \\lor B)",
+    "third": "$A \\to (B \\to A \\& B)$"
+   }
+  ]
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 6,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{b  \\rightarrow  c}",
+    "third": "$b \\to c$"
+   }
+  ]
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 19,
+  "given": "logisch selbstverständliche sätze ¤ usw.",
+  "formulas": [
+   {
+    "mark": 4,
+    "transcription": "a\\,b  \\rightarrow  a,\\ a\\,b\\,c  \\rightarrow  b",
+    "third": "$a\\,b \\to a$"
+   }
+  ]
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 27,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{ r\\,s\\,t\\,u  \\rightarrow  v}",
+    "third": "$r\\,s\\,t\\,u \\to v$"
+   }
+  ]
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 8,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{ r\\,e\\,f  \\rightarrow  t}",
+    "third": "$r\\,e\\,f \\to t$"
+   }
+  ]
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 13,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{ r\\,s\\,t\\,u  \\rightarrow  v}",
+    "third": "$r\\,s\\,t\\,u \\to v$"
+   }
+  ]
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 25,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\underline{ a\\,b  \\rightarrow  c}",
+    "third": "$a\\,b \\to c$"
+   }
+  ]
+ },
+ {
+  "page": 38,
+  "name": "p038",
+  "row": 1,
+  "given": "unendlich viele elemente ¤",
+  "formulas": [
+   {
+    "mark": 4,
+    "transcription": "a_o,a_1\\,a_2,a_3 \\dots",
+    "third": "$a_0, a_1 a_2, a_3 \\dots$"
+   }
+  ]
+ },
+ {
+  "page": 39,
+  "name": "p039",
+  "row": 4,
+  "given": "dieser ding gehören, so muss auch ¤ dazu gehören.",
+  "formulas": [
+   {
+    "mark": 7,
+    "transcription": " \\rightarrow  a_k",
+    "third": "$a_k$"
+   }
+  ]
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 15,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "a\\,b\\,c  \\rightarrow  u g\\,h  \\rightarrow  f",
+    "third": "$a b c \\to u$"
+   }
+  ]
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 16,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "c\\,d  \\rightarrow  v g\\,i  \\rightarrow  k",
+    "third": "$c d \\to v$"
+   }
+  ]
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 17,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "d\\,f  \\rightarrow  w g\\,u\\,v\\,r  \\rightarrow  s",
+    "third": "$d f \\to w$"
+   }
+  ]
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 26,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\overline{\\overline{B}  \\rightarrow  \\overline{A}}",
+    "third": "$\\overline{B} \\to \\overline{A}$"
+   }
+  ]
+ },
+ {
+  "page": 51,
+  "name": "p051",
+  "row": 27,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(f(a) + g(a))(f(a) - g(a)) = f^2(a) - g^2(a)",
+    "third": "$(f(u) + g(u))(f(u) - g(u)) = f^2(u) - g^2(u)$"
+   }
+  ]
+ },
+ {
+  "page": 52,
+  "name": "p052",
+  "row": 2,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "A, A(a), A(a,b,",
+    "third": "$A, A(a), A(a, b)$"
+   }
+  ]
+ },
+ {
+  "page": 53,
+  "name": "p053",
+  "row": 1,
+  "given": "aus ¤",
+  "formulas": [
+   {
+    "mark": 2,
+    "transcription": "(A  \\rightarrow  B)  \\rightarrow  (\\overline{B}  \\rightarrow  \\overline{A(a)})",
+    "third": "$(A \\to B) \\to (\\overline{B} \\to \\overline{A})$"
+   }
+  ]
+ },
+ {
+  "page": 53,
+  "name": "p053",
+  "row": 3,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(A(a)  \\rightarrow  B(a))  \\rightarrow  (\\overline{B(a)}  \\rightarrow  \\overline{A})",
+    "third": "$(A(a) \\to B(a)) \\to (\\overline{B(a)} \\to \\overline{A(a)})$"
+   }
+  ]
+ },
+ {
+  "page": 57,
+  "name": "p057",
+  "row": 16,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "A)r) \\ : \\ r = c",
+    "third": "$A(r) : r = c$"
+   }
+  ]
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 5,
+  "given": "zusammensetzungen ¤ .",
+  "formulas": [
+   {
+    "mark": 2,
+    "transcription": "(x)(Ex)(x < y)",
+    "third": "$(x)(Ey)(x < y)$"
+   }
+  ]
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 17,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "c = 0  \\rightarrow  (Ex)(x = 0)",
+    "third": "$a = 0 \\to (Ex)(x = 0)$"
+   }
+  ]
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 5,
+  "given": "schema: ¤",
+  "formulas": [
+   {
+    "mark": 2,
+    "transcription": "\\underline{ \\mathfrak A   \\rightarrow   \\mathfrak B }",
+    "third": "$\\frac{\\mathfrak{A} \\to \\mathfrak{B}}{\\mathfrak{B}}$"
+   }
+  ]
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 7,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(x)A(x)  \\rightarrow  A(a), A(a)  \\rightarrow  (Ex)A(x)",
+    "third": "$(x) A(x) \\to A(a)$"
+   }
+  ]
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 9,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\mathfrak A   \\rightarrow  (x) \\mathfrak B (x) (Ex)  \\mathfrak B (x)  \\rightarrow   \\mathfrak A ",
+    "third": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$"
+   }
+  ]
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 20,
+  "given": "zusammensetzung durch ¤",
+  "formulas": [
+   {
+    "mark": 3,
+    "transcription": " \\rightarrow , \\&,\\lor, ^-, \\sim",
+    "third": "$\\to, \\&, \\lor, \\overline{\\ \\ }, \\sim$"
+   }
+  ]
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 14,
+  "given": "bzw durch ¤",
+  "formulas": [
+   {
+    "mark": 3,
+    "transcription": "(\\overline{ \\mathfrak A } \\lor  \\mathfrak B ) \\& (\\overline{ \\mathfrak B } \\lor  \\mathfrak A ",
+    "third": "$(\\overline{\\mathfrak{A}} \\lor \\mathfrak{B}) \\& (\\overline{\\mathfrak{B}} \\lor \\mathfrak{A})$"
+   }
+  ]
+ },
+ {
+  "page": 66,
+  "name": "p066",
+  "row": 14,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(y)A(y)  \\rightarrow  A(c)",
+    "third": "$(y) A(y) \\to A(b)$"
+   }
+  ]
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 17,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\,\\&\\,{\\it Inc}(x,u)\\,\\&\\,{\\it Inc}(y,u)  \\rightarrow  z = u",
+    "third": "$\\& {\\it Inc}(x,u) \\& {\\it Inc}(y,u) \\to z = u)$"
+   }
+  ]
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 18,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "{\\it Zw}(x,y,z).{\\it Kg}(x,y;u,v)",
+    "third": "$Zw(x,y,z)$"
+   }
+  ]
+ },
+ {
+  "page": 88,
+  "name": "p088",
+  "row": 12,
+  "given": "„wahr“ oder „falsch“. „logische funktion“. ¤",
+  "formulas": [
+   {
+    "mark": 6,
+    "transcription": "\\psi(a)",
+    "third": "$\\Phi(a)$"
+   }
+  ]
+ },
+ {
+  "page": 97,
+  "name": "p097",
+  "row": 11,
+  "given": "erleds? allzeichen. entsprechend „erledigung“ der seinszeichen. bestandteil ¤",
+  "formulas": [
+   {
+    "mark": 8,
+    "transcription": "(Ex)(\\overline{A(x)}\\,\\&\\dots )",
+    "third": "$(Ex)(A(x) \\& \\dots)$"
+   }
+  ]
+ },
+ {
+  "page": 114,
+  "name": "p114",
+  "row": 4,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "x)A(x)  \\rightarrow  A(a)",
+    "third": "$(x) A(x) \\to A(a)$"
+   }
+  ]
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 19,
+  "given": "bzw. ¤ .",
+  "formulas": [
+   {
+    "mark": 2,
+    "transcription": "Z(a)\\,\\&\\, Sq(a,b)  \\rightarrow  Z(b))",
+    "third": "$Z(a) \\& Sq(a,b) \\to Z(b)$"
+   }
+  ]
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 2,
+  "given": "die allgemeingültigkeit der formel ¤",
+  "formulas": [
+   {
+    "mark": 5,
+    "transcription": "(x)(A(x) \\lor \\overline{A(x)}",
+    "third": "$(x)(A(x) \\vee \\overline{A(x)})$"
+   }
+  ]
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 3,
+  "given": "wird dargestellt durch die formel ¤",
+  "formulas": [
+   {
+    "mark": 6,
+    "transcription": "(X)(x)(X(x) \\lor \\overline{X(x)}",
+    "third": "$(X)(x)(X(x) \\vee \\overline{X(x)})$"
+   }
+  ]
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 8,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(y)A(y)  \\rightarrow  (EX)(x)X(x)",
+    "third": "$(y) A(y) \\to (EX)(y) X(y)$"
+   }
+  ]
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 10,
+  "given": "¤ die formel ist aber ableitbar, so dass das vorderglied",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(y)(A(y) \\lor \\overline{A(y)}",
+    "third": "$(y)(A(y) \\vee \\overline{A(y)})$"
+   }
+  ]
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 9,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\overline{(X)(Y)(X\\,\\&\\,Y)  \\rightarrow  A}",
+    "third": "$(X)(Y)(X \\& Y) \\to A$"
+   }
+  ]
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 11,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\rightarrow  (Ex)(A(x) \\lor \\overline{A(x)})",
+    "third": "$\\to (Ex)(A(x) \\& \\overline{A(x)})$"
+   }
+  ]
+ },
+ {
+  "page": 120,
+  "name": "p120",
+  "row": 3,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(X)(EY)(x)(\\overline{X(x)} \\lor \\overline{Y(x)}) \\,\\&\\,(X(a) \\o9r Y(a))",
+    "third": "$(X)(EY)(x)((\\overline{X(x)} \\vee \\overline{Y(x)}) \\& (X(x) \\vee Y(x)))$"
+   }
+  ]
+ },
+ {
+  "page": 120,
+  "name": "p120",
+  "row": 12,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\&\\,(x)(Ey)Y(x,y))]",
+    "third": "$\\& (x)(Ey)Y(x,y)]$"
+   }
+  ]
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 10,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(x)(y)(A(x,y) \\sim B(x,y))",
+    "third": "$(x)(y)(A(x,y) \\sim B(y,x))$"
+   }
+  ]
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 11,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "(x)(y)(ABx,y) \\sim A(x,y))",
+    "third": "$(x)(y)(B(x,y) \\sim A(x))$"
+   }
+  ]
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 15,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)",
+    "third": "$\\mathfrak{Eind}._{x,y} A(x,y):$"
+   }
+  ]
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 16,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\mathfrak U  \\mathfrak m  \\mathfrak k  \\mathfrak e  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y) \\sim  \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\, \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(y,x)",
+    "third": "$\\mathfrak{Umkeind}._{x,y} A(x,y) \\sim \\mathfrak{Eind}._{x,y} A(x,y) \\& \\mathfrak{Eind}_{x,y} A(y,x)$"
+   }
+  ]
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 17,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\,(x)(Ey)A(x,y)",
+    "third": "$\\mathfrak{Eind}_{x,y} A(x,y) \\& (x)(Ey) A(x,y)$"
+   }
+  ]
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 18,
+  "given": "¤",
+  "formulas": [
+   {
+    "mark": 1,
+    "transcription": "\\sim F(x,y)\\,A(x,y)",
+    "third": "$\\sim \\mathfrak{F}_{(x,y)} A(x,y)$"
+   }
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+r10	formula	2	$(A \sim B) \to (A \to B)$	96	
+r11	formula	1	$\dots \to (B \to A)$	90	dots or ditto strokes before the arrow
+r12	formula	1	$(A \to B) \to ((B \to A) \to (A \sim B))$	95	
+r15	formula	1	$\overline{\overline{A}} \to A$	96	

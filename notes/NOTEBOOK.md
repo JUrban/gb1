@@ -11413,3 +11413,51 @@ files byte for byte.  So the second reader's packet (built before your commit) h
 scoring names.  Your 19 tests and my 200 pass together; `cmd_publish` now reads its two new options with
 `getattr`, because your synthetic caller does not set them.
 
+### 26 Dec 2026, 03:26: the search for slips in the transcription's formulas: result
+
+*Session.*  One `claude-opus-5-6` session (the twentieth), 122,514 tokens, 291 tool calls, tool log "outside
+paths: none"; 152 formula lines for the 128 rows.
+
+*Counts* (`gaps2930.py third-doubts`, formulas of four or more symbols):
+
+| | formulas | second reader types |
+|---|---|---|
+| rows where the first reader had the transcription's formulas | 73 | the transcription's 71, another 2 |
+| formulas the first reader typed otherwise | 65 | the first reader's 45, the transcription's 14, a third formula 6 |
+
+**45 places on 29 pages where two readers of two models agree against the transcription.**  I had expected 15 to
+35.  The plan said they would be entered without my looking at them one by one.  I looked after all, because 45
+unsorted places are of little use to the expert and because the first one in the list was plainly a matter of
+typing.  Sorting, with 23 looked at in the photographs (the 18 that differ in a letter or sign, 3 whose bracket
+could belong to a neighbouring row, and 2 garbled ones):
+
+* 15: the photograph has what the readers typed (p010 r12, p022 r12, p028 r03, p053 r01 and r03 with their
+  endings exchanged, p060 r05, p066 r14, p081 r17, p117 r19, p118 r08, p119 r11, p120 r03, p120 r12, p123 r10,
+  p123 r11);
+* 12: the transcription's formula is unbalanced or garbled as typed (a bracket missing or too many, the letter o
+  for the figure 0); sorted from the typed formula, photographs not looked at;
+* 12: another way of typing the same ink (the transcription underlines a premise, five times; writes out what the
+  ink abbreviates by dots; types a bare bar its own way; a stroke of inference as a bar over the formula; and
+  three times a word in German letters typed letter by letter, which the comparison does not take as the same);
+* 6: looked at and not decided (p023 r16, p039 r04, p051 r27, p060 r17, p088 r12, p119 r09).
+
+Nowhere among the 23 does the photograph have the transcription's formula against both readers.  27 slips in 243
+formulas is one in nine; the controls of the second pass had said 8 of 80.
+
+*What it says about the readers.*  The raw figure of the first reader, 178 of 243 as the transcription (73.3 %),
+under my expectation of 80 to 90 %, was mostly the transcription and the comparison: of the 65 that differ, 39
+are borne out by the second reader and the look (27 slips, 12 other typings), 6 are open, 20 are not confirmed.
+One blind reader is therefore wrong on 8 to 11 % of formulas of four or more symbols, and two readers of two
+models who agree were not found wrong once in 23 places looked at here (on the controls: 1 of 80).
+
+*Where it is.*  `notes/transcription_doubts.md` (new section, all 45 with what was seen),
+`annotations/gaps2930/transcription_formulas.json`, block G of the 29 pages ("Formulas of the transcription that
+two readers typed otherwise"), `answers/recheck/`.  The transcription and the transcribed rows of the edition are
+unchanged.  Two things the comparison should learn before it is run again: a word in German letters typed as one
+group, and the transcription's underline for a premise.
+
+*Not read this way:* 18 rows the scorer could not use, the six test pages, rows with struck or doubtful tokens
+or an unsure alignment, the 87 earlier control rows, and every formula of fewer than four symbols.  Of the 457
+formulas of four or more symbols in transcribed rows outside the test pages (my count before the run), 243 have
+now been read by one blind reader and 138 of those by two.
+

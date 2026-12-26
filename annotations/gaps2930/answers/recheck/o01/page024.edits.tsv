@@ -1,0 +1,5 @@
+r15	formula	1	$\to, \&, \lor, \sim, ^-$	92	the bar stands alone as a sign
+r21	formula	1	$A \to A = w \quad f \to A = w$	92	two formulas under one mark
+r24	formula	1	$A \& w = A \lor f = A$	94	
+r25	formula	7	$A \& f = f, A \lor w = w$	93	
+r27	formula	2	$((u \to f) \to u) \to u = (f \to u) \to u = w \to u = u$	92	

@@ -1,0 +1,3 @@
+r04	formula	3	$Sq(x,y)$	93	
+r18	formula	2	$(x)(y)(Z(x) \& Sq(x,y) \to Z(y))$	94	
+r19	formula	2	$Z(a) \& Sq(a,b) \to Z(b)$	94	

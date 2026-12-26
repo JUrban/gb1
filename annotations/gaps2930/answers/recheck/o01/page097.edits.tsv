@@ -1,0 +1,4 @@
+r08	formula	1	$(x)(\mathfrak{A}(x) \& \mathfrak{B})$	93	
+r08	formula	6	$(x)\mathfrak{A}(x) \& \mathfrak{B}$	93	
+r11	formula	8	$(Ex)(\overline{A(x)} \& \dots)$	80	short bar begins at the top of A and reaches over part of (x); could be over the A only; last bracket at the edge of the page
+r20	formula	1	$(x)(y) \dots (u)(Ev)\mathfrak{A}(x,y,\dots,u,v)$	92	

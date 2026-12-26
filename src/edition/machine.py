@@ -323,6 +323,19 @@ def second_pass(page: int, sub: str):
     return j
 
 
+_TF = None
+
+
+def transcription_formulas(page: int):
+    """annotations/gaps2930/transcription_formulas.json (scripts/gaps2930.py third-doubts): formulas of transcribed
+    rows that two blind readers of two models typed alike and not as the transcription.  [places of the page], readers."""
+    global _TF
+    if _TF is None:
+        p = f"{ROOT}/annotations/gaps2930/transcription_formulas.json"
+        _TF = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else dict(places=[], readers=[])
+    return [d for d in _TF["places"] if d["page"] == page], _TF.get("readers") or []
+
+
 def second_pass_english(r, old):
     """English for a row after the second pass.  A row of formulas alone needs none and is repeated.  A row with words
     keeps the translation made of those words, with the typed formulas at its marks where they fit one to one; if the
@@ -495,6 +508,16 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
             for lid, x in weak[:40]:
                 G.append(f"| l{lid:02d} | {cased(x['word'])} | {x['rank']} | {', '.join(f'{cased(a)} {q:.2f}' for a, q in x['better'])} |")
             G.append("")
+    tf, tf_by = transcription_formulas(page)
+    if tf:
+        cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
+        G.append(f"**Formulas of the transcription that two readers typed otherwise.**  Two readers of two models ({', '.join(tf_by)}), each with the "
+                 "enlarged photograph of the row and only a mark where a formula stands, typed formulas of transcribed rows of this page.  Listed "
+                 "are the formulas of four or more symbols that both typed alike and not as the transcription, sorted by what a look at the "
+                 "place showed.  The transcription is not changed (`notes/transcription_doubts.md`, section of 26 Dec 2026 on formulas read by two readers).\n")
+        G += ["| row | transcription | both readers | sorted as | what was seen |", "|---|---|---|---|---|"]
+        G += [f"| l{d['row']:02d} | `{cell(' '.join(d['transcription'].split()))}` | {cell(d['second'])} | {d['kind']} | {cell(d['seen'])}"
+              f"{'' if d.get('looked_at') else ' (from the typed formula alone; the photograph was not looked at)'} |" for d in sorted(tf, key=lambda d: d["row"])] + [""]
     return dict(d=D, e=E, f=Fb, g=G, n_prop=len(props), props=props, model=model,
                 second_pass=dict(rows=sum(r["formulas"] > 0 for r in sp_rows.values()), formulas=sum(r["formulas"] for r in sp_rows.values()),
                                  doubtful=sum(r["doubtful_formulas"] for r in sp_rows.values())) if sp else None)

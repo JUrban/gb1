@@ -864,6 +864,7 @@ def cmd_third_doubts(a):
     M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
     for r in json.load(open(f"{a.out}/third.json", encoding="utf-8")):
         name, lid = r["name"], r["row"]
+        r["kind"] = "differing" if (name, lid) in diff else "agreeing"      # by the scoring as it is now, not as it was when the packet was made
         if name not in ED:
             T["rows not read"] += 1; continue
         mine, _ = repair_formula_lines([t for t in lists.get(name, []) if t["row"] == lid and (t.get("pg") or name) == name], ED[name])
@@ -884,10 +885,19 @@ def cmd_third_doubts(a):
             T[("formulas the first reader typed otherwise", st)] += 1
             if st.startswith("both readers"):
                 doubts.append(dict(page=r["page"], row=lid, transcription=d["transcription"], first=d["third"], second=f[2]))
+    judged = {(j["page"], j["row"]): j for j in json.load(open(a.judged, encoding="utf-8"))} if getattr(a, "judged", None) else {}
+    for d in doubts:                                    # what a look at the place showed, where somebody looked (a hand-kept file)
+        j = judged.get((d["page"], d["row"]), {})
+        d["kind"] = j.get("kind", "not sorted"); d["seen"] = j.get("seen", ""); d["looked_at"] = bool(j.get("looked_at"))
     json.dump(doubts, open(f"{a.out}/doubts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if getattr(a, "dest", None):
+        json.dump(dict(readers=a.by.split(","), rows_read=sum(1 for r in json.load(open(f"{a.src}/third.json", encoding="utf-8")) if r["kind"] == "transcribed"), places=doubts),
+                  open(a.dest, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for k, v in sorted(T.items(), key=lambda kv: str(kv[0])):
         print(k if isinstance(k, str) else " | ".join(k), v)
     print(f"places where two readers agree against the transcription: {len(doubts)} on {len({d['page'] for d in doubts})} pages")
+    for k, v in sorted(collections.Counter((d["kind"], "photograph looked at" if d["looked_at"] else "not looked at") for d in doubts).items()):
+        print("   " + " | ".join(k), v)
 
 
 FOR_MT = lambda text: " ".join(re.sub(r"⟨[^⟩]*\?⟩", "⟨…⟩", re.sub(r"~~.*?~~", " ", text)).split())    # a row as it is given to a translator
@@ -910,7 +920,9 @@ def main():
     p = sub.add_parser("third-score"); p.add_argument("out"); p.add_argument("dirs"); p.add_argument("--applied", required=True, help="folders of the collated lists, comma-separated")
     p.add_argument("--by", default="?"); p.set_defaults(f=cmd_third_score)
     p = sub.add_parser("third-recheck"); p.add_argument("out"); p.add_argument("--from", dest="src", required=True); p.add_argument("--seed", type=int, default=3012); p.set_defaults(f=cmd_third_recheck)
-    p = sub.add_parser("third-doubts"); p.add_argument("out"); p.add_argument("dirs"); p.add_argument("--from", dest="src", required=True); p.set_defaults(f=cmd_third_doubts)
+    p = sub.add_parser("third-doubts"); p.add_argument("out"); p.add_argument("dirs"); p.add_argument("--from", dest="src", required=True)
+    p.add_argument("--judged", help="JSON list of {page, row, kind, seen, looked_at}: what a look at a place showed"); p.add_argument("--dest", help="the list for the edition builder")
+    p.add_argument("--by", default="?,?", help="the two readers' models, first,second"); p.set_defaults(f=cmd_third_doubts)
     p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest")
     p.add_argument("--third", help="third_readings.json of `third-score`"); p.add_argument("--english", help="id TAB English, ids pNNN_lLL"); p.add_argument("--english-by", default="?")
     p.add_argument("--third-keep", help="JSON list of {name, row, text, reason}: formulas that stay marked although the third reading is the first")

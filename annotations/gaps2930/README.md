@@ -16,5 +16,11 @@ Report: `reports/gaps2930.md`.  How it was made, by which models, at what cost: 
   `kept_doubtful.json` a mark kept after a look at the photograph).  The same lists hold these readers' formulas
   for 241 transcribed rows (the search for slips in the transcription's formulas, see the report).
 * `answers/english/`: the 36 rows whose words changed, as given to the translator, and the translations.
+* `answers/recheck/`: the second reader (`o01`, another model) of 128 transcribed rows: the 64 on which the first
+  reader's formula was not the transcription's (`answers/third/differing.json`) and 64 others; `rows.json` the
+  rows given, `looked_at.json` what a look at each of the 45 agreed places showed.
+* `transcription_formulas.json`: those 45 places, read by the edition builder for block G of their pages
+  (`src/edition/machine.py`, `transcription_formulas`).  It is about the transcription's formulas, not about the
+  rows without transcription.
 
 Nobody has checked these rows against the manuscript.  The transcription itself is not changed by anything here.

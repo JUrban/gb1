@@ -1,0 +1,317 @@
+[
+ {
+  "page": 10,
+  "row": 12,
+  "kind": "photograph: the readers' formula",
+  "seen": "∨ before the bracket and & inside it; a bracket after B is struck out",
+  "looked_at": true
+ },
+ {
+  "page": 22,
+  "row": 12,
+  "kind": "photograph: the readers' formula",
+  "seen": "the last letter is B",
+  "looked_at": true
+ },
+ {
+  "page": 28,
+  "row": 3,
+  "kind": "photograph: the readers' formula",
+  "seen": "the sign between A and B is &",
+  "looked_at": true
+ },
+ {
+  "page": 53,
+  "row": 1,
+  "kind": "photograph: the readers' formula",
+  "seen": "the last term is A under a bar, without (a)",
+  "looked_at": true
+ },
+ {
+  "page": 53,
+  "row": 3,
+  "kind": "photograph: the readers' formula",
+  "seen": "the last term is A(a) under one bar; the endings of rows 1 and 3 are exchanged in the transcription",
+  "looked_at": true
+ },
+ {
+  "page": 60,
+  "row": 5,
+  "kind": "photograph: the readers' formula",
+  "seen": "the second quantifier is (Ey)",
+  "looked_at": true
+ },
+ {
+  "page": 66,
+  "row": 14,
+  "kind": "photograph: the readers' formula",
+  "seen": "the argument is b",
+  "looked_at": true
+ },
+ {
+  "page": 118,
+  "row": 8,
+  "kind": "photograph: the readers' formula",
+  "seen": "(y) X(y) after (EX)",
+  "looked_at": true
+ },
+ {
+  "page": 119,
+  "row": 11,
+  "kind": "photograph: the readers' formula",
+  "seen": "the sign between the two terms is & (cramped)",
+  "looked_at": true
+ },
+ {
+  "page": 123,
+  "row": 10,
+  "kind": "photograph: the readers' formula",
+  "seen": "B(y, x)",
+  "looked_at": true
+ },
+ {
+  "page": 81,
+  "row": 17,
+  "kind": "photograph: the readers' formula",
+  "seen": "a closing bracket after u",
+  "looked_at": true
+ },
+ {
+  "page": 117,
+  "row": 19,
+  "kind": "photograph: the readers' formula",
+  "seen": "one closing bracket after b, then a full stop",
+  "looked_at": true
+ },
+ {
+  "page": 120,
+  "row": 12,
+  "kind": "photograph: the readers' formula",
+  "seen": "one closing bracket before the square bracket",
+  "looked_at": true
+ },
+ {
+  "page": 120,
+  "row": 3,
+  "kind": "photograph: the readers' formula",
+  "seen": "x in both last terms and ∨ between them, two opening brackets after (x); the transcription has a garbled command there",
+  "looked_at": true
+ },
+ {
+  "page": 123,
+  "row": 11,
+  "kind": "photograph: the readers' formula",
+  "seen": "B(x,y) ∼ A(x); the transcription's (ABx,y) is garbled",
+  "looked_at": true
+ },
+ {
+  "page": 6,
+  "row": 12,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "a closing bracket too many",
+  "looked_at": false
+ },
+ {
+  "page": 16,
+  "row": 13,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the opening bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 26,
+  "row": 12,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the opening bracket is missing (the underline is the transcription's mark for a premise)",
+  "looked_at": false
+ },
+ {
+  "page": 10,
+  "row": 17,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the opening bracket is missing (the brace under the formula is the transcription's)",
+  "looked_at": false
+ },
+ {
+  "page": 38,
+  "row": 1,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the letter o as an index where both readers have the figure 0",
+  "looked_at": false
+ },
+ {
+  "page": 52,
+  "row": 2,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the closing bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 57,
+  "row": 16,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "a closing bracket where both readers have an opening one",
+  "looked_at": false
+ },
+ {
+  "page": 65,
+  "row": 14,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the closing bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 114,
+  "row": 4,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the opening bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 118,
+  "row": 2,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the closing bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 118,
+  "row": 3,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the closing bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 118,
+  "row": 10,
+  "kind": "unbalanced or garbled as typed",
+  "seen": "the closing bracket is missing",
+  "looked_at": false
+ },
+ {
+  "page": 5,
+  "row": 22,
+  "kind": "another way of typing the same ink",
+  "seen": "a bare bar of negation",
+  "looked_at": false
+ },
+ {
+  "page": 22,
+  "row": 11,
+  "kind": "another way of typing the same ink",
+  "seen": "the ink has dots for the first part, which the transcription writes out",
+  "looked_at": true
+ },
+ {
+  "page": 26,
+  "row": 6,
+  "kind": "another way of typing the same ink",
+  "seen": "the transcription underlines a premise; the readers do not type the line",
+  "looked_at": false
+ },
+ {
+  "page": 31,
+  "row": 27,
+  "kind": "another way of typing the same ink",
+  "seen": "the transcription underlines a premise; the readers do not type the line",
+  "looked_at": false
+ },
+ {
+  "page": 32,
+  "row": 8,
+  "kind": "another way of typing the same ink",
+  "seen": "the transcription underlines a premise; the readers do not type the line",
+  "looked_at": false
+ },
+ {
+  "page": 32,
+  "row": 13,
+  "kind": "another way of typing the same ink",
+  "seen": "the transcription underlines a premise; the readers do not type the line",
+  "looked_at": false
+ },
+ {
+  "page": 32,
+  "row": 25,
+  "kind": "another way of typing the same ink",
+  "seen": "the transcription underlines a premise; the readers do not type the line",
+  "looked_at": false
+ },
+ {
+  "page": 63,
+  "row": 5,
+  "kind": "another way of typing the same ink",
+  "seen": "the readers type premise and conclusion as a fraction; the transcription underlines the premise",
+  "looked_at": false
+ },
+ {
+  "page": 44,
+  "row": 26,
+  "kind": "another way of typing the same ink",
+  "seen": "bars over B and over A; the long line above is the stroke of the inference, which the transcription types as a bar over the whole (as on row 31 of the page)",
+  "looked_at": true
+ },
+ {
+  "page": 123,
+  "row": 15,
+  "kind": "another way of typing the same ink",
+  "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
+  "looked_at": false
+ },
+ {
+  "page": 123,
+  "row": 16,
+  "kind": "another way of typing the same ink",
+  "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
+  "looked_at": false
+ },
+ {
+  "page": 123,
+  "row": 17,
+  "kind": "another way of typing the same ink",
+  "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
+  "looked_at": false
+ },
+ {
+  "page": 23,
+  "row": 16,
+  "kind": "not decided from the photograph",
+  "seen": "the indices of the last two letters are hard to tell; an opening bracket stands before the first letter",
+  "looked_at": true
+ },
+ {
+  "page": 39,
+  "row": 4,
+  "kind": "not decided from the photograph",
+  "seen": "no arrow stands before the term in this row; it may belong to the row beside it",
+  "looked_at": true
+ },
+ {
+  "page": 51,
+  "row": 27,
+  "kind": "not decided from the photograph",
+  "seen": "the six small letters in the brackets: a or u",
+  "looked_at": true
+ },
+ {
+  "page": 60,
+  "row": 17,
+  "kind": "not decided from the photograph",
+  "seen": "the first letter is written over another",
+  "looked_at": true
+ },
+ {
+  "page": 88,
+  "row": 12,
+  "kind": "not decided from the photograph",
+  "seen": "to my eye a small phi, not a psi; both readers typed a capital Phi",
+  "looked_at": true
+ },
+ {
+  "page": 119,
+  "row": 9,
+  "kind": "not decided from the photograph",
+  "seen": "a long line above the formula: a bar over the whole, or the stroke of an inference",
+  "looked_at": true
+ }
+]

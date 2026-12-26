@@ -1,0 +1,4 @@
+r05	formula	2	$(X)X \to A \& B$	94	
+r09	formula	1	$(X)(Y)(X \& Y) \to A$	92	first X small, could be x
+r11	formula	1	$\to (Ex)(A(x) \& \overline{A(x)})$	92	
+r20	formula	1	$\overline{(EX)}(EY)\mathfrak{A}(X,Y) \sim (X)(Y)\overline{\mathfrak{A}(X,Y)}$	92	first bar over the first quantifier only

@@ -1,0 +1,6 @@
+r10	formula	1	$(x)(y)(A(x,y) \sim B(y,x))$	95	
+r11	formula	1	$(x)(y)(B(x,y) \sim A(x))$	95	
+r15	formula	1	$\mathfrak{Eind}._{x y} A(x,y)$	82	a colon follows at some distance; no comma seen in the index
+r16	formula	1	$\mathfrak{Umkeind}._{x,y} A(x,y) \sim \mathfrak{Eind}._{x,y} A(x,y) \& \mathfrak{Eind}_{x,y} A(y,x)$	80	the last A(y,x) is crowded at the edge of the page
+r17	formula	1	$\mathfrak{Eind}_{x,y} A(x,y) \& (x)(Ey)A(x,y)$	88	
+r18	formula	1	$\sim f_{(x,y)} A(x,y)$	60	the sign before the index is a tall crossed stroke with a hook, f or a German \mathfrak{f}

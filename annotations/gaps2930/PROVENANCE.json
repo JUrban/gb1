@@ -13,10 +13,12 @@
    "second_formula_reader": "config/formula_reader.md",
    "letter_judge": "config/letter_judge_blind.md",
    "third_formula_reader": "config/formula_reader.md, on a run folder of `gaps2930.py third-run` (the rows that held a doubtful formula, given with marks only)",
-   "translator_of_changed_rows": "transcription/TRANSLATION_GUIDE.md; the rows as `gaps2930.FOR_MT` gives them"
+   "translator_of_changed_rows": "transcription/TRANSLATION_GUIDE.md; the rows as `gaps2930.FOR_MT` gives them",
+   "second_reader_of_transcribed_rows": "config/formula_reader.md, on a run folder of `gaps2930.py third-recheck` (marks only, no formula of a row under test in the context)"
   },
   "third_formula_reader": "claude-sonnet-5-6",
-  "translator_of_changed_rows": "claude-sonnet-5-6"
+  "translator_of_changed_rows": "claude-sonnet-5-6",
+  "second_reader_of_transcribed_rows": "claude-opus-5-6"
  },
  "first_reading": {
   "model": "A1 (models/f2_joint_a1_p1r6z_s1), then text pass and look-again pass of 25 Dec 2026",
@@ -44,9 +46,10 @@
   "formulas_second (claude-sonnet-5-6)": 2813257,
   "letters_third (claude-opus-5-6)": 104569,
   "formulas_third (claude-sonnet-5-6)": 1152685,
-  "english_of_changed_rows (claude-sonnet-5-6)": 36087
+  "english_of_changed_rows (claude-sonnet-5-6)": 36087,
+  "transcribed_rows_second_reader (claude-opus-5-6)": 122514
  },
- "tokens_total": 7266997,
+ "tokens_total": 7389511,
  "measured": {
   "report": "reports/gaps2930.md; notebook entries of 26 Dec 2026",
   "lists": {
@@ -147,6 +150,40 @@
   "english_of_changed_rows": {
    "rows": 36,
    "passed_the_structural_check": 36
+  },
+  "transcribed_rows_read_blind": {
+   "rows_given_to_the_first_reader": 241,
+   "rows_scored": 223,
+   "rows_left_out_marks_do_not_match": 18,
+   "first_reader_four_or_more_symbols": {
+    "as_the_transcription": 178,
+    "otherwise": 65
+   },
+   "first_reader_one_to_three_symbols": {
+    "as_the_transcription": 23,
+    "otherwise": 1
+   },
+   "second_reader": {
+    "rows": 128,
+    "where_the_first_had_the_transcription_s": {
+     "the_transcription_s": 71,
+     "another": 2
+    },
+    "where_the_first_typed_otherwise": {
+     "the_first_reader_s": 45,
+     "the_transcription_s": 14,
+     "a_third_formula": 6
+    }
+   },
+   "the_45_agreed_places": {
+    "photograph_has_the_readers_formula": 15,
+    "unbalanced_or_garbled_as_typed_photograph_not_looked_at": 12,
+    "another_way_of_typing": 12,
+    "looked_at_and_not_decided": 6,
+    "photograph_has_the_transcription_s": 0
+   },
+   "list": "notes/transcription_doubts.md; annotations/gaps2930/transcription_formulas.json; block G of 29 pages",
+   "the_transcription_is_not_changed": true
   }
  },
  "reader_sessions": [
@@ -937,6 +974,18 @@
    "tool_calls": 4,
    "paths_outside_its_folder": "none",
    "session": "afdd5ba39db1ea717"
+  },
+  {
+   "reader": "recheck/o01",
+   "stage": "transcribed_rows_second_reader",
+   "model": "claude-opus-5-6",
+   "rows": 128,
+   "pages": 50,
+   "tokens": 122514,
+   "tool_calls": 291,
+   "paths_outside_its_folder": "none",
+   "session": "a7626e437f643ec91",
+   "run_folder": "data/gaps2930/G4"
   }
  ],
  "files": {
@@ -1035,7 +1084,8 @@
   "p121.json": "57b1968557dd720a00597dca875549d67c267a2b53c6dc93dfc24c20386fb991",
   "p122.json": "f926c60849ecbb09cb7b008318ff7ebe733fcf25a1773187a29c6634f1331100",
   "p124.json": "6756dd144376493c891a653e974558551ba441d5b348148dc5283d17e016fd1d",
-  "p125.json": "348d444db0ebdd3729fd157355efd441a4916e842a70f0cfeff39150956e362f"
+  "p125.json": "348d444db0ebdd3729fd157355efd441a4916e842a70f0cfeff39150956e362f",
+  "transcription_formulas.json": "1eb7c0f684fc6992b3e52e650be4392ecdc07a5eb12b636bd11d5f41b622acc0"
  },
- "answers": "answers/<batch>/<reader>/pageNNN.edits.tsv and notes.md (pilot, wave1, wave2); answers/letters/j1, j2 with KEY.json; answers/third/t01..t05 (the third readers' lists; they also hold these readers' formulas for 241 transcribed rows, see the search for slips in the report), answers/third/rows.json (the rows given), third_readings.json (the three readings of every doubtful formula), kept_doubtful.json; answers/english/rows.tsv, english.tsv"
+ "answers": "answers/<batch>/<reader>/pageNNN.edits.tsv and notes.md (pilot, wave1, wave2); answers/letters/j1, j2 with KEY.json; answers/third/t01..t05 (the third readers' lists; they also hold these readers' formulas for 241 transcribed rows, see the search for slips in the report), answers/third/rows.json (the rows given), third_readings.json (the three readings of every doubtful formula), kept_doubtful.json; answers/english/rows.tsv, english.tsv; answers/recheck/o01 (the second reader of the transcribed rows), answers/recheck/rows.json, looked_at.json; answers/third/differing.json"
 }

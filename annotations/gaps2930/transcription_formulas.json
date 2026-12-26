@@ -1,0 +1,459 @@
+{
+ "readers": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "rows_read": 241,
+ "places": [
+  {
+   "page": 5,
+   "row": 22,
+   "transcription": "\\&, \\lor,  \\rightarrow , \\stackrel{\\textstyle -}{\\ }",
+   "first": "$\\&, \\lor, \\to, ^-$",
+   "second": "$\\&, \\lor, \\to, ^-$",
+   "kind": "another way of typing the same ink",
+   "seen": "a bare bar of negation",
+   "looked_at": false
+  },
+  {
+   "page": 6,
+   "row": 12,
+   "transcription": "(A\\,\\&\\,B)\\lor C)",
+   "first": "$(A \\& B) \\lor C$",
+   "second": "$(A \\& B) \\lor C$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "a closing bracket too many",
+   "looked_at": false
+  },
+  {
+   "page": 10,
+   "row": 12,
+   "transcription": "\\overline{A}\\lor B)\\,\\&\\,(C \\lor \\overline{C})",
+   "first": "$\\overline{A} \\lor B \\lor (C \\& \\overline{C})$",
+   "second": "$\\overline{A} \\lor B \\lor (C \\& \\overline{C})$",
+   "kind": "photograph: the readers' formula",
+   "seen": "∨ before the bracket and & inside it; a bracket after B is struck out",
+   "looked_at": true
+  },
+  {
+   "page": 10,
+   "row": 17,
+   "transcription": "A\\underbrace{\\lor B)\\,\\&\\,(A \\lor \\overline{B})\\,\\&\\,(\\overline{A} \\lor \\overline{B}})",
+   "first": "$(A \\lor B) \\& (A \\lor \\overline{B}) \\& (\\overline{A} \\lor \\overline{B})$",
+   "second": "$(A \\lor B) \\& (A \\lor \\overline{B}) \\& (\\overline{A} \\lor \\overline{B})$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the opening bracket is missing (the brace under the formula is the transcription's)",
+   "looked_at": false
+  },
+  {
+   "page": 16,
+   "row": 13,
+   "transcription": "A  \\rightarrow  \\overline{A}  \\rightarrow  B)",
+   "first": "$A \\to (\\overline{A} \\to B)$",
+   "second": "$A \\to (\\overline{A} \\to B)$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the opening bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 22,
+   "row": 11,
+   "transcription": "(A \\sim B) \\rightarrow  (B  \\rightarrow  A)",
+   "first": "$\\dots \\to (B \\to A)$",
+   "second": "$\\dots \\to (B \\to A)$",
+   "kind": "another way of typing the same ink",
+   "seen": "the ink has dots for the first part, which the transcription writes out",
+   "looked_at": true
+  },
+  {
+   "page": 22,
+   "row": 12,
+   "transcription": "(A  \\rightarrow  B)  \\rightarrow  ((B  \\rightarrow  A)  \\rightarrow  (A \\sim C))",
+   "first": "$(A \\to B) \\to ((B \\to A) \\to (A \\sim B))$",
+   "second": "$(A \\to B) \\to ((B \\to A) \\to (A \\sim B))$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the last letter is B",
+   "looked_at": true
+  },
+  {
+   "page": 23,
+   "row": 16,
+   "transcription": " \\mathfrak P _1  \\rightarrow  ( \\mathfrak P _2  \\rightarrow  \\dots  \\rightarrow  ( \\mathfrak P _t  \\rightarrow   \\mathfrak P _k)",
+   "first": "$(\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to \\dots \\to (\\mathfrak{P}_k \\to \\mathfrak{P}_h)$",
+   "second": "$(\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to \\dots \\to (\\mathfrak{P}_k \\to \\mathfrak{P}_h)$",
+   "kind": "not decided from the photograph",
+   "seen": "the indices of the last two letters are hard to tell; an opening bracket stands before the first letter",
+   "looked_at": true
+  },
+  {
+   "page": 26,
+   "row": 6,
+   "transcription": "\\underline{ \\mathfrak B   \\rightarrow   \\mathfrak C }",
+   "first": "$\\mathfrak{B} \\to \\mathfrak{C}$",
+   "second": "$\\mathfrak{B} \\to \\mathfrak{C}$",
+   "kind": "another way of typing the same ink",
+   "seen": "the transcription underlines a premise; the readers do not type the line",
+   "looked_at": false
+  },
+  {
+   "page": 26,
+   "row": 12,
+   "transcription": "\\underline{\\overline{A}  \\rightarrow  \\overline{\\overline{A}})  \\rightarrow  \\overline{\\overline{A}}}",
+   "first": "$(\\overline{A} \\to \\overline{\\overline{A}}) \\to \\overline{\\overline{A}}$",
+   "second": "$(\\overline{A} \\to \\overline{\\overline{A}}) \\to \\overline{\\overline{A}}$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the opening bracket is missing (the underline is the transcription's mark for a premise)",
+   "looked_at": false
+  },
+  {
+   "page": 28,
+   "row": 3,
+   "transcription": "A  \\rightarrow  (B  \\rightarrow  A \\lor B)",
+   "first": "$A \\to (B \\to A \\& B)$",
+   "second": "$A \\to (B \\to A \\& B)$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the sign between A and B is &",
+   "looked_at": true
+  },
+  {
+   "page": 31,
+   "row": 27,
+   "transcription": "\\underline{ r\\,s\\,t\\,u  \\rightarrow  v}",
+   "first": "$r\\,s\\,t\\,u \\to v$",
+   "second": "$rstu \\to v$",
+   "kind": "another way of typing the same ink",
+   "seen": "the transcription underlines a premise; the readers do not type the line",
+   "looked_at": false
+  },
+  {
+   "page": 32,
+   "row": 8,
+   "transcription": "\\underline{ r\\,e\\,f  \\rightarrow  t}",
+   "first": "$r\\,e\\,f \\to t$",
+   "second": "$ref \\to t$",
+   "kind": "another way of typing the same ink",
+   "seen": "the transcription underlines a premise; the readers do not type the line",
+   "looked_at": false
+  },
+  {
+   "page": 32,
+   "row": 13,
+   "transcription": "\\underline{ r\\,s\\,t\\,u  \\rightarrow  v}",
+   "first": "$r\\,s\\,t\\,u \\to v$",
+   "second": "$rstu \\to v$",
+   "kind": "another way of typing the same ink",
+   "seen": "the transcription underlines a premise; the readers do not type the line",
+   "looked_at": false
+  },
+  {
+   "page": 32,
+   "row": 25,
+   "transcription": "\\underline{ a\\,b  \\rightarrow  c}",
+   "first": "$a\\,b \\to c$",
+   "second": "$ab \\to c$",
+   "kind": "another way of typing the same ink",
+   "seen": "the transcription underlines a premise; the readers do not type the line",
+   "looked_at": false
+  },
+  {
+   "page": 38,
+   "row": 1,
+   "transcription": "a_o,a_1\\,a_2,a_3 \\dots",
+   "first": "$a_0, a_1 a_2, a_3 \\dots$",
+   "second": "$a_0, a_1 \\ a_2, a_3 \\dots$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the letter o as an index where both readers have the figure 0",
+   "looked_at": false
+  },
+  {
+   "page": 39,
+   "row": 4,
+   "transcription": " \\rightarrow  a_k",
+   "first": "$a_k$",
+   "second": "$a_k$",
+   "kind": "not decided from the photograph",
+   "seen": "no arrow stands before the term in this row; it may belong to the row beside it",
+   "looked_at": true
+  },
+  {
+   "page": 44,
+   "row": 26,
+   "transcription": "\\overline{\\overline{B}  \\rightarrow  \\overline{A}}",
+   "first": "$\\overline{B} \\to \\overline{A}$",
+   "second": "$\\overline{B} \\to \\overline{A}$",
+   "kind": "another way of typing the same ink",
+   "seen": "bars over B and over A; the long line above is the stroke of the inference, which the transcription types as a bar over the whole (as on row 31 of the page)",
+   "looked_at": true
+  },
+  {
+   "page": 51,
+   "row": 27,
+   "transcription": "(f(a) + g(a))(f(a) - g(a)) = f^2(a) - g^2(a)",
+   "first": "$(f(u) + g(u))(f(u) - g(u)) = f^2(u) - g^2(u)$",
+   "second": "$(f(u) + g(u))(f(u) - g(u)) = f^2(u) - g^2(u)$",
+   "kind": "not decided from the photograph",
+   "seen": "the six small letters in the brackets: a or u",
+   "looked_at": true
+  },
+  {
+   "page": 52,
+   "row": 2,
+   "transcription": "A, A(a), A(a,b,",
+   "first": "$A, A(a), A(a, b)$",
+   "second": "$A, A(a), A(a,b)$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the closing bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 53,
+   "row": 1,
+   "transcription": "(A  \\rightarrow  B)  \\rightarrow  (\\overline{B}  \\rightarrow  \\overline{A(a)})",
+   "first": "$(A \\to B) \\to (\\overline{B} \\to \\overline{A})$",
+   "second": "$(A \\to B) \\to (\\overline{B} \\to \\overline{A})$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the last term is A under a bar, without (a)",
+   "looked_at": true
+  },
+  {
+   "page": 53,
+   "row": 3,
+   "transcription": "(A(a)  \\rightarrow  B(a))  \\rightarrow  (\\overline{B(a)}  \\rightarrow  \\overline{A})",
+   "first": "$(A(a) \\to B(a)) \\to (\\overline{B(a)} \\to \\overline{A(a)})$",
+   "second": "$(A(a) \\to B(a)) \\to (\\overline{B(a)} \\to \\overline{A(a)})$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the last term is A(a) under one bar; the endings of rows 1 and 3 are exchanged in the transcription",
+   "looked_at": true
+  },
+  {
+   "page": 57,
+   "row": 16,
+   "transcription": "A)r) \\ : \\ r = c",
+   "first": "$A(r) : r = c$",
+   "second": "$A(r) : r = c$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "a closing bracket where both readers have an opening one",
+   "looked_at": false
+  },
+  {
+   "page": 60,
+   "row": 5,
+   "transcription": "(x)(Ex)(x < y)",
+   "first": "$(x)(Ey)(x < y)$",
+   "second": "$(x)(Ey)(x < y)$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the second quantifier is (Ey)",
+   "looked_at": true
+  },
+  {
+   "page": 60,
+   "row": 17,
+   "transcription": "c = 0  \\rightarrow  (Ex)(x = 0)",
+   "first": "$a = 0 \\to (Ex)(x = 0)$",
+   "second": "$a = 0 \\to (Ex)(x = 0)$",
+   "kind": "not decided from the photograph",
+   "seen": "the first letter is written over another",
+   "looked_at": true
+  },
+  {
+   "page": 63,
+   "row": 5,
+   "transcription": "\\underline{ \\mathfrak A   \\rightarrow   \\mathfrak B }",
+   "first": "$\\frac{\\mathfrak{A} \\to \\mathfrak{B}}{\\mathfrak{B}}$",
+   "second": "$\\frac{\\mathfrak{A} \\to \\mathfrak{B}}{\\mathfrak{B}}$",
+   "kind": "another way of typing the same ink",
+   "seen": "the readers type premise and conclusion as a fraction; the transcription underlines the premise",
+   "looked_at": false
+  },
+  {
+   "page": 65,
+   "row": 14,
+   "transcription": "(\\overline{ \\mathfrak A } \\lor  \\mathfrak B ) \\& (\\overline{ \\mathfrak B } \\lor  \\mathfrak A ",
+   "first": "$(\\overline{\\mathfrak{A}} \\lor \\mathfrak{B}) \\& (\\overline{\\mathfrak{B}} \\lor \\mathfrak{A})$",
+   "second": "$(\\overline{\\mathfrak{A}} \\lor \\mathfrak{B}) \\& (\\overline{\\mathfrak{B}} \\lor \\mathfrak{A})$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the closing bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 66,
+   "row": 14,
+   "transcription": "(y)A(y)  \\rightarrow  A(c)",
+   "first": "$(y) A(y) \\to A(b)$",
+   "second": "$(y)A(y) \\to A(b)$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the argument is b",
+   "looked_at": true
+  },
+  {
+   "page": 81,
+   "row": 17,
+   "transcription": "\\,\\&\\,{\\it Inc}(x,u)\\,\\&\\,{\\it Inc}(y,u)  \\rightarrow  z = u",
+   "first": "$\\& {\\it Inc}(x,u) \\& {\\it Inc}(y,u) \\to z = u)$",
+   "second": "$\\& {\\it Inc}(x,u) \\& {\\it Inc}(y,u) \\to z = u)$",
+   "kind": "photograph: the readers' formula",
+   "seen": "a closing bracket after u",
+   "looked_at": true
+  },
+  {
+   "page": 88,
+   "row": 12,
+   "transcription": "\\psi(a)",
+   "first": "$\\Phi(a)$",
+   "second": "$\\Phi(a)$",
+   "kind": "not decided from the photograph",
+   "seen": "to my eye a small phi, not a psi; both readers typed a capital Phi",
+   "looked_at": true
+  },
+  {
+   "page": 114,
+   "row": 4,
+   "transcription": "x)A(x)  \\rightarrow  A(a)",
+   "first": "$(x) A(x) \\to A(a)$",
+   "second": "$(x)A(x) \\to A(a)$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the opening bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 117,
+   "row": 19,
+   "transcription": "Z(a)\\,\\&\\, Sq(a,b)  \\rightarrow  Z(b))",
+   "first": "$Z(a) \\& Sq(a,b) \\to Z(b)$",
+   "second": "$Z(a) \\& Sq(a,b) \\to Z(b)$",
+   "kind": "photograph: the readers' formula",
+   "seen": "one closing bracket after b, then a full stop",
+   "looked_at": true
+  },
+  {
+   "page": 118,
+   "row": 2,
+   "transcription": "(x)(A(x) \\lor \\overline{A(x)}",
+   "first": "$(x)(A(x) \\vee \\overline{A(x)})$",
+   "second": "$(x)(A(x) \\lor \\overline{A(x)})$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the closing bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 118,
+   "row": 3,
+   "transcription": "(X)(x)(X(x) \\lor \\overline{X(x)}",
+   "first": "$(X)(x)(X(x) \\vee \\overline{X(x)})$",
+   "second": "$(X)(x)(X(x) \\lor \\overline{X(x)})$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the closing bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 118,
+   "row": 8,
+   "transcription": "(y)A(y)  \\rightarrow  (EX)(x)X(x)",
+   "first": "$(y) A(y) \\to (EX)(y) X(y)$",
+   "second": "$(y)A(y) \\to (EX)(y)X(y)$",
+   "kind": "photograph: the readers' formula",
+   "seen": "(y) X(y) after (EX)",
+   "looked_at": true
+  },
+  {
+   "page": 118,
+   "row": 10,
+   "transcription": "(y)(A(y) \\lor \\overline{A(y)}",
+   "first": "$(y)(A(y) \\vee \\overline{A(y)})$",
+   "second": "$(y)(A(y) \\lor \\overline{A(y)})$",
+   "kind": "unbalanced or garbled as typed",
+   "seen": "the closing bracket is missing",
+   "looked_at": false
+  },
+  {
+   "page": 119,
+   "row": 9,
+   "transcription": "\\overline{(X)(Y)(X\\,\\&\\,Y)  \\rightarrow  A}",
+   "first": "$(X)(Y)(X \\& Y) \\to A$",
+   "second": "$(X)(Y)(X \\& Y) \\to A$",
+   "kind": "not decided from the photograph",
+   "seen": "a long line above the formula: a bar over the whole, or the stroke of an inference",
+   "looked_at": true
+  },
+  {
+   "page": 119,
+   "row": 11,
+   "transcription": " \\rightarrow  (Ex)(A(x) \\lor \\overline{A(x)})",
+   "first": "$\\to (Ex)(A(x) \\& \\overline{A(x)})$",
+   "second": "$\\to (Ex)(A(x) \\& \\overline{A(x)})$",
+   "kind": "photograph: the readers' formula",
+   "seen": "the sign between the two terms is & (cramped)",
+   "looked_at": true
+  },
+  {
+   "page": 120,
+   "row": 3,
+   "transcription": "(X)(EY)(x)(\\overline{X(x)} \\lor \\overline{Y(x)}) \\,\\&\\,(X(a) \\o9r Y(a))",
+   "first": "$(X)(EY)(x)((\\overline{X(x)} \\vee \\overline{Y(x)}) \\& (X(x) \\vee Y(x)))$",
+   "second": "$(X)(EY)(x)((\\overline{X(x)} \\lor \\overline{Y(x)}) \\& (X(x) \\lor Y(x)))$",
+   "kind": "photograph: the readers' formula",
+   "seen": "x in both last terms and ∨ between them, two opening brackets after (x); the transcription has a garbled command there",
+   "looked_at": true
+  },
+  {
+   "page": 120,
+   "row": 12,
+   "transcription": "\\&\\,(x)(Ey)Y(x,y))]",
+   "first": "$\\& (x)(Ey)Y(x,y)]$",
+   "second": "$\\& (x)(Ey)Y(x,y)]$",
+   "kind": "photograph: the readers' formula",
+   "seen": "one closing bracket before the square bracket",
+   "looked_at": true
+  },
+  {
+   "page": 123,
+   "row": 10,
+   "transcription": "(x)(y)(A(x,y) \\sim B(x,y))",
+   "first": "$(x)(y)(A(x,y) \\sim B(y,x))$",
+   "second": "$(x)(y)(A(x,y) \\sim B(y,x))$",
+   "kind": "photograph: the readers' formula",
+   "seen": "B(y, x)",
+   "looked_at": true
+  },
+  {
+   "page": 123,
+   "row": 11,
+   "transcription": "(x)(y)(ABx,y) \\sim A(x,y))",
+   "first": "$(x)(y)(B(x,y) \\sim A(x))$",
+   "second": "$(x)(y)(B(x,y) \\sim A(x))$",
+   "kind": "photograph: the readers' formula",
+   "seen": "B(x,y) ∼ A(x); the transcription's (ABx,y) is garbled",
+   "looked_at": true
+  },
+  {
+   "page": 123,
+   "row": 15,
+   "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)",
+   "first": "$\\mathfrak{Eind}._{x,y} A(x,y):$",
+   "second": "$\\mathfrak{Eind}._{x y} A(x,y)$",
+   "kind": "another way of typing the same ink",
+   "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
+   "looked_at": false
+  },
+  {
+   "page": 123,
+   "row": 16,
+   "transcription": " \\mathfrak U  \\mathfrak m  \\mathfrak k  \\mathfrak e  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y) \\sim  \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\, \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(y,x)",
+   "first": "$\\mathfrak{Umkeind}._{x,y} A(x,y) \\sim \\mathfrak{Eind}._{x,y} A(x,y) \\& \\mathfrak{Eind}_{x,y} A(y,x)$",
+   "second": "$\\mathfrak{Umkeind}._{x,y} A(x,y) \\sim \\mathfrak{Eind}._{x,y} A(x,y) \\& \\mathfrak{Eind}_{x,y} A(y,x)$",
+   "kind": "another way of typing the same ink",
+   "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
+   "looked_at": false
+  },
+  {
+   "page": 123,
+   "row": 17,
+   "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\,(x)(Ey)A(x,y)",
+   "first": "$\\mathfrak{Eind}_{x,y} A(x,y) \\& (x)(Ey) A(x,y)$",
+   "second": "$\\mathfrak{Eind}_{x,y} A(x,y) \\& (x)(Ey)A(x,y)$",
+   "kind": "another way of typing the same ink",
+   "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
+   "looked_at": false
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+r03	formula	1	$(X)(EY)(x)((\overline{X(x)} \lor \overline{Y(x)}) \& (X(x) \lor Y(x)))$	88	the two opening brackets run together; the first closing bracket written heavily over something
+r12	formula	1	$\& (x)(Ey)Y(x,y)]$	94	the square bracket closes one opened in r10

@@ -1,0 +1,4 @@
+r14	formula	1	$(A \to (B \to C)) \to ((A \to B) \to (A \to C))$	95	
+r15	formula	1	$(\overline{A} \to \overline{B}) \to (B \to A)$	96	
+r17	formula	1	$A \to (B \to A)$	97	
+r18	formula	1	$(A \to B) \to ((B \to C) \to (A \to C))$	96	
