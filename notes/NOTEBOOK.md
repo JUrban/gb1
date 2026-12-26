@@ -10955,3 +10955,47 @@ letter, the weakness of this second reader that was known from the eight 1929/30
 stays, described as what it is.
 
 Tokens of this step: Sonnet 276,030, Opus 41,589.
+
+## The rows of the 1929/30 manuscript that nobody has transcribed: 1,310, and the later chain stages were never run on them.  Plan and pilot (26 Dec 2026, 02:01; before any reader)
+
+*What I found when I counted.*  The edition of the main manuscript has 2,650 text rows.  The expert
+transcribed 1,340.  The other **1,310 rows on 97 pages** are 635 rows of shorthand (the edition
+shows the three-reader chain's reading, with `¤` at 645 formulas) and **675 rows that hold only
+formulas**, which the edition shows as "formula, not transcribed" with at most a rough note from
+the alignment.  The stages built afterwards on the 1927 notebook (a second pass against the
+photograph that also types every formula, a second independent reading of the formulas, the
+third look at letters) were run on 1927, on 1934 and on eight pages of this manuscript for
+measurement, and never on these rows.  Page 14 is an example: a page of derivations in clear
+ordinary writing, in the edition as sixteen unread rows.  The user's go-ahead for the remaining
+sources and an allowance of 20 Opus subagents came on 26 Dec.
+
+*How.*  `scripts/gaps2930.py run` makes a run folder from the edition's own data (its row
+numbers and frames, its reading of each U row, a bare mark for each F row), so that
+`collate.py packet / apply`, `formula_check.py` and `letters.py` work on it unchanged.  Two
+departures from the frozen chain, both forced by the material and both named in the provenance:
+no editor stage (the rows are scattered between transcribed rows), and the readers get
+`context.tsv`, the expert's transcription of the other rows of the page, with a paragraph in the
+brief saying what it is for and that the ink of their own rows decides.
+*Controls, hidden in the packets.*  On every page that is not a test page up to two transcribed
+rows with a formula are given to the readers as if they were untranscribed, and left out of the
+context: on pages of folds 0 to 2 with the reading the chain made of them blind, elsewhere with
+the expert's words in the form of a machine reading and a mark for each formula.  89 control rows
+(51 and 38).  `gaps2930.py score` counts them: words before and after the second pass, formulas
+symbol for symbol by what the second reader has.
+*Readers.*  Collator `claude-opus-5-6` (brief and prompt of the chain, plus the paragraph),
+second formula reader `claude-sonnet-5-6` (sheet and prompt of the chain).  24 packets of at most
+70 rows for the whole manuscript.
+
+*Pilot first:* two packets, pages 13, 14, 15, 16, 18 and 80 to 84 (109 rows, 15 controls, 13 of
+them with the blind reading).
+*Expected on the pilot's controls:* words, about 15 % wrong before (the blind chain's rate) and
+not more after; formulas of four or more symbols, the two readings the same at 70 to 85 %, and
+where they are the same, right at 90 % or more.  About 400,000 tokens.
+*Rule:* the full run goes ahead if the agreed formulas on the controls are right at 85 % or more
+and the tool logs are clean.  If the control rows have more word errors after the second pass
+than before, the collators' word changes are not taken into the edition and only the formulas
+are.  If the agreed formulas are right under 85 %, I stop and look at why before spending more.
+*Expected for the whole:* about 2.6 to 3.1 million Opus and 2.2 million Sonnet tokens.
+
+*Not covered, seen on page 14:* a row the expert transcribed in part (a heading typed, the
+formulas after it not) counts as transcribed and is not in this run.
