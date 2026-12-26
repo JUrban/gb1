@@ -219,3 +219,17 @@ def test_weak_entry_reads_the_fifth_column_of_the_first_table_line():
     assert SL.weak_entry(["stands\t90\t-\tyes\tnone\n"]) == 0
     assert SL.weak_entry(["stands\t90\t-\tyes\n"]) == 0
     assert SL.weak_entry(["no table here\n"]) is None
+
+
+def test_said_no_is_the_word_no_and_an_abstention_is_neither():
+    assert SL.said_no("no") and SL.said_no("No, the premise is missing") and SL.said_no(" no (see r17)")
+    assert not SL.said_no("not decided (a doubt, not used by the proof)") and not SL.said_no("not a step") and not SL.said_no("yes")
+    assert SL.said_neither("not decided") and SL.said_neither("unclear") and not SL.said_neither("yes, by K08") and not SL.said_neither("no")
+
+
+def test_mend_join_keeps_an_abstention_apart_from_a_mark():
+    rows = [["s1", "mended", "x"], ["s2", "mended", "y"]]
+    after = [["s1", "c", "cites", "not decided (a doubt)"], ["s2", "c", "cites", "no"], ["s3", "c", "cites", "not a step of the proof"]]
+    T = SL.mend_join(["s1", "s2"], rows, after)
+    assert T["second referee on a marked step: neither yes nor no"] == 1 and T["second referee on a marked step: marked again"] == 1
+    assert T["second referee: marks on steps that had none"] == 0 and T["second referee: steps entered as neither yes nor no"] == 2

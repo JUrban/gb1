@@ -2018,10 +2018,21 @@ def cmd_referee(a):
         print(f"{k}: {T[k]}")
 
 
+def said_no(v):
+    """A verdict field that says no: the word `no`.  `not decided` and `not a step` are no verdict (the adviser's
+    note 69-convergence: four such lines among 3,817 had been counted as marks while the test was `startswith("no")`)."""
+    return re.match(r"no\b", v.strip().lower()) is not None
+
+
+def said_neither(v):
+    """A verdict field that says neither yes nor no (an abstention: kept visible, counted apart)."""
+    return not said_no(v) and re.match(r"yes\b", v.strip().lower()) is None
+
+
 def _steps(f):
     """The lines of a referee's steps.tsv, and those entered as not following from what they cite."""
     st = [[y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f, encoding="utf-8", errors="replace") if l.count("\t") >= 3] if os.path.exists(f) else []
-    return st, [q for q in st if q[3].lower().startswith("no")]
+    return st, [q for q in st if said_no(q[3])]
 
 
 def cmd_falsemark(a):
@@ -2145,13 +2156,14 @@ def mend_join(marks, rows, after_steps=None):
         if after_steps is not None:
             lab2, _ = match_label(m, [q[0] for q in after_steps])       # one line under the label; else the lines `label / part` (mendref --labels)
             parts = [q for q in after_steps if q[0].strip() == lab2] if lab2 is not None else [q for q in after_steps if q[0].strip().startswith(m.strip() + " /")]
-            r = "step not in the second table" if not parts else "marked again" if any(q[3].lower().startswith("no") for q in parts) else "follows"
+            r = "step not in the second table" if not parts else "marked again" if any(said_no(q[3]) for q in parts) else "neither yes nor no" if any(said_neither(q[3]) for q in parts) else "follows"
             if lab2 is None and parts:
                 T["marked steps found in the second table as parts (label / part)"] += 1
             T[f"second referee on a marked step: {r}"] += 1; T[f"second referee on a step {kind or 'without an answer'}: {r}"] += 1
     T["lines of mend.tsv for other steps"] = sum(q[0].strip() not in used for q in rows)
     if after_steps is not None:
-        T["second referee: marks on steps that had none"] = sum(q[3].lower().startswith("no") and match_label(q[0], marks)[0] is None for q in after_steps)
+        T["second referee: marks on steps that had none"] = sum(said_no(q[3]) and match_label(q[0], marks)[0] is None for q in after_steps)
+        T["second referee: steps entered as neither yes nor no"] = sum(said_neither(q[3]) for q in after_steps)
     return T
 
 
@@ -2306,12 +2318,13 @@ def cmd_refscore(a):
         ok = bad = 0
         if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
             st = [l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3]
-            T[f"{g}: steps listed"] += len(st); T[f"{g}: steps said not to follow from what they cite"] += sum(q[3].strip().lower().startswith("no") for q in st)
+            T[f"{g}: steps listed"] += len(st); T[f"{g}: steps said not to follow from what they cite"] += sum(said_no(q[3]) for q in st)
+            T[f"{g}: steps entered as neither yes nor no"] += sum(said_neither(q[3]) for q in st)
             T[f"{g}: steps whose claim is entered as not true"] += sum(bool(re.match(r"no(?!t)", q[1].strip().lower())) for q in st)
-            marked = [q for q in st if q[3].strip().lower().startswith("no")]
+            marked = [q for q in st if said_no(q[3])]
             if any(len(q) >= 5 for q in st):            # the third brief: column 5 says whether the result of the item rests on the step
                 T[f"{g}: marked steps on which the result rests"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("yes") for q in marked)
-                T[f"{g}: marked steps on which the result does not rest"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("no") for q in marked)
+                T[f"{g}: marked steps on which the result does not rest"] += sum(len(q) >= 5 and said_no(q[4]) for q in marked)
                 T[f"{g}: steps on which the result is said to rest"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("yes") for q in st)
             if getattr(a, "show", False):
                 print(f"   {x['reader']}: marked " + "; ".join(f"[{q[0][:44]}]" + (f" rests: {q[4].strip()[:3]}" if len(q) >= 5 else "") for q in marked))
