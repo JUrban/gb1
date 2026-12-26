@@ -78,3 +78,27 @@ coverage. Give the paired page bootstrap interval for the main
 contrast using 10,000 draws and seed 4441. Treat it as descriptive.
 This analysis cannot establish a change in missing-region coverage.
 Do not use the outcome for the two private notebook comparisons.
+
+## Building the paired requests
+
+[Preparer](neighbours.py) · [Synthetic checks](test_neighbours.py)
+
+Start from a completed blind fold with its separate seal digest.
+Check settings and preserve the trained weight and training receipt
+digests. The preparer reads the projection only. It rejects even a
+single extra row field, any score on a beam entry or a non-printing
+character. Both prompts have to pass the same parser. Check
+the targets and the non-prompt parameters before hashing each
+initial request and possible retry. Alternate the first condition
+by page, beginning with full on the lowest page in each fold.
+
+The tests cover all 882 addresses using artificial optical rows and
+check unread rows, formula context, intact target alternatives,
+wrong folds, modified pages and accidental reference fields. The
+artificial page lengths do not stand for manuscript line counts.
+
+```bash
+(cd "$V" && python -B -m unittest -q test_neighbours test_fold_read)
+python -B "$V/neighbours.py" "$k" --source "$BLIND" --pin "$SEAL_SHA256" --plan "$PLAN"
+python -B "$V/neighbours.py" "$k" --source "$BLIND" --pin "$SEAL_SHA256" --plan "$PLAN" --verify
+```
