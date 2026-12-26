@@ -14298,3 +14298,109 @@ limit of H46 stands as written.  In either case the numbers go into the report b
 referees of (b) read a plant that a referee of the first brief has already passed; nothing of that is in their
 folder.  About 2.4 million tokens; the sum of all readers of the loop would then be about 68 million, inside
 the bound of 70 named to the user.  No reader is started after 15:00 UTC.
+
+## H47 result: the second brief names 7 of 8 errors of reason, the first brief 4 of the same 8; what decides it is the table, not the verdict (26 Dec 2026, 14:14)
+
+**What ran.**  6 writers, 22 referees (`data/loop/L7/ref2`: second brief on the eight proofs as handed in and
+on the eight plants; `data/loop/L7/ref1`: first brief on the six new plants).  The tool logs of all 28 agents
+show no path outside their folders.  Tokens as the completion notices count them: writers 234,397 (6), second
+brief on the true proofs 699,389 (8), on the plants 683,700 (8), first brief on the plants 513,819 (6);
+2,131,305 in all.  A referee of the second brief costs what one of the first costs (about 86,000 either way).
+I read the six new `flaw.tsv` before the referees of the plants were started: in each the claim of the changed
+step stays true in the proof and a situation is given in which all that the step now cites holds and the claim
+fails.  None was set aside.
+
+**Plants** (`refscore --rerun --show`; the comparison of labels is mine, from the pairs it prints).
+
+| | second brief | first brief |
+|---|---:|---:|
+| plants read | 8 | 6 |
+| the planted step is the step named in `referee.tsv` | 7 | 4 |
+| the verdict is not *stands* | 7 | 4 |
+| referees' own checks on my rerun, PASS / FAIL | 85 / 0 | 60 / 0 |
+
+Second brief: the step is named in t10x, t15x, t16x, t17x, t18x, t20x, t21x.  In t13x the referee names 4(a), a
+gap that the proof has with or without the plant (below), and enters the planted step only in its table.  The
+two sevens are not the same seven: t17x names the planted step and still writes *stands* ("a reason to write
+out, not a gap"), t13x writes *stands, with a gap* for another step.
+First brief: named in t10x, t15x, t16x, t21x; t17x and t20x come back *stands* with no step named.  The sentence
+of t20x says that the case "should add" what the plant took away and does not count it as a gap.
+On the six plants both briefs read: 6 against 4.  On all eight, with the two that referees of the first brief
+passed in H46 (t13x, t18x): 7 against 4; the second brief is ahead in three (t17x, t18x, t20x) and behind in
+none.
+
+**The true proofs under the second brief.**  *stands* 6, *stands, with a gap* 2, *does not stand* 0; the
+statement is the page's: yes 6, in part 2; checks of their own 89 PASS, 0 FAIL on my rerun.  The two gaps are
+t13 at 4(a) and t18 at C5: the same two proofs and the same two places that the referees of the first brief named
+in H46.  I read both.  4(a): the deduction theorem is stated for a calculus in which substitution is a rule, and
+as worded it fails there; it holds once substitution is kept to finished theorems, which is all the proof uses.
+C5: the least upper bound is claimed for any family of cuts and derived by the program for families numbered by
+numbers.  Both are gaps, both are closed in the referee's report in a few lines.
+
+**The table of steps** (my count over `steps.tsv`; not a registered measure).  True proofs: 173 steps listed, 9
+marked as not following from exactly what they cite, in 4 of the 8 proofs.  Plants: 145 listed, 13 marked, in 8
+of 8, **and the planted step is among the marked in 8 of 8** (in t13x as row 2.5, with what is missing).  The
+five other marks in the folders of the plants are 1.6 and 4(a) (t13x), 8 (t16x, which inherits 7), C3 and C5
+(t18x); four of them are marked in the table of the true proof as well.  The nine marks in the true proofs each
+say what is missing, and in each what is missing is in the proof or a line away (a case cited as an axiom's
+that is not one; a law used and not cited; cases computed where the general argument is wanted).  Three of the
+nine are not marked by the second referee of the same proof (2.8, F17, C2): at the edge the marks vary.  One
+claim is entered as not true (4(a), in both folders of t13).
+
+**Against the registration.**  First brief on the six new plants: expected 1 to 3, came 4.  The first brief is
+better at this kind than the two cases of H46 said.  Second brief on the eight: expected 5 to 7, came 7.  True
+proofs: none *does not stand* (as expected), a gap in 2 (expected 2 to 4), both real when read (expected at
+least half).
+
+**Decision.**  The rule asked for at least 5 of 8 (7), at least 2 more than the first brief on the six they share
+(6 against 4: the least the rule allows), and no true proof called *does not stand* (none).  **The second brief
+replaces the first as the brief of stage 9.**  What I take from the run is narrower than "a better referee":
+
+1. The two briefs do not differ much in what a referee sees.  They differ in what it must write down.  The
+   referee of the first brief on t20x saw the missing reason and wrote *stands*; the one of the second brief on
+   t17x named the step and wrote *stands*.  The verdict line is the wrong place to look for an error of reason.
+2. The table is the right place: the planted step is marked in 8 of 8, at a price of 9 marks in 173 steps of
+   true proofs, each with the line that mends it.  So stage 9 hands back two things: a verdict on the statement
+   (does it survive an independent search) and a list of steps to mend, and the scorer should count the second
+   from `steps.tsv`, not from the verdict.
+3. One run in each cell, eight proofs, one family writing plants, proofs and reports.  The margin on the shared
+   six is two.  The figure I would rest on is the 8 of 8 in the table together with 4 of 8 for the first brief's
+   verdict on the same eight plants.
+
+**What follows for the pipeline.**  `config/scholar_referee2.md` is the brief of stage 9; `refscore` already
+counts the marked steps; the report gets H47 beside H46.  Not done: the first reader is not yet given the marked
+steps to mend its proof (a tenth stage, and the first that would make the loop turn on proofs as it turns on
+readings).
+
+## H48 registered: the second brief on the hand proofs of the 1927 notebook and of the 1934 manuscript (26 Dec 2026, 14:14)
+
+**Why.**  H47 adopts the second brief on eight proofs of one manuscript.  The other two manuscripts have 14
+proofs that came back *proved by hand* in the agenda turn (1927: v07, v11, v14, v15, v16; 1934: w07 to w12, w15,
+w16, w17), each read once by a referee of the first brief (H46: 11 *stands*, 3 *stands, with a gap*: v07, w09,
+w10).  If the second brief is the brief of stage 9, these 14 should have its table of steps too, and the run
+says whether what H47 found on true proofs carries over: no invented refutation, few marks, the same gaps.
+
+**Design.**  One referee of the second brief for each of the 14, on the proof as handed in.  No plants: the
+bound of tokens leaves no room for writers and a second set of referees.  `referee NEXT DEST --only … --brief
+scholar_referee2.md`; folders `data/loop/L7/ref2_1927` and `data/ms1934/loop/L7/ref2` (the 1934 folder stays
+private; counts only here).  On the held-back blocks of 1927 I take counts and do not read the hand-ins.
+
+**Measure.**  `refscore --rerun`: verdicts, steps listed, steps marked as not following from what they cite,
+the referees' checks on my rerun; and, by a count of mine over the two `referee.tsv` of each proof, in how many
+of the three proofs with a gap under the first brief the second brief names a gap again.
+
+**Expectation.**  None *does not stand*.  *Stands, with a gap* in 2 to 5 of 14.  Marked steps about one in
+twenty (H47: 9 of 173), in about half of the proofs.  A gap again in at least 2 of the 3.  All checks pass on
+rerun.
+
+**Decision rule.**  The second brief is the brief of stage 9 for all three manuscripts unless a referee here
+writes *does not stand* and its counterexample does not rerun (then it invents, and the adoption is limited to
+what H47 showed).  A *does not stand* whose counterexample reruns is a result: the line of the table of results
+that the proof amended goes back to what it was (`nextscore --amend … --referee` with this folder).  If more
+than 15 in 100 steps are marked, the table is too noisy to be handed to the first reader as a list to mend, and
+only its verdict is used.
+
+**Known in advance.**  No control in this run; what it can show is the rate of marks and the stability of gaps,
+not that the marks are right.  About 1.3 million tokens; the sum of all readers of the loop would be about 69
+million, inside the bound of 70 named to the user.  These are the last readers of today (none is started after
+15:00 UTC).

@@ -12,7 +12,7 @@ the second-round folders are not exported.
 import json, os, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEST = os.path.join(HERE, "annotations", "scholar_loop")
+DEST = os.environ.get("SCHOLAR_PUBLISH_DEST") or os.path.join(HERE, "annotations", "scholar_loop")      # the variable: a trial run elsewhere
 MODEL = "claude-opus-5-6"
 D = "data/loop"
 
@@ -52,7 +52,7 @@ README = """# The scholar loop: what its readers wrote
 
 Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
 stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
-`notes/NOTEBOOK.md`, entries H35 to H46.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+`notes/NOTEBOOK.md`, entries H35 to H47.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
 tokens, sources).
 
     ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
@@ -70,7 +70,10 @@ tokens, sources).
     next/                  stage 8: one reader for each open matter of the table of results; results_amended.tsv
     referee/               stage 9: a referee for each proof of stage 8; folders ending in x were given a proof with an
                            error put in on purpose (flaw.tsv says which)
+    referee_second_brief/, referee_first_brief_on_the_same_plants/     H47: a brief that tests every step against
+                           what it cites, on errors made to order, beside the first brief on the same errors
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
+    ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
 **How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`).  A reading
 "shown in the ink" is that family's testimony and no more; the 1929/30 transcription is never changed, and every
@@ -161,6 +164,32 @@ def doubts_tables(dst, env):
     open(os.path.join(dst, "formula_doubts.tsv"), "w", encoding="utf-8").write("\n".join(out) + "\n")
     counts = "".join(f"{k}: {v}\n" for k, v in sorted(T.items()))
     open(os.path.join(dst, "formula_doubts_counts.txt"), "w").write(counts); print("formula doubts:\n" + counts, end="")
+    # what the readers of the agenda turn entered at the ink: asked from the table of results, a further reading by the same family
+    nx = P(f"{D}/L6/next/r2930"); T = collections.Counter()
+    out = ["# Readings entered by the readers of the agenda turn (stage 8) on pages of 1929/30: asked from the table of results.  Made by scripts/scholar_publish.py.",
+           "# page, token, layer of the row (T transcribed, M machine reading), change / doubt / open / keep, reading, certainty, reader, kind of its item, what it says of the ink, what it says of the argument"]
+    marks = {}
+    for x in json.load(open(f"{nx}/readers/index.json")) if os.path.exists(f"{nx}/readers/index.json") else []:
+        f = f"{nx}/readers/{x['reader']}/changes.tsv"
+        for l in open(f, encoding="utf-8", errors="replace") if os.path.exists(f) else []:
+            c = [y.strip() for y in l.rstrip("\n").split("\t")]
+            if len(c) < 5 or c[2] not in ("change", "doubt", "open", "keep") or not re.search(r"\d", c[0]):
+                continue
+            pg = int(re.search(r"\d+", c[0]).group()); c += ["-"] * (7 - len(c))
+            if pg not in marks:                     # the layer of every row of the page, from the reader's own copy of the page text
+                marks[pg] = {}
+                for u in x["units"]:
+                    t = f"{nx}/readers/{x['reader']}/units/{u}/page{pg:03d}/text.md"
+                    for ln in open(t, encoding="utf-8", errors="replace") if os.path.exists(t) else []:
+                        m = re.match(r"\s*(r\d+)\s*\|\s*([TMU])\s*\|", ln)
+                        if m:
+                            marks[pg][m.group(1)] = m.group(2)
+            lay = marks[pg].get(c[1].split(".")[0], "?")
+            T["places entered"] += 1; T[f"{c[2]}, on a row of layer {lay}"] += 1; T[f"by a reader of an item of kind {x['kind']}"] += 1
+            out.append("\t".join([f"{pg:03d}", c[1], lay, c[2], c[3], c[4], x["reader"], x["kind"], c[5], c[6]]))
+    open(os.path.join(dst, "agenda_doubts.tsv"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+    counts = "".join(f"{k}: {v}\n" for k, v in sorted(T.items()))
+    open(os.path.join(dst, "agenda_doubts_counts.txt"), "w").write(counts); print("agenda doubts:\n" + counts, end="")
 
 
 def main():
@@ -238,15 +267,19 @@ def main():
         prov(dst, manuscript=ms, stage="next: one reader for each open matter of the table of results", brief="config/scholar_next.md", registered_and_reported="H45",
              readers=len(rows) - 1, readers_had="the item with the lines of the tables it cites, the ledger readers' folders of at most two units (pages, photographs, first reader, ledger, programs), the account, a checker",
              sources=[nx], tokens=tokens.get(f"{ms}/next", "see the notebook"))
-    for ms, rf in (("ms2930", f"{D}/L6/referee/r2930"), ("ms1927", f"{D}/L6/referee/r1927")):       # the referees of the proofs of the agenda turn
+    for ms, rf, name, entry, brief in (                                                           # the referees of the proofs of the agenda turn
+            ("ms2930", f"{D}/L6/referee/r2930", "referee", "H46", "config/scholar_referee.md (planted errors: config/scholar_flaw.md)"),
+            ("ms1927", f"{D}/L6/referee/r1927", "referee", "H46", "config/scholar_referee.md"),
+            ("ms2930", f"{D}/L7/ref2", "referee_second_brief", "H47", "config/scholar_referee2.md (planted errors: config/scholar_flaw_reason.md, and two of H46)"),
+            ("ms2930", f"{D}/L7/ref1", "referee_first_brief_on_the_same_plants", "H47", "config/scholar_referee.md (the plants of referee_second_brief)")):
         idx = os.path.join(HERE, rf, "readers", "index.json")
         if not os.path.exists(idx):
             continue
-        dst = os.path.join(DEST, ms, "referee"); os.makedirs(dst, exist_ok=True)
+        dst = os.path.join(DEST, ms, name); os.makedirs(dst, exist_ok=True)
         rows = ["# referee, the reader of next/ whose proof it read, that reader's verdict, the proof it was given (as handed in; with a planted error)"]
         for x in json.load(open(idx)):
             rd = os.path.join(HERE, rf, "readers", x["reader"]); d2 = os.path.join(dst, x["reader"]); os.makedirs(d2, exist_ok=True)
-            for f in ("report.md", "referee.tsv", "done.txt"):
+            for f in ("report.md", "referee.tsv", "steps.tsv", "done.txt"):
                 if os.path.exists(os.path.join(rd, f)):
                     shutil.copyfile(os.path.join(rd, f), os.path.join(d2, f))
             ck = os.path.join(rd, "checks")
@@ -254,17 +287,18 @@ def main():
                 if f.endswith((".py", ".txt")) and os.path.getsize(os.path.join(ck, f)) < 200_000:
                     os.makedirs(os.path.join(d2, "checks"), exist_ok=True); shutil.copyfile(os.path.join(ck, f), os.path.join(d2, "checks", f))
             if x["planted"]:                    # what was changed, and the proof the referee was given
+                fw = x.get("flaw") or os.path.join(rf, "flaw", x["of"])
                 for f in ("answer_flawed.md", "flaw.tsv"):
-                    if os.path.exists(os.path.join(HERE, rf, "flaw", x["of"], f)):
-                        shutil.copyfile(os.path.join(HERE, rf, "flaw", x["of"], f), os.path.join(d2, f))
+                    if os.path.exists(os.path.join(HERE, fw, f)):
+                        shutil.copyfile(os.path.join(HERE, fw, f), os.path.join(d2, f))
             rows.append(f"{x['reader']}\t{x['of']}\t{x['verdict']}\t{'with a planted error' if x['planted'] else 'as handed in'}")
         open(os.path.join(dst, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
         if os.path.exists(os.path.join(HERE, rf, "refscore.json")):
             shutil.copyfile(os.path.join(HERE, rf, "refscore.json"), os.path.join(dst, "refscore.json"))
-        prov(dst, manuscript=ms, stage="referee: a second reader tries to break each proof of the agenda turn", brief="config/scholar_referee.md (planted errors: config/scholar_flaw.md)",
-             registered_and_reported="H46", readers=len(rows) - 1,
+        prov(dst, manuscript=ms, stage="referee: a second reader tries to break each proof of the agenda turn", brief=brief,
+             registered_and_reported=entry, readers=len(rows) - 1,
              readers_had="the item, the pages with photographs, the first reader's answer, verdict and programs; not the other referees, not the record of a planted error",
-             sources=[rf], tokens=tokens.get(f"{ms}/referee", "see the notebook"))
+             sources=[rf], tokens=tokens.get(f"{ms}/referee", "see the notebook") if name == "referee" else tokens.get("ms2930/referee, the second brief and its plants (H47)", "see the notebook"))
     doubts_tables(os.path.join(DEST, "ms2930"), env)
     open(os.path.join(DEST, "README.md"), "w", encoding="utf-8").write(README)
     n = sum(len(fs) for _, _, fs in os.walk(DEST)); size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DEST) for f in fs)
