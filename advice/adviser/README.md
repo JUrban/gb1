@@ -81,7 +81,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [4cddb4a0](https://github.com/JUrban/gb1/commit/4cddb4a0).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [006e4070](https://github.com/JUrban/gb1/commit/006e4070).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Which strip comes first?](71-layout/README.md) A small model restores the start of the Hertz question on 40.09–10. Reordering saves seven Opus word edits on 2,682 words, nine on page 24 alone. [For Alice on H39](71-layout/README.md#for-alice-on-h39-and-h55) check the occurrence when both spellings appear on a row.
 
 [Read across the right line break](70-context/README.md) A neighboring line raises masked completions from 60 to 69 out of 96. All three confident overrides harm the existing reading. A geometry check finds a split heading on 26.04.
 
