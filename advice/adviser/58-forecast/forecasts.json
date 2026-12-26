@@ -1,0 +1,1123 @@
+{
+  "counts": {
+    "ambiguous": 1,
+    "listed": 146
+  },
+  "forecasts": [
+    {
+      "earlier": "tie",
+      "id": [
+        12,
+        15,
+        1
+      ],
+      "later": "tie",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "print",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "rival",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "tie"
+      ],
+      "support": [
+        1,
+        1
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        13,
+        21,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        1,
+        1
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        13,
+        22,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        1,
+        1
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        13,
+        23,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        1,
+        1
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        35,
+        11,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "rival"
+      ],
+      "support": [
+        0,
+        3
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        35,
+        12,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "rival"
+      ],
+      "support": [
+        0,
+        3
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        35,
+        13,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "rival"
+      ],
+      "support": [
+        0,
+        3
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        35,
+        14,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "rival"
+      ],
+      "support": [
+        0,
+        3
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        39,
+        17,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival"
+      ],
+      "support": [
+        0,
+        5
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        42,
+        12,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "rival",
+        "rival",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie"
+      ],
+      "support": [
+        0,
+        5
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        44,
+        6,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie"
+      ],
+      "support": [
+        0,
+        2
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        44,
+        13,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie",
+        "rival",
+        "rival",
+        "rival",
+        "tie"
+      ],
+      "support": [
+        0,
+        2
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        44,
+        16,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie"
+      ],
+      "support": [
+        0,
+        2
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        49,
+        24,
+        1
+      ],
+      "later": "tie",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "print",
+        "print",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "print",
+        "print",
+        "print",
+        "tie",
+        "print",
+        "print",
+        "tie",
+        "print",
+        "print"
+      ],
+      "support": [
+        4,
+        3
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        50,
+        28,
+        1
+      ],
+      "later": "tie",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        5,
+        5
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        57,
+        3,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        58,
+        24,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        58,
+        25,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        66,
+        17,
+        2
+      ],
+      "later": "rival",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        2
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "print",
+        "tie",
+        "print",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "rival"
+      ],
+      "support": [
+        0,
+        1
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        78,
+        6,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "tie",
+        "print",
+        "print",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "print",
+        "print"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        78,
+        7,
+        1
+      ],
+      "later": "tie",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "print",
+        "print",
+        "print",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "rival"
+      ],
+      "support": [
+        5,
+        5
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        87,
+        4,
+        1
+      ],
+      "later": "tie",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        0,
+        0
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        87,
+        4,
+        2
+      ],
+      "later": "tie",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        2
+      ],
+      "prediction": "tie",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        0,
+        0
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        87,
+        14,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "print",
+        "print",
+        "print",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        87,
+        14,
+        2
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        2
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "rival",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        0,
+        5
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        101,
+        11,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "print",
+        "tie",
+        "print",
+        "rival",
+        "print",
+        "tie",
+        "print",
+        "print",
+        "tie",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        104,
+        4,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "print",
+        "print",
+        "print",
+        "print",
+        "tie",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print",
+        "print"
+      ],
+      "support": [
+        5,
+        0
+      ]
+    },
+    {
+      "earlier": "rival",
+      "id": [
+        104,
+        5,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "rival",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "tie",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival",
+        "rival"
+      ],
+      "support": [
+        0,
+        5
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        104,
+        15,
+        1
+      ],
+      "later": "rival",
+      "no_singletons": "tie",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "rival",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie"
+      ],
+      "support": [
+        0,
+        1
+      ]
+    },
+    {
+      "earlier": "print",
+      "id": [
+        104,
+        18,
+        1
+      ],
+      "later": "tie",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "print",
+        "print",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "tie",
+        "print",
+        "tie",
+        "rival",
+        "rival",
+        "tie",
+        "print",
+        "print"
+      ],
+      "support": [
+        4,
+        0
+      ]
+    },
+    {
+      "earlier": "tie",
+      "id": [
+        121,
+        11,
+        1
+      ],
+      "later": "print",
+      "no_singletons": "print",
+      "possible_occurrences": [
+        1
+      ],
+      "prediction": "print",
+      "rotations": [
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "tie",
+        "print",
+        "print"
+      ],
+      "support": [
+        2,
+        0
+      ]
+    }
+  ],
+  "pages": [
+    12,
+    13,
+    35,
+    39,
+    42,
+    44,
+    49,
+    50,
+    57,
+    58,
+    66,
+    78,
+    87,
+    101,
+    104,
+    121
+  ],
+  "third_vs_prediction": {
+    "print": {
+      "print": 11,
+      "rival": 10,
+      "tie": 10
+    },
+    "rival": {
+      "print": 10,
+      "rival": 13,
+      "tie": 8
+    }
+  }
+}
