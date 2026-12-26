@@ -1,0 +1,26 @@
+0 Tools	yes	I 1 and (A→(B→C))→((A→B)→(A→C)) from I 2-4 (K01); hence deduction theorem	yes (A→A for the premise case comes from I 1, I 2; standard)
+1 Preparation	yes	substitutions carried back to the axioms	yes (standard; P then holds every variable of every line)
+2 Translation, clauses	yes	definition by recursion	yes (a definition; P is finite, so every list is finite)
+2 By induction on X	yes	induction on X with the clauses	yes (pure X unchanged; every member is c1..ck→p with p in P)
+3(a)	yes	deduction theorem for each member of T(Y)	yes
+3(b)	yes	detach the members of T(X) in turn	yes
+3(c)	yes	premises T(X)→p, T(Y)→p, detachment, discharge; likewise for Y	yes
+3(d)	yes	members of T(X→Z), T(Y→Z), d_p of T(X∨Y), deduction theorem	yes (p is in P by step 2, so d_p is there)
+4 I 1-4	yes	(a), (b)	yes
+4 II 1, II 2, IV 1, IV 2	yes	T(X), T(Y) (or T(X→Y), T(Y→X)) are parts of the list	yes ((a) of step 3 understood, to turn the inclusion into the implication)
+4 II 3, IV 3	yes	put the two lists together	yes ((b) and (a) understood)
+4 III 1, III 2	yes	(c)	yes ((a) understood; citation shorthand only)
+4 III 3	yes	(d)	yes ((a) three times understood; citation shorthand only)
+5 Detachment	yes	(b), induction along the derivation, step 2 for the last line	yes
+Sharper: definition of f0 and T(¬X)	yes	new variable f0 added to P	yes (a definition; members still end in a variable of P)
+Sharper: (a), (b) hold with ¬	yes	they use only the clause for →	yes
+Sharper: V 1	yes	(b), detachment, deduction theorem, (a) twice	yes
+Sharper: V 2	yes	detach members of T(X) twice, discharge	yes
+Sharper: V 2 second form	yes	detachment, discharge, (a)	yes
+Sharper: K12 (and K04, K07)	yes	programs	yes (V 1, V 2 translations are uniform in the list members)
+Sharper: So I-IV with V 1, V 2 give nothing new in →	yes	the V 1, V 2 translations; (a), (b) for formulas with ¬	no: also steps 4 and 5 for instances of I-IV that contain ¬, so (c), (d) for such formulas; available (every member still ends in a variable of P, f0 included), one sentence, not written
+Sharper: translation of V 3 refuted	yes	table of page 24 r20-r22 (K09)	yes
+Sharper: new ones of r11-r12 need V 3; Peirce with V 3	yes	the conclusion above; K10 (I, V 1, V 2, V 3)	yes (once the line above is closed)
+Readings: r12.1 as A∼C gives A→C	yes	K11, ink of r12	yes
+Readings: r05 fourth line shows the composition form	yes	the ink	yes (seen on the photograph)
+Open: no proof on page 24, page 25 held back	yes	page 24 and the item	yes

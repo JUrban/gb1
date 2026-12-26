@@ -1,0 +1,3 @@
+V 2 (a)	mended	the axioms I-III and V 1 assumed of the extension, the kept old congruences, least upper bound; from I 1-I 3, III 2, III 4, III 5 it proves (i) uniqueness of laying off a segment, from (i), III 1-III 3 it proves (ii) order carried over by congruence, from (i), (ii) by induction (iii) the bound for k copies	yes	K19, K20, K21, K22
+V 2 (c)	mended	(a) for the added case P on line AB; otherwise I 4, I 5 for the plane PAB, B not in ACD, I 7, (b), I 6, I 5	yes	K23
+V 2 (d)	mended	(a)-(c) (all points old), I 2; an old R outside the plane (from an old tetrahedron), two old planes through line QR, I 7, I 6, I 5 for three non-collinear old points	yes	K24, K25

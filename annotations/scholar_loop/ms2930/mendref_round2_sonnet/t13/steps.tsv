@@ -1,0 +1,22 @@
+1.1	yes	G by substitution T:=K	yes
+1.2	yes	G with K1 for K (A:=K, B:=F; F has no A, B) and T:=K	yes
+1.3	yes	step 1 with U:=F, step 2, detachment, U:=theorem	yes
+1.4	yes	K, G with T:=W->F, U and W replaced by theorems	yes
+1.5	yes	F with C:=P, a case of K, detachment	yes
+1.6	yes	F with C,R:=B, P:=A, Q:=theorem; K and S (syllogism, dropping theorem members)	yes
+2.1	yes	the axiom, detached by Nicod's rule	yes
+2.2	yes	rule (i) twice on the axiom	yes
+2.3	yes	rule (ii) on the axiom, whose pi(D) has the form A/(B/C)	yes
+2.4	yes	step 3 with A:=P0, B:=Sigma1, C:=pi(D1), then (ii)	yes
+2.5	yes	step 3 (Sigma with A,B,C:=D), step 4, Nicod's rule	yes
+2.6	yes	step 5, rule (i), Nicod's rule	yes
+2.7	yes	the axiom, X->Z and the rules of 6 (exchange is by the swap)	yes
+2.8	yes	swap and X->Y of 6, step 5, rule (i), chain	yes
+2.9	yes	Lukasiewicz's three of 7 and 8, section 3	yes
+3 (Lukasiewicz)	yes	derivations in checks/proofs.txt (re-decided line by line, J08)	yes
+3 (Whitehead-Russell)	yes	K from r20; exchange of disjuncts; derivations in proofs.txt (J08)	yes
+4(a)	yes	induction on the derivation; K, S as theorems with all their cases	yes
+4(b)	yes	derivations by program in each system (K08-K12, statements asserted in derive.basics); for the stroke they use (A/B)->(A->~B), which the text never states	yes
+4(c)	yes	induction on the structure of the formula, lemmas of (b)	yes
+4(d)	yes	(c), (a), proof by cases (lemma of K08-K12)	yes
+converse	yes	program K19 (long formula proved from K, S, N)	yes

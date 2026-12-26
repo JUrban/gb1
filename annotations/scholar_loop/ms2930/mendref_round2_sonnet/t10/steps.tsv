@@ -1,0 +1,20 @@
+0	yes	I 1; distribution from I 2, I 3, I 4; hence deduction theorem	yes (A -> A follows from I 1 and I 2; premises are not substituted into)
+1	yes	standard: substitutions carried back to the axioms	yes (substitution commutes with detachment)
+2	yes	definition of T; induction on X	yes (pure X gives [X]; every member ends in a variable of P in each clause)
+3(a)	yes	deduction theorem for each member of T(Y)	yes
+3(b)	yes	detachment of the members of T(X)	yes
+3(c)	yes	premises T(X)=>p, T(Y)=>p, detachment, deduction theorem	yes
+3(d)	yes	premises of z, T(X)=>z and T(Y)=>z, member d_p of T(XvY)	yes (p is in P by step 2)
+4	yes	(a)-(d) and the clauses for &, ~	yes (II 3 and IV 3 also use (a), (b); every case of I-IV is covered)
+5	yes	(b), along the derivation	yes
+V 1	yes	T(X->Y), T(notY), T(X); (b), deduction theorem, (a) twice	yes
+V 2	yes	T(X)=>(T(X)=>f0), detach twice, (a)	yes
+V 2 second form	yes	premises T(X), T(X)=>f0; (a)	yes
+not: Step 2	yes	new case not X; f0 in P	yes
+not: (c)	yes	clause for v only	yes
+not: (d)	yes	clauses for -> and v; member ends in p in P	yes
+not: Step 4	yes	(a)-(d), clauses for &, ~; V 1, V 2 above	yes
+not: Step 5	yes	(b); T(F)=F by step 2	yes
+So I-IV with V 1, V 2 give no new formula	yes	steps 1-5 with not	yes
+new ones need V 3 (K09, K10)	yes	table of r20-r22; derivation of Peirce's formula with V 1-V 3	yes
+Readings (r12.1 is B; r05 fourth line)	yes	K11 and the ink	yes (rows seen by me: both as said)

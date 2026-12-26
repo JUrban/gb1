@@ -1,0 +1,6 @@
+1 equality axioms	mended	the definition of "one quantifier" in section 1, which now names At and Au; equal values of t and u	yes	K14, K22
+E3	corrected	lines (1)-(7) written out, end formula N: 0'=0' other than C: 0=0; six assignments that force one D and one B; the definition; eigenvariables of the two rules	no	K07, K23, K24
+E6 A2,A3 told apart	corrected	F: 0=0 and E: 0'=0' are different formulas, so the assignment F right, E wrong is possible	no	K16, K25
+E6 A1 to A4 one, list never closes	corrected	the four assignments for (3) and (7) with F, E, N different; the rule (5) and the detachments; (1); empty list = {0}	no	K15, K16, K25
+1 procedure: one quantifier	mended	not marked, changed for the steps above: the definition also names At/Au of an equality axiom and what a rule takes over from premise to conclusion	yes	K22
+E6 lines (1)-(8)	corrected	not marked, changed for the two E6 steps: F, E, N are 0=0, 0'=0', 0''=0''; the lines themselves are as before	no	K15, K17

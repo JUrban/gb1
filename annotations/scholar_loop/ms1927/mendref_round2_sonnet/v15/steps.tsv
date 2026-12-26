@@ -1,0 +1,27 @@
+Model	yes	definitions	yes
+I	yes	linear algebra; K01-K04	yes
+II 1-3	yes	K05, K06 (parameter order)	yes
+II 4	yes	affine f, signs; K07	yes
+IV	yes	independent directions meet; K12	yes
+III 1	yes	unit direction, positive roots; K08	yes
+III 2	yes	equality of numbers	yes
+III 3	yes	K09	yes
+III 4	yes	orthonormal pair e,f; K10	yes
+III 5	yes	two identities K11	yes
+V 1	yes	Archimedes of the reals (cut axiom)	yes
+Cuts	yes	parameter order of a line	yes
+V 2	yes	the parts (a)-(d)	yes
+V 2 (a) preamble	yes	III 1, III 2, II	yes
+V 2 (a)(i)	yes	I 3, III 5, III 4 uniqueness, I 1, I 2	yes
+V 2 (a)(ii)	yes	III 1, III 3, III 2, (i)	yes
+V 2 (a)(iii)	yes	induction; III 1, III 2, (i), (ii), kept old congruence	yes
+V 2 (a) conclusion	yes	(i), V 1, least upper bound, (iii)	yes
+V 2 (b)	yes	Pasch, (a), I 2; old triangle stays non-collinear	yes
+V 2 (c)	yes	I 4-I 7, (a), (b); B stays off ACD	yes
+V 2 (d)	yes	(a)-(c), I 2, I 4-I 7; old non-incidences kept	yes
+Over Q: III 1 fails	yes	diagonal of unit square; K13	yes
+V 2 needs V 1	yes	the extension over K below (K14 cited, adds nothing)	yes
+The field K	yes	series operations, binomial root	yes
+I-III hold over K	yes	only ordered field with square roots used	yes
+Old relations kept	yes	real parameters, unique positive roots	yes
+Proper, V 1 fails	yes	sign of 1-nz	yes

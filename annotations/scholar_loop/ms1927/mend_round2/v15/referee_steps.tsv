@@ -1,0 +1,23 @@
+Model	yes	definitions; Lagrange, K10, for -1<c<1	yes (strictness from the sides lying on different lines, stated in the same paragraph)
+I	yes	K01-K04, linearity	yes (uniqueness of line and plane is standard linear algebra, which K01, K02 do not compute; two points on a line and one in a plane are immediate from Model)
+II 1-3	yes	K05, K06	yes
+II 4	yes	affine f vanishing on the line, signs, K07	yes
+IV	yes	K12: non-parallel lines of a plane meet	yes (in space only after taking coordinates in the plane; K12 uses two coordinates)
+III 1	yes	point A'+re on the ray, K08, square roots	yes
+III 2	yes	equality of numbers	yes
+III 3	yes	K09 for B between A and C	yes (that the axiom's "no common inner points" means B between A and C is immediate but unstated)
+III 4	yes	orthonormal e, f in the plane; K10	yes (x = c follows from e.f = 0, not from K10's computation)
+III 5	yes	the two identities of K11	yes
+V 1	yes	Archimedes for the reals, from the cut axiom	yes
+Cuts	yes	the parameter carries the order to the line	yes
+V 2	yes	announced; proved in (a)-(d)	yes (for pairs I-III must be read as the plane axioms, Pasch for every line; else the space of triples is a proper extension; unstated)
+V 2 (a)	yes	III 1, III 3, V 1, least upper bound	no: uniqueness of laying off a segment on a ray (from III 4, III 5) and the order of congruent segments; III 1 and III 3 alone do not give the bound. Both are theorems of I-III, so available
+V 2 (b)	yes	Pasch, I 2, (a)	yes
+V 2 (c)	yes	I 7, (b), I 6	no: the case P on line AB, where there is no plane PAB, is left out; (a) settles it at once
+V 2 (d)	yes	a point Q of the plane, two "suitable" old planes through Q	no: that suitable planes exist is not shown (two planes can cut it in one line); take an old R outside the plane and two old planes through line QR
+K13	yes	K13: x^2 = 2 has no rational root	yes
+V 2 depends on V 1	yes	the four points on the field K below; K14 named	yes (from the four points below; K14 itself is a one-line order sample)
+The field	yes	leading terms, geometric and binomial series	yes
+I-III hold over K	yes	only ordered-field laws and positive square roots are used in I-III	yes
+The old relations are kept	yes	t is a quotient of real coordinates; uniqueness of positive roots	yes
+The extension is proper, and V 1 fails	yes	leading coefficient of 1 - nz	yes

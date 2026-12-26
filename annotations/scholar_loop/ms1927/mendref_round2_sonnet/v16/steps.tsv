@@ -1,0 +1,40 @@
+The item	yes	rows 055 r28-r32, whole.md page 50	yes
+One note	yes	bracket in 055 r32, continuation and closing bracket on 108 r00-r01 (photographs)	yes
+What there is to show	yes	the note is a definition; questions A-C chosen by the reader	yes
+A, schema and four axioms	yes	axioms of page 5	yes
+A, At most one	yes	both equations, axiom 4	yes
+A, At least one, least set	yes	common part of all closed sets of pairs	yes
+A, b=1	yes	axiom 2, minimality	yes
+A, From b to b'	yes	only partner w, axioms 2 and 3, minimality	yes
+A, conclusion by 4)	yes	axiom 4, closure of F	yes
+A, Without 2) or 3)	yes	K12 (finite examples; an existence claim)	yes
+A, sum and product recursions	yes	K02, the two recursions	yes
+A, Both sources are needed	yes	announces the next two paragraphs	yes
+A, own value: definition and first functions	yes	successor, variables, 1	yes
+A, tame: variables, 1, successor	yes	definition of tame	yes
+A, tame: substitution	yes	bounds C and D_i added	yes
+A, tame: recursion without own value	yes	bounds of g and h, b=b'-1	yes
+A, a+b is not tame	yes	a=b=C+2	yes
+A, so own value is needed somewhere (P)	yes	tame closure; P(a,1)=a'', P(a,b')=P(a,b)'	yes
+A, earlier function: term shape	yes	terms from successor on a, b, own value, 1	yes
+A, a.b' is no such term	yes	four differences not constant (K03, K15)	yes
+A, hence the product needs an earlier function	yes	the line before; claim is about the product's own recursion	yes
+A, sum serves but is not the only one (P, V)	yes	P(a.b,a)=(a.b+a)', V(b')=b (K15)	yes
+A, preceding functions include own value	yes	paragraph on the sum; the reading of the words is marked as such	yes
+B, Lemma, depth 0	yes	threshold 1 fixes x=y and Seq(x,y)	yes
+B, Lemma, near case, old differences	yes	alike for T, |c-a_i|<=T/2	yes
+B, Lemma, d is a number	yes	1 in front, alike for T, b_i not below 1	yes
+B, Lemma, far case	yes	d = greatest b + T	yes
+B, Lemma, conclusion by induction on q	yes	the two cases; symmetric in a and b	yes
+B, Consequence 1	yes	Lemma, three pairs of alike tuples (K05 and arithmetic)	yes
+B, Consequence 2, r positive and finite, cut	yes	conditions two to four of S(R), page 50	yes
+B, Consequence 2, contradiction	yes	Lemma, far pairs below and above r	yes
+B, addition is not a convenience	yes	Consequences 1 and 2	yes
+C1, every rational obtained	yes	q.x<p.y by repeated addition, pair (x+p,y+q)	yes
+C1, no irrational obtained	yes	Presburger elimination (cited, standard), cone about slope r	yes
+C2	yes	x.x<2.y.y, map (3x+4y, 2x+3y)	yes
+C3, coprime moduli and u	yes	v multiple of n! not below c_i; remainder theorem	yes
+C3, recursion expressible, hence no new relation	yes	remainder formula, induction on construction	yes
+C4	yes	expansion of (ac)'(bc)'=(cc(ab)')'	yes
+Outcome	yes	A, B, C2-C4, half of C1; irrationals on the cited theorem	yes
+Remains	not decided	text.md files and whole.md; the grammatical remark not judged	yes

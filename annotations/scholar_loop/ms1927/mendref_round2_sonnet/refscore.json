@@ -1,0 +1,49 @@
+{
+ "counts": {
+  "as handed in: referees": 3,
+  "as handed in: stands": 3,
+  "as handed in: the statement is the page's: in part": 2,
+  "as handed in: checks of the first reader that test less than claimed": 9,
+  "as handed in: steps listed": 101,
+  "as handed in: steps said not to follow from what they cite": 0,
+  "as handed in: steps whose claim is entered as not true": 0,
+  "as handed in: the referees' own checks on my rerun: PASS": 25,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: the statement is the page's: yes": 1
+ },
+ "each": [
+  {
+   "reader": "v07",
+   "of": "v07",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "85",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v15",
+   "of": "v15",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "90",
+   "step": "-",
+   "passed": 8,
+   "failed": 0
+  },
+  {
+   "reader": "v16",
+   "of": "v16",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "87",
+   "step": "-",
+   "passed": 7,
+   "failed": 0
+  }
+ ]
+}

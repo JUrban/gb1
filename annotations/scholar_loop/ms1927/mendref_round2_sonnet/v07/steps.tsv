@@ -1,0 +1,34 @@
+§1 procedure (one list per quantifier)	yes	definition; 92 r06-r15	yes (definition; it presupposes a tree without putting-in steps, which only §3 Lemma 1 supplies)
+§1 right: quantifier axioms	yes	lists closed	yes
+§1 right: identities	yes	places of one letter are one quantifier by the definition	yes
+§1 right: equality axioms	yes	definition of At, Au; same lists	yes
+§1 right: axioms without quantifiers	yes	right for all numerals	yes
+§1 detachments and copies	yes	page 92	yes
+§1 no circle, so it ends	yes	lists finite one after the other	yes
+§2 E1 (one list per formula)	yes	its list takes in a' for each a	yes
+§2 E1 fewest possible, ends with lists per quantifier	yes	one rule, one axiom; K04	yes
+§2 E2 no finite lists	yes	truth of first and third starting formulas	yes
+§2 lists for each value save E2	yes	K13	yes (K13 itself is only hand arithmetic)
+§2 E3 is a proof	yes	lines (1)-(7) as named	yes
+§2 E3 the D places and the B places are each one	yes	six assignments; identities after (1) and (3); rules and detachments	yes
+§2 E3 does not end	yes	eigenvariables of the two rules, axioms (1) and (3)	yes
+§2 identities of E1, E2 identify no more than they must	yes	K08, K23	yes (K23 compares too few places; repeated in full by J11)
+§2 E6 is a proof	yes	lines (1)-(8) as named	yes
+§2 E6 the A places are one	yes	three assignments to (3) and (7)	yes
+§2 E6 does not end	yes	eigenvariable of the one rule, axiom (1)	yes
+§2 fewer than one rule and one quantifier axiom do not suffice	yes	§1: no circle	yes
+§2 E6 starting formulas right for all lists	yes	Ba right for every numeral	yes
+§3 Lemma 1: renaming	yes	variants count as one formula	yes
+§3 Lemma 1: putting in moved up	yes	uppermost step, new eigenvariables, renaming	yes
+§3 Lemma 1: identities, quantifier axioms, other axioms	yes	all := not there-is not	yes
+§3 Lemma 1: detachment	yes	unite the sets	yes
+§3 Lemma 1: the two rules	yes	constant for eigenvariable, add S	yes (for-all rule by contraposition)
+§3 Lemma 1: equality axioms	yes	induction on A	yes (argument only named; needs both directions of At, Au; closed in report)
+§3 Lemma 2: choice of c	yes	highest rank with a line, lying inside no other	yes
+§3 Lemma 2: 1	yes	rank; D0 has no (Ex)B	yes
+§3 Lemma 2: 2	yes	line 1	yes
+§3 Lemma 2: 3	yes	line 1, ti for c everywhere	yes
+§3 Lemma 2: 4	yes	cases on 2 and 3	yes
+§3 Lemma 2: 5 and induction	yes	ranks unchanged; choice of c	yes
+§3 End	yes	Lemma 2; 0 for constants; detachments	yes
+§4 induction, status of R214, slip number	yes	Lemma 1 has no induction case; R214 note	yes

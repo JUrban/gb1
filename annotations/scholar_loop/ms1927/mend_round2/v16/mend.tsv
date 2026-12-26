@@ -1,0 +1,3 @@
+A: From b to b'	mended	axiom 2 (b' is not 1, so the pair is not the starting pair), axiom 3, w the only partner of b, leastness of F	yes	K16
+B: step, witness near a_i (with d at least 1)	mended	the 1 in front of both tuples and "alike for T" (a_i-1, b_i-1 equal or both above T), b_i and c are numbers (page 47), distance of d from b_i at most T/2	yes	K17
+Remains	corrected	whole.md page 50; page055/text.md (r28-r32 absent); page108/text.md (r01 present, r00 only the page number); no later step uses it	no	K18

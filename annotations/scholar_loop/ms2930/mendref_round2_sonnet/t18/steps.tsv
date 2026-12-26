@@ -1,0 +1,23 @@
+Step 1, 1	yes	(a) has the only element a	no: gives one-to-one only; (a)!=0 needs that 0 has no element (page 104 states both)
+Step 1, 2	yes	recursion theorem of 106 with z=(y), z=y+b; proof from c26 proofs.md 2	yes (that proof itself uses induction, page 104)
+Step 1, 3	yes	Z(x) as intersection of closed sets (106 r15-r17)	yes (0 has no element, as in 1)
+Step 1, 4	yes	definition of a<b (r13)	yes
+F1-F3	yes	program; for F3 multiply and cancel q	yes (with induction, see report)
+F4-F6	yes	program	yes (with induction)
+F7	yes	program	yes (with induction)
+F8	yes	program	yes
+F9-F11	yes	program	yes (members !=0)
+F12	yes	program	yes
+F13-F16	yes	program; sum and product defined by the reader	yes; they are not the page's definitions, as said
+(a)	yes	products and sums of numbers !=0 are !=0 (K37)	yes
+(b)	yes	multiply by q.q and add p.q.n.s; multiply by p.q	yes
+(c)	yes	commutativity, then (b) for y,w,x	yes
+(d)	yes	through z+y by (b), (c), F3-F6	yes
+F17	yes	(1,1)~(0,0)~(2,1); nothing below (0,n), nothing above (m,0)	yes ("law" includes the reader's F9, F10)
+C1	yes	(4), F5, (3)	yes
+C2	yes	(3) for D, C1 for D, F7, (3) for C	yes
+C3	yes	F10, F1, F7, F4, F8, sum !=0	yes
+C4	yes	program (K26)	yes
+C5	yes	by hand (1)-(4); program only for numbered families	yes (union of a set of sets assumed, standard)
+C6	yes	four example sets (program K28-K31)	yes
+The ink	not decided	sense and outline shape; a reading, not a derivation	yes as a reading: "vier" chosen by sense

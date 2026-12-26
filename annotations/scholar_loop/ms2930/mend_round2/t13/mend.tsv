@@ -1,0 +1,2 @@
+2.4	corrected	3 with A:=P0, B:=Sigma1, C:=pi(D1), whose Sigma is then Sigma' = (E/Sigma1)/((P0/E)/(P0/E)), and rule (ii) of 2. Later use: only 2.5, which detaches pi(D) and drops the middle term Sigma'/pi(D), so it stands unchanged	yes	K27
+2.6	mended	5 (cases pi(A), pi(Y)), rule (i) of 1, Nicod's rule; the swap, X->Y, X->Z and the chain rule each derived in the text, also X->Y gives (Y->Z)->(X->Z), which the exchange in 2.7 uses	yes	K28, K29

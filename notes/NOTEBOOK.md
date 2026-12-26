@@ -15109,3 +15109,61 @@ UTC and their standing instruction is to keep working until then; this run goes 
 word, by at most 1.0 million Opus tokens and 1.6 million Sonnet tokens, and the actual figures are reported.
 (2) To end by 17:00 the readers are told to finish within 15 minutes (the first round: 35 and 40).  No reader
 is started after 16:40; one that has not handed in by 16:58 is stopped and counted as not handed in.
+
+## H56 result: after a second round 26 of 29 marks are settled and 3 come back, all in two proofs of 1934; the bound was 2, so two rounds are not made the standard (26 Dec 2026, 16:18 UTC)
+
+Ten menders (Opus, 734,709 tokens), ten Sonnet referees with the second brief (909,784), ten Sonnet joiners
+(378,124).  Every reader had handed in within seven minutes.  `mendscore --rerun`, `mendscore --after`,
+`refscore --rerun`, `mendjoinscore`; the trace of the marks that had come back is a scratch script on the
+two joins.  1934: counts only.
+
+| | 1929/30 (3 true proofs) | 1927 (3) | 1934 (4) | all |
+|---|---:|---:|---:|---:|
+| marks handed back (every mark of the first round's referee) | 4 | 10 | 15 | 29 |
+| answered *mended* / *corrected* / *struck* / *kept* | 3 / 1 / 0 / 0 | 6 / 4 / 0 / 0 | 12 / 3 / 0 / 0 | 21 / 8 / 0 / 0 |
+| lines of `mend.tsv` for other steps | 0 | 2 | 3 | 5 |
+| menders' checks on my rerun, PASS / FAIL | 85 / 0 | 68 / 0 | 87 / 0 | 240 / 0 |
+| new Sonnet referee: *stands* / *with a gap* / *does not stand* | 2 / 1 / 0 | 3 / 0 / 0 | 2 / 2 / 0 | 7 / 3 / 0 |
+| steps listed | 65 | 101 | 108 | 274 |
+| of these marked | 1 | 0 | 6 | 7 |
+| the marks handed back: follow / marked again | 4 / 0 | 10 / 0 | 12 / 3 | 26 / 3 |
+| marks on steps that had none | 1 | 0 | 3 | 4 |
+| the marks that had already come back after round one: follow / marked again | 1 / 0 | 4 / 0 | 2 / 1 | 7 / 1 |
+| proofs settled (no mark handed back is marked again) | 3 of 3 | 3 of 3 | 2 of 4 | 8 of 10 |
+| the referees' own checks on my rerun, PASS / FAIL | 26 / 0 | 25 / 0 | 28 / 0 | 79 / 0 |
+
+(The three marks that come back are entered by the joiners as the same matter; in no line does a joiner's
+word differ from the table.)
+
+**Against the expectations.**  At least nine in ten answered by a change: 29 of 29.  Menders' checks pass in
+every folder: yes.  At most 3 marked again: 3.  8 to 20 new marks: **4**, fewer than I expected.  No *does not
+stand*: none.
+
+**Decision.**  The rule: two rounds become the standard if at most 2 of the marks handed back are marked
+again and no proof is called *does not stand*.  It is 3.  **By the rule two rounds are not made the standard,
+and the tables of 1927 and 1934 stay as they are**; the twice-mended proofs and their reports are kept beside
+them.  I set one bound for the three manuscripts together and do not move it afterwards.  What the count
+looks like split by manuscript, which I had not registered and therefore only report: 1929/30 and 1927
+together 0 of 14 marks come back, every one of their six proofs is settled, and the new referees find one new
+mark in 166 steps; all three marks that come back, and three of the four new ones, are in 1934, in two
+proofs.
+
+**What the two rounds show together** (counts of the tables, not a rule).  The referees' marks on the proofs of
+1927 and 1934: 35 before any mending, 25 on the proofs mended once, 6 on the proofs mended twice.  On the
+true proofs of 1929/30: 9, 4, 1.  (The first number of each series is an Opus referee's, the others a Sonnet
+referee's.)  Of the six marks that had come back after round one (eight marked lines),
+seven lines now follow and one is marked a third time.  So a round does not leave as much as it finds: the
+marks fall round by round, and what is left after two rounds sits in two proofs.  For those two the
+registered consequence stands, that the next thing to try is not a third round of the same kind.
+
+**Two things about the run itself.**  (1) One mender (1934) wrote the output of its own checks to a file in
+`/dev/shm` and removed it in the same command; it said so in its last message.  My log check did not look at
+that folder; it does now, and over all 741 logs of the loop this is the only tool call that names it.  Nothing
+was left there.  All other 29 logs: "outside paths: none".  (2) Cost beyond my bound for the afternoon, as
+announced in the registration: 734,709 Opus tokens (announced: at most 1.0 million) and 1,287,908 Sonnet
+tokens (at most 1.6 million).  The afternoon in all: Opus 75 readers, 6,320,834 tokens; Sonnet 92 readers,
+7,179,004.  All readers of the loop: 690, 82,495,946 tokens.
+
+**Checked from outside.**  The adviser's `60-mending/audit.py` (read in full, then run on the folders of H50)
+gives 22 marks, 19 answered *mended* and 3 *corrected*, 3 extra rows, and no step marked before that the
+second referee enters as "no": the counts of H50.

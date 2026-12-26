@@ -29,6 +29,8 @@ tokens, sources).
                            struck, kept), the proof after it (answer_v2.md), the table it was given
     mendref/, mendref_sonnet/      the mended proofs before a new referee (H50: Opus; H52, H54: Sonnet)
     mend_false_mark/       H53, the control of stage 10: each table holds one mark that is false (false.tsv)
+    mend_round2/, mendref_round2_sonnet/     H56: a second round, on every mark the Sonnet referee of the mended
+                           proof made (true proofs only), and a new Sonnet referee on what came back
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 

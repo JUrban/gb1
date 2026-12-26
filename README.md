@@ -241,7 +241,9 @@ Working notes with every experiment, dead end and decision are in
   often it is drawn), but a calculation finds 26 of 26 planted one-sign errors in formulas, and the open
   matters of a lecture come back as proofs with programs, two referees' reports (one Opus, one Sonnet) and the
   proof again after its writer has answered every marked step.  On 1929/30 no planted error and at most one of
-  22 marks comes back after mending; on 1927 and 1934 five of 35 do, and there the proofs stay as handed in.
+  22 marks comes back after mending; on 1927 and 1934 five of 35 do, and there the proofs stay as handed in.  A
+  second round settles 8 of 10 proofs (26 of 29 marks; the three that come back are in two proofs of 1934),
+  one mark more than the bound set for adopting it.
 
 ## Ground rules of the edition
 
