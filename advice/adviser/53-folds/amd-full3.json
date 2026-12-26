@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "66a6474449839582be64f72f955a7df2d141f7059326b2c536d5d3095c3f8c32",
+  "device": {
+    "first_epoch": 0,
+    "last_epoch": 99,
+    "max_vram_bytes": 16082038784,
+    "median_gpu_busy_percent": 88,
+    "min_available_kib": 96288616,
+    "samples": 475,
+    "span_s": 4295
+  },
+  "epochs": 100,
+  "fold": 3,
+  "median_epoch_after_first_s": 43,
+  "peak_reserved_bytes": 15386804224,
+  "receipt_sha256": "136868f573d6084643941dccd3546498c3cee59c5d69c8d0222d3fe591684b29",
+  "sample_sha256": "64c022676bfae87bb1af02d4c36ab1a54efa21be036edec6cab80dad303a3cbf",
+  "training_clock_s": 4313,
+  "wall_s": 4329.78
+}

@@ -272,3 +272,28 @@ not assess recognition quality.
 python -B -m unittest -q test_fit_report test_fold_read
 python -B fit_report.py "$FOLD" "$MODEL" "$RECEIPT_SHA256" "$SAMPLES"
 ```
+
+### Fold 3 completed on the local R9700
+
+For Alice, **100 epochs in 4,329.78 s** (72 minutes 10 seconds)
+inside the training call. The complete job including preflight,
+startup and registration ran 02:50:25 to 04:02:48 UTC on 26 December.
+The training clock ended at 4,313 seconds. Median epoch time after
+the first was 43 seconds. All 100 logged losses are finite.
+
+[Checked costs and hashes](amd-full3.json) · [Paired study](neighbours.md)
+
+The 475 device samples during training span 4,295 seconds and have
+median GPU busy 88%. Peak PyTorch reservation was 14.33 GiB and
+maximum sampled whole-device use was 14.98 GiB. System memory
+available stayed above 91 GiB at the samples. Qwen4 was unloaded
+during training.
+
+Two invocations of the report on CPU agreed byte for byte. The
+decoder also verifies the final epoch and uses the averaged weights
+in `last.pt`. Run `a1c-amd-full3` has 88 pinned inputs and six
+private outputs. The original source and schedule are at `25182db`.
+The two language models and optical passes have separate identities.
+The timing pilot, intermediate models and best-on-development model
+are excluded from the paired comparison. No evaluation readings
+were examined for this report.
