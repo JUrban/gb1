@@ -178,7 +178,8 @@ def corrected_words(line, page=None, untranscribed=False):
     The calibration comes from transcribed rows; `untranscribed` applies the same shift as for the recogniser
     alone, which was measured for the previous chain (an assumption until a review of the new readings)."""
     _, rc = review_data() if page is not None else ({}, None)
-    kt, vocab, kind_of, kind_p = kind_table()
+    # Other manuscripts and transcribed rows must work without the 1929/30 vocabulary.
+    kt, vocab, kind_of, kind_p = kind_table() if untranscribed else (None, None, None, None)
     out = []
     for w in line["corrected"]["words"]:
         tok = w["tok"]

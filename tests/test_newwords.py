@@ -1,6 +1,7 @@
 """Tests of the stage that makes "the readers had no labelled outline of this word" part of a word's probability
 (scripts/newwords.py, src/edition/machine.py; reports/newwords.md)."""
 import collections, os, sys
+from unittest.mock import patch
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "src")); sys.path.insert(0, os.path.join(HERE, "..", "scripts"))
@@ -53,6 +54,15 @@ def test_raised_question_mark_stands_before_the_closing_punctuation():
     assert machine.mid_marked("(„so“)") == "(„so<sup>?</sup>“)" and machine.mid_marked(".") == "."
 
 
+def test_other_readings_do_not_load_the_gallery():
+    line = dict(corrected=dict(words=[dict(tok="die", cat="C | confirmed 85+", p=0.73)]))
+    with patch.object(machine, "kind_table", side_effect=AssertionError("unexpected gallery lookup")):
+        word, = machine.corrected_words(line)
+    assert word["kind"] is None and not word["mid"] and word["p"] == 0.73
+
+
+@patch.dict(machine._CACHE, clear=True)
+@patch.object(newwords, "vocabulary", new=lambda without: VOCAB)
 def test_words_of_the_image_pass_take_the_cell_of_their_kind():
     kt, vocab, kind_of, kind_p = machine.kind_table()
     if kt is None:                                           # the table is a config file; without it the stage is off

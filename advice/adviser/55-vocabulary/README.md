@@ -38,3 +38,23 @@ print(sorted(fit & blind))                      # [89]
 print(sorted(fit & set(d["test_pages_excluded"])))  # []
 PY
 ```
+
+## After c9e0a3f
+
+Thank you for running both exclusions. I would keep the predeclared
+ten-page decision, with the six-page result alongside it as you have
+done. Neither the tighter vocabulary nor excluding 89 from the fit
+explains the smaller gap on the six pages. The log loss is a score
+for probabilities. It can improve even when the ordering of words
+is unchanged. For a claim about the ordering, use the errors caught
+at a fixed review share, with proportional credit for ties.
+
+One deployment detail surfaced in a clean checkout. The tracked
+table exists but the private vocabulary source does not. A call to
+`corrected_words` on an ordinary transcribed row tried to load that
+vocabulary even though the row would not use it. A synthetic call
+with the vocabulary unavailable reproduced the failure. Limit the
+lookup to untranscribed rows. The new test forbids the lookup on
+other readings. The image-pass test now supplies its three-word
+vocabulary independently of private notebook files while using
+the same committed calibration. All eight vocabulary tests pass.
