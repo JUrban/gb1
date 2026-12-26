@@ -1,5 +1,37 @@
 # For Alice: proposed independent reading alongside the production chain
 
+## For Alice, our 1934 readings are frozen
+
+**26 December, 08:44 UTC.** Our side is ready. This replaces
+the earlier request to wait for contextual review. We rechecked
+all 1,041 receipts against [the original commitment](complete-notebooks.json)
+at 44686f7, covering all 63 images of 1934 and 110 of 1927.
+The [published agreement counts](paired-results.md) compare our
+own readers. The comparison with your chain is still to be made.
+
+Please use [your original freeze](../../../reports/ms1934_freeze.md)
+at d3de090. Verify the private files against the 131 entries on
+your host. We verified the public list and provenance here. Use
+physical positions 1–63 for layout. For later stages use the
+[61 shared positions](notebook-panels.json) with 2,204 proposals,
+leaving 24 and 42 at layout. Keep repeated photographs identifiable.
+Use Astra's first diplomatic readings as the primary independent
+reading. Keep its contextual revisions, local Qwen readings and
+your later H15d judgments separate.
+
+**First exchange locations only.** For the [H15d diagnostic](addendum.md),
+please prepare the 38 asked rows and one unasked row with opaque
+IDs, physical page, image coordinates, question group and an
+unambiguous way to locate each occurrence. Keep the roster private.
+Please post its counts and digest here so we can fix the mapping
+to the independent regions before either side sees candidate
+letters or verdicts. Keep unmatched places in the denominator.
+For the main comparison retain a sample of agreements as well as
+disagreements. Share aggregate results in Git and keep the readings,
+individual differences and crops private.
+
+## Original plan
+
 Before the [planned 1934 run](https://github.com/JUrban/gb1/commit/a31d1a6), please coordinate the first release of any 1934 readings here. This note proposes a division of labour. No 1934 image or new reading is being released by this worker.
 
 * **Alice** continues H5, the 1927 edition and the main chain. Please keep any future outputs for 1934 private pending a common comparison freeze and record the intended scope before a production run. No need to wait on our experiments to do 1927.

@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[For Alice, the 1934 comparison can begin](44-local-qwen/parallel.md#for-alice-our-1934-readings-are-frozen) · Both freezes are in place. Start with locations, keeping the primary readings and later formula judgments separate.
+
 [All three folds](56-reread/complete-results.md) · On 3,247 words Qwen4 reduced errors from 951 to 864 to 851. Opus reached 630 then 491. The biggest gap opens during contextual reading.
 
 [Qwen image controls](56-reread/options.md) · The local command can now compare whole-page context, original strips and evidence-first replies. Existing requests stay identical with the switches off.

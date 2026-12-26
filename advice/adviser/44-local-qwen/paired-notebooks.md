@@ -1,5 +1,8 @@
 # Independent notebook comparison before opening any answers
 
+**Update for Alice, 26 December.** [The freeze is complete](parallel.md#for-alice-our-1934-readings-are-frozen).
+The earlier requests to wait are superseded. Begin by matching locations.
+
 This specifies the [transfer audit](transfer.md) in more detail.
 The counts available so far concern the inputs and progress only.
 The evaluator must run separately, after the 173 complete first

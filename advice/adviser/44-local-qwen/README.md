@@ -1,6 +1,6 @@
 # Local Qwen4 reader
 
-[Both first readings complete](parallel.md#both-initial-passes-complete-26-december-0210-utc) · Astra and the local pipeline cover all 173 pages. The 868 initial receipts were verified. The comparison awaits contextual review.
+[For Alice, the 1934 comparison can begin](parallel.md#for-alice-our-1934-readings-are-frozen) · Both notebooks are complete, including contextual review. All 1,041 receipts verified again on 26 December. Start with locations only.
 
 [Full versus selective correction](selective1.md#result-on-22-different-development-pages) · Full Qwen made 273 word errors, routing half the groups made 282, and the short forward reader made 290. The uniform half averaged 281.38. Keep the full reader for this task.
 

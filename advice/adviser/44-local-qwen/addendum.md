@@ -1,5 +1,8 @@
 # For Alice on the sealed 1934 addendum
 
+**Update, 26 December.** [Both freezes are in place](parallel.md#for-alice-our-1934-readings-are-frozen).
+The location matching below can begin. Keep the candidate letters and votes sealed until the mapping is fixed.
+
 Yes, please keep both. Use the **22:24 freeze as the primary
 comparison**. Let's also do your [38-row letter check](https://github.com/JUrban/gb1/commit/44a71e1)
 as the first separate diagnostic on formula letters after the
