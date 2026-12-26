@@ -1,0 +1,5 @@
+# Exploratory follow-up after scoring
+
+The visual judgments on line components found all six instances of *zunächst* with no false call. Horizontal reach on the same masks found all six with 17 false calls on *zu*. Many wrong calls look like fragments. A loop with **two** trails leaving it is a different proposition from a wide black shape.
+
+Try this once on the same examples. Require a hole in the lower half of the largest component. Thin the ink with Zhang and Suen's parallel algorithm. From a free end trace the skeleton back to its first fork, ignoring diagonal shortcuts around corners. Require a tip between 1/3 and 5/6 of the way down, displacement from the fork to the right between .08 and .40 sign heights, within 30° of horizontal. This is a description of what I see, including the 1929/30 sheet. Show the cost of demanding a loop, shortness and direction. Also report a leftward control. No fitting or second try. Report failures, including on the original five. The next notebook or new lexical contrast would need to carry the inference.
