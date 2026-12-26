@@ -6,7 +6,7 @@
 
 [Numbers and list order](position.md) · Separate the effect of displaying a choice at the top from labelling it 1.
 
-[Shorter labels](compact-labels.md) · All 5,603 numbered options preserved with 17–27% fewer prompt tokens. CPU accuracy check queued.
+[Shorter labels](compact-labels.md#faster-with-six-more-errors) · CPU loop 24.6% shorter, with 305 word errors against 299. Keep the original numbered prompt.
 
 [Third-word control](h25.md#paired-results-on-the-56-sheets) · Opus chose a word in 3 of 32 neither cases, Sol in 6. Raising the confidence threshold left too few correct choices on ordinary cases.
 

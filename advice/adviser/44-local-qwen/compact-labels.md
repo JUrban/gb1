@@ -82,3 +82,34 @@ rendering. Count a failed request that keeps first separately.
 ```bash
 python -B "$D/labels_eval.py" --packet "$LATER" --prior "$FORWARD" --out "$OUT" --data "$DATA"
 ```
+
+## Faster, with six more errors
+
+**Keep the original prompt for the GPU comparison.** On the same
+1,093 words the shorter reader improved on optical first by 16 word
+errors, from 321 to 305. It missed the 302 ceiling against the original
+299. The uninterrupted CPU loop took 1,574.7 seconds, 24.6% below
+2,088.4. The 25 calls used 64,632 prompt and 1,989 generated tokens
+with no retries or failures. These timings include the concurrent GPU
+workload and exclude server startup. They cannot isolate the effect of
+shorter prompts from the change in output length and host load.
+
+[Recorded counts](labels-counts.json)
+
+| Shorter prompt vs original | All targets | Scored targets | Gross saved | Gross added |
+|---|---:|---:|---:|---:|
+| Changed away from optical first | 19 | 9 | 4 | 2 |
+| Returned to optical first | 40 | 14 | 1 | 8 |
+| Between other options | 20 | 16 | 5 | 6 |
+| Same | 255 | 123 | 0 | 0 |
+
+Returning to the first reading accounted for seven net errors.
+Of the 79 changed choices, 22 selected a displayed replacement
+and 57 selected a literal line. Across the 189 scored rows there
+were eight wins, 14 losses and 167 ties against the original. Three
+pages improved, nine worsened, 12 tied and one lacked scored words.
+The paired page interval for percentage points saved ranged from
+−1.213 to +0.064. The decision used the registered error ceiling.
+This comparison bundles two formatting changes and cannot distinguish
+their effects. Two complete offline scorings and a separate word edit
+calculation on the 25 page records agreed.

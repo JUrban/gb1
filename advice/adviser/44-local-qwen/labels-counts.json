@@ -1,0 +1,120 @@
+{
+  "advance": false,
+  "all_targets": {
+    "literal": 298,
+    "replacement": 36
+  },
+  "clock": {
+    "resumed": false,
+    "seconds": 1574.7053379090503
+  },
+  "different_from_forward": {
+    "literal": 57,
+    "replacement": 22
+  },
+  "movement": {
+    "away": {
+      "before": 29,
+      "errors": 27,
+      "gross_cost": 2,
+      "gross_saved": 4,
+      "harmed": 1,
+      "helped": 3,
+      "rows": 9,
+      "saved": 2,
+      "targets": 19,
+      "ties": 5,
+      "tokens": 80
+    },
+    "back": {
+      "before": 28,
+      "errors": 35,
+      "gross_cost": 8,
+      "gross_saved": 1,
+      "harmed": 8,
+      "helped": 1,
+      "rows": 14,
+      "saved": -7,
+      "targets": 40,
+      "ties": 5,
+      "tokens": 84
+    },
+    "between": {
+      "before": 38,
+      "errors": 39,
+      "gross_cost": 6,
+      "gross_saved": 5,
+      "harmed": 5,
+      "helped": 4,
+      "rows": 16,
+      "saved": -1,
+      "targets": 20,
+      "ties": 7,
+      "tokens": 130
+    },
+    "same": {
+      "before": 188,
+      "errors": 188,
+      "gross_cost": 0,
+      "gross_saved": 0,
+      "harmed": 0,
+      "helped": 0,
+      "rows": 123,
+      "saved": 0,
+      "targets": 255,
+      "ties": 123,
+      "tokens": 757
+    }
+  },
+  "usage": {
+    "failed": 0,
+    "generated": 1989,
+    "prompt": 64632,
+    "requests": 25,
+    "retries": 0
+  },
+  "vs_first": {
+    "before": 321,
+    "ci95": [
+      0.2728,
+      2.5135
+    ],
+    "empty_draws": 0,
+    "errors": 305,
+    "gross_cost": 9,
+    "gross_saved": 25,
+    "harmed": 7,
+    "helped": 19,
+    "page_losses": 2,
+    "page_ties": 14,
+    "page_wins": 8,
+    "pages_unscored": 1,
+    "rows": 189,
+    "saved": 16,
+    "saved_points": 1.4639,
+    "ties": 163,
+    "tokens": 1093
+  },
+  "vs_forward": {
+    "before": 299,
+    "ci95": [
+      -1.213,
+      0.064
+    ],
+    "empty_draws": 0,
+    "errors": 305,
+    "gross_cost": 16,
+    "gross_saved": 10,
+    "harmed": 14,
+    "helped": 8,
+    "page_losses": 9,
+    "page_ties": 12,
+    "page_wins": 3,
+    "pages_unscored": 1,
+    "rows": 189,
+    "saved": -6,
+    "saved_points": -0.5489,
+    "ties": 167,
+    "tokens": 1093
+  }
+}
