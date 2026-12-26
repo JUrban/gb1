@@ -53,3 +53,24 @@ higher coverage, a much lower overlap on shifted positions, and
 more matches to Qwen than A1c on the original positions. Shorter
 or longer output alone can influence these totals. Preserve only
 aggregate counts publicly. Keep individual alignments private.
+
+## Synthetic checks before using the notebook records
+
+[Projection and matching](visible_words.py) · [Exhaustive checks](test_visible_words.py)
+
+For each exact pair, concatenate the longest possible matches to
+its left and right. If adding this pair reaches the global optimum,
+it is a candidate at a fixed rank, one after the prefix length.
+Every maximum alignment has one pair per rank. A rank with a sole
+candidate identifies a mandatory pair. An independent enumerator
+of all matched subsequences agreed on both length and the full set
+of mandatory pairs for 3,969 pairs of binary sequences up to length
+five. Tests include offsetting changes at different word positions,
+words interrupted by doubt brackets, nested cancellations, broken
+math and markup. Complete math spans make a word boundary. Treat
+any unclear math boundaries or math containing a question mark
+as an excluded region under the original parser.
+
+```bash
+python -B -m unittest -q test_visible_words
+```
