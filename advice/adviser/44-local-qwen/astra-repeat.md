@@ -97,3 +97,36 @@ against enumeration. No reading is needed for either check.
 python -B astra_repeat.py --check-issued "$PRIVATE"
 python -B -m unittest -q test_astra_repeat test_context_sources
 ```
+
+### Shared physical components
+
+[Comparison functions](repeat_content.py) · [Synthetic cases](test_repeat_content.py)
+
+Check each Astra page against the detector rows separately first.
+Missing rows on one side must stop a comparison even when the other
+covers them. Then take the transitive closure of both partitions
+through shared rows. If one Astra reading joins rows 1 and 2 and
+the other joins rows 2 and 3, rows 1 through 3 contribute once.
+Maintain each reading order. Count supplemental records separately.
+The single subset requires one detector row and one region on each
+side. There is no text-based alignment of regions.
+
+Within each component use the union of exclusions across all three
+readings. Report unordered agreement patterns for literal strings
+and words separately, counting only nonempty agreements. Three
+blank sequences form a separate cell. Also retain each pair's own
+numerators and denominators, including one-sided blanks. For formula
+counts a shortfall means the second listed reading has fewer. Formula
+content is outside this count-only comparison. Keep both repeated
+readings of the audit panel in separate tables, ordered by session
+number within each page. This avoids counting any original page twice
+in a pooled denominator.
+
+The synthetic checks include all 81 pairs of complete two-row,
+two-region incident graphs and the 27 possibilities for three
+readings of blank or two different nonempty strings. No answer
+file or model is involved.
+
+```bash
+python -B -m unittest -q test_repeat_content test_astra_repeat test_paired_regions test_paired_content
+```
