@@ -9,7 +9,13 @@ from paired_regions import Region, require
 
 
 # Interpret a previously unknown disposition only after documenting its meaning.
-ROLE_MAP = {**{k: k for k in sorted(ROLES)}, "text": "body"}
+ROLE_MAP = {
+    **{k: k for k in sorted(ROLES)}, "text": "body",
+    "archive": "nontext", "background": "nontext", "mark": "nontext",
+    "annotation": "other_text", "aside": "other_text", "reference": "other_text",
+    "marginal": "margin", "cancel": "cancellation", "cancelled": "cancellation",
+    "insertion": "addition",
+}
 
 
 @dataclass(frozen=True)

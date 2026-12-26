@@ -55,6 +55,25 @@ class Adapter(unittest.TestCase):
         pins = Bindings(rows=2, **{k: digest(v) for k, v in raw.items()})
         return page_counts("B001", replace(pins, **overrides), **raw)
 
+    def test_explicit_roles_before_reading_text(self):
+        first = self.diplomatic["lines"][0]
+        for role in ("background", "mark", "archive"):
+            first.update(role=role)
+            counts = self.run_page()["all"]
+            self.assertEqual((counts["exclude_nontext"], counts.get("eligible", 0)), (2, 0))
+        for role in ("annotation", "aside", "reference", "marginal"):
+            first.update(role=role)
+            self.assertEqual(self.run_page()["all"]["eligible"], 1)
+
+    def test_marked_roles_keep_formula_counts_and_exclude_once(self):
+        for flag, roles, wrapped in (("addition", ["insertion", "addition"], "⟨$x$⟩"),
+                                     ("cancellation", ["cancel", "cancelled", "cancellation"], "⟦$x$⟧")):
+            for role in roles:
+                for text in ("$x$", wrapped):
+                    self.diplomatic["lines"][0].update(role=role, text=text)
+                    c = self.run_page()["all"]
+                    self.assertEqual((c["exclude_"+flag], c["excluded"], c["diplomatic_marks"]), (1, 2, 1))
+
     def test_receipt_mismatch(self):
         for k in self.blobs():
             with self.assertRaisesRegex(ValueError, "changed page input"):

@@ -441,3 +441,27 @@ Only after both notebooks and all stages are complete, use
 in the private workspace. The base path is relative to the private
 root. Check final numbers against the full roster before release.
 Keep individual disagreements and all identifying records private.
+
+### Dispositions fixed before scoring on 26 December
+
+The final inventory passed both seal checks and the offline replay.
+I counted just the unrecognized first-reading role labels, without
+inspecting text or local agreement. The following dictionary applies
+to both books. Counts are regions before grouping or exclusion.
+
+| Labels in the first readings | Interpretation |
+|---|---|
+| archive (1), background (129), mark (32) | Ancillary. A mark alone does not establish a reading. |
+| annotation (6), aside (11), reference (11) | Other text. Treat written notes and cross-references as writing. |
+| marginal (13) | Margin |
+| cancel (263), cancellation (2), cancelled (1) | Cancellation |
+| insertion (66), addition (2) | Addition |
+
+Treat an explicit cancellation or addition disposition as editorial
+markup even when brackets are missing. Count each reason once per
+component. Preserve these readings for the independent formula-count
+comparison under its own exclusions. Classifying ambiguous marks as
+ancillary may exclude some writing. The dictionary is fixed for
+every occurrence and unknown labels still stop the comparison.
+Synthetic tests cover role-only flags, redundant brackets and all
+twelve labels.

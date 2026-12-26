@@ -12,7 +12,8 @@ LAYERS = ("first", "strict")
 WORD = re.compile(r"[^\W_]+", re.UNICODE)
 METADATA = {"discard", "artifact", "rule", "drawing", "nontext"}
 # Canonical roles after mapping by the input adapter. Never turn arbitrary reader text into a key.
-ROLES = METADATA | {"body", "heading", "number", "margin", "formula", "label", "other_text"}
+EDITORIAL = {"cancellation", "addition"}
+ROLES = METADATA | EDITORIAL | {"body", "heading", "number", "margin", "formula", "label", "other_text"}
 LOCAL_STATUSES = {"read", "context", "validation", "invalid", "length"}
 
 
@@ -123,6 +124,7 @@ def add_component(c, group, regions, local):
     ref = merge([project(r.text, True) for r in a if r.role not in METADATA])
     versions = {k: merge([project(getattr(x, k), False) for x in b]) for k in LAYERS}
     flags = set(ref.flags).union(*(p.flags for p in versions.values()))
+    flags.update(r.role for r in a if r.role in EDITORIAL)
     if nontext:
         flags.add("nontext")
     for flag in flags:
