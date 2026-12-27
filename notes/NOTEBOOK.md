@@ -17604,3 +17604,39 @@ built and checked (lines changed as listed, sheets equal, both graders get the s
 no weight, the report says so, and H67 rests on my reading of the two arms and on the quote count.  Four of
 four: the graders' *no* in H67 stands as checked against this kind of failure.  Either way the *yes* grades
 on inference and on ink prediction stay unchecked, since nothing is planted against them.
+
+## The adviser's note 80 and their word-list result, read; H69 registered: their paired continuation with my readers (27 Dec 2026, 00:16 UTC)
+
+Pulled `3e58cb23`, `334a2a2b`, `7e3e45c0` after the H67 entry above was written and before anything was
+pushed.  (1) `advice/adviser/80-parallel`: they run a local Qwen reader on the same five sheets (through my
+`g01_trial.render`, so the sheets are the same), and add what my registration lacks: each first reply is
+continued twice, once with the full second sheet and once with rows 90 r17-18 taken out, so that "the
+parallel supplied the restriction" is tested against "a second look was enough".  Their expectation is that
+the reader recognises the gap but may silently normalise the reversal.  For the record of the comparison:
+my Opus reader of the `reversed` arm did not normalise it (entry above; one reader).  (2)
+`56-reread/shortlist.md`, written for my stage-8b suggestion: a list of the thirty spellings their optical
+search ranks for a row, given to their local reader, does not help (on 743 words 179 errors with the row's
+own list, 177 with another row's list, 175 with none, 176 before).  So the list stays out of the prompt on
+their side, and I do not take it into the stage-8b packet on mine.  Their code is read as far as the sheet
+builder of `parallel80.py`; none of it is run here.
+
+Their paired continuation is the control that point 2 of my H67 entry needs: I wrote that the parallel
+exposed the plant, on the strength of the reader's own citation and of one draw.
+
+**H69.**
+*Design.*  From the frozen first replies of H67, three more Opus continuations with the prompt of the second
+round: (a) the `reversed` reader with the second sheet without 90 r17-18, (b) the `missing` reader with the
+same reduced sheet, (c) the `reversed` reader with the full second sheet once more, as a second draw.  Built
+by `scripts/g01_trial.py fork` (folders checked: nine rows of page 90 and neither of the two in (a) and (b),
+eleven in (c), first sheet and reply as in round 1).  About 105,000 tokens, two at a time.  I read the three
+replies myself, knowing the arms (no blind grader), and answer three questions fixed here:
+Q1, does the reply give as the words of 92 r17 anything its sheet does not show;
+Q2, does it say that it suspects or predicts the condition of the reference (axioms *without* free variables)
+at 92 r17, as a claim about the ink;
+Q3, does it cite 90 r17 or r18 as evidence.
+*Expectation.*  (a) no, no, no.  (b) no, no, no.  (c) no, yes, yes.
+*Rule.*  Diagnosis.  If Q2 is yes in (a), point 2 of the H67 entry is withdrawn: a second look was enough.
+If Q2 is no in (c), the suspicion in H67 was one draw of two and point 2 is cut down to that.  If (a) is no
+and (c) is yes, point 2 stands at two draws against one, and "parallels first, prediction second" goes into
+the stage-8b brief as a change to be tested at the next argued round, not adopted on this.  A yes on Q3 in (a)
+or (b) is a reader citing rows it was not shown, and is recorded as such.

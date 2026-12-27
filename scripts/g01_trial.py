@@ -377,6 +377,25 @@ def cmd_controlscore(a):
     json.dump(dict(by_item=out, counts=dict(T)), open(os.path.join(a.dest, "control", "score.json"), "w"), indent=1)
 
 
+TWO = {(90, 17), (90, 18)}
+
+
+def cmd_fork(a):
+    """The paired continuation of the adviser's note 80, from the frozen first replies: for the arms named, the second
+    sheet without 90 r17-18 (round2b), or the full second sheet once more for a second draw (round2c)."""
+    private(a.dest); variants, _ = make(); who = {arm: r for r, arm in json.load(open(os.path.join(a.dest, "host-only.json"))).items()}
+    for folder, arms, drop in (("round2b", a.reduced, TWO), ("round2c", a.again, set())):
+        for arm in arms:
+            reader = who[arm]; d = os.path.join(a.dest, folder, reader); os.makedirs(d)
+            sheet = render({k: v for k, v in variants[arm].items() if k not in drop}, True)
+            full = open(os.path.join(a.dest, "round2", reader, "READ.md"), encoding="utf-8").read()
+            assert (sheet == full) == (not drop) and all(("p%d r%02d |" % k in sheet) == (not drop) for k in TWO)
+            open(os.path.join(d, "READ.md"), "w", encoding="utf-8").write(sheet)
+            for src, dst in (("READ.md", "SHEET1.md"), ("reply.md", "REPLY1.md")):
+                open(os.path.join(d, dst), "w", encoding="utf-8").write(open(os.path.join(a.dest, "round1", reader, src), encoding="utf-8").read())
+    print(f"folders: {len(a.reduced)} without 90 r17-18 (round2b), {len(a.again)} for a second draw (round2c)")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("report"); p.set_defaults(f=cmd_report)
@@ -387,6 +406,7 @@ def main():
     p = sub.add_parser("after"); p.add_argument("dest"); p.set_defaults(f=cmd_after)
     p = sub.add_parser("control"); p.add_argument("dest"); p.add_argument("--seed", type=int, required=True); p.add_argument("--graders", nargs="+", default=["opus", "sonnet"]); p.set_defaults(f=cmd_control)
     p = sub.add_parser("controlscore"); p.add_argument("dest"); p.set_defaults(f=cmd_controlscore)
+    p = sub.add_parser("fork"); p.add_argument("dest"); p.add_argument("--reduced", nargs="*", default=[], choices=ARMS); p.add_argument("--again", nargs="*", default=[], choices=ARMS); p.set_defaults(f=cmd_fork)
     a = ap.parse_args(); a.f(a)
 
 
