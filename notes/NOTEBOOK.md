@@ -18009,3 +18009,16 @@ line is *nothing to prove*; its verdict word is a proof word for remarks beside 
 slice such an item got a referee, who could change nothing in the table whatever it found.  From here on an
 item whose reader proposes no change of status gets no referee.  The cost of that is stated: the word
 *nothing to prove* is then the reader's alone, and the count of such lines is reported as that.
+
+## H70: the scorer and the referee builder now follow the rule by line (27 Dec 2026, 01:08 UTC)
+
+Seven of the eight readers of the second slice are in.  One has the verdict word *partly* for its item (six
+lines: two *proved by hand*, three *nothing to prove*, one *not reached*).  The builder of H45 gives a
+referee only to an item whose verdict word is a proof or a refutation, and the scorer amends only for such
+items: both were written for items of one matter.  My rule of the entry "before any amendment" is by line
+and does not ask for the item's word.  So, before any referee of this slice is built: `referee --lines` and
+`nextscore --lines` (new, one test) do what that entry says.  A referee is built for every item with a line
+whose word is a proof or a refutation and for which a status is proposed; a line changes where the reader's
+own word for it calls for the proposed status and the referee does not say *does not stand*.  Run on the
+first slice it gives what I had by hand: five lines applied, one not applied because the referee does not
+let the proof stand, one because the reader's word for the line calls for another status.

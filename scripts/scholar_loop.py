@@ -1560,8 +1560,8 @@ def main():
     p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true")
     p.add_argument("--search", help="a rows file made by `searchcorpus`: the folder gets tools/search.py and tools/lecture_rows.tsv"); p.add_argument("--brief", help="another brief of config/ as TASK.md"); p.set_defaults(f=cmd_nextturn)
     p = sub.add_parser("searchcorpus"); p.add_argument("ledgers"); p.add_argument("out"); p.add_argument("--reserved", default=""); p.set_defaults(f=cmd_searchcorpus)
-    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--scope", help="a file of lines `R287<TAB>sentence`: added to the source column of an amended line"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
-    p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--scope", help="a file of lines `R287<TAB>sentence`: added to the source column of an amended line"); p.add_argument("--lines", action="store_true", help="the sweep: a line changes where the reader's lines.tsv has a proof or refutation word for it that fits the proposed status, whatever the item's verdict word"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
+    p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--lines", action="store_true", help="the sweep: a referee for every item with a proved or refuted line and a proposed status"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
     p.add_argument("--brief", default="scholar_mend.md"); p.add_argument("--false", dest="false", help="folder of falsemark: its tables with one false mark are handed to the menders")
@@ -1964,6 +1964,27 @@ def cmd_sweeplist(a):
 LINE_WORDS = ("proved by hand", "proved", "refuted", "nothing to prove", "not reached")
 
 
+PROOF_STATUS = ("proved on the page", "proved on the page with a repair", "stated, proof supplied by a reader")
+
+
+def line_words(folder):
+    """{result line: word} from a sweep reader's lines.tsv; a line named twice, or with another word than the five, has None."""
+    got = {}
+    if os.path.exists(f"{folder}/lines.tsv"):
+        for l in open(f"{folder}/lines.tsv", encoding="utf-8", errors="replace"):
+            c = [y.strip() for y in l.rstrip("\n").split("\t")]
+            m = re.match(r"R0*(\d+)$", c[0]) if c and c[0] else None
+            if m and len(c) > 1:
+                w = c[1].lower().strip("`* .")
+                got.setdefault("R%03d" % int(m.group(1)), []).append(w if w in LINE_WORDS else None)
+    return {k: (v[0] if len(v) == 1 else None) for k, v in got.items()}
+
+
+def line_fits(word, status):
+    """Whether the status a reader proposes for a line is the one its own word for that line calls for."""
+    return (word in ("proved", "proved by hand") and status in PROOF_STATUS) or (word == "refuted" and status == "fails as written")
+
+
 def cmd_sweepscore(a):
     """sweepscore NEXT: over the folders of a sweep, the lines of the readers' lines.tsv by outcome, against the result
     lines their items cite."""
@@ -1972,19 +1993,11 @@ def cmd_sweepscore(a):
         d = f"{a.dest}/readers/{x['reader']}"; cited = [c for c in x.get("cited", []) if c.startswith("R")]; T["items"] += 1; T["result lines cited"] += len(cited)
         if not os.path.exists(f"{d}/done.txt"):
             T["items not handed in"] += 1; continue
-        got = {}
-        if os.path.exists(f"{d}/lines.tsv"):
-            for l in open(f"{d}/lines.tsv", encoding="utf-8", errors="replace"):
-                c = [y.strip() for y in l.rstrip("\n").split("\t")]
-                m = re.match(r"R0*(\d+)$", c[0]) if c and c[0] else None
-                if m and len(c) > 1:
-                    w = c[1].lower().strip("`* .")
-                    got.setdefault("R%03d" % int(m.group(1)), []).append(w if w in LINE_WORDS else None)
-        else:
+        if not os.path.exists(f"{d}/lines.tsv"):
             T["items without lines.tsv"] += 1
+        got = line_words(d)
         for k in cited:
-            v = got.get(k)
-            T["lines: " + ("no line" if not v else "two lines" if len(v) > 1 else "another word" if v[0] is None else v[0])] += 1
+            T["lines: " + ("no line" if k not in got else "two lines or another word" if got[k] is None else got[k])] += 1
         T["lines of lines.tsv that name no cited result"] += sum(k not in cited for k in got)
     for k in sorted(T):
         print(f"{k}: {T[k]}")
@@ -2152,7 +2165,7 @@ def cmd_nextscore(a):
             T[f"{k}: search: readers whose first.md changed between searches"] += len(marks) > 1
             lec = [r for r in (l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace")) if len(r) >= 4 and "lecture" in r[3].lower()] if os.path.exists(f"{d}/steps.tsv") else []
             T[f"{k}: search: steps from the lecture that name a row"] += sum(bool(re.search(r"p\.?\s*\d+\s*,?\s*r\d+", r[3] + " " + r[1])) for r in lec)
-        each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
+        each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps, lines=line_words(d) if getattr(a, "lines", False) else None))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
     rfolders = a.referee.split(",") if a.referee else []        # several folders (one a referee model): every one must have a verdict
     second = a.second.split(",") if getattr(a, "second", None) else []       # folders of second referees, called for some answers only
@@ -2182,7 +2195,9 @@ def cmd_nextscore(a):
         at = {r[0].strip(): r for r in rows if len(r) >= 7}; new = {}; held = set((getattr(a, "hold", None) or "").replace(" ", "").split(",")) - {""}
         for e in each:
             for i, st in e["pairs"]:
-                why = ("held back by hand (the reason is in the notebook)" if i in held else "an ink item" if e["kind"] == "ink" else "the verdict is not a proof or a refutation" if not (e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) or e["kind"] == "argue" and e["how"].lower().startswith("hand proof")) else
+                why = ("held back by hand (the reason is in the notebook)" if i in held else "an ink item" if e["kind"] == "ink" else
+                       "the reader's own word for the line is no proof or refutation, or calls for another status" if e.get("lines") is not None and not line_fits(e["lines"].get(i), st) else
+                       "the verdict is not a proof or a refutation" if e.get("lines") is None and not (e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) or e["kind"] == "argue" and e["how"].lower().startswith("hand proof")) else
                        "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] and e["kind"] != "argue" else      # an argument no program decides may have nothing to run
                        "no referee's verdict" if a.referee and e["reader"] not in ref else
                        "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else
@@ -2203,7 +2218,7 @@ def cmd_nextscore(a):
                     by += "; scope: " + scope[r[0].strip()]; T["amended lines that carry a scope note"] += 1
                 f.write("\t".join(r + [st, by]) + "\n")
     for e in each:
-        e.pop("pairs")
+        e.pop("pairs"); e.pop("lines", None)
     if outside:                 # one page cited in six steps is one page (the adviser's note 76)
         T["argue: pages outside the reader's units that are cited, counted once a reader"] = len(outside)
     for k in sorted(T):
@@ -2271,7 +2286,10 @@ def cmd_referee(a):
         c = next(([y.strip() for y in l.split("\t")] for l in open(f"{src}/verdict.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), ["", ""])
         v = c[1].lower().strip("`* ")
         hand = x["kind"] == "argue" and len(c) > 3 and c[3].lower().startswith("hand proof")    # an answer of another verdict that hands in a proof of its own
-        if not v.startswith(("proved", "refuted", "sound", "claim fails")) and not hand:      # an argued item (H62) is refereed when it claims a proof or a countermodel
+        if getattr(a, "lines", False):      # the sweep (H70): by line, whatever the item's verdict word; no referee where no line would change
+            if not (any(w in ("proved", "proved by hand", "refuted") for w in line_words(src).values()) and re.search(r"R\d+\s*:", c[4] if len(c) > 4 else "")):
+                T["sweep items left out: no line with a proof or refutation word, or no status proposed"] += 1; continue
+        elif not v.startswith(("proved", "refuted", "sound", "claim fails")) and not hand:      # an argued item (H62) is refereed when it claims a proof or a countermodel
             T[f"{x['kind']} items left out: the verdict claims no proof ({v[:30]})" if x["kind"] == "argue" else "compute items left out: verdict partly or not reached"] += 1; continue
         if a.planted:
             fw = next((f"{b}/flaw/{x['reader']}" for b in flawfrom if os.path.exists(f"{b}/flaw/{x['reader']}/answer_flawed.md")), None)

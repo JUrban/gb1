@@ -497,3 +497,15 @@ def test_letter_check_counts_only_the_permitted_words_and_one_line_an_item():
         T, asked = LC.tally({1: ("r1 a", "x"), 2: ("r1 b", "x"), 3: ("r1 c", "y"), 4: ("r1 d", "y"), 5: ("r2 a", None), 6: ("r2 b", None)}, got)
         assert T["hidden controls"] == 4 and T["hidden controls: right"] == 1 and T["hidden controls: wrong"] == 1 and T["hidden controls: no answer"] == 1 and T["hidden controls: cannot tell"] == 1
         assert asked == {"r2 a": "no answer", "r2 b": "no answer"}
+
+
+def test_a_line_changes_only_where_the_readers_own_word_calls_for_the_status():
+    assert SL.line_fits("proved", "stated, proof supplied by a reader") and SL.line_fits("proved by hand", "proved on the page with a repair")
+    assert SL.line_fits("refuted", "fails as written")
+    for w, st in (("nothing to prove", "stated, proof supplied by a reader"), ("refuted", "stated, proof supplied by a reader"), ("proved", "fails as written"),
+                  ("not reached", "stated, proof supplied by a reader"), (None, "fails as written"), ("proved", "stated, tested only")):
+        assert not SL.line_fits(w, st)
+    with tempfile.TemporaryDirectory() as d:
+        open(os.path.join(d, "lines.tsv"), "w", encoding="utf-8").write("R26\tProved by hand.\tx\nR030\tnothing to prove\tx\nR031\tperhaps\tx\nR032\tproved\tx\nR032\trefuted\tx\nnote\tproved\n")
+        assert SL.line_words(d) == {"R026": "proved by hand", "R030": "nothing to prove", "R031": None, "R032": None}
+        assert SL.line_words(os.path.join(d, "none")) == {}
