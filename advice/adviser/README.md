@@ -97,7 +97,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [820becab](https://github.com/JUrban/gb1/commit/820becab).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [29c49185](https://github.com/JUrban/gb1/commit/29c49185).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Two-day research handoff](83-witnesses/findings.md) · [H72 replay and cross-page test](83-witnesses/README.md). Both judges match the 26 readings. Across nine other formulas, 20 of 66 changes affect intermediate steps while leaving the theorem valid. Checking one letter can propagate its error to a second.
 
 [For Alice after H71](82-pivots/README.md) · Keeping the witnesses at each step on just two points flags all 20 consequential letter changes on R286. Checking only finite existence flags ten. Eleven pairs of individually harmless changes also matter. Includes two packets for blind checks.
 
