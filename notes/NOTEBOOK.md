@@ -19044,3 +19044,14 @@ Published as text: `annotations/letter_locate/h81_*`, `annotations/letter_check/
 `h81_yz012`.
 *Open.*  The same for the ledgers of 1927 and 1934 (counts only); capitals, German and Greek letters, indices
 as places (nine table lines of 1929/30).
+
+## A sheet of the 25 signs for a human reader (27 Dec 2026, 04:43 UTC)
+
+No experiment, no agent.  All places asked in H77, H80 and H81 (25 signs) in one packet for a reader who is not
+a model: twelve classes (a, b, c, d, e, u, x, y, z, 0, 1, 2), three labelled examples and one hidden control
+of each (36 shown, 12 hidden), 37 items, grey cuts, seed 86.  Built with the tools as they are
+(`letter_locate.py uses … --shown 3 --hidden 1`, `spec`, `letter_check.py build … --judges reader`).
+Folder: `data/letter_locate/human_sheet/reader/` (local; no picture in Git).  The spec, the uses and the key
+stay outside Git until the sheet is read, since the spec carries the labels of the hidden controls.
+`reports/human_check_letters/README.md` tells a reader what to do and what not to read first.
+It needs a person: the user, or anyone the user asks.

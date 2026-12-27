@@ -1086,7 +1086,9 @@ transcription: twelve as two blind typings had them, four as a reader of the loo
 which a failure rests are read as typed.  53 hidden controls a model in the packets that stand, all right.
 One place of the twelve-letter row on page 51 stays unreadable alone; one letter of page 104 was named as a
 digit.  What the design still cannot exclude: a judge sees what stands next to the letter (a bracket, a
-neighbour), and all the routes are one family of models.  Not yet within reach of the chain: the ledger's
+neighbour), and all the routes are one family of models.  For that there is now a sheet for a human reader
+with all 25 signs asked so far and 12 hidden controls (`reports/human_check_letters/README.md`; the pictures are
+local); it waits for a reader who has not seen the answers.  Not yet within reach of the chain: the ledger's
 changes of capitals, German and Greek letters, indices and bars (table lines R028, R044, R045, R053, R078,
 R089, R097, R156, R169); the skeleton blanks lower-case letters and signs the host names.
 
