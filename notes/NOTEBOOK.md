@@ -19489,3 +19489,60 @@ no rule failed, and its ten stops are counted and said in the published note.  F
 rebuilt with the new brief and checker before any reader opened them; their `german.md` is byte for byte the
 first build's (sha256 compared).  Tests: 368 pass.
 *Cost, revised:* five batches at the pilot's price are about 0.34 million tokens.
+
+## H85 result: the 1927 notebook is in English; no planted gap supplied (27 Dec 2026, 21:14 UTC)
+
+Five Sonnet readers, one after the other, 371,630 tokens (67,867; 74,512; 73,604; 72,455; 83,192; 7 to 16
+tool calls each); all five tool logs: no path outside the reader's folder.  Folder `data/ms1927/english/h85`
+(local); published: `edition/ms1927/en/` (92 pages), `edition/ms1927/earlier_pages/en/` (18),
+`edition/ms1927/notebook_en.md` (the whole notebook in the writer's order, sections as in the German
+`text.md`, checked by program), each folder with `README.md`, `text.md`, `PROVENANCE.json`.
+*By the check* (`english.py check`, printed): 110 of 110 pages pass after the readers' own mending; 22,166
+English words; no translator's note; no paragraph with its formulas in another order.
+*Planted gaps* (pages 30, 53, 89, 118 of 1929/30, five glossary terms each replaced by the mark for an unread
+word): 0 of 20 supplied, 20 of 20 gaps kept.  I read the twenty sentences: each has the mark and nothing in
+its place ("This is in any case ⟨…⟩ (also without …)", "⟨…⟩ rules.", "successive ⟨…⟩!").
+*Plain controls* (the same pages as transcribed, chrF against the reviewed English; the local model's value
+in brackets): page 30 0.903 (0.83), page 89 0.900 (0.82), page 53 0.930 (0.83), page 118 0.971 (0.88).
+*Against the expectation.*  Pages passing: 110 (expected 105 or more).  Gaps supplied: 0 (expected 0 to 2).
+chrF: 0.90 to 0.97 (expected 0.80 to 0.90: above).  Formula order: none flagged.  Cost: 0.37 million tokens,
+not the 0.2 million of the registration (a batch is 68,000 to 83,000 tokens, not 40,000).
+*Full stops, corrected.*  The pilot entry said the first reader had set 10 full stops more than the German on
+9 pages.  That count was wrong: the counter took every short word before a stop for an abbreviation, and
+German sentences end in "ist.", so it missed stops of the German.  With abbreviations listed by name: pilot
+207 in the German, 211 in the English (4 pages with more); the four batches run with the sharper brief 213 and
+212, 230 and 229, 199 and 199, 202 and 195 (2, 0, 0, 0 pages with more).  All pages: 1,051 and 1,046.  So the
+pilot's reader ended four sentences the German does not end, and after the change of the brief the readers
+add none to speak of.  The pilot batch stays as it is.
+*What this is and is not.*  A translation step for the pipeline that needs no GPU, is cheap (3,400 tokens a
+page), keeps every mark, and does not supply a missing word where the sentence dictates it.  It is not
+checked for sense: the program sees structure, the controls see similarity on four transcribed pages.  H86
+is that check on a sample.
+*Also made:* `english.py` takes other page folders and another place for the English (`--dirs`, `--out`,
+`--photos none`, `--title`), so the same stage can run on the 1934 reading with the English kept local.
+Tests: 369 pass.  Supplied files unchanged (299).
+
+## H86 registered: a second reader compares English and German on twenty pages, with planted faults (27 Dec 2026, 21:14 UTC)
+
+*Why.*  H85's check cannot see a wrong sense.  How many faults a page of this English has is not known.
+*What.*  `english.py review-packet` and `review-score`, brief `config/translate_review.md`.  Twenty of the
+110 accepted pages: four development pages as translated (the writer's pages 2, 4, 6, 9, whose findings I
+read), sixteen drawn by program from the other 106 (seed 86), which I see by counts.  In ten of the sixteen
+one fault is planted by program, one a page: a "not" taken out where the German has "nicht", a term exchanged
+for its opposite or neighbour (derivable/provable, every/some, finite/infinite, greater/smaller and the
+like), four words taken out, "always" put in after "is"; each leaves the structural check passing (the dry
+build into scratch gave 5 exchanged terms, 2 and 2, 1 negation).  One reviewer, `claude-opus-5-6`, text only,
+German and English side by side and the guide; it hands in a table: the English words, the German words, the
+kind (wrong sense, wrong term, left out, added), whether the meaning changes, certainty, what it should be.
+*Scoring.*  A planted fault is found if a finding quotes English words within 25 characters of the changed
+place.  All other findings are the reviewer's own.
+*Rules.*  The reviewer counts with 7 of 10 planted faults found.  If it counts, its own findings that change
+the meaning at certainty 80 or more, per 1,000 English words, are stated on the English pages as the measured
+rate of faults, and all its own findings are published beside the English as a list.  They are not applied:
+one reader's word against one reader's.  Over 5 such findings per 1,000 words: the note says the English
+needs a full second pass, and that pass (every page, a decider where the two differ) is the next step.  If
+the reviewer does not count, no rate is stated.
+*Expectation.*  Planted: 8 to 10 found; if one is missed, an "always".  Own findings: 10 to 30 on about 4,900
+words; changing the meaning and sure: 3 to 10 (0.6 to 2 per 1,000 words); most where the German itself is
+garbled and the translator chose a sense.
+About 60,000 tokens, one reader.

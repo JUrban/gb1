@@ -10,6 +10,8 @@ aggregate, to measure the chain.  Their readings lay in the run folders; on 26 D
 out as they stand ([`scripts/ms1927/earlier_pages.py`](../../../scripts/ms1927/earlier_pages.py)), so that the
 whole notebook can be read in one place: [`text.md`](text.md) has the running text of the eighteen pages, and
 [`../notebook.md`](../notebook.md) that of all 110 in the writer's order.
+In English (a machine translation of these readings, 27 December 2026): [`en/`](en/README.md), one file a
+page, and [`../notebook_en.md`](../notebook_en.md) for the whole notebook.
 
 **They are kept apart from the 92 pages on purpose.**  They went through the same chain (recogniser A1c, which
 has seen nothing of this notebook; layout, text and image readers and the editor and collator `claude-opus-5-6`)

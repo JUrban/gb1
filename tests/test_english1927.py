@@ -87,14 +87,14 @@ def test_packet_check_publish_on_a_small_folder_and_a_changed_page_is_not_publis
         json.dump([dict(file="p001.md", number=1, photo="IMG_1.jpeg"), dict(file="p002.md", number=2, photo="IMG_1.jpeg")], open(os.path.join(d, "pages.json"), "w"))
         E.HERE, E.DIRS = root, ["edition/ms1927"]
         dest = os.path.join(root, "data/run")
-        E.cmd_packet(argparse.Namespace(dest=dest, chars=30000, controls="", gaps=0, seed=1, only=None, batches=None))
+        E.cmd_packet(argparse.Namespace(dest=dest, chars=30000, controls="", gaps=0, seed=1, only=None, batches=None, dirs=None))
         r = os.path.join(dest, "b01/reader")
         assert sorted(os.listdir(r)) == ["GUIDE.md", "TASK.md", "check.py", "german.md"] and "⟨…⟩" in open(os.path.join(r, "german.md"), encoding="utf-8").read()
         open(os.path.join(r, "english.md"), "w", encoding="utf-8").write("## t01\n\n" + EN + "\n\n## t02\n\nthe formula $a$ is ~~not~~ derivable\n")
         E.cmd_check(argparse.Namespace(dest=dest, show_controls=False))
         assert json.load(open(os.path.join(dest, "score.json")))["total"]["accepted"] == 2
         open(os.path.join(d, "p002.md"), "w", encoding="utf-8").write(page("die formel $b$ ist ableitbar"))        # the reading changed after the packet
-        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model"))
+        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model", dirs=None, out=None, photos=None, title=None))
         out = os.path.join(d, "en")
         assert sorted(os.listdir(out)) == ["PROVENANCE.json", "README.md", "p001.md", "text.md"]
         one = open(os.path.join(out, "p001.md"), encoding="utf-8").read()
@@ -103,13 +103,35 @@ def test_packet_check_publish_on_a_small_folder_and_a_changed_page_is_not_publis
         prov = json.load(open(os.path.join(out, "PROVENANCE.json"), encoding="utf-8"))
         assert list(prov["pages"]) == ["p001"] and prov["not_translated"] == ["p002"]
         assert open(os.path.join(d, "p001.md"), encoding="utf-8").read() == page(DE)                                # the page file is not touched
+        aside = os.path.join(root, "data/private/en")                                                               # a folder of pages that must not be written into
+        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model", dirs="edition/ms1927", out=aside, photos="none", title="A manuscript"))
+        one = open(os.path.join(aside, "p001.md"), encoding="utf-8").read()
+        assert "(../../../edition/ms1927/p001.md)" in one and "photograph" not in one.split("\n")[2]
+        assert open(os.path.join(aside, "README.md"), encoding="utf-8").read().startswith("# A manuscript in English")
     finally:
         E.HERE, E.DIRS = keep; shutil.rmtree(root)
 
 
 def test_a_full_stop_the_german_has_not_is_remarked_on_and_abbreviations_are_no_stops():
-    g = "## t01\n\nzB ist $a.$ ableitbar. dann gilt 1. der satz von Br. und 2. der andere\n"
-    assert C.stops("zB ist $a.$ ableitbar. dann gilt 1. der satz von Br. und 2. der andere") == 1
-    assert C.stops_added(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of Br. and 2. the other\n") == {}
-    assert C.stops_added(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of Br. and 2. the other.\n") == {"t01": (1, 2)}
-    assert C.check(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of Br. and 2. the other.\n") == {"t01": []}     # a remark, no failure
+    g = "## t01\n\nzB ist $a.$ ableitbar. dann gilt 1. der satz von S. 3 und 2. der andere\n"
+    assert C.stops("zB ist $a.$ ableitbar. dann gilt 1. der satz von S. 3 und 2. der andere") == 1
+    assert C.stops("was ableitbar ist. und so. weiter") == 2 == C.stops("which is derivable. and so. on")      # a short word before a stop is no abbreviation
+    assert C.stops_added(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of p. 3 and 2. the other\n") == {}
+    assert C.stops_added(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of p. 3 and 2. the other.\n") == {"t01": (1, 2)}
+    assert C.check(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of p. 3 and 2. the other.\n") == {"t01": []}     # a remark, no failure
+
+
+def test_a_planted_fault_keeps_the_page_passing_and_is_found_by_the_words_a_reviewer_quotes():
+    de = "die formel $a$ ist nicht ableitbar, wenn man die regel der einsetzung auf die erste formel anwendet und [dann?] ~~nicht~~ schliesst"
+    en = "the formula $a$ is not derivable, if one applies the rule of substitution to the first formula and [then?] ~~not~~ infers"
+    for kind, changed in (("negation", "the formula $a$ is derivable,"), ("term", None), ("left out", None), ("added", "is always not derivable")):
+        new, start, end, what = E.fault(kind, de, en, random.Random(3))
+        assert new != en and C.problems(de, new) == [] and "~~not~~" in new and "[then?]" in new and "$a$" in new, kind
+        assert changed is None or changed in new, (kind, new)
+        assert 0 <= start < end <= len(new)
+    new, start, end, what = E.fault("term", de, en, random.Random(3))
+    assert ("provable" in new) != ("second" in new)                                         # one of the two words that can be exchanged, never one inside a bracket
+    assert E.fault("negation", "die formel ist ableitbar", "the formula is derivable", random.Random(1)) is None
+    span = E.locate(" not  provable, if one ", new) if "provable" in new else E.locate("to the second formula", new)
+    assert span and span[0] < end + 25 and start - 25 < span[1]
+    assert E.locate("words that are not there", new) is None

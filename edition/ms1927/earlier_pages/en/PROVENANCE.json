@@ -1,0 +1,208 @@
+{
+ "what": "English of the running German text of the page files of this folder's parent",
+ "made_by": "scripts/ms1927/english.py publish",
+ "chain": "gb1 chain v3 reading (see the parent folder), then translation step t1: one reader a batch of pages, text only, accepted by scripts/ms1927/english_check.py",
+ "brief": "config/translate_reading.md",
+ "guide": "transcription/TRANSLATION_GUIDE.md",
+ "pages": {
+  "e001": {
+   "file": "p001.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9974f25f68f9e46510fcf68b6e55caa626a9ec27813a11d844bdb1af729a060a"
+  },
+  "e002": {
+   "file": "p002.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "da91f8d24e71be1a7dd4cf6149b3f9c1a2fd7428fd2238e3c4006660039ccb63"
+  },
+  "e003": {
+   "file": "p003.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "66d204090c8743f50ec9d76840295b2eb74a51c9e29e256a833462a776480416"
+  },
+  "e004": {
+   "file": "p004.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "4d79f42797622d8529f474a0b5b4a8003138cb5518ef3266ff9503a92ecc08b8"
+  },
+  "e005": {
+   "file": "p005.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a49d5fb47ca94a16222a944f87e8ec5b458a070a225e189ad8b9e4aa961cd092"
+  },
+  "e006": {
+   "file": "p006.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "500bf57cb98e7ce968ab32e05f25dd51a0205122d2a9f8e710cfbaec4f7a4745"
+  },
+  "e007": {
+   "file": "p007.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "1ad70ff9a1cb661aade0fcc02069bd1ff3833d1abe3e83fbc2bc97fb0eeedaaa"
+  },
+  "e008": {
+   "file": "p008.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "637156c651d45ad2fa0e6189a5845750f1d1dda66a969d3b718b1deee6b7e6d2"
+  },
+  "e009": {
+   "file": "p009.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "23cb68ab573893599e5f4c9435507a108f58c3263e33f46139b1664852583115"
+  },
+  "e010": {
+   "file": "p010.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "cdf2f2476249cb067c4a14b1441ba47785d6fbfd727ee47cc0e856bb1a80dce8"
+  },
+  "e011": {
+   "file": "p011.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "bb4fc5c3cbf7ac52a11604f7b3c656f06b93940c8e5b3f3c9ce2fbc797622c52"
+  },
+  "e012": {
+   "file": "p012.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "ec3083118e0f86427248a21db21f959c12a283644b4fb149a0c49ec828f7d3bf"
+  },
+  "e013": {
+   "file": "p013.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "7fbf355fe54776c48e290ba0d589b1ec71f6709b290e85ef6930fe79edb535b1"
+  },
+  "e014": {
+   "file": "p014.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "215bb8a490ee0636c303c28f772d010603435fec8635d2ed5eda2fb5598b46e6"
+  },
+  "e015": {
+   "file": "p015.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a6f49f87acb30408c55d13ce23635b8805bc531f7b1c102427940a8dbed4373b"
+  },
+  "e016": {
+   "file": "p016.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "c3793793503a1cf5c74e224b3cdc58380805840d11227d6544cd26ec54fbfa23"
+  },
+  "e020": {
+   "file": "p020.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9d1e089ebc0fd99cd1fdc0f4ce3cee6047da6832da46ae84359a9ffb8ad6a2e9"
+  },
+  "e021": {
+   "file": "p021.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "91f86919bfbd1d634bc4c2d7506c5d54d6a64e817b2d3f7cbe4f8c9900ef31ad"
+  }
+ },
+ "runs": {
+  "b01": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 67867,
+   "tool_calls": 9,
+   "brief": "config/translate_reading.md as registered (de0378a4)"
+  }
+ },
+ "controls": [
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.903,
+   "local_model": 0.83
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.9,
+   "local_model": 0.82
+  },
+  {
+   "batch": "b03",
+   "kind": "control_gapped",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b03",
+   "kind": "control_gapped",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b04",
+   "kind": "control_plain",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.93,
+   "local_model": 0.83
+  },
+  {
+   "batch": "b04",
+   "kind": "control_plain",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.971,
+   "local_model": 0.88
+  },
+  {
+   "batch": "b05",
+   "kind": "control_gapped",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  }
+ ],
+ "not_translated": []
+}

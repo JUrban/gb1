@@ -8,6 +8,15 @@ manuscript.**  They are here so that they can be read, checked and corrected.
 **To read the text through:** [`text.md`](text.md) has the running text of all 92 pages in the writer's
 order in one file (`scripts/ms1927/running_text.py`; the same text as at the end of each page file).
 
+**In English:** [`en/`](en/README.md) has every page in English, one file a page; [`en/text.md`](en/text.md)
+has the 92 pages in one file and [`notebook_en.md`](notebook_en.md) the whole notebook.  It is a machine
+translation of this machine reading, made on 27 December 2026 (`scripts/ms1927/english.py`, model
+`claude-sonnet-5-6`): word by word where English allows, the unread places, doubtful readings and struck
+passages marked as in the German, nothing supplied and nothing mended.  A program accepted each page (formulas
+character for character, the same marks).  On pages of the 1929/30 lecture hidden among the work the
+translators supplied none of 20 technical terms that had been taken out.  Every error of the reading is in
+the English too.
+
 None of these pages has a full transcription.  Ten of them carry a transcribed passage (marked in the
 table); those passages were kept away from everything that reads the photographs and were used once, after
 the run, to measure it.  The writer's pages 1 to 16, 20 and 21 have a transcription and were read earlier

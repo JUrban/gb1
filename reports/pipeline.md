@@ -364,6 +364,7 @@ code runs on the CPU (threads capped by `HTR_THREADS`, default 8).
 | previous chain (`fallback`) | `models/final/best.pt`, `models/lm`, `models/lm/calibration.json`, `config/rescore.json` | as described in `reports/recogniser.md`; re-ranking by a local large language model (≈ 18 GiB of GPU memory) |
 | candidate vocabulary for optical support | built at run time | word types of the Bernays transcriptions and the dictionary headwords (`src/htr/evidence.py`) |
 | translation | local vision-language model with glossary and structural check (`src/mt.py`) | `transcription/TRANSLATION_GUIDE.md` |
+| translation without a GPU | a language-model reader a batch of pages, text only; a page is accepted by a structural check, hidden control pages measure similarity to a reviewed English and whether a missing word is supplied (`scripts/ms1927/english.py`, `english_check.py`, brief `config/translate_reading.md`; used for the 1927 notebook, `edition/ms1927/en/`) | the same guide |
 
 ## What the recogniser can and cannot do
 

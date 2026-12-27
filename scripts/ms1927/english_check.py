@@ -100,7 +100,7 @@ def problems(de, en):
     return out
 
 
-ABBR = re.compile(r"\b(?:e\.g\.|i\.e\.|resp\.|etc\.|cf\.|viz\.|[A-Za-zÄÖÜäöü]{1,3}\.|\d+\.)")
+ABBR = re.compile(r"\b(?:e\.g\.|i\.e\.|resp\.|etc\.|cf\.|viz\.|no\.|z\.B\.|d\.h\.|u\.s\.w\.|bzw\.|usw\.|vgl\.|Nr\.|[A-Za-zÄÖÜäöü]\.|\d+\.)")   # not every short word: "ist." ends a sentence
 
 
 def stops(par):

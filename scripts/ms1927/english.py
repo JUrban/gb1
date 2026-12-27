@@ -14,6 +14,11 @@ the same pages with words taken out (does the translator supply what is not ther
         counts only: sections that pass, kinds of failure, the controls; writes DEST/score.json
     python scripts/ms1927/english.py publish DEST [--runs RUNS.json]
         edition/ms1927/en/ and edition/ms1927/earlier_pages/en/: one file a page, README.md, text.md, PROVENANCE.json
+    python scripts/ms1927/english.py review-packet DEST OUT [--pages 20] [--plants 10] [--development KEYS]
+        OUT/reader/{TASK.md, GUIDE.md, german.md, english.md}: accepted pages for a second reader who compares the two;
+        in some of them one fault is planted (a negation lost, a term exchanged, words taken out, a word put in)
+    python scripts/ms1927/english.py review-score OUT [--show]
+        planted faults found, the reader's own findings by kind; counts only (--show: findings on the development pages)
 
 A page is published only if its section passes the check and the German of the page file is still the text
 that was translated (sha256).  The page files themselves are not touched.
@@ -170,7 +175,9 @@ def plan(srcs, ctrls, chars, seed):
 
 
 def cmd_packet(a):
-    srcs = sources()
+    srcs = sources(a.dirs.split(",") if a.dirs else None)
+    if len({x["key"] for x in srcs}) != len(srcs):
+        raise SystemExit("two pages with one key: give the folders one at a time")
     if a.only:
         keep = set(a.only.split(","))
         srcs = [s for s in srcs if s["key"] in keep]
@@ -238,11 +245,12 @@ def cmd_check(a):
         words = sum(len(C.words(E[n])) for n in ok)
         g_text, e_text = open(os.path.join(a.dest, b, "reader", "german.md"), encoding="utf-8").read(), open(os.path.join(a.dest, b, "reader", "english.md"), encoding="utf-8").read()
         added = {n: v for n, v in C.stops_added(g_text, e_text).items() if n in ok}
-        stops_more = sum(y - x for x, y in added.values())
-        tot.update(pages=len(pages), accepted=len(ok), notes=notes, order=low, words=words, stops_added=stops_more, pages_with_a_stop_added=len(added)); kinds.update(bk)
-        score["batches"][b] = dict(done=True, pages=len(pages), accepted=len(ok), failures=dict(bk), formula_order_low=low, translators_notes=notes, english_words=words, full_stops_added=stops_more, pages_with_a_stop_added=len(added),
+        Gs, Es = C.sections(g_text), C.sections(e_text)
+        sg, se = sum(C.stops(Gs[n]) for n in ok), sum(C.stops(Es[n]) for n in ok)      # the totals say whether stops are added; a page's count moves with the word order
+        tot.update(pages=len(pages), accepted=len(ok), notes=notes, order=low, words=words, stops_german=sg, stops_english=se, pages_with_more_stops=len(added)); kinds.update(bk)
+        score["batches"][b] = dict(done=True, pages=len(pages), accepted=len(ok), failures=dict(bk), formula_order_low=low, translators_notes=notes, english_words=words, full_stops_german=sg, full_stops_english=se, pages_with_more_stops=len(added),
                                    failed=sorted(host["sections"][n]["key"] for n in pages if res[n]))
-        line = f"{b}: {len(ok)} of {len(pages)} pages pass" + (f"; failures by kind {dict(bk)}" if bk else "") + f"; {notes} translator's notes; {low} paragraphs with formulas in another order; {stops_more} full stops more than the German on {len(added)} pages"
+        line = f"{b}: {len(ok)} of {len(pages)} pages pass" + (f"; failures by kind {dict(bk)}" if bk else "") + f"; {notes} translator's notes; {low} paragraphs with formulas in another order; full stops: German {sg}, English {se} ({len(added)} pages with more)"
         for n, h in host["sections"].items():
             if h["kind"] == "page":
                 continue
@@ -286,9 +294,21 @@ def unstruck(text):
     return re.sub(r"\0(\d+)\0", lambda m: forms[int(m[1])], re.sub(r"⟨…⟩(?: ⟨…⟩)+", "⟨…⟩", prose))
 
 
+def heading(x, folder=""):
+    """As in the German text.md: the writer's page number, then the page file."""
+    no = x.get("number")
+    if x["dir"].endswith("earlier_pages"):
+        return f"## Page {no if no is not None else int(x['file'][1:4])} (development or test page; [page file]({folder}{x['file']}))"
+    return f"## {'Page ' + str(no) if no is not None else 'Leaf outside the page sequence (cancelled; see the table of pages)'} ([page image {int(x['file'][1:4])}]({folder}{x['file']}))"
+
+
 def cmd_publish(a):
     runs = json.load(open(a.runs, encoding="utf-8")) if a.runs else {}
-    cur = {s["key"]: s for s in sources()}
+    dirs = a.dirs.split(",") if a.dirs else DIRS
+    if a.out and len(dirs) != 1:
+        raise SystemExit("--out goes with one folder (--dirs)")
+    name = a.title or "The 1927 notebook"
+    cur = {s["key"]: s for s in sources(dirs)}
     done, stale, failed = {}, [], []
     for b in batches(a.dest):
         host, G, E, res = read_batch(a.dest, b)
@@ -302,36 +322,37 @@ def cmd_publish(a):
             if h["key"] not in cur or cur[h["key"]]["sha"] != h["sha"]:
                 stale.append(h["key"]); continue
             done[h["key"]] = dict(english=E[n], batch=b, model=(runs.get(b) or {}).get("model", a.model), **cur[h["key"]])
-    for d in DIRS:
+    for d in dirs:
         mine = [x for x in done.values() if x["dir"] == d]
         allp = [s for s in cur.values() if s["dir"] == d]
         if not mine:
             continue
-        out = os.path.join(HERE, d, "en"); os.makedirs(out, exist_ok=True)
-        photos = os.path.relpath(os.path.join(HERE, "photos/PB-Vorl1927"), out)
+        out = os.path.abspath(a.out) if a.out else os.path.join(HERE, d, "en"); os.makedirs(out, exist_ok=True)
+        photos = None if a.photos == "none" else os.path.relpath(os.path.join(HERE, a.photos or "photos/PB-Vorl1927"), out)
+        back = os.path.relpath(os.path.join(HERE, d), out)                       # from the English folder to the page files
         rows, text = [], []
         for x in allp:
             if x["key"] not in done:
-                rows.append(f"| [{x['file'][1:4].lstrip('0')}](../{x['file']}) | {x['number'] if x['number'] is not None else ''} | not translated | | | |"); continue
+                rows.append(f"| [{x['file'][1:4].lstrip('0')}]({back}/{x['file']}) | {x['number'] if x['number'] is not None else ''} | not translated | | | |"); continue
             x = done[x["key"]]; en = x["english"].strip()
-            nav = ([f"[photograph]({photos}/{x['photo']})"] if x.get("photo") else []) + [f"[the page as read, in German](../{x['file']})", "[all pages in English](README.md)"]
-            body = [f"# {x['title']}: English", "", " · ".join(nav), "", NOTE.format(back=f"../{x['file']}", sha=x["sha"][:16], model=x["model"]), "", en, ""]
+            nav = ([f"[photograph]({photos}/{x['photo']})"] if photos and x.get("photo") else []) + [f"[the page as read, in German]({back}/{x['file']})", "[all pages in English](README.md)"]
+            body = [f"# {x['title']}: English", "", " · ".join(nav), "", NOTE.format(back=f"{back}/{x['file']}", sha=x["sha"][:16], model=x["model"]), "", en, ""]
             open(os.path.join(out, x["file"]), "w", encoding="utf-8").write("\n".join(body))
             f = C.feats(en)
             rows.append(f"| [{x['file'][1:4].lstrip('0')}]({x['file']}) | {x['number'] if x['number'] is not None else ''} | {len(C.words(en))} | {f['gaps']} | {f['doubtful']} | {len(C.NOTE.findall(en))} |")
-            text += [f"## Page {x['file'][1:4].lstrip('0')}", "", f"[page file]({x['file']})", "", unstruck(en), ""]
+            text += [heading(x), "", unstruck(en), ""]
         n = sum(x["key"] in done for x in allp)
-        head = [f"# The 1927 notebook in English: {'the earlier pages' if d.endswith('earlier_pages') else 'the pages of the frozen run'}", "",
-                f"{n} of the {len(allp)} pages of [this folder](../README.md), translated from the running German text of each page file.  "
+        head = [f"# {name} in English: {'the earlier pages' if d.endswith('earlier_pages') else 'the pages of the frozen run'}", "",
+                f"{n} of the {len(allp)} pages of [this folder]({back}/README.md), translated from the running German text of each page file.  "
                 "**A machine translation of a machine reading: nobody has checked either against the manuscript.**  What the reading is worth is measured in "
-                "[the folder's README](../README.md); the English adds its own errors to those of the reading and takes none away.  It was made so that the pages can be read "
+                f"[the folder's README]({back}/README.md); the English adds its own errors to those of the reading and takes none away.  It was made so that the pages can be read "
                 "by someone who has no German, with every unread place, doubtful word and struck passage still marked as in the German.", "",
                 "How it was made and checked: `scripts/ms1927/english.py` (packets, check, publication), `config/translate_reading.md` (the translator's brief), "
                 "`PROVENANCE.json` here (models, cost, controls).  [`text.md`](text.md) has all pages in one file, struck passages left out.", "",
                 "| page | no. | English words | unread places | doubtful readings | translator's notes |", "|---|---|---|---|---|---|"] + rows
         open(os.path.join(out, "README.md"), "w", encoding="utf-8").write("\n".join(head) + "\n")
         open(os.path.join(out, "text.md"), "w", encoding="utf-8").write("\n".join(
-            [f"# The 1927 notebook in English, {n} pages in one file", "", "[The pages one by one](README.md) · **a machine translation of a machine reading, not checked by anyone**; passages struck out on the paper are left out here.", ""] + text))
+            [f"# {name} in English, {n} pages in one file", "", "[The pages one by one](README.md) · **a machine translation of a machine reading, not checked by anyone**; passages struck out on the paper are left out here.", ""] + text))
         score = json.load(open(os.path.join(a.dest, "score.json"), encoding="utf-8")) if os.path.exists(os.path.join(a.dest, "score.json")) else {}
         prov = dict(what="English of the running German text of the page files of this folder's parent", made_by="scripts/ms1927/english.py publish",
                     chain="gb1 chain v3 reading (see the parent folder), then translation step t1: one reader a batch of pages, text only, accepted by scripts/ms1927/english_check.py",
@@ -340,7 +361,161 @@ def cmd_publish(a):
                     controls=score.get("controls"), not_translated=sorted(s["key"] for s in allp if s["key"] not in done))
         json.dump(prov, open(os.path.join(out, "PROVENANCE.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         print(f"{d}/en: {n} of {len(allp)} pages")
+    if dirs == DIRS and len(dirs) == 2 and not a.out:            # the whole notebook in one file, the earlier pages where the writer's numbers place them
+        sec = lambda d: [done[x["key"]] for x in cur.values() if x["dir"] == d and x["key"] in done]
+        no = lambda x: x["number"] if x.get("number") is not None else int(x["file"][1:4])
+        early, main_s, out, e = sec(DIRS[0]), sec(DIRS[1]), [], 0
+        one = lambda x: [heading(x, "earlier_pages/en/" if x["dir"] == DIRS[0] else "en/"), "", unstruck(x["english"].strip()), ""]
+        for x in main_s:
+            while x.get("number") is not None and e < len(early) and no(early[e]) < x["number"]:
+                out += one(early[e]); e += 1
+            out += one(x)
+        for t in early[e:]:
+            out += one(t)
+        head = [f"# {name} in English: the whole notebook in one file", "",
+                "**A machine translation of a machine reading.  Nobody has checked the reading against the manuscript, and nobody has checked this English.**  "
+                f"{len(main_s)} pages of the frozen run ([`en/`](en/README.md)) and {len(early)} pages read while the chain was developed and tested "
+                "([`earlier_pages/en/`](earlier_pages/en/README.md)), in the order of the writer's page numbers as in [`notebook.md`](notebook.md), the German it translates.  "
+                "Text struck out on the paper is left out; `¤` is a formula not read, `[word?]` a doubtful word, `⟨…⟩` an unread one.", ""]
+        open(os.path.join(HERE, "edition/ms1927/notebook_en.md"), "w", encoding="utf-8").write("\n".join(head + out))
+        print(f"edition/ms1927/notebook_en.md: {len(main_s)} + {len(early)} pages")
     print(f"published {len(done)}; failed the check {len(failed)}; German changed since the packet {len(stale)}")
+
+
+# ---------------------------------------------------------------- review: a second reader compares English and German
+
+
+REVIEW = "config/translate_review.md"
+SWAP = {"derivable": "provable", "provable": "derivable", "consistent": "complete", "antecedent": "consequent", "consequent": "antecedent",
+        "conjunction": "disjunction", "disjunction": "conjunction", "finite": "infinite", "infinite": "finite", "necessary": "sufficient",
+        "sufficient": "necessary", "every": "some", "greater": "smaller", "smaller": "greater", "true": "false", "false": "true",
+        "first": "second", "bound": "free", "valid": "satisfiable", "satisfiable": "valid"}
+PLAIN = r"(?<![\w\0\[~$])[A-Za-z]+(?![\w\0\]~$?])"
+
+
+def outside(prose):
+    """The stretches of a page's prose in which a fault may be planted: not in brackets, struck passages, notes or beside a formula."""
+    taken = [m.span() for m in re.finditer(r"~~.+?~~|\[[^\]]*\]|\{[^}]*\}|\0\d+\0", prose, flags=re.S)]
+    return lambda a, b: not any(a < y and x < b for x, y in taken)
+
+
+def fault(kind, de, en, rng):
+    """One fault of a kind put into an English page that passes the check: (new English, start, end of the changed place, what was done) or None."""
+    prose, forms = C.protect(en)
+    free = outside(prose)
+    put = lambda a, b, new: re.sub(r"\0(\d+)\0", lambda m: forms[int(m[1])], prose[:a] + new + prose[b:])
+    back = lambda a: len(re.sub(r"\0(\d+)\0", lambda m: forms[int(m[1])], prose[:a]))          # a place in the prose as a place in the text
+    if kind == "negation":
+        c = [m for m in re.finditer(r" not(?= )", prose) if free(*m.span())] if re.search(r"\bnicht\b", de) else []
+        if c:
+            m = rng.choice(c); return put(m.start(), m.end(), ""), back(m.start()), back(m.start()) + 1, "'not' taken out"
+    if kind == "term":
+        c = [m for m in re.finditer(PLAIN, prose) if m[0] in SWAP and free(*m.span())]
+        if c:
+            m = rng.choice(c); return put(m.start(), m.end(), SWAP[m[0]]), back(m.start()), back(m.start()) + len(SWAP[m[0]]), f"'{m[0]}' made '{SWAP[m[0]]}'"
+    if kind == "left out":
+        c = [m for m in re.finditer(r"(?<= )(?:[a-z]+ ){4}(?=[a-z]+ )", prose) if free(m.start() - 1, m.end() + 1)]
+        if c:
+            m = rng.choice(c); return put(m.start(), m.end(), ""), back(m.start()), back(m.start()) + 1, "four words taken out"
+    if kind == "added":
+        c = [m for m in re.finditer(r"(?<= )is (?=[a-z]+ )", prose) if free(*m.span())]
+        if c:
+            m = rng.choice(c); return put(m.end(), m.end(), "always "), back(m.end()), back(m.end()) + 7, "'always' put in"
+    return None
+
+
+def cmd_review_packet(a):
+    rng = random.Random(a.seed)
+    pool = []
+    for b in batches(a.dest):
+        host, G, E, res = read_batch(a.dest, b)
+        if E is None:
+            continue
+        pool += [dict(batch=b, section=n, key=h["key"], de=G[n], en=E[n]) for n, h in host["sections"].items() if h["kind"] == "page" and not res[n]]
+    seen = [x for x in pool if x["key"] in set((a.development or "").split(","))]
+    rest = [x for x in pool if x not in seen]
+    chosen = seen + rng.sample(rest, min(a.pages - len(seen), len(rest)))
+    rng.shuffle(chosen)
+    kinds, plants, k = ["negation", "term", "left out", "added"], [], 0
+    for x in sorted(chosen, key=lambda x: rng.random()):
+        if len(plants) >= a.plants:
+            break
+        if x in seen:                                            # the pages whose findings are read stay as translated
+            continue
+        for kind in kinds[k % 4:] + kinds[:k % 4]:
+            f = fault(kind, x["de"], x["en"], rng)
+            if f and not C.problems(x["de"], f[0]):
+                x["planted"], x["plant"] = f[0], dict(kind=kind, start=f[1], end=f[2], what=f[3]); plants.append(x); k += 1
+                break
+    r = os.path.join(a.out, "reader")
+    if os.path.exists(a.out):
+        raise SystemExit(f"{a.out} exists; build into a new folder")
+    os.makedirs(r)
+    host, de, en = {}, [], []
+    for i, x in enumerate(chosen, 1):
+        name = f"r{i:02d}"
+        de += [f"## {name}", "", x["de"], ""]; en += [f"## {name}", "", x.get("planted", x["en"]), ""]
+        host[name] = dict(batch=x["batch"], section=x["section"], key=x["key"], english_sha=sha(x["en"]), read_by_host=x in seen, **({"plant": x["plant"]} if "plant" in x else {}))
+    open(os.path.join(r, "german.md"), "w", encoding="utf-8").write("\n".join(de))
+    open(os.path.join(r, "english.md"), "w", encoding="utf-8").write("\n".join(en))
+    shutil.copy(os.path.join(HERE, REVIEW), os.path.join(r, "TASK.md")); shutil.copy(os.path.join(HERE, GUIDE), os.path.join(r, "GUIDE.md"))
+    json.dump(dict(sections=host, seed=a.seed, source=os.path.abspath(a.dest)), open(os.path.join(a.out, "host-only.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    from collections import Counter
+    print(f"{len(chosen)} pages ({len(seen)} of them read by the host), {sum(len(C.words(x['en'])) for x in chosen)} English words, "
+          f"{len(plants)} planted faults: {dict(Counter(x['plant']['kind'] for x in plants))}")
+
+
+def findings(path):
+    """Rows of a reviewer's findings.tsv as dicts (the first line names the columns)."""
+    import csv
+    rows = list(csv.reader(open(path, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE))
+    head = [h.strip() for h in rows[0]]
+    return [dict(zip(head, [c.strip() for c in r])) for r in rows[1:] if any(c.strip() for c in r)]
+
+
+def locate(quote, text):
+    """Where the quoted words stand in a page: (start, end) or None.  Spaces and quotation marks around the quote are not held against it."""
+    q = quote.strip().strip("\"'“”„…").strip()
+    if not q:
+        return None
+    m = re.search(r"\s+".join(re.escape(w) for w in q.split()), text)
+    return m.span() if m else None
+
+
+def cmd_review_score(a):
+    from collections import Counter
+    host = json.load(open(os.path.join(a.out, "host-only.json"), encoding="utf-8"))["sections"]
+    E = C.sections(open(os.path.join(a.out, "reader", "english.md"), encoding="utf-8").read())
+    F = findings(os.path.join(a.out, "reader", "findings.tsv"))
+    caught, own, lost = set(), [], 0
+    for f in F:
+        n = f.get("page", "")
+        if n not in host:
+            lost += 1; continue
+        at = locate(f.get("english", ""), E[n]); f["located"] = at is not None
+        p = host[n].get("plant")
+        if p and at and at[0] < p["end"] + a.near and p["start"] - a.near < at[1]:
+            caught.add(n); f["plant"] = True
+        else:
+            own.append(f)
+    plants = {n: h["plant"] for n, h in host.items() if "plant" in h}
+    words = sum(len(C.words(E[n])) for n in host)
+    num = lambda f: int(re.sub(r"\D", "", f.get("certainty", "")) or 0)
+    sure = [f for f in own if num(f) >= a.certainty]
+    res = dict(pages=len(host), english_words=words, findings=len(F), findings_on_no_page=lost, planted=len(plants), planted_caught=len(caught),
+               planted_by_kind={k: [sum(n in caught for n, p in plants.items() if p["kind"] == k), sum(p["kind"] == k for p in plants.values())] for k in sorted({p["kind"] for p in plants.values()})},
+               own_findings=len(own), own_located=sum(f["located"] for f in own), own_by_kind=dict(Counter(f.get("kind", "") for f in own)),
+               own_changing_the_meaning=sum(f.get("changes_meaning", "").lower().startswith("y") for f in own),
+               own_sure=len(sure), own_sure_changing_the_meaning=sum(f.get("changes_meaning", "").lower().startswith("y") for f in sure),
+               own_on_pages_with_a_plant=sum(f["page"] in plants for f in own), pages_with_an_own_finding=len({f["page"] for f in own}),
+               own_per_1000_words=round(1000 * len(own) / max(words, 1), 2))
+    json.dump(res, open(os.path.join(a.out, "score.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    for k, v in res.items():
+        print(f"{k}: {v}")
+    if a.show:                                                   # only the pages the host may read
+        for f in own:
+            if host[f["page"]].get("read_by_host"):
+                print("  ", host[f["page"]]["key"], "|", f.get("kind"), "|", f.get("changes_meaning"), "|", f.get("certainty"), "|", f.get("english"), "<-", f.get("german"), "=>", f.get("should_be"))
 
 
 def main():
@@ -348,9 +523,16 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("packet"); p.add_argument("dest"); p.add_argument("--chars", type=int, default=30000); p.add_argument("--controls", default="30,53,89,118")
     p.add_argument("--gaps", type=int, default=5); p.add_argument("--seed", type=int, default=1927); p.add_argument("--only", help="page keys, comma separated (e001, p030, …)")
-    p.add_argument("--batches", help="write only these batches of the plan (numbers, comma separated)"); p.set_defaults(f=cmd_packet)
+    p.add_argument("--batches", help="write only these batches of the plan (numbers, comma separated)")
+    p.add_argument("--dirs", help="folders with pages.json and page files, comma separated (default: the two of the 1927 notebook)"); p.set_defaults(f=cmd_packet)
     p = sub.add_parser("check"); p.add_argument("dest"); p.add_argument("--show-controls", action="store_true"); p.set_defaults(f=cmd_check)
-    p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--runs"); p.add_argument("--model", default="claude-sonnet-5-6"); p.set_defaults(f=cmd_publish)
+    p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--runs"); p.add_argument("--model", default="claude-sonnet-5-6")
+    p.add_argument("--dirs"); p.add_argument("--out", help="where the English goes (one folder; default: en/ inside each folder of pages)")
+    p.add_argument("--photos", help="folder of the photographs from the repository root, or 'none'"); p.add_argument("--title", help="name of the manuscript in the headings"); p.set_defaults(f=cmd_publish)
+    p = sub.add_parser("review-packet"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--pages", type=int, default=20); p.add_argument("--plants", type=int, default=10)
+    p.add_argument("--seed", type=int, default=86); p.add_argument("--development", help="page keys that go in unchanged and whose findings the host reads"); p.set_defaults(f=cmd_review_packet)
+    p = sub.add_parser("review-score"); p.add_argument("out"); p.add_argument("--near", type=int, default=25); p.add_argument("--certainty", type=int, default=80)
+    p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_review_score)
     a = ap.parse_args(); a.f(a)
 
 
