@@ -38,9 +38,21 @@ def item_order(hidden, asked, seed, judge):
     return list(enumerate(ps, 1))
 
 
+ALIASES = {"v": "∨", "\\lor": "∨", "\\vee": "∨", "or": "∨", "\\&": "&", "and": "&"}       # other ways of writing a sign that is a class
+
+
 def answer_word(text, classes):
-    w = text.lower().strip("`* .")
-    return w if w in classes or w == "cannot tell" else None
+    """The class a judge wrote, or `cannot tell`, or None.  A class is matched as written first (capitals are classes
+    of their own), then without regard to case, then by another way of writing a sign."""
+    w = text.strip("`* .")
+    if w in classes:
+        return w
+    w = w.lower()
+    if w in classes or w == "cannot tell":
+        return w
+    if w.upper() in classes:
+        return w.upper()
+    return ALIASES[w] if ALIASES.get(w) in classes else None
 
 
 def read_answers(path, classes, n):
@@ -108,8 +120,11 @@ def cmd_build(a):
         else:               # any other set of letters: the general brief with the letters filled in
             cs = spec["classes"]; t = open(os.path.join(HERE, "config", spec.get("brief", "letter_judge_any.md")), encoding="utf-8").read()
             t = t.replace("{LETTERS}", ", ".join(f"**{c}**" for c in cs[:-1]) + f" or **{cs[-1]}**").replace("{WORDS}", ", ".join(cs)).replace("{LABELS}", ", ".join(f'"this is {c}"' for c in cs))
-            if any(c.isdigit() for c in cs):          # a class set with digits: say so once, where the brief names the set
+            kinds = [k for k, has in (("letters", any(c.isalpha() for c in cs)), ("digits", any(c.isdigit() for c in cs)), ("connectives", any(not c.isalnum() for c in cs))) if has]
+            if kinds == ["letters", "digits"]:        # a class set with digits: say so once, where the brief names the set
                 t = t.replace("one of these letters:", "one of these signs (letters and digits; below, \"letter\" stands for either):")
+            elif kinds != ["letters"]:                # connectives among the classes
+                t = t.replace("one of these letters:", f"one of these signs ({' and '.join(kinds)}; below, \"letter\" stands for any such sign):")
             open(os.path.join(d, "TASK.md"), "w", encoding="utf-8").write(t)
         host["judges"][j] = {str(k): [f"r{p['row']} {p['role']}", p.get("label")] for k, p in order}
     json.dump(host, open(os.path.join(a.dest, "host-only.json"), "w"), indent=1)

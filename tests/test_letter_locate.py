@@ -105,3 +105,23 @@ def test_a_sign_named_by_the_host_is_a_place_like_a_letter():
     assert let == ["1", "b", "x", "y", "x", "2", "x", "y", "2"]
     assert sk == "erhalten: □1 für $□2$ und $(□3 + □4)(□5 - □6) = □7^2 - □8^□9$"
     assert LL.skeleton("$(x)A(x)$") == ("$(□1)A(□2)$", ["x", "x"])
+
+
+def test_capitals_and_named_signs_of_a_page_become_places_and_other_capitals_do_not():
+    signs = {"\\&": "&", "\\lor": "∨", "0": "0"}
+    t = LL.name_more(r"II $A\,\&\,B \seq A$ III $A \seq A \lor B = 0$", True, signs)
+    assert LL.skeleton(t) == (r"II $□1\,□2\,□3 \seq □4$ III $□5 \seq □6 □7 □8 = □9$", list("A&BAAA∨B0"))
+    # German letters, upright words, indices and what the host has named already stay; outside a formula nothing is named
+    t = LL.name_more(r"$A \seq B = {\rm Max}((B - A), ⟦B⟧)$ und $\frA \seq \mathfrak{C}_K$, $x_A$ A 0", True, signs)
+    assert LL.skeleton(t)[1] == list("ABBAB") + ["x"]
+    assert LL.name_more(r"$\overline{A} \lor b$", True, None) == r"$\overline{⟦A⟧} \lor b$"
+    assert LL.name_more(r"$A \lor b$", False, None) == r"$A \lor b$"
+
+
+def test_a_judges_answer_keeps_capitals_apart_and_knows_other_ways_of_writing_a_sign():
+    import letter_check as LC
+    assert LC.answer_word("A", ["A", "B", "0"]) == "A" and LC.answer_word("b.", ["A", "B", "0"]) == "B"
+    assert LC.answer_word("X", ["x", "y"]) == "x" and LC.answer_word("Cannot tell", ["A"]) == "cannot tell"
+    assert LC.answer_word("a", ["a", "A"]) == "a" and LC.answer_word("A", ["a", "A"]) == "A"
+    assert LC.answer_word("v", ["&", "∨"]) == "∨" and LC.answer_word("v", ["u", "v"]) == "v" and LC.answer_word("and", ["&", "∨"]) == "&"
+    assert LC.answer_word("c", ["A", "B"]) is None and LC.answer_word("or", ["x", "y"]) is None

@@ -19076,3 +19076,40 @@ thousand a sign that stands.  That is dear, and the user watches the spend.  Wha
 one locator would do (the five blanks where the two differ hold no asked sign; two are the dropped digit, now
 caught by the strip check); it would save about 0.58 million of these 1.88.  A design with one locator needs
 its own entry before it is used.  Into the report, section 4.
+
+## H82 registered: capitals and connectives as places; three capitals of page 22 that two ledger lines wait on (27 Dec 2026, 04:55 UTC)
+
+*Why.*  H81 left out every ledger change that is not a lower-case letter or a digit, because the skeleton
+blanked lower-case letters only.  The plainest of them are in the propositional pages.  Page 22 (the system in
+groups I to V): the transcription's fourth formula of group I and third formula of group IV are no identical
+formulas as typed; the loop's reader of that unit changes two capitals in the first and the last capital of
+the second and says the ink shows it (*shown 99*; table line R053; our second pass typed the first as the
+reader has it, and the doubts file has had the second since the gap pass).  The reader of pages 53 and 54,
+who uses these two axioms, had no photograph of page 22 and left both lines *open* (*unclear 0*).  Page 29
+row 9: the last sign of the rule for the implication, typed as a capital, read by the loop as a zero (*shown
+98*).  Page 28 row 3: the connective typed as "or", read by the loop as "and" (*shown 98*).  Five signs, all
+of the kind "a change the reader says the ink shows".
+*New in the tool* (tests added, 343 pass): a page of the pages file can say `capitals` (every capital letter
+standing alone in a formula is a place) and `signs` (a list of TeX strings, each with the one character that
+names it: here the two connectives and the zero); German letters, upright words and indices stay.  The
+locator's brief gets a paragraph saying that a blank can be a capital, a digit or a connective.  A judge's
+answer is matched as written first, so capitals are classes of their own.
+*Design.*  Two locator folders, two locators each (Opus, Sonnet): H1, page 22 rows 6, 7, 8, 9, 12 (44 blanks);
+H2, pages 24, 28, 29 (rows 23, 24; 3; 9, 10, 11, 15, 18; 47 blanks).  All rows are the transcriber's except
+page 22 row 6, which is the fourth line of the transcriber's row 5 in our second pass (the skeleton is the
+same in both; the strip is that line's).  One packet, grey cuts, uses by the rule of H80, classes {A, B, C, 0,
+&, ∨}, two judges, general brief; zeros also from the folders of H81.  Asked: page 22 row 6 blanks 4 and 5,
+row 12 blank 6; page 29 row 9 blank 5; page 28 row 3 blank 4.  One wide packet and not two: the judge is not
+told which rivals are in question, and none of the six classes is a look-alike of another in a place that
+cannot hold both (the lesson of H81) as far as I can say beforehand; C and 0 are the pair to watch in the
+controls.
+*Rule.*  As in H81.  A judge counts if it names every hidden control.  Both count and read the reader's sign:
+the change stands as shown to judges without the formula; for page 22 the two open ledger lines of pages 53
+and 54 are then reported as answered by this route.  Both read the transcription's: the change is marked as
+not borne out and flagged in the doubts file and the report.  Anything else: open, listed.  A sign whose
+place the two locators do not agree on is not judged.  No status of a table line is changed in this entry.
+*Expectation.*  Locators: at least 85 of the 91 blanks agreed and every asked place among them; connectives
+written close to their letters are where I expect the misses.  Judges: all five signs as the reader has
+them; least sure the connective, with seven examples of each kind at most.  Controls: all right, or one miss
+a judge between C and 0.
+About 0.35 million tokens, two agents at a time.

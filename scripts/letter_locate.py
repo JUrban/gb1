@@ -73,6 +73,49 @@ def skeleton(tex):
     return "".join(out), [ch for _, _, ch in places]
 
 
+MORE_PLACES = """
+## In this folder
+
+In the rows of this folder a blank can also stand for a capital letter, for a digit, or for a single sign that
+stands between letters (a connective).  Treat it exactly like a letter: say where it is written and never what
+it is.  What the skeleton still shows of the formula (brackets, arrows, bars, words) is your guide to its build.
+"""
+
+
+def name_more(tex, capitals=False, signs=None):
+    """The row's text with more places named for `skeleton`: every capital letter that stands alone in a formula
+    (`capitals`) and every sign of `signs` ({TeX string: the one character that names it}, for example
+    {"\\&": "&", "\\lor": "∨", "0": "0"}).  German letters, upright words, indices and places that the host has
+    named already are left as they are; outside $…$ nothing is named."""
+    mask = list(tex); inmath = False
+    for i, ch in enumerate(tex):
+        if ch == "$":
+            inmath = not inmath
+        elif not inmath:
+            mask[i] = " "
+    if "$" not in tex:
+        mask = list(tex)
+    for pat in (r"⟦.⟧", r"\\mathfrak\s*\{[^{}]*\}", r"\{\\rm[^{}]*\}", r"\\(?:text|mathrm|operatorname)\s*\{[^{}]*\}", r"[_^](\{[^{}]*\}|[^{\\])"):
+        for m in re.finditer(pat, "".join(mask)):
+            mask[m.start():m.end()] = " " * (m.end() - m.start())
+    s = "".join(mask); found = []
+    for k, ch in (signs or {}).items():
+        for m in re.finditer(re.escape(k) + (r"(?![a-zA-Z])" if k[-1].isalpha() else ""), s):
+            if not any(a < m.end() and m.start() < b for a, b, _ in found):
+                found.append((m.start(), m.end(), ch))
+    for a, b, _ in found:
+        mask[a:b] = " " * (b - a)
+    for m in re.finditer(r"\\[a-zA-Z]+|\\.", "".join(mask)):     # commands hold no place
+        mask[m.start():m.end()] = " " * (m.end() - m.start())
+    if capitals:
+        found += [(m.start(), m.end(), m.group(0)) for m in re.finditer(r"(?<![A-Za-z])[A-Z](?![A-Za-z])", "".join(mask))]
+    out = []; last = 0
+    for a, b, ch in sorted(found):
+        out.append(tex[last:a]); out.append(f"⟦{ch}⟧"); last = b
+    out.append(tex[last:])
+    return "".join(out)
+
+
 def components(gray, box, line=60):
     """Connected pieces of ink of letter size in box (x0, y0, x1, y1) of a grey page image, ruled and other long
     straight lines taken out first: [(x, y, w, h)] in page coordinates, from left to right."""
@@ -137,9 +180,12 @@ def cmd_build(a):
     from PIL import Image
     import cv2
     pages = json.load(open(a.pages)); os.makedirs(a.dest, exist_ok=False); host = []; names = a.locators.split(",")
+    brief = open(f"{HERE}/config/letter_locate.md", encoding="utf-8").read()
+    if any(pg.get("texts") or pg.get("capitals") or pg.get("signs") for pg in pages):
+        brief += MORE_PLACES
     for n in names:
         os.makedirs(f"{a.dest}/{n}")
-        shutil.copy(f"{HERE}/config/letter_locate.md", f"{a.dest}/{n}/TASK.md")
+        open(f"{a.dest}/{n}/TASK.md", "w", encoding="utf-8").write(brief)
     md = ["# The rows", ""]
     for pg in pages:
         img = Image.open(os.path.join(HERE, pg["image"])); gray = cv2.imread(os.path.join(HERE, pg["image"]), cv2.IMREAD_GRAYSCALE)
@@ -147,6 +193,7 @@ def cmd_build(a):
             tex = (pg.get("texts") or {}).get(str(row)) or row_text(os.path.join(HERE, pg["text"]), row)      # texts: a row's text given by the host, with ⟦named⟧ places
             if tex is None:
                 raise SystemExit(f"{pg['page']} r{row}: no typed row")
+            tex = name_more(tex, pg.get("capitals", False), pg.get("signs"))                                # capitals, signs: further places of this page
             sk, letters = skeleton(tex)
             if not letters:
                 continue
