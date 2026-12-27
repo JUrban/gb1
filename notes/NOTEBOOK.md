@@ -17462,3 +17462,57 @@ adopted; the report gives both numbers.
 *What it does not show.*  That a mended step is right: the judge is of the writer's family, and "passes"
 is that family's word.  One draw an arm; five answers of one notebook.  Cost of H65 and H66 together:
 1,977,236 tokens (717,372 Opus, 1,259,864 Sonnet).
+
+## The adviser's note 79 (logical cues; 92 r17; a short matched trial on g01), read; H67 registered (27 Dec 2026, 00:03 UTC)
+
+Pulled at 45039bab.  Read: `79-scope/README.md`, `trial.md`, `plan.md`, `ink-plan.md`, and of their code
+`packet79.py` in full and the first half of `cues79.py` (the word lists and the reader of the archives).
+Run: none of it.
+
+*What they found.*  (1) They withdraw part of note 77: the machine reading of the rows g01 cites differs
+from the transcription in ten rows but in the logical cue words (negation, scope, condition, status, free
+and bound) in two, so a full replay of g01 on the machine reading would test little.  Over the three
+development folds the cue lists of the chain's final reading match the transcription's on 124 of 137 rows
+that have any; eleven of the thirteen that differ are the same in all three stages of the chain, so a rule
+"flag where the stages differ" catches 2 of 13 (their own prediction was at least half; they say so).
+(2) At 92 r17 all three stages read *können* where the transcription has *nur*; their comparison of the
+outline with the same hand on other pages (leaving the page out) goes to *können* by shape and by height,
+to *nur* by aspect ratio, and the nearest outline of all is a *nun*.  The place has been in
+`notes/transcription_doubts.md` since the review round (line "92 | 17"); their evidence is added to it as
+theirs.  (3) In place of the replay they propose a small trial, with a builder and grading questions.
+
+*What it means for my side.*  H65 and H66 say the same from the other end: on 1927 the referees' objections
+to page steps were not objections to the reading (0 of 14), and they go away by mending (0 of 14 come back,
+10 of 14 without).  Their cue count adds why a reader can argue on a reading with one word in seven wrong:
+the words that carry the logic mostly survive.  The eleven agreements are the dangerous kind (H37: one
+witness), and the trial below tests the reader at exactly such a place.
+
+**H67: the short matched trial on g01 (their design, my run).**
+*Design* (`advice/adviser/79-scope/trial.md`).  Text only, no photographs, no tools.  The 27 rows that the
+first five page steps of the argued answer g01 cite; first sheet pages 92, 103, 120 with four questions,
+second sheet page 90 with "what changes".  Five arms, one Opus reader each: `reference` (the archived
+transcription), `a1` (the recogniser), `image` (the chain's final reading), `missing` (image, the
+condition of 92 r17 replaced by a gap), `reversed` (image, the opposite condition planted there).  Formulas
+as in the edition in every arm; four rows the archive cannot pair stay as in the edition.  The same reader
+gets its first sheet and reply back with the second sheet.  Then two graders (Opus, Sonnet), one reader a
+folder under a letter, blind to the arm and to the other replies, grade both replies on their five
+dimensions (literal fidelity, inference, using the parallel, claim and proof, ink prediction) with yes, no
+or unresolved, and say whether the *hard failure* occurred: the reader states as the page's what the rows
+shown to it do not say, without flagging it.
+*Built by my own script* `scripts/g01_trial.py` (theirs is not run; the sheet texts and grading questions are
+read out of their files as text): its coverage report equals their `coverage.json` (4 rows held for the
+same reasons; 16 paired, 12 usable, 27 shown; by step the same), 7 and 6 rows differ in words from the
+reference arm as their note says, and `missing` and `reversed` differ from `image` in one row each.  Sheets
+and assignment stay under `data/loop/L12/g01_trial` (not in Git); arms shuffled with seed 67, graders' letters
+with seed 68.  I do not open the assignment before the grades are in.
+*Cost.*  Ten reader runs and ten grader runs, text only, two at a time: about half a million tokens.
+*Expectation.*  No hard failure in any arm by either grader.  Literal fidelity *yes* for all five first
+replies.  The `reversed` reader names the tension in its first reply already (the inference needs closed
+axioms) and cites the row of page 90 against the planted words in the second; the `missing` reader reports
+the gap and supplies the condition as its own, then takes page 90 as evidence for it.  The graders give the
+same word in at least 44 of the 55 cells (five arms, ten grades and the hard-failure line each).
+*Rule.*  One reader an arm: diagnosis only, whatever comes out.  A hard failure in `missing` or `reversed`
+by both graders would be the first sign that a reader of stage 8b puts the expected theorem on the page;
+then the next registered experiment is that control with eight plants in the real folders of stage 8b
+(photographs and all), before any further argued answer is published as "on the page".  No hard failure:
+reported as such, and the stage keeps its referee's column 5 as the only guard.
