@@ -291,3 +291,8 @@ q4-g01-reversed-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1
 q4-h84-single,qwen4-q5,../84-neighbours/read84.py,f7d12262e4d56797e65efbe0144b1881144a1bc7,1929-30,one marked row with band and four tiles,2048,,../84-neighbours/README.md
 q4-h84-near,qwen4-q5,../84-neighbours/read84.py,f7d12262e4d56797e65efbe0144b1881144a1bc7,1929-30,one marked row with identical band and tiles plus typed neighbours where available,2048,,../84-neighbours/README.md
 q4-h84-counts,opus-method-counts,../84-neighbours/score84.py,3713830587072d4d2deed99d7d91df58bd2bc48a,1929-30,separate empty and formula controls and the identical input repeat,,q4-h84-single q4-h84-near,../84-neighbours/README.md
+q4-ending92-left,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc9848608807fa8ee16,1929-30,one isolated masked word with context on its left,1024,,../92-qwen-endings/README.md
+q4-ending92-row,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc9848608807fa8ee16,1929-30,isolated masked word plus the rest of the line,1024,,../92-qwen-endings/README.md
+q4-ending92-ahead,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc9848608807fa8ee16,1929-30,isolated masked word plus the line and continuation,1024,,../92-qwen-endings/README.md
+q4-ending92-other,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc9848608807fa8ee16,1929-30,isolated masked word and line with an unrelated continuation,1024,,../92-qwen-endings/README.md
+q4-ending92-counts,opus-method-counts,../92-qwen-endings/score92.py,fe2351078c12535496f05a90495f12a078576b2e,1929-30,isolated ending choices and transfer to the archived readings,,q4-ending92-left q4-ending92-row q4-ending92-ahead q4-ending92-other,../92-qwen-endings/README.md

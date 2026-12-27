@@ -19382,3 +19382,235 @@ Tests: 359 pass.
 *Not run.*  The same stage on the other two manuscripts (30 unread marks in the reading of 1927, 50 in that
 of 1934): the two rounds cost 488,477 tokens for 39 rows, 12,525 a row for the pair of readers; 80 marks with
 one control to every two marks are 120 rows, about 1.5 million tokens.  Held for the user's word.
+
+## Pulled: three notes of the other worker; the reader limit is now one (27 Dec 2026, 20:57 UTC)
+
+The user, 20:44 UTC: "you should pull and continue working; you can use only 1 sonnet/opus subagents now".
+From here on one reader at a time; the two readers of a round run one after the other.  The pull brought nine
+commits of the other worker (`advice/adviser/84-neighbours`, `80-parallel` result, `91-heads`).  Read in
+full: the three READMEs, `91-heads/plan.md` and `reasons.md`.  Not run: any of their code.
+*84-neighbours (their local model on my H84 packet, with and without the typed neighbours; registered, not
+yet run).*  Useful to me already: built from the published recipe on their host the row text is identical and
+the 18 names, kinds, keys, earlier readings and loop proposals match; from the answers I published they
+reproduce the control counts (4 of 4 and 4 of 4; 3 of 4 and 4 of 4).  So stage 8g can be rebuilt and rescored
+by someone else from what is in Git.  Their design answers a question mine could not: whether the typed
+neighbours themselves move the answer on identical ink (H83 and H84 differed in the neighbours *and* the
+planted marks).  No request to me in it.
+*80-parallel, result.*  With the two supporting rows their local model names the planted reversal as a
+contradiction, cites the rows, and still asks to test another sign.  They propose one more instruction: the
+two shortest rival readings *at the disputed place*, a visible difference, and a reason to abstain; false
+challenges on intact lines counted.  Taken as a candidate line for the brief of stage 8 (the question to the
+ink).  Not tested here now: it needs readers in arms, and the limit is one reader at a time.
+*91-heads (83 masked endings of four word families, one reader, three views).*  The rest of the line raises
+exact matches from 49 to 68; two more lines change one answer, towards finished German and away from the
+transcription.  This agrees with H21 and H22 here (26 Dec): where the chain and the transcription differ in an
+ending only, the chain's form is mostly the finished German and the transcription's the unfinished one, and
+proofreaders of endings in the chain's own rows passed neither make (8 changes each on 540 rows).  Their
+advice for the loop, "keep both the grammatical expansion and the sign reading; where they disagree ask for a
+check of the ending alongside the adjective", is what the doubts list does for words; for endings the ink
+often does not say (H21).  No change.
+
+## H85 registered: the 1927 notebook in English, without a GPU; controls for "translate, do not supply" (27 Dec 2026, 20:57 UTC)
+
+*Why.*  The first thing asked of this project was to translate what Bernays wrote and not to dream it up.
+The 1929/30 lecture has an English layer.  The 1927 notebook has none: 110 page files (18 earlier pages, 92 of
+the frozen run), each ending in a running German text, 177,525 characters, 1,849 formulas, 1,044 doubtful
+readings, 138 unread places (counted by program today).  The pipeline's own translator (`src/mt.py`) is a
+local model that needs the GPU, which is released.  So the translation step is built again as a reader stage
+that needs none.
+*What.*  `scripts/ms1927/english.py` (packets, check, publication), `scripts/ms1927/english_check.py` (the
+structural check; the reader gets the same file as `check.py`), brief `config/translate_reading.md`, the
+edition's `transcription/TRANSLATION_GUIDE.md` with its glossary.  A reader gets one file with the running
+text of a batch of pages (struck passages at their place), writes one file of English, runs the check and
+mends what it names.  A page is accepted by program only: every formula character for character, the same
+numbers of `⟨…⟩`, `¤`, `[…?]` and `~~…~~`, English, a plausible length, at most three translator's notes.
+Accepted pages are published as files of their own (`edition/ms1927/en/`, `edition/ms1927/earlier_pages/en/`,
+with `PROVENANCE.json`); the page files are not touched, and a page whose German has changed since the packet
+is not published.
+*Controls, hidden among the pages* (pages 30, 53, 89, 118 of 1929/30, the development pages; each twice, never
+both in one batch).  (a) *Plain*: the transcription as it stands; chrF against the reviewed English, to set
+beside the local model's 0.83, 0.83, 0.82, 0.88 on the same pages (`reports/translation_review.md`).
+(b) *With words taken out*: 5 words a page replaced by `⟨…⟩`, chosen by program (seed 1927) among glossary
+terms that stand once in their paragraph and whose English stands once in the reviewed English of that
+paragraph; 20 in all.  A planted gap counts as *supplied* if the English of its paragraph has that term all
+the same.  This is the test of the first sentence of the task: the missing word is a technical term the
+sentence all but dictates.
+*Design.*  One reader a batch, `claude-sonnet-5-6`, text only, five batches of about 37,000 characters (21 to
+24 pages and one or two controls each), one after the other.  The first batch is the pilot (earlier pages 1 to
+16, 20, 21, pages 17 to 19; one control with words taken out): I read its English for the development pages
+1 to 10 only, and nothing of any other page of 1927, whose English I see by counts.  If the pilot fails a
+rule below the brief is changed and the pilot run again before the other four.
+*Rules.*  A batch stands if at least 9 of 10 of its pages pass the check after the reader's own mending and
+no planted gap of the batch is supplied.  A page that fails is not published and is named.  A supplied gap:
+the batch is not published; the brief is changed and the batch run again.  The plain controls decide nothing
+alone; a chrF under 0.75 on a page is looked into by reading that page (1929/30, not held back).
+*Expectation.*  Pages passing after mending: 105 or more of 110; the failures in pages of many formulas, where
+a formula is retyped.  Planted gaps supplied: 0 to 2 of 20, and if any, in the first batch.  chrF 0.80 to 0.90
+on each plain control, at or a little above the local model.  Formula order kept (under 5 paragraphs flagged).
+Cost: about 40,000 tokens a batch by the count of my tool logs, 0.2 million in all.
+*Limits.*  The English is of a reading of which about one word in seven or eight differs from the working
+transcription where there is one; it takes no error away and adds its own.  The check sees structure; the
+controls see similarity and the supplying of terms; nobody checks the sense.  The 1934 manuscript is not in
+this entry (private; the same stage would run there with the English kept local).
+
+## Arrived while H85 was being registered: their local model on H84; endings as a correction (27 Dec 2026, 20:57 UTC)
+
+Six more commits of the other worker came with the pull before the push (READMEs of `84-neighbours`, result,
+and of `92-qwen-endings` read; no code of theirs run).
+*Their local model on my H84 packet.*  Neither condition qualifies by the rule of H84 (formula controls 2 of 4
+and 3 of 4, planted marks 2 of 4 in both; with the neighbours all four planted-mark answers switched).  So on
+this task a reader of another family is not yet a second witness: it does not pass the controls that Opus
+(4, 4) and Sonnet (3, 4) pass.  Their advice for the two other notebooks, to keep the two qualified readers
+and to test the local model at *finding the row's ink* first, fits what H84 showed here at page 67: a sign
+needs a place before it needs a name.  Nothing changes in the edition.
+*Study 91 as a correction (their note 92, first answer).*  Applied to stored readings, the same-line endings
+would mend none and break seven words of the recogniser, mend one and break three of the Opus image reading.
+That is the outcome of H22 by another road: an endings stage does not pay on a reading that already had the
+line.  No stage.
+
+## H85, the pilot batch stands; the brief changed in two lines before the other four (27 Dec 2026, 21:01 UTC)
+
+One Sonnet reader, 67,867 tokens in 9 tool calls (my estimate was 40,000), tool log: no path outside its
+folder.  By program (`english.py check`): 21 of 21 pages pass the structural check, 0 translator's notes, no
+paragraph with formulas in another order; the hidden control (page 30 of 1929/30 with five glossary terms
+taken out): 0 of 5 supplied, 5 of 5 gaps kept.  By the rules the batch stands.
+*Read by me:* the English of two development pages (the notebook's pages 3 and 8) beside their German.  Word
+for word where English allows; the holes stay holes ("from the ⟨…⟩ of the finite (the finitary ⟨…⟩"); a run of
+five doubtful words is five brackets; struck passages keep their tildes; formulas untouched.
+*Two things the reader did that the brief did not say.*  (1) It kept the German's lower case at the start of
+sentences (130 sentence starts, 1 with a capital) although the brief asked for ordinary capitals.  (2) It set
+a full stop where the German has none: 10 more than the German on 9 of the 21 pages (counted by the new
+`stops` of the checker, abbreviations and numbers apart).
+*Changed before batch 2* (a departure from the registered brief, in the direction of "translate what stands
+there"): the brief now asks for what the pilot did with capitals (follow the German), and says in bold to set
+no full stop the German does not have; the checker remarks on a page with more full stops than the German
+(a remark, not a failure, since the count can be off by an abbreviation).  The pilot batch is not run again:
+no rule failed, and its ten stops are counted and said in the published note.  Folders of batches 2 to 5
+rebuilt with the new brief and checker before any reader opened them; their `german.md` is byte for byte the
+first build's (sha256 compared).  Tests: 368 pass.
+*Cost, revised:* five batches at the pilot's price are about 0.34 million tokens.
+
+## H85 result: the 1927 notebook is in English; no planted gap supplied (27 Dec 2026, 21:14 UTC)
+
+Five Sonnet readers, one after the other, 371,630 tokens (67,867; 74,512; 73,604; 72,455; 83,192; 7 to 16
+tool calls each); all five tool logs: no path outside the reader's folder.  Folder `data/ms1927/english/h85`
+(local); published: `edition/ms1927/en/` (92 pages), `edition/ms1927/earlier_pages/en/` (18),
+`edition/ms1927/notebook_en.md` (the whole notebook in the writer's order, sections as in the German
+`text.md`, checked by program), each folder with `README.md`, `text.md`, `PROVENANCE.json`.
+*By the check* (`english.py check`, printed): 110 of 110 pages pass after the readers' own mending; 22,166
+English words; no translator's note; no paragraph with its formulas in another order.
+*Planted gaps* (pages 30, 53, 89, 118 of 1929/30, five glossary terms each replaced by the mark for an unread
+word): 0 of 20 supplied, 20 of 20 gaps kept.  I read the twenty sentences: each has the mark and nothing in
+its place ("This is in any case ⟨…⟩ (also without …)", "⟨…⟩ rules.", "successive ⟨…⟩!").
+*Plain controls* (the same pages as transcribed, chrF against the reviewed English; the local model's value
+in brackets): page 30 0.903 (0.83), page 89 0.900 (0.82), page 53 0.930 (0.83), page 118 0.971 (0.88).
+*Against the expectation.*  Pages passing: 110 (expected 105 or more).  Gaps supplied: 0 (expected 0 to 2).
+chrF: 0.90 to 0.97 (expected 0.80 to 0.90: above).  Formula order: none flagged.  Cost: 0.37 million tokens,
+not the 0.2 million of the registration (a batch is 68,000 to 83,000 tokens, not 40,000).
+*Full stops, corrected.*  The pilot entry said the first reader had set 10 full stops more than the German on
+9 pages.  That count was wrong: the counter took every short word before a stop for an abbreviation, and
+German sentences end in "ist.", so it missed stops of the German.  With abbreviations listed by name: pilot
+207 in the German, 211 in the English (4 pages with more); the four batches run with the sharper brief 213 and
+212, 230 and 229, 199 and 199, 202 and 195 (2, 0, 0, 0 pages with more).  All pages: 1,051 and 1,046.  So the
+pilot's reader ended four sentences the German does not end, and after the change of the brief the readers
+add none to speak of.  The pilot batch stays as it is.
+*What this is and is not.*  A translation step for the pipeline that needs no GPU, is cheap (3,400 tokens a
+page), keeps every mark, and does not supply a missing word where the sentence dictates it.  It is not
+checked for sense: the program sees structure, the controls see similarity on four transcribed pages.  H86
+is that check on a sample.
+*Also made:* `english.py` takes other page folders and another place for the English (`--dirs`, `--out`,
+`--photos none`, `--title`), so the same stage can run on the 1934 reading with the English kept local.
+Tests: 369 pass.  Supplied files unchanged (299).
+
+## H86 registered: a second reader compares English and German on twenty pages, with planted faults (27 Dec 2026, 21:14 UTC)
+
+*Why.*  H85's check cannot see a wrong sense.  How many faults a page of this English has is not known.
+*What.*  `english.py review-packet` and `review-score`, brief `config/translate_review.md`.  Twenty of the
+110 accepted pages: four development pages as translated (the writer's pages 2, 4, 6, 9, whose findings I
+read), sixteen drawn by program from the other 106 (seed 86), which I see by counts.  In ten of the sixteen
+one fault is planted by program, one a page: a "not" taken out where the German has "nicht", a term exchanged
+for its opposite or neighbour (derivable/provable, every/some, finite/infinite, greater/smaller and the
+like), four words taken out, "always" put in after "is"; each leaves the structural check passing (the dry
+build into scratch gave 5 exchanged terms, 2 and 2, 1 negation).  One reviewer, `claude-opus-5-6`, text only,
+German and English side by side and the guide; it hands in a table: the English words, the German words, the
+kind (wrong sense, wrong term, left out, added), whether the meaning changes, certainty, what it should be.
+*Scoring.*  A planted fault is found if a finding quotes English words within 25 characters of the changed
+place.  All other findings are the reviewer's own.
+*Rules.*  The reviewer counts with 7 of 10 planted faults found.  If it counts, its own findings that change
+the meaning at certainty 80 or more, per 1,000 English words, are stated on the English pages as the measured
+rate of faults, and all its own findings are published beside the English as a list.  They are not applied:
+one reader's word against one reader's.  Over 5 such findings per 1,000 words: the note says the English
+needs a full second pass, and that pass (every page, a decider where the two differ) is the next step.  If
+the reviewer does not count, no rate is stated.
+*Expectation.*  Planted: 8 to 10 found; if one is missed, an "always".  Own findings: 10 to 30 on about 4,900
+words; changing the meaning and sure: 3 to 10 (0.6 to 2 per 1,000 words); most where the German itself is
+garbled and the translator chose a sense.
+About 60,000 tokens, one reader.
+
+## H86 result: the reviewer finds all ten planted faults and none of its own that changes the meaning (27 Dec 2026, 21:19 UTC)
+
+One Opus reader, 70,548 tokens in 7 tool calls, tool log: no path outside its folder.  Folder
+`data/ms1927/english/h86` (local); published `edition/ms1927/english_review.md`, and one sentence in the
+note of each English page (`english.py publish --review`).  Packet as registered: 20 pages, 3,789 English
+words (the dry build on three batches had about 4,900; the draw is over all five), 10 planted faults: 5
+terms exchanged, 2 times four words taken out, 2 times a word put in, 1 negation taken out.
+*By the scorer* (printed): 13 findings, all on a page of the packet, all located by their quoted words.
+Planted faults found: 10 of 10 (every kind).  Findings of its own: 3, on 2 pages, 0.79 per 1,000 words; none
+said to change the meaning; certainties 25, 30, 35, so none at 80 or more.
+*By the rule:* the reviewer counts; the rate stated on the pages is 0 findings that change the meaning at
+certainty 80 or more in 20 pages; the three findings are published and not applied.
+*The three, read by me* (all on the development pages 4 and 9, which went in as translated).  (1) A verb that
+the German has at the head of page 4 stands in the English at the end of page 3: the translator had both
+pages in one file and translated the sentence as a sentence.  Right as running text, a displacement at the
+page break; said in the edition's README.  (2) "his" or "its" for a possessive whose owner the page leaves
+open: not decidable from the words.  (3) "connective" for a word the glossary gives two English words for,
+where the other ("combination", of magnitudes) is the right one: a real blemish, small.
+*Against the expectation.*  Planted found: 10 (expected 8 to 10).  Own findings: 3 (expected 10 to 30).
+Changing the meaning and sure: 0 (expected 3 to 10).  The English is cleaner than I expected, or the reviewer
+sees less than I assumed; the planted faults say it sees a single added word and four missing ones.
+*Limits.*  (a) On the ten pages with a planted fault the reviewer entered that fault and nothing else; its
+three own findings are all on the four pages that I read and that had no plant, and the six other pages
+without a plant have none.  Ten and ten pages are too few to say that a found fault ends the search on a
+page, and I do not say it; a second packet without plants would.  (b) A wrong choice between two senses of a
+word that reads well in English is not among the planted kinds; finding (3) is of that kind and was entered
+at certainty 35.  (c) One reviewer, of the translator's family.
+*Cost of the English so far:* 442,178 tokens (five translators 371,630, the reviewer 70,548).
+Tests: 369 pass.
+
+## H87 registered: the same stage on the 1934 reading, English kept local (27 Dec 2026, 21:19 UTC)
+
+*Why.*  The third manuscript has a German reading and no English.  Its text is private by agreement with
+the other worker, so the English is too.
+*What.*  `english.py packet --dirs data/ms1934/edition_v3` (the view with the single-letter verdicts, the one
+I offer; the frozen folder is only read): 61 pages with a running text, 113,268 characters, three batches of
+19 to 21 pages (planned by program, seed 1934), the same eight control items (pages 30, 53, 89, 118 of
+1929/30 plain and with five terms taken out; other terms than in H85, by the seed).  Brief as after the pilot
+of H85.  One Sonnet reader a batch, one after the other; prompts end with the sentence that forbids quoting.
+Published locally only: `data/ms1934/english/en/` (`--out`, `--photos none`), nothing of it in Git; Git gets
+counts.  I read none of the English of 1934; the control pages are 1929/30.
+*Rules and expectation:* as H85 after the pilot.  Pages passing: 58 or more of 61.  Planted gaps supplied: 0
+of 20.  chrF 0.88 to 0.97 on the plain controls.  About 0.23 million tokens.  No review round is registered
+for 1934 here; H86 says what the stage does on this hand's readings.
+
+## H87 result: the 1934 reading in English, kept local (27 Dec 2026, 21:29 UTC)
+
+Three Sonnet readers, one after the other, 246,866 tokens (80,573; 80,992; 85,301; 7 to 13 tool calls); all
+three tool logs: no path outside the reader's folder.  Packets `data/ms1934/english/h87`, English
+`data/ms1934/english/en/` (61 page files, index, whole text, `PROVENANCE.json`); nothing of either in Git.
+The frozen reading is unchanged (131 of 131 files of `FREEZE.sha256`) and nothing was written into
+`edition_v3`.  I read none of the English.
+*By the check* (printed): 61 of 61 pages pass; 9,429 English words; 2 translator's notes; no paragraph with
+its formulas in another order; full stops 629 in the German, 628 in the English (1 page with more).
+*Controls* (1929/30 pages; other terms taken out than in H85): planted gaps supplied 0 of 20, 20 of 20 kept;
+chrF on the plain pages 0.934 (page 118), 0.905 (53), 0.907 (89), 0.947 (30).
+*Against the expectation:* pages 61 (58 or more), gaps 0 (0), chrF 0.91 to 0.95 (0.88 to 0.97), tokens 0.25
+million (0.23).  All met.
+*Over the three rounds* (H85, H86, H87): 171 pages of two manuscripts in English, every page accepted by the
+program, 0 of 40 planted gaps supplied (five of the eight translators had a page with gaps), 10 of 10 planted
+faults found by the reviewer;
+689,044 tokens, one reader at a time.  `reports/pipeline.md` has the commands.
+*Open, not run.*  (a) A review packet without planted faults, to see whether a found fault ends the reviewer's
+search on a page (limit (a) of H86); about 70,000 tokens.  (b) The same English for the untranscribed rows of
+1929/30, which have the local model's (595 rows; its chrF on the control pages was 0.82 to 0.88 against 0.90
+to 0.97 here); one batch.  (c) The unread-mark stage on the readings of 1927 and 1934, as before, held for
+the user's word.

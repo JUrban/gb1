@@ -1,0 +1,738 @@
+{
+ "what": "English of the running German text of the page files of this folder's parent",
+ "made_by": "scripts/ms1927/english.py publish",
+ "chain": "gb1 chain v3 reading (see the parent folder), then translation step t1: one reader a batch of pages, text only, accepted by scripts/ms1927/english_check.py",
+ "brief": "config/translate_reading.md",
+ "guide": "transcription/TRANSLATION_GUIDE.md",
+ "pages": {
+  "p017": {
+   "file": "p017.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "6bbe0fe7fe63ec3e05dff867a9796f92272b00906f688ca746df22260dac8c62"
+  },
+  "p018": {
+   "file": "p018.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "e8b1a6b67f8374929a8734b09fd104b4bf5e4e203286b13f5693be4f868ac59f"
+  },
+  "p019": {
+   "file": "p019.md",
+   "batch": "b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "42e03b44cbdfdd190aa29f10373a24615df968730bfd7cd73cc0773d0771a911"
+  },
+  "p022": {
+   "file": "p022.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "04ee68d5f6f72b009c2f76960fe3674507ef335c94215a6fd4052dff499faf29"
+  },
+  "p023": {
+   "file": "p023.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "1bb4f8c5fc922cf34f54a29778c7840ce42d83bc8dea55e7ea1c6d94f70f471f"
+  },
+  "p024": {
+   "file": "p024.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "362e9cf5a097ee841f1de07164193cdee9fd7da7fc949462a98259ec3949a587"
+  },
+  "p025": {
+   "file": "p025.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "2f83a9e8a6717bd20be2c3f5891fc19b66d5442f1a2c8866c9cdd83221162990"
+  },
+  "p026": {
+   "file": "p026.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "186d19f542dd77260b9218a9697e9e8575770bea4752ce0b7f08ad8210489f3f"
+  },
+  "p027": {
+   "file": "p027.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "25133a47a69766b03d4a2b73b4b6708527618a5950d8e5ab26925610fda93bbb"
+  },
+  "p028": {
+   "file": "p028.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "0ccc893638bcbf66fe24762c91ed57f6fd946161bf50c85dd2b4d0a218fc67da"
+  },
+  "p029": {
+   "file": "p029.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "ece1deb04da3bd980abcf44644921fa1895981f321485ecf0ebdab2510d9bd77"
+  },
+  "p030": {
+   "file": "p030.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "b9aaf8eab8087bfb4ed63f66b9c3aa8b6b764768b583a064726804dd0e6128dd"
+  },
+  "p031": {
+   "file": "p031.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "ec28c9ccc94eaee3ab0186055a5f5bc6aa0297e128b4882799b8c272d1a3e0f2"
+  },
+  "p032": {
+   "file": "p032.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "4f17a142d35d0c2682ed2d17d0e12c6fd238e0671d93161681f584d99ee78638"
+  },
+  "p033": {
+   "file": "p033.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "29ad816bfc162737663ab16edbcdd07e742720dae6f9d029e9a4dc4618c85f2b"
+  },
+  "p034": {
+   "file": "p034.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "17b998438e806f81295cb1f7286e9c78e8a3aace4f97939943e920e94c0a9c14"
+  },
+  "p035": {
+   "file": "p035.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9bebbf5cc9220898ddb048aaca27d8a80327afadd7c4628402322b710f1b3fca"
+  },
+  "p036": {
+   "file": "p036.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "f1eb3c8c8041ed438aa522304de6839fa81601698285d7fbb42274f673b7625d"
+  },
+  "p037": {
+   "file": "p037.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a0d2802c432de2247f963eec53daead227ecc714aadb9cb5bcfd93bd63f43bc4"
+  },
+  "p038": {
+   "file": "p038.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "1cb0a944ef3bbe79a8567f5b41222882e0eec2fa1b0a63cd91f502e81787f855"
+  },
+  "p039": {
+   "file": "p039.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "15386e68c5720799059d8d105882f6c2997693bf720080eb14b9f212b2d8c2b4"
+  },
+  "p040": {
+   "file": "p040.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "d3dc7d2581af7bcb4d4692d923f628f570a0c88d8dfd6b2ea07bdbab3eb0f828"
+  },
+  "p041": {
+   "file": "p041.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "ce87f25ac61a76edfac0330794d724bb2b51779c6dbaa0917d3ea45ffd7e4429"
+  },
+  "p042": {
+   "file": "p042.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "4bbc06fb36814f7db7f6f14d8cd0929d21090e3f97b3bfffd5ee4afd6a2da84c"
+  },
+  "p043": {
+   "file": "p043.md",
+   "batch": "b02",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "63a9390e73c45112095a1f0acaa68b3fa6c9a352db0693fe38aab237844ad44c"
+  },
+  "p044": {
+   "file": "p044.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "3ee629d3753e984c9737f4f9ae4958e24692a504b7a261b00cbd0b2a82b0e51a"
+  },
+  "p045": {
+   "file": "p045.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "649fd4cf285123b8bae19cdb24157d6bba12b9fc051879e6a852ed84df1e15ce"
+  },
+  "p046": {
+   "file": "p046.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "cfd00893a54dd46a561e2853142683b1368d9ed1515ddbff4315523d2a0fc330"
+  },
+  "p047": {
+   "file": "p047.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "25f526802862eb33edc5deb7e5c0f9e211a89bfede6807d5063442ad288933eb"
+  },
+  "p050": {
+   "file": "p050.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "22871083d2ebd36ba69fe9c15f10a7afea76302356c08d5c1299e73a9c4aa598"
+  },
+  "p051": {
+   "file": "p051.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "bdb9b535533d8046b7a05fd5ff3b3c3eb7e7252a250f15e4d968e8da8601be24"
+  },
+  "p052": {
+   "file": "p052.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "edc17b2e5e0a8d89b8e20e6cb748f707926b6e7c5240bb911141e65fe415077e"
+  },
+  "p053": {
+   "file": "p053.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "1f1e49cdadf46b059d00389eaea430a72532a7d6e1167093d6452116ece8abcb"
+  },
+  "p054": {
+   "file": "p054.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "771f54a44c815def51b5b1cb0fa973eb3b76121cdf48c97fab932b544a7da49e"
+  },
+  "p055": {
+   "file": "p055.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "8a72c447a433e4333c3db7860911a8f684624e843f6f806d00418fdefe1de6e8"
+  },
+  "p108": {
+   "file": "p108.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9cdb9f2ff2b693a7f7fe5cb71cf1d637a2d9d629f636f39f3828ba7e53302f0f"
+  },
+  "p056": {
+   "file": "p056.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "6ec38327679f5ab7563704597da308bf49e80db810d1ead6c3e738258bb1fa78"
+  },
+  "p057": {
+   "file": "p057.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "2db4454f984b069d7c3d50af7bbb2caaad484b9c8a0a86980fc4e2aeb28e442b"
+  },
+  "p058": {
+   "file": "p058.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "410b612ef0fff7dc7cd92cc7a802c164d6d1eff62bef3e43b9ae094f7d1d58b6"
+  },
+  "p059": {
+   "file": "p059.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "e97f28728bed76c7b3979fb473b009ab2301d0b0443cdbe20f38d6c3e65189df"
+  },
+  "p109": {
+   "file": "p109.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "08657f5949357e993c61104d90049eecc050a3bd1594093a719d60a47c9cf55c"
+  },
+  "p060": {
+   "file": "p060.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "7ec58fc9942070cca8098b6a61613386a6077941dff2259c3450426fcec6f082"
+  },
+  "p061": {
+   "file": "p061.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "b100fc542f82d3d4ce7f79bc7aae014eb9e1bce15b4ec9a34d821232e0436171"
+  },
+  "p110": {
+   "file": "p110.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "5f46ad307e7a3ddcf45a4c1a99cb710bbbeffda06109de4323bf5d24b4841339"
+  },
+  "p062": {
+   "file": "p062.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "349c2ff38d986bfe069eefa0c0d22401a2853e1dbd0f42f3c786840a68f10483"
+  },
+  "p063": {
+   "file": "p063.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "e81aaa430c5530ef264de7863a082bf610f23b0b458f557c45dabde5e6d24938"
+  },
+  "p064": {
+   "file": "p064.md",
+   "batch": "b03",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "b182f72c9f09f2ea843e12041bf931e91f4127cd7773dcb680714b88db17069b"
+  },
+  "p065": {
+   "file": "p065.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "da15f6a0094ffc7eb63623c5be498b2792f8632285c87bab5652db613541c6d0"
+  },
+  "p066": {
+   "file": "p066.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "db2464da62e41856c76713f8209113f32aec4587371830ba711f270e7fb3d4b5"
+  },
+  "p067": {
+   "file": "p067.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "36878edee5f695447c16109d867a7e8db75f87ed4e11ca94e168c12576693594"
+  },
+  "p068": {
+   "file": "p068.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "e4190298e5979cccfa6b5107738d8c3b79802144c97bf08084ab03c06f5e172c"
+  },
+  "p069": {
+   "file": "p069.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "c011c4fe3835d10964c996c405b00d329cd6017721d173c84b9e9ffbf59a0ca8"
+  },
+  "p070": {
+   "file": "p070.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "dac10a55493fab61acbf3f75763b8aeeee53551adf852823434cac81f7532f1d"
+  },
+  "p071": {
+   "file": "p071.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "de3f96dafb559a88e4bc3bdf973c5fdc1bc09054557d9ddd9e89ae735bc5fd9d"
+  },
+  "p072": {
+   "file": "p072.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "832d0d87151b2096d7d669e4e958dd6891df9cbb3e3f50387efff605f4fec280"
+  },
+  "p073": {
+   "file": "p073.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "5bedb0db3d5b3d16e993d43c1c09c433e43a7a05ee1780795dda7755d853b1e4"
+  },
+  "p111": {
+   "file": "p111.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "567326a023aaae019729b190e5d72729cffe3ca582bcda873e9beedb9c151fea"
+  },
+  "p074": {
+   "file": "p074.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "79a15e2b138ff192257b38ab0619077349424bfce40e6d78ddfc0d119034abba"
+  },
+  "p075": {
+   "file": "p075.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "b0260e7b933f5f7044034dab501372c22c7db7ab45af7c59cb169ce8fc882d6b"
+  },
+  "p112": {
+   "file": "p112.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a1d9eb07c0a4cb2ba7883c420421948389af7ad1085fee7ab152448dac0b9f98"
+  },
+  "p076": {
+   "file": "p076.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "6720314d0b39df6157640f8f848d8e879b8b56141ed3b9162044ffe457d9536f"
+  },
+  "p077": {
+   "file": "p077.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "893d75734d2fc28c92a164384255845c71d731f153182dfb4e29407044e370cb"
+  },
+  "p078": {
+   "file": "p078.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "2a4e0d533b73d156727588394a2b52d358235a5ec87838417a0ab7c692ac6692"
+  },
+  "p079": {
+   "file": "p079.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "cb76252e8c58cf4034e5c3256977bbaa3b172f764e72cc0ab857f6f43934b0c1"
+  },
+  "p113": {
+   "file": "p113.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "be5aa467912fa2c1a78e6c27ccccdaa559933ceb1f38ffb73b507ade492ba37e"
+  },
+  "p080": {
+   "file": "p080.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9b87159e15bbc92405c2993dd97b1f5dd10dcea908006624d74b3eb87d5950d6"
+  },
+  "p081": {
+   "file": "p081.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "349a86d5d24acaca8abb238ffafea3ed40792e6c75712c4e3639b5dd030d9118"
+  },
+  "p114": {
+   "file": "p114.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a26cc814634b28a59c4e71b34f763f698676ac2d6ba799183eb4d8161e8d74a2"
+  },
+  "p082": {
+   "file": "p082.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "cbfc4c7eec2bdfdd3093b18cb49587d6dd074a15cbd56bbcbee45c182305bf39"
+  },
+  "p083": {
+   "file": "p083.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "1e5d8f463a93068b45122605c4c5c09f7b0291586b448d2a9de07cb10f6415e0"
+  },
+  "p084": {
+   "file": "p084.md",
+   "batch": "b04",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "12bb630e10dbcb801a0bea4cac68ba5b1b6a3bc5204823e0b00eb6bd39a8dfe3"
+  },
+  "p085": {
+   "file": "p085.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a4791f5644e0af3ece46e40c230439de6324ac8e6c322c70b5ce9c75635a9452"
+  },
+  "p086": {
+   "file": "p086.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "99961dd545d1c03650d0005c2563e77cef2b95cb8c3c74ad38946a68782f1655"
+  },
+  "p087": {
+   "file": "p087.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "c0b317ec6b6489b94e366d054ed025b82f595444e7089611b6928514ec4091db"
+  },
+  "p088": {
+   "file": "p088.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "78948aa55278079f02d3a86453b1e5a8f31ed07a1e722d58f745683746e2c94e"
+  },
+  "p115": {
+   "file": "p115.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "eed737e0c52a952f972ba13982e7581558faa0120092207992055f84f519c0b8"
+  },
+  "p089": {
+   "file": "p089.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "7b366b9e749b703a71510cb041188434e6633b0d91a4bfcd820d5bb39c3f112c"
+  },
+  "p090": {
+   "file": "p090.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "95733236b3ddf3413fc25ba6a6d8c71d0944fa1be655ff64d93ce5ba5fca5f26"
+  },
+  "p091": {
+   "file": "p091.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9a517f4978b833bd7fc997f18916a11d1d91ab06d89e85f36492329c1c3dcccb"
+  },
+  "p092": {
+   "file": "p092.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "6cccb62dfc799dbe3ddf1fd44349a501fe29910f7eaef7850e9433fb2974ac45"
+  },
+  "p093": {
+   "file": "p093.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "76620d61adb8b0de1e13a436460f7c0e41ffdf1530f47b2fdcd3f79398ff962c"
+  },
+  "p094": {
+   "file": "p094.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "db9a0ddf43a3b23f66acfa2ccc868cc5c9ae63496478ec5bbead0c9dd477af7c"
+  },
+  "p095": {
+   "file": "p095.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "c936c64aba6184fc617ddf0c1e86ae9b648492b6480f2ecad6ff4af8c14676e0"
+  },
+  "p096": {
+   "file": "p096.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "f380e609d4f7678ff0132afe173ee4efed73222ae8fbe5a9fb2ea84f9f02c58a"
+  },
+  "p116": {
+   "file": "p116.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "9cec3c9c9bc3da77348afc64ab066c7ba327fb4b201a20993f8b7022fa87bb4c"
+  },
+  "p097": {
+   "file": "p097.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "d9293bb551a52ec595ba42760d8228df684e7b1258c7474fd352d29f66539829"
+  },
+  "p098": {
+   "file": "p098.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "28ece8aa4ca76afd3459df0a1bca1b66182488363f3f2d39b42330520f57911f"
+  },
+  "p099": {
+   "file": "p099.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a00a192003f34080c2ea74bfeae56c7c6dc9033f96d17a591d46858338e7384f"
+  },
+  "p117": {
+   "file": "p117.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "3b5f18f5b26a318f737c9deb5b5cd83cb996387e4506cf4831b2e001ef63deea"
+  },
+  "p100": {
+   "file": "p100.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "74669f0f2c63ebdaf724138cc0a26165fd419acea1d421f76292fc28a5445cb8"
+  },
+  "p101": {
+   "file": "p101.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "2ff2776300ac9bb4a5ee82ca186cfdc123edad2474838964c9555e1c75f2b2de"
+  },
+  "p102": {
+   "file": "p102.md",
+   "batch": "b05",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "bcbeac75cddb4fb41629bdce71f7bb428de8e9c84163ed9d38e469c799050e1c"
+  }
+ },
+ "runs": {
+  "b01": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 67867,
+   "tool_calls": 9,
+   "brief": "config/translate_reading.md as registered (de0378a4)"
+  },
+  "b02": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 74512,
+   "tool_calls": 10,
+   "brief": "config/translate_reading.md after the pilot (c20b6311)"
+  },
+  "b03": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 73604,
+   "tool_calls": 16,
+   "brief": "config/translate_reading.md after the pilot (c20b6311)"
+  },
+  "b04": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 72455,
+   "tool_calls": 7,
+   "brief": "config/translate_reading.md after the pilot (c20b6311)"
+  },
+  "b05": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 83192,
+   "tool_calls": 8,
+   "brief": "config/translate_reading.md after the pilot (c20b6311)"
+  }
+ },
+ "controls": [
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.903,
+   "local_model": 0.83
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.9,
+   "local_model": 0.82
+  },
+  {
+   "batch": "b03",
+   "kind": "control_gapped",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b03",
+   "kind": "control_gapped",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b04",
+   "kind": "control_plain",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.93,
+   "local_model": 0.83
+  },
+  {
+   "batch": "b04",
+   "kind": "control_plain",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.971,
+   "local_model": 0.88
+  },
+  {
+   "batch": "b05",
+   "kind": "control_gapped",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  }
+ ],
+ "not_translated": [],
+ "review": {
+  "pages": 20,
+  "english_words": 3789,
+  "findings": 13,
+  "findings_on_no_page": 0,
+  "planted": 10,
+  "planted_caught": 10,
+  "planted_by_kind": {
+   "added": [
+    2,
+    2
+   ],
+   "left out": [
+    2,
+    2
+   ],
+   "negation": [
+    1,
+    1
+   ],
+   "term": [
+    5,
+    5
+   ]
+  },
+  "own_findings": 3,
+  "own_located": 3,
+  "own_by_kind": {
+   "left out": 1,
+   "wrong sense": 1,
+   "wrong term": 1
+  },
+  "own_changing_the_meaning": 0,
+  "own_sure": 0,
+  "own_sure_changing_the_meaning": 0,
+  "own_on_pages_with_a_plant": 0,
+  "pages_with_an_own_finding": 2,
+  "own_per_1000_words": 0.79,
+  "certainty_from": 80,
+  "run": {
+   "model": "claude-opus-5-6",
+   "tokens": 70548,
+   "tool_calls": 7,
+   "brief": "config/translate_review.md (192b62fd)",
+   "folder": "h86"
+  },
+  "pages_compared": [
+   "p043",
+   "p045",
+   "p068",
+   "p074",
+   "p081",
+   "p089",
+   "p091",
+   "p093",
+   "p094",
+   "p097",
+   "p099",
+   "p102",
+   "p116"
+  ]
+ }
+}

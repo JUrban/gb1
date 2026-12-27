@@ -270,6 +270,26 @@ Working notes with every experiment, dead end and decision are in
   of the loop had read with the ink were each typed the same by at least one blind reader, two by both.  Of
   the 15 marks, 2 are now printed, 7 printed as doubtful, 3 taken out, 3 left (`reports/gaps2930.md`, last
   section).
+* **27 Dec 2026: the 1927 notebook in English** (`edition/ms1927/notebook_en.md`, one file a page in
+  `edition/ms1927/en/` and `edition/ms1927/earlier_pages/en/`).  The notebook had a German reading and no
+  English; the pipeline's translator is a local model that needs the GPU.  The step was built again as a reader
+  stage without one (`scripts/ms1927/english.py`, brief `config/translate_reading.md`): one `claude-sonnet-5-6`
+  reader a batch of about twenty pages, text only, under the edition's translation guide, with one rule,
+  *translate what stands there, supply nothing, mend nothing*.  A page is accepted by a program: every formula
+  character for character, the same numbers of unread places, unread formulas, doubtful readings and struck
+  passages.  All 110 pages pass (22,166 English words, five readers, 371,630 tokens).  Hidden among the pages
+  were four pages of the 1929/30 lecture, each twice: as transcribed, where the English is nearer to the
+  reviewed English than the local model's was (chrF 0.90, 0.90, 0.93, 0.97 against 0.83, 0.82, 0.83, 0.88), and
+  with five technical terms taken out and replaced by the mark for an unread word; of those 20 terms, each all
+  but dictated by its sentence, the translators supplied none.  A second reader (`claude-opus-5-6`) then compared
+  twenty of the pages with the German, ten of them with one fault planted by program (a negation taken out, a
+  term exchanged, four words taken out, a word put in): it found all ten, and none of its own that changes the
+  meaning (three doubtful blemishes, listed in `edition/ms1927/english_review.md`, not applied).  It is a
+  machine translation of a machine reading: every error of the reading is in it, and no person has read it
+  against the German.
+  The same stage then ran on the 1934 manuscript, whose text is kept out of this repository: 61 of 61 pages
+  accepted, none of 20 planted terms supplied, chrF 0.91 to 0.95 on the four control pages; the English is
+  on the machine that made it (`data/ms1934/english/en/`), not here.
 
 ## Ground rules of the edition
 

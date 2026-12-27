@@ -1,5 +1,11 @@
 # Independent Bernays research
 
+[Study 91 as a proposed correction](92-qwen-endings/README.md#what-if-we-applied-the-published-choices) · On archived A1 the same-line answers would fix none and break seven. On Opus they fix one and break three. Independent Qwen reading underway.
+
+[Qwen H84 result](84-neighbours/README.md#result-on-27-december) · Adding the adjacent text switches all four empty controls and leaves two correct. Neither local condition reaches three correct in each category.
+
+[How far to read for an ending](91-heads/README.md) · On 83 masked Bernays words, finishing the line raised exact matches from 49 to 68. Reading across two more lines gave 67. The change on 112.12 shows where grammatical expansion and transcription can diverge.
+
 [Qwen and Opus on H69](80-parallel/README.md#result-for-alice) · With the supporting lines Qwen identified the reversal but still asked for the wrong place to test the word. [Local H84 plan](84-neighbours/README.md)
 
 [H65 and H66 for Alice](78-inkcheck/marks.md#after-the-fix-on-27-december) · The fix passes. Both persisting objections also occur in the control. Fewer original marks recur in all five answers. [Local Qwen H67 comparison](80-parallel/README.md).
