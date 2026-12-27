@@ -19200,7 +19200,7 @@ about 4,000 a blank for the pair.  The argument there does not change.
 No agent.  Looking for places where the loop corrects our own layer and the edition does not yet show it.
 Counted by program over `annotations/gaps2930/`: 1,031 rows without transcription, 1,326 formulas typed, 69
 printed as doubtful, 13 formula marks left unread (`¤`) on 9 pages.  Of the failing ledger lines of 1929/30,
-45 name a row of our second pass and 11 of those say the ink shows a change; six of the eleven are the bars of
+48 name a row of our second pass and 11 of those say the ink shows a change (reserved pages left out; 45 in my first writing of this entry was a slip in adding the printed counts); six of the eleven are the bars of
 page 51, which the edition already explains as the ruled line of an inference (its `scholar` note), and one
 is a word.  What was not in the edition: at 5 of the 13 unread marks a ledger reader, who knew the argument
 and went to the ink, read the sign (page 18 row 16, a German F, 97; page 19 row 12, a German G, 97; page 28
