@@ -73,7 +73,10 @@ legible.  If the place is on a row marked `T`, your reading is a *doubt* on the 
 In both cases: when your work shows that a line of the table of results in `ITEM.md` should carry another
 status, say which line and which status.  The statuses are: `proved on the page`, `proved on the page with a
 repair`, `stated, proof supplied by a reader`, `stated, tested only`, `stated, not checked`, `fails as written`,
-`left open by the page`.
+`left open by the page`.  The table may also carry two statuses that later stages enter and that you do not
+propose: `laid down by the page` (two blind referees found that the page lays the line down as an axiom, a
+definition or a rule: no proof is owed) and `stated, proved by a reader in a narrower form` (a refereed proof
+covers less than the line says).
 
 ## What to hand in
 

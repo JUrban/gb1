@@ -43,12 +43,13 @@ def main():
     ap.add_argument("next"); ap.add_argument("dest"); ap.add_argument("--manuscript", required=True); ap.add_argument("--entry", required=True)
     ap.add_argument("--model", required=True, choices=sorted(MODELS)); ap.add_argument("--tokens", required=True); ap.add_argument("--list", help="the folder of `sweeplist`: its open_v3.md is copied as items.md")
     ap.add_argument("--referee", action="append", default=[], help="NAME=FOLDER=MODEL (opus or sonnet)")
+    ap.add_argument("--note", help="a sentence for PROVENANCE.json where the run differs from the plain sweep (a decider between two answers)")
     a = ap.parse_args()
     tok = json.load(open(a.tokens)); os.makedirs(a.dest, exist_ok=True)
     idx = json.load(open(os.path.join(a.next, "readers", "index.json"))); done = handed_in(a.next, idx)
     rows = ["# reader, kind of item, section and number in the list of items, units, pages"]
     for x in done:
-        copy_some(os.path.join(a.next, "readers", x["reader"]), os.path.join(a.dest, x["reader"]), ("ITEM.md", "answer.md", "lines.tsv", "verdict.tsv", "changes.tsv", "done.txt"))
+        copy_some(os.path.join(a.next, "readers", x["reader"]), os.path.join(a.dest, x["reader"]), ("ITEM.md", "answer.md", "lines.tsv", "verdict.tsv", "changes.tsv", "done.txt", "decide.tsv", "first.md"))
         rows.append(f"{x['reader']}\t{x['kind']}\t({x['section']}) {x['number']}\t{', '.join(x['units'])}\t{', '.join(map(str, x['pages']))}")
     open(os.path.join(a.dest, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
     for f in ("nextscore.json", "sweepscore.json", "results_amended.tsv"):
@@ -60,7 +61,7 @@ def main():
     prov(a.dest, manuscript=a.manuscript, model=MODELS[a.model], stage="sweep: one reader for the results of each unit that the table still has as stated and only tested or not checked",
          brief="config/scholar_next.md (the item asks for one more file, lines.tsv)", registered_and_reported=a.entry, items=len(idx), readers=len(done),
          readers_had="the item with the lines of the tables it cites (statuses as amended by the earlier rounds), the ledger readers' folders of at most two units (pages, photographs, first reader, ledger, programs), the account, a checker",
-         sources=[os.path.relpath(os.path.abspath(a.next), HERE)], tokens=dict(readers=len(t), tokens=sum(t.values()), each=t, model=MODELS[a.model]))
+         sources=[os.path.relpath(os.path.abspath(a.next), HERE)], tokens=dict(readers=len(t), tokens=sum(t.values()), each=t, model=MODELS[a.model]), **({"note": a.note} if a.note else {}))
     for spec in a.referee:
         name, folder, model = spec.split("=")
         dst = os.path.join(os.path.dirname(os.path.abspath(a.dest)), os.path.basename(a.dest.rstrip("/")) + "_referee_" + name); os.makedirs(dst, exist_ok=True)

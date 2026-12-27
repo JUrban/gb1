@@ -1,0 +1,24 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "harness": "Claude Code sub-agents, one folder a reader, no network, at most two at a time",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "model": "claude-sonnet-5-6",
+ "stage": "referee: a second reader, of another model than the first, tries to break each answer of the sweep",
+ "brief": "config/scholar_referee2.md",
+ "registered_and_reported": "H75",
+ "readers": 1,
+ "readers_had": "the item, the pages with photographs, the first reader's answer, verdict and programs; its lines.tsv in 1 of 1 folders (the builder copies it from the second slice on); not the other referees",
+ "sources": [
+  "data/loop/L12/sweep/ref1927b"
+ ],
+ "tokens": {
+  "readers": 1,
+  "tokens": 73245,
+  "each": {
+   "p01": 73245
+  },
+  "model": "claude-sonnet-5-6"
+ }
+}

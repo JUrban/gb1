@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "compute: readers": 1,
+  "compute: verdict: proved by hand": 1,
+  "compute: how established: hand proof, steps computed": 1,
+  "compute: certainty 85 to 94": 1,
+  "compute: result lines whose status changes": 1,
+  "new status: stated, proof supplied by a reader": 1,
+  "compute: with a reading at stake": 0,
+  "compute: checks on my rerun: PASS": 15,
+  "compute: checks on my rerun: FAIL": 0,
+  "compute: readers whose rerun prints no line": 0,
+  "entered as proved in a narrower form": 1,
+  "entered as proved in a narrower form: stated, tested only -> stated, proved by a reader in a narrower form": 1
+ },
+ "each": [
+  {
+   "reader": "p01",
+   "kind": "compute",
+   "units": [
+    "n08"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 90,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 15,
+   "failed": 0,
+   "steps": {}
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+R026, point of parting	the statement taken as claimed: what may be used without induction	multiples by recursion, or figures with the commutative law applied step by step: refuted	finite sums freely regrouped and reordered (G): proved	both, of different statements	page 11 r19 names no base; models K05, K06, K07 and rearrangement K08
+R030	definition or claim	nothing to prove	nothing to prove, and independence of the unit proved	both, of different statements	wording of page 12 r25, r26; proof in answer.md, K09-K11
+a Sense A, conclusion	each of 1)-3) needs induction	yes, by a model with a number that is neither 1 nor a successor	1) and 2) fail in models of its own	a	hand argument with program K05: a model in which every number but 1 is a successor and all three fail; the cut axiom must be left out
+a Sense B, bullet 1b	which equation of 3) is regrouping	p(qa)=(pq)a	p(qa)=(pq)a (Claim A3)	neither	pages 6 and 57, K04: q(pa)=(pq)a is the direct one
+a K03	multiples of figures show which half is direct	p(qa)=(pq)a holds as figures	-	neither	K03 multiplies ordinary integers and cannot tell the halves apart; replaced by K04
+a Sense B, bullet 2b	a proof of 2) for all p is an induction	yes, from the growing number of exchanges	reordering is taken from (G)	a	hand argument with program K06: the count does not prove it, but the model does: regrouping laws and commutativity hold, 2) fails
+a Sense B, bullet 3	page 59 says that 2) needs induction	yes	page 59 takes it from the commutative law	b	text of page 59: derived from commutativity and the definition, no induction named; K06 shows that this derivation uses more than it names
+a smallest true statements, recursion	all of 1)-3) need induction	yes	1) and 2) can fail	a	K05, without the cut axiom
+a smallest true statements, figures	2) and one half of 3) need induction, the rest is direct	yes	only the rest of 3) does	both, of different statements	a on the base regrouping plus commutative axiom (K06); b's wording only if 2) is granted itself (K07)
+a what is not decided	no stated standard grants 2) and withholds pq=qp	none known	Claim C separates them	neither	page 59 proceeds so, and K07 separates them as laws; but (G) does not separate them (K08)
+a status R026	fails as written	yes	stated, proof supplied by a reader	neither	only two of four bases refute it and the page fixes none
+a faults found	the account's sentence is to be withdrawn	yes	-	neither	it should be qualified: 2) is not mere regrouping (K04, K06), but granting 2) the remark is right (K07)
+b outcome	the remark is right under (G)	-	yes	neither	K08: under (G) the third equation needs no induction either; right if 1) and 2) are granted instead (K07)
+b Claim A3	p groups of q terms are pq terms	the same	yes	neither	pages 6 and 57, K04: they are q.p terms
+b Claim B	which half is equivalent to pq=qp	-	(pq)a=q(pa)	neither	the halves change places with the product of the page; the equivalence itself stands
+b Claim C	the rest of 3) cannot come without induction	-	yes, after Claim A under (G)	b	hand argument with program K07, with the product of the page: independent of 1), 2) and the direct half as laws, not of (G)
+b K07	figures and product	-	product taken as length, order reversed	neither	replaced by K04
+b sum, converse	choice of r when gamma is not below s	-	density	b	mended: a small enough part of the unit serves; K10
+b open	what rests on (G)	-	(G) is an assumption	neither	it had to say that (G) gives 3) as well, K08

@@ -18611,3 +18611,47 @@ reader is put on it.  The results go into the latest table by `mergeamend`, whic
 I expect the point of parting to be what the page claims and not a computation, since both earlier answers
 passed their own programs; and at least one of the two referees to name a gap.
 1927 by counts only.  About half a million tokens (three Opus runs, two Sonnet runs).
+
+## H75 result: the line not reached is proved in a narrower form; the item decided two ways is not decided (27 Dec 2026, 03:38 UTC)
+
+Three runs, two at a time, logs clean ("outside paths: none" for each): Opus reader 77,440 tokens, Opus
+decider 141,396, Sonnet referee 73,245; 292,081 in all.  1927 by counts only.
+
+(a) *R106.*  Opus reader: *proved by hand*, certainty 90; 15 checks pass on my rerun, none fails.  Sonnet
+referee: *stands, with a gap*, certainty 85; 6 steps listed, 2 said not to follow from what they cite, no claim
+entered as not true, 1 check of the reader that tests less than claimed; its own 9 checks pass on my rerun; the
+statement proved is the page's: *in part*.  By the rule (`--lines --page-only --narrow`) the line is entered
+as *stated, proved by a reader in a narrower form*.  Expectation (a proof word, and the referee lets it stand):
+met; I had not expected the "in part".
+
+(b) *R026.*  The decider's word for the line is *not reached*, certainty 72; for the second line of the item
+*nothing to prove*, which is what the table has (laid down by the page, H73b).  It sides with neither earlier
+answer and names the kind of the parting as the statement taken as claimed, not the page's wording, a step or a
+computation.  `decide.tsv`: 19 lines; what holds: the first answer 3, the second 3, *both, of different
+statements* 3, *neither* 10.  Its 11 checks pass on my rerun.  By the rule the line keeps its status, the item
+is recorded as **not decided by the loop**, and no further reader is put on it.
+*Departure from the design, stated.*  The two referees of the decision were not run: the decision claims no
+proof, the referee builder leaves such an item out (no line with a proof or refutation word), and no line could
+change.  So the second expectation (a referee names a gap) was not tested.  The first (the answers part on
+what the page claims, not on a computation) is met by the decider's own classification; nobody checked that
+classification.
+
+*Tables.*  `mergeamend` took one line over (R106); the latest table of 1927 differs from the one before in
+that line only, the first nine columns are the same everywhere.  1927 now: 82 proved on the page, 23 with a
+repair, 86 proof supplied by a reader, 8 proved in a narrower form, 18 laid down, 11 fail as written, 4 left
+open, 4 tested only, 1 not checked.  Open: R026, and R037, R062, R155, R164 (held for a low certainty of
+"laid down").  Over the three tables, 727 lines: 6 still *tested only* or *not checked* (0, 5, 1).
+Published: `annotations/scholar_loop/ms1927/sweep_last/`, `sweep_last_referee_sonnet/`, `sweep_decide/`
+(no hit for a private path or key name; the table `cmp`-equal to the scored one), and for both public
+manuscripts `results_latest.tsv`, the table as it stands (for 1929/30 the table of stage 8f, byte-equal).
+
+*Two remarks of the readers taken up.*  The Opus reader noted that the table carries statuses the brief does
+not list: `config/scholar_next.md` now names *laid down by the page* and *proved by a reader in a narrower
+form* as statuses a reader meets and does not propose.  The decider noted that the first answer's `lines.tsv`
+stands in the folder although its referee had reported it missing: known (the referee builder copies that file
+since the second slice of H70 only).
+
+*What the decider is worth.*  One case, so no rate.  It did not close the line, and by its own account the
+reason is on the page and not in the readers: the page leaves open what the line claims.  What it left is a
+table of where two refereed answers part and which of the marked steps hold, which is what a human editor
+needs first.  Kept as a tool (`decide`), not as a stage of the loop: a stage needs more than one case.

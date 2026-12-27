@@ -1,0 +1,2 @@
+R026	not reached	The page does not say what may be used without induction: the remark is right if laws 1) and 2) are granted; it is false for multiples by recursion alone, and for regrouping with the commutative axiom, where law 2) needs induction too; and if finite sums may be freely rearranged, law 3) needs none either.
+R030	nothing to prove	The sentences define M+N and M.N; that they give exactly one normal set each, whatever the unit, is proved by hand in answer.md from R029, 6a) and 7).

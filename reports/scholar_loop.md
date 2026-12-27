@@ -48,7 +48,8 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 | Can the results a table still carries without a proof be settled, with the cheaper model as reader and the dearer one as referee? | Sonnet readers on every such line of the three manuscripts (80 lines in 40 items): 43 come back with a proof, 2 refuted, 34 as *nothing to prove* (an axiom, a definition, a rule), 1 not reached; 401 checks pass on my rerun, none fails.  An Opus referee on each of the 33 items with a proof: 18 *stand*, 14 *stand with a gap*, 1 *does not stand*; 5 say the statement proved is the page's only in part.  37 lines change status.  Left without a proof: 2 lines of 1929/30, 31 of 1927, 10 of 1934; 34 of these 43 are nothing to prove. | H70 |
 | Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
-| Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  With a status of their own for the seven lines of 1927 whose refereed proof covers less than the line (H74), still *tested only* or *not checked*: none in 1929/30, 6 in 1927, 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b, H74 |
+| Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  With a status of their own for the seven lines of 1927 whose refereed proof covers less than the line (H74), still *tested only* or *not checked*: none in 1929/30, 6 in 1927 (5 after H75), 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b, H74 |
+| Can one more reader settle the two lines the sweep left unknown? | One of the two.  The line no reader had reached: an Opus reader proves it by hand, a Sonnet referee lets the proof stand with a gap and says it covers the page's statement in part, so the line is entered as *proved in a narrower form*.  The item two models had decided two ways went to a *decider* (one Opus reader with both answers and both referees' reports, told to find where they part): its word is *not reached*; it sides with neither and places the parting in the statement each answer took to be claimed, not in the ink or in a computation.  The line keeps its status and no further reader is put on it.  Of 727 lines, 6 are still *tested only* or *not checked*. | H75 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
@@ -891,7 +892,26 @@ stood with a gap where I had allowed two).
 refutation stand.  By the rule the item went to an Opus reader, who *proved* the same line *by hand* under an
 assumption the page does not state; a Sonnet referee let that stand with a gap, at certainty 60, the statement
 the page's "in part".  Two models, two opposite outcomes, neither clean: both lines of the item are held, and
-the item is a case for the mender of stage 10 with both referees' tables.
+the item is a case for the mender of stage 10 with both referees' tables (done in another form in H75, next).
+
+*The two lines the sweep left unknown (H75).*  (a) The line no reader had reached went to an Opus reader:
+*proved by hand*, certainty 90, 15 checks pass on my rerun.  A Sonnet referee lets it stand with a gap (6 steps
+listed, 2 said not to follow, no claim entered as not true, 1 check that tests less than claimed; 9 checks of
+its own pass) and says the statement proved is the page's in part: the line is entered as *proved by a reader
+in a narrower form*.  (b) The item decided two ways went to a *decider* (`scholar_loop.py decide`; the agenda
+brief with `config/scholar_decide.md` appended): one Opus reader with the item and its pages and, in two
+folders, both earlier answers, each with its referee's report, table and programs.  It is told to write down
+what it expects before it opens them, to find the point where they part, to let the page decide a difference
+about the page and a program a difference about a step, and to answer every step a referee marked on the side
+it takes.  Its word for the line is *not reached*, at certainty 72.  It sides with neither answer and places
+the parting in the statement each took to be claimed, not in the ink and not in a computation.  Of the 19 lines
+of its `decide.tsv` (the point of parting and every step a referee had marked) it enters 3 as holding with the
+first answer, 3 with the second, 3 as *both, of different statements* and 10 as *neither*; its 11 checks pass
+on my rerun.  By the rule set beforehand the line keeps its status, the item is recorded as not decided by the
+loop, and no further reader is put on it.  The two referees planned for the decision were not run: it claims
+no proof, so there was nothing for them to referee.  Three readers and two referees, then, do not settle a line
+where the page leaves open what the line claims; what the decider adds is one file that says where the earlier
+answers part and which marked steps hold, for a human editor to start from.
 
 *A status with a scope.*  On page 122 of 1929/30 the sweep's reader refuted a line.  The other worker's note 81
 showed, and my own program confirmed, that what fails is the wording in the table of results, on infinite
@@ -1014,7 +1034,8 @@ item and the way to the referee's report in the last column.  Scored again, the 
 stored one in these seven lines and in no other.  It now reads: 82 proved on the page, 23 with a repair, 86
 proof supplied by a reader, 7 proved in a narrower form, 18 laid down, 11 fail as written, 4 left open, 6
 *tested only* or *not checked* (four of the lines held here, the line of the failed item, the line not
-reached).  And the four controls show that the debt was
+reached).  After H75 (above): 8 proved in a narrower form, and 5 *tested only* or *not checked*: the four
+lines held here and the line of the item two models decided two ways.  And the four controls show that the debt was
 never the right count: lines that the page lays down stand among the 244 lines with a *proof supplied by a
 reader* as well, and nothing in the table tells them apart.  A column "what the page does" for every line
 would cost about 3,900 tokens of each model a line by this run (58 lines; the three tables have 727); it has
@@ -1085,6 +1106,8 @@ scholar_loop.py sweepscore SWEEP                                      # the read
 scholar_loop.py referee SWEEP SREF --brief scholar_referee2.md --lines   # a referee where a line has a proof or refutation word and a proposed status
 scholar_loop.py refscore SREF --rerun ; scholar_loop.py nextscore SWEEP --rerun --amend LIST --referee SREF --lines --page-only [--narrow] [--scope FILE]
 python scripts/scholar_publish_sweep.py SWEEP DEST --manuscript MS --entry H70 --model sonnet --tokens T.json --list LIST --referee opus=SREF=opus
+scholar_loop.py decide SWEEP SREF SWEEP2 SREF2 DEC --a READER --b READER    # H75: one reader decides between two opposite answers to an item (scholar_next.md + scholar_decide.md)
+scholar_loop.py mergeamend TABLE LATER.tsv[,LATER2.tsv] OUT                 # statuses of a later round into the latest table; changes open lines only
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
 python scripts/letter_check.py build SPEC.json DEST --judges opus,sonnet --seed N ; python scripts/letter_check.py score DEST
 # 8f. laid down, or claimed: two blind referees of two models for the lines a sweep reader calls nothing to prove (brief config/scholar_noproof.md)
@@ -1169,6 +1192,8 @@ Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 reader
 <!-- /tokens -->
 
 Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.  H70 on 1934: `claude-sonnet-5-6` 13 readers, 997,712; `claude-opus-5-6` 11 referees, 929,686.  H73 and H73b, eight blind referees: `claude-opus-5-6` 224,387, `claude-sonnet-5-6` 229,263.
+
+Not in the table (27 December, H75, the line not reached and the decider): `claude-opus-5-6` 2 readers, 218,836 tokens; `claude-sonnet-5-6` 1 referee, 73,245.
 
 Not in the table (27 December, H67 to H69, the matched trial on one matter with its grader control and paired continuation): `claude-opus-5-6` 20 runs, 696,696 tokens; `claude-sonnet-5-6` 7 graders, 261,283.
 
@@ -1325,10 +1350,15 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * `annotations/scholar_loop/ms2930/sweep/`, `ms1927/sweep/`: the sweep's answers with `lines.tsv`, the programs,
   `items.md` and the table after the sweep (`results_amended.tsv`; for 1929/30 with `scope.tsv`);
   `sweep_referee_opus/` the referees' reports; `ms1927/sweep_reread/` and `sweep_reread_referee_sonnet/` the
-  failed item read again (export: `scripts/scholar_publish_sweep.py`).
+  failed item read again; `ms1927/sweep_last/` and `sweep_last_referee_sonnet/` the line not reached, read by
+  an Opus reader, and its referee; `ms1927/sweep_decide/` the decider's answer with `first.md` and `decide.tsv`
+  (export: `scripts/scholar_publish_sweep.py`).
+* `annotations/scholar_loop/ms2930/results_latest.tsv`, `ms1927/results_latest.tsv`: the table of results of
+  each manuscript as it stands after all rounds (11 columns; the status is column 10 where that is not `-`,
+  column 7 otherwise).
 * `annotations/scholar_loop/ms2930/laid_down/`, `ms1927/laid_down/`: stage 8f, the lines as the referees got
   them, both referees' answers, `key.tsv`, the counts, and the table with the new status
-  (`results_amended.tsv`, the latest table of each manuscript; export: `scripts/scholar_publish_noproof.py`).
+  (`results_amended.tsv`; export: `scripts/scholar_publish_noproof.py`).
 * `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
 * `notes/NOTEBOOK.md`, entries H35 to H72: registration and result of every experiment, with the departures.
@@ -1355,6 +1385,8 @@ Not prepared, in the order I would take them (each needs its registration first)
 2. *A column for a corrected statement* in the table of stage 7, so that the seven lines of 1927 proved in
    a narrower form say what was proved and not only where to read it; and the column "what the page does" of
    stage 8f for all lines, not for 58.
-3. *The mender on the item of 1927 that two models decided two ways*, with both referees' tables.
+3. *The five lines held for a low certainty of "laid down"* (four of 1927, one of 1934): a referee with the
+   photograph, not only the page text.  The item of 1927 that two models decided two ways is closed as not
+   decided (H75); what it needs is a human reader of the page.
 4. *Mending the argued answers* of 1929/30 (9 marks in 5 answers) and 1934 (17 marks in 4 answers), as was
    done for 1927 in H65.

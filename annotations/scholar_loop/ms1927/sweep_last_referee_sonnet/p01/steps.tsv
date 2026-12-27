@@ -1,0 +1,6 @@
+1	yes	one thing with no element satisfies S1, S2 (K01); L43 remark points to step 5	yes
+2	yes	numbers with binary digits as elements; (*) finite sets are exactly the numbers; soundness of logic; least elements for 6)	yes (binary representation is standard; the argument is semantic, not finitary)
+3	not decided	restriction 1 gives b from a; Russell instance (K03); model (K15); "same holds" for numbers, ordinals, objects of thought	no: general part and Russell follow; for numbers, ordinals, objects of thought no contradiction is derived (for natural numbers under 5) there is none, omega holds them all)
+4	yes	Russell instance (K02); union of all sets, separation, 1b (K04, K05)	yes ("needed" for restriction 2 only in the presence of 1b, which the step says)
+5	yes	1b adjoins all things one by one, against step 3; K06 for 1 to 4 things	yes (1a or a non-empty domain supplies the start; step 3 supplies restriction 1)
+6	yes	sets of rank below omega+omega; closure under parts, union, adjunction, power set; omega; "a set of representatives is a part of a union"	no: the reason for 6) gives rank only; existence of the representative set needs the axiom of choice in the surrounding set theory, not named
