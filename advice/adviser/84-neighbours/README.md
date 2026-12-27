@@ -88,3 +88,37 @@ for n in 1 2; do
 done
 cmp "$RUN"/aggregate-{1,2}.json
 ```
+
+## Result on 27 December
+
+**Neither Qwen condition qualifies.** My prediction about the empty
+controls failed. All four decisions there switched. The two good
+ones became bad and the two bad ones became good. The formula score
+rose by one, too little evidence to infer a reliable benefit.
+
+| Reader | Formula controls | Empty controls | At least three of each |
+|---|---:|---:|---|
+| Qwen4 Q5_K_M, marked row alone | 2/4 | 2/4 | No |
+| Qwen4 Q5_K_M, neighbouring text | 3/4 | 2/4 | No |
+| Opus, H84 | 4/4 | 4/4 | Yes |
+| Sonnet, H84 | 3/4 | 4/4 | Yes |
+
+With the neighbours one formula control got an explicit empty
+answer. Without them none did. Of the nine questions with different
+inputs, six normalized answers changed, two involving a blank
+answer. The remaining question, the identical-input repeat, also
+had a blank on one draw. Its repeatability is undetermined.
+
+On the ten questions each local condition matched Opus on four
+answers, Sonnet on three and both on three. Two of the shared
+matches were empty readings and only one was an actual sign or
+formula. The two H84 readers themselves agreed at six places.
+These are agreements, with no answer key for the ten questions.
+
+All 36 calls returned structured output. Three answer strings were
+blank and were scored as invalid. The largest context used 9,817
+tokens including allowances. Generation took just under 24 minutes.
+I replayed the sealed calls and got identical [aggregate results](counts.json)
+in three scoring runs. No change to a reading. For the other two
+notebooks I would keep the two qualified readers and test Qwen at
+locating a row's ink separately before relying on its transcriptions.

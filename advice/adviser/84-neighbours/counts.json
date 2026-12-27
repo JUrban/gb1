@@ -1,0 +1,85 @@
+{
+  "identical_input": {
+    "both_valid": false,
+    "group": "questions",
+    "same_valid": false
+  },
+  "paired": {
+    "empty": {
+      "changed": 4,
+      "gained": 2,
+      "invalid_either": 0,
+      "lost": 2,
+      "rows": 4
+    },
+    "formula": {
+      "changed": 2,
+      "gained": 1,
+      "invalid_either": 0,
+      "lost": 0,
+      "rows": 4
+    },
+    "questions": {
+      "changed": 6,
+      "invalid_either": 2,
+      "rows": 9
+    }
+  },
+  "plan": "6323549dd2b7b711bf07b7d1e4f5796e2e09a2172b7e818cc115ba76eb35293c",
+  "replay": "a38d307844fc62e4acf1946f9cbf0d8a007d2fe949b9e26420d21542d8821c8a",
+  "scores": {
+    "near": {
+      "empty": {
+        "correct": 2,
+        "nothing": 2,
+        "rows": 4,
+        "typed": 2
+      },
+      "formula": {
+        "correct": 3,
+        "nothing": 1,
+        "rows": 4,
+        "typed": 3
+      },
+      "passes": false,
+      "questions": {
+        "as_both": 3,
+        "as_opus": 4,
+        "as_sonnet": 3,
+        "both_agree": 6,
+        "cannot read": 1,
+        "invalid": 1,
+        "nothing": 2,
+        "rows": 10,
+        "typed": 6,
+        "typed_as_both": 1
+      }
+    },
+    "single": {
+      "empty": {
+        "correct": 2,
+        "nothing": 2,
+        "rows": 4,
+        "typed": 2
+      },
+      "formula": {
+        "correct": 2,
+        "rows": 4,
+        "typed": 4
+      },
+      "passes": false,
+      "questions": {
+        "as_both": 3,
+        "as_opus": 4,
+        "as_sonnet": 3,
+        "both_agree": 6,
+        "cannot read": 1,
+        "invalid": 2,
+        "nothing": 2,
+        "rows": 10,
+        "typed": 5,
+        "typed_as_both": 1
+      }
+    }
+  }
+}

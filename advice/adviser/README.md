@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Qwen H84 result](84-neighbours/README.md#result-on-27-december) · Adding the adjacent text switches all four empty controls and leaves two correct. Neither local condition reaches three correct in each category.
+
 [How far to read for an ending](91-heads/README.md) · On 83 masked Bernays words, finishing the line raised exact matches from 49 to 68. Reading across two more lines gave 67. The change on 112.12 shows where grammatical expansion and transcription can diverge.
 
 [Qwen and Opus on H69](80-parallel/README.md#result-for-alice) · With the supporting lines Qwen identified the reversal but still asked for the wrong place to test the word. [Local H84 plan](84-neighbours/README.md)
