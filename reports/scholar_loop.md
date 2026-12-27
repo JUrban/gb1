@@ -1327,6 +1327,19 @@ mark: a Sonnet referee (about 88 thousand tokens), a mender (about 72 thousand),
 proof (about 96 thousand) and, where the two tables have to be joined, a joiner (about 37 thousand).  The agenda turn and the
 referees are a seventh of that and produce the only proofs that anyone but their writer has read.
 
+*What a sign costs in stage 8e* (from the `PROVENANCE.json` files of `annotations/letter_locate/` and
+`annotations/letter_check/`, H76 to H81).  Ten locator folders: 267 blanks placed by two models for 1,166,989
+tokens, about 4,400 a blank for the pair; the two agree on 262.  Ten packets: 107 items a judge for 710,991
+tokens, about 6,600 an item for the pair; at all 36 places asked (25 in the seven packets that stand) the two
+judges give the same answer, *cannot tell* and the digit included.  All together 1,877,980 tokens for 25 signs
+that stand: about 75 thousand a sign, three packets that had to be run again included.  Most of it buys what
+makes an answer worth having: of the 267 blanks, 25 are asked and the rest are examples and controls.  Where
+it could be cheaper, by what these runs show and not yet tried: one locator instead of two (of the five
+blanks on which the two differ, two are a dropped digit that the strip check now catches, one is a place
+neither could find, and none was a sign asked), which would take about 0.58 million off; rows located once
+serve every later packet (H80 and H81 took examples from four earlier folders); several places a packet.
+The two judges are the evidence and stay two.
+
 ## 5. Known flaws, and what the next run should change
 
 * **One witness.**  Everything a reader "shows in the ink" is the testimony of one family.  The marks say so

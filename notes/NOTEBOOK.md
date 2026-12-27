@@ -19065,3 +19065,14 @@ So where a place is taken by rule and not for a doubt, the two models read the t
 42, blind.  This is the nearest thing to a human anchor the letter check has until the sheet is read: its
 sixteen answers against the transcription are not a general habit of reading this hand otherwise.  No rate of
 slips follows (the sixteen were chosen for a doubt).  Into the report, at "Where the letter check stands".
+
+## What a sign costs in the letter chain (27 Dec 2026, 04:47 UTC)
+
+No run; counted by program from the published provenance files.  Locators: ten folders, 267 blanks, the two
+agree on 262; 1,166,989 tokens (Opus 570,274, Sonnet 596,715), about 4,400 a blank for the pair.  Judges: ten
+packets, 107 items a judge, 36 places asked (25 in the seven packets that stand), the two judges the same
+answer at 36 of 36; 710,991 tokens, about 6,600 an item for the pair.  1,877,980 tokens in all, about 75
+thousand a sign that stands.  That is dear, and the user watches the spend.  What the runs suggest, untested:
+one locator would do (the five blanks where the two differ hold no asked sign; two are the dropped digit, now
+caught by the strip check); it would save about 0.58 million of these 1.88.  A design with one locator needs
+its own entry before it is used.  Into the report, section 4.
