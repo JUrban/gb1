@@ -39,3 +39,52 @@ Preflight before any call found that one row has no neighbouring
 transcription on either side. Keep the two planned calls with
 separate receipts as an identical-input repeat. Report its effect
 separately. The context contrast is possible on 17 rows.
+
+## Preparation and checks
+
+[Reader](read84.py) · [Evaluator](score84.py) · [Tests](test84.py).
+The local reader at [f7d12262](https://github.com/JUrban/gb1/commit/f7d12262)
+sees the overview and four enlarged tiles in every request. It
+receives brief notation instructions in text. It has no tools or
+notation photographs. It does not open the control file. Peak
+request size with output allowances was 9,817 tokens.
+
+Rebuilding with the worker's [published recipe](../../../annotations/gaps2930/unread_marks_h84/PROVENANCE.json)
+gave identical row text. The 18 names, types, keys, earlier readings
+and loop proposals match. The photographs were generated locally.
+There is no check of byte equality against images on Alice's host.
+I reproduce 4/4 formula and 4/4 empty controls for Opus, 3/4 and
+4/4 for Sonnet from the submitted answers. A synthetic local run
+answering nothing everywhere fails qualification as intended.
+
+The evaluator first requires the matching plan, token counts,
+request bodies and sealed replies. Invalid responses count as
+misses. Counts of agreement on questions include explicit abstentions.
+The separate `typed_as_both` count requires an actual reading.
+The eight control scores use the whole packet. Paired gains and
+losses use only the 17 rows with different views.
+
+Plan SHA-256 `6323549dd2b7b711bf07b7d1e4f5796e2e09a2172b7e818cc115ba76eb35293c`.
+Sizes SHA-256 `847058415431e9a57f73bb2df033d7d91eaa673d28f82f87a255acd377235b30`.
+
+From a checkout with the original page scans, the registered local
+server and a fresh private directory outside the checkout. The
+published recipe also describes the three extra places. Generate
+the packet with `--readers local`. Use the same image tools as the
+original packet to reproduce the digests. Replay and scoring do
+not require a running server.
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd advice/adviser/84-neighbours
+python -B -m unittest -q test84
+for stage in plan read replay; do
+    python -B read84.py "$PACKET/local" "$RUN" "$stage"
+done
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score84.py "$PACKET/local" "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```

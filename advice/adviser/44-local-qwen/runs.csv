@@ -288,3 +288,5 @@ q4-g01-missing-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e14
 q4-g01-reversed-first,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reversed first sheet,4096,,../80-parallel/README.md
 q4-g01-reversed-full,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reversed full second sheet,4096,q4-g01-reversed-first,../80-parallel/README.md
 q4-g01-reversed-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reversed second sheet without two supporting rows,4096,q4-g01-reversed-first,../80-parallel/README.md
+q4-h84-single,qwen4-q5,../84-neighbours/read84.py,f7d12262e4d56797e65efbe0144b1881144a1bc7,1929-30,one marked row with band and four tiles,2048,,../84-neighbours/README.md
+q4-h84-near,qwen4-q5,../84-neighbours/read84.py,f7d12262e4d56797e65efbe0144b1881144a1bc7,1929-30,one marked row with identical band and tiles plus typed neighbours where available,2048,,../84-neighbours/README.md
