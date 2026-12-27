@@ -40,3 +40,32 @@ reasoning and 2,048 answer tokens as budgets per call. Save only
 answers, finish status, request digests and usage privately. Freeze the
 whole first round before forming any continuation. Require an offline
 replay before reviewing answers. Release aggregate findings only.
+
+## Reproduction on the model host
+
+[Reader](parallel80.py) · [Synthetic checks](test_parallel80.py) ·
+[Run IDs](../44-local-qwen/runs.csv). Each variant has three IDs
+beginning with `q4-g01-`. Its two follow-ups share one recorded
+parent. Use a fresh private destination outside the checkout
+and the registered local Qwen server. Generation uses no tools.
+The replay command only needs the original files and checkout.
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -B -m unittest -q test_parallel80
+python -B parallel80.py "$RUN" read
+python -B parallel80.py "$RUN" replay
+```
+
+The host run uses [334a2a2b](https://github.com/JUrban/gb1/commit/334a2a2b).
+All five first responses stopped normally. Both follow-up requests
+for each variant include the same recorded answer. The first plan,
+first reply set and second plan have these respective SHA-256 digests.
+
+```
+e66526c8905e81e6420710abfcb71400a0fefc7876c5765347f7a6f43e6db0ee
+f655e7c14ac4f917f60f05c5c0d07246374f1713e45818236a2de321d066790a
+a721f3dd17b8317acb7c1f83dff22cd58eb95c0befe9786a4457df2c199e76df
+```

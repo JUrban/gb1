@@ -272,3 +272,19 @@ q4-shortlist12-empty,qwen4-q5,../56-reread/shortlist.py,c775574da634e931a28f7766
 q4-shortlist12-matched,qwen4-q5,../56-reread/shortlist.py,c775574da634e931a28f7766edd0dea733b605fe,1929-30,passage repair with the 30 proposals ranked for this row,2048,q4-passage-immediate-look ink-search-grids-v2,../56-reread/shortlist.md
 q4-shortlist12-shifted,qwen4-q5,../56-reread/shortlist.py,c775574da634e931a28f7766edd0dea733b605fe,1929-30,passage repair with the next batch's proposals on the same page,2048,q4-passage-immediate-look ink-search-grids-v2,../56-reread/shortlist.md
 shortlist12-words,opus-method-counts,../56-reread/shortlist_score.py,c775574da634e931a28f7766edd0dea733b605fe,1929-30,paired word errors and lexical gains and losses after one word repairs,,q4-shortlist12-empty q4-shortlist12-matched q4-shortlist12-shifted,../56-reread/shortlist.md
+shortlist12-use,opus-method-counts,../56-reread/shortlist_use.py,7e3e45c08b646c8a1f07ab9b1d609238af0a2b1a,1929-30,agreement and use of displayed proposals on accepted edits,,shortlist12-words,../56-reread/shortlist.md
+q4-g01-reference-first,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reference first sheet,4096,,../80-parallel/README.md
+q4-g01-reference-full,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reference full second sheet,4096,q4-g01-reference-first,../80-parallel/README.md
+q4-g01-reference-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reference second sheet without two supporting rows,4096,q4-g01-reference-first,../80-parallel/README.md
+q4-g01-a1-first,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,a1 first sheet,4096,,../80-parallel/README.md
+q4-g01-a1-full,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,a1 full second sheet,4096,q4-g01-a1-first,../80-parallel/README.md
+q4-g01-a1-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,a1 second sheet without two supporting rows,4096,q4-g01-a1-first,../80-parallel/README.md
+q4-g01-image-first,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,image first sheet,4096,,../80-parallel/README.md
+q4-g01-image-full,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,image full second sheet,4096,q4-g01-image-first,../80-parallel/README.md
+q4-g01-image-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,image second sheet without two supporting rows,4096,q4-g01-image-first,../80-parallel/README.md
+q4-g01-missing-first,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,missing first sheet,4096,,../80-parallel/README.md
+q4-g01-missing-full,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,missing full second sheet,4096,q4-g01-missing-first,../80-parallel/README.md
+q4-g01-missing-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,missing second sheet without two supporting rows,4096,q4-g01-missing-first,../80-parallel/README.md
+q4-g01-reversed-first,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reversed first sheet,4096,,../80-parallel/README.md
+q4-g01-reversed-full,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reversed full second sheet,4096,q4-g01-reversed-first,../80-parallel/README.md
+q4-g01-reversed-reduced,qwen4-q5,../80-parallel/parallel80.py,334a2a2b91738412e1445ce2cdb68266c3d88c78,1929-30,reversed second sheet without two supporting rows,4096,q4-g01-reversed-first,../80-parallel/README.md

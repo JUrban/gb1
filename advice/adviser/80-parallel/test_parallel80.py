@@ -1,0 +1,54 @@
+"""Synthetic tests. No manuscripts or real server calls."""
+import contextlib
+import io
+from pathlib import Path
+import tempfile
+import unittest
+
+import parallel80 as p
+
+
+class Stub:
+    def request(self, route, body):
+        if route=="/apply-template":
+            return dict(prompt="item")
+        if route=="/tokenize":
+            return dict(tokens=[10,20])
+        if route=="/v1/chat/completions":
+            return dict(choices=[dict(message=dict(content="a"),finish_reason="stop")],usage={})
+        raise AssertionError()
+
+
+class TestParallel(unittest.TestCase):
+    def setUp(self):
+        rows = {(92,1):"first",(90,16):"before",(90,17):"alpha",(90,18):"beta",(90,19):"after"}
+        self.s = p.sheets(rows)
+
+    def test_isolation(self):
+        first = p.decode(p.request(self.s,"first"))
+        self.assertEqual(len(first["messages"]),2)
+        self.assertNotIn("p90 r",first["messages"][1]["content"])
+        a,b = [p.decode(p.request(self.s,k,"one reply"))["messages"] for k in ("full","reduced")]
+        self.assertEqual(a[:-1],b[:-1])
+        self.assertEqual(a[:2],first["messages"])
+        self.assertEqual(a[2],dict(role="assistant",content="one reply"))
+        self.assertEqual(a[3]["content"].replace("p90 r17 | alpha\n\np90 r18 | beta\n\n",""),b[3]["content"])
+        self.assertRaises(ValueError,p.request,self.s,"first","previous")
+
+    def test_seal(self):
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            path = Path(d)
+            requests = {"x":p.request(self.s,"first")}
+            live = p.phase(Stub(),path,"one",requests,True,{})
+            def replay():
+                return p.phase(None,path,"one",requests,False,{})
+            self.assertEqual(live,replay())
+            self.assertRaises(ValueError,p.phase,None,path,"one",requests,False,{"parent":"changed"})
+            f, = (path/"calls").glob("*.json")
+            f.write_bytes(f.read_bytes().replace(b'"answer":"a"',b'"answer":"b"'))
+            self.assertRaises(ValueError,replay)
+
+    def test_duplicate(self):
+        with tempfile.TemporaryDirectory() as d:
+            body = p.request(self.s,"first")
+            self.assertRaises(ValueError,p.phase,Stub(),Path(d),"one",{"x":body,"y":body},True,{})
