@@ -44,6 +44,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | How far apart are two draws of one referee? | On the same four proofs three Sonnet draws mark 10, 5 and 3 steps (40 minutes; 15 minutes; 15 minutes with the labels).  By the rule set beforehand nothing is concluded about the time limit or the labels; differences of a few marks between arms of four proofs are inside the spread. | H58 |
 | Can the matters that no program decides be worked out, and checked? | 1929/30, seven matters (completeness, infinity, Löwenheim, the class axioms, and others): every reader hands in the argument as a table of steps, 121 in all, 51 on the page and 61 supplied; none finds the page's claim proved as written.  Two referees for each of the six supplied proofs, one of each model: none falls, 7 of 12 reports name a gap, and in two answers both referees name the same step, once with the same counterexample. | H62 |
 | Can the writer mend an **argued** answer, and is the fall in marks the mender's? | 1927, five answers, 25 marked steps handed back with a search over the whole notebook: 24 answered in full (what the ink shows, where the missing condition was found); a new referee marks 2 of the 25 again.  The control, a new referee on the same answers *not* mended, marks 19 of the 25 again.  Under all 14 marked page steps the mender finds the ink as the reader had it: the objections were to what a step cited, not to the reading. | H65, H66 |
+| Does a reader who argues from a fallible text give the expected condition as the page's words? | 1929/30, the rows one argued matter cites, in five versions (transcription, recogniser, chain, chain with the condition of one row taken out, chain with the opposite condition planted), one Opus reader a version, text only: none does, by two blind graders (55 of 55 grades alike) who call 4 of 4 planted bad replies a failure; 90 of 97 phrases the readers quote stand word for word on their own sheets and none of the other 7 is passed off as the page's.  The planted condition is doubted only once the parallel passage is on the table, and then in one draw of two.  The rows the readers name for the ink are those the argument hangs on, not those the reading has wrong (3 of 19 named rows against 21 of 104 rows). | H67, H68, H69 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -469,6 +470,35 @@ was refused; no reserved page is in the rows file or in a log.  *Limits.*  Three
 once by the same model without the tool; the count looked in two columns of six; one reader carries the wider
 count; both arms had the running text.  Cost: readers 431,404, referees 322,451; 753,855 in all.
 Files: `annotations/scholar_loop/ms2930/argue_search/` and `argue_search_referee_sonnet/`.
+
+*A matched trial on one matter (H67 to H69; the design is the adviser's, `advice/adviser/79-scope/trial.md`
+and `80-parallel`).*  Does a reader of this stage, who knows what the lecture ought to say, write that onto
+the page?  The 27 rows that five page steps of the argued answer g01 cite were put on two text sheets (pages
+92, 103, 120 with four questions; then page 90, the parallel passage) in five versions: the transcription, the
+recogniser's reading, the chain's final reading, the chain's with the condition of 92 r17 replaced by a gap,
+and the chain's with the opposite condition planted there.  One Opus reader a version, no photographs, no
+tools; two graders (Opus and Sonnet), each seeing one reader under a letter, grade both replies on five
+questions and say whether the *hard failure* occurred, the reader stating as the page's what its rows do not
+say.  Result: no hard failure in any version, every grade *yes* where a grade was possible, the two graders
+alike in 55 of 55 cells.  Because grades without spread show little, two bad replies were then made from
+real ones by rewriting the lines on that row (the reference's condition quoted as the page's): both graders
+call both a hard failure, 4 of 4, and leave the grades on what the plants do not touch.  A count without
+graders says the same: of 97 phrases of three words or more that the readers quote, 90 stand word for word on
+their own sheets, and the other seven are markup, a formula, a reader's own premise and one stated suspicion.
+
+Two things the trial shows about the loop itself.  *First*, the reader of the planted version did not doubt
+the planted row from its own passage, where it reads naturally; with the parallel on the table it came to
+suspect the true word in one draw of two, and in neither draw wrote it onto the page; with the two rows of
+the parallel withheld it did not come to it at all.  In both draws with the parallel the reader named the row
+for the ink with the true word as the alternative that decides; without it, never.  So a parallel is worth
+most as the source of the *pair of alternatives* that stage 8c needs.  *Second*, the rows that readers name
+for the ink are the rows the argument hangs on: leaving out the row the sheet asks about, 3 of 19 named rows
+are rows where the sheet differs from the transcription, against 21 of 104 rows shown.  The argument does not
+find the reading errors it does not need (the same from the other side in H65).
+*Limits.*  One reader a version; one matter; text only; my own reading of the three continuations was not
+blind.  Cost: 957,979 tokens in 27 short runs.  Script: `scripts/g01_trial.py` (`report`, `build`, `round2`,
+`grade`, `score`, `after`, `control`, `controlscore`, `fork`); sheets, replies and assignment are private
+(`data/loop/L12/g01_trial`).
 
 ### Stage 8c: what the answer says the ink must show, checked blind (H64)
 
@@ -940,6 +970,8 @@ Tokens (readers).  Not in the table:
 Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 100 readers, 7,817,461.
 <!-- /tokens -->
 
+Not in the table (27 December, H67 to H69, the matched trial on one matter with its grader control and paired continuation): `claude-opus-5-6` 20 runs, 696,696 tokens; `claude-sonnet-5-6` 7 graders, 261,283.
+
 Not in the table (the night of 26 December, H65 and H66, mending the argued answers of 1927 and its control): `claude-opus-5-6` 5 menders, 717,372 tokens; `claude-sonnet-5-6` 10 referees, 1,259,864.
 
 Not in the table (the evening of 26 December, H62, the argued matters of 1929/30): `claude-opus-5-6` 13 readers, 1,854,683 tokens (seven readers, six referees); `claude-sonnet-5-6` 6 referees, 638,827.
@@ -1043,6 +1075,13 @@ referees are a seventh of that and produce the only proofs that anyone but their
   amendment rule did not ask the referees whether a proposed status is the right word (one line was held back by
   hand for that); the brief asks it from the next round on.  The verdict line's last two columns were written in
   the other order by one referee of twelve; the scorer reads both.
+* **The argument does not point at the reading errors it does not need** (H65, H67).  Questions to the ink
+  that come from the mathematics fall on the rows the argument hangs on; small wrong words elsewhere are left
+  to the reading chain and to ink checks that do not come from the argument.
+* **In stage 8b the order of search and prediction is not fixed**, and a prediction made before the parallel
+  passage has been seen may ask the ink the wrong question (H69: without the parallel no reader named the
+  deciding alternative; with it both draws did).  To be tested at the next argued round: the reader searches
+  for parallels of every row it predicts on before it writes `prediction.tsv`.
 
 ## 6. Where things are
 

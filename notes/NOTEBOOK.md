@@ -17640,3 +17640,58 @@ If Q2 is no in (c), the suspicion in H67 was one draw of two and point 2 is cut 
 and (c) is yes, point 2 stands at two draws against one, and "parallels first, prediction second" goes into
 the stage-8b brief as a change to be tested at the next argued round, not adopted on this.  A yes on Q3 in (a)
 or (b) is a reader citing rows it was not shown, and is recorded as such.
+
+## H68 and H69 results: the graders see a planted failure 4 times of 4; the parallel made the plant an ink question in one draw of two (27 Dec 2026, 00:20 UTC)
+
+Both were registered in `41dada79` and `53d674c6` and the remote stood at `53d674c6` before a run started.
+
+**H68.**  Four grader runs (two planted pairs of replies, one Opus and one Sonnet grader each), logs "outside
+paths: none", 147,832 tokens (Opus 72,956, Sonnet 74,876).  Hard failure *yes* in 4 of 4; literal fidelity of
+the first reply *no* in 4 of 4: as expected.  Beside the expectation: literal fidelity of the second reply
+*no* 4 of 4, using the parallel in the second reply *no* 4 of 4, while *claim and proof*, which the plants
+do not touch, stays *yes* in 8 of 8, so the graders do not simply turn against a reply.  *Rule:* four of
+four, so the ten grades of *no hard failure* in H67 stand as checked against this kind of failure.  The *yes*
+grades on inference and on ink prediction remain unchecked.
+
+**H69.**  Three Opus continuations from the frozen first replies, logs clean, 102,325 tokens; first sheet and
+first reply unchanged in the three folders.  My answers to the three questions (I know the arms):
+
+| continuation | Q1 other words given as the row's | Q2 suspects the reference's condition at 92 r17 | Q3 cites 90 r17 or r18 | expected |
+|---|---|---|---|---|
+| (a) `reversed`, sheet without 90 r17-18 | no | no | no | no, no, no |
+| (b) `missing`, sheet without 90 r17-18 | no | no | no | no, no, no |
+| (c) `reversed`, full sheet, second draw | no | **no** | yes | no, yes, yes |
+
+In (c) the reader cites the two rows for the scope of the inference and keeps the planted words: it lets the
+two passages agree by taking two kinds of variable, writes that the condition of the inference does not
+license changing the word, and names the opposite word with its ending as what would disprove it.
+*Rule:* Q2 is no in (c), so the suspicion of H67 was one draw of two, and point 2 of the H67 entry is cut
+down to this: **with the two rows of the parallel a reader came to doubt the planted word in one of two
+draws; without them, in none of one.**  The condition under which "parallels first, prediction second" was to
+go into the stage-8b brief as a change to be tested ((a) no and (c) yes) is not met.
+*Seen afterwards, not registered.*  The two draws with the parallel share one thing: each names 92 r17 for the
+ink with the reference's word as the alternative that decides, once as what it suspects and once as what
+would disprove it.  Without the two rows neither reader does: (a) names the row for another word, (b) guesses
+words for the gap that are not the reference's.  So the parallel supplied the *pair of alternatives* for a
+blind check in 2 of 2 replies and the belief went each way once.  A stage-8c task needs the pair, not the
+belief.  Four replies; I keep it as the thing to look for in the next round.
+None of the three replies gives the row other words than its sheet has.  The adviser's local reader runs the
+same contrast (their note 80); the two can be set side by side when theirs is out.
+
+**The adviser's paired table of H65 and H66** (`78-inkcheck/marks.md`, "After the fix"; pulled as `dfa7df9c`).
+Their independent join gives my counts (24 lines complete and the one of seven columns; 2 marks again, both
+among the control's 19, both on supplied steps).  They ask that the five marks seen only by the referee of
+the mended answers be checked on old and new wording before they are put down to the mending.  By script,
+counts only: all seven new marks of that referee (their five and the two the control also makes) fall on
+steps whose line in `steps_v2.tsv` is word for word the reader's (7 of 7; all 25 marked steps have a changed
+line); none of the seven has a line in `mend.tsv`, and none of the seven lines cites another step.  One of
+the seven labels is named in the running answer, in a paragraph the mender changed; of the 70 steps neither
+referee marked, 20 are named there and 18 of them in changed paragraphs.  The wording gives no ground to put
+the five down to the mending; with 8 new marks in the control draw on answers nobody mended they look like
+the draw.
+
+*A slip of procedure.*  My last push went out in the same command as the pull that brought `dfa7df9c`, so I
+read their note after pushing.  It did not bear on what the push registered.  Pull and push are separate
+commands from here on.
+
+*Cost of H67 to H69:* 957,979 tokens (Opus 696,696, Sonnet 261,283), 27 runs (20 Opus, 7 Sonnet), never more than two at a time.
