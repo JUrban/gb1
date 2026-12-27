@@ -4,7 +4,8 @@ needs no centres placed by hand.
 
     python scripts/letter_locate.py build PAGES.json DEST --locators A,B
     python scripts/letter_locate.py score DEST [--truth TRUTH.json]
-    python scripts/letter_locate.py spec DEST OUT.json --page p122 --classes x,y [--uses FILE.tsv | --asked FILE.tsv]
+    python scripts/letter_locate.py uses DEST[,DEST2] USES.tsv --classes x,y --asked ASKED.tsv
+    python scripts/letter_locate.py spec DEST[,DEST2] OUT.json --classes x,y --uses USES.tsv
 
 PAGES.json: [{"page": "p122", "image": "data/pages/p122.png", "lines": "data/lines/p122.json",
               "text": "…/page122/text.md", "rows": [11, 13, 14, 15]}, …]
@@ -245,49 +246,66 @@ def cmd_score(a):
     json.dump(T, open(f"{a.dest}/score.json", "w"), indent=1)
 
 
+def cmd_uses(a):
+    """uses DEST[,DEST2] OUT.tsv --classes x,y --asked FILE: the list of uses for `spec`, made by rule.  The places of
+    FILE (page_rNN<TAB>blank) are asked.  Of the other places on which the locators agree and whose typed letter is one
+    of the classes, in the order of page, row and blank, every third of a letter is a hidden control and the others
+    are shown, up to --shown and --hidden of each letter; the rest is not used."""
+    asked = []
+    for l in open(a.asked, encoding="utf-8"):
+        c = l.split()
+        if len(c) >= 2 and c[1].isdigit():
+            asked.append((c[0], int(c[1])))
+    classes = a.classes.split(","); pool = []
+    for dest in a.dest.split(","):
+        host = json.load(open(f"{dest}/host-only.json")); marks = {h["tag"]: h["marks"] for h in host}
+        names = sorted(n for n in os.listdir(dest) if os.path.isdir(f"{dest}/{n}"))[:2]
+        ans = {n: read_places(f"{dest}/{n}/places.tsv", host) for n in names}
+        for h in host:
+            for b in range(1, h["blanks"] + 1):
+                k = (h["tag"], b); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names)
+                if k not in asked and h["letters"][b - 1] in classes and same(p, q):
+                    pool.append((k, h["letters"][b - 1]))
+    seen = collections.Counter(); n = collections.Counter(); out = [(k, "asked") for k in asked]
+    for k, lab in sorted(pool):
+        seen[lab] += 1; use = "hidden" if seen[lab] % 3 == 0 else "shown"
+        if n[(lab, use)] < (a.hidden if use == "hidden" else a.shown):
+            n[(lab, use)] += 1; out.append((k, use))
+    open(a.out, "w", encoding="utf-8").write("".join(f"{k[0]}\t{k[1]}\t{u}\n" for k, u in sorted(out)))
+    print("asked: " + str(len(asked)) + "; " + "; ".join(f"{c}: {n[(c, 'shown')]} shown, {n[(c, 'hidden')]} hidden, {seen[c]} agreed places" for c in classes))
+
+
 def cmd_spec(a):
-    """A spec for letter_check.py from the places two locators agree on.  Labels are the typed letters.  With --uses
-    (page_rNN<TAB>blank<TAB>shown, hidden or asked) the use of each place is as listed and places not listed are left
-    out.  Without it: asked for the places named in --asked (page_rNN<TAB>blank), hidden for every --hidden-th of the
-    others in reading order, shown for the rest."""
-    host = [h for h in json.load(open(f"{a.dest}/host-only.json")) if h["page"] == a.page]; marks = {h["tag"]: h["marks"] for h in host}
-    names = sorted(n for n in os.listdir(a.dest) if os.path.isdir(f"{a.dest}/{n}"))
-    ans = {n: read_places(f"{a.dest}/{n}/places.tsv", host) for n in names[:2]}
-    asked = set(); uses = None
-    if getattr(a, "uses", None):
-        uses = {}
-        for l in open(a.uses, encoding="utf-8"):
-            c = l.split()
-            if len(c) >= 3 and c[1].isdigit() and c[2] in ("shown", "hidden", "asked"):
-                uses[(c[0], int(c[1]))] = c[2]
-    if a.asked:
-        for l in open(a.asked, encoding="utf-8"):
-            c = l.split()
-            if len(c) >= 2 and c[1].isdigit():
-                asked.add((c[0], int(c[1])))
-    classes = a.classes.split(","); places = []; n_other = 0; T = collections.Counter()
-    for h in host:
-        for b in range(1, h["blanks"] + 1):
-            k = (h["tag"], b); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names[:2])
-            if not same(p, q):
-                T["places left out: the locators do not agree"] += 1; continue
-            lab = h["letters"][b - 1]; x, y = (p[0], p[1]) if p[2] else ((q[0], q[1]) if q[2] else ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2))
-            if uses is not None:
+    """A spec for letter_check.py from the places two locators agree on, over one or several locator folders
+    (DEST,DEST2).  Labels are the typed letters.  --uses FILE: page_rNN<TAB>blank<TAB>shown, hidden or asked; places
+    not listed are left out.  Every place carries the image of its own page, so examples can come from other pages."""
+    uses = {}
+    for l in open(a.uses, encoding="utf-8"):
+        c = l.split()
+        if len(c) >= 3 and c[1].isdigit() and c[2] in ("shown", "hidden", "asked"):
+            uses[(c[0], int(c[1]))] = c[2]
+    classes = a.classes.split(","); places = []; T = collections.Counter(); seen = set()
+    for dest in a.dest.split(","):
+        host = json.load(open(f"{dest}/host-only.json")); marks = {h["tag"]: h["marks"] for h in host}
+        names = sorted(n for n in os.listdir(dest) if os.path.isdir(f"{dest}/{n}"))[:2]
+        ans = {n: read_places(f"{dest}/{n}/places.tsv", host) for n in names}
+        for h in host:
+            for b in range(1, h["blanks"] + 1):
+                k = (h["tag"], b)
                 if k not in uses:
-                    T["places left out: not in the list of uses"] += 1; continue
+                    continue
+                seen.add(k); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names)
+                if not same(p, q):
+                    T[f"places left out: the locators do not agree ({uses[k]})"] += 1; continue
+                lab = h["letters"][b - 1]; x, y = (p[0], p[1]) if p[2] else ((q[0], q[1]) if q[2] else ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2))
                 use = uses[k]
                 if use == "asked":
                     lab = None
                 elif lab not in classes:
                     T["places left out: typed letter outside the classes"] += 1; continue
-            elif k in asked:
-                use, lab = "asked", None
-            elif lab not in classes:
-                T["places left out: typed letter outside the classes"] += 1; continue
-            else:
-                n_other += 1; use = "hidden" if a.hidden and n_other % a.hidden == 0 else "shown"
-            places.append(dict(row=h["row"], role=f"b{b:02d}", u=round(x), v=round(y), label=lab, use=use)); T[use] += 1
-    json.dump(dict(page=a.page, image=f"data/pages/{a.page}.png", origin=[0, 0], classes=classes, window=[int(x) for x in a.window.split(",")],
+                places.append(dict(row=h["row"], role=f"{h['page']}b{b:02d}", u=round(x), v=round(y), label=lab, use=use, image=f"data/pages/{h['page']}.png")); T[use] += 1
+    T["places of the list that no folder has"] = len(set(uses) - seen)
+    json.dump(dict(origin=[0, 0], classes=classes, window=[int(x) for x in a.window.split(",")],
                    note="centres: scripts/letter_locate.py, the places on which two locators who saw no letter of the formula agree; labels of the shown and hidden places: the typed letters",
                    places=places), open(a.out, "w"), indent=1)
     for k in sorted(T):
@@ -298,8 +316,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("build"); p.add_argument("pages"); p.add_argument("dest"); p.add_argument("--locators", default="opus,sonnet"); p.set_defaults(f=cmd_build)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--truth"); p.set_defaults(f=cmd_score)
-    p = sub.add_parser("spec"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--page", required=True); p.add_argument("--classes", required=True)
-    p.add_argument("--asked"); p.add_argument("--hidden", type=int, default=3); p.add_argument("--uses"); p.add_argument("--window", default="64,120,45"); p.set_defaults(f=cmd_spec)
+    p = sub.add_parser("uses"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True); p.add_argument("--asked", required=True)
+    p.add_argument("--shown", type=int, default=5); p.add_argument("--hidden", type=int, default=3); p.set_defaults(f=cmd_uses)
+    p = sub.add_parser("spec"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True)
+    p.add_argument("--uses", required=True); p.add_argument("--window", default="64,120,45"); p.set_defaults(f=cmd_spec)
     a = ap.parse_args(); a.f(a)
 
 

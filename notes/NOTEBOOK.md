@@ -18767,3 +18767,41 @@ Published: `annotations/letter_locate/p122`, `p123` (skeletons, places, marks, s
 (about 67 thousand).  Next: the other letter-level doubts of the two blind typings.  A count by program over
 the 45 listed places, outside the reserved pages: at six the two typings have the same number of variable
 letters and differ in some of them (pages 51, 60 twice, 66, 118, 123); page 123 is done.
+
+## H78 registered: the other letter-level doubts of the two blind typings, through locators and letter judges (27 Dec 2026, 04:01 UTC)
+
+*What.*  The list of 26 December has 45 places where two blind readers of a row photograph typed the same
+formula against the transcription.  By program, outside the reserved pages: at six of them the two typings have
+the same number of variable letters and differ in some.  Page 123 row 10 is done (H77).  The five others:
+
+| page, row | transcription | both readers | letters | the list says |
+|---|---|---|---|---|
+| 60, 5 | `(x)(Ex)(x < y)` | `(x)(Ey)(x < y)` | x or y, one place | photograph: the readers' formula |
+| 118, 8 | `(y)A(y) → (EX)(x)X(x)` | `… (EX)(y)X(y)` | x or y, two places | photograph: the readers' formula |
+| 66, 14 | `(y)A(y) → A(c)` | `… A(b)` | b or c, one place | photograph: the readers' formula |
+| 60, 17 | `c = 0 → (Ex)(x = 0)` | `a = 0 → …` | a or c, one place | not decided: the letter is written over another |
+| 51, 27 | `f(a)`, `g(a)` six times | `f(u)`, `g(u)` | a or u, six places | not decided |
+
+Page 51 is left out: no transcribed row near it has a typed u, so there is nothing to show a judge.
+*New in the tools* (tests pass): a letter check may take its examples from other pages of the same hand; a
+general brief for any set of letters (`config/letter_judge_any.md`; the x-y brief of H71 speaks of brackets and
+struck rows); `letter_locate.py uses` makes the list of uses by rule; `spec` reads several locator folders.
+*Design.*  Locators, two for each folder (Opus, Sonnet): A, page 60 rows 3, 5, 10, 12, 17; B, page 53 rows 8,
+10, page 55 row 3, page 66 rows 12, 13, 14; C, page 118 rows 2, 3, 4, 8, 10.  All are transcribed rows; 16 rows,
+63 blanks; several are rows of words with letters among the shorthand, which the trial of H76 did not have.
+Two packets for the judges (Opus and Sonnet on each, each alone):
+*x-y*: asked page 60 row 5 blank 2, page 118 row 8 blanks 3 and 4.
+*a-b-c*: asked page 60 row 17 blank 1, page 66 row 14 blank 3.
+Uses by rule: of the other agreed places with a typed letter of the packet, in the order of page, row and
+blank, every third of a letter is a hidden control, the others are shown, at most five shown and three hidden
+of a letter.
+*Rule.*  As in H77.  A judge counts in a packet if it names all its hidden controls; if it misses one, its
+answers are reported and not used, and the place needs another judge.  Where both judges count and give the
+same letter: if it is the readers' letter the doubt is marked confirmed by this route, if it is the typed
+letter the doubt is marked not borne out.  Otherwise open.  A place the locators do not agree on is reported
+and not asked.
+*Expectation.*  Locators agree on at least 50 of the 63 blanks and on all five asked places; in rows of words
+I expect some blanks unplaced.  Judges: page 60 row 5 y; page 118 row 8 y, y; page 66 row 14 b; all with both
+judges.  Page 60 row 17: no agreement or a *cannot tell*, since two readers with the whole row could not say.
+A missed control somewhere would not surprise me in the a-b-c packet: three letters, and c has few examples.
+About 0.6 million tokens (six locator runs, four judge runs), two at a time.

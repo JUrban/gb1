@@ -5,7 +5,7 @@ same page, and nothing of the formula or of the argument that hangs on them.
     python scripts/letter_check.py build SPEC.json DEST --judges A,B --seed 7
     python scripts/letter_check.py score DEST
 
-SPEC.json: {"page": "p122", "image": "data/pages/p122.png", "origin": [220, 1800], "classes": ["x", "y"],
+SPEC.json: {"page": "p122", "image": "data/pages/p122.png", "origin": [220, 1800], "classes": ["x", "y"],   (a place may carry an "image" of its own)
             "window": [90, 120, 45], "places": [{"row": 11, "role": "Y1a", "u": 618, "v": 110, "label": "x", "use": "shown"}, …]}
 `use` is `shown` (a labelled example), `hidden` (a control: its label is known and not shown) or `asked` (a place in
 question, no label).  DEST/JUDGE gets TASK.md (config/letter_judge.md), exemplars.png, items.png and items/NN.png;
@@ -69,8 +69,13 @@ def tally(key, answers):
 def cmd_build(a):
     from PIL import Image, ImageDraw
     spec = json.load(open(a.spec)); shown, hidden, asked = split_places(spec["places"]); W, H, up = spec.get("window", [90, 120, 45])
-    im = Image.open(os.path.join(HERE, spec["image"])).convert("RGB"); ox, oy = spec["origin"]
-    cut = lambda p, z: im.crop((ox + p["u"] - W // 2, oy + p["v"] - up, ox + p["u"] + W // 2, oy + p["v"] - up + H)).resize((W * z, H * z), Image.LANCZOS)
+    ims = {}; ox, oy = spec["origin"]
+
+    def cut(p, z):          # a place may name a page image of its own (examples from other pages of the same hand)
+        f = p.get("image", spec.get("image"))
+        if f not in ims:
+            ims[f] = Image.open(os.path.join(HERE, f)).convert("RGB")
+        return ims[f].crop((ox + p["u"] - W // 2, oy + p["v"] - up, ox + p["u"] + W // 2, oy + p["v"] - up + H)).resize((W * z, H * z), Image.LANCZOS)
 
     def sheet(cells, cols, z=2):
         rows = (len(cells) + cols - 1) // cols; s = Image.new("RGB", (cols * (W * z + 10) + 10, rows * (H * z + 34) + 10), "white"); d = ImageDraw.Draw(s)
@@ -85,7 +90,12 @@ def cmd_build(a):
         sheet([(f"item {k:02d}", p) for k, p in order], 5).save(os.path.join(d, "items.png"))
         for k, p in order:
             cut(p, 4).save(os.path.join(d, "items", f"{k:02d}.png"))
-        shutil.copy(os.path.join(HERE, "config", "letter_judge.md"), os.path.join(d, "TASK.md"))
+        if spec["classes"] == ["x", "y"] and not spec.get("brief"):
+            shutil.copy(os.path.join(HERE, "config", "letter_judge.md"), os.path.join(d, "TASK.md"))
+        else:               # any other set of letters: the general brief with the letters filled in
+            cs = spec["classes"]; t = open(os.path.join(HERE, "config", spec.get("brief", "letter_judge_any.md")), encoding="utf-8").read()
+            t = t.replace("{LETTERS}", ", ".join(f"**{c}**" for c in cs[:-1]) + f" or **{cs[-1]}**").replace("{WORDS}", ", ".join(cs)).replace("{LABELS}", ", ".join(f'"this is {c}"' for c in cs))
+            open(os.path.join(d, "TASK.md"), "w", encoding="utf-8").write(t)
         host["judges"][j] = {str(k): [f"r{p['row']} {p['role']}", p.get("label")] for k, p in order}
     json.dump(host, open(os.path.join(a.dest, "host-only.json"), "w"), indent=1)
     print(f"judges: {len(host['judges'])}; shown with a label: {len(shown)}; hidden controls: {len(hidden)}; asked: {len(asked)}; items a judge: {len(hidden) + len(asked)}")
