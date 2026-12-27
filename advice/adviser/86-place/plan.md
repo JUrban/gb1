@@ -25,3 +25,12 @@ components in the box, since the loop mentions a separate downstroke.
 Report control errors by class. For location compare reported page
 points with actual ink and with each other. Stability is evidence for a
 follow-up check only. Use no reserved page or new benchmark.
+
+After locating the signs and before scoring, the point windows contain
+two successive marks with no separate one between them. I expect the
+right sign to be *auch* also by direct comparison to both 66 examples.
+The 67.14 and 67.11 lower-case controls touch neighbouring parentheses.
+Use all components with at least 10% of the largest component's area
+for the second check. Add a size-only comparator using Euclidean
+distance between width and height in pixels. Test sensitivity to two
+pixels extra on every side of every window. Do not adjust the crops.
