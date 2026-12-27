@@ -281,8 +281,12 @@ Working notes with every experiment, dead end and decision are in
   were four pages of the 1929/30 lecture, each twice: as transcribed, where the English is nearer to the
   reviewed English than the local model's was (chrF 0.90, 0.90, 0.93, 0.97 against 0.83, 0.82, 0.83, 0.88), and
   with five technical terms taken out and replaced by the mark for an unread word; of those 20 terms, each all
-  but dictated by its sentence, the translators supplied none.  It is a machine translation of a machine
-  reading: every error of the reading is in it.
+  but dictated by its sentence, the translators supplied none.  A second reader (`claude-opus-5-6`) then compared
+  twenty of the pages with the German, ten of them with one fault planted by program (a negation taken out, a
+  term exchanged, four words taken out, a word put in): it found all ten, and none of its own that changes the
+  meaning (three doubtful blemishes, listed in `edition/ms1927/english_review.md`, not applied).  It is a
+  machine translation of a machine reading: every error of the reading is in it, and no person has read it
+  against the German.
 
 ## Ground rules of the edition
 

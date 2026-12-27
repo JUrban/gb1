@@ -14,8 +14,12 @@ translation of this machine reading, made on 27 December 2026 (`scripts/ms1927/e
 `claude-sonnet-5-6`): word by word where English allows, the unread places, doubtful readings and struck
 passages marked as in the German, nothing supplied and nothing mended.  A program accepted each page (formulas
 character for character, the same marks).  On pages of the 1929/30 lecture hidden among the work the
-translators supplied none of 20 technical terms that had been taken out.  Every error of the reading is in
-the English too.
+translators supplied none of 20 technical terms that had been taken out.  A second reader compared twenty
+pages with the German, ten of them with a fault planted by program: it found all ten and none of its own that
+changes the meaning ([`english_review.md`](english_review.md); its three doubtful findings are listed there,
+not applied).  The pages were translated in batches, in reading order: a sentence that runs over a page
+break is translated as one sentence, so a word can stand on the other side of the break than in the German
+(one of the three findings is such a verb).  Every error of the reading is in the English too.
 
 None of these pages has a full transcription.  Ten of them carry a transcribed passage (marked in the
 table); those passages were kept away from everything that reads the photographs and were used once, after

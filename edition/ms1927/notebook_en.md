@@ -1,6 +1,6 @@
 # The 1927 notebook in English: the whole notebook in one file
 
-**A machine translation of a machine reading.  Nobody has checked the reading against the manuscript, and nobody has checked this English.**  92 pages of the frozen run ([`en/`](en/README.md)) and 18 pages read while the chain was developed and tested ([`earlier_pages/en/`](earlier_pages/en/README.md)), in the order of the writer's page numbers as in [`notebook.md`](notebook.md), the German it translates.  Text struck out on the paper is left out; `¤` is a formula not read, `[word?]` a doubtful word, `⟨…⟩` an unread one.
+**A machine translation of a machine reading.  No person has checked the reading against the manuscript, or this English against the reading.**  92 pages of the frozen run ([`en/`](en/README.md)) and 18 pages read while the chain was developed and tested ([`earlier_pages/en/`](earlier_pages/en/README.md)), in the order of the writer's page numbers as in [`notebook.md`](notebook.md), the German it translates.  Text struck out on the paper is left out; `¤` is a formula not read, `[word?]` a doubtful word, `⟨…⟩` an unread one.
 
 ## Page 1 (development or test page; [page file](earlier_pages/en/p001.md))
 

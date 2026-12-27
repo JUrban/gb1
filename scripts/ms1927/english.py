@@ -279,13 +279,13 @@ def cmd_check(a):
 # ---------------------------------------------------------------- publish
 
 
-NOTE = ("> **A machine translation of a machine reading.  Nobody has checked the reading against the manuscript, and nobody has checked this English.**  "
+NOTE = ("> **A machine translation of a machine reading.  No person has checked the reading against the manuscript, or this English against the reading.**  "
         "It translates the running text at the end of [the page file]({back}) as it stood when this file was made (sha256 `{sha}`); how far that reading can be "
         "trusted is said at the head of the page file, and every error of the reading is in the English too.  Translated by `{model}` under the edition's translation guide "
         "(`transcription/TRANSLATION_GUIDE.md`, brief `config/translate_reading.md`): word by word where English allows it, a fragment stays a fragment, "
         "nothing is supplied and nothing mended.  A program (`scripts/ms1927/english.py check`) accepted the page: every formula stands character for character as in the German, "
         "and the numbers of unread places `⟨…⟩`, unread formulas `¤`, doubtful readings `[…?]` and passages struck out on the paper `~~…~~` are the same.  "
-        "`{{Tr.: …}}` is a note of the translator.")
+        "`{{Tr.: …}}` is a note of the translator.{review}")
 
 
 def unstruck(text):
@@ -310,6 +310,9 @@ def cmd_publish(a):
     name = a.title or "The 1927 notebook"
     cur = {s["key"]: s for s in sources(dirs)}
     done, stale, failed = {}, [], []
+    rev = review_result(a.review) if a.review else None
+    rev_path = None if not rev else os.path.join(os.path.abspath(a.out), "REVIEW.md") if a.out else os.path.join(HERE, dirs[-1], "english_review.md")
+    sampled = {h["key"] for h in rev[2].values()} if rev else set()
     for b in batches(a.dest):
         host, G, E, res = read_batch(a.dest, b)
         if E is None:
@@ -336,7 +339,10 @@ def cmd_publish(a):
                 rows.append(f"| [{x['file'][1:4].lstrip('0')}]({back}/{x['file']}) | {x['number'] if x['number'] is not None else ''} | not translated | | | |"); continue
             x = done[x["key"]]; en = x["english"].strip()
             nav = ([f"[photograph]({photos}/{x['photo']})"] if photos and x.get("photo") else []) + [f"[the page as read, in German]({back}/{x['file']})", "[all pages in English](README.md)"]
-            body = [f"# {x['title']}: English", "", " · ".join(nav), "", NOTE.format(back=f"{back}/{x['file']}", sha=x["sha"][:16], model=x["model"]), "", en, ""]
+            said = "" if not rev else (f"  A second reader compared {rev[0]['pages']} of the pages with the German and found {rev[0]['planted_caught']} of {rev[0]['planted']} faults planted for it "
+                                       f"and {rev[0]['own_sure_changing_the_meaning']} of its own that change the meaning at certainty {rev[0]['certainty_from']} or more "
+                                       f"([the review]({os.path.relpath(rev_path, out)})); this page was {'' if x['key'] in sampled else 'not '}among them.")
+            body = [f"# {x['title']}: English", "", " · ".join(nav), "", NOTE.format(back=f"{back}/{x['file']}", sha=x["sha"][:16], model=x["model"], review=said), "", en, ""]
             open(os.path.join(out, x["file"]), "w", encoding="utf-8").write("\n".join(body))
             f = C.feats(en)
             rows.append(f"| [{x['file'][1:4].lstrip('0')}]({x['file']}) | {x['number'] if x['number'] is not None else ''} | {len(C.words(en))} | {f['gaps']} | {f['doubtful']} | {len(C.NOTE.findall(en))} |")
@@ -344,23 +350,29 @@ def cmd_publish(a):
         n = sum(x["key"] in done for x in allp)
         head = [f"# {name} in English: {'the earlier pages' if d.endswith('earlier_pages') else 'the pages of the frozen run'}", "",
                 f"{n} of the {len(allp)} pages of [this folder]({back}/README.md), translated from the running German text of each page file.  "
-                "**A machine translation of a machine reading: nobody has checked either against the manuscript.**  What the reading is worth is measured in "
+                "**A machine translation of a machine reading: no person has checked either.**  What the reading is worth is measured in "
                 f"[the folder's README]({back}/README.md); the English adds its own errors to those of the reading and takes none away.  It was made so that the pages can be read "
                 "by someone who has no German, with every unread place, doubtful word and struck passage still marked as in the German.", "",
                 "How it was made and checked: `scripts/ms1927/english.py` (packets, check, publication), `config/translate_reading.md` (the translator's brief), "
-                "`PROVENANCE.json` here (models, cost, controls).  [`text.md`](text.md) has all pages in one file, struck passages left out.", "",
+                "`PROVENANCE.json` here (models, cost, controls).  [`text.md`](text.md) has all pages in one file, struck passages left out."
+                + (f"  A second reader compared {rev[0]['pages']} pages of the notebook with the German: [the review]({os.path.relpath(rev_path, out)})." if rev else ""), "",
                 "| page | no. | English words | unread places | doubtful readings | translator's notes |", "|---|---|---|---|---|---|"] + rows
         open(os.path.join(out, "README.md"), "w", encoding="utf-8").write("\n".join(head) + "\n")
         open(os.path.join(out, "text.md"), "w", encoding="utf-8").write("\n".join(
-            [f"# {name} in English, {n} pages in one file", "", "[The pages one by one](README.md) · **a machine translation of a machine reading, not checked by anyone**; passages struck out on the paper are left out here.", ""] + text))
+            [f"# {name} in English, {n} pages in one file", "", "[The pages one by one](README.md) · **a machine translation of a machine reading, not checked by any person**; passages struck out on the paper are left out here.", ""] + text))
         score = json.load(open(os.path.join(a.dest, "score.json"), encoding="utf-8")) if os.path.exists(os.path.join(a.dest, "score.json")) else {}
         prov = dict(what="English of the running German text of the page files of this folder's parent", made_by="scripts/ms1927/english.py publish",
                     chain="gb1 chain v3 reading (see the parent folder), then translation step t1: one reader a batch of pages, text only, accepted by scripts/ms1927/english_check.py",
                     brief=BRIEF, guide=GUIDE, pages={x["key"]: dict(file=x["file"], batch=x["batch"], model=x["model"], german_sha256=x["sha"]) for x in mine},
                     runs={b: r for b, r in runs.items() if any(x["batch"] == b for x in mine)},
-                    controls=score.get("controls"), not_translated=sorted(s["key"] for s in allp if s["key"] not in done))
+                    controls=score.get("controls"), not_translated=sorted(s["key"] for s in allp if s["key"] not in done),
+                    review=dict(rev[0], run=runs.get("review"), pages_compared=sorted(sampled & {x["key"] for x in mine})) if rev else None)
         json.dump(prov, open(os.path.join(out, "PROVENANCE.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         print(f"{d}/en: {n} of {len(allp)} pages")
+    if rev:
+        where = {k: os.path.relpath(os.path.abspath(a.out) if a.out else os.path.join(HERE, x["dir"], "en"), os.path.dirname(rev_path)) + "/" + x["file"] for k, x in done.items()}
+        review_file(rev_path, rev[0], rev[1], done, runs.get("review") or {}, lambda k: where[k])
+        print("review:", os.path.relpath(rev_path, HERE))
     if dirs == DIRS and len(dirs) == 2 and not a.out:            # the whole notebook in one file, the earlier pages where the writer's numbers place them
         sec = lambda d: [done[x["key"]] for x in cur.values() if x["dir"] == d and x["key"] in done]
         no = lambda x: x["number"] if x.get("number") is not None else int(x["file"][1:4])
@@ -373,7 +385,7 @@ def cmd_publish(a):
         for t in early[e:]:
             out += one(t)
         head = [f"# {name} in English: the whole notebook in one file", "",
-                "**A machine translation of a machine reading.  Nobody has checked the reading against the manuscript, and nobody has checked this English.**  "
+                "**A machine translation of a machine reading.  No person has checked the reading against the manuscript, or this English against the reading.**  "
                 f"{len(main_s)} pages of the frozen run ([`en/`](en/README.md)) and {len(early)} pages read while the chain was developed and tested "
                 "([`earlier_pages/en/`](earlier_pages/en/README.md)), in the order of the writer's page numbers as in [`notebook.md`](notebook.md), the German it translates.  "
                 "Text struck out on the paper is left out; `¤` is a formula not read, `[word?]` a doubtful word, `⟨…⟩` an unread one.", ""]
@@ -482,40 +494,70 @@ def locate(quote, text):
     return m.span() if m else None
 
 
-def cmd_review_score(a):
+def review_result(out, near=25, certainty=80):
+    """(counts, the reviewer's own findings, the packet's record of its pages) for a review folder."""
     from collections import Counter
-    host = json.load(open(os.path.join(a.out, "host-only.json"), encoding="utf-8"))["sections"]
-    E = C.sections(open(os.path.join(a.out, "reader", "english.md"), encoding="utf-8").read())
-    F = findings(os.path.join(a.out, "reader", "findings.tsv"))
+    host = json.load(open(os.path.join(out, "host-only.json"), encoding="utf-8"))["sections"]
+    E = C.sections(open(os.path.join(out, "reader", "english.md"), encoding="utf-8").read())
+    F = findings(os.path.join(out, "reader", "findings.tsv"))
     caught, own, lost = set(), [], 0
     for f in F:
         n = f.get("page", "")
         if n not in host:
             lost += 1; continue
-        at = locate(f.get("english", ""), E[n]); f["located"] = at is not None
+        at = locate(f.get("english", ""), E[n]); f["located"] = at is not None; f["key"] = host[n]["key"]
         p = host[n].get("plant")
-        if p and at and at[0] < p["end"] + a.near and p["start"] - a.near < at[1]:
+        if p and at and at[0] < p["end"] + near and p["start"] - near < at[1]:
             caught.add(n); f["plant"] = True
         else:
             own.append(f)
     plants = {n: h["plant"] for n, h in host.items() if "plant" in h}
     words = sum(len(C.words(E[n])) for n in host)
     num = lambda f: int(re.sub(r"\D", "", f.get("certainty", "")) or 0)
-    sure = [f for f in own if num(f) >= a.certainty]
+    yes = lambda f: f.get("changes_meaning", "").lower().startswith("y")
+    sure = [f for f in own if num(f) >= certainty]
     res = dict(pages=len(host), english_words=words, findings=len(F), findings_on_no_page=lost, planted=len(plants), planted_caught=len(caught),
                planted_by_kind={k: [sum(n in caught for n, p in plants.items() if p["kind"] == k), sum(p["kind"] == k for p in plants.values())] for k in sorted({p["kind"] for p in plants.values()})},
                own_findings=len(own), own_located=sum(f["located"] for f in own), own_by_kind=dict(Counter(f.get("kind", "") for f in own)),
-               own_changing_the_meaning=sum(f.get("changes_meaning", "").lower().startswith("y") for f in own),
-               own_sure=len(sure), own_sure_changing_the_meaning=sum(f.get("changes_meaning", "").lower().startswith("y") for f in sure),
+               own_changing_the_meaning=sum(yes(f) for f in own), own_sure=len(sure), own_sure_changing_the_meaning=sum(yes(f) for f in sure),
                own_on_pages_with_a_plant=sum(f["page"] in plants for f in own), pages_with_an_own_finding=len({f["page"] for f in own}),
-               own_per_1000_words=round(1000 * len(own) / max(words, 1), 2))
+               own_per_1000_words=round(1000 * len(own) / max(words, 1), 2), certainty_from=certainty)
+    return res, own, host
+
+
+def cmd_review_score(a):
+    res, own, host = review_result(a.out, a.near, a.certainty)
     json.dump(res, open(os.path.join(a.out, "score.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     for k, v in res.items():
         print(f"{k}: {v}")
     if a.show:                                                   # only the pages the host may read
         for f in own:
             if host[f["page"]].get("read_by_host"):
-                print("  ", host[f["page"]]["key"], "|", f.get("kind"), "|", f.get("changes_meaning"), "|", f.get("certainty"), "|", f.get("english"), "<-", f.get("german"), "=>", f.get("should_be"))
+                print("  ", f["key"], "|", f.get("kind"), "|", f.get("changes_meaning"), "|", f.get("certainty"), "|", f.get("english"), "<-", f.get("german"), "=>", f.get("should_be"))
+
+
+def review_file(path, res, own, cur, run, link):
+    """The review as a page: what was asked, the counts, the reviewer's own findings (not applied)."""
+    cell = lambda x: str(x or "").replace("|", "\\|").replace("\n", " ")
+    named = {"term": "a term exchanged for its opposite or its neighbour", "left out": "four words taken out", "added": "a word put in", "negation": "a `not` taken out"}
+    kinds = ", ".join(f"{named.get(k, k)} ({v[1]})" for k, v in sorted(res["planted_by_kind"].items(), key=lambda kv: -kv[1][1]))
+    doc = ["# The English compared with the German by a second reader", "",
+           f"A second reader (`{run.get('model', 'a language model')}`, text only, {run.get('tokens', 0):,} tokens) had {res['pages']} of the translated pages "
+           f"({res['english_words']:,} English words) with the German beside them and one task: to name every place where the English does not say what the German words say "
+           "(brief `config/translate_review.md`; packet and scoring `scripts/ms1927/english.py review-packet`, `review-score`).  "
+           f"In {res['planted']} of the pages one fault had been planted by program, to see what such a reader finds: {kinds}.", "",
+           "| | |", "|---|---|",
+           f"| planted faults found | {res['planted_caught']} of {res['planted']} |",
+           f"| findings of its own | {res['own_findings']} on {res['pages_with_an_own_finding']} pages ({res['own_per_1000_words']} per 1,000 English words) |",
+           f"| of them: the meaning changes, by the reviewer | {res['own_changing_the_meaning']} |",
+           f"| of them: at certainty {res['certainty_from']} or more | {res['own_sure']} |", "",
+           "The findings are listed, not applied: they are one reader's word against one reader's.  A reviewer of this kind finds a lost negation, an exchanged term, "
+           "four missing words and one added word; what it does not find is not known, and a wrong choice between two senses of a word is not among the planted faults.", ""]
+    if own:
+        doc += ["| page | English as it stands | German | kind | meaning changes | certainty | the reviewer's English |", "|---|---|---|---|---|---|---|"]
+        doc += [f"| [{f['key']}]({link(f['key'])}) | {cell(f.get('english'))} | {cell(f.get('german'))} | {cell(f.get('kind'))} | {cell(f.get('changes_meaning'))} | {cell(f.get('certainty'))} | {cell(f.get('should_be'))} |"
+                for f in own if f["key"] in cur]
+    open(path, "w", encoding="utf-8").write("\n".join(doc) + "\n")
 
 
 def main():
@@ -528,6 +570,7 @@ def main():
     p = sub.add_parser("check"); p.add_argument("dest"); p.add_argument("--show-controls", action="store_true"); p.set_defaults(f=cmd_check)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--runs"); p.add_argument("--model", default="claude-sonnet-5-6")
     p.add_argument("--dirs"); p.add_argument("--out", help="where the English goes (one folder; default: en/ inside each folder of pages)")
+    p.add_argument("--review", help="a review folder (review-packet): its counts go on the pages and its findings into a file beside them")
     p.add_argument("--photos", help="folder of the photographs from the repository root, or 'none'"); p.add_argument("--title", help="name of the manuscript in the headings"); p.set_defaults(f=cmd_publish)
     p = sub.add_parser("review-packet"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--pages", type=int, default=20); p.add_argument("--plants", type=int, default=10)
     p.add_argument("--seed", type=int, default=86); p.add_argument("--development", help="page keys that go in unchanged and whose findings the host reads"); p.set_defaults(f=cmd_review_packet)

@@ -1,8 +1,8 @@
 # The 1927 notebook in English: the pages of the frozen run
 
-92 of the 92 pages of [this folder](../README.md), translated from the running German text of each page file.  **A machine translation of a machine reading: nobody has checked either against the manuscript.**  What the reading is worth is measured in [the folder's README](../README.md); the English adds its own errors to those of the reading and takes none away.  It was made so that the pages can be read by someone who has no German, with every unread place, doubtful word and struck passage still marked as in the German.
+92 of the 92 pages of [this folder](../README.md), translated from the running German text of each page file.  **A machine translation of a machine reading: no person has checked either.**  What the reading is worth is measured in [the folder's README](../README.md); the English adds its own errors to those of the reading and takes none away.  It was made so that the pages can be read by someone who has no German, with every unread place, doubtful word and struck passage still marked as in the German.
 
-How it was made and checked: `scripts/ms1927/english.py` (packets, check, publication), `config/translate_reading.md` (the translator's brief), `PROVENANCE.json` here (models, cost, controls).  [`text.md`](text.md) has all pages in one file, struck passages left out.
+How it was made and checked: `scripts/ms1927/english.py` (packets, check, publication), `config/translate_reading.md` (the translator's brief), `PROVENANCE.json` here (models, cost, controls).  [`text.md`](text.md) has all pages in one file, struck passages left out.  A second reader compared 20 pages of the notebook with the German: [the review](../english_review.md).
 
 | page | no. | English words | unread places | doubtful readings | translator's notes |
 |---|---|---|---|---|---|

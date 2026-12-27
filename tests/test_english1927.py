@@ -94,7 +94,7 @@ def test_packet_check_publish_on_a_small_folder_and_a_changed_page_is_not_publis
         E.cmd_check(argparse.Namespace(dest=dest, show_controls=False))
         assert json.load(open(os.path.join(dest, "score.json")))["total"]["accepted"] == 2
         open(os.path.join(d, "p002.md"), "w", encoding="utf-8").write(page("die formel $b$ ist ableitbar"))        # the reading changed after the packet
-        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model", dirs=None, out=None, photos=None, title=None))
+        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model", dirs=None, out=None, photos=None, title=None, review=None))
         out = os.path.join(d, "en")
         assert sorted(os.listdir(out)) == ["PROVENANCE.json", "README.md", "p001.md", "text.md"]
         one = open(os.path.join(out, "p001.md"), encoding="utf-8").read()
@@ -104,7 +104,7 @@ def test_packet_check_publish_on_a_small_folder_and_a_changed_page_is_not_publis
         assert list(prov["pages"]) == ["p001"] and prov["not_translated"] == ["p002"]
         assert open(os.path.join(d, "p001.md"), encoding="utf-8").read() == page(DE)                                # the page file is not touched
         aside = os.path.join(root, "data/private/en")                                                               # a folder of pages that must not be written into
-        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model", dirs="edition/ms1927", out=aside, photos="none", title="A manuscript"))
+        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model", dirs="edition/ms1927", out=aside, photos="none", title="A manuscript", review=None))
         one = open(os.path.join(aside, "p001.md"), encoding="utf-8").read()
         assert "(../../../edition/ms1927/p001.md)" in one and "photograph" not in one.split("\n")[2]
         assert open(os.path.join(aside, "README.md"), encoding="utf-8").read().startswith("# A manuscript in English")

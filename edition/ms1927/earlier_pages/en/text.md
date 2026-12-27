@@ -1,6 +1,6 @@
 # The 1927 notebook in English, 18 pages in one file
 
-[The pages one by one](README.md) · **a machine translation of a machine reading, not checked by anyone**; passages struck out on the paper are left out here.
+[The pages one by one](README.md) · **a machine translation of a machine reading, not checked by any person**; passages struck out on the paper are left out here.
 
 ## Page 1 (development or test page; [page file](p001.md))
 

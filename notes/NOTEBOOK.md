@@ -19546,3 +19546,48 @@ the reviewer does not count, no rate is stated.
 words; changing the meaning and sure: 3 to 10 (0.6 to 2 per 1,000 words); most where the German itself is
 garbled and the translator chose a sense.
 About 60,000 tokens, one reader.
+
+## H86 result: the reviewer finds all ten planted faults and none of its own that changes the meaning (27 Dec 2026, 21:19 UTC)
+
+One Opus reader, 70,548 tokens in 7 tool calls, tool log: no path outside its folder.  Folder
+`data/ms1927/english/h86` (local); published `edition/ms1927/english_review.md`, and one sentence in the
+note of each English page (`english.py publish --review`).  Packet as registered: 20 pages, 3,789 English
+words (the dry build on three batches had about 4,900; the draw is over all five), 10 planted faults: 5
+terms exchanged, 2 times four words taken out, 2 times a word put in, 1 negation taken out.
+*By the scorer* (printed): 13 findings, all on a page of the packet, all located by their quoted words.
+Planted faults found: 10 of 10 (every kind).  Findings of its own: 3, on 2 pages, 0.79 per 1,000 words; none
+said to change the meaning; certainties 25, 30, 35, so none at 80 or more.
+*By the rule:* the reviewer counts; the rate stated on the pages is 0 findings that change the meaning at
+certainty 80 or more in 20 pages; the three findings are published and not applied.
+*The three, read by me* (all on the development pages 4 and 9, which went in as translated).  (1) A verb that
+the German has at the head of page 4 stands in the English at the end of page 3: the translator had both
+pages in one file and translated the sentence as a sentence.  Right as running text, a displacement at the
+page break; said in the edition's README.  (2) "his" or "its" for a possessive whose owner the page leaves
+open: not decidable from the words.  (3) "connective" for a word the glossary gives two English words for,
+where the other ("combination", of magnitudes) is the right one: a real blemish, small.
+*Against the expectation.*  Planted found: 10 (expected 8 to 10).  Own findings: 3 (expected 10 to 30).
+Changing the meaning and sure: 0 (expected 3 to 10).  The English is cleaner than I expected, or the reviewer
+sees less than I assumed; the planted faults say it sees a single added word and four missing ones.
+*Limits.*  (a) On the ten pages with a planted fault the reviewer entered that fault and nothing else; its
+three own findings are all on the four pages that I read and that had no plant, and the six other pages
+without a plant have none.  Ten and ten pages are too few to say that a found fault ends the search on a
+page, and I do not say it; a second packet without plants would.  (b) A wrong choice between two senses of a
+word that reads well in English is not among the planted kinds; finding (3) is of that kind and was entered
+at certainty 35.  (c) One reviewer, of the translator's family.
+*Cost of the English so far:* 442,178 tokens (five translators 371,630, the reviewer 70,548).
+Tests: 369 pass.
+
+## H87 registered: the same stage on the 1934 reading, English kept local (27 Dec 2026, 21:19 UTC)
+
+*Why.*  The third manuscript has a German reading and no English.  Its text is private by agreement with
+the other worker, so the English is too.
+*What.*  `english.py packet --dirs data/ms1934/edition_v3` (the view with the single-letter verdicts, the one
+I offer; the frozen folder is only read): 61 pages with a running text, 113,268 characters, three batches of
+19 to 21 pages (planned by program, seed 1934), the same eight control items (pages 30, 53, 89, 118 of
+1929/30 plain and with five terms taken out; other terms than in H85, by the seed).  Brief as after the pilot
+of H85.  One Sonnet reader a batch, one after the other; prompts end with the sentence that forbids quoting.
+Published locally only: `data/ms1934/english/en/` (`--out`, `--photos none`), nothing of it in Git; Git gets
+counts.  I read none of the English of 1934; the control pages are 1929/30.
+*Rules and expectation:* as H85 after the pilot.  Pages passing: 58 or more of 61.  Planted gaps supplied: 0
+of 20.  chrF 0.88 to 0.97 on the plain controls.  About 0.23 million tokens.  No review round is registered
+for 1934 here; H86 says what the stage does on this hand's readings.
