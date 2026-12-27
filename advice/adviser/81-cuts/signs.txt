@@ -1,0 +1,40 @@
+base calls in order height chamfer cosine
+each count column gives x/y/? over 27 settings
+row role ref full_window_in_row height calls height chamfer cosine
+11 Y1a x 1 31 xxx 27/0/0 27/0/0 27/0/0
+11 Y1b y 1 60 yxy 0/27/0 18/9/0 10/17/0
+11 Y2a y 1 70 yyy 0/27/0 0/27/0 0/27/0
+11 Y2b x 1 29 xxx 27/0/0 24/3/0 27/0/0
+13 E1 x 1 37 xxx 27/0/0 27/0/0 27/0/0
+13 U1 x 1 39 xxx 25/2/0 27/0/0 24/3/0
+13 E2 x 1 34 xyx 27/0/0 9/18/0 15/12/0
+13 V1 x 1 26 xxx 27/0/0 27/0/0 27/0/0
+13 V2 x 1 26 xxx 27/0/0 18/9/0 18/9/0
+14 Ex x 0 35 xxx 27/0/0 27/0/0 27/0/0
+14 Ey y 0 76 yyy 0/27/0 0/27/0 0/27/0
+14 Ya x 0 39 xxx 27/0/0 27/0/0 27/0/0
+14 Yb y 0 73 yyy 0/27/0 0/27/0 0/27/0
+15 Ex x 1 29 xxx 27/0/0 27/0/0 27/0/0
+15 Ey y 1 60 yxx 0/27/0 24/3/0 22/5/0
+15 Ya x 1 48 xxx 27/0/0 27/0/0 27/0/0
+15 Yb y 1 71 yyy 0/27/0 0/27/0 0/27/0
+14 a - 1 25 xxx 27/0/0 27/0/0 27/0/0
+14 b - 1 60 yyy 0/27/0 0/27/0 0/27/0
+14 c - 1 25 xxx 27/0/0 27/0/0 27/0/0
+14 d - 0 62 yxx 0/27/0 24/3/0 27/0/0
+15 a - 1 30 xxx 27/0/0 27/0/0 27/0/0
+15 b - 1 68 yxx 0/27/0 10/17/0 12/15/0
+15 c - 1 28 xxx 27/0/0 27/0/0 27/0/0
+15 d - 1 60 yxx 0/27/0 13/14/0 25/2/0
+height x base 11/11 range 10 11
+height y base 6/6 range 6 6
+height 14 base xyxy all [('xyxy', 27)]
+height 15 base xyxy all [('xyxy', 27)]
+chamfer x base 10/11 range 9 11
+chamfer y base 4/6 range 4 6
+chamfer 14 base xyxx all [('xyxx', 24), ('xyxy', 3)]
+chamfer 15 base xxxx all [('xxxx', 6), ('xxxy', 4), ('xyxx', 7), ('xyxy', 10)]
+cosine x base 11/11 range 9 11
+cosine y base 5/6 range 4 5
+cosine 14 base xyxx all [('xyxx', 27)]
+cosine 15 base xxxx all [('xxxx', 12), ('xyxx', 13), ('xyxy', 2)]

@@ -1,0 +1,33 @@
+sources {'l14': 'xyxy', 'l15': 'xyxy', 'L75': 'xyxy', 'L76': 'xyxy', 'L77': 'xyxy'}
+code changed_slots type Z_nonnegative_U Z_negative_U
+xxxx bd none 0 0
+xxxy b VU 1 0
+xxyx bcd UV 0 1
+xxyy bc none 0 0
+xyxx d UV 0 1
+xyxy - both 1 1
+xyyx cd UV 0 1
+xyyy c UV 0 1
+yxxx abd VU 1 0
+yxxy ab VU 1 0
+yxyx abcd both 1 1
+yxyy abc VU 1 0
+yyxx ad none 0 0
+yyxy a VU 1 0
+yyyx acd UV 0 1
+yyyy ac none 0 0
+permutations
+n tested xyxy xyxy_no_fixed_point xyxx xxxx identical_to_xyxy smallest_xyxy_minus_xyxx
+1 1 1 0 1 1 16 -
+2 2 1 1 1 0 12 -
+3 6 2 2 2 0 12 -
+4 24 6 6 6 0 12 -
+5 120 24 24 24 0 12 -
+6 720 120 120 120 0 12 -
+all total functions
+n tested xyxy xyxy_no_fixed_point xyxx xxxx identical_to_xyxy smallest_xyxy_minus_xyxx
+1 1 1 0 1 1 16 -
+2 4 3 1 1 0 2 (0, 0)
+3 27 17 8 2 0 2 (0, 0, 0)
+4 256 142 78 6 0 2 (0, 0, 0, 0)
+5 3125 1569 944 24 0 2 (0, 0, 0, 0, 0)

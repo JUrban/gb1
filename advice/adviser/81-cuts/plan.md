@@ -10,3 +10,7 @@ After [7f929bb3](https://github.com/JUrban/gb1/commit/7f929bb3), before seeing H
 ## Before measurement, after looking at the full strip
 
 I see a possible descender at positions b and d in each copy. Both are damaged. Freeze [the centers](positions81.py) by eye. Use 50 × 80 windows extending 24 pixels above each center. Fit only on the controls in *other rows*, same for controls and queries. Use the largest component's height compared to each class median, and nearest shape by the two distances in [study 57](../57-strokes/ink57.py). Count ties as unknown. Repeat at the three thresholds used there and all nine combinations of horizontal and vertical offsets −3, 0, +3 px, shifting every window together. Report all methods. These are checks of consistency with my placements, with no independent labels.
+
+## Extension after the p. 122 results
+
+The shape matchers actually produce the one-letter rival at r14. One nearby real disagreement in [p. 123 D](../../../edition/pages/p123.md) is whether r10 ends B(x,y) or B(y,x). I have read the photo notes and looked at that strip. Freeze the same settings and use all 17 p. 122 controls, no p. 122 targets, as donors. Compare all 14 lower-case variables in 123 r09–11 to the image readings. Check both the counts and the set of accepting pairs of relations for the two r10 alternatives through size three. I expect the counts to agree for all sizes, and a pair of relations of size-two domain to separate them.

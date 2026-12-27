@@ -33,3 +33,22 @@ CENTERS = {
     (15, "c"): (1150, 667, None),
     (15, "d"): (1323, 668, None),
 }
+
+# Exploratory second page. Coordinates relative to (124,980), labeled from
+# the image reading. These queries are never donors.
+TRANSFER = {
+    (9, "binder"): (680, 337, "x"),
+    (9, "A"): (908, 334, "x"),
+    (9, "B"): (1250, 334, "x"),
+    (10, "binder1"): (313, 482, "x"),
+    (10, "binder2"): (394, 485, "y"),
+    (10, "Aa"): (651, 487, "x"),
+    (10, "Ab"): (716, 489, "y"),
+    (10, "Ba"): (1066, 478, "y"),
+    (10, "Bb"): (1145, 482, "x"),
+    (11, "binder1"): (110, 627, "x"),
+    (11, "binder2"): (187, 631, "y"),
+    (11, "Ba"): (429, 629, "x"),
+    (11, "Bb"): (490, 628, "y"),
+    (11, "A"): (859, 618, "x"),
+}
