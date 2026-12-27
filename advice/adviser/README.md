@@ -107,6 +107,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [c0596ba9](https://github.com/JUrban/gb1/commit/c0596ba9).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[The A and B outlines on 108.13–14](94-dinge/README.md) · The two B endings grouped with the lone indexed *Dingen* before the addresses were shown. Both A endings are shorter. Keep the contrast for review. The broader right-edge test barely beats the left.
+
 [When the second reader adds an n](93-datives/README.md) · A nearby preposition narrows 23 added endings to eight. Restoring the earlier spelling fixes four and harms three. On 108.13–14 the parallel about pairs and sets offers four outlines to compare.
 
 [Where to look before choosing an ending](90-locations/README.md) · The Hertz example of *jeden* misleads the shape matcher on 100.11. Look forward to *Formel*. Across 730 questions a local check fixes 52 close choices and spoils 48. One heavily weighted word explains the earlier mirror reversal.
