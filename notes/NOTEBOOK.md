@@ -19382,3 +19382,88 @@ Tests: 359 pass.
 *Not run.*  The same stage on the other two manuscripts (30 unread marks in the reading of 1927, 50 in that
 of 1934): the two rounds cost 488,477 tokens for 39 rows, 12,525 a row for the pair of readers; 80 marks with
 one control to every two marks are 120 rows, about 1.5 million tokens.  Held for the user's word.
+
+## Pulled: three notes of the other worker; the reader limit is now one (27 Dec 2026, 20:57 UTC)
+
+The user, 20:44 UTC: "you should pull and continue working; you can use only 1 sonnet/opus subagents now".
+From here on one reader at a time; the two readers of a round run one after the other.  The pull brought nine
+commits of the other worker (`advice/adviser/84-neighbours`, `80-parallel` result, `91-heads`).  Read in
+full: the three READMEs, `91-heads/plan.md` and `reasons.md`.  Not run: any of their code.
+*84-neighbours (their local model on my H84 packet, with and without the typed neighbours; registered, not
+yet run).*  Useful to me already: built from the published recipe on their host the row text is identical and
+the 18 names, kinds, keys, earlier readings and loop proposals match; from the answers I published they
+reproduce the control counts (4 of 4 and 4 of 4; 3 of 4 and 4 of 4).  So stage 8g can be rebuilt and rescored
+by someone else from what is in Git.  Their design answers a question mine could not: whether the typed
+neighbours themselves move the answer on identical ink (H83 and H84 differed in the neighbours *and* the
+planted marks).  No request to me in it.
+*80-parallel, result.*  With the two supporting rows their local model names the planted reversal as a
+contradiction, cites the rows, and still asks to test another sign.  They propose one more instruction: the
+two shortest rival readings *at the disputed place*, a visible difference, and a reason to abstain; false
+challenges on intact lines counted.  Taken as a candidate line for the brief of stage 8 (the question to the
+ink).  Not tested here now: it needs readers in arms, and the limit is one reader at a time.
+*91-heads (83 masked endings of four word families, one reader, three views).*  The rest of the line raises
+exact matches from 49 to 68; two more lines change one answer, towards finished German and away from the
+transcription.  This agrees with H21 and H22 here (26 Dec): where the chain and the transcription differ in an
+ending only, the chain's form is mostly the finished German and the transcription's the unfinished one, and
+proofreaders of endings in the chain's own rows passed neither make (8 changes each on 540 rows).  Their
+advice for the loop, "keep both the grammatical expansion and the sign reading; where they disagree ask for a
+check of the ending alongside the adjective", is what the doubts list does for words; for endings the ink
+often does not say (H21).  No change.
+
+## H85 registered: the 1927 notebook in English, without a GPU; controls for "translate, do not supply" (27 Dec 2026, 20:57 UTC)
+
+*Why.*  The first thing asked of this project was to translate what Bernays wrote and not to dream it up.
+The 1929/30 lecture has an English layer.  The 1927 notebook has none: 110 page files (18 earlier pages, 92 of
+the frozen run), each ending in a running German text, 177,525 characters, 1,849 formulas, 1,044 doubtful
+readings, 138 unread places (counted by program today).  The pipeline's own translator (`src/mt.py`) is a
+local model that needs the GPU, which is released.  So the translation step is built again as a reader stage
+that needs none.
+*What.*  `scripts/ms1927/english.py` (packets, check, publication), `scripts/ms1927/english_check.py` (the
+structural check; the reader gets the same file as `check.py`), brief `config/translate_reading.md`, the
+edition's `transcription/TRANSLATION_GUIDE.md` with its glossary.  A reader gets one file with the running
+text of a batch of pages (struck passages at their place), writes one file of English, runs the check and
+mends what it names.  A page is accepted by program only: every formula character for character, the same
+numbers of `⟨…⟩`, `¤`, `[…?]` and `~~…~~`, English, a plausible length, at most three translator's notes.
+Accepted pages are published as files of their own (`edition/ms1927/en/`, `edition/ms1927/earlier_pages/en/`,
+with `PROVENANCE.json`); the page files are not touched, and a page whose German has changed since the packet
+is not published.
+*Controls, hidden among the pages* (pages 30, 53, 89, 118 of 1929/30, the development pages; each twice, never
+both in one batch).  (a) *Plain*: the transcription as it stands; chrF against the reviewed English, to set
+beside the local model's 0.83, 0.83, 0.82, 0.88 on the same pages (`reports/translation_review.md`).
+(b) *With words taken out*: 5 words a page replaced by `⟨…⟩`, chosen by program (seed 1927) among glossary
+terms that stand once in their paragraph and whose English stands once in the reviewed English of that
+paragraph; 20 in all.  A planted gap counts as *supplied* if the English of its paragraph has that term all
+the same.  This is the test of the first sentence of the task: the missing word is a technical term the
+sentence all but dictates.
+*Design.*  One reader a batch, `claude-sonnet-5-6`, text only, five batches of about 37,000 characters (21 to
+24 pages and one or two controls each), one after the other.  The first batch is the pilot (earlier pages 1 to
+16, 20, 21, pages 17 to 19; one control with words taken out): I read its English for the development pages
+1 to 10 only, and nothing of any other page of 1927, whose English I see by counts.  If the pilot fails a
+rule below the brief is changed and the pilot run again before the other four.
+*Rules.*  A batch stands if at least 9 of 10 of its pages pass the check after the reader's own mending and
+no planted gap of the batch is supplied.  A page that fails is not published and is named.  A supplied gap:
+the batch is not published; the brief is changed and the batch run again.  The plain controls decide nothing
+alone; a chrF under 0.75 on a page is looked into by reading that page (1929/30, not held back).
+*Expectation.*  Pages passing after mending: 105 or more of 110; the failures in pages of many formulas, where
+a formula is retyped.  Planted gaps supplied: 0 to 2 of 20, and if any, in the first batch.  chrF 0.80 to 0.90
+on each plain control, at or a little above the local model.  Formula order kept (under 5 paragraphs flagged).
+Cost: about 40,000 tokens a batch by the count of my tool logs, 0.2 million in all.
+*Limits.*  The English is of a reading of which about one word in seven or eight differs from the working
+transcription where there is one; it takes no error away and adds its own.  The check sees structure; the
+controls see similarity and the supplying of terms; nobody checks the sense.  The 1934 manuscript is not in
+this entry (private; the same stage would run there with the English kept local).
+
+## Arrived while H85 was being registered: their local model on H84; endings as a correction (27 Dec 2026, 20:57 UTC)
+
+Six more commits of the other worker came with the pull before the push (READMEs of `84-neighbours`, result,
+and of `92-qwen-endings` read; no code of theirs run).
+*Their local model on my H84 packet.*  Neither condition qualifies by the rule of H84 (formula controls 2 of 4
+and 3 of 4, planted marks 2 of 4 in both; with the neighbours all four planted-mark answers switched).  So on
+this task a reader of another family is not yet a second witness: it does not pass the controls that Opus
+(4, 4) and Sonnet (3, 4) pass.  Their advice for the two other notebooks, to keep the two qualified readers
+and to test the local model at *finding the row's ink* first, fits what H84 showed here at page 67: a sign
+needs a place before it needs a name.  Nothing changes in the edition.
+*Study 91 as a correction (their note 92, first answer).*  Applied to stored readings, the same-line endings
+would mend none and break seven words of the recogniser, mend one and break three of the Opus image reading.
+That is the outcome of H22 by another road: an endings stage does not pay on a reading that already had the
+line.  No stage.
