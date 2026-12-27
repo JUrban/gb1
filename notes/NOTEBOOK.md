@@ -19181,3 +19181,16 @@ the new rule (no label from a row a locator could not place); `data/letter_locat
 described in `reports/human_check_letters/README.md`.  Local, no picture in Git.
 *README*: a paragraph for 27 December (tables: 727 lines, 6 without a settled status; 1929/30 by status,
 counted by program from the latest table: 104, 88, 82, 12, 6, 2; the letter check as it stands).
+
+## The blind letter findings on the edition's pages; a number corrected (27 Dec 2026, 05:12 UTC)
+
+The edition's pages show, at the head of block D, the places where readers who did not know the
+transcription's wording read the ink otherwise ("not applied").  The table took its rows from two sections of
+the doubts file.  It now takes the section of the blind letter check as well (`ink_checks` in
+`src/edition/build.py`), with the last column saying how a single sign was tested.  Ten pages rebuilt with
+the options of the last build (`--readings=readings_a1c`): 22, 28, 29, 31, 51, 60, 63, 66, 118, 123; the
+diff of each is the table rows and the count in two sentences, nothing else.  14 rows on 10 pages.  The
+transcription, block E and the translation are untouched.  Test added (346 pass).
+*Corrected.*  The entry before this one says a locator pass costs "some 20 thousand a row".  Counted by program
+from the twelve published locator folders: 62 rows, 358 blanks, 1,422,823 tokens; about 23 thousand a row and
+about 4,000 a blank for the pair.  The argument there does not change.

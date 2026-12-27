@@ -111,25 +111,30 @@ def image_observations(page: int):
 
 
 _INK = None
+LETTER_TEST = ("single signs: two readers who saw the typed row with its letters blanked said where each sign stands; the signs were "
+               "cut out and named by two judges who saw labelled examples of the hand and no formula, with hidden controls "
+               "(`reports/scholar_loop.md`, stage 8e)")
 
 
 def ink_checks(page: int):
-    """Rows of the sections "Checked against the ink by independent readers" and "Places proposed by the other
-    worker, read blind" of notes/transcription_doubts.md
+    """Rows of the sections "Checked against the ink by independent readers", "Places proposed by the other
+    worker, read blind" and "Letters cut out and judged blind" of notes/transcription_doubts.md
     that concern the page: [[row, transcription, reading supported by the ink, evidence]].  They are shown on
-    the page next to the transcription, which itself is never changed."""
+    the page next to the transcription, which itself is never changed.  In the third section the last column
+    of the file says where else the place is listed; the page says instead how a single sign was tested."""
     global _INK
     if _INK is None:
-        _INK, sec = {}, False
+        _INK, sec, letters = {}, False, False
         for ln in open(f"{ROOT}/notes/transcription_doubts.md", encoding="utf-8"):
             if ln.startswith("## "):
-                sec = ln.startswith(("## Checked against the ink", "## Places proposed by the other worker, read blind"))
+                letters = ln.startswith("## Letters cut out and judged blind")
+                sec = letters or ln.startswith(("## Checked against the ink", "## Places proposed by the other worker, read blind"))
                 continue
             if not sec or not ln.startswith("| ") or ln.startswith("| page") or ln.startswith("|---"):
                 continue
-            cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+            cells = [c.strip() for c in re.split(r"(?<!\\)\|", ln.strip().strip("|"))]
             if len(cells) == 5 and cells[0].isdigit():
-                _INK.setdefault(int(cells[0]), []).append(cells[1:])
+                _INK.setdefault(int(cells[0]), []).append(cells[1:4] + [LETTER_TEST] if letters else cells[1:])
     return _INK.get(page, [])
 
 
