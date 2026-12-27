@@ -1,0 +1,291 @@
+#!/usr/bin/env python3
+"""Placing the letters of a typed formula on the page, so that the blind letter check (scripts/letter_check.py)
+needs no centres placed by hand.
+
+    python scripts/letter_locate.py build PAGES.json DEST --locators A,B
+    python scripts/letter_locate.py score DEST [--truth TRUTH.json]
+    python scripts/letter_locate.py spec DEST OUT.json --page p122 --classes x,y [--asked FILE.tsv]
+
+PAGES.json: [{"page": "p122", "image": "data/pages/p122.png", "lines": "data/lines/p122.json",
+              "text": "…/page122/text.md", "rows": [11, 13, 14, 15]}, …]
+A locator gets, for each row, the typed formula with every variable letter replaced by a numbered blank (the
+skeleton), and tiles of the page strip on which each connected piece of ink of letter size carries a numbered box
+(a mark) and the edges carry rulers in page coordinates.  It says for each blank which mark is the letter there, or
+gives coordinates.  It is not told and does not say what the letter is.  Two locators work alone; a place counts as
+placed where they agree.
+
+TRUTH.json (for the trial on pages with centres placed by hand): [{"page": "p122", "row": 11, "blank": 1, "x": 838,
+"y": 1910}, …] in page coordinates.
+
+Why: stage 8e of the scholar loop asks judges who see no formula what single letters are.  Its two runs used centres
+that the other worker had placed by hand on one page.  The argument may say where to look; it must have no say in
+what is seen: the locator sees the structure of the formula and no letter of it.
+"""
+import argparse, collections, json, os, re, shutil
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BLANK = "□"
+TOL = (25, 35)          # a coordinate answer counts as the place when it is within this of the centre, in x and in y
+PAD = 6                 # a centre counts as inside a mark when it is inside its box widened by this
+TILE, STEP, ZOOM = 700, 600, 2
+
+
+def row_text(text_md, row):
+    """The typed text of one row of a reader's text.md (`r14 | M | 1:… 2:…`), tokens joined, numbers and strike marks
+    taken off; None if the row is not there."""
+    for l in open(text_md, encoding="utf-8"):
+        m = re.match(rf"r0*{row} \| \S+ \| (.*)$", l.rstrip("\n"))
+        if m:
+            return re.sub(r"(^| )\d+:", r"\1", m.group(1)).replace("~~", "").strip()
+    return None
+
+
+def skeleton(tex):
+    """(the text with every variable letter replaced by a numbered blank, [the letters in order]).  A variable letter is
+    a lower-case letter in a formula (between $ signs) that stands alone: no lower-case letter beside it, not part of a
+    command, not in a subscript or superscript."""
+    mask = list(tex); inmath = False; i = 0
+    while i < len(tex):                               # outside $…$ nothing is a place
+        if tex[i] == "$":
+            inmath = not inmath
+        elif not inmath:
+            mask[i] = " "
+        i += 1
+    if "$" not in tex:
+        mask = list(tex)
+    s = "".join(mask)
+    for m in re.finditer(r"\\[a-zA-Z]+", s):          # commands
+        mask[m.start():m.end()] = "\\" * (m.end() - m.start())
+    s = "".join(mask)
+    for m in re.finditer(r"[_^](\{[^{}]*\}|[^{])", s):    # subscripts and superscripts
+        mask[m.start():m.end()] = "_" * (m.end() - m.start())
+    s = "".join(mask)
+    places = [m.start() for m in re.finditer(r"(?<![a-z\\_])[a-z](?![a-z])", s)]
+    out = []; last = 0
+    for k, p in enumerate(places, 1):
+        out.append(tex[last:p]); out.append(f"{BLANK}{k}"); last = p + 1
+    out.append(tex[last:])
+    return "".join(out), [tex[p] for p in places]
+
+
+def components(gray, box, line=60):
+    """Connected pieces of ink of letter size in box (x0, y0, x1, y1) of a grey page image, ruled and other long
+    straight lines taken out first: [(x, y, w, h)] in page coordinates, from left to right."""
+    import cv2, numpy as np
+    x0, y0, x1, y1 = box; crop = gray[y0:y1, x0:x1]
+    bw = cv2.threshold(crop, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)[1]
+    hl = cv2.morphologyEx(bw, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (line, 1)))
+    vl = cv2.morphologyEx(bw, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (1, line)))
+    bw = cv2.subtract(bw, cv2.dilate(cv2.bitwise_or(hl, vl), np.ones((3, 3), np.uint8)))
+    n, _, st, _ = cv2.connectedComponentsWithStats(bw, connectivity=8)
+    out = [(int(st[i][0]) + x0, int(st[i][1]) + y0, int(st[i][2]), int(st[i][3])) for i in range(1, n)
+           if st[i][4] >= 30 and 12 <= st[i][3] <= 120 and 6 <= st[i][2] <= 130]
+    return sorted(out)
+
+
+def band(lines_json, row, size, above=50, below=50):
+    """The strip of the page that holds a row: the whole width, the row's stored box widened above and below."""
+    b = next(l["bbox"] for l in json.load(open(lines_json))["lines"] if int(l["line"]) == row and l.get("bbox"))
+    return (0, max(0, b[1] - above), size[0], min(size[1], b[3] + below)), (b[1], b[3])
+
+
+def tiles(width):
+    xs = list(range(0, max(1, width - TILE + STEP), STEP))
+    return [(min(x, max(0, width - TILE)), min(x, max(0, width - TILE)) + min(TILE, width)) for x in xs]
+
+
+def draw_tile(img, box, marks, with_marks):
+    """One tile at ZOOM, rulers in page coordinates on the top and left edge; marks as thin numbered boxes."""
+    from PIL import Image, ImageDraw, ImageFont
+    x0, y0, x1, y1 = box; M = 46
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 15)
+    small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 13)
+    crop = img.crop(box).convert("RGB").resize(((x1 - x0) * ZOOM, (y1 - y0) * ZOOM), Image.LANCZOS)
+    out = Image.new("RGB", (crop.width + M, crop.height + M), "white"); out.paste(crop, (M, M)); d = ImageDraw.Draw(out)
+    for x in range(-(-x0 // 10) * 10, x1, 10):
+        px = M + (x - x0) * ZOOM; big = x % 50 == 0
+        d.line((px, M - (12 if big else 5), px, M), fill="black")
+        if big:
+            d.text((px - 14, 2), str(x), fill="black", font=small)
+            if not with_marks:
+                d.line((px, M, px, out.height), fill=(205, 225, 245))
+    for y in range(-(-y0 // 10) * 10, y1, 10):
+        py = M + (y - y0) * ZOOM; big = y % 50 == 0
+        d.line((M - (12 if big else 5), py, M, py), fill="black")
+        if big:
+            d.text((2, py - 7), str(y), fill="black", font=small)
+            if not with_marks:
+                d.line((M, py, out.width, py), fill=(205, 225, 245))
+    if with_marks:
+        for k, (x, y, w, h) in marks:
+            if x + w < x0 or x > x1:
+                continue
+            col = ((200, 0, 0), (0, 70, 200), (0, 130, 40))[k % 3]
+            a, b = M + (x - x0) * ZOOM - 2, M + (y - y0) * ZOOM - 2; c, e = a + w * ZOOM + 4, b + h * ZOOM + 4
+            d.rectangle((a, b, c, e), outline=col, width=1)
+            ty = b - 17 if k % 2 else e + 1
+            d.text((a, ty), str(k), fill=col, font=font)
+    return out
+
+
+def cmd_build(a):
+    from PIL import Image
+    import cv2
+    pages = json.load(open(a.pages)); os.makedirs(a.dest, exist_ok=False); host = []; names = a.locators.split(",")
+    for n in names:
+        os.makedirs(f"{a.dest}/{n}")
+        shutil.copy(f"{HERE}/config/letter_locate.md", f"{a.dest}/{n}/TASK.md")
+    md = ["# The rows", ""]
+    for pg in pages:
+        img = Image.open(os.path.join(HERE, pg["image"])); gray = cv2.imread(os.path.join(HERE, pg["image"]), cv2.IMREAD_GRAYSCALE)
+        for row in pg["rows"]:
+            tex = row_text(os.path.join(HERE, pg["text"]), row)
+            if tex is None:
+                raise SystemExit(f"{pg['page']} r{row}: no typed row")
+            sk, letters = skeleton(tex)
+            if not letters:
+                continue
+            box, (ry0, ry1) = band(os.path.join(HERE, pg["lines"]), row, img.size)
+            marks = list(enumerate(components(gray, box), 1)); tag = f"{pg['page']}_r{row:02d}"; ts = tiles(img.size[0])
+            for t, (tx0, tx1) in enumerate(ts, 1):
+                for n in names:
+                    draw_tile(img, (tx0, box[1], tx1, box[3]), marks, True).save(f"{a.dest}/{n}/{tag}_t{t}.png")
+                    draw_tile(img, (tx0, box[1], tx1, box[3]), marks, False).save(f"{a.dest}/{n}/{tag}_t{t}_plain.png")
+            host.append(dict(page=pg["page"], row=row, tag=tag, box=box, blanks=len(letters), letters=letters, marks={str(k): m for k, m in marks}))
+            md += [f"## {tag}", "", f"Skeleton, {len(letters)} blanks:", "", f"    {sk}", "",
+                   f"Tiles: " + ", ".join(f"`{tag}_t{t}.png` (x {x0} to {x1})" for t, (x0, x1) in enumerate(ts, 1)) + "; each also as `…_plain.png` without marks.",
+                   f"The row's own ink lies between about y = {ry0} and y = {ry1}; the tiles show more above and below, which belongs to the neighbouring rows.  {len(marks)} marks.", ""]
+    for n in names:
+        open(f"{a.dest}/{n}/rows.md", "w", encoding="utf-8").write("\n".join(md) + "\n")
+    json.dump(host, open(f"{a.dest}/host-only.json", "w"), indent=1)
+    print(f"rows: {len(host)}; blanks: {sum(h['blanks'] for h in host)}; marks: {sum(len(h['marks']) for h in host)}; locators: {len(names)}; tiles a row: {len(tiles(img.size[0]))}")
+
+
+def read_places(path, host):
+    """{(tag, blank): ("mark", k) | ("xy", x, y) | ("none",)}; a blank named twice, or with an unknown mark, is none."""
+    blanks = {(h["tag"], b) for h in host for b in range(1, h["blanks"] + 1)}; marks = {h["tag"]: h["marks"] for h in host}
+    out = {}; seen = collections.Counter()
+    if os.path.exists(path):
+        for l in open(path, encoding="utf-8", errors="replace"):
+            c = [x.strip() for x in l.rstrip("\n").split("\t")]
+            if len(c) < 3 or not c[1].lstrip(BLANK).isdigit():
+                continue
+            k = (c[0].strip("`"), int(c[1].lstrip(BLANK)))
+            if k not in blanks:
+                continue
+            seen[k] += 1
+            if c[2].isdigit() and c[2] in marks[k[0]]:
+                out[k] = ("mark", int(c[2]))
+            elif len(c) >= 5 and re.fullmatch(r"\d+(\.\d+)?", c[3]) and re.fullmatch(r"\d+(\.\d+)?", c[4]):
+                out[k] = ("xy", float(c[3]), float(c[4]))
+            else:
+                out[k] = ("none",)
+    return {k: (out.get(k, ("none",)) if seen[k] <= 1 else ("none",)) for k in sorted(blanks)}
+
+
+def point(ans, marks):
+    """The place an answer names, as (x, y, box or None): a mark's box with the middle of its upper part, or the point given."""
+    if ans[0] == "mark":
+        x, y, w, h = marks[str(ans[1])]
+        return (x + w / 2, y + min(h, 30) / 2, (x, y, w, h))
+    if ans[0] == "xy":
+        return (ans[1], ans[2], None)
+    return None
+
+
+def holds(p, x, y):
+    """Does the answer p name the place whose centre is (x, y)?"""
+    if p is None:
+        return False
+    if p[2]:
+        bx, by, w, h = p[2]
+        return bx - PAD <= x <= bx + w + PAD and by - PAD <= y <= by + h + PAD
+    return abs(p[0] - x) <= TOL[0] and abs(p[1] - y) <= TOL[1]
+
+
+def same(p, q):
+    """Do two answers name the same place?"""
+    if p is None or q is None:
+        return False
+    if p[2] and q[2]:
+        return p[2] == q[2]
+    return holds(p, q[0], q[1]) if p[2] else (holds(q, p[0], p[1]) if q[2] else abs(p[0] - q[0]) <= TOL[0] and abs(p[1] - q[1]) <= TOL[1])
+
+
+def cmd_score(a):
+    host = json.load(open(f"{a.dest}/host-only.json")); marks = {h["tag"]: h["marks"] for h in host}
+    names = sorted(n for n in os.listdir(a.dest) if os.path.isdir(f"{a.dest}/{n}"))
+    ans = {n: read_places(f"{a.dest}/{n}/places.tsv", host) for n in names}
+    pts = {n: {k: point(v, marks[k[0]]) for k, v in ans[n].items()} for n in names}
+    truth = {}
+    if a.truth:
+        for t in json.load(open(a.truth)):
+            truth[(f"{t['page']}_r{t['row']:02d}", t["blank"])] = (t["x"], t["y"])
+    T = collections.OrderedDict(); keys = sorted(ans[names[0]])
+    T["blanks"] = len(keys); T["blanks with a centre placed by hand"] = sum(k in truth for k in keys)
+    for n in names:
+        kinds = collections.Counter(v[0] for v in ans[n].values())
+        T[f"{n}: answers by mark / by coordinates / none"] = f"{kinds['mark']} / {kinds['xy']} / {kinds['none']}"
+        T[f"{n}: one mark given to two blanks of a row"] = sum(c > 1 for c in collections.Counter((k[0], v[1]) for k, v in ans[n].items() if v[0] == "mark").values())
+        if truth:
+            T[f"{n}: places with a hand-placed centre that it names"] = f"{sum(holds(pts[n][k], *truth[k]) for k in keys if k in truth)} of {sum(k in truth for k in keys)}"
+    if len(names) >= 2:
+        n1, n2 = names[:2]; agree = [k for k in keys if same(pts[n1][k], pts[n2][k])]
+        T["the two agree on a place"] = f"{len(agree)} of {len(keys)}"
+        if truth:
+            at = [k for k in agree if k in truth]
+            T["agreed places with a hand-placed centre"] = len(at)
+            T["  of these, the agreed place is the hand-placed one"] = sum(holds(pts[n1][k], *truth[k]) and holds(pts[n2][k], *truth[k]) for k in at)
+            T["  of these, it is another place"] = sum(not (holds(pts[n1][k], *truth[k]) and holds(pts[n2][k], *truth[k])) for k in at)
+            T["hand-placed centres on which the two do not agree"] = sum(k in truth and k not in agree for k in keys)
+        json.dump(dict(agreed=[[k[0], k[1]] for k in agree]), open(f"{a.dest}/agreed.json", "w"))
+    for k, v in T.items():
+        print(f"{k}: {v}")
+    json.dump(T, open(f"{a.dest}/score.json", "w"), indent=1)
+
+
+def cmd_spec(a):
+    """A spec for letter_check.py from the places two locators agree on.  Labels are the typed letters; `use` is asked
+    for the places named in --asked (page_rNN<TAB>blank), hidden for every --hidden-th of the others in reading order,
+    shown for the rest."""
+    host = [h for h in json.load(open(f"{a.dest}/host-only.json")) if h["page"] == a.page]; marks = {h["tag"]: h["marks"] for h in host}
+    names = sorted(n for n in os.listdir(a.dest) if os.path.isdir(f"{a.dest}/{n}"))
+    ans = {n: read_places(f"{a.dest}/{n}/places.tsv", host) for n in names[:2]}
+    asked = set()
+    if a.asked:
+        for l in open(a.asked, encoding="utf-8"):
+            c = l.split()
+            if len(c) >= 2 and c[1].isdigit():
+                asked.add((c[0], int(c[1])))
+    classes = a.classes.split(","); places = []; n_other = 0; T = collections.Counter()
+    for h in host:
+        for b in range(1, h["blanks"] + 1):
+            k = (h["tag"], b); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names[:2])
+            if not same(p, q):
+                T["places left out: the locators do not agree"] += 1; continue
+            lab = h["letters"][b - 1]; x, y = (p[0], p[1]) if p[2] else ((q[0], q[1]) if q[2] else ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2))
+            if k in asked:
+                use, lab = "asked", None
+            elif lab not in classes:
+                T["places left out: typed letter outside the classes"] += 1; continue
+            else:
+                n_other += 1; use = "hidden" if a.hidden and n_other % a.hidden == 0 else "shown"
+            places.append(dict(row=h["row"], role=f"b{b:02d}", u=round(x), v=round(y), label=lab, use=use)); T[use] += 1
+    json.dump(dict(page=a.page, image=f"data/pages/{a.page}.png", origin=[0, 0], classes=classes, window=[90, 120, 45],
+                   note="centres: scripts/letter_locate.py, the places on which two locators who saw no letter of the formula agree; labels of the shown and hidden places: the typed letters",
+                   places=places), open(a.out, "w"), indent=1)
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("build"); p.add_argument("pages"); p.add_argument("dest"); p.add_argument("--locators", default="opus,sonnet"); p.set_defaults(f=cmd_build)
+    p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--truth"); p.set_defaults(f=cmd_score)
+    p = sub.add_parser("spec"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--page", required=True); p.add_argument("--classes", required=True)
+    p.add_argument("--asked"); p.add_argument("--hidden", type=int, default=3); p.set_defaults(f=cmd_spec)
+    a = ap.parse_args(); a.f(a)
+
+
+if __name__ == "__main__":
+    main()

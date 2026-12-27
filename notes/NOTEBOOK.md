@@ -18655,3 +18655,38 @@ since the second slice of H70 only).
 reason is on the page and not in the readers: the page leaves open what the line claims.  What it left is a
 table of where two refereed answers part and which of the marked steps hold, which is what a human editor
 needs first.  Kept as a tool (`decide`), not as a stage of the loop: a stage needs more than one case.
+
+## H76 registered: placing the letters of a formula without a hand, so that the blind letter check can run anywhere (27 Dec 2026, 03:48 UTC)
+
+*Why.*  Stage 8e (judges who see single letters and no formula) is the one step of the loop that goes back to
+the ink without the argument in the room, and it is adopted.  But both its runs (H71, H72) stand on centres that
+the other worker placed by hand on one page.  As long as a person must place every letter, the stage is not
+part of a pipeline.  The sweep's readers proposed no reading at all (no `changes.tsv` in 43 answers), so the
+return to the ink has to be started from the table: which letters does an outcome turn on, where are they.
+
+*What is built* (`scripts/letter_locate.py`, brief `config/letter_locate.md`, tests).
+`skeleton`: the typed row with every variable letter (a lower-case letter standing alone in a formula, not in
+a subscript) replaced by a numbered blank.  `components`: connected pieces of ink of letter size in the strip
+of a row, ruled lines taken out, each drawn as a numbered box (a mark) on tiles enlarged twice with rulers in
+page coordinates.  A *locator* sees skeleton and tiles and says for each blank which mark holds the letter, or
+gives coordinates, or says it cannot find the place.  It is told no letter and names none.  Two locators (Opus,
+Sonnet) work alone; a place counts as placed where both name the same place (same mark, or within 25 by 35
+pixels).  `spec` turns the agreed places into a spec for `letter_check.py`.
+Before any agent: of the 25 hand-placed centres of page 122, 22 lie inside a mark of letter size (three do not:
+the rows there are struck through and the stroke joins letters); on page 123, 14 of 14 (this count was made to
+see that their centres fit my page image, and is all I know of that page's marks).
+
+*Truth.*  `scripts/letter_locate_truth.py`: the other worker's centres (`advice/adviser/81-cuts/positions81.py`,
+parsed as data), 25 on page 122 (rows 11, 13, 14, 15, all struck through) and 14 on page 123 (rows 9, 10, 11,
+plain rows), with my table of which blank each of their names is.
+
+*Design.*  Page 122 is the development page: two locators; after it I may change the brief or the marks, and say
+so.  Page 123 is run once, with what stands then, two locators.
+*Rule, on page 123.*  The placing is adopted for stage 8e if the two locators agree on at least 11 of the 14
+hand-placed places and no agreed place is another place than the hand-placed one.  An agreed place that is wrong
+means the step cannot run unattended, whatever the rest.
+*Expectation.*  Page 123: 12 of 14 agreed and right, none agreed and wrong.  Page 122: fewer, about 15 of 25,
+with coordinates where the stroke joins the letters.  I am not sure of either: nobody here has asked a model to
+choose among numbered boxes in this hand.
+*Cost.*  Four runs, two at a time, about a quarter of a million tokens.  Both pages are development pages of
+1929/30; no reserved page is touched.
