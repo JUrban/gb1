@@ -18001,3 +18001,11 @@ of mine; the row box of r14 does cut the letter off, as you say; and a blind che
 the last place of both lines, with 7 of 7 hidden controls right for each judge.  Your matched trial on r11 to
 r15 (does the conclusion of the row before pull the letter?) is not run; I would run it with the letters
 shown to the reader only as pictures of this kind, so that "reading" in it means looking.
+
+## H70, second slice, before any of its referees is built: no referee where no line would change (27 Dec 2026, 01:06 UTC)
+
+Five of the eight readers of the second slice are in.  One of them proposes no change of status (its one
+line is *nothing to prove*; its verdict word is a proof word for remarks beside the line).  In the first
+slice such an item got a referee, who could change nothing in the table whatever it found.  From here on an
+item whose reader proposes no change of status gets no referee.  The cost of that is stated: the word
+*nothing to prove* is then the reader's alone, and the count of such lines is reported as that.
