@@ -53,7 +53,7 @@ README = """# The scholar loop: what its readers wrote
 
 Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
 stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
-`notes/NOTEBOOK.md`, entries H35 to H73.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+`notes/NOTEBOOK.md`, entries H35 to H74.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
 tokens, sources).
 
     ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
@@ -109,7 +109,8 @@ tokens, sources).
     laid_down/             H73, H73b (by scripts/scholar_publish_noproof.py): what the page does with a line (laid down,
                            or claimed), asked blind of an Opus and of a Sonnet referee for the lines a sweep reader
                            called "nothing to prove", with hidden controls: the lines as given, both answers,
-                           key.tsv, the counts, results_amended.tsv (the table with the status "laid down by the page")
+                           key.tsv, the counts, results_amended.tsv (the latest table: with the status "laid down by the page"
+                           and, for 1927, "stated, proved by a reader in a narrower form" of H74)
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 

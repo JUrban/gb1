@@ -48,7 +48,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 | Can the results a table still carries without a proof be settled, with the cheaper model as reader and the dearer one as referee? | Sonnet readers on every such line of the three manuscripts (80 lines in 40 items): 43 come back with a proof, 2 refuted, 34 as *nothing to prove* (an axiom, a definition, a rule), 1 not reached; 401 checks pass on my rerun, none fails.  An Opus referee on each of the 33 items with a proof: 18 *stand*, 14 *stand with a gap*, 1 *does not stand*; 5 say the statement proved is the page's only in part.  37 lines change status.  Left without a proof: 2 lines of 1929/30, 31 of 1927, 10 of 1934; 34 of these 43 are nothing to prove. | H70 |
 | Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
-| Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  Still without a proof and without that status: none in 1929/30, 13 in 1927, 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b |
+| Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  With a status of their own for the seven lines of 1927 whose refereed proof covers less than the line (H74), still *tested only* or *not checked*: none in 1929/30, 6 in 1927, 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b, H74 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
@@ -1008,7 +1008,13 @@ three of the four controls of 1929/30 laid down for Sonnet as well, at least 26 
 **Adopted in the second form**: a line is entered as *laid down by the page* when two blind referees of two
 models say so, the first with a certainty of 80 or more, in a folder where they part on one control at most.
 *What it shows about the tables.*  The 14 lines that remain are the real debt: seven proved in a restricted
-form, one of a failed item, one not reached, five held here.  And the four controls show that the debt was
+form, one of a failed item, one not reached, five held here.  The seven have since got a status of their own
+(H74, no reader: `nextscore --page-only --narrow`): *stated, proved by a reader in a narrower form*, with the
+item and the way to the referee's report in the last column.  Scored again, the table of 1927 differs from the
+stored one in these seven lines and in no other.  It now reads: 82 proved on the page, 23 with a repair, 86
+proof supplied by a reader, 7 proved in a narrower form, 18 laid down, 11 fail as written, 4 left open, 6
+*tested only* or *not checked* (four of the lines held here, the line of the failed item, the line not
+reached).  And the four controls show that the debt was
 never the right count: lines that the page lays down stand among the 244 lines with a *proof supplied by a
 reader* as well, and nothing in the table tells them apart.  A column "what the page does" for every line
 would cost about 3,900 tokens of each model a line by this run (58 lines; the three tables have 727); it has
@@ -1077,7 +1083,7 @@ scholar_loop.py sweeplist RES LIST --amended NEXT/results_amended.tsv,ARGUE/resu
 scholar_loop.py nextturn LIST SWEEP --ledgers LED --sections c --broad 12 --maxunits 2 --prefix u    # brief scholar_next.md; readers also hand in lines.tsv
 scholar_loop.py sweepscore SWEEP                                      # the readers' words, by line
 scholar_loop.py referee SWEEP SREF --brief scholar_referee2.md --lines   # a referee where a line has a proof or refutation word and a proposed status
-scholar_loop.py refscore SREF --rerun ; scholar_loop.py nextscore SWEEP --rerun --amend LIST --referee SREF --lines --page-only [--scope FILE]
+scholar_loop.py refscore SREF --rerun ; scholar_loop.py nextscore SWEEP --rerun --amend LIST --referee SREF --lines --page-only [--narrow] [--scope FILE]
 python scripts/scholar_publish_sweep.py SWEEP DEST --manuscript MS --entry H70 --model sonnet --tokens T.json --list LIST --referee opus=SREF=opus
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
 python scripts/letter_check.py build SPEC.json DEST --judges opus,sonnet --seed N ; python scripts/letter_check.py score DEST
@@ -1284,7 +1290,9 @@ referees are a seventh of that and produce the only proofs that anyone but their
   claimed without a proof" as a column of its own, set blind, beside the status.
 * **The table cannot carry a corrected statement** (H70).  Where a proof covers a restricted class, or the
   wording of the line fails while the page's own formula holds, there is only the status and, since H70, a
-  scope sentence in the source column.  Seven lines of 1927 are held for that reason.
+  scope sentence in the source column.  Seven lines of 1927 were held for that reason; since H74 they carry
+  the status *stated, proved by a reader in a narrower form* and a pointer to the referee's report, which is
+  where the narrower statement must still be looked up.
 * **An outcome can turn on a sign nobody was asked about** (H70, H71).  On page 122 reader and referee both
   named the alternative reading and neither looked at the letter that decides it.  The brief asks for the
   readings "at stake"; it should ask for every sign the outcome turns on, and stage 8e should check them.
@@ -1345,8 +1353,8 @@ Not prepared, in the order I would take them (each needs its registration first)
    The program exists since their note 83 (`letters_open` in the checker); what it can and cannot name is
    in the section on stage 8e.
 2. *A column for a corrected statement* in the table of stage 7, so that the seven lines of 1927 proved in
-   a restricted form can be entered as what they are; and the column "what the page does" of stage 8f for
-   all lines, not for 58.
+   a narrower form say what was proved and not only where to read it; and the column "what the page does" of
+   stage 8f for all lines, not for 58.
 3. *The mender on the item of 1927 that two models decided two ways*, with both referees' tables.
 4. *Mending the argued answers* of 1929/30 (9 marks in 5 answers) and 1934 (17 marks in 4 answers), as was
    done for 1927 in H65.

@@ -18570,3 +18570,17 @@ same status.
 entered and the cause is found first.
 *What it does not do.*  The table still cannot say *what* the narrower statement is; that stands in the
 referee's report, and the column for it is still wanted (report, section 7).
+
+## H74 result: seven lines of 1927 entered as proved in a narrower form; the check holds (27 Dec 2026, 03:24 UTC)
+
+`nextscore next1927 --rerun --amend list1927 --referee ref1927 --lines --page-only --narrow`: the 21
+amendments of the sweep as before (242 checks pass on the rerun, none fails), and 7 lines entered with the new
+status (6 from *tested only*, 1 from *not checked*): R084, R088, R101, R103, R147, R148, R208.  Compared line
+by line with the stored table: these seven differ and no other; the first nine columns are the same everywhere.
+Expectation met (seven; none elsewhere, since no referee of 1929/30 or 1934 said "in part").
+The latest table of 1927 (with stage 8f on top, `annotations/scholar_loop/ms1927/laid_down/results_amended.tsv`):
+82 proved on the page, 23 with a repair, 86 proof supplied by a reader, 7 proved in a narrower form, 18 laid
+down, 11 fail as written, 4 left open, 5 tested only, 1 not checked.  The six open lines: R026 (the item two
+models decided two ways), R106 (not reached), R037, R062, R155, R164 (laid down for both blind referees, the
+Opus certainty under 80).
+Over the three tables, 727 lines: 7 are still *tested only* or *not checked* (0, 6, 1).
