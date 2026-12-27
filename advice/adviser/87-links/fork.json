@@ -1,0 +1,107 @@
+{
+  "valid_over_125_triples": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "II1",
+    "II2",
+    "II3",
+    "III1 circle",
+    "III1 vee",
+    "III2 circle",
+    "III2 vee",
+    "III3 vee",
+    "IV1",
+    "IV2",
+    "IV3"
+  ],
+  "circle_regular_target_instances": 100,
+  "circle_elimination_failures_unrestricted": [
+    [
+      "0",
+      "U",
+      "U"
+    ],
+    [
+      "L",
+      "R",
+      "U"
+    ],
+    [
+      "L",
+      "U",
+      "U"
+    ],
+    [
+      "R",
+      "L",
+      "U"
+    ],
+    [
+      "R",
+      "U",
+      "U"
+    ],
+    [
+      "U",
+      "0",
+      "U"
+    ],
+    [
+      "U",
+      "L",
+      "U"
+    ],
+    [
+      "U",
+      "R",
+      "U"
+    ],
+    [
+      "U",
+      "U",
+      "U"
+    ]
+  ],
+  "failures_regular_atomic_assignments": {
+    "18": [],
+    "19": [
+      [
+        "L",
+        "R"
+      ],
+      [
+        "R",
+        "L"
+      ]
+    ],
+    "20_detachment": [
+      [
+        "L",
+        "0"
+      ],
+      [
+        "L",
+        "R"
+      ],
+      [
+        "R",
+        "0"
+      ],
+      [
+        "R",
+        "L"
+      ]
+    ]
+  },
+  "row20_at_L_0": {
+    "A": "L",
+    "B": "0",
+    "A->B": "R",
+    "premise": "1",
+    "conclusion": "U"
+  },
+  "literal_IV3_at_1_1_0": "0",
+  "double_negation_elimination_at_U": "U"
+}

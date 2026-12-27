@@ -1,0 +1,151 @@
+{
+  "previous_height": 2800,
+  "wholly_below": 8,
+  "crossing": 5,
+  "ink_below": 12345,
+  "parts": [
+    {
+      "box": [
+        818,
+        2672,
+        240,
+        166
+      ],
+      "pixels": 8281,
+      "below": 2789,
+      "whole": false
+    },
+    {
+      "box": [
+        477,
+        2720,
+        176,
+        96
+      ],
+      "pixels": 2323,
+      "below": 526,
+      "whole": false
+    },
+    {
+      "box": [
+        1201,
+        2760,
+        88,
+        52
+      ],
+      "pixels": 1534,
+      "below": 393,
+      "whole": false
+    },
+    {
+      "box": [
+        1295,
+        2767,
+        101,
+        67
+      ],
+      "pixels": 2214,
+      "below": 1143,
+      "whole": false
+    },
+    {
+      "box": [
+        1034,
+        2775,
+        102,
+        75
+      ],
+      "pixels": 2883,
+      "below": 2052,
+      "whole": false
+    },
+    {
+      "box": [
+        582,
+        2801,
+        25,
+        24
+      ],
+      "pixels": 378,
+      "below": 378,
+      "whole": true
+    },
+    {
+      "box": [
+        1418,
+        2801,
+        11,
+        9
+      ],
+      "pixels": 72,
+      "below": 72,
+      "whole": true
+    },
+    {
+      "box": [
+        500,
+        2802,
+        59,
+        56
+      ],
+      "pixels": 1381,
+      "below": 1381,
+      "whole": true
+    },
+    {
+      "box": [
+        684,
+        2806,
+        85,
+        37
+      ],
+      "pixels": 966,
+      "below": 966,
+      "whole": true
+    },
+    {
+      "box": [
+        437,
+        2809,
+        54,
+        42
+      ],
+      "pixels": 1183,
+      "below": 1183,
+      "whole": true
+    },
+    {
+      "box": [
+        638,
+        2809,
+        30,
+        41
+      ],
+      "pixels": 461,
+      "below": 461,
+      "whole": true
+    },
+    {
+      "box": [
+        374,
+        2827,
+        30,
+        26
+      ],
+      "pixels": 418,
+      "below": 418,
+      "whole": true
+    },
+    {
+      "box": [
+        464,
+        2848,
+        34,
+        28
+      ],
+      "pixels": 583,
+      "below": 583,
+      "whole": true
+    }
+  ]
+}
