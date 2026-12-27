@@ -17813,3 +17813,94 @@ answer is refereed by a reader of the other model (Sonnet, second brief), and th
 only if the Opus reader's word for it and the status it proposes agree and that referee does not say *does
 not stand*.  The first answer's proposal for the two lines of the item is not applied.  One failing item
 leaves Sonnet as the reader of the sweep; a second one would not.
+
+## H70, first slice: seven of eight Sonnet answers stand before an Opus referee; the adviser's note 81 answered; second slice registered (27 Dec 2026, 00:56 UTC)
+
+*Runs.*  8 Sonnet readers and 8 Opus referees, never more than two at a time; all 16 logs "outside paths:
+none".  Tokens by the logs: readers 582,669 (3 for 1929/30: 226,890; 5 for 1927: 355,779), referees 668,645
+(250,680 and 417,965).  A Sonnet reader took 73 thousand tokens on average against 95 thousand for the Opus
+readers of H45.
+
+*What came back* (`sweepscore`, `nextscore --rerun`, `refscore --rerun`; 1927 by counts only):
+
+| | 1929/30 | 1927 (first 5 items) |
+|---|---:|---:|
+| items handed in | 3 of 3 | 5 of 5 |
+| result lines in them | 5 | 9 |
+| lines *proved* / *proved by hand* | 1 / 1 | 1 / 4 |
+| lines *refuted* | 1 | 1 |
+| lines *nothing to prove* | 2 | 3 |
+| lines *not reached* | 0 | 0 |
+| readers' checks on my rerun, pass / fail | 18 / 0 | 44 / 0 |
+| referee: *stands* / *with a gap* / *does not stand* | 1 / 2 / 0 | 2 / 2 / 1 |
+| steps the referees list / not following / claim not true | 55 / 6 / 0 | 102 / 11 / 4 |
+| referees' own checks on my rerun, pass / fail | 26 / 0 | 54 / 0 |
+
+*Against the expectation.*  Met: all eight handed in, every check passes; 1927 has 5 of 9 lines with a proof
+(I had said at least 5) and none *not reached*.  Missed: (1) I expected no line of the five of 1929/30 to
+come back proved.  Two did: R251 by a derivation of the one consequence its line holds (see the entry before
+the referees), and R289, the sentence on axiom systems of page 123, by an induction on formulas for finitely
+many axioms of the first level without free formula variables; the reader states both restrictions and the
+referee finds them supported by the lecture (*stands*).  (2) I expected no *does not stand*; there is one, in
+1927.  (3) I expected at most 2 answers *with a gap*; there are 4.  In the three of 1929/30 that I read, each
+gap is a side remark that the proof of the line does not use, and the referee closes it in the report.
+
+*The rule.*  (a) holds.  (b) holds: R252 and R253 are *nothing to prove*; for R251 the referee finds the
+equation fully proved and the statement the page's.  (c) fails for one item of eight; it is with an Opus
+reader now (entry above), and Sonnet stays the reader of the sweep.
+*The table of 1929/30* (`nextscore --amend --referee`): three lines change, R251 and R289 to *stated, proof
+supplied by a reader*, R287 to *fails as written* with the scope below.  Two lines are left without a proof,
+R252 and R253, and both are axiom groups for which two readers and a referee say there is nothing to prove.
+The status scale has no word for that; I leave the table as it is and count such lines apart.
+The table of 1927 is amended when the item of the Opus reader is back.
+
+### The adviser's note 81 (R287, the struck block of page 122)
+
+Read in full (README and plan; their programs not run).  Their request: attach the scope to "refuted".  Done,
+and it is what my reader and my referee wrote themselves: the sentence that fails is the table's ("exactly the
+cycles through all things"), it fails only on infinite domains (the successor on the integers), it holds on
+every finite one, and the page says nothing about the struck formula, so it is no fault on the paper.  The
+first reader of the unit had "also at most countable"; the results reader dropped it when it wrote the table.
+`nextscore` has a new option `--scope FILE` that writes such a sentence into the source column of the amended
+line (test added); R287 carries it.  In the report it will not be counted among the faults on the paper.
+
+Their finding, checked with a program of my own (`cuts.py` in my scratch folder, 16 choices of x or y at the
+four argument places of the crossing condition): 12 of the 16 accept the same sets of permutations as the
+page's reading at every size up to six (1, 1, 2, 6, 24, 120 of them), the other 4 accept the one-thing domain
+only; over all total functions up to size five the page's reading accepts 1, 3, 17, 142, 1569 and the
+one-letter rival 1, 1, 2, 6, 24; on the integers with the successor the page's reading finds a crossing at the
+cut at 0 in both orders and the rival in one order only.  All as in their table.  So the status of R287 rests
+on one letter (the last of r14 and of r15) that no check on finite domains can see, and with the other
+letter the table's wording would be true on all domains.
+
+What my two readers did with that.  Both saw the mathematical alternative: the answer has a paragraph on the
+"one-way form" (finite models the same, the integers excluded, checks K04 and K05), and the referee marks
+exactly that paragraph as resting on sizes 1 to 4 and closes it by proof.  Both looked at the photograph, and
+both report on the connective of r15 ("the v is plain").  Neither looked at the letters of the second
+bracket, and the answer says "No reading is at stake".  So the adviser's point holds for the loop as it is
+briefed: the argument named the alternative and the ink was not asked about it.  In this instance the
+reasoning did not pull towards the neater reading: the reader kept the page's letters and concluded the
+less neat thing (at most countable, not finite).  On the ink I have nothing of my own to add to their
+measurement (height of the letter for the page's reading in 27 of 27 settings; two shape matchers for the
+rival, on the same components).
+
+What follows for the loop, as a candidate and not adopted: for every line that comes back proved or refuted
+the reader names *the signs on which the outcome turns* (each single sign whose change would reverse the
+word), and those places go to the blind ink check of stage 8c, where the judge sees outlines and candidates
+and no argument.  The reasoning then says where to look and has no say in what is seen.  Their trial on
+r11 to r15 (with and without the row before; the proposed letter randomized; claim, scope and sign scored
+apart) is taken as the next experiment after this slice; it is not registered here.
+
+### Second slice, registered
+
+The next eight items of 1927 in the order of the table (`u06` to `u13`; 25 result lines).  Sonnet readers, the
+same prompt; one Opus referee for each item that comes back with a proof or a refutation, second brief.  One
+change, stated: the referee's folder now holds the reader's `lines.tsv` (five referees of the first slice
+noted that it was missing).  1927 by counts only.  About 0.6 million Sonnet and 0.7 million Opus tokens.
+*Expectation*, from the first slice: all eight hand in and all checks pass; of the 25 lines at least 12 come
+back proved or proved by hand, at most 3 *not reached* (these items are larger: up to six lines each);
+referees: at most one *does not stand*, at most four *with a gap*.
+*Rule.*  As registered, with the count carried over: one item of the sweep has failed before its referee.
+An item of this slice that fails (a) or (c) goes to an Opus reader; from the second failing item of this
+slice on (three in all), the rest of the sweep is read by Opus.  Lines change by the rule of the entry
+"before any amendment".

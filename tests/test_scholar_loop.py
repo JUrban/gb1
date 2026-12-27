@@ -458,3 +458,10 @@ def test_the_status_of_a_line_is_the_last_amendment_and_the_sweep_lists_what_is_
     assert SL.sweep_items(first, now) == [("c01", [4, 5], ["R002"]), ("c02", [7, 8], ["R003", "R004"])]
     assert SL.sweep_items(first, now, per_item=1)[1:] == [("c02", [7], ["R003"]), ("c02", [8], ["R004"])]
     assert SL.next_pages("1. Unit c02, pages 7, 8: the results R003, R004 stand") == [7, 8]
+
+
+def test_scope_notes_are_read_by_result_line_and_other_lines_are_left_out():
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "scope.tsv")
+        open(f, "w", encoding="utf-8").write("# a comment\nR287\tthe wording that fails is   the table's\nR300\t\nnot a line\tx\n")
+        assert SL.scope_notes(f) == {"R287": "the wording that fails is the table's"}

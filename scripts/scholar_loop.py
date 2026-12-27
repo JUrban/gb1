@@ -1560,7 +1560,7 @@ def main():
     p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true")
     p.add_argument("--search", help="a rows file made by `searchcorpus`: the folder gets tools/search.py and tools/lecture_rows.tsv"); p.add_argument("--brief", help="another brief of config/ as TASK.md"); p.set_defaults(f=cmd_nextturn)
     p = sub.add_parser("searchcorpus"); p.add_argument("ledgers"); p.add_argument("out"); p.add_argument("--reserved", default=""); p.set_defaults(f=cmd_searchcorpus)
-    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--scope", help="a file of lines `R287<TAB>sentence`: added to the source column of an amended line"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
@@ -2195,9 +2195,12 @@ def cmd_nextscore(a):
                     new[i] = (st, f"{e['reader']} ({e['verdict']})" + (f"; referee: {ref[e['reader']][0]}, the statement is the page's: {ref[e['reader']][1]}" if a.referee else ""))
                     if a.referee:
                         T[f"amendment applied, the referee: {ref[e['reader']][0]}"] += 1
+        scope = scope_notes(a.scope) if getattr(a, "scope", None) else {}       # what a new status is a statement about (the adviser's note 81)
         with open(f"{a.dest}/results_amended.tsv", "w", encoding="utf-8") as f:
             for r in rows:
                 st, by = new.get(r[0].strip(), ("-", "-")) if len(r) >= 7 else ("-", "-")
+                if st != "-" and r[0].strip() in scope:
+                    by += "; scope: " + scope[r[0].strip()]; T["amended lines that carry a scope note"] += 1
                 f.write("\t".join(r + [st, by]) + "\n")
     for e in each:
         e.pop("pairs")
@@ -2206,6 +2209,17 @@ def cmd_nextscore(a):
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(counts=dict(T), each=each), open(f"{a.dest}/nextscore.json", "w"), indent=1)
+
+
+def scope_notes(path):
+    """{result line: sentence} from a file of lines `R287<TAB>sentence`: what the new status of an amended line is a
+    statement about (the table's wording or the page's, which domains, which reading it rests on)."""
+    out = {}
+    for l in open(path, encoding="utf-8"):
+        c = l.rstrip("\n").split("\t")
+        if len(c) >= 2 and re.match(r"[RSX]\d+$", c[0].strip()) and c[1].strip():
+            out[c[0].strip()] = " ".join(c[1].split())
+    return out
 
 
 def cmd_referee(a):
@@ -2230,7 +2244,7 @@ def cmd_referee(a):
         for f in ("ITEM.md", "lecture_v3.md"):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copy(f"{src}/{f}", f"{d}/{f}")
-        for f in ("answer.md", "verdict.tsv", "changes.tsv", "steps.tsv"):
+        for f in ("answer.md", "verdict.tsv", "changes.tsv", "steps.tsv", "lines.tsv"):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copy(f"{src}/{f}", f"{d}/proof/{f}")
         shutil.copytree(f"{src}/checks", f"{d}/proof/checks", ignore=shutil.ignore_patterns("__pycache__"))
