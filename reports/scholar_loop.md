@@ -1118,8 +1118,9 @@ digit.  What the design still cannot exclude: a judge sees what stands next to t
 neighbour), and all the routes are one family of models.  For that there is now a sheet for a human reader
 with the 25 signs asked up to H81 and 12 hidden controls (`reports/human_check_letters/README.md`; the pictures are
 local); it waits for a reader who has not seen the answers.  Not yet within reach of the chain: the ledger's
-changes of German and Greek letters, indices and bars (table lines R028, R044, R045, R078, R089, R097, R156,
-R169).
+changes of German and Greek letters, indices and bars (table lines R028, R078, R089, R097, R169).  Three of
+this kind were asked in another way, as a mark in the row (next paragraphs): R044 (both readers typed the
+loop's letter), R045 (one of two), R156 (one of two).
 
 *The marks our own second pass left unread (H83).*  The loop also corrects our own layer.  The edition of the
 rows without transcription had 13 formula marks that nobody had typed, on 9 pages.  A ledger reader, who knew
@@ -1146,6 +1147,28 @@ the second pass (page 103 l15, page 106 l15; the loop has read the second, at ce
 changes the reader says the ink shows, four places left open; ten rows of nine pages):
 `annotations/scholar_loop/ms2930/second_pass_proposals.json`.  Block G of those pages lists them; they are not
 applied, since no reader without the argument has looked at the places.
+
+*The same places with the rows above and below, and marks put where nothing stands (H84).*  A second round
+mended the packet.  Each row came with the two typed rows above and below and a paragraph: that ink is
+accounted for, some marks stand where nothing is written, `nothing` is the answer there.  Hidden controls of
+two kinds: four rows with a typed formula taken out, and four rows with a mark put between two words where the
+second pass had found no formula.  Asked: the seven marks without a reading, and three single signs that the
+ledgers would change in rows of our second pass, shown as a mark.  Opus typed 4 of 4 formulas and answered
+`nothing` at 4 of 4 planted marks, Sonnet 3 of 4 and 4 of 4; so a reader who is told that a mark can stand for
+nothing does not invent a formula there, and does not miss one either.  At the marks: both answered `nothing`
+at three (two of the three at which both had typed a neighbour's formula in H83, and its neighbour on page
+47), which are taken out of the rows; both typed the same at one of the two uncounted marks (page 103: a
+formula in quotation marks, plain on the paper), printed as doubtful; three marks stay (page 28 l17, page 29
+l07, page 106 l15: at each the two describe the same ink and do not agree whether it is a sign or shorthand,
+or which letter).  At the three typed items: the Roman one of page 26 l30 was typed by both and is printed;
+at page 66 l23 both found nothing of the row's own, as the loop's reader had, and the doubtful formula is
+taken out (it is the insertion of l24, which H83 printed there); at page 67 l01 one reader typed the German A
+of the loop (table line R156) and the other the Latin a of the row, at two different places of the strip by
+their own coordinates, so the row stays.  Every expectation written down before the round was met.  Cost:
+234,628 tokens.  After both rounds, of the 15 marks: 2 printed, 7 printed as doubtful, 3 taken out, 3 left.
+Eight of the ledgers' proposals for our rows remain listed and not applied (four changes of words or
+insertions, four places left open).  The stage is ready for the two other manuscripts, whose readings leave
+30 marks (1927) and 50 (1934) unread; it has not been run there.
 
 ### Stage 8f: laid down, or claimed?  (H73)
 
@@ -1270,6 +1293,8 @@ python scripts/loop_marks.py                                           # what th
 python scripts/loop_marks.py packet data/unread_marks/NAME            # every unread mark and hidden controls, a folder a reader (brief config/unread_mark.md); pictures stay local
 python scripts/loop_marks.py score data/unread_marks/NAME             # hidden controls; the answers at the marks
 python scripts/loop_marks.py publish data/unread_marks/NAME           # what the edition prints at each mark -> annotations/gaps2930/unread_marks_blind.json; then build the pages
+#   second round (H84): packet … --context 2 --planted 4 --only NAMES --extra EXTRA.json (rows above and below; marks where nothing stands; typed items as marks);
+#   publish … --rule h84 --min-controls 3 --min-planted 3 --out annotations/gaps2930/unread_marks_blind_h84.json
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
 python scripts/letter_locate.py build PAGES.json LOC --locators opus,sonnet ; python scripts/letter_locate.py score LOC [--truth TRUTH.json]   # two locators (brief config/letter_locate.md)
 #   a page of PAGES.json: page, image, lines, text, rows; optional "capitals": true, "signs": {"\\&": "&", "\\lor": "∨", "0": "0"}, "texts": {row: text with ⟦c⟧ for a place named by hand}
@@ -1554,14 +1579,17 @@ The two judges are the evidence and stay two.
 * `annotations/scholar_loop/ms2930/unread_marks.json` (`scripts/loop_marks.py`, from the published ledgers):
   the formula marks that the edition's second pass left unread and a ledger reader read with the ink, 6 of the
   15 marks left in the edition (pages 18, 19, 28, 46, 66, 106); beside it `second_pass_proposals.json`, the
-  ledgers' other proposals for rows of the second pass (11, not applied; block G of nine pages).
+  ledgers' other proposals for rows of the second pass (8, not applied; block G of six pages; three more went
+  before blind readers in H84).
   `annotations/gaps2930/unread_marks_blind.json`
   (`scripts/loop_marks.py publish`; text files of the round in `annotations/gaps2930/unread_marks_h83/`): what
   two readers without the argument typed at 13 of the marks, and what the edition prints at each (2 printed, 6
   as doubtful, 5 marks stay).  Block G of the nine pages lists every reader's answer.
+  `annotations/gaps2930/unread_marks_blind_h84.json` and `unread_marks_h84/`: the second round, with the rows
+  above and below (10 places: 1 printed, 1 as doubtful, 4 taken out, 4 unchanged).
   The edition's pages also show the blind letter findings of stage 8e at the head of block D, beside the
   unchanged transcription (14 rows on 10 pages; `ink_checks` in `src/edition/build.py`).
-* `notes/NOTEBOOK.md`, entries H35 to H83: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H84: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next
 

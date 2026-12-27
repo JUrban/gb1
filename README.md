@@ -264,10 +264,12 @@ Working notes with every experiment, dead end and decision are in
   also said that a row is not built as typed, at places the loop had found.  Files:
   `annotations/letter_locate/`, `annotations/letter_check/`; the rows are in `notes/transcription_doubts.md`.
   The same signs wait on two sheets for a human reader (`reports/human_check_letters/README.md`).
-  The same day the 13 formula marks that our own second pass had left unread went before two readers without
-  the argument, with 8 hidden controls (all typed right by both): the five marks a reader of the loop had read
-  with the ink were each typed the same by at least one of them, two by both; 8 of the 13 marks now carry a
-  reading, 6 of them as doubtful (`reports/gaps2930.md`, last section).
+  The same day the formula marks that our own second pass had left unread (15) went before readers without the
+  argument, in two rounds with hidden controls; in the second the readers also had the typed rows above and
+  below, and controls with a mark put where nothing stands (all answered `nothing`).  The five marks a reader
+  of the loop had read with the ink were each typed the same by at least one blind reader, two by both.  Of
+  the 15 marks, 2 are now printed, 7 printed as doubtful, 3 taken out, 3 left (`reports/gaps2930.md`, last
+  section).
 
 ## Ground rules of the edition
 

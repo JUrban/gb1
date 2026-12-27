@@ -173,3 +173,15 @@ def test_block_g_lists_the_loops_other_proposals():
         assert lines[4] == "| l30, 2+ | change | put in after item 2: von | 88 | angular sign | c16 L51: shown 92 |"
         assert lines[5] == "| l31, 1 | open | aus / und | 60 | s-shaped | c16 L52: unclear |"
         assert M.proposal_lines(67, f) == []
+
+
+def test_the_translation_follows_a_mark_taken_out_and_a_sign_read_otherwise():
+    from edition import machine as M
+    rows = {28: dict(kind="U", text="$x$ ferner kann $S$ vertauscht<sup>?</sup> werden: ¤", marks_left=1, at_marks=["$x$", "$S$", None]),
+            30: dict(kind="U", text="$y$ mit Hilfe von i<sup>?</sup> 4<sup>?</sup>).", marks_left=0, at_marks=["$y$"])}
+    marks = [dict(row=28, old="¤", now=None, decision="taken out", printed=""), dict(row=30, old="i<sup>?</sup>", now="i<sup>?</sup>", decision="printed", printed="I")]
+    assert M.apply_marks(rows, marks) == 2
+    assert M.second_pass_english(rows[28], "¤ further ¤ can be interchanged: ¤", "¤ ferner kann ¤ vertauscht werden: ¤") == "$x$ further $S$ can be interchanged:"
+    assert M.second_pass_english(rows[30], "¤ with the help of i 4).", "¤ mit Hilfe von i 4).") == "$y$ with the help of I 4)."
+    assert M.second_pass_english(dict(kind="U", text="in $x$", at_marks=["$x$"], signs_changed=[("i", "I")]), "in ¤ it is in i", "in ¤") == "in $x$ it is in I"
+    assert M.second_pass_english(dict(kind="U", text="i $x$", at_marks=["$x$"], signs_changed=[("i", "I")]), "i and i ¤", "i ¤") == "i and i $x$"      # twice: which one is not known

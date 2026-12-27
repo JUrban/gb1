@@ -1,0 +1,42 @@
+{
+ "registered_and_reported": "H84",
+ "notebook": "notes/NOTEBOOK.md",
+ "harness": "Claude Code sub-agents, one folder each, no network",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 103287,
+   "tool_calls": 51
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 131341,
+   "tool_calls": 60
+  }
+ },
+ "pipeline": "places of the second pass before readers without the argument, with the typed rows above and below (scripts/loop_marks.py packet, score, publish --rule h84)",
+ "brief": "config/unread_mark.md with the paragraph CONTEXT of scripts/loop_marks.py",
+ "readers_had": "the brief; for each of 18 rows the row with one mark, the two typed rows above and below (as the edition prints them, H83 included), an overview of the page's width with the row's band marked, four tiles enlarged twice; two notation sheets.  No ledger, no reading of the scholar loop",
+ "rows": {
+  "asked": 10,
+  "of_them_unread_marks": 7,
+  "of_them_typed_items_shown_as_a_mark": 3,
+  "hidden_controls": 8,
+  "of_them_formula_taken_out": 4,
+  "of_them_mark_where_nothing_stands": 4,
+  "pages": [
+   "p026",
+   "p028",
+   "p029",
+   "p047",
+   "p049",
+   "p066",
+   "p067",
+   "p103",
+   "p106"
+  ]
+ },
+ "compared_with": "annotations/scholar_loop/ms2930/unread_marks.json and the three proposals of the ledgers named in places.json (old, loop)",
+ "outcome": "annotations/gaps2930/unread_marks_blind_h84.json",
+ "pictures": "not in Git; rebuilt by: python scripts/loop_marks.py packet DEST --seed 84 --controls 4 --planted 4 --context 2 --only p028_l17,p029_l07,p047_l19,p047_l20,p049_l28,p103_l15,p106_l15 --extra EXTRA.json (EXTRA.json: the three places of places.json that have `old`, as {page, row, old, loop})"
+}

@@ -397,11 +397,16 @@ def apply_marks(rows: dict, marks: list) -> int:
         if m.get("old") in (None, "¤"):
             if r["text"].count("¤") != 1 or r.get("marks_left") != 1:
                 continue
-            items = re.findall(r"\$[^$]*\$|¤", r["text"]); at = r.get("at_marks")
-            if m["decision"] == "printed" and at and len(at) == len(items) and at[items.index("¤")] is None:
-                r["at_marks"] = [m["printed"] if k == items.index("¤") else f for k, f in enumerate(at)]
+            items = re.findall(r"\$[^$]*\$|¤", r["text"]); at = r.get("at_marks"); k = items.index("¤")
+            if at and len(at) == len(items) and at[k] is None:
+                if m["decision"] == "printed":
+                    r["at_marks"] = [m["printed"] if i == k else f for i, f in enumerate(at)]
+                elif m["printed"] == "":               # the translation drops the mark too
+                    r.setdefault("text_with_marks", r["text"]); r["marks_out"] = (r.get("marks_out") or []) + [k]
             r["text"] = re.sub(r"¤(<sup>\?</sup>)?", lambda _: m["printed"], r["text"]); r["marks_read_later"] = 1
         elif r["text"].count(m["old"]) == 1:
+            if m["printed"] and "$" not in m["old"] and "$" not in m["printed"]:      # a sign among the words, read otherwise: the translation has the same sign
+                r["signs_changed"] = (r.get("signs_changed") or []) + [(re.sub(r"<sup>\?</sup>", "", m["old"]), m["printed"])]
             r["text"] = r["text"].replace(m["old"], m["printed"])
         else:
             continue
@@ -479,13 +484,18 @@ def second_pass_english(r, old, old_de=None):
         return r["text"] if r.get("formulas_only") else None
     if not old or r.get("words_changed"):
         return None
+    for was, now in r.get("signs_changed") or []:      # a later round read a sign among the words otherwise: the same sign in the translation, if it stands there once
+        pat = r"(?<![\w$\\])" + re.escape(was) + r"(?![\w$])"
+        if len(re.findall(pat, old)) == 1:
+            old = re.sub(pat, lambda _: now, old)
     at = r.get("at_marks")
     if at and old.count("¤") == len(at):
-        if old_de is not None and formula_places(old_de) != formula_places(r["text"]):
+        if old_de is not None and formula_places(old_de) != formula_places(r.get("text_with_marks") or r["text"]):
             return None
-        parts = old.split("¤")
+        parts = old.split("¤"); gone = set(r.get("marks_out") or [])        # marks a later round took out of the row
         lead = r.get("lead_marks") or [""] * len(at)       # an opening quotation mark or bracket the second pass put before a formula
-        return "".join(x + ("" if x.rstrip().endswith(ld) else ld) + (f or "¤") for x, f, ld in zip(parts, at, lead)) + parts[-1]
+        t = "".join(x + ("" if x.rstrip().endswith(ld) else ld) + ("" if k in gone else (f or "¤")) for k, (x, f, ld) in enumerate(zip(parts, at, lead))) + parts[-1]
+        return re.sub(r"\s+([.,;:])", r"\1", re.sub(r"\s{2,}", " ", t)).strip() if gone else t
     return old
 
 

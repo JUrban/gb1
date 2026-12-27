@@ -1,0 +1,106 @@
+{
+ "what": "which rows were asked and which were hidden controls, with the formula the edition has at a control's mark (kept from the readers during the round)",
+ "seed": 84,
+ "places": [
+  {
+   "name": "p026_l30",
+   "kind": "asked",
+   "key": null,
+   "old": "i<sup>?</sup>",
+   "loop": "I"
+  },
+  {
+   "name": "p028_l07",
+   "kind": "control",
+   "key": "nothing",
+   "planted": true
+  },
+  {
+   "name": "p028_l17",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p029_l07",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p029_l25",
+   "kind": "control",
+   "key": "$B \\geq C \\geq A$"
+  },
+  {
+   "name": "p047_l08",
+   "kind": "control",
+   "key": "nothing",
+   "planted": true
+  },
+  {
+   "name": "p047_l19",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p047_l20",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p049_l04",
+   "kind": "control",
+   "key": "$a, a, a$"
+  },
+  {
+   "name": "p049_l07",
+   "kind": "control",
+   "key": "$\\overline{P}$"
+  },
+  {
+   "name": "p049_l28",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p066_l18",
+   "kind": "control",
+   "key": "$c$"
+  },
+  {
+   "name": "p066_l23",
+   "kind": "asked",
+   "key": null,
+   "old": "[$\\mathfrak{B}^*(a)$?]",
+   "loop": "-"
+  },
+  {
+   "name": "p067_l01",
+   "kind": "asked",
+   "key": null,
+   "old": "$a$",
+   "loop": "$\\mathfrak{A}$"
+  },
+  {
+   "name": "p067_l05",
+   "kind": "control",
+   "key": "nothing",
+   "planted": true
+  },
+  {
+   "name": "p103_l04",
+   "kind": "control",
+   "key": "nothing",
+   "planted": true
+  },
+  {
+   "name": "p103_l15",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p106_l15",
+   "kind": "asked",
+   "key": null
+  }
+ ]
+}

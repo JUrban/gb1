@@ -6,19 +6,6 @@
  "checked_blind": false,
  "proposals": [
   {
-   "page": 26,
-   "row": 30,
-   "at": "r30.5",
-   "kind": "change",
-   "text": "I",
-   "certainty": 96,
-   "seen": "longhand capital I with a head stroke and a foot stroke",
-   "ledger": "c07 L25 (allowed, not required)",
-   "wording": "-",
-   "ink": "shown 96",
-   "verdict": "holds with a change the ink shows"
-  },
-  {
    "page": 36,
    "row": 39,
    "at": "r39.3",
@@ -81,32 +68,6 @@
    "ledger": "c12 L12",
    "wording": "r20.22+: - → von; r20.23+: - → durch",
    "ink": "shown 92",
-   "verdict": "holds with a change the ink shows"
-  },
-  {
-   "page": 66,
-   "row": 23,
-   "at": "r23.4",
-   "kind": "change",
-   "text": "-",
-   "certainty": 85,
-   "seen": "no formula between wir and durch, only the stroke of the insertion whose text is in r24",
-   "ledger": "c16 L50",
-   "wording": "r24.2: unread -> B*(a)",
-   "ink": "shown 92",
-   "verdict": "holds with a change the ink shows"
-  },
-  {
-   "page": 67,
-   "row": 1,
-   "at": "r01.11",
-   "kind": "change",
-   "text": "$\\mathfrak{A}$",
-   "certainty": 88,
-   "seen": "open loop and a separate downstroke with foot, the Fraktur A of r09 and r11; the latin a of r05 is one closed loop with tail",
-   "ledger": "c16 L56",
-   "wording": "r01.11: a -> Fraktur A",
-   "ink": "shown 88",
    "verdict": "holds with a change the ink shows"
   },
   {

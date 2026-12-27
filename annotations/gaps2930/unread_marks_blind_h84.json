@@ -1,0 +1,266 @@
+{
+ "what": "The formula marks that the second pass of the edition of 1929/30 left unread, as two readers typed them who had the row as printed with its mark and the photograph of the row, and neither the argument nor the reading of the scholar loop; with what the edition prints at each mark.",
+ "written_by": "scripts/loop_marks.py publish",
+ "notebook": "H84",
+ "brief": "config/unread_mark.md",
+ "files": "annotations/gaps2930/unread_marks_h84",
+ "file": "unread_marks_blind_h84.json",
+ "readers": {
+  "opus": "claude-opus-5-6",
+  "sonnet": "claude-sonnet-5-6"
+ },
+ "counting": [
+  "opus",
+  "sonnet"
+ ],
+ "controls": {
+  "opus": [
+   8,
+   8
+  ],
+  "sonnet": [
+   7,
+   8
+  ]
+ },
+ "intro": "Two readers (claude-opus-5-6, claude-sonnet-5-6), each alone, got the row with a mark at the place asked about, the rows above and below as typed, and the photograph of the row; they had no ledger and no argument, and typed what stands at the place or answered `nothing` (only shorthand, or ink that is already typed).  Hidden controls among their rows: claude-opus-5-6 typed 4 of 4 formulas that had been taken out as the edition has them and answered `nothing` at 4 of 4 marks put where nothing stands; claude-sonnet-5-6 typed 3 of 4 formulas that had been taken out as the edition has them and answered `nothing` at 4 of 4 marks put where nothing stands.  A place where a reader of the scholar loop had read something is printed so if both typed the same (an unread mark also, as doubtful, if one did); where that reader found nothing of the row's own, the item is taken out if both answered `nothing`.  An unread mark without such a reading is printed as doubtful if both typed the same and that is not a formula of a neighbouring row, and taken out if both answered `nothing`.  Otherwise nothing changes.",
+ "rule": "decide2 in scripts/loop_marks.py (see intro)",
+ "marks": [
+  {
+   "page": 26,
+   "row": 30,
+   "old": "i<sup>?</sup>",
+   "now": "i<sup>?</sup>",
+   "loop": {
+    "reading": "I",
+    "certainty": null,
+    "ledger": null
+   },
+   "answers": {
+    "opus": {
+     "answer": "$I$",
+     "certainty": "92",
+     "note": "(1480, 2465): Roman numeral I with long serif strokes at top and foot, directly before \"4)\""
+    },
+    "sonnet": {
+     "answer": "$I$",
+     "certainty": "90",
+     "note": "(1460, 2465): Roman numeral I with bars above and below, before \"4).\""
+    }
+   },
+   "decision": "printed",
+   "printed": "I",
+   "why": "both readers typed what the reader of the loop read"
+  },
+  {
+   "page": 28,
+   "row": 17,
+   "old": "¤",
+   "now": null,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "cannot read",
+     "certainty": "40",
+     "note": "(1690, 2350): first sign inside the bracketed remark at the right edge, a tall slanted stroke with two short ticks to the right at its foot, like an L or E with a double foot; may well be a shorthand outline; no formula or clear letter in the remark"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "30",
+     "note": "(1650-1960, 2350): boxed note at the right; the first sign (1710, 2350) looks to me like shorthand"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "the two readers did not answer the same"
+  },
+  {
+   "page": 29,
+   "row": 7,
+   "old": "¤",
+   "now": null,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "78",
+     "note": "(400-950, 750-880): only shorthand outlines before \"von 0 bis 1\" (the words of the row above as typed, \"haben Zahlwerte\", and the following outlines); no formula or letter"
+    },
+    "sonnet": {
+     "answer": "$\\xi$",
+     "certainty": "30",
+     "note": "(900, 815): tall zigzag sign like a xi before \"von 0\"; could also be a brace"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "the two readers did not answer the same"
+  },
+  {
+   "page": 47,
+   "row": 19,
+   "old": "¤",
+   "now": null,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "65",
+     "note": "(1800-1950, 2440): the remark right of the large brace is shorthand (ueberall ersetzen von M durch M-bar); before it only the brace and formulas already typed in this row or the next; a blotted-out sign at (1440, 2455) before +(A & M)"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "40",
+     "note": "(200-1900, 2450): no longhand besides the formulas already typed and shorthand"
+    }
+   },
+   "decision": "taken out",
+   "printed": "",
+   "why": "both readers found nothing of the row's own at the mark"
+  },
+  {
+   "page": 47,
+   "row": 20,
+   "old": "¤",
+   "now": null,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "62",
+     "note": "(200-400, 2430 and 2510): before \"ist\" (535, 2435) stand only A v M over B v M, already typed in the row above; no other ink there"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "60",
+     "note": "(200-400, 2465): left of the = sign stand only A v M / B v M, typed in l19"
+    }
+   },
+   "decision": "taken out",
+   "printed": "",
+   "why": "both readers found nothing of the row's own at the mark"
+  },
+  {
+   "page": 49,
+   "row": 28,
+   "old": "¤",
+   "now": null,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "62",
+     "note": "(1820, 2495): after \"werden\" only the colon; below it stand the formulas +(M & P) and +(M & P-bar) typed in the next row, and under each of them, at y about 2645 and so below this row, M -> S"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "50",
+     "note": "(1830, 2490): nothing after the colon on the line; below only formulas of the following rows"
+    }
+   },
+   "decision": "taken out",
+   "printed": "",
+   "why": "both readers found nothing of the row's own at the mark"
+  },
+  {
+   "page": 66,
+   "row": 23,
+   "old": "[$\\mathfrak{B}^*(a)$?]",
+   "now": "[$\\mathfrak{B}^*(a)$?]",
+   "loop": {
+    "reading": "-",
+    "certainty": null,
+    "ledger": null
+   },
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "82",
+     "note": "(650, 2480): between \"wir\" and \"durch\" only the insertion stroke leading to the words below the line, \"innerhalb\" and B*(a), typed in the next row; left of them struck-out shorthand (400-580, 2570)"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "70",
+     "note": "(400-700, 2470): only shorthand and a caret stroke"
+    }
+   },
+   "decision": "taken out",
+   "printed": "",
+   "why": "both readers found nothing of the row's own at the place, as the reader of the loop had"
+  },
+  {
+   "page": 67,
+   "row": 1,
+   "old": "$a$",
+   "now": "$a$",
+   "loop": {
+    "reading": "$\\mathfrak{A}$",
+    "certainty": null,
+    "ledger": null
+   },
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{A}$",
+     "certainty": "78",
+     "note": "(1495, 230): large letter of two strokes with a foot at the right, the German A; clearly larger than the small a of this page; followed by \"auch mehrere\""
+    },
+    "sonnet": {
+     "answer": "$a$",
+     "certainty": "70",
+     "note": "(1620, 240): single a between shorthand words"
+    }
+   },
+   "decision": "the row stays as it is",
+   "printed": null,
+   "why": "one of the two readers typed what the reader of the loop read"
+  },
+  {
+   "page": 103,
+   "row": 15,
+   "old": "¤",
+   "now": null,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$M+(a)$",
+     "certainty": "88",
+     "note": "(860-1090, 1620): M, plus sign, a in brackets, between the quotation marks"
+    },
+    "sonnet": {
+     "answer": "$M + (a)$",
+     "certainty": "85",
+     "note": "(960, 1620): M+(a) between quotation marks"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[$M+(a)$?]",
+   "why": "both readers typed it; no reader who had the argument has read this mark"
+  },
+  {
+   "page": 106,
+   "row": 15,
+   "old": "¤",
+   "now": null,
+   "loop": {
+    "reading": "„$n$",
+    "certainty": 60,
+    "ledger": "c26 L06"
+   },
+   "answers": {
+    "opus": {
+     "answer": "cannot read",
+     "certainty": "45",
+     "note": "(720, 1795): directly after the opening quotation mark a small sign blotted over or struck out, about the size of a small n, u or a; then a short upright stroke (775, 1800) and shorthand"
+    },
+    "sonnet": {
+     "answer": "$u$",
+     "certainty": "60",
+     "note": "(730, 1795): u-like letter after the opening quotation mark, somewhat blotted"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "neither reader typed what the reader of the loop read"
+  }
+ ]
+}

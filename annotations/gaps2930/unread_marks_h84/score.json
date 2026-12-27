@@ -1,0 +1,199 @@
+{
+ "readers": {
+  "opus": {
+   "answers": 18,
+   "controls": 8,
+   "controls_right": 8,
+   "controls_missed": [],
+   "formula_controls": 4,
+   "formula_controls_right": 4,
+   "planted_controls": 4,
+   "planted_controls_right": 4,
+   "typed": 7,
+   "nothing": 9,
+   "cannot_read": 2
+  },
+  "sonnet": {
+   "answers": 18,
+   "controls": 8,
+   "controls_right": 7,
+   "controls_missed": [
+    "p066_l18"
+   ],
+   "formula_controls": 4,
+   "formula_controls_right": 3,
+   "planted_controls": 4,
+   "planted_controls_right": 4,
+   "typed": 9,
+   "nothing": 9,
+   "cannot_read": 0
+  }
+ },
+ "asked": [
+  {
+   "name": "p026_l30",
+   "answers": {
+    "opus": {
+     "answer": "$I$",
+     "certainty": "92"
+    },
+    "sonnet": {
+     "answer": "$I$",
+     "certainty": "90"
+    }
+   },
+   "readers_alike": true,
+   "loop": "I",
+   "as_the_loop": [
+    "opus",
+    "sonnet"
+   ]
+  },
+  {
+   "name": "p028_l17",
+   "answers": {
+    "opus": {
+     "answer": "cannot read",
+     "certainty": "40"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "30"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p029_l07",
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "78"
+    },
+    "sonnet": {
+     "answer": "$\\xi$",
+     "certainty": "30"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p047_l19",
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "65"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "40"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p047_l20",
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "62"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "60"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p049_l28",
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "62"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "50"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p066_l23",
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "82"
+    },
+    "sonnet": {
+     "answer": "nothing",
+     "certainty": "70"
+    }
+   },
+   "readers_alike": false,
+   "loop": "-",
+   "as_the_loop": []
+  },
+  {
+   "name": "p067_l01",
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{A}$",
+     "certainty": "78"
+    },
+    "sonnet": {
+     "answer": "$a$",
+     "certainty": "70"
+    }
+   },
+   "readers_alike": false,
+   "loop": "$\\mathfrak{A}$",
+   "as_the_loop": [
+    "opus"
+   ]
+  },
+  {
+   "name": "p103_l15",
+   "answers": {
+    "opus": {
+     "answer": "$M+(a)$",
+     "certainty": "88"
+    },
+    "sonnet": {
+     "answer": "$M + (a)$",
+     "certainty": "85"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p106_l15",
+   "answers": {
+    "opus": {
+     "answer": "cannot read",
+     "certainty": "45"
+    },
+    "sonnet": {
+     "answer": "$u$",
+     "certainty": "60"
+    }
+   },
+   "readers_alike": false,
+   "loop": "„$n$",
+   "as_the_loop": []
+  }
+ ]
+}

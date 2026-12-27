@@ -466,6 +466,10 @@ def main():
         if p not in RESERVED:
             texts[p] = {int(r): v["text"] for r, v in d["rows"].items()}; noted[p] = " ".join(d.get("scholar") or [])
     more = proposals(texts, noted, ledgers, changes, {(x["page"], x["row"]) for x in got})
+    asked = set()                                    # typed items that have since gone before readers without the argument: the edition shows those in the round's table
+    for f in sorted(glob.glob(f"{HERE}/annotations/gaps2930/unread_marks_blind*.json")):
+        asked |= {(m["page"], m["row"], (m.get("loop") or {}).get("reading")) for m in json.load(open(f, encoding="utf-8"))["marks"] if m.get("now")}
+    n_all = len(more); more = [x for x in more if (x["page"], x["row"], x["text"]) not in asked]
     out2 = f"{os.path.dirname(out)}/second_pass_proposals.json"
     json.dump(dict(what="what the ledgers of the scholar loop propose in rows of the edition's second pass (rows without transcription), beside the readings at unread marks: "
                         "changes the reader says the ink shows, and places the reader left open with the readings that remain",
@@ -473,7 +477,8 @@ def main():
                    applied=False, checked_blind=False, proposals=more), open(out2, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     kinds = {k: sum(x["kind"] == k for x in more) for k in ("change", "open")}
     print(f"other proposals in rows of the second pass: {len(more)} ({kinds['change']} changes, {kinds['open']} left open) in {len({(x['page'], x['row']) for x in more})} rows of "
-          f"{len({x['page'] for x in more})} pages ({', '.join(sorted({'p%d' % x['page'] for x in more}, key=lambda t: int(t[1:])))}) -> {os.path.relpath(out2, HERE)}")
+          f"{len({x['page'] for x in more})} pages ({', '.join(sorted({'p%d' % x['page'] for x in more}, key=lambda t: int(t[1:])))}); {n_all - len(more)} more have gone before "
+          f"readers without the argument -> {os.path.relpath(out2, HERE)}")
 
 
 if __name__ == "__main__":

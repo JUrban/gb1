@@ -19342,3 +19342,43 @@ German A from at least one.  Page 29 l07: again not alike.  The two uncounted ma
 *Limit.*  At the three typed items the reader sees the rest of the row; this is as blind as the two typings of
 the second pass, not as the letter chain.
 About 0.22 million tokens, two agents.
+
+## H84 result: three marks taken out, one read, three left; the planted marks all answered (27 Dec 2026, 05:58 UTC)
+
+Two runs, 234,628 tokens (Opus 103,287 in 51 tool calls, Sonnet 131,341 in 60); both tool logs: no path
+outside the reader's folder.  Folder `data/unread_marks/h84` (pictures local); text files
+`annotations/gaps2930/unread_marks_h84/`, outcome `annotations/gaps2930/unread_marks_blind_h84.json`.
+*Controls.*  Opus: 4 of 4 formulas typed as the edition has them, `nothing` at 4 of 4 planted marks.
+Sonnet: 3 of 4 (a small c typed as a) and 4 of 4.  Both count.
+*The seven marks.*  `nothing` from both: page 47 l19, page 47 l20, page 49 l28 (taken out).  The same
+formula from both: page 103 l15 (88, 85; I looked at the overview afterwards: the bracketed letter after the
+first word and the quoted formula are two inks, so nothing is printed twice); printed as doubtful.  Not the
+same answer: page 28 l17 (cannot read, 40; nothing, 30; both point at the first sign of the framed remark),
+page 29 l07 (nothing, 78; a Greek xi, 30), page 106 l15 (cannot read, 45; a u, 60; the loop's reader had an
+n, 60): the marks stay.
+*The three typed items.*  Page 26 l30: both typed the Roman one (92, 90), as the loop; printed.  Page 66 l23:
+`nothing` from both (82, 70), as the loop; the doubtful formula is taken out.  Page 67 l01: Opus the German A
+(78), Sonnet the Latin a (70); their coordinates lie some 125 pixels apart, so they may not have looked at the
+same letter; the row stays.
+*By the rule:* printed 1, printed as doubtful 1, taken out 4, the mark stays 3, the row stays 1.  No
+departure.
+*Against the expectation.*  All met: controls; `nothing` from both at two of the three neighbour marks of
+H83 (the third, page 28 l17, has an unread sign of its own in the remark); page 66 l23; page 26 l30; the
+German A from one; page 29 l07 not alike; one of the two uncounted marks typed alike.
+*What it shows.*  (a) The mended packet works: with the neighbours' typed rows and the sentence that a mark
+can stand for nothing, eight of eight planted marks were answered `nothing` and seven of eight removed
+formulas were typed.  The three marks where H83's readers typed a neighbour's formula are now either taken
+out or located at a sign of their own.  (b) What is left is three places where two readers see the same ink
+and differ on what it is; that is the edge of what a reader without the argument can do, and at one of them
+the reader with the argument was not sure either (60).  (c) A sign in a long row needs a place before it
+needs a name: at page 67 the two readers probably named two different letters.  That is what the locators of
+stage 8e are for.
+*In the edition.*  Of the 15 marks (counted by program over the two outcome files): 2 printed, 7 printed as
+doubtful, 3 taken out, 3 left.  The English line of a row now follows a mark that was taken out and the
+changed sign of page 26 (`second_pass_english`); the rough English of page 47 l20, which has marks for all
+its formulas, keeps its first mark.  `second_pass_proposals.json` now leaves out the three proposals that
+went before blind readers: 8 remain (4 changes, 4 open).  Pages 26, 28, 29, 47, 49, 66, 67, 103, 106 rebuilt.
+Tests: 359 pass.
+*Not run.*  The same stage on the other two manuscripts (30 unread marks in the reading of 1927, 50 in that
+of 1934): the two rounds cost 488,477 tokens for 39 rows, 12,525 a row for the pair of readers; 80 marks with
+one control to every two marks are 120 rows, about 1.5 million tokens.  Held for the user's word.
