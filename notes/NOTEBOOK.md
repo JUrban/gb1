@@ -18690,3 +18690,57 @@ with coordinates where the stroke joins the letters.  I am not sure of either: n
 choose among numbered boxes in this hand.
 *Cost.*  Four runs, two at a time, about a quarter of a million tokens.  Both pages are development pages of
 1929/30; no reserved page is touched.
+
+## H76 result: two locators who see no letter place every hand-placed letter of both pages; adopted (27 Dec 2026, 03:53 UTC)
+
+Four runs, two at a time, logs clean ("outside paths: none" for each): page 122 Opus 66,078 tokens, Sonnet
+67,771; page 123 Opus 45,210, Sonnet 51,572; 230,631 in all.  Brief and marks were not changed between the
+development page and the test page.
+
+| | page 122 (development; four struck rows) | page 123 (test; three plain rows) |
+|---|---|---|
+| blanks / with a hand-placed centre | 27 / 25 | 15 / 14 |
+| Opus: by mark / by coordinates / none | 17 / 10 / 0 | 13 / 1 / 1 |
+| Sonnet: by mark / by coordinates / none | 17 / 10 / 0 | 12 / 2 / 1 |
+| hand-placed centres named, Opus / Sonnet | 25 / 25 | 14 / 14 |
+| the two agree on a place | 27 of 27 | 14 of 15 |
+| agreed places that are the hand-placed one / another place | 25 / 0 | 14 / 0 |
+| blanks neither could place | 0 | 1 |
+
+*By the rule* (page 123: at least 11 of 14 agreed, no agreed place wrong): **adopted** as the placing step of
+stage 8e.  Both expectations were too low (I had said 12 of 14 and about 15 of 25).
+*How close.*  Where the answer is a mark, the point taken for the cut (the middle of the upper 30 pixels of the
+box) lies within 17 pixels of the hand-placed centre in x on both pages, within 6 in y on page 122 and 14 on
+page 123.  Where it is a pair of coordinates read off the ruler: Opus within 8 in x and 13 in y, Sonnet within
+18 and 14.  The cut of the letter check is 64 wide.
+*The blank nobody placed.*  Row 11 of page 123 is typed `(x)(y)(ABx,y) \sim A(x,y))`.  Both locators, each
+alone and asked only for places, say that the last bracket holds one letter and no comma, so the sixth blank
+has no ink; Opus adds that before the first pair of letters the ink has one capital and an opening bracket,
+where the typing has two capitals and no bracket.  That agrees with the names the other worker gave to their
+centres on that row.  Entered in `notes/transcription_doubts.md` as a doubt on the typed row.  A locator, then,
+is also a check of the typed build of a row against the ink, by someone who is asked nothing about content.
+*Limits.*  39 centres, two pages, two letters (x and y), formulas with brackets and capitals to count along.
+"Right" means: the place another worker chose by hand.  Rows whose typed build is far from the ink were not
+in the trial beyond the one blank.
+
+## H77 registered: the first letter check with nobody's hand in it, page 123 row 10 (27 Dec 2026, 03:53 UTC)
+
+*Why.*  On row 10 of page 123 the transcription has the two relations with their arguments in the same order;
+the other worker's hand labels for their centres (`positions81.py`, "labeled from the image reading") have the
+second relation's arguments in the other order.  One reading says the two relations hold of the same pairs,
+the other that one is the converse of the other.  No calculation can choose: both are well-formed, and the row
+is a definition.  It is the case stage 8e is for, and its centres now come from the locators.
+*Design.*  `letter_locate.py spec` from the agreed places of H76 on page 123, cut 64 wide.  Shown with their
+typed labels (7): the binders of the three rows and the two arguments of the first relation of row 10.  Hidden
+controls (5): the two argument places of row 9 and the three placed argument letters of row 11, typed x, x and
+x, y, x, which the other worker's labels have the same.  Asked (2): the two arguments of the second relation
+of row 10.  Two judges, Opus and Sonnet, each alone, brief `config/letter_judge.md` unchanged.
+*Rule.*  A judge counts if it names all five hidden controls.  If both count and both give the same two
+letters at the asked places, that is what the ink shows for this stage: if it is the order of the typing, the
+row stands and the other worker's label is not borne out; if it is the other order, a doubt on the typed row
+goes into `notes/transcription_doubts.md` with this evidence.  If the judges differ, or one says *cannot
+tell*, the place stays open and is listed as such.
+*Expectation.*  The other order (y, x), both judges, certainty 80 or more: a reading made from the image by
+someone looking at these letters one by one against a typing whose next row has a slip in it.  I hold this at
+about two to one.
+About 80 thousand tokens.

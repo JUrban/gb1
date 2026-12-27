@@ -54,6 +54,10 @@ def test_a_page_is_built_scored_against_centres_and_turned_into_a_spec():
         assert T["a: places with a hand-placed centre that it names"] == "4 of 4" and T["b: places with a hand-placed centre that it names"] == "2 of 4"
         assert T["the two agree on a place"] == "2 of 4" and T["  of these, the agreed place is the hand-placed one"] == 2 and T["  of these, it is another place"] == 0
         open(f"{tmp}/asked.tsv", "w").write("p900_r01\t2\n")
-        LL.cmd_spec(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/spec.json", page="p900", classes="x,y", asked=f"{tmp}/asked.tsv", hidden=0))
+        LL.cmd_spec(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/spec.json", page="p900", classes="x,y", asked=f"{tmp}/asked.tsv", hidden=0, uses=None, window="64,120,45"))
         sp = json.load(open(f"{tmp}/spec.json"))
         assert [(p["role"], p["use"], p["label"]) for p in sp["places"]] == [("b01", "shown", "x"), ("b02", "asked", None)] and abs(sp["places"][0]["u"] - 131) <= 2
+        assert sp["window"] == [64, 120, 45] and T["blanks that neither could place"] == 0
+        open(f"{tmp}/uses.tsv", "w").write("p900_r01\t1\thidden\np900_r01\t2\tshown\np900_r01\t3\tasked\n")       # blank 3: the locators differ, so it is left out
+        LL.cmd_spec(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/spec2.json", page="p900", classes="x,y", asked=None, hidden=3, uses=f"{tmp}/uses.tsv", window="90,120,45"))
+        assert [(p["role"], p["use"], p["label"]) for p in json.load(open(f"{tmp}/spec2.json"))["places"]] == [("b01", "hidden", "x"), ("b02", "shown", "y")]

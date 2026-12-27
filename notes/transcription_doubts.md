@@ -721,3 +721,13 @@ reader's own.
 | 38 | 14, word 8 | transcription: `a_{k+l}` (letter l) | the index is the figure 1 (short straight stem as in rows 2 and 20; the l of row 13 is a tall loop).  The argument: with 1 these are exactly the sentences no axiom system without superfluous premises can lack; with l they would depend on one another | 97 | on the list (line "38, 14"); confirmed |
 | 38 | 11 and 16 | transcription: "in ab wendnts", "evidenter" | *inabundantes*, *abundanter* | 88 | on the list; confirmed |
 | 40 | 12–13 | transcription: "[Vertauschung?] auf die [Evidenz?]" | *Verzicht auf die Abundanz*: no *in-* sign and no dot as on p. 38 row 11.  The sense wants "giving up the *restriction on* abundance"; the ink does not have it, so the looseness is the writer's and is not to be mended | 80, 87 | on the list; confirmed |
+
+## Found while placing the letters of formulas on the page (27 Dec 2026, notebook H76)
+
+Two locators (Opus and Sonnet, each alone) were given a typed formula row with every variable letter replaced
+by a numbered blank and asked only where on the page each letter stands.  They were told no letter and asked
+nothing about content.
+
+| page | row | transcription | what both report |
+|---|---|---|---|
+| 123 | 11 | `(x)(y)(ABx,y) \sim A(x,y))` | the last bracket holds **one** letter and no comma (after it come two closing brackets), so the second argument of the last relation has no ink; one of the two adds that before the first pair of letters the ink has one capital and an opening bracket, where the typing has two capitals and no bracket.  The other worker's hand-placed centres on this row (note 81) name the places the same way.  Not read letter by letter here |
