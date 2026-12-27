@@ -98,3 +98,10 @@ def test_coordinates_outside_the_strip_name_no_place():
         got = LL.read_places(f"{tmp}/places.tsv", host)
         assert got[("p900_r01", 1)][0] == "out" and LL.point(got[("p900_r01", 1)], host[0]["marks"]) is None
         assert got[("p900_r01", 2)] == ("xy", 310.0, 1540.0)
+
+
+def test_a_sign_named_by_the_host_is_a_place_like_a_letter():
+    sk, let = LL.skeleton("erhalten: ⟦1⟧ für $b$ und $(x + y)(x - ⟦2⟧) = x^2 - y^⟦2⟧$")
+    assert let == ["1", "b", "x", "y", "x", "2", "x", "y", "2"]
+    assert sk == "erhalten: □1 für $□2$ und $(□3 + □4)(□5 - □6) = □7^2 - □8^□9$"
+    assert LL.skeleton("$(x)A(x)$") == ("$(□1)A(□2)$", ["x", "x"])

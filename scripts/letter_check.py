@@ -108,6 +108,8 @@ def cmd_build(a):
         else:               # any other set of letters: the general brief with the letters filled in
             cs = spec["classes"]; t = open(os.path.join(HERE, "config", spec.get("brief", "letter_judge_any.md")), encoding="utf-8").read()
             t = t.replace("{LETTERS}", ", ".join(f"**{c}**" for c in cs[:-1]) + f" or **{cs[-1]}**").replace("{WORDS}", ", ".join(cs)).replace("{LABELS}", ", ".join(f'"this is {c}"' for c in cs))
+            if any(c.isdigit() for c in cs):          # a class set with digits: say so once, where the brief names the set
+                t = t.replace("one of these letters:", "one of these signs (letters and digits; below, \"letter\" stands for either):")
             open(os.path.join(d, "TASK.md"), "w", encoding="utf-8").write(t)
         host["judges"][j] = {str(k): [f"r{p['row']} {p['role']}", p.get("label")] for k, p in order}
     json.dump(host, open(os.path.join(a.dest, "host-only.json"), "w"), indent=1)

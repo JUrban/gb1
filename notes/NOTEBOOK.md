@@ -18962,3 +18962,43 @@ place (the two of H78's folder C are now printed as such; its agreement stays 15
 names the pages of the cuts and whether they are grey.  Tests: 340 pass.
 Published as text: `annotations/letter_locate/h79_p024_p051_p081`, `h80_p031_p032_p043`;
 `annotations/letter_check/h79_au` (not accepted), `h80_xy`, `h80_abc`, `h80_au`.
+
+## H81 registered: the letters our own loop's outcomes turn on, before judges who see no formula (27 Dec 2026, 04:32 UTC)
+
+*Why.*  H77 to H80 took their places from a list of two blind typings, and every letter came out for the
+typings: the check has not yet contradicted a reading of our own chain.  The places where it could matter
+most are in the ledgers of the scholar loop.  Of the 147 failing ledger lines of 1929/30, a scan by program and
+my reading of the list finds six rows where the reader's verdict turns on single lower-case letters or digits
+that a judge can be shown.  There the reader knew the formula and the mathematics when looking at the ink,
+which is the situation the rule "context can rank two sign-supported candidates; it cannot substitute for sign
+evidence" is about.  The rule adopted after H72 (letters an outcome turns on go to the blind check before the
+status is entered) was never applied to them, for want of placed letters.
+*(A) a change the reader says the ink shows* (the table line then holds with a repair):
+page 51 row 26, the sign after the minus (transcription 2, reader y); page 63 row 8, the two letters in
+brackets (x, x; reader a, a); page 31 row 22, the third letter (c; reader d).  (Page 60 row 5 and page 66 row
+14 are of this kind and are done.)
+*(B) a change the mathematics wants and the reader says the ink refuses* (the line fails on the paper):
+page 104 row 10, the two letters under the bar (typed y, z; wanted z, y: line R238, the axiom of infinity);
+page 105 row 12, the last letter (typed c; wanted e: line R243) and the letter typed e above a struck one in
+the premise; page 60 rows 13 and 14, a digit and a letter each (typed 1, b and 0, a; wanted 0, b and 1, a).
+Twelve signs.
+*Design.*  Three locator folders, two locators each (Opus, Sonnet), brief unchanged: F1 (pages 51, 63, 31, 32;
+36 blanks), F2 (pages 38, 39, 60; 32 blanks), G (pages 104, 105; 28 blanks).  New in the tool: the host can name
+a single sign of a row as a place (the digits here), so that a digit is placed and cut like a letter; a rare
+letter keeps at least as many examples as controls.  Three packets, grey cuts, uses by the rule of H80, two
+judges each, general brief: {a, b, x} with 4 asked; {b, c, d, e} with 3 asked; {y, z, 0, 1, 2} with 5 asked.
+Examples also from the folders of H78 and H80.  Wider class sets than the two rival letters on purpose: the
+judge is not told which two are in question.
+*Rule.*  A judge counts in a packet if it names every hidden control.  (A): both count and read the reader's
+letter: the change stands as shown to judges without the formula.  Both read the transcription's: the change
+is marked as not borne out, the ledger and table line are flagged in the doubts file and the report.  (B):
+both read as typed: the failure stands on the ink by this route.  Both read the letter the mathematics wants:
+the line is flagged as possibly holding as written.  Anything else: open, listed.  No status of a table line
+is changed in this entry; a change would be its own entry.
+*Expectation.*  (A) at least three of the four signs as the reader has them; least sure the two of page 63,
+where the transcriber read another letter twice.  (B) at least seven of eight as typed; the overwritten
+place of page 105 may come back *cannot tell*.  Controls: all right in the first two packets; in the third,
+with five classes and small raised digits among the examples, one miss a judge would not surprise me.
+*Not covered.*  The ledger's changes of capitals, German letters, Greek letters, indices and bars (lines R028,
+R044, R045, R053, R078, R089, R097, R156, R169): the skeleton blanks lower-case letters only.
+About 0.6 million tokens, two agents at a time.

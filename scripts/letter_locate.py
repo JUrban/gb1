@@ -44,7 +44,9 @@ def row_text(text_md, row):
 def skeleton(tex):
     """(the text with every variable letter replaced by a numbered blank, [the letters in order]).  A variable letter is
     a lower-case letter in a formula (between $ signs) that stands alone: no lower-case letter beside it, not part of a
-    command, not in a subscript or superscript."""
+    command, not in a subscript or superscript.  Any other single sign can be named a place by writing it ⟦so⟧ in the
+    text (a digit, a sign outside a formula): the host does that in a row's text of PAGES.json (`texts`)."""
+    named = [(m.start(), m.end(), m.group(1)) for m in re.finditer(r"⟦(.)⟧", tex)]
     mask = list(tex); inmath = False; i = 0
     while i < len(tex):                               # outside $…$ nothing is a place
         if tex[i] == "$":
@@ -54,6 +56,8 @@ def skeleton(tex):
         i += 1
     if "$" not in tex:
         mask = list(tex)
+    for a, b, _ in named:
+        mask[a:b] = "#" * (b - a)
     s = "".join(mask)
     for m in re.finditer(r"\\[a-zA-Z]+", s):          # commands
         mask[m.start():m.end()] = "\\" * (m.end() - m.start())
@@ -61,12 +65,12 @@ def skeleton(tex):
     for m in re.finditer(r"[_^](\{[^{}]*\}|[^{])", s):    # subscripts and superscripts
         mask[m.start():m.end()] = "_" * (m.end() - m.start())
     s = "".join(mask)
-    places = [m.start() for m in re.finditer(r"(?<![a-z\\_])[a-z](?![a-z])", s)]
+    places = sorted([(m.start(), m.start() + 1, tex[m.start()]) for m in re.finditer(r"(?<![a-z\\_])[a-z](?![a-z])", s)] + named)
     out = []; last = 0
-    for k, p in enumerate(places, 1):
-        out.append(tex[last:p]); out.append(f"{BLANK}{k}"); last = p + 1
+    for k, (p, q, _) in enumerate(places, 1):
+        out.append(tex[last:p]); out.append(f"{BLANK}{k}"); last = q
     out.append(tex[last:])
-    return "".join(out), [tex[p] for p in places]
+    return "".join(out), [ch for _, _, ch in places]
 
 
 def components(gray, box, line=60):
@@ -140,7 +144,7 @@ def cmd_build(a):
     for pg in pages:
         img = Image.open(os.path.join(HERE, pg["image"])); gray = cv2.imread(os.path.join(HERE, pg["image"]), cv2.IMREAD_GRAYSCALE)
         for row in pg["rows"]:
-            tex = row_text(os.path.join(HERE, pg["text"]), row)
+            tex = (pg.get("texts") or {}).get(str(row)) or row_text(os.path.join(HERE, pg["text"]), row)      # texts: a row's text given by the host, with ⟦named⟧ places
             if tex is None:
                 raise SystemExit(f"{pg['page']} r{row}: no typed row")
             sk, letters = skeleton(tex)
@@ -259,7 +263,7 @@ def cmd_uses(a):
     page cannot tell which letter a cut shows.  Hidden controls, up to --hidden a letter: first from the asked pages
     that are paired (the second, fifth, … place of the letter, so that the first stays an example), then from the
     other paired pages (the first, fourth, …), and only if that does not fill the number from pages with one of the
-    letters (the second, fifth, …; counted as weak in the printed line).  Examples, up to --shown a letter: the
+    letters (the second, fifth, …; counted as weak in the printed line); never more than half the places of a letter.  Examples, up to --shown a letter: the
     places left, the asked pages first, then the paired ones, then the others, the pages gone through in turn one
     place at a time.  So a judge sees every letter in the ink of the page asked wherever the typing has it there,
     and a control is right only by its strokes (H79, H80)."""
@@ -290,6 +294,7 @@ def cmd_uses(a):
                         hid.append(pool[lab][pg][i])
         take([pg for pg in pages if pg in first and pg in paired], 1); take([pg for pg in pages if pg not in first and pg in paired], 0)
         strong = len(hid); take([pg for pg in pages if pg not in paired], 1)
+        hid = hid[:sum(len(v) for v in pool[lab].values()) // 2]; strong = min(strong, len(hid))        # a letter with few places keeps at least as many examples as controls
         rest = {pg: [k for k in pool[lab][pg] if k not in hid] for pg in pages}; shown = []
         for i in range(max([len(v) for v in rest.values()] or [0])):
             shown += [rest[pg][i] for pg in pages if i < len(rest[pg]) and len(shown) + sum(i < len(rest[q]) for q in pages[:pages.index(pg)]) < a.shown]
