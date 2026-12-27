@@ -10,7 +10,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent / "57-strokes"))
-from ink57 import compare, features, from_original, threshold
+from ink57 import compare, features, from_original, threshold  # noqa: E402
 
 # Coordinates in the unscaled RGB strips from 50-substitution/strips50.py.
 # Key (page, first line, last line). Value (strip origin, sign boxes).
@@ -78,14 +78,17 @@ def boxes():
             yield f"{page}.{row}", page, (a + x, b + y, c + x, d + y)
 
 
-def read_images():
+def read_images(pad=0):
     src = json.loads((ROOT / "annotations/pages_manifest.json").read_text())
     pages = {
         r["page"]: cv2.cvtColor(from_original(r), cv2.COLOR_RGB2GRAY)
         for r in src
         if r["page"] in {105, 106, 107}
     }
-    return {key: pages[p][b:d, a:c] for key, p, (a, b, c, d) in boxes()}
+    return {
+        key: pages[p][b - pad : d + pad, a - pad : c + pad]
+        for key, p, (a, b, c, d) in boxes()
+    }
 
 
 def label(key):
@@ -124,7 +127,9 @@ def report(images):
     controls = sorted(k for k in images if k.startswith("106.") and k != TARGET)
     adjacent = sorted(k for k in images if not k.startswith("106."))
     for level in LEVELS:
-        print(f"\nOtsu {level:+.1f} contrast")
+        if level != LEVELS[0]:
+            print()
+        print(f"Otsu {level:+.1f} contrast")
         feats = {k: features(im, level) for k, im in images.items()}
         density = {k: body(im, level) for k, im in images.items()}
         print("fill (* touches window)")

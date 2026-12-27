@@ -1,0 +1,62 @@
+padding 0
+target x y width height area at Otsu 686 1771 63 45 1508
+level -0.2
+fill control max, target 0.478 0.499
+adjacent chamfer n switches upon deletion of 107.04b
+adjacent cosine n switches upon deletion of 107.04b
+same chamfer u switches upon deletion of -
+same cosine u switches upon deletion of -
+level +0.0
+fill control max, target 0.511 0.532
+adjacent chamfer u switches upon deletion of 105.14b
+adjacent cosine u switches upon deletion of 105.14b
+same chamfer u switches upon deletion of -
+same cosine u switches upon deletion of -
+level +0.2
+fill control max, target 0.534 0.547
+adjacent chamfer u switches upon deletion of 105.14b
+adjacent cosine u switches upon deletion of 105.14b
+same chamfer u switches upon deletion of -
+same cosine u switches upon deletion of -
+n u tie (same observations reused)
+106.06au 2 10 0
+106.06bu 0 12 0
+106.06cu 0 12 0
+106.09an 9 3 0
+106.09bn 6 6 0
+106.22n 12 0 0
+106.23an 12 0 0
+106.23bn 10 2 0
+106.23cn 12 0 0
+106.15? 2 10 0
+padding 3
+target x y width height area at Otsu 686 1771 63 45 1508
+level -0.2
+fill control max, target 0.473 0.499
+adjacent chamfer n switches upon deletion of 107.04b
+adjacent cosine n switches upon deletion of 107.04b
+same chamfer u switches upon deletion of -
+same cosine u switches upon deletion of -
+level +0.0
+fill control max, target 0.515 0.532
+adjacent chamfer u switches upon deletion of 105.14b
+adjacent cosine u switches upon deletion of 105.14b
+same chamfer u switches upon deletion of -
+same cosine u switches upon deletion of -
+level +0.2
+fill control max, target 0.538 0.547
+adjacent chamfer u switches upon deletion of 105.14b
+adjacent cosine u switches upon deletion of 105.14b
+same chamfer u switches upon deletion of -
+same cosine u switches upon deletion of -
+n u tie (same observations reused)
+106.06au 2 10 0
+106.06bu 0 12 0
+106.06cu 0 12 0
+106.09an 9 3 0
+106.09bn 6 6 0
+106.22n 12 0 0
+106.23an 12 0 0
+106.23bn 11 1 0
+106.23cn 12 0 0
+106.15? 2 10 0
