@@ -1084,6 +1084,10 @@ tokens.  No status of a table line changes.
 *Where the letter check stands.*  Sixteen signs in nine rows of seven pages are read against the
 transcription: twelve as two blind typings had them, four as a reader of the loop had argued.  Seven signs on
 which a failure rests are read as typed.  53 hidden controls a model in the packets that stand, all right.
+Of these, 48 a model (42 different places, taken by rule and not for a doubt) lie in rows that the human
+transcriber typed: there both models, blind, read the transcriber's letter every time.  So the sixteen signs
+are not a standing difference between how a model and how this transcriber read the hand; they are places.
+(They were chosen for a doubt, so no rate of slips follows from them.)
 One place of the twelve-letter row on page 51 stays unreadable alone; one letter of page 104 was named as a
 digit.  What the design still cannot exclude: a judge sees what stands next to the letter (a bracket, a
 neighbour), and all the routes are one family of models.  For that there is now a sheet for a human reader

@@ -19055,3 +19055,13 @@ Folder: `data/letter_locate/human_sheet/reader/` (local; no picture in Git).  Th
 stay outside Git until the sheet is read, since the spec carries the labels of the hidden controls.
 `reports/human_check_letters/README.md` tells a reader what to do and what not to read first.
 It needs a person: the user, or anyone the user asks.
+
+## A count from the packets that stand: the controls in rows a human typed (27 Dec 2026, 04:44 UTC)
+
+No run.  Over the seven packets that stand (H77, three of H80, three of H81) the hidden controls are 53 a
+model.  By the kind of row in the page texts: 48 lie in rows typed by the human transcriber (42 different
+places, six being used in two packets) and 5 in rows of our second pass.  Both judges name all of them.
+So where a place is taken by rule and not for a doubt, the two models read the transcriber's letter 42 times of
+42, blind.  This is the nearest thing to a human anchor the letter check has until the sheet is read: its
+sixteen answers against the transcription are not a general habit of reading this hand otherwise.  No rate of
+slips follows (the sixteen were chosen for a doubt).  Into the report, at "Where the letter check stands".
