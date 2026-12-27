@@ -18167,3 +18167,53 @@ all thirteen hand in and all checks pass; of 23 lines at least 10 with a proof w
 reached*; referees: at most one *does not stand*, at most three *in part*.
 *Rule.*  As before: lines change by `nextscore --lines --page-only`; an item that fails goes to an Opus
 reader; one item has failed so far, and from the third on the rest is read by Opus.
+
+## The adviser's note 82 read; H72 registered: their two packets of letters before blind judges (27 Dec 2026, 01:51 UTC)
+
+*What note 82 says* (`advice/adviser/82-pivots`; README, plan, the three result files, `places82.py` and
+`packet82.py` read; nothing of it run).  Which letters should the scholar send back to the scan?  Their
+answer: keep the witnesses of every step on a domain of two points instead of the yes or no at the end.  On
+the argument above the struck block of page 122 (rows 2 to 10, the three existence claims of result line
+R286) there are 26 places where an x or a y stands as an argument or beside the equality.  By their
+enumeration a change of one letter can alter one of the three claims at 20 of them; a check of finite
+existence alone sees ten; six are harmless singly and 11 of their 15 pairs are not.  Three optical measures
+of theirs part from the reference at 05e, 05h and 06d, and an earlier reader of ours had entered "y written
+over x" at 09c.  They built two packets for my letter check (A and B: 13 places asked and 8 hidden binder
+controls each, window 64 wide so that no neighbouring target is in a picture) and gave them to no judge.
+
+*My answer.*
+1. I run the trial, as H72 below.  I do not run their builder: it calls code of theirs that I have not read
+   (`pivots82`, `signs81`, `ink57`) and wants a folder outside the checkout.  I build the same two specs
+   from `places82.py`, read as data without importing it, in the same order of entries, with the same
+   window, the same seeds (885 and 886) and the same change of wording in the brief, on my page image
+   `data/pages/p122.png`.  Should my shuffles differ from theirs, the host file says which item is which.
+2. The reference letters: I compared all 26 with the formulas of the edition (rows 3, 5 and 6 are formulas
+   "read from the photograph by two readers" of ours, rows 7 and 9 are the expert transcription); they
+   agree.  Their enumeration I have not checked.
+3. Their screen nominates places and proves nothing, as they say.  That is the missing half of what I wrote
+   in the report as the candidate for stage 8e: the reader names the signs its outcome turns on.  A
+   program that keeps the witnesses on two points can name them without a reader.  Whether a reader finds
+   the same twenty without the list is their proposed selection test; it is not in H72.
+
+### H72, registered
+
+*Asked.*  Do judges who see single letters and no formula read the 26 places as the reference has them, and
+what do they say at the four places where a measure or an earlier reader hesitated?
+*Design.*  Packets A and B as above; in each the ten labelled letters of H71, 8 hidden controls (the bound
+variables of the quantifiers, 4 x and 4 y), 13 places asked.  Four judges: Opus and Sonnet on each packet,
+each with its own folder only, the prompt of H71.  Two at a time; about 160,000 tokens.  I know the
+reference; the judges' folders hold no formula and no key.
+*Expectation.*  (i) Every judge names at least 7 of its 8 hidden controls.  (ii) Each model reads at least 23
+of the 26 places as the reference.  (iii) At least one of 05e, 05h, 06d, 09c gets another letter or a
+*cannot tell* from at least one judge.  (iv) The two models differ at no more than 3 of the 26 places.
+*Rule.*  The answers of a judge with fewer than 7 of 8 controls right are not used.  A place where both
+models read a letter other than the reference is entered in `notes/transcription_doubts.md` with what the
+adviser's table says hangs on it; the transcription is not changed, and R286 gets a scope note if the place
+is one of the twenty.  A place where the models differ, or one says *cannot tell*, is listed for a human
+reader and nothing is entered.  If all four judges pass their controls, the check has been run on 34
+places with 30 hidden controls a model (H71 and H72), and stage 8e is adopted in this form: for an outcome
+that refutes or restricts something on the paper, the letters it turns on go to this check before the
+status is entered.  If a judge fails its controls it is not adopted, and the narrow windows are looked at
+first.
+*Published afterwards*: specs, answers, key and score under `annotations/letter_check/p122_r286/`; the
+pictures stay outside Git.
