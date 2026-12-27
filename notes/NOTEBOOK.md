@@ -19213,3 +19213,34 @@ has.  Pages 18, 19, 28, 46, 66 rebuilt; each diff is the six new lines.  Tests: 
 *Not done.*  A blind check of these five (German letters as places, which need labelled German letters; the
 transcription has 12 German F and no German G) would cost about 0.25 million tokens for at most five marks.
 The other eight marks have no reading in the ledgers.
+
+## H83 registered: the thirteen formula marks left unread, before readers who do not know the argument (27 Dec 2026, 05:24 UTC)
+
+*Why.*  The edition of the rows without transcription still has 13 formula marks that nobody typed (9 pages;
+none a test page).  At five of them a ledger reader of the loop, who knew the argument, read the sign and says
+the ink shows it; the edition prints a formula only if a reader who did not know the argument typed it, so the
+five stand in block G as proposals and the marks stay.  The second pass left these marks unread although its
+readers had the enlarged row; what stands there is short and unlike a formula (a name, a letter), or stands in
+an insertion.  This is the direction "from the argument back to the ink" of the loop, for our own layer.
+*Design.*  `scripts/loop_marks.py packet` (seed 83): 21 rows on the 9 pages, the 13 with an unread mark and 8
+hidden controls, which are rows of the same pages with one typed formula of one to six signs taken out and a
+mark put in its place (chosen by the program; at most two a page; rows without a doubtful formula or struck
+text).  For each row: the row as the edition prints it with its one mark, an overview of the page's width
+with the row's band marked, four tiles enlarged twice showing the row and 120 pixels above and below, the two
+notation sheets.  Brief `config/unread_mark.md`: find the place by what is typed before and after it, type the
+ink sign for sign, `nothing` and `cannot read` are full answers; an insertion led into the row belongs to
+it.  Two readers, Opus and Sonnet, each alone.  They see no ledger, no reading of the loop, no page text
+beyond the row.
+*Rule.*  Answers are compared by program, symbol for symbol after the normaliser of the formula tools
+(`fnorm`); near misses are listed and not counted.  A reader counts if it types at least 6 of the 8 controls
+as the edition has them.  At a mark the loop has read: typed the same by both counting readers, the edition
+prints the formula at the mark; by one, it prints it as doubtful (`[$…$?]`); by none, the mark stays and the
+answers are listed.  At a mark the loop has not read: the same formula from both counting readers is printed
+as doubtful (two readers of two models, none with the argument); anything else, the mark stays and the answers
+are listed in block G.  `nothing` from both is listed and the mark stays: taking a mark out needs a look at
+the words, which is not asked here.
+*Expectation.*  Controls: each reader at least 6 of 8.  Of the five marks the loop read, at least three typed
+the same by at least one reader; the name at the end of page 28 row 6 and the German letter of page 18 are
+plain, the two that stand in insertions (page 19 row 12, page 66 row 24) are where I expect a miss.  Of the
+other eight, at most three typed alike by both.
+About 0.2 million tokens, two agents.

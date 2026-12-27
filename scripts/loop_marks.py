@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Formula marks that the edition's second pass left unread (`¤`), with what a reader of the scholar loop read there.
 
-    python scripts/loop_marks.py [OUT.json]
+    python scripts/loop_marks.py [OUT.json]                      the loop's readings at unread marks, from the published ledgers
+    python scripts/loop_marks.py packet DEST [--readers opus,sonnet --controls 8 --seed 83]    folders for readers who type what stands at a mark
+    python scripts/loop_marks.py score DEST                      hidden controls and the answers at the unread marks
 
 Reads the published files only: annotations/gaps2930/pNNN.json (rows with `marks_left`) and the ledgers of the
 scholar loop, annotations/scholar_loop/ms2930/ledger/cNN/{ledger.tsv, pageNNN/changes.tsv}.  A reading is taken where a
@@ -9,7 +11,7 @@ ledger line proposes, for that row, to put something at an unread mark (`rNN.K: 
 the ink shows it; the wording and what the reader saw come from changes.tsv.  The edition prints these as proposals
 in block G (src/edition/machine.py); the mark in the text stays, because no blind reader has typed the sign.
 """
-import glob, json, os, re, sys
+import glob, json, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AT_MARK = r"r0*{row}(?:\.\d+\+?)?: *(?:¤|unread) *(?:→|->)"
@@ -52,7 +54,150 @@ def load():
     return pages, ledgers, changes
 
 
+RESERVED = {25, 45, 64, 85, 91, 113}              # the test pages of 1929/30: in no packet
+
+
+def clean(text):
+    """A row as the edition prints it, for a reader's sheet: the raised question mark as `(?)`."""
+    return text.replace("<sup>?</sup>", "(?)")
+
+
+def controls(rows_by_page, asked_pages, n, rng, short=lambda f: True):
+    """[(page, row, k)]: up to n rows of the pages that have an asked mark, at most two a page, in which the k-th typed
+    formula is taken out and a mark put in its place.  A row qualifies if it has no mark left, no doubtful formula, no
+    struck text, and its typed formulas are exactly the `$…$` pieces of its text; the formula taken out must be short
+    (the function `short`), as what stands at an unread mark usually is."""
+    cand = []
+    for p in sorted(asked_pages):
+        for r, v in sorted(rows_by_page.get(p, {}).items()):
+            at = v.get("at_marks") or []
+            if v.get("marks_left") or v.get("doubtful_formulas") or "~~" in v["text"] or not at or re.findall(r"\$[^$]*\$", v["text"]) != at:
+                continue
+            ks = [k for k, f in enumerate(at) if short(f)]
+            if ks:
+                cand.append((p, int(r), rng.choice(ks)))
+    rng.shuffle(cand); out = []; per = {}
+    for p, r, k in cand:
+        if len(out) < n and per.get(p, 0) < 2:
+            out.append((p, r, k)); per[p] = per.get(p, 0) + 1
+    return sorted(out)
+
+
+def with_mark(text, k):
+    """The row's text with its k-th `$…$` replaced by the mark; (text, the formula taken out)."""
+    parts = list(re.finditer(r"\$[^$]*\$", text)); m = parts[k]
+    return text[:m.start()] + "¤" + text[m.end():], m.group(0)
+
+
+def norm(answer):
+    """An answer or a formula for comparison: (`nothing` | `cannot read` | the tuple of its signs)."""
+    global _M
+    if _M is None:
+        sys.path[:0] = [f"{HERE}/scripts/ms1927", f"{HERE}/scripts", f"{HERE}/src", HERE]
+        from formulas import macros_of
+        _M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
+    from formulas import fnorm, expand
+    w = answer.strip().strip("`").strip()
+    if w.lower().rstrip(".") in ("nothing", "cannot read"):
+        return w.lower().rstrip(".")
+    return tuple(fnorm(expand(w.replace("$", " ").strip().rstrip("."), _M)) or ())
+
+
+_M = None
+
+
+def cmd_packet(a):
+    """packet DEST: folders for readers who type what stands at a mark.  Every unread mark of the edition outside the
+    test pages, and hidden controls: rows of the same pages with one typed formula replaced by a mark."""
+    import random
+    from PIL import Image, ImageDraw
+    import letter_locate as LL
+    rng = random.Random(a.seed); rows_by_page = {}
+    for f in sorted(glob.glob(f"{HERE}/annotations/gaps2930/p*.json")):
+        p = int(re.search(r"p(\d+)\.json$", f).group(1))
+        if p not in RESERVED:
+            rows_by_page[p] = json.load(open(f, encoding="utf-8"))["rows"]
+    asked = sorted((p, int(r)) for p, rows in rows_by_page.items() for r, v in rows.items() if v.get("marks_left") == 1 and v["text"].count("¤") == 1)
+    ctl = controls(rows_by_page, {p for p, _ in asked}, a.controls, rng, short=lambda f: 1 <= len(norm(f)) <= 6)
+    places = [dict(page=p, row=r, name=f"p{p:03d}_l{r:02d}", kind="asked", text=clean(rows_by_page[p][f"{r:02d}"]["text"]), key=None) for p, r in asked]
+    for p, r, k in ctl:
+        t, key = with_mark(rows_by_page[p][f"{r:02d}"]["text"], k)
+        places.append(dict(page=p, row=r, name=f"p{p:03d}_l{r:02d}", kind="control", text=clean(t), key=key))
+    places.sort(key=lambda x: (x["page"], x["row"])); os.makedirs(a.dest, exist_ok=False); names = a.readers.split(",")
+    md = ["# The rows", ""]
+    for x in places:
+        img = Image.open(f"{HERE}/data/pages/p{x['page']:03d}.png")
+        box, (ry0, ry1) = LL.band(f"{HERE}/data/lines/p{x['page']:03d}.json", x["row"], img.size, above=a.above, below=a.below)
+        f = 1500 / img.size[0]; ov = img.crop(box).convert("RGB").resize((1500, max(1, round((box[3] - box[1]) * f))), Image.LANCZOS); d = ImageDraw.Draw(ov)
+        y0, y1 = (ry0 - box[1]) * f, (ry1 - box[1]) * f
+        for xs in ((0, 16, 0), (1500, 1484, 1500)):                      # two wedges at each edge: the band of the row
+            d.polygon([(xs[0], y0 - 9), (xs[1], y0), (xs[2], y0 + 9)], fill="black"); d.polygon([(xs[0], y1 - 9), (xs[1], y1), (xs[2], y1 + 9)], fill="black")
+        ts = LL.tiles(img.size[0]); pics = {f"{x['name']}_overview.png": ov}
+        for t, (tx0, tx1) in enumerate(ts, 1):
+            pics[f"{x['name']}_t{t}.png"] = LL.draw_tile(img, (tx0, box[1], tx1, box[3]), [], False)
+        for n in names:
+            os.makedirs(f"{a.dest}/{n}", exist_ok=True)
+            for fn, im in pics.items():
+                im.save(f"{a.dest}/{n}/{fn}")
+        md += [f"## {x['name']}", "", "The row as typed (`¤` is the place asked about):", "", f"    {x['text']}", "",
+               f"Pictures: `{x['name']}_overview.png`; tiles " + ", ".join(f"`{x['name']}_t{t}.png` (x {x0} to {x1})" for t, (x0, x1) in enumerate(ts, 1)) + ".",
+               f"The row's own ink lies between about y = {ry0} and y = {ry1}; the pictures show from y = {box[1]} to y = {box[3]}.", ""]
+    for n in names:
+        open(f"{a.dest}/{n}/rows.md", "w", encoding="utf-8").write("\n".join(md) + "\n")
+        shutil.copy(f"{HERE}/config/unread_mark.md", f"{a.dest}/{n}/TASK.md")
+        for fn in ("notation.md", "notation_1.png", "notation_2.png"):
+            shutil.copy(f"{HERE}/config/notation/{fn}", f"{a.dest}/{n}/{fn}")
+    json.dump(dict(seed=a.seed, places=places), open(f"{a.dest}/host-only.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(f"places: {len(places)} (asked {len(asked)}, hidden controls {len(ctl)}) on {len({x['page'] for x in places})} pages; readers: {len(names)}; pictures a place: {len(pics)}")
+
+
+def read_answers(path, names):
+    out = {}
+    if os.path.exists(path):
+        for ln in open(path, encoding="utf-8"):
+            c = ln.rstrip("\n").split("\t")
+            if len(c) >= 2 and c[0].strip() in names:
+                out[c[0].strip()] = (c[1].strip(), c[2].strip() if len(c) > 2 else "", c[3].strip() if len(c) > 3 else "")
+    return out
+
+
+def cmd_score(a):
+    """score DEST: for each reader the hidden controls typed as the edition has them; for each asked mark the readers'
+    answers, whether they are the same, and whether they are the reading of the scholar loop (unread_marks.json)."""
+    host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); places = host["places"]; names = {x["name"] for x in places}
+    readers = sorted(n for n in os.listdir(a.dest) if os.path.isdir(f"{a.dest}/{n}"))
+    ans = {n: read_answers(f"{a.dest}/{n}/answers.tsv", names) for n in readers}
+    loop = {(x["page"], x["row"]): x for x in json.load(open(f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json", encoding="utf-8"))["readings"]}
+    score = dict(readers={}, asked=[])
+    for n in readers:
+        ctl = [x for x in places if x["kind"] == "control"]
+        right = [x["name"] for x in ctl if x["name"] in ans[n] and norm(ans[n][x["name"]][0]) == norm(x["key"])]
+        kinds = [("nothing" if norm(v[0]) == "nothing" else "cannot read" if norm(v[0]) == "cannot read" else "typed") for k, v in ans[n].items()]
+        score["readers"][n] = dict(answers=len(ans[n]), controls=len(ctl), controls_right=len(right), controls_missed=sorted(set(x["name"] for x in ctl) - set(right)),
+                                   typed=kinds.count("typed"), nothing=kinds.count("nothing"), cannot_read=kinds.count("cannot read"))
+        print(f"{n}: answers {len(ans[n])} of {len(places)}; hidden controls typed as the edition has them: {len(right)} of {len(ctl)}; typed {kinds.count('typed')}, nothing {kinds.count('nothing')}, cannot read {kinds.count('cannot read')}")
+    for x in places:
+        if x["kind"] != "asked":
+            continue
+        got = {n: ans[n].get(x["name"], ("", "", "")) for n in readers}; nn = {n: norm(v[0]) if v[0] else None for n, v in got.items()}
+        typed = [v for v in nn.values() if isinstance(v, tuple) and v]; lp = loop.get((x["page"], x["row"]))
+        row = dict(name=x["name"], answers={n: dict(answer=v[0], certainty=v[1]) for n, v in got.items()},
+                   readers_alike=len(typed) == len(readers) and len(set(typed)) == 1, loop=lp["reading"] if lp else None,
+                   as_the_loop=sorted(n for n, v in nn.items() if lp and v == norm(lp["reading"])))
+        score["asked"].append(row)
+        print(f"{x['name']}: " + "; ".join(f"{n} {v[0] or '-'} ({v[1] or '-'})" for n, v in got.items()) + f" | alike: {'yes' if row['readers_alike'] else 'no'}"
+              + (f" | loop {lp['reading']}: as the loop {', '.join(row['as_the_loop']) or 'none'}" if lp else " | no loop reading"))
+    json.dump(score, open(f"{a.dest}/score.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+
 def main():
+    import argparse
+    if len(sys.argv) > 1 and sys.argv[1] in ("packet", "score"):
+        ap = argparse.ArgumentParser(); sub = ap.add_subparsers()
+        p = sub.add_parser("packet"); p.add_argument("dest"); p.add_argument("--readers", default="opus,sonnet"); p.add_argument("--controls", type=int, default=8)
+        p.add_argument("--seed", type=int, default=83); p.add_argument("--above", type=int, default=120); p.add_argument("--below", type=int, default=120); p.set_defaults(f=cmd_packet)
+        p = sub.add_parser("score"); p.add_argument("dest"); p.set_defaults(f=cmd_score)
+        a = ap.parse_args(); return a.f(a)
     pages, ledgers, changes = load(); got = readings(pages, ledgers, changes)
     out = sys.argv[1] if len(sys.argv) > 1 else f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json"
     json.dump(dict(what="formula marks the edition's second pass left unread, as a reader of the scholar loop read them",
