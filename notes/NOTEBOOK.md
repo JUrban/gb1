@@ -19591,3 +19591,26 @@ counts.  I read none of the English of 1934; the control pages are 1929/30.
 *Rules and expectation:* as H85 after the pilot.  Pages passing: 58 or more of 61.  Planted gaps supplied: 0
 of 20.  chrF 0.88 to 0.97 on the plain controls.  About 0.23 million tokens.  No review round is registered
 for 1934 here; H86 says what the stage does on this hand's readings.
+
+## H87 result: the 1934 reading in English, kept local (27 Dec 2026, 21:29 UTC)
+
+Three Sonnet readers, one after the other, 246,866 tokens (80,573; 80,992; 85,301; 7 to 13 tool calls); all
+three tool logs: no path outside the reader's folder.  Packets `data/ms1934/english/h87`, English
+`data/ms1934/english/en/` (61 page files, index, whole text, `PROVENANCE.json`); nothing of either in Git.
+The frozen reading is unchanged (131 of 131 files of `FREEZE.sha256`) and nothing was written into
+`edition_v3`.  I read none of the English.
+*By the check* (printed): 61 of 61 pages pass; 9,429 English words; 2 translator's notes; no paragraph with
+its formulas in another order; full stops 629 in the German, 628 in the English (1 page with more).
+*Controls* (1929/30 pages; other terms taken out than in H85): planted gaps supplied 0 of 20, 20 of 20 kept;
+chrF on the plain pages 0.934 (page 118), 0.905 (53), 0.907 (89), 0.947 (30).
+*Against the expectation:* pages 61 (58 or more), gaps 0 (0), chrF 0.91 to 0.95 (0.88 to 0.97), tokens 0.25
+million (0.23).  All met.
+*Over the three rounds* (H85, H86, H87): 171 pages of two manuscripts in English, every page accepted by the
+program, 0 of 40 planted gaps supplied (five of the eight translators had a page with gaps), 10 of 10 planted
+faults found by the reviewer;
+689,044 tokens, one reader at a time.  `reports/pipeline.md` has the commands.
+*Open, not run.*  (a) A review packet without planted faults, to see whether a found fault ends the reviewer's
+search on a page (limit (a) of H86); about 70,000 tokens.  (b) The same English for the untranscribed rows of
+1929/30, which have the local model's (595 rows; its chrF on the control pages was 0.82 to 0.88 against 0.90
+to 0.97 here); one batch.  (c) The unread-mark stage on the readings of 1927 and 1934, as before, held for
+the user's word.

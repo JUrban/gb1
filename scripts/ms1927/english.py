@@ -368,7 +368,7 @@ def cmd_publish(a):
                     controls=score.get("controls"), not_translated=sorted(s["key"] for s in allp if s["key"] not in done),
                     review=dict(rev[0], run=runs.get("review"), pages_compared=sorted(sampled & {x["key"] for x in mine})) if rev else None)
         json.dump(prov, open(os.path.join(out, "PROVENANCE.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-        print(f"{d}/en: {n} of {len(allp)} pages")
+        print(f"{os.path.relpath(out, HERE)}: {n} of {len(allp)} pages")
     if rev:
         where = {k: os.path.relpath(os.path.abspath(a.out) if a.out else os.path.join(HERE, x["dir"], "en"), os.path.dirname(rev_path)) + "/" + x["file"] for k, x in done.items()}
         review_file(rev_path, rev[0], rev[1], done, runs.get("review") or {}, lambda k: where[k])

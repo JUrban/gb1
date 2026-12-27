@@ -212,6 +212,22 @@ python pipeline.py passes look  --out OUT --gallery GALLERY             # materi
 python pipeline.py passes apply --out OUT [--translate]                 # corrected readings, layout record applied, reports rewritten
 ```
 
+`--translate` uses a local model and needs the GPU.  Without one, the running text of a folder of page files
+is put into English by a language-model reader (H85 to H87 of the notebook; used for the 1927 notebook and,
+kept local, the 1934 manuscript):
+
+```
+python scripts/ms1927/english.py packet DEST --dirs FOLDER              # the running text in batches, each a folder for one translator; hidden control pages among them
+python scripts/ms1927/english.py check DEST                             # which pages a program accepts (formulas, marks), what the controls say
+python scripts/ms1927/english.py publish DEST [--out FOLDER]            # one English file a page, an index, the whole text, PROVENANCE.json
+python scripts/ms1927/english.py review-packet DEST OUT                 # accepted pages with planted faults, for a second reader who compares English and German
+python scripts/ms1927/english.py review-score OUT                       # planted faults found, the reader's own findings
+```
+
+A translator's folder holds the brief (`config/translate_reading.md`: translate what stands there, supply
+nothing, mend nothing), the guide with its glossary, the German and a checker it runs itself.  About 3,400
+tokens a page for the translator on the 1927 notebook.
+
 | stage | output | what happens |
 |---|---|---|
 | pages | `OUT/pages/<photo>_{L,R,S}.png`, `OUT/pages.json` | the sheet is found in the photograph, perspective removed, a spread split at the gutter (`--single` for single leaves, `--rotate180` for upside-down shots) |

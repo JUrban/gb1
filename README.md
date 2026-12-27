@@ -287,6 +287,9 @@ Working notes with every experiment, dead end and decision are in
   meaning (three doubtful blemishes, listed in `edition/ms1927/english_review.md`, not applied).  It is a
   machine translation of a machine reading: every error of the reading is in it, and no person has read it
   against the German.
+  The same stage then ran on the 1934 manuscript, whose text is kept out of this repository: 61 of 61 pages
+  accepted, none of 20 planted terms supplied, chrF 0.91 to 0.95 on the four control pages; the English is
+  on the machine that made it (`data/ms1934/english/en/`), not here.
 
 ## Ground rules of the edition
 
