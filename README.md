@@ -250,6 +250,20 @@ Working notes with every experiment, dead end and decision are in
   table that says for every step whether it is on the page or supplied, and refereed by two readers, one of
   each model: on 1929/30 seven matters, 121 steps (51 on the page, 61 supplied), no proof falls, 7 of 12
   reports name a gap, and twice both referees name the same step (`annotations/scholar_loop/ms2930/argue/`).
+* **27 Dec 2026: the tables settled, and single signs checked blind** (`reports/scholar_loop.md`, stages 8d
+  to 8f).  The three tables of results have 727 lines (294, 237, 196); after a sweep by Sonnet readers with
+  Opus referees and a blind question "laid down or claimed?", 6 are still *tested only* or *not checked* (5 of
+  1927, 1 of 1934).  1929/30: 104 proved on the page, 88 with a repair, 82 with a proof supplied by a reader,
+  12 fail as written, 6 left open by the page, 2 laid down.  Where a verdict turns on a single sign, the sign
+  goes before readers who know nothing of the argument: two locators see the typed row with its letters
+  blanked and say only where each stands; the signs are cut out, in grey, and shown with labelled examples of
+  the same hand and hidden controls to two judges who see no formula, no row and no page.  So far, on
+  1929/30: 21 signs in 13 rows of 10 pages are read against the transcription (14 as two blind typings had
+  them, 7 as a reader of the loop had argued from the mathematics), 7 signs on which a failure rests are read
+  as typed, and each judge names every hidden control (69 a model).  Twice the locators, who know no letter,
+  also said that a row is not built as typed, at places the loop had found.  Files:
+  `annotations/letter_locate/`, `annotations/letter_check/`; the rows are in `notes/transcription_doubts.md`.
+  The same signs wait on two sheets for a human reader (`reports/human_check_letters/README.md`).
 
 ## Ground rules of the edition
 

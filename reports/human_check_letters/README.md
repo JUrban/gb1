@@ -36,5 +36,18 @@ examples and the key stay outside Git until the sheet has been read (`data/lette
 `human_uses.tsv`, `human_sheet/host-only.json`); the sheet can be rebuilt from them with
 `scripts/letter_check.py build … --judges reader --seed 86`.
 
+## A second sheet: capitals, a connective and a zero
+
+    /project/data/letter_locate/human_sheet_2/reader/
+
+The same kind of sheet for the five signs of notebook entry H82: 24 labelled signs (four each of A, B, C, 0,
+& and ∨), 17 unlabelled items.  Hand in `answers.tsv` in that folder in the same form; about ten minutes.
+
+    cd /project && rocm-venv/bin/python scripts/letter_check.py score data/letter_locate/human_sheet_2
+
+Its spec, uses and key are `data/letter_locate/human2_spec.json`, `human2_uses.tsv`,
+`human_sheet_2/host-only.json` (seed 87, cuts 88 wide); no labelled sign comes from a row that a locator
+could not place in full.
+
 Built on 27 December 2026 from the places of notebook entries H77, H80 and H81: grey cuts at fixed levels,
 examples and controls by the rule of `scripts/letter_locate.py uses` (three shown, one hidden a sign).

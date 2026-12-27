@@ -19163,3 +19163,21 @@ wrong, and no other row.  It is a by-product of stage 8e at no cost and belongs 
 it occurs (it does now).  Tests: 345 pass.
 *Open.*  German and Greek letters, indices and bars as places (eight table lines of 1929/30); the ledgers of
 1927 and 1934 (counts only); the human sheet has the 25 signs up to H81 and not these five.
+
+## After H82: the locators' flag is not made a stage; a second human sheet; README (27 Dec 2026, 05:09 UTC)
+
+*Considered and not run: a "build check" of its own* (locators over all formula rows, to find rows not built
+as typed).  The flag found three rows in twelve folders and no row wrongly, and it is tempting.  Against it:
+a locator pass costs about 4,400 tokens a blank for the pair (report, section 4), some 20 thousand a row;
+every formula row of 1929/30 has had a second blind typing already (241 transcribed rows by two readers; the
+untranscribed rows by a second formula reader and a third on the doubtful ones), and a second typing says
+what the row is, not only that it is built otherwise.  Of the 45 formula doubts of the transcribed rows only
+two differ from the transcription in the number of places and are not yet located (page 53 rows 1 and 3;
+counted by program), too few to measure a rate.  So the flag stays what it is: a by-product of stage 8e that
+is written into the doubts file whenever it occurs.  A measurement with planted rows (a letter too many, a
+letter too few) would cost about 0.4 million tokens and is not worth it while a second typing exists.
+*A second sheet for a human reader*: the five signs of H82, 12 hidden controls, 24 labelled signs, built by
+the new rule (no label from a row a locator could not place); `data/letter_locate/human_sheet_2/reader/`,
+described in `reports/human_check_letters/README.md`.  Local, no picture in Git.
+*README*: a paragraph for 27 December (tables: 727 lines, 6 without a settled status; 1929/30 by status,
+counted by program from the latest table: 104, 88, 82, 12, 6, 2; the letter check as it stands).
