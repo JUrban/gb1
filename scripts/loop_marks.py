@@ -116,6 +116,62 @@ def controls(rows_by_page, asked_pages, n, rng, short=lambda f: True):
     return sorted(out)
 
 
+CONTEXT = """
+## In this folder: the rows above and below
+
+`rows.md` also gives, for each row, the rows above and below it as they have been typed (words in the reading we
+have, formulas in `$…$`).  Their ink is accounted for.  A formula that is typed in one of them, or elsewhere in the
+row itself, is not what the mark stands for, even if it is the formula nearest to the place.  A `¤` in a
+neighbouring row is that row's own place, not yours.  The typed words can be wrong in detail; the order counts.
+
+Some of the marks in this folder stand where nothing is written that is not already typed.  If at the place of the
+mark you find only shorthand, or only ink that the row or a neighbouring row already has, answer `nothing` and say
+in the last column what stands there.
+"""
+
+
+def page_rows(page, rows_by_page):
+    """{row: text} of a page as it is typed: rows of the second pass as the edition prints them, rows with a
+    transcription in the transcriber's words with the formulas typed."""
+    sys.path[:0] = [f"{HERE}/scripts/ms1927", f"{HERE}/scripts", f"{HERE}/src", HERE]
+    import alignfmt, gaps2930
+    from formulas import macros_of
+    global _M
+    if _M is None:
+        _M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
+    out = {int(r): clean(v["text"]) for r, v in rows_by_page.get(page, {}).items()}
+    al = alignfmt.load(page) or {}; blk = alignfmt.block_of(page) if al else None
+    for lid, rec in sorted(al.items()):
+        if lid not in out and isinstance(rec["spec"], list):
+            toks = [blk["tokens"][i] for i in rec["spec"] if i < len(blk["tokens"])]
+            if toks:
+                out[lid] = gaps2930.expert_text(toks, lambda tex: "$" + tex + "$", _M)
+    for f in sorted(glob.glob(f"{HERE}/annotations/gaps2930/unread_marks_blind*.json")):          # what an earlier round printed at a mark
+        for m in json.load(open(f, encoding="utf-8"))["marks"]:
+            if m["page"] == page and m.get("printed") and m.get("old") in (None, "¤") and out.get(m["row"], "").count("¤") == 1:
+                out[m["row"]] = re.sub(r"¤(\(\?\))?", lambda _: m["printed"], out[m["row"]])
+    return out
+
+
+def planted(rows_by_page, pages, n, rng, taken):
+    """[(page, row, text)]: up to n rows of the given pages, at most one a page, with a mark put between two words where
+    the second pass found no formula.  The right answer there is `nothing`.  A row qualifies if it has no mark, no
+    doubtful item, no struck text and four or more words."""
+    cand = []
+    for p in sorted(pages):
+        for r, v in sorted(rows_by_page.get(p, {}).items()):
+            if (p, int(r)) in taken or "¤" in v["text"] or v.get("doubtful_formulas") or "~~" in v["text"] or "[" in v["text"]:
+                continue
+            it = list(re.finditer(r"\$[^$]*\$|[^\s$]+", v["text"])); gaps = [i for i in range(1, len(it)) if "$" not in it[i - 1].group(0) and "$" not in it[i].group(0)]
+            if sum("$" not in m.group(0) for m in it) >= 4 and gaps:
+                i = rng.choice(gaps); cand.append((p, int(r), v["text"][:it[i].start()] + "¤ " + v["text"][it[i].start():]))
+    rng.shuffle(cand); out = []; seen = set()
+    for p, r, t in cand:
+        if len(out) < n and p not in seen:
+            out.append((p, r, t)); seen.add(p)
+    return sorted(out)
+
+
 def with_mark(text, k):
     """The row's text with its k-th `$…$` replaced by the mark; (text, the formula taken out)."""
     parts = list(re.finditer(r"\$[^$]*\$", text)); m = parts[k]
@@ -130,7 +186,7 @@ def norm(answer):
         from formulas import macros_of
         _M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
     from formulas import fnorm, expand
-    w = answer.strip().strip("`").strip()
+    w = re.sub(r"[„“”\"‚‘]", " ", answer).strip().strip("`").strip()          # a quotation mark beside the mark is in the row already
     if w.lower().rstrip(".") in ("nothing", "cannot read"):
         return w.lower().rstrip(".")
     return tuple(fnorm(expand(w.replace("$", " ").strip().rstrip("."), _M)) or ())
@@ -151,13 +207,25 @@ def cmd_packet(a):
         if p not in RESERVED:
             rows_by_page[p] = json.load(open(f, encoding="utf-8"))["rows"]
     without = set(filter(None, (a.without or "").split(",")))
-    asked = sorted((p, int(r)) for p, rows in rows_by_page.items() for r, v in rows.items() if v["text"].count("¤") == 1 and f"p{p:03d}_l{int(r):02d}" not in without)
-    ctl = controls(rows_by_page, {p for p, _ in asked}, a.controls, rng, short=lambda f: 1 <= len(norm(f)) <= 6)
+    only = set(filter(None, (a.only or "").split(",")))
+    asked = sorted((p, int(r)) for p, rows in rows_by_page.items() for r, v in rows.items() if v["text"].count("¤") == 1 and f"p{p:03d}_l{int(r):02d}" not in without
+                   and (not only or f"p{p:03d}_l{int(r):02d}" in only))
+    extra = json.load(open(a.extra, encoding="utf-8")) if a.extra else []
+    for e in extra:                                  # a typed item of a row asked about as if it were a mark
+        assert rows_by_page[e["page"]][f"{e['row']:02d}"]["text"].count(e["old"]) == 1 and e["page"] not in RESERVED, e
+    taken = set(asked) | {(e["page"], e["row"]) for e in extra}
+    ctl = [c for c in controls(rows_by_page, {p for p, _ in taken}, a.controls + len(extra), rng, short=lambda f: 1 <= len(norm(f)) <= 6) if c[:2] not in taken][:a.controls]
     places = [dict(page=p, row=r, name=f"p{p:03d}_l{r:02d}", kind="asked", text=clean(rows_by_page[p][f"{r:02d}"]["text"]), key=None) for p, r in asked]
+    for e in extra:
+        places.append(dict(page=e["page"], row=e["row"], name=f"p{e['page']:03d}_l{e['row']:02d}", kind="asked", key=None, old=e["old"], loop=e.get("loop"),
+                           text=clean(rows_by_page[e["page"]][f"{e['row']:02d}"]["text"].replace(e["old"], "¤"))))
     for p, r, k in ctl:
         t, key = with_mark(rows_by_page[p][f"{r:02d}"]["text"], k)
         places.append(dict(page=p, row=r, name=f"p{p:03d}_l{r:02d}", kind="control", text=clean(t), key=key))
+    for p, r, t in (planted(rows_by_page, {p for p, _ in taken}, a.planted, rng, taken | {c[:2] for c in ctl}) if a.planted else []):
+        places.append(dict(page=p, row=r, name=f"p{p:03d}_l{r:02d}", kind="control", text=clean(t), key="nothing", planted=True))
     places.sort(key=lambda x: (x["page"], x["row"])); os.makedirs(a.dest, exist_ok=False); names = a.readers.split(",")
+    shown = {(x["page"], x["row"]): x["text"] for x in places}; typed = {}
     md = ["# The rows", ""]
     for x in places:
         img = Image.open(f"{HERE}/data/pages/p{x['page']:03d}.png")
@@ -173,16 +241,27 @@ def cmd_packet(a):
             os.makedirs(f"{a.dest}/{n}", exist_ok=True)
             for fn, im in pics.items():
                 im.save(f"{a.dest}/{n}/{fn}")
-        md += [f"## {x['name']}", "", "The row as typed (`¤` is the place asked about):", "", f"    {x['text']}", "",
+        if a.context:
+            if x["page"] not in typed:
+                typed[x["page"]] = page_rows(x["page"], rows_by_page)
+            near = lambda rr: [f"    l{r:02d}: {shown.get((x['page'], r), typed[x['page']][r])}" for r in rr if r in typed[x["page"]]]
+            up, down = near(range(x["row"] - a.context, x["row"])), near(range(x["row"] + 1, x["row"] + a.context + 1))
+            md += [f"## {x['name']}", ""] + (["The rows above, as typed:", ""] + up + [""] if up else []) + ["The row asked about (`¤` is the place):", "", f"    l{x['row']:02d}: {x['text']}", ""] \
+                + (["The rows below, as typed:", ""] + down + [""] if down else [])
+        else:
+            md += [f"## {x['name']}", "", "The row as typed (`¤` is the place asked about):", "", f"    {x['text']}", ""]
+        md += [
                f"Pictures: `{x['name']}_overview.png`; tiles " + ", ".join(f"`{x['name']}_t{t}.png` (x {x0} to {x1})" for t, (x0, x1) in enumerate(ts, 1)) + ".",
                f"The row's own ink lies between about y = {ry0} and y = {ry1}; the pictures show from y = {box[1]} to y = {box[3]}.", ""]
     for n in names:
         open(f"{a.dest}/{n}/rows.md", "w", encoding="utf-8").write("\n".join(md) + "\n")
-        shutil.copy(f"{HERE}/config/unread_mark.md", f"{a.dest}/{n}/TASK.md")
+        open(f"{a.dest}/{n}/TASK.md", "w", encoding="utf-8").write(open(f"{HERE}/config/unread_mark.md", encoding="utf-8").read() + (CONTEXT if a.context else ""))
         for fn in ("notation.md", "notation_1.png", "notation_2.png"):
             shutil.copy(f"{HERE}/config/notation/{fn}", f"{a.dest}/{n}/{fn}")
     json.dump(dict(seed=a.seed, places=places), open(f"{a.dest}/host-only.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-    print(f"places: {len(places)} (asked {len(asked)}, hidden controls {len(ctl)}) on {len({x['page'] for x in places})} pages; readers: {len(names)}; pictures a place: {len(pics)}")
+    kinds = [("planted" if x.get("planted") else "formula") for x in places if x["kind"] == "control"]
+    print(f"places: {len(places)} (asked {len(asked) + len(extra)}, hidden controls {len(kinds)}" + (f": {kinds.count('formula')} with a formula taken out, {kinds.count('planted')} with a mark where "
+          f"nothing stands; asked: {len(asked)} marks, {len(extra)} typed items" if a.planted or extra else "") + f") on {len({x['page'] for x in places})} pages; readers: {len(names)}; pictures a place: {len(pics)}")
 
 
 def read_answers(path, names):
@@ -206,20 +285,25 @@ def cmd_score(a):
     for n in readers:
         ctl = [x for x in places if x["kind"] == "control"]
         right = [x["name"] for x in ctl if x["name"] in ans[n] and norm(ans[n][x["name"]][0]) == norm(x["key"])]
+        pl = [x for x in ctl if x.get("planted")]; plr = [x["name"] for x in pl if x["name"] in right]
         kinds = [("nothing" if norm(v[0]) == "nothing" else "cannot read" if norm(v[0]) == "cannot read" else "typed") for k, v in ans[n].items()]
         score["readers"][n] = dict(answers=len(ans[n]), controls=len(ctl), controls_right=len(right), controls_missed=sorted(set(x["name"] for x in ctl) - set(right)),
+                                   formula_controls=len(ctl) - len(pl), formula_controls_right=len(right) - len(plr), planted_controls=len(pl), planted_controls_right=len(plr),
                                    typed=kinds.count("typed"), nothing=kinds.count("nothing"), cannot_read=kinds.count("cannot read"))
+        if pl:
+            print(f"{n}: formula taken out, typed as the edition has it: {len(right) - len(plr)} of {len(ctl) - len(pl)}; mark where nothing stands, answered nothing: {len(plr)} of {len(pl)}")
         print(f"{n}: answers {len(ans[n])} of {len(places)}; hidden controls typed as the edition has them: {len(right)} of {len(ctl)}; typed {kinds.count('typed')}, nothing {kinds.count('nothing')}, cannot read {kinds.count('cannot read')}")
     for x in places:
         if x["kind"] != "asked":
             continue
         got = {n: ans[n].get(x["name"], ("", "", "")) for n in readers}; nn = {n: norm(v[0]) if v[0] else None for n, v in got.items()}
-        typed = [v for v in nn.values() if isinstance(v, tuple) and v]; lp = loop.get((x["page"], x["row"]))
+        typed = [v for v in nn.values() if isinstance(v, tuple) and v]; lp = dict(reading=x["loop"]) if x.get("loop") else loop.get((x["page"], x["row"]))
         row = dict(name=x["name"], answers={n: dict(answer=v[0], certainty=v[1]) for n, v in got.items()},
                    readers_alike=len(typed) == len(readers) and len(set(typed)) == 1, loop=lp["reading"] if lp else None,
                    as_the_loop=sorted(n for n, v in nn.items() if lp and v == norm(lp["reading"])))
         score["asked"].append(row)
         print(f"{x['name']}: " + "; ".join(f"{n} {v[0] or '-'} ({v[1] or '-'})" for n, v in got.items()) + f" | alike: {'yes' if row['readers_alike'] else 'no'}"
+              + (f" | the row has {x['old']}" if x.get("old") else "")
               + (f" | loop {lp['reading']}: as the loop {', '.join(row['as_the_loop']) or 'none'}" if lp else " | no loop reading"))
     json.dump(score, open(f"{a.dest}/score.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
@@ -258,12 +342,54 @@ def decide(answers, loop, near, counting):
     return "the mark stays", None, "the two readers did not type the same"
 
 
+def decide2(answers, loop, now, near, counting):
+    """The rule of the round in which the readers also had the typed rows above and below (H84).  now: what the row
+    prints at the place, or None for an unread mark; loop: what a reader of the scholar loop read there, `-` if that
+    reader found nothing of the row's own, None if there is no proposal.  -> (decision, printed or None, why);
+    printed is "" where the item is taken out."""
+    vals = {n: norm(answers.get(n) or "cannot read") for n in counting}
+    typed = {n: v for n, v in vals.items() if isinstance(v, tuple) and v}; two = len(counting) >= 2
+    nothing = two and all(v == "nothing" for v in vals.values())
+    alike = two and len(typed) == len(counting) and len(set(typed.values())) == 1
+    stays = "the row stays as it is" if now is not None else "the mark stays"
+    if loop == "-":
+        return ("taken out", "", "both readers found nothing of the row's own at the place, as the reader of the loop had") if nothing else \
+               (stays, None, "the readers did not both find nothing of the row's own there")
+    if loop:
+        loop = loop.strip().lstrip("„“”\"‚‘")
+        same = sorted(n for n, v in typed.items() if v == norm(loop)); text = loop if loop.startswith("$") else loop.strip().rstrip(".").strip()
+        if two and len(same) == len(counting):
+            return "printed", text, "both readers typed what the reader of the loop read"
+        if now is None and same:
+            return "printed as doubtful", f"[{text}?]", "one of the two readers typed what the reader of the loop read"
+        if now is not None and alike and next(iter(typed.values())) == norm(now):
+            return stays, None, "both readers typed what the row has"
+        return stays, None, "one of the two readers typed what the reader of the loop read" if same else "neither reader typed what the reader of the loop read"
+    if nothing:
+        return "taken out", "", "both readers found nothing of the row's own at the mark"
+    if alike:
+        run = next(iter(typed.values()))
+        if len(run) >= 4 and any(within(run, seq) for seq in near):
+            return stays, None, "both readers typed a formula that the edition already has in this row or in the row above or below"
+        return "printed as doubtful", f"[{answers[sorted(counting)[0]].strip()}?]", "both readers typed it; no reader who had the argument has read this mark"
+    return stays, None, "the two readers did not answer the same"
+
+
+INTRO_H84 = ("Two readers ({models}), each alone, got the row with a mark at the place asked about, the rows above and below as typed, and the photograph of the row; they had no "
+             "ledger and no argument, and typed what stands at the place or answered `nothing` (only shorthand, or ink that is already typed).  Hidden controls among their rows: "
+             "{controls}.  A place where a reader of the scholar loop had read something is printed so if both typed the same (an unread mark also, as doubtful, if one did); "
+             "where that reader found nothing of the row's own, the item is taken out if both answered `nothing`.  An unread mark without such a reading is printed as doubtful "
+             "if both typed the same and that is not a formula of a neighbouring row, and taken out if both answered `nothing`.  Otherwise nothing changes.")
+
+
 def cmd_publish(a):
     """publish DEST: the round's outcome for the edition (annotations/gaps2930/unread_marks_blind.json) and its text
     files (no pictures) under annotations/gaps2930/unread_marks_NAME/."""
     host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
     names = {x["name"] for x in host["places"]}; readers = sorted(score["readers"])
-    counting = [n for n in readers if score["readers"][n]["controls_right"] >= a.min_controls]
+    h84 = a.rule == "h84"
+    passed = lambda v: (v["formula_controls_right"] >= a.min_controls and v["planted_controls_right"] >= a.min_planted) if h84 else v["controls_right"] >= a.min_controls
+    counting = [n for n in readers if passed(score["readers"][n])]
     ans = {n: read_answers(f"{a.dest}/{n}/answers.tsv", names) for n in readers}
     loop = {(x["page"], x["row"]): x for x in json.load(open(f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json", encoding="utf-8"))["readings"]}
     marks = []; tally = {}
@@ -272,10 +398,14 @@ def cmd_publish(a):
             continue
         rows = json.load(open(f"{HERE}/annotations/gaps2930/p{x['page']:03d}.json", encoding="utf-8"))["rows"]
         near = [sum((norm(f) for f in re.findall(r"\$[^$]*\$", rows[k]["text"])), ()) for k in (f"{x['row'] + d:02d}" for d in (-1, 0, 1)) if k in rows]
-        lp = loop.get((x["page"], x["row"]))
-        decision, printed, why = decide({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, near, counting)
+        lp = dict(reading=x["loop"], certainty=None, ledger=None) if x.get("loop") else loop.get((x["page"], x["row"]))
+        if h84:
+            decision, printed, why = decide2({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, x.get("old"), near, counting)
+        else:
+            decision, printed, why = decide({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, near, counting)
         tally[decision] = tally.get(decision, 0) + 1
-        marks.append(dict(page=x["page"], row=x["row"], loop=dict(reading=lp["reading"], certainty=lp["certainty"], ledger=lp["ledger"]) if lp else None,
+        marks.append(dict(page=x["page"], row=x["row"], **(dict(old=x.get("old") or "¤", now=x.get("old")) if h84 else {}),
+                          loop=dict(reading=lp["reading"], certainty=lp["certainty"], ledger=lp["ledger"]) if lp else None,
                           answers={n: dict(zip(("answer", "certainty", "note"), ans[n].get(x["name"], ("", "", "")))) for n in readers},
                           decision=decision, printed=printed, why=why))
     name = os.path.basename(os.path.normpath(a.dest)); pub = f"{HERE}/annotations/gaps2930/unread_marks_{name}"
@@ -285,13 +415,17 @@ def cmd_publish(a):
             shutil.copy(f"{a.dest}/{n}/{fn}", f"{pub}/{n}/{fn}")
     shutil.copy(f"{a.dest}/{readers[0]}/rows.md", f"{pub}/rows.md"); shutil.copy(f"{a.dest}/score.json", f"{pub}/score.json")
     json.dump(dict(what="which rows were asked and which were hidden controls, with the formula the edition has at a control's mark (kept from the readers during the round)",
-                   seed=host["seed"], places=[dict(name=x["name"], kind=x["kind"], key=x["key"]) for x in host["places"]]), open(f"{pub}/places.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+                   seed=host["seed"], places=[{k: x[k] for k in ("name", "kind", "key", "old", "loop", "planted") if k in x} for x in host["places"]]), open(f"{pub}/places.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     out = dict(what="The formula marks that the second pass of the edition of 1929/30 left unread, as two readers typed them who had the row as printed with its mark and the "
                     "photograph of the row, and neither the argument nor the reading of the scholar loop; with what the edition prints at each mark.",
-               written_by="scripts/loop_marks.py publish", notebook=a.notebook, brief="config/unread_mark.md", files=os.path.relpath(pub, HERE),
+               written_by="scripts/loop_marks.py publish", notebook=a.notebook, brief="config/unread_mark.md", files=os.path.relpath(pub, HERE), file=os.path.basename(a.out),
                readers={n: MODELS.get(n, n) for n in readers}, counting=counting,
                controls={n: [score["readers"][n]["controls_right"], score["readers"][n]["controls"]] for n in readers},
-               rule="A mark that a reader of the scholar loop read with the ink (annotations/scholar_loop/ms2930/unread_marks.json): printed as that reader read it if both "
+               **(dict(intro=INTRO_H84.format(models=", ".join(MODELS.get(n, n) for n in readers), controls="; ".join(
+                   f"{MODELS.get(n, n)} typed {score['readers'][n]['formula_controls_right']} of {score['readers'][n]['formula_controls']} formulas that had been taken out as the edition has "
+                   f"them and answered `nothing` at {score['readers'][n]['planted_controls_right']} of {score['readers'][n]['planted_controls']} marks put where nothing stands" for n in readers)))
+                  if h84 else {}),
+               rule="decide2 in scripts/loop_marks.py (see intro)" if h84 else "A mark that a reader of the scholar loop read with the ink (annotations/scholar_loop/ms2930/unread_marks.json): printed as that reader read it if both "
                     "readers typed the same, as doubtful if one did.  Another mark: printed as doubtful if both typed the same, unless what they typed is a run of four or "
                     "more signs that the edition already has in the same row or in the row above or below.  Otherwise the mark stays.", marks=marks)
     json.dump(out, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
@@ -306,11 +440,16 @@ def main():
         ap = argparse.ArgumentParser(); sub = ap.add_subparsers()
         p = sub.add_parser("packet"); p.add_argument("dest"); p.add_argument("--readers", default="opus,sonnet"); p.add_argument("--controls", type=int, default=8)
         p.add_argument("--seed", type=int, default=83); p.add_argument("--above", type=int, default=120); p.add_argument("--below", type=int, default=120)
+        p.add_argument("--only", help="ask only these rows with a mark, comma-separated names pNNN_lLL")
+        p.add_argument("--extra", help="JSON list of {page, row, old, loop}: a typed item `old` of a second-pass row asked about as if it were a mark; loop: what the scholar loop proposes there (`-`: nothing)")
+        p.add_argument("--planted", type=int, default=0, help="hidden controls with a mark where nothing stands")
+        p.add_argument("--context", type=int, default=0, help="show this many typed rows above and below each row")
         p.add_argument("--without", help="rows with a mark that are not asked, comma-separated names pNNN_lLL (H83 was built before two marks glued to a quotation mark were found: p103_l15,p106_l15)")
         p.set_defaults(f=cmd_packet)
         p = sub.add_parser("score"); p.add_argument("dest"); p.set_defaults(f=cmd_score)
         p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--out", default=f"{HERE}/annotations/gaps2930/unread_marks_blind.json")
-        p.add_argument("--min-controls", type=int, default=6); p.add_argument("--notebook", default="H83"); p.set_defaults(f=cmd_publish)
+        p.add_argument("--min-controls", type=int, default=6); p.add_argument("--notebook", default="H83")
+        p.add_argument("--rule", default="h83", choices=("h83", "h84")); p.add_argument("--min-planted", type=int, default=3); p.set_defaults(f=cmd_publish)
         a = ap.parse_args(); return a.f(a)
     pages, ledgers, changes = load(); got = readings(pages, ledgers, changes)
     out = sys.argv[1] if len(sys.argv) > 1 else f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json"

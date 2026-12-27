@@ -19308,3 +19308,37 @@ wording.  Block G of the nine pages lists the proposals with what the reader saw
 them bears on H83: on page 66 the reader finds no formula of l23's own where the second pass printed a
 doubtful one, only the stroke of the insertion that belongs to l24, which H83 now prints in l24.
 Pages 26, 36, 38, 47, 66, 67, 71, 103, 104, 106, 121 rebuilt.  Tests: 353 pass.
+
+## H84 registered: the places H83 left, with the rows above and below, and marks put where nothing stands (27 Dec 2026, 05:50 UTC)
+
+*Why.*  H83 showed a flaw of its packet: a reader who sees one typed row and a band with the neighbours' ink
+types the nearest formula, also when a neighbouring row already has it.  Seven marks are without a reading
+(five that H83 left, two that had not been counted).  And the ledgers propose three changes of single signs in
+rows of our second pass that can be asked in the same way, by putting a mark where the item stands: page 26
+l30 (a doubtful small i; the loop reads a Roman one), page 67 l01 (a Latin a; the loop reads a German A, table
+line R156), page 66 l23 (a doubtful formula; the loop finds nothing of the row's own there, only the insertion
+of l24).
+*Design.*  `scripts/loop_marks.py packet DEST --seed 84 --controls 4 --planted 4 --context 2 --only …
+--extra data/unread_marks/h84_extra.json`: 18 rows on 9 pages, 10 asked (7 marks, 3 typed items shown as a
+mark) and 8 hidden controls of two kinds, 4 rows with a typed formula of one to six signs taken out and 4 rows
+with a mark put between two words where the second pass found no formula (right answer: `nothing`).  New in
+the packet: for every row the two typed rows above and below (as the edition prints them now, H83's readings
+included; rows with a transcription in the transcriber's words), and a paragraph in the brief: that ink is
+accounted for, some marks stand where nothing is written, `nothing` is the answer there.  Otherwise as H83:
+overview, four tiles enlarged twice, notation sheets, brief `config/unread_mark.md`; no ledger, no argument.
+Two readers, Opus and Sonnet, each alone.
+*Rule* (`decide2` in the script, with tests).  A reader counts with at least 3 of the 4 formulas and at
+least 3 of the 4 planted marks.  An unread mark: both type the same and it is not a run of four or more signs
+of the row or a neighbouring row, printed as doubtful; the loop has read it (page 106) and both type that,
+printed, one, doubtful; both answer `nothing`, the mark is taken out of the row.  A typed item: where the
+loop reads another sign and both type the loop's sign, the row prints it; where the loop finds nothing of the
+row's own and both answer `nothing`, the item is taken out.  Anything else: no change, answers listed in
+block G.  One reader alone changes nothing that is typed.
+*Expectation.*  Controls: each reader at least 3 of 4 of each kind; the planted marks are the new kind, and a
+reader who types a nearby formula there would show that the paragraph does not work.  The three marks at
+which both typed a neighbour's formula in H83 (page 28 l17, page 47 l20, page 49 l28): `nothing` from both at
+two or more.  Page 66 l23: `nothing` from both.  Page 26 l30: the Roman one from both.  Page 67 l01: the
+German A from at least one.  Page 29 l07: again not alike.  The two uncounted marks: at most one typed alike.
+*Limit.*  At the three typed items the reader sees the rest of the row; this is as blind as the two typings of
+the second pass, not as the letter chain.
+About 0.22 million tokens, two agents.

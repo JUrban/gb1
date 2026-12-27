@@ -358,7 +358,8 @@ def second_pass(page: int, sub: str):
     j["rows"] = {int(k): v for k, v in j["rows"].items()}
     for v in j["rows"].values():                   # a mark glued to a quotation mark (`„¤`) was not counted when the pass was published
         v["marks_left"] = max(v.get("marks_left", 0), v["text"].count("¤"))
-    apply_marks(j["rows"], marks_read(page)[1])
+    for _, marks in marks_read(page):
+        apply_marks(j["rows"], marks)
     return j
 
 
@@ -366,59 +367,83 @@ _MARKS = None
 
 
 def marks_read(page: int, path: str | None = None):
-    """annotations/gaps2930/unread_marks_blind.json (scripts/loop_marks.py publish): the formula marks that the second
-    pass left unread, as two readers without the argument typed them, with what is printed at each.
-    -> (the file without its marks, the marks of the page)."""
+    """annotations/gaps2930/unread_marks_blind*.json (scripts/loop_marks.py publish), one file a round: places of the
+    second pass (unread formula marks, and typed items a reader of the scholar loop would change) as two readers
+    without the argument typed them, with what is printed at each.  -> [(the file without its marks, its marks of the
+    page)], in the order of the rounds."""
     global _MARKS
     if _MARKS is None or path:
-        f = path or f"{ROOT}/annotations/gaps2930/unread_marks_blind.json"
-        got = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else dict(marks=[])
-        if path:
-            return {k: v for k, v in got.items() if k != "marks"}, [m for m in got["marks"] if m["page"] == page]
-        _MARKS = got
-    return {k: v for k, v in _MARKS.items() if k != "marks"}, [m for m in _MARKS["marks"] if m["page"] == page]
+        import glob
+        files = [path] if path else sorted(glob.glob(f"{ROOT}/annotations/gaps2930/unread_marks_blind*.json"))
+        got = [json.load(open(f, encoding="utf-8")) for f in files]
+        if not path:
+            _MARKS = got
+    else:
+        got = _MARKS
+    return [({k: v for k, v in g.items() if k != "marks"}, [m for m in g["marks"] if m["page"] == page]) for g in got]
 
 
 def apply_marks(rows: dict, marks: list) -> int:
-    """Put what a later round read at an unread mark into the row's text.  Only a row with exactly one mark is touched.
-    The second pass's own counts of the row stay as they are; `marks_read_later` says that the mark now carries a
-    reading.  A formula printed without doubt also goes to the row's formulas for the translation, if they can be
-    counted off one to one.  -> how many marks were filled."""
+    """Put what a later round read at a place into the row's text.  An unread mark: only a row with exactly one mark
+    is touched; the second pass's own counts of the row stay as they are and `marks_read_later` says that the mark is
+    settled.  A typed item (`old`): replaced where the row has it exactly once.  Printed "" takes the item out.  A
+    formula printed without doubt at a mark also goes to the row's formulas for the translation, if they can be
+    counted off one to one.  -> how many places were changed."""
     n = 0
     for m in marks:
         r = rows.get(m["row"])
-        if not r or not m.get("printed") or r["text"].count("¤") != 1 or r.get("marks_left") != 1:
+        if not r or m.get("printed") is None:
             continue
-        items = re.findall(r"\$[^$]*\$|¤", r["text"]); at = r.get("at_marks")
-        if m["decision"] == "printed" and at and len(at) == len(items) and at[items.index("¤")] is None:
-            r["at_marks"] = [m["printed"] if k == items.index("¤") else f for k, f in enumerate(at)]
-        r["text"] = re.sub(r"¤(<sup>\?</sup>)?", lambda _: m["printed"], r["text"]); r["marks_read_later"] = 1; n += 1
+        if m.get("old") in (None, "¤"):
+            if r["text"].count("¤") != 1 or r.get("marks_left") != 1:
+                continue
+            items = re.findall(r"\$[^$]*\$|¤", r["text"]); at = r.get("at_marks")
+            if m["decision"] == "printed" and at and len(at) == len(items) and at[items.index("¤")] is None:
+                r["at_marks"] = [m["printed"] if k == items.index("¤") else f for k, f in enumerate(at)]
+            r["text"] = re.sub(r"¤(<sup>\?</sup>)?", lambda _: m["printed"], r["text"]); r["marks_read_later"] = 1
+        elif r["text"].count(m["old"]) == 1:
+            r["text"] = r["text"].replace(m["old"], m["printed"])
+        else:
+            continue
+        if m["printed"] == "":
+            r["text"] = re.sub(r"\s+([.,;:])", r"\1", re.sub(r"\s{2,}", " ", r["text"])).strip()
+        n += 1
     return n
 
 
+H83_INTRO = ("Two readers ({models}), each alone, got the row as the second pass printed it, with its mark, and the photograph of the row; they had no ledger and no argument, and "
+             "typed what stands at the mark.  Among their rows were hidden controls, rows of the same pages with a typed formula taken out: {controls}.  "
+             "A mark that a reader of the scholar loop had read with the ink (`annotations/scholar_loop/ms2930/unread_marks.json`; `reports/scholar_loop.md`, stage 6) is printed "
+             "as that reader read it if both typed the same, and as doubtful (`[…?]`) if one did.  Another mark is printed as doubtful if both typed the same, unless what they "
+             "typed is a formula the edition already has in the same row or in the row above or below.  Otherwise the mark stays.")
+
+
 def mark_lines(page: int, path: str | None = None) -> list:
-    """Lines for block G: the marks of the page that the second pass left unread, what each reader typed there and what
-    the row above now prints."""
-    head, marks = marks_read(page, path)
-    if not marks:
-        return []
+    """Lines for block G, one table a round: the places of the page that went before readers without the argument,
+    what each reader typed there and what the row above now prints."""
+    out = []
     cell = lambda t: str(t or "").replace("|", "/").replace("\n", " ").strip()
-    names = sorted(head.get("readers") or {}); ctl = head.get("controls") or {}
-    ans = lambda m, n: (lambda a: f"{cell(a.get('answer')) or '-'}" + (f" ({cell(a.get('certainty'))})" if a.get("certainty") else ""))(m["answers"].get(n) or {})
-    out = [f"**The formula mark{'s' if len(marks) != 1 else ''} the second pass left unread, before two readers who did not know the argument** "
-           f"(`annotations/gaps2930/unread_marks_blind.json`; notebook {head.get('notebook', '')}).  Two readers ({', '.join(head['readers'][n] for n in names)}), each alone, got the row as the "
-           "second pass printed it, with its mark, and the photograph of the row; they had no ledger and no argument, and typed what stands at the mark.  Among their rows "
-           "were hidden controls, rows of the same pages with a typed formula taken out: "
-           + "; ".join(f"{head['readers'][n]} typed {ctl[n][0]} of {ctl[n][1]} as the edition has them" for n in names if n in ctl) + ".  "
-           "A mark that a reader of the scholar loop had read with the ink (`annotations/scholar_loop/ms2930/unread_marks.json`; `reports/scholar_loop.md`, stage 6) is printed "
-           "as that reader read it if both typed the same, and as doubtful (`[…?]`) if one did.  Another mark is printed as doubtful if both typed the same, unless what they "
-           "typed is a formula the edition already has in the same row or in the row above or below.  Otherwise the mark stays.\n",
-           "| row | reader of the scholar loop | " + " | ".join(head["readers"][n] for n in names) + " | now printed at the mark | why |", "|---|---|" + "---|" * len(names) + "---|---|"]
-    for m in marks:
-        lp = m.get("loop")
-        out.append(f"| l{m['row']:02d} | " + (f"{cell(lp['reading'])} ({lp['certainty']}; ledger {cell(lp['ledger'])})" if lp else "not read") + " | "
-                   + " | ".join(ans(m, n) for n in names) + f" | {cell(m['printed']) if m.get('printed') else 'the mark `¤`'} | {cell(m['why'])} |")
-    return out + [""]
+    for head, marks in marks_read(page, path):
+        if not marks:
+            continue
+        names = sorted(head.get("readers") or {}); ctl = head.get("controls") or {}; items = any(m.get("now") for m in marks)
+        ans = lambda m, n: (lambda a: f"{cell(a.get('answer')) or '-'}" + (f" ({cell(a.get('certainty'))})" if a.get("certainty") else ""))(m["answers"].get(n) or {})
+        intro = head.get("intro") or H83_INTRO.format(models=", ".join(head["readers"][n] for n in names),
+                                                      controls="; ".join(f"{head['readers'][n]} typed {ctl[n][0]} of {ctl[n][1]} as the edition has them" for n in names if n in ctl))
+        title = (f"**Places of the second pass before two readers who did not know the argument, with the rows above and below** " if head.get("intro") else
+                 f"**The formula mark{'s' if len(marks) != 1 else ''} the second pass left unread, before two readers who did not know the argument** ")
+        out += [title + f"(`annotations/gaps2930/{os.path.basename(head.get('file', 'unread_marks_blind.json'))}`; notebook {head.get('notebook', '')}).  {intro}\n",
+                "| row | " + ("the second pass had | " if items else "") + "reader of the scholar loop | " + " | ".join(head["readers"][n] for n in names) + " | now printed at the mark | why |",
+                "|---|" + ("---|" if items else "") + "---|" + "---|" * len(names) + "---|---|"]
+        for m in marks:
+            lp = m.get("loop")
+            loop = "not read" if not lp else "nothing of the row's own" if lp["reading"] == "-" else \
+                cell(lp["reading"]) + (f" ({lp['certainty']}; ledger {cell(lp['ledger'])})" if lp.get("ledger") else "")
+            now = "nothing (taken out)" if m.get("printed") == "" else cell(m["printed"]) if m.get("printed") else cell(m["now"]) if m.get("now") else "the mark `¤`"
+            out.append(f"| l{m['row']:02d} | " + ((cell(m["now"]) if m.get("now") else "a mark `¤`") + " | " if items else "") + loop + " | "
+                       + " | ".join(ans(m, n) for n in names) + f" | {now} | {cell(m['why'])} |")
+        out.append("")
+    return out
 
 
 _TF = None
@@ -638,7 +663,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                  f"second reader typed the formulas again without seeing the first.  {nf} formulas typed, {nd} of them printed `[$…$?]` "
                  "because the first reader was unsure or the second typed a formula of four or more symbols otherwise"
                  + (f"; {nm} formula mark{'s' if nm != 1 else ''} left unread" if nm else "")
-                 + (f" ({nl} of them {'carries' if nl == 1 else 'carry'} a reading from a later round, below)" if nm and nl else "")
+                 + (f" ({nl} of them settled in a later round, below)" if nm and nl else "")
                  + ".  Nobody has checked these rows against the manuscript.\n")
         if sp.get("starting_text") != sp.get("words_from"):
             G.append("The words of the rows with shorthand are the reading of the table above, unchanged.  The first reader of this pass worked "

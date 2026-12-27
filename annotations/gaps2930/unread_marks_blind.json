@@ -4,6 +4,7 @@
  "notebook": "H83",
  "brief": "config/unread_mark.md",
  "files": "annotations/gaps2930/unread_marks_h83",
+ "file": "unread_marks_blind.json",
  "readers": {
   "opus": "claude-opus-5-6",
   "sonnet": "claude-sonnet-5-6"

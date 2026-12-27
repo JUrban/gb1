@@ -82,6 +82,66 @@ def test_block_g_lists_what_each_reader_typed_at_a_mark():
         assert M.mark_lines(19, f) == []
 
 
+def test_the_rule_of_the_round_with_the_neighbouring_rows():
+    two = ["opus", "sonnet"]; F = "$\\mathfrak{A}$"
+    # the loop found nothing of the row's own at a typed item
+    assert LM.decide2(dict(opus="nothing", sonnet="nothing"), "-", "[$x$?]", [], two)[:2] == ("taken out", "")
+    assert LM.decide2(dict(opus="nothing", sonnet="$x$"), "-", "[$x$?]", [], two)[:2] == ("the row stays as it is", None)
+    # the loop reads a typed item otherwise
+    assert LM.decide2(dict(opus=F, sonnet=F), F, "$a$", [], two)[:2] == ("printed", F)
+    assert LM.decide2(dict(opus=F, sonnet="$a$"), F, "$a$", [], two)[:2] == ("the row stays as it is", None)        # one reader is not enough to change a typed item
+    assert LM.decide2(dict(opus="$a$", sonnet="$a$"), F, "$a$", [], two) == ("the row stays as it is", None, "both readers typed what the row has")
+    # an unread mark
+    assert LM.decide2(dict(opus="$n$", sonnet="nothing"), "„$n$", None, [], two)[:2] == ("printed as doubtful", "[$n$?]")
+    assert LM.decide2(dict(opus="nothing", sonnet="nothing"), None, None, [], two)[:2] == ("taken out", "")
+    assert LM.decide2(dict(opus="$\\xi$", sonnet="$\\xi$"), None, None, [], two)[:2] == ("printed as doubtful", "[$\\xi$?]")
+    assert LM.decide2(dict(opus="$\\xi$", sonnet="nothing"), None, None, [], two)[:2] == ("the mark stays", None)
+    assert LM.decide2(dict(opus="nothing", sonnet="nothing"), None, None, [], ["opus"])[0] == "the mark stays"            # one counting reader settles nothing
+    near = [LM.norm("$A \\lor B \\to A \\circ B$")]
+    assert LM.decide2(dict(opus="$A \\lor B \\to A \\circ B$", sonnet="$A \\lor B \\to A \\circ B$"), None, None, near, two)[0] == "the mark stays"
+
+
+def test_a_mark_is_not_put_into_a_formula_or_a_doubtful_row():
+    import random
+    rows = {28: {"07": dict(text="ersetzen wir $A \\lor B$ durch $A \\to B$, so bekommen wir aus III."), "08": dict(text="$x$ und $y$ sind es"),
+                 "09": dict(text="ein [zwei?] drei vier fünf"), "10": dict(text="¤ eins zwei drei vier")}}
+    got = LM.planted(rows, {28}, 3, random.Random(1), set())
+    assert len(got) == 1 and got[0][:2] == (28, 7)                                                     # one a page; rows 8 (too few words), 9 (doubtful), 10 (a mark) are out
+    t = got[0][2]; assert t.count("¤") == 1 and t.replace("¤ ", "") == rows[28]["07"]["text"]
+    before, after = t.split("¤ "); assert before.count("$") % 2 == 0 and not before.rstrip().endswith("$") and not after.startswith("$")
+
+
+def test_the_edition_takes_out_an_item_and_changes_a_typed_one():
+    from edition import machine as M
+    rows = {23: dict(text="nun vertauschen wir [$\\mathfrak{B}^*(a)$?] durch", formulas=1, doubtful_formulas=1, marks_left=0),
+            28: dict(text="vertauscht<sup>?</sup> werden: ¤", formulas=0, doubtful_formulas=0, marks_left=1, at_marks=[None]),
+            1: dict(text="dass [statt?] $a$ auch $a$", formulas=2, doubtful_formulas=0, marks_left=0),
+            30: dict(text="mit Hilfe von i<sup>?</sup> 4", formulas=0, doubtful_formulas=0, marks_left=0)}
+    marks = [dict(row=23, old="[$\\mathfrak{B}^*(a)$?]", now="[$\\mathfrak{B}^*(a)$?]", decision="taken out", printed=""),
+             dict(row=28, old="¤", now=None, decision="taken out", printed=""),
+             dict(row=1, old="$a$", now="$a$", decision="printed", printed="$\\mathfrak{A}$"),             # the row has the item twice: which one is not known
+             dict(row=30, old="i<sup>?</sup>", now="i<sup>?</sup>", decision="printed", printed="I")]
+    assert M.apply_marks(rows, marks) == 3
+    assert rows[23]["text"] == "nun vertauschen wir durch" and rows[28]["text"] == "vertauscht<sup>?</sup> werden:" and rows[28]["marks_read_later"] == 1
+    assert rows[1]["text"] == "dass [statt?] $a$ auch $a$" and rows[30]["text"] == "mit Hilfe von I 4"
+
+
+def test_block_g_of_a_round_with_typed_items():
+    from edition import machine as M
+    with tempfile.TemporaryDirectory() as tmp:
+        f = f"{tmp}/blind_h84.json"
+        json.dump(dict(notebook="H84", file="unread_marks_blind_h84.json", intro="Two readers.", readers=dict(opus="model-a", sonnet="model-b"), controls=dict(opus=[8, 8], sonnet=[8, 8]),
+                       marks=[dict(page=66, row=23, old="[$x$?]", now="[$x$?]", loop=dict(reading="-", certainty=None, ledger=None),
+                                   answers=dict(opus=dict(answer="nothing", certainty="80"), sonnet=dict(answer="nothing", certainty="70")), decision="taken out", printed="", why="both nothing"),
+                              dict(page=66, row=28, old="¤", now=None, loop=None, answers=dict(opus=dict(answer="$y$", certainty="60"), sonnet=dict(answer="nothing", certainty="50")),
+                                   decision="the mark stays", printed=None, why="not the same")]), open(f, "w"))
+        lines = M.mark_lines(66, f)
+        assert lines[0].startswith("**Places of the second pass before two readers who did not know the argument, with the rows above and below** (`annotations/gaps2930/unread_marks_blind_h84.json`; notebook H84).  Two readers.")
+        assert lines[1] == "| row | the second pass had | reader of the scholar loop | model-a | model-b | now printed at the mark | why |"
+        assert lines[3] == "| l23 | [$x$?] | nothing of the row's own | nothing (80) | nothing (70) | nothing (taken out) | both nothing |"
+        assert lines[4] == "| l28 | a mark `¤` | not read | $y$ (60) | nothing (50) | the mark `¤` | not the same |"
+
+
 def test_other_proposals_of_the_ledgers_for_rows_of_the_second_pass():
     texts = {26: {30: "$A \\to B$ mit Hilfe von i<sup>?</sup> 4<sup>?</sup>)."}, 12: {13: "$x$ $y$"}, 49: {19: "hier kann nur $M$ mit<sup>?</sup> $\\overline{M}$"},
              51: {4: "$a$"}, 38: {7: "1) $a_k$"}, 18: {16: "in ¤ die"}, 66: {23: "wir [$\\mathfrak{B}^*(a)$?] durch"}}

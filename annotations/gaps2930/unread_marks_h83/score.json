@@ -5,6 +5,10 @@
    "controls": 8,
    "controls_right": 8,
    "controls_missed": [],
+   "formula_controls": 8,
+   "formula_controls_right": 8,
+   "planted_controls": 0,
+   "planted_controls_right": 0,
    "typed": 20,
    "nothing": 1,
    "cannot_read": 0
@@ -14,6 +18,10 @@
    "controls": 8,
    "controls_right": 8,
    "controls_missed": [],
+   "formula_controls": 8,
+   "formula_controls_right": 8,
+   "planted_controls": 0,
+   "planted_controls_right": 0,
    "typed": 21,
    "nothing": 0,
    "cannot_read": 0
