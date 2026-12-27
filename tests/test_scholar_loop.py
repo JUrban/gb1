@@ -538,3 +538,42 @@ def test_the_pages_of_a_source_column_leave_out_rows_and_brackets():
     assert SL.source_pages("43-44, 46") == [43, 44, 46] and SL.source_pages("12 (struck)") == [12]
     assert SL.source_pages("p59 r29-r39") == [59] and SL.source_pages("p5 r18, p6 r00") == [5, 6]
     assert SL.source_pages("p50 r36-r40 (p46 r36-r41)") == [50] and SL.source_pages("p3 r08-p4 r02") == [3, 4]
+
+
+def test_blind_referee_for_lines_called_nothing_to_prove_has_hidden_controls_and_no_status():
+    import json, types
+    with tempfile.TemporaryDirectory() as tmp:
+        sw = f"{tmp}/sweep"; os.makedirs(f"{sw}/readers/u01/units/c01/page003"); os.makedirs(f"{sw}/readers/u01/units/c01/page004")
+        for q in (3, 4):
+            open(f"{sw}/readers/u01/units/c01/page{q:03d}/text.md", "w", encoding="utf-8").write(f"r01 | text of page {q}\n")
+        line = lambda k, pages, st, am="-": "\t".join([k, "c01", pages, "title " + k, "statement " + k, "-", st, "c01:L01", "a note", am, "-"]) + "\n"
+        open(f"{sw}/results_amended.tsv", "w", encoding="utf-8").write(
+            line("R001", "3", "stated, tested only") + line("R002", "3-4", "proved on the page") + line("R003", "4", "stated, tested only", "stated, proof supplied by a reader")
+            + line("R004", "4", "stated, not checked") + line("R005", "9", "stated, tested only") + line("R006", "3", "stated, tested only"))
+        json.dump([dict(reader="u01", cited=["R001", "R004", "R005", "R006"])], open(f"{sw}/readers/index.json", "w"))
+        open(f"{sw}/readers/u01/lines.tsv", "w", encoding="utf-8").write("R001\tnothing to prove\tx\nR004\tnothing to prove\tx\nR005\tnothing to prove\tx\nR006\tproved\tx\n")
+        SL.cmd_noproof(types.SimpleNamespace(sweep=sw, dest=f"{tmp}/np", per=11, controls=2, seed=1))
+        d = f"{tmp}/np/readers/n01"; lines = [ln.rstrip("\n").split("\t") for ln in open(f"{d}/LINES.tsv", encoding="utf-8")]
+        assert [c[0] for c in lines] == ["R001", "R002", "R003", "R004"] and all(len(c) == 5 for c in lines)      # R005: its page is in no folder; R006: another word
+        assert not any("stated" in x or "proved" in x or "note" in x for c in lines for x in c)
+        assert sorted(os.listdir(f"{d}/pages")) == ["page003.md", "page004.md"] and os.path.exists(f"{d}/TASK.md")
+        key = json.load(open(f"{tmp}/np/key.json"))
+        assert key["left_out"] == ["R005"] and {e["line"]: e["kind"] for e in key["key"]} == {
+            "R001": "asked", "R004": "asked", "R002": "control: proved on the page", "R003": "control: proof supplied by a reader"}
+        open(f"{d}/noproof.tsv", "w", encoding="utf-8").write(
+            "R001\tlaid down\tAxiom\t95\tp3 r01\tx\nR002\tclaimed and proved on the page\ttheorem\t90\tp3\tx\n"
+            "R003\tclaimed, no proof on the page\tconsequence\t85\tp4\tx\nR004\tlaid down\tdefinition\t60\tp4\tx\n")
+        open(f"{d}/done.txt", "w").write("done\n")
+        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80))
+        sc = json.load(open(f"{tmp}/np/noproofscore.json"))
+        assert sc["asked: laid down"] == 2 and sc["controls: as the table has them"] == 2 and sc["folders with a control called laid down"] == 0
+        am = {c[0]: c for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/np/results_amended.tsv", encoding="utf-8"))}
+        assert am["R001"][9] == SL.LAID and "axiom" in am["R001"][10] and am["R004"][9] == "-" and am["R002"][9] == "-"
+        assert not SL.UNPROVED.search(SL.LAID)
+        # a control called laid down spoils its folder: nothing is amended there
+        open(f"{d}/noproof.tsv", "a", encoding="utf-8").write("")
+        txt = open(f"{d}/noproof.tsv", encoding="utf-8").read().replace("R002\tclaimed and proved on the page", "R002\tlaid down")
+        open(f"{d}/noproof.tsv", "w", encoding="utf-8").write(txt)
+        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80))
+        am = {c[0]: c for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/np/results_amended.tsv", encoding="utf-8"))}
+        assert am["R001"][9] == "-" and json.load(open(f"{tmp}/np/noproofscore.json"))["folders with a control called laid down"] == 1

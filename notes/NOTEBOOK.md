@@ -18382,3 +18382,70 @@ state something of a particular structure and are no logical laws; no fault of t
 *Limits.*  One place at a time: two letters changed together are not counted (the adviser's table has them:
 14 of 22 reversals refuted).  The formula column is a normalised typing, not the row.  Two points; the
 adviser's hand proofs cover the twenty surviving changes of their nine formulas, mine cover none of the others.
+
+## The adviser's follow-up to note 83 and their two-day handoff, read (27 Dec 2026, 03:09 UTC)
+
+Arrived with the pull before the entry above was pushed (`17653bd6`, `5a1a1d36`); read: the changed
+`README.md` and `plan.md` of `83-witnesses`, `joint.txt`, `findings.md`.  Not run: `joint83.py`,
+`test83.py`.
+
+*The follow-up.*  If every eligible pair of a formula may change at once, none of the 44 letters is forced by
+validity: turning every xy into yx reads each relation as its converse.  So "fixed by the statement" in my
+table above means fixed *given the other places*, which my limits paragraph says for two letters and should
+say for all: the count of a quarter is an upper bound on what a proof of the one formula can vouch for.  Their
+simulation: one wrong answer of a letter judge, completed by deduction, gives two wrong letters in 22 of 34
+trials.  Their advice: a second independent image check for any letter whose answer would determine another,
+and the first answer not shown to the second judge.  Stage 8e does that already (two judges of two models on
+the same places, neither sees the other); I add to its description that an answer at one place is never
+used to fill another.
+Their look at the continuations on pages 78 and 94: what fixes the pair there is the transformation the next
+rows carry out, not the validity of the line.  That is the constraint my count leaves out, and it is the
+one a reader of the whole unit has.
+
+*The handoff* (`findings.md`).  Their summary of the reading: recogniser, then a text reader, then a return to
+the photograph is where the measured gain is (29.3 % to 15.1 % on the development folds, 23.4 % to 10.9 % on the
+six held-out pages of 1929/30); the scholar loop has no line of its own in that table (264 to 261, at best
+257, of 2,195 words on the 1927 development blocks); no matched human reading exists, so "human level" is not
+established.  I agree with all three, and the report says the second in its own words (section 6).
+Their three next experiments, and what I do with each:
+1. *Selection before reading* (a scholar names the places that change the argument; set against the places of
+   lowest optical certainty at the same budget; a true fork and a case with several valid answers).  This is
+   item 1 of my list.  What exists: 26 of 26 planted one-sign errors found by calculation (H41), all of them
+   plants that break a tautology by construction.  What does not exist: plants that leave the statement
+   valid, which by the count above is the larger class.  Not registered yet: the decision it would change is
+   one sentence of the report (the formulas rest on the two blind typings either way).
+2. *Does a parallel improve the literal reading* (true parallel, wrong parallel, textbook, none; prediction
+   before the scan; a separate judge).  H67 and H69 are two draws of this.  A measurement needs some twenty
+   places and three arms; at the present limit of two readers at a time it is the most expensive of the
+   three, and I put it after the two cheap closings below.
+3. *The distance to human readers.*  Needs two trained readers.  Not in my hands; the sheets for a human
+   check are in `reports/human_check` and `reports/human_check_2930` and wait for one.
+
+## H73 registered: a blind referee for the 34 lines a sweep reader called "nothing to prove" (27 Dec 2026, 03:09 UTC)
+
+*Why.*  After H70 the three tables still carry 43 lines as *stated, tested only* or *not checked*; for 34 of
+them the reason is one Sonnet reader's word that there is nothing to prove (an axiom, a definition, a rule).
+That word had no referee, and the table has no status for it (known flaw of stage 7).
+
+*Design* (stage 8f; `scholar_loop.py noproof SWEEP DEST`, brief `config/scholar_noproof.md`).  One Opus
+referee a folder (the readers were Sonnet), at most eleven asked lines a folder.  The folder holds the lines as
+the table words them, without status and without note, and the text of the pages they cite; no table, no
+ledger, no answer of the sweep reader, no photographs, no checker.  The one question for each line is what
+the page does with the statement: `laid down`, `claimed and proved on the page`, `claimed, no proof on the
+page`, `cannot tell`; with a kind word, a certainty and the rows.  Hidden among the lines of each folder are
+up to six controls from the same units: three lines the table has as *proved on the page* and three with a
+*proof supplied by a reader*.  The referee is told only that the lines are mixed.  Four folders: one for
+1929/30 (2 lines), two for 1927 (22), one for 1934 (10).  1927 and 1934 by counts only, as before; of 1934
+nothing but counts is published.
+
+*Expectation.*  At least 28 of the 34 asked lines `laid down`.  No control called `laid down`; at least four
+controls in five answered as the table has them (a claim of the other kind is counted apart: whether a proof
+"is on the page" is the looser of the two borders).
+
+*Rule* (`noproofscore DEST --amend`).  An asked line gets the new status *laid down by the page* if its
+referee says `laid down` with a certainty of 80 or more, in a folder where no control is called laid down.
+An asked line the referee calls claimed stays as it is and becomes an item for a reader (Sonnet, with an Opus
+referee, as in H70).  `cannot tell` and lower certainties stay as they are.  If more than one control in all
+is called `laid down`, the stage is not adopted and no line changes.
+The new status is no proof word: such a line is out of the count of lines without a proof because the page
+owes none, and the report will count it apart.
