@@ -1,0 +1,22 @@
+row role photo_note height base_calls height chamfer cosine
+9 binder x 37 xxx
+9 A x 25 xxx
+9 B x 30 xxx
+10 binder1 x 32 xxx
+10 binder2 y 65 yyy
+10 Aa x 29 xxx
+10 Ab y 67 yyy
+10 Ba y 76 yxx
+10 Bb x 27 xxx
+11 binder1 x 30 xxx
+11 binder2 y 61 yyy
+11 Ba x 25 xxx
+11 Bb y 58 yyy
+11 A x 29 xxx
+height base 14/14 range 14 14 B yx [('yx', 27)]
+chamfer base 13/14 range 13 14 B xx [('xx', 17), ('yx', 10)]
+cosine base 13/14 range 12 14 B xx [('xx', 15), ('yx', 12)]
+n all_pairs Bxy Byx Bxx xy_and_yx all_three smallest_xy_not_yx smallest_yx_not_xy
+1 4 2 2 2 2 2 - -
+2 256 16 16 16 8 2 (2, 2) (2, 4)
+3 262144 512 512 512 64 2 (2, 2) (2, 8)

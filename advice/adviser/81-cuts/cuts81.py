@@ -8,11 +8,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 CODES = tuple(map("".join, product("xy", repeat=4)))
 ORIGINAL = "xyxy"
-PATTERN = re.compile(r"U\(([xy])\)&V\(([xy])\)(?:vee|\|)\(V\(([xy])\)&U\(([xy])\)")
+PATTERN = re.compile(r"U\(([xy])\)&V\(([xy])\)\)(?:vee|\|)\(V\(([xy])\)&U\(([xy])\)")
 
 
 def read_code(line):
-    cleaned = line.replace("\\", "").replace(" ", "").replace("))", ")")
+    cleaned = line.replace("\\", "").replace(" ", "")
     (args,) = PATTERN.findall(cleaned)
     return "".join(args)
 

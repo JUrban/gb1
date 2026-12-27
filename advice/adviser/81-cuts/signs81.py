@@ -20,14 +20,14 @@ METRICS = ("height", "chamfer", "cosine")
 BASE = (0, 0, 0)
 
 
-def window(key, dx=0, dy=0):
-    u, v, _ = CENTERS[key]
-    x, y = ORIGIN[0] + u + dx, ORIGIN[1] + v + dy
+def window(key, dx=0, dy=0, centers=CENTERS, origin=ORIGIN):
+    u, v, _ = centers[key]
+    x, y = origin[0] + u + dx, origin[1] + v + dy
     return x - 25, y - 24, x + 25, y + 56
 
 
-def describe(page, key, level, dx, dy):
-    x, y, u, v = window(key, dx, dy)
+def describe(page, key, level, dx, dy, centers=CENTERS, origin=ORIGIN):
+    x, y, u, v = window(key, dx, dy, centers, origin)
     tile = page[y:v, x:u]
     assert tile.shape == (80, 50)
     ink = ink57.threshold(tile, level)
@@ -36,15 +36,15 @@ def describe(page, key, level, dx, dy):
     return h, ink57.features(tile, level)
 
 
-def donors(key, label):
-    return [k for k, (_, _, c) in CENTERS.items() if k[0] != key[0] and c == label]
+def donors(omit_row, label):
+    return [k for k, (_, _, c) in CENTERS.items() if k[0] != omit_row and c == label]
 
 
-def classify(samples, key):
-    h, feat = samples[key]
+def classify(samples, query, omit_row):
+    h, feat = query
     distances = {}
     for label in "xy":
-        refs = [samples[k] for k in donors(key, label)]
+        refs = [samples[k] for k in donors(omit_row, label)]
         matches = [ink57.compare(feat, f) for _, f in refs]
         distances[label] = (
             abs(h - median(t for t, _ in refs)),
@@ -61,7 +61,9 @@ def evaluate(page):
     trials = {}
     for setting in product((-0.2, 0, 0.2), (-3, 0, 3), (-3, 0, 3)):
         samples = {k: describe(page, k, *setting) for k in CENTERS}
-        trials[setting] = {k: (samples[k][0], classify(samples, k)) for k in CENTERS}
+        trials[setting] = {
+            k: (samples[k][0], classify(samples, samples[k], k[0])) for k in CENTERS
+        }
     return trials
 
 
@@ -104,12 +106,14 @@ def report(trials, boxes):
             )
 
 
-def load():
+def load(number=122):
     cv2.setNumThreads(1)
     src = ink57.ROOT / "annotations"
     records = json.loads((src / "pages_manifest.json").read_text())
-    boxes = json.loads((src / "row_boxes.json").read_text())["pages"]["122"]["rows"]
-    rec = next(r for r in records if r["page"] == 122)
+    boxes = json.loads((src / "row_boxes.json").read_text())["pages"][str(number)][
+        "rows"
+    ]
+    rec = next(r for r in records if r["page"] == number)
     page = cv2.cvtColor(ink57.from_original(rec), cv2.COLOR_RGB2GRAY)
     return page, boxes
 
