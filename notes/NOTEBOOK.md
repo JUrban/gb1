@@ -17929,3 +17929,36 @@ of 1927 is through.  For the cost line: the two extra runs were 96,194 tokens (O
 What the slice says about the two models, as far as eight items can: seven of eight Sonnet answers stood
 before an Opus referee; on the eighth the Opus reader did not settle the line either.  Nothing here says
 that an Opus reader would have done better on the seven; that was not run, and I do not run it.
+
+## H71 registered: a blind check of the letters that R287 turns on (27 Dec 2026, 01:02 UTC)
+
+*Question.*  The status of R287 rests on the last argument letter of the crossing condition in r14 and r15
+of page 122 (entry above; the adviser's note 81).  What does a judge read there who sees the letters and no
+formula?  This is the candidate step "the argument says where to look and has no say in what is seen", run
+once on the one place where I know it matters.
+
+*Two things found while building.*  The stored row box of r14 ends at 1793 of 1995 pixels and the last
+letter of that line lies beyond it (the adviser saw this): the row photograph my readers had does not show
+the letter, only the overview does.  r15 is whole in its box.  And I have looked at all 25 letter places
+myself while choosing the window, knowing the formula: to my eye the four places read x, y, x, y in both
+lines, the last one in r14 crowded by brackets at the edge of the page.  That is an informed look and counts
+for nothing here.
+
+*Design.*  `scripts/letter_check.py` (new, two tests) cuts a window of 90 by 120 pixels round each place
+of `annotations/letter_check/p122/spec.json`: the adviser's 25 centres on the same page image (their
+`positions81.py`, read as data), of which 10 are shown to the judge with their letter (r11, r13 and one of
+r14: 7 x, 3 y), 7 are hidden controls (the beginnings of r14 and r15: 4 x, 3 y; two of them under the same
+cancelling stroke as the places in question) and 8 are the places asked about.  A judge's folder holds the
+brief (`config/letter_judge.md`: x, y or *cannot tell*; describe the strokes first; no formula, no page, no
+row) and the pictures, the 15 unlabelled ones in an order of its own.  Two judges, one Opus and one Sonnet.
+Built in `data/loop/L12/letters/p122` (the pictures stay out of Git).
+*Expectation.*  Each judge has at least 6 of the 7 hidden controls right and none wrong.  Both read x, y, x, y
+in r15 and x, y, x in the first three places of r14; at the last place of r14 at least one says *cannot tell*.
+*Rule.*  A judge counts if it has at least 6 hidden controls right and none wrong.  If both count, both read
+y at the last place of r15 and neither reads x at the last place of r14, the scope note of R287 says so and
+the status stands.  If a judge that counts reads x at the last place of either line, the amendment of R287
+is taken back (the line is held) and the place gets an entry among the doubts.  If a judge does not count,
+its answers are reported and decide nothing.  Whatever comes: this is one place and eight letters, and the
+step is not adopted on it.  It would take a round in which the readers themselves name the signs their
+outcome turns on, with hidden controls at each place, over at least twenty places.
+*Cost.*  Two runs, about 80 thousand tokens, in the gaps of the sweep.

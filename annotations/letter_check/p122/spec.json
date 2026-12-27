@@ -1,0 +1,220 @@
+{
+ "page": "p122",
+ "image": "data/pages/p122.png",
+ "origin": [
+  220,
+  1800
+ ],
+ "classes": [
+  "x",
+  "y"
+ ],
+ "window": [
+  90,
+  120,
+  45
+ ],
+ "note": "centres: advice/adviser/81-cuts/positions81.py (placed by the adviser by hand on the same page image); labels of the shown and hidden places: the reading of r11, r13 and of the beginnings of r14 and r15 in the edition, which nobody disputes; the eight asked places are the four arguments of the crossing condition in r14 and in r15",
+ "places": [
+  {
+   "row": 11,
+   "role": "Y1a",
+   "u": 618,
+   "v": 110,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "Y1b",
+   "u": 676,
+   "v": 116,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "Y2a",
+   "u": 1087,
+   "v": 115,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "Y2b",
+   "u": 1144,
+   "v": 110,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "E1",
+   "u": 588,
+   "v": 334,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "U1",
+   "u": 783,
+   "v": 343,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "E2",
+   "u": 1038,
+   "v": 335,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "V1",
+   "u": 1191,
+   "v": 340,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "V2",
+   "u": 1670,
+   "v": 336,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 14,
+   "role": "Ex",
+   "u": 446,
+   "v": 493,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 14,
+   "role": "Ey",
+   "u": 573,
+   "v": 499,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 14,
+   "role": "Ya",
+   "u": 804,
+   "v": 500,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 14,
+   "role": "Yb",
+   "u": 868,
+   "v": 500,
+   "label": "y",
+   "use": "hidden"
+  },
+  {
+   "row": 15,
+   "role": "Ex",
+   "u": 208,
+   "v": 666,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 15,
+   "role": "Ey",
+   "u": 323,
+   "v": 664,
+   "label": "y",
+   "use": "hidden"
+  },
+  {
+   "row": 15,
+   "role": "Ya",
+   "u": 490,
+   "v": 672,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 15,
+   "role": "Yb",
+   "u": 537,
+   "v": 676,
+   "label": "y",
+   "use": "hidden"
+  },
+  {
+   "row": 14,
+   "role": "a",
+   "u": 1169,
+   "v": 497,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 14,
+   "role": "b",
+   "u": 1346,
+   "v": 498,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 14,
+   "role": "c",
+   "u": 1541,
+   "v": 501,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 14,
+   "role": "d",
+   "u": 1705,
+   "v": 508,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 15,
+   "role": "a",
+   "u": 776,
+   "v": 678,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 15,
+   "role": "b",
+   "u": 934,
+   "v": 680,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 15,
+   "role": "c",
+   "u": 1150,
+   "v": 667,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 15,
+   "role": "d",
+   "u": 1323,
+   "v": 668,
+   "label": null,
+   "use": "asked"
+  }
+ ]
+}
