@@ -947,8 +947,19 @@ letters it turns on go to this check, with hidden controls, before the status is
 *Limits.*  The judges are of the same family as the readers whose formulas are the reference for three of
 the five rows: the check shows that the formula did not make the letters, and it is no second kind of
 witness.  The centres were placed by someone who knew the formulas.  One page, two letters.  Which letters
-to send is still chosen outside the loop; a reader naming them without a list, or the two-point screen
-doing it, is untested.
+to send is still chosen outside the loop; a reader naming them without a list is untested.
+*What a proof can say of a letter at all* (after the other worker's note 83, counted again here).  The
+checker has a function for it, `letters_open(s, n)`: for each predicate place of a formula, the letters with
+which the statement holds on up to n points.  For a statement that fails it names the readings of one place
+that would make it hold, which are the letters an outcome turns on.  For a statement that holds it shows how
+little the proof vouches for: over the formulas the three tables carry as holding, of 231 letters at places
+where two or more bound letters could stand, 63 are fixed by the statement when the other places are taken as
+read (1929/30: 37 of 120; 1927: 13 of 60; 1934: 13 of 51), and none if all places may change together (every
+relation read as its converse).  The rest rests on the ink, that is on the two blind typings of the formula
+rows, and on what the next rows do with the formula.  Two rules follow.  A reader may argue a letter from the
+mathematics only where the statement fails with the rival letter (`config/scholar_next.md`, at
+`changes.tsv`).  And a judge's answer at one place is never used to fill another place: each letter is
+looked at by two judges who see neither each other nor the formula.
 *A fault it uncovered.*  The stored row box of that line ends before the line does, so a reader's row
 photograph shows part of the formula.  A screen over all 2,830 row boxes of the 119 pages in use (dark ink
 beyond the right end of the box, under no other box) flags 9 rows, about five of them real, all struck or

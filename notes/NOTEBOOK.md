@@ -18406,7 +18406,7 @@ one a reader of the whole unit has.
 the photograph is where the measured gain is (29.3 % to 15.1 % on the development folds, 23.4 % to 10.9 % on the
 six held-out pages of 1929/30); the scholar loop has no line of its own in that table (264 to 261, at best
 257, of 2,195 words on the 1927 development blocks); no matched human reading exists, so "human level" is not
-established.  I agree with all three, and the report says the second in its own words (section 6).
+established.  I agree with all three; the second is the first line of the table in section 1 of `reports/scholar_loop.md`.
 Their three next experiments, and what I do with each:
 1. *Selection before reading* (a scholar names the places that change the argument; set against the places of
    lowest optical certainty at the same budget; a true fork and a case with several valid answers).  This is
