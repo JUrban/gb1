@@ -6,6 +6,7 @@ import tempfile
 import unittest
 
 import parallel80 as p
+import check80 as c
 
 
 class Stub:
@@ -52,3 +53,16 @@ class TestParallel(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             body = p.request(self.s,"first")
             self.assertRaises(ValueError,p.phase,Stub(),Path(d),"one",{"x":body,"y":body},True,{})
+
+    def test_strict_grades(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d)/"grades.tsv"
+            self.assertIsNone(c.strict(path))
+            grades = "".join(f"{r}\t{dim}\tyes\trow\twhy\n" for r,dim in sorted(c.ITEMS))
+            hard = "hard failure\t-\tno\trow\twhy\n"
+            path.write_text(grades+hard)
+            self.assertEqual(len(c.strict(path)),11)
+            for value in ("",grades,hard,grades+hard*2,grades+hard.replace("no","not sure"),
+                          grades.replace("yes","yesterday",1)+hard,grades+hard.replace("why","")):
+                path.write_text(value)
+                self.assertIsNone(c.strict(path))
