@@ -1,0 +1,28 @@
+{
+ "opus": {
+  "counts": {
+   "hidden controls": 16,
+   "hidden controls: right": 16
+  },
+  "asked": {
+   "r6 p022b04": "B",
+   "r9 p029b05": "0",
+   "r6 p022b05": "A",
+   "r12 p022b06": "B",
+   "r3 p028b04": "&"
+  }
+ },
+ "sonnet": {
+  "counts": {
+   "hidden controls": 16,
+   "hidden controls: right": 16
+  },
+  "asked": {
+   "r9 p029b05": "0",
+   "r6 p022b05": "A",
+   "r12 p022b06": "B",
+   "r6 p022b04": "B",
+   "r3 p028b04": "&"
+  }
+ }
+}

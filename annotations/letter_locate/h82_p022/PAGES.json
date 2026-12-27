@@ -1,0 +1,21 @@
+[
+ {
+  "page": "p022",
+  "image": "data/pages/p022.png",
+  "lines": "data/lines/p022.json",
+  "text": "data/loop/L4/ledger/p2930/readers/c06/page022/text.md",
+  "rows": [
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "capitals": true,
+  "signs": {
+   "\\&": "&",
+   "\\lor": "∨",
+   "0": "0"
+  }
+ }
+]

@@ -19113,3 +19113,53 @@ written close to their letters are where I expect the misses.  Judges: all five 
 them; least sure the connective, with seven examples of each kind at most.  Controls: all right, or one miss
 a judge between C and 0.
 About 0.35 million tokens, two agents at a time.
+
+## H82 result: five of five, and two rows the locators would not fit (27 Dec 2026, 05:05 UTC)
+
+*Locators* (four runs).  H1, page 22: the two agree on 44 of 44 blanks.  H2, pages 24, 28, 29: 45 of 47.
+Together 89 of 91 (expected: at least 85), every asked place among them.  The two blanks not placed are the
+same for both locators, with the same reason, each working alone: page 29 row 15, after the equals sign no
+single sign but a brace that opens several lines; page 29 row 18, three signs in the ink where the typing has
+one letter.  My expectation that connectives written close to their letters would be the misses was wrong:
+none was missed.  Both places are known to the loop: its reader of the unit had read row 15 with a brace of
+three lines and row 18 as another formula (ledger c07 L83, L85).  The locators knew neither.
+*Judges* (one packet, classes A, B, C, 0, &, ∨; 30 labelled cuts, 16 hidden controls, 5 asked).  Each names
+16 of 16 hidden controls; no *cannot tell*.  Asked, Opus and Sonnet:
+page 22, fourth formula of group I, fourth and fifth capital: B, B (98, 98) and A, A (98, 97);
+page 22 row 12, last capital: B, B (98, 92);
+page 28 row 3, the connective: &, & (95, 95);
+page 29 row 9, the last sign: 0, 0 (88, 68).
+All five as the loop's readers had changed them against the transcription.  By the rule the five changes
+stand as shown to judges without the formula.  The two ledger lines of pages 53 and 54 (c13 L34, L44), open
+in their own unit and settled in the table by the reader of page 22, rest on a blind reading now.  No status
+of a table line changes.  Expectation met in all parts; the least sure sign was not the connective, as I had
+thought, but the zero (the second judge 68).
+*Departures and weak points.*
+(1) Cut width.  I built the packet first with the usual window (64 wide), looked at the sheet of labelled
+examples to check that the label of the or-sign is drawn (it needed another font, mended and tested), and saw
+capitals cut at both sides.  That build was removed unopened by any judge and the packet built again 88 wide.
+Not in the registration; done before any judge ran.
+(2) Labels from a row that is not built as typed.  Two labelled cuts and one hidden control came from page
+29 row 18, the row both locators could not fit.  The three places used are the fourth and sixth capital and
+the zero after the formula; by the loop's reading of the row their typed labels are right, while the second
+capital's would have been wrong.  Luck, not design.  Rule added to `uses`: a row in which a locator could
+not place a blank gives no example and no control (`--all-rows` for the lists as made so far; the H82 list
+is reproduced byte for byte with it).  Checked over all earlier folders by program: the rule would have left
+out one more row, page 123 row 11 in H77 (2 shown, 3 hidden); its typed letters at those places agree with
+the reading on the doubts list.  No rerun of either.
+(3) The three hidden zeros are from pages 39 and 60, which have no capitals; the tool prints them as weak.
+Page 29 has one zero that is placed, and it is shown.  So the zero at the asked place was judged with one
+example from its page and controls that could be told by their surroundings.
+(4) The Opus locator of H2 wrote its hand-in with a shell command and said so; its log has no path outside
+its folder.  All six logs: outside paths none.
+*Cost.*  Locators 255,834 tokens (Opus 118,458; Sonnet 137,376), judges 85,350 (Opus 42,448; Sonnet 42,902);
+341,184 in all (estimate 0.35 million), about 68 thousand a sign.
+*Where this leaves the letter check.*  21 signs in 13 rows of 10 pages read against the transcription, 69
+hidden controls a model in the packets that stand, all right; 63 of them a model (57 places) in rows the
+transcriber typed.
+*Learned for the pipeline.*  A locator's "I cannot fit this blank" is evidence of its own kind: two readers
+who see no letter and know no mathematics found both rows of the folder whose build the transcription has
+wrong, and no other row.  It is a by-product of stage 8e at no cost and belongs in the doubts file whenever
+it occurs (it does now).  Tests: 345 pass.
+*Open.*  German and Greek letters, indices and bars as places (eight table lines of 1929/30); the ledgers of
+1927 and 1934 (counts only); the human sheet has the 25 signs up to H81 and not these five.

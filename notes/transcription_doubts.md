@@ -722,7 +722,7 @@ reader's own.
 | 38 | 11 and 16 | transcription: "in ab wendnts", "evidenter" | *inabundantes*, *abundanter* | 88 | on the list; confirmed |
 | 40 | 12–13 | transcription: "[Vertauschung?] auf die [Evidenz?]" | *Verzicht auf die Abundanz*: no *in-* sign and no dot as on p. 38 row 11.  The sense wants "giving up the *restriction on* abundance"; the ink does not have it, so the looseness is the writer's and is not to be mended | 80, 87 | on the list; confirmed |
 
-## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76 to H81)
+## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76 to H82)
 
 Two locators (Opus and Sonnet, each alone) get a typed formula row with every variable letter replaced by a
 numbered blank and say only where on the page each letter stands; they are told no letter and asked nothing
@@ -750,6 +750,10 @@ of the rerun; page 123 row 10 was never affected.
 | 63 | 8 | `\mathfrak A \rightarrow \mathfrak B(x)` and `\mathfrak B(x) \rightarrow \mathfrak A` | both judges read the letter in each of the two brackets as **a** (96 and 95; 94 and 95), with x among the letters offered | new on this list.  A reader of the scholar loop, who knew the formula, had changed x to a from the mathematics and the ink (ledger c16 L03, table line R148); now shown to judges who knew neither (H81) |
 | 31 | 22 | `a\,b\,c \rightarrow c` | both judges read the third letter as **d** (98 and 98), with c among the letters offered | new on this list; as above (ledger c08 L21, table line R081) |
 | 51 | 26 | `(x + y)(x - 2) = x^2 - y^2` | both judges read the sign after the minus as **y** (93 and 93), with 2 among the signs offered and labelled 2s before them, one of them from this row | new on this list; as above (ledger c13 L12, table line R126) |
+| 22 | 5, fourth formula (the line our second pass has as row 6) | `(B \seq C) \seq ((A \seq C) \seq (B \seq C))` | both judges read the fourth and the fifth capital as **B, A** (98 and 98; 98 and 97), with C among the signs offered: `(B → C) → ((A → B) → (A → C))`, the chain inference | new on this list.  The loop's reader of the unit had changed the two capitals (ledger c06 L12, table line R053) and our second pass had typed the line so; now shown to judges who knew no formula (H82).  The line of page 53 that uses this axiom (ledger c13 L34, open in its own unit for want of the photograph, settled in the table by the reader of page 22) now rests on a blind reading too |
+| 22 | 12 | `(A \seq B) \seq ((B \seq A) \seq (A \sim C))` | both judges read the last capital as **B** (98 and 92), with C among the signs offered | on the list (section "Formulas of transcribed rows read by two blind readers", line "22, 12"); confirmed by this route (ledger c06 L17; the same for the line c13 L44 of page 54) |
+| 28 | 3 | `A \seq (B \seq A \lor B)` | both judges read the connective between the last two capitals as **&** (95 and 95), with ∨ among the signs offered and five labelled examples of each | on the list (same section, line "28, 3"); confirmed by this route (ledger c07 L52, table line R070) |
+| 29 | 9 | `A \seq B = {\rm Max}((B - A), B)` | both judges read the last sign in the brackets as **0** (88 and 68), with B among the signs offered: one closed slanting oval with a tail to the right, no stem and no bowls | named among the formulas that fail as typed (section "Formulas", p. 29); the loop's reader had read 0 (ledger c07 L75, table line R075); now shown to judges who knew no formula.  The second judge's certainty is the lowest of the run |
 
 *Read as typed in the same run (H81), recorded because a verdict of the loop rests on them.*  Page 60 rows 13
 and 14: the digit and the letter of each row are **1, b** and **0, a** (93 and 96, 97 and 97; 93 and 94, 85
@@ -761,3 +765,13 @@ typed, where the axiom would need z; the second was read as the digit **2** by b
 z is typed.  A 2 cannot stand there, and neither judge reads the y that the other order would need.  To my eye,
 and I know the formula, it is a z with a round head, like the z of the quantifier in the same row, which the
 judges had before them as a labelled z; the digit was among their classes for another place.
+
+*Two rows that are not built as typed, found by the locators (H82).*  A locator sees the typed row with its
+letters blanked and is told to say so where the ink is built otherwise.  On page 29 both locators, each alone,
+could not place one blank in each of two rows and gave the same reason.  Row 15 (`A \seq (B \seq A) = 0?`):
+after the equals sign stands no single sign but a tall brace that opens several lines of longer expressions.
+Row 18 (`(A \seq B) \seq ((B \seq C) \seq (A \seq C))`): between the last opening bracket and its arrow the
+ink has three signs where the typing has one letter.  Both agree with what readers of the loop had found from
+the mathematics and the photograph (ledger c07 L83: a brace of three lines; L85: `(A → C) → ((B → C) → (A ∨ B →
+C))`, where the second capital also differs from the typing).  Neither locator knew a letter or was asked
+about content.

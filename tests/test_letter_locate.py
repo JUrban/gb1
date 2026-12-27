@@ -60,8 +60,10 @@ def test_a_page_is_built_scored_against_centres_and_turned_into_a_spec():
         assert [(p["role"], p["use"], p["label"]) for p in sp["places"]] == [("p900b01", "hidden", "x"), ("p900b02", "asked", None)]
         assert abs(sp["places"][0]["u"] - 131) <= 2 and sp["window"] == [64, 120, 45] and sp["places"][0]["image"] == "data/pages/p900.png" and sp["normalise"] is True
         open(f"{tmp}/asked.tsv", "w").write("p900_r01\t2\n")
-        LL.cmd_uses(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/uses2.tsv", classes="x,y", asked=f"{tmp}/asked.tsv", shown=5, hidden=3))
+        LL.cmd_uses(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/uses2.tsv", classes="x,y", asked=f"{tmp}/asked.tsv", shown=5, hidden=3, all_rows=True))
         assert open(f"{tmp}/uses2.tsv").read() == "p900_r01\t1\tshown\np900_r01\t2\tasked\n"       # blanks 3 and 4: no agreed place
+        LL.cmd_uses(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/uses3.tsv", classes="x,y", asked=f"{tmp}/asked.tsv", shown=5, hidden=3))
+        assert open(f"{tmp}/uses3.tsv").read() == "p900_r01\t2\tasked\n"                           # one locator could not place a blank of the row: it labels nothing
 
 
 def test_examples_come_from_the_page_of_the_place_asked_first_and_a_cut_shows_no_tint():
@@ -137,3 +139,24 @@ def test_a_label_with_a_sign_outside_ascii_is_not_drawn_as_an_empty_box():
     def ink(text):
         im = Image.new("L", (60, 30), 255); ImageDraw.Draw(im).text((2, 2), text, fill=0, font=font); return np.asarray(im)
     assert (ink("∨") < 128).sum() > 0 and not (ink("∨") == ink("\uffff")).all()
+
+
+def test_a_row_with_a_blank_no_locator_could_place_gives_no_example_and_no_control():
+    with tempfile.TemporaryDirectory() as tmp:
+        host = []; lines = {"a": [], "b": []}
+        for tag, letters in (("p010_r01", "xyxy"), ("p010_r02", "xyx"), ("p020_r01", "xy")):
+            host.append(dict(page=tag[:4], row=int(tag[-2:]), tag=tag, box=[0, 0, 9, 9], blanks=len(letters), letters=list(letters), marks={str(i + 1): [10 * i, 0, 8, 20] for i in range(len(letters))}))
+            for n in lines:
+                lines[n] += [f"{tag}\t{i + 1}\t{'?' if (n, tag, i) == ('b', 'p010_r02', 2) else i + 1}\t-\t-\t90\t-" for i in range(len(letters))]
+        os.makedirs(f"{tmp}/D/a"); os.makedirs(f"{tmp}/D/b"); json.dump(host, open(f"{tmp}/D/host-only.json", "w"))
+        for n in lines:
+            open(f"{tmp}/D/{n}/places.tsv", "w").write("\n".join(lines[n]) + "\n")
+        open(f"{tmp}/asked.tsv", "w").write("p010_r02\t1\n")
+
+        def uses(**kw):
+            LL.cmd_uses(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/uses.tsv", classes="x,y", asked=f"{tmp}/asked.tsv", shown=5, hidden=1, **kw))
+            return {(c[0], int(c[1])): c[2] for c in (l.split("\t") for l in open(f"{tmp}/uses.tsv").read().split("\n") if l)}
+        use = uses()
+        assert use[("p010_r02", 1)] == "asked" and ("p010_r02", 2) not in use                 # the asked place stays; the row's typed letters label nothing
+        assert {k[0] for k, u in use.items() if u != "asked"} == {"p010_r01", "p020_r01"}
+        assert ("p010_r02", 2) in uses(all_rows=True)                                          # as the lists were made up to H82

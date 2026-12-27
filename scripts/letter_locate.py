@@ -313,18 +313,23 @@ def cmd_uses(a):
     letters (the second, fifth, …; counted as weak in the printed line); never more than half the places of a letter.  Examples, up to --shown a letter: the
     places left, the asked pages first, then the paired ones, then the others, the pages gone through in turn one
     place at a time.  So a judge sees every letter in the ink of the page asked wherever the typing has it there,
-    and a control is right only by its strokes (H79, H80)."""
+    and a control is right only by its strokes (H79, H80).  A row in which a locator could not place a blank gives
+    no example and no control: where the ink is not built as the row is typed, the typed letters of its other
+    blanks are not safe labels (H82; --all-rows gives the lists as they were made up to H82)."""
     asked = []
     for l in open(a.asked, encoding="utf-8"):
         c = l.split()
         if len(c) >= 2 and c[1].isdigit():
             asked.append((c[0], int(c[1])))
     classes = a.classes.split(","); pool = collections.defaultdict(lambda: collections.defaultdict(list)); first = {k[0].split("_")[0] for k in asked}
+    unsafe = []                                       # rows with a blank that a locator could not place
     for dest in a.dest.split(","):
         host = json.load(open(f"{dest}/host-only.json")); marks = {h["tag"]: h["marks"] for h in host}
         names = sorted(n for n in os.listdir(dest) if os.path.isdir(f"{dest}/{n}"))[:2]
         ans = {n: read_places(f"{dest}/{n}/places.tsv", host) for n in names}
         for h in sorted(host, key=lambda h: h["tag"]):
+            if not getattr(a, "all_rows", False) and any(ans[n][(h["tag"], b)][0] == "none" for n in names for b in range(1, h["blanks"] + 1)):
+                unsafe.append(h["tag"]); continue
             for b in range(1, h["blanks"] + 1):
                 k = (h["tag"], b); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names)
                 if k not in asked and h["letters"][b - 1] in classes and same(p, q):
@@ -349,7 +354,9 @@ def cmd_uses(a):
         said.append(f"{lab}: {len(shown)} shown, {len(hid)} hidden" + (f" ({len(hid) - strong} of them from pages with one of the letters only)" if len(hid) > strong else "")
                     + f", of {sum(len(v) for v in pool[lab].values())} agreed places on {len(pages)} pages" + ("" if not first - set(pool[lab]) else f" (none on {', '.join(sorted(first - set(pool[lab])))})"))
     open(a.out, "w", encoding="utf-8").write("".join(f"{k[0]}\t{k[1]}\t{u}\n" for k, u in sorted(out)))
-    print("asked: " + str(len(asked)) + "; " + "; ".join(said))
+    print("asked: " + str(len(asked)) + "; " + "; ".join(said)
+          + ("" if not unsafe else f"; rows that give no example and no control (a locator could not place one of their blanks): {', '.join(unsafe)}"
+             + ("" if not {k[0] for k in asked} & set(unsafe) else f"; asked places in such rows: {sum(k[0] in unsafe for k in asked)}")))
 
 
 def cmd_tint(a):
@@ -409,7 +416,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("build"); p.add_argument("pages"); p.add_argument("dest"); p.add_argument("--locators", default="opus,sonnet"); p.set_defaults(f=cmd_build)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--truth"); p.set_defaults(f=cmd_score)
-    p = sub.add_parser("uses"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True); p.add_argument("--asked", required=True)
+    p = sub.add_parser("uses"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True); p.add_argument("--asked", required=True); p.add_argument("--all-rows", action="store_true")
     p.add_argument("--shown", type=int, default=5); p.add_argument("--hidden", type=int, default=3); p.set_defaults(f=cmd_uses)
     p = sub.add_parser("spec"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True)
     p.add_argument("--uses", required=True); p.add_argument("--window", default="64,120,45"); p.add_argument("--colour", action="store_true", help="cuts as photographed (H77, H78); the default is grey at fixed levels")

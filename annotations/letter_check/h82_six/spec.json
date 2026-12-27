@@ -1,0 +1,482 @@
+{
+ "origin": [
+  0,
+  0
+ ],
+ "classes": [
+  "A",
+  "B",
+  "C",
+  "0",
+  "&",
+  "\u2228"
+ ],
+ "window": [
+  88,
+  120,
+  45
+ ],
+ "normalise": true,
+ "note": "centres: scripts/letter_locate.py, the places on which two locators who saw no letter of the formula agree; labels of the shown and hidden places: the typed letters",
+ "places": [
+  {
+   "row": 6,
+   "role": "p022b01",
+   "u": 548,
+   "v": 755,
+   "label": "B",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 6,
+   "role": "p022b02",
+   "u": 694,
+   "v": 747,
+   "label": "C",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 6,
+   "role": "p022b03",
+   "u": 990,
+   "v": 741,
+   "label": "A",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 6,
+   "role": "p022b04",
+   "u": 1172,
+   "v": 741,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 6,
+   "role": "p022b05",
+   "u": 1463,
+   "v": 750,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 6,
+   "role": "p022b06",
+   "u": 1642,
+   "v": 741,
+   "label": "C",
+   "use": "hidden",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 7,
+   "role": "p022b01",
+   "u": 470,
+   "v": 976,
+   "label": "A",
+   "use": "hidden",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 7,
+   "role": "p022b02",
+   "u": 540,
+   "v": 974,
+   "label": "&",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 7,
+   "role": "p022b03",
+   "u": 615,
+   "v": 957,
+   "label": "B",
+   "use": "hidden",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 7,
+   "role": "p022b04",
+   "u": 776,
+   "v": 954,
+   "label": "A",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 7,
+   "role": "p022b07",
+   "u": 1685,
+   "v": 982,
+   "label": "\u2228",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 7,
+   "role": "p022b08",
+   "u": 1744,
+   "v": 957,
+   "label": "B",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 8,
+   "role": "p022b02",
+   "u": 524,
+   "v": 1063,
+   "label": "&",
+   "use": "hidden",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 8,
+   "role": "p022b07",
+   "u": 1679,
+   "v": 1068,
+   "label": "\u2228",
+   "use": "hidden",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 9,
+   "role": "p022b04",
+   "u": 709,
+   "v": 1157,
+   "label": "C",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 9,
+   "role": "p022b07",
+   "u": 1024,
+   "v": 1155,
+   "label": "&",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 9,
+   "role": "p022b08",
+   "u": 1076,
+   "v": 1140,
+   "label": "C",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 9,
+   "role": "p022b11",
+   "u": 1577,
+   "v": 1157,
+   "label": "C",
+   "use": "hidden",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 9,
+   "role": "p022b14",
+   "u": 1844,
+   "v": 1186,
+   "label": "\u2228",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 9,
+   "role": "p022b15",
+   "u": 1880,
+   "v": 1163,
+   "label": "C",
+   "use": "shown",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 12,
+   "role": "p022b06",
+   "u": 1568,
+   "v": 1514,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p022.png"
+  },
+  {
+   "row": 23,
+   "role": "p024b01",
+   "u": 960,
+   "v": 2140,
+   "label": "&",
+   "use": "hidden",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 23,
+   "role": "p024b02",
+   "u": 1086,
+   "v": 2166,
+   "label": "\u2228",
+   "use": "hidden",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 23,
+   "role": "p024b03",
+   "u": 1246,
+   "v": 2156,
+   "label": "A",
+   "use": "shown",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 23,
+   "role": "p024b04",
+   "u": 1304,
+   "v": 2173,
+   "label": "&",
+   "use": "shown",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 23,
+   "role": "p024b07",
+   "u": 1627,
+   "v": 2187,
+   "label": "\u2228",
+   "use": "shown",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 24,
+   "role": "p024b02",
+   "u": 1186,
+   "v": 2252,
+   "label": "&",
+   "use": "shown",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 24,
+   "role": "p024b05",
+   "u": 1553,
+   "v": 2272,
+   "label": "\u2228",
+   "use": "shown",
+   "image": "data/pages/p024.png"
+  },
+  {
+   "row": 3,
+   "role": "p028b01",
+   "u": 798,
+   "v": 419,
+   "label": "A",
+   "use": "shown",
+   "image": "data/pages/p028.png"
+  },
+  {
+   "row": 3,
+   "role": "p028b02",
+   "u": 1080,
+   "v": 388,
+   "label": "B",
+   "use": "shown",
+   "image": "data/pages/p028.png"
+  },
+  {
+   "row": 3,
+   "role": "p028b03",
+   "u": 1346,
+   "v": 417,
+   "label": "A",
+   "use": "hidden",
+   "image": "data/pages/p028.png"
+  },
+  {
+   "row": 3,
+   "role": "p028b04",
+   "u": 1454,
+   "v": 411,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p028.png"
+  },
+  {
+   "row": 3,
+   "role": "p028b05",
+   "u": 1542,
+   "v": 420,
+   "label": "B",
+   "use": "hidden",
+   "image": "data/pages/p028.png"
+  },
+  {
+   "row": 9,
+   "role": "p029b01",
+   "u": 458,
+   "v": 1052,
+   "label": "A",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 9,
+   "role": "p029b02",
+   "u": 655,
+   "v": 1048,
+   "label": "B",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 9,
+   "role": "p029b03",
+   "u": 1196,
+   "v": 1056,
+   "label": "B",
+   "use": "hidden",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 9,
+   "role": "p029b04",
+   "u": 1336,
+   "v": 1048,
+   "label": "A",
+   "use": "hidden",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 9,
+   "role": "p029b05",
+   "u": 1520,
+   "v": 1054,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 10,
+   "role": "p029b02",
+   "u": 524,
+   "v": 1156,
+   "label": "&",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 10,
+   "role": "p029b03",
+   "u": 629,
+   "v": 1164,
+   "label": "B",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 11,
+   "role": "p029b02",
+   "u": 524,
+   "v": 1265,
+   "label": "\u2228",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 18,
+   "role": "p029b04",
+   "u": 949,
+   "v": 1783,
+   "label": "C",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 18,
+   "role": "p029b06",
+   "u": 1526,
+   "v": 1796,
+   "label": "C",
+   "use": "hidden",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 18,
+   "role": "p029b07",
+   "u": 1888,
+   "v": 1816,
+   "label": "0",
+   "use": "shown",
+   "image": "data/pages/p029.png"
+  },
+  {
+   "row": 13,
+   "role": "p039b06",
+   "u": 1844,
+   "v": 1905,
+   "label": "0",
+   "use": "shown",
+   "image": "data/pages/p039.png"
+  },
+  {
+   "row": 15,
+   "role": "p039b02",
+   "u": 1588,
+   "v": 2004,
+   "label": "0",
+   "use": "hidden",
+   "image": "data/pages/p039.png"
+  },
+  {
+   "row": 14,
+   "role": "p060b01",
+   "u": 1541,
+   "v": 1803,
+   "label": "0",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 15,
+   "role": "p060b03",
+   "u": 1206,
+   "v": 1883,
+   "label": "0",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 15,
+   "role": "p060b04",
+   "u": 1471,
+   "v": 1885,
+   "label": "0",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 18,
+   "role": "p060b01",
+   "u": 405,
+   "v": 2048,
+   "label": "0",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 18,
+   "role": "p060b03",
+   "u": 1046,
+   "v": 2077,
+   "label": "0",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  }
+ ]
+}

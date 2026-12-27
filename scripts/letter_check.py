@@ -139,10 +139,12 @@ def cmd_build(a):
             cs = spec["classes"]; t = open(os.path.join(HERE, "config", spec.get("brief", "letter_judge_any.md")), encoding="utf-8").read()
             t = t.replace("{LETTERS}", ", ".join(f"**{c}**" for c in cs[:-1]) + f" or **{cs[-1]}**").replace("{WORDS}", ", ".join(cs)).replace("{LABELS}", ", ".join(f'"this is {c}"' for c in cs))
             kinds = [k for k, has in (("letters", any(c.isalpha() for c in cs)), ("digits", any(c.isdigit() for c in cs)), ("connectives", any(not c.isalnum() for c in cs))) if has]
-            if kinds == ["letters", "digits"]:        # a class set with digits: say so once, where the brief names the set
+            if kinds in (["digits"], ["connectives"]):   # one kind that is not letters
+                t = t.replace("one of these letters:", f"one of these signs ({kinds[0]}; below, \"letter\" stands for such a sign):")
+            elif kinds == ["letters", "digits"]:        # a class set with digits: say so once, where the brief names the set
                 t = t.replace("one of these letters:", "one of these signs (letters and digits; below, \"letter\" stands for either):")
-            elif kinds != ["letters"]:                # connectives among the classes
-                t = t.replace("one of these letters:", f"one of these signs ({' and '.join(kinds)}; below, \"letter\" stands for any such sign):")
+            elif len(kinds) > 1:                      # connectives among the classes
+                t = t.replace("one of these letters:", f"one of these signs ({', '.join(kinds[:-1])} and {kinds[-1]}; below, \"letter\" stands for any such sign):")
             open(os.path.join(d, "TASK.md"), "w", encoding="utf-8").write(t)
         host["judges"][j] = {str(k): [f"r{p['row']} {p['role']}", p.get("label")] for k, p in order}
     json.dump(host, open(os.path.join(a.dest, "host-only.json"), "w"), indent=1)
