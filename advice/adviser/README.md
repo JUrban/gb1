@@ -101,6 +101,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d31bbbfa](https://github.com/JUrban/gb1/commit/d31bbbfa).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Predicting the missing stroke on 68.23, c17 L16](89-forecast/README.md) · All four *Umformung* copies predict a downstroke on the right and none of 47 *Formeln* do. The original photo has it. On 393 controls the mirrored endings narrowly beat the real ones by spelling-balanced score.
+
 [Camera margins for c17 L70 and c22 S13](88-margins/README.md) · The photos retain writing below 69.26 and 92.21. Checking extra ink found 6 useful edges in 12 reviews versus 3 by line boxes. [Extract a strip](88-margins/extract88.py) before requesting another photograph.
 
 [H84 on p. 28 and c07 L71](87-links/README.md) · The original photo retains the missing bottom line. [Extended view](87-links/edge87.py) preserves every old pixel. The box likely resumes that line. A five-value example shows exactly where the two “or” rules must mix.

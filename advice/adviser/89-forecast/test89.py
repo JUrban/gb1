@@ -4,6 +4,7 @@ from unittest import TestCase
 
 import numpy as np
 
+import compare89 as check
 import forecast89 as f
 import report89 as report
 import samples89 as s
@@ -82,3 +83,25 @@ class Forecast(TestCase):
         group = [case("alpha", 2, 1)] * 6 + [case("beta", 1, 2), case("beta", 1, 1)]
         self.assertEqual(report.metrics(group, "cosine"), 0.625)
         self.assertEqual(report.metrics(group, "sse"), 0.375)
+
+    def test_cut_does_not_leak(self):
+        top = mark()[:38]
+        low = mark()[38:]
+        for trimmed in (False, True):
+            a, t = check.viewed(top, low, trimmed)
+            b, u = check.viewed(top, low[:, ::-1], trimmed)
+            np.testing.assert_array_equal(a, b)
+            self.assertTrue(check.right_ink(t))
+            self.assertFalse(check.right_ink(u))
+            self.assertFalse(check.right_ink(np.zeros_like(t)))
+
+    def test_controls_replay(self):
+        tile = mark()
+        v, t = check.viewed(tile[:38], tile[38:])
+        bank = f.templates(tile)
+        obs = dict(id="001", **f.score(v, t, bank, f.fit(v, bank)))
+        r = check.interventions({"001": tile}, obs, v, t)
+        self.assertGreater(r["complete"], r["mirror"])
+        self.assertGreater(r["complete"], r["blank"])
+        with self.assertRaises(ValueError):
+            check.interventions({"001": tile}, {**obs, "dx": 4}, v, t)
