@@ -19,6 +19,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("kind", choices=("locate", "check")); ap.add_argument("dest"); ap.add_argument("out"); ap.add_argument("--entry", required=True)
     ap.add_argument("--tokens", required=True); ap.add_argument("--truth"); ap.add_argument("--spec"); ap.add_argument("--uses"); ap.add_argument("--placed", default="")
+    ap.add_argument("--seed", default="N"); ap.add_argument("--note", help="a caution or a verdict to go into PROVENANCE.json")
     a = ap.parse_args(); tok = json.loads(a.tokens); os.makedirs(a.out, exist_ok=True)
     names = sorted(n for n in os.listdir(a.dest) if os.path.isdir(os.path.join(a.dest, n)))
     hand = "places.tsv" if a.kind == "locate" else "answers.tsv"
@@ -41,9 +42,15 @@ def main():
         if a.uses:
             shutil.copyfile(a.uses, os.path.join(a.out, "uses.tsv"))
         sp = json.load(open(a.spec)); use = lambda u: sum(p["use"] == u for p in sp["places"])
-        prov.update(pipeline="blind letter check (scripts/letter_check.py)", brief="config/letter_judge.md", positions=a.placed,
-                    judges_had=f"the brief, {use('shown')} labelled letters of the same page, {use('hidden') + use('asked')} unlabelled ones ({use('hidden')} hidden controls, {use('asked')} asked) each also enlarged; no formula, no page, no row",
-                    pictures="not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed N")
+        pages = lambda u: sorted({os.path.basename(p.get("image", sp.get("image", "")))[:-4] for p in sp["places"] if p["use"] == u})
+        general = sp.get("brief") or sp["classes"] != ["x", "y"]
+        prov.update(pipeline="blind letter check (scripts/letter_check.py)", brief="config/letter_judge_any.md" if general else "config/letter_judge.md", positions=a.placed,
+                    judges_had=f"the brief, {use('shown')} labelled letters, {use('hidden') + use('asked')} unlabelled ones ({use('hidden')} hidden controls, {use('asked')} asked) each also enlarged; no formula, no page, no row",
+                    pages=dict(asked=pages("asked"), hidden=pages("hidden"), shown=pages("shown")),
+                    cuts="grey, paper and darkest ink at fixed levels" if sp.get("normalise") else "as photographed, in colour",
+                    pictures=f"not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed {a.seed}")
+    if a.note:
+        prov["note"] = a.note
     json.dump(prov, open(os.path.join(a.out, "PROVENANCE.json"), "w"), indent=1)
     print(f"{a.kind}: {len(os.listdir(a.out))} files -> {a.out}")
 

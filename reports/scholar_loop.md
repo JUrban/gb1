@@ -50,7 +50,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
 | Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  With a status of their own for the seven lines of 1927 whose refereed proof covers less than the line (H74), still *tested only* or *not checked*: none in 1929/30, 6 in 1927 (5 after H75), 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b, H74 |
 | Can one more reader settle the two lines the sweep left unknown? | One of the two.  The line no reader had reached: an Opus reader proves it by hand, a Sonnet referee lets the proof stand with a gap and says it covers the page's statement in part, so the line is entered as *proved in a narrower form*.  The item two models had decided two ways went to a *decider* (one Opus reader with both answers and both referees' reports, told to find where they part): its word is *not reached*; it sides with neither and places the parting in the statement each answer took to be claimed, not in the ink or in a computation.  The line keeps its status and no further reader is put on it.  Of 727 lines, 6 are still *tested only* or *not checked*. | H75 |
-| Can the blind letter check run without a person placing the letters? | Yes, on the two pages where a person had placed them.  Two locators who see the typed row with every variable letter blanked, and numbered boxes on the ink, name all 39 hand-placed centres (25 on a page of struck rows, 14 on a page run once) and agree with each other; no agreed place is wrong.  The first check on located places: at a row where the transcription and another reader's image reading differ in the order of two letters, both judges name 5 of 5 hidden controls and read the order the transcription does not have.  Then the four other doubts of the blind typings that turn on single letters (five letters, three pages; examples from other pages of the hand): both judges read all five against the transcription, every hidden control right (12 a model). | H76, H77, H78 |
+| Can the blind letter check run without a person placing the letters? | Yes, on the two pages where a person had placed them.  Two locators who see the typed row with every variable letter blanked, and numbered boxes on the ink, name all 39 hand-placed centres (25 on a page of struck rows, 14 on a page run once) and agree with each other; no agreed place is wrong.  The first check on located places: at a row where the transcription and another reader's image reading differ in the order of two letters, both judges name 5 of 5 hidden controls and read the order the transcription does not have.  Then the four other doubts of the blind typings that turn on single letters (five letters, three pages; examples from other pages of the hand): both judges read all five against the transcription, every hidden control right (12 a model).  A fault of that run (the cuts kept the paper's colour, and the examples of rival letters came from pages of different tint) was found on the next packet, mended, and all places run again with grey cuts and controls from rows that hold both letters: the same letters, 20 controls a model all right; and at the sixth doubt, page 51, u at five of six places, the sixth unreadable alone. | H76 to H80 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
@@ -85,7 +85,7 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 8b | the matters no program decides: one reader for each item of section (b) of that list (H62) | `scholar_argue.md` | `nextturn --sections b` | `answer.md`, `steps.tsv` (the argument step by step), `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun` |
 | 8c | the answer's prediction about the ink, checked by judges who are told nothing of the argument (H64) | `inkcheck_judge.md` | `inkcheck.py build SPEC DEST NAMES` | `answers.tsv`, `best.tsv`, `signs.tsv` | `inkcheck.py score` |
 | 8d | the sweep: one reader for the results of each unit that are still without a proof (H70) | `scholar_next.md` | `sweeplist`, `nextturn --sections c` | as stage 8, and `lines.tsv` | `sweepscore`, `nextscore --lines --page-only` |
-| 8e | the letters an outcome turns on, before judges who see no formula (H71, H72); the letters placed by two locators who see the formula with its letters blanked (H76, H77) | `letter_locate.md`, `letter_judge.md` | `letter_locate.py build`, `spec`; `letter_check.py build` | `places.tsv`; `answers.tsv` | `letter_locate.py score`; `letter_check.py score` |
+| 8e | the letters an outcome turns on, before judges who see no formula (H71, H72); the letters placed by two locators who see the formula with its letters blanked (H76 to H80) | `letter_locate.md`, `letter_judge.md` | `letter_locate.py build`, `spec`; `letter_check.py build` | `places.tsv`; `answers.tsv` | `letter_locate.py score`; `letter_check.py score` |
 | 8f | what the page does with a line (laid down, or claimed), asked blind of two referees of two models (H73) | `scholar_noproof.md` | `noproof`, `noproof --same` | `noproof.tsv` | `noproofscore --second --amend` |
 | 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
 | 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
@@ -1035,14 +1035,33 @@ controls a model, all right.  *What this is.*  The same family of models has rea
 third way and agrees with itself where it differed from the transcriber; it is no human reading.  But the
 three ways share no step: one types the whole row, one sees no letter, one sees no formula.  The five places
 stand in `notes/transcription_doubts.md` with this evidence.
-*A fault in H78, found in H79.*  The next packet (page 51, a or u) was not entered: a judge remarked, and a
-measurement confirmed, that the cuts kept the colour of the paper and that the examples of the two letters
-came from pages of different tint, the asked letters sharing the tint of one of them.  The hidden controls of
-such a packet are told apart by the paper alone.  Looked for in H78: for the two letters of page 118 every
-labelled cut of that page was a y and every x came from page 60; weaker pointers of the same kind at page 66
-and at page 60 row 17.  Page 123 row 10 and page 60 row 5 are free of it.  Mended in the tools (grey cuts at
-fixed levels; examples of every letter from the asked page first; a report of the paper colour by page and
-label) and run again as H80.
+*A fault in H78, found in H79, and the rerun (H80).*  The next packet (page 51, a or u; examples of u found
+by a scan of all typed rows, on pages 24 and 81) gave u at five of six places from both judges, six of six
+hidden controls each, and was not entered: a judge remarked, and a measurement confirmed, that the cuts kept
+the colour of the paper, that the a examples and the u examples came from pages of different tint, and that the
+asked cuts shared the tint of the u pages.  The hidden controls of such a packet can be told apart by the
+paper alone.  Looked for in H78: for the two letters of page 118 every labelled cut of that page was a y and
+every x came from page 60; weaker pointers of the same kind at page 66 and at page 60 row 17.  Page 123 row 10
+and page 60 row 5 were free of it.  This was a fault of my design, not of the judges.
+Mended in the tools.  `letter_check.py` cuts in grey with the paper and the darkest ink at fixed levels.
+`letter_locate.py uses` calls a page *paired* if it has two or more of the letters, takes hidden controls
+from paired pages (the asked ones first) and from single-letter pages only if those do not give enough, and
+gives examples from the asked pages first.  `letter_locate.py tint` prints the paper colour of the cuts by
+page and label.  A coordinate outside the row's strip now names no place (the dropped digit of H78).
+Then everything again, with new judges (H80).  One more locator folder for rows that hold a and u side by
+side (pages 31, 32, 43; 32 blanks, the two agree on all).  x-y: 9 shown, 5 hidden, 3 asked, all pages with both
+letters.  a-b-c: 15 shown, 9 hidden, 2 asked.  a-u: 10 shown, 6 hidden, 6 asked, the hidden controls being a
+and u out of the same rows.  Each judge names every hidden control, 20 a model.  Every letter comes out as in
+the first run: y at page 60 row 5 (99, 99); y, y at page 118 row 8 (98 each); b at page 66 row 14 (96, 93); a
+at page 60 row 17 (62, 55, again with the remark that one letter lies over another); and at page 51 row 27 u at
+five places (72 to 95 and 65 to 93) and *cannot tell* from both at the sixth, a small blot.  I had expected the
+a-u packet to lose places without the paper; it lost none.  So the tint was a hole in the design and, as far
+as this rerun shows, not what the judges had gone by.  H79 and H80: 12 runs, 506,791 tokens.
+*Where the letter check stands.*  Twelve letters in six rows of five pages, all read against the typing and
+all as two blind readers of the whole row had typed them; 25 hidden controls a model in the packets that
+stand, all right.  One place of the twelve-letter row on page 51 stays unreadable alone.  What the design
+still cannot exclude: a judge sees what stands next to the letter (a bracket, a neighbour), and the three
+routes are one family of models.
 
 ### Stage 8f: laid down, or claimed?  (H73)
 
@@ -1165,7 +1184,9 @@ scholar_loop.py decide SWEEP SREF SWEEP2 SREF2 DEC --a READER --b READER    # H7
 scholar_loop.py mergeamend TABLE LATER.tsv[,LATER2.tsv] OUT                 # statuses of a later round into the latest table; changes open lines only
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
 python scripts/letter_locate.py build PAGES.json LOC --locators opus,sonnet ; python scripts/letter_locate.py score LOC [--truth TRUTH.json]   # two locators (brief config/letter_locate.md)
-python scripts/letter_locate.py spec LOC SPEC.json --page pNNN --classes x,y --uses USES.tsv       # the agreed places as a spec; USES.tsv: row, blank, shown / hidden / asked
+python scripts/letter_locate.py uses LOC[,LOC2] USES.tsv --classes a,u --asked ASKED.tsv           # shown / hidden / asked by rule: controls from pages that hold both letters
+python scripts/letter_locate.py spec LOC[,LOC2] SPEC.json --classes a,u --uses USES.tsv [--colour]  # the agreed places as a spec; grey cuts at fixed levels unless --colour
+python scripts/letter_locate.py tint SPEC.json                                                    # paper colour of the cuts by page and label: can a page give a letter away?
 python scripts/letter_check.py build SPEC.json DEST --judges opus,sonnet --seed N ; python scripts/letter_check.py score DEST
 python scripts/letter_publish.py locate LOC OUT --entry H76 --tokens JSON ; python scripts/letter_publish.py check DEST OUT --entry H77 --tokens JSON --spec SPEC.json --uses USES.tsv
 # 8f. laid down, or claimed: two blind referees of two models for the lines a sweep reader calls nothing to prove (brief config/scholar_noproof.md)
@@ -1251,6 +1272,7 @@ Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 reader
 
 Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.  H70 on 1934: `claude-sonnet-5-6` 13 readers, 997,712; `claude-opus-5-6` 11 referees, 929,686.  H73 and H73b, eight blind referees: `claude-opus-5-6` 224,387, `claude-sonnet-5-6` 229,263.
 
+Not in the table (27 December, H79 and H80, page 51 and the reruns in grey): `claude-opus-5-6` 2 locators, 113,020 tokens, 4 judges, 141,692; `claude-sonnet-5-6` 2 locators, 109,711, 4 judges, 142,368.
 Not in the table (27 December, H78, four more letter-level doubts): `claude-opus-5-6` 3 locators, 160,059 tokens, 2 judges, 69,616; `claude-sonnet-5-6` 3 locators, 175,110, 2 judges, 69,177.
 
 Not in the table (27 December, H76 and H77, placing letters and the first letter check on located places): `claude-opus-5-6` 2 locators, 111,288 tokens, 1 judge, 33,788; `claude-sonnet-5-6` 2 locators, 119,343, 1 judge, 33,588.
@@ -1421,10 +1443,10 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * `annotations/scholar_loop/ms2930/laid_down/`, `ms1927/laid_down/`: stage 8f, the lines as the referees got
   them, both referees' answers, `key.tsv`, the counts, and the table with the new status
   (`results_amended.tsv`; export: `scripts/scholar_publish_noproof.py`).
-* `annotations/letter_locate/p122/`, `p123/`: the skeletons, both locators' places, the marks and the scores of H76, with the truth file; `annotations/letter_check/p123_r10/`: the first letter check on located places (H77); `annotations/letter_locate/h78_*/` and `annotations/letter_check/h78_xy/`, `h78_abc/`: the same for H78.
+* `annotations/letter_locate/p122/`, `p123/`: the skeletons, both locators' places, the marks and the scores of H76, with the truth file; `annotations/letter_check/p123_r10/`: the first letter check on located places (H77); `annotations/letter_locate/h78_*/` and `annotations/letter_check/h78_xy/`, `h78_abc/`: the same for H78 (with the caution in their `PROVENANCE.json`); `annotations/letter_locate/h79_*/`, `h80_*/` and `annotations/letter_check/h79_au/` (not accepted), `h80_xy/`, `h80_abc/`, `h80_au/`: the packet that showed the fault and the reruns.
 * `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
-* `notes/NOTEBOOK.md`, entries H35 to H78: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H80: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next
 
@@ -1445,9 +1467,10 @@ Not prepared, in the order I would take them (each needs its registration first)
    their matched trial (does the conclusion of the row before pull the letter?), letters as pictures only.
    The program exists since their note 83 (`letters_open` in the checker); what it can and cannot name is
    in the section on stage 8e.  Since H76 the letters need no hand to place them, so the check can be run
-   wherever a list names rows.  The letter-level doubts of the two blind typings are through it (H78); the
-   next list would be the letters the tables' formulas leave open (`letters_open`), which needs the typed row
-   of each formula, and page 51 needs a labelled u from somewhere.
+   wherever a list names rows.  All six letter-level doubts of the two blind typings are through it (H77 to
+   H80).  They all came out for the blind typings, so the check has not yet been seen to say no: the next
+   list should be one where it can, the letters the tables' formulas leave open (`letters_open`), which needs
+   the typed row of each formula, or rows where the two blind typings differ from each other.
 2. *A column for a corrected statement* in the table of stage 7, so that the eight lines of 1927 proved in
    a narrower form say what was proved and not only where to read it; and the column "what the page does" of
    stage 8f for all lines, not for 58.

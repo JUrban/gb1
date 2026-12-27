@@ -163,8 +163,11 @@ def cmd_build(a):
 
 
 def read_places(path, host):
-    """{(tag, blank): ("mark", k) | ("xy", x, y) | ("none",)}; a blank named twice, or with an unknown mark, is none."""
+    """{(tag, blank): ("mark", k) | ("xy", x, y) | ("out", x, y) | ("none",)}; a blank named twice, or with an unknown
+    mark, is none; coordinates that lie outside the row's strip are a slip of the pen (a digit dropped, H78) and name
+    no place: out."""
     blanks = {(h["tag"], b) for h in host for b in range(1, h["blanks"] + 1)}; marks = {h["tag"]: h["marks"] for h in host}
+    box = {h["tag"]: h["box"] for h in host}
     out = {}; seen = collections.Counter()
     if os.path.exists(path):
         for l in open(path, encoding="utf-8", errors="replace"):
@@ -178,7 +181,8 @@ def read_places(path, host):
             if c[2].isdigit() and c[2] in marks[k[0]]:
                 out[k] = ("mark", int(c[2]))
             elif len(c) >= 5 and re.fullmatch(r"\d+(\.\d+)?", c[3]) and re.fullmatch(r"\d+(\.\d+)?", c[4]):
-                out[k] = ("xy", float(c[3]), float(c[4]))
+                x, y = float(c[3]), float(c[4]); x0, y0, x1, y1 = box[k[0]]
+                out[k] = ("xy", x, y) if x0 <= x <= x1 and y0 <= y <= y1 else ("out", x, y)
             else:
                 out[k] = ("none",)
     return {k: (out.get(k, ("none",)) if seen[k] <= 1 else ("none",)) for k in sorted(blanks)}
@@ -227,6 +231,8 @@ def cmd_score(a):
     for n in names:
         kinds = collections.Counter(v[0] for v in ans[n].values())
         T[f"{n}: answers by mark / by coordinates / none"] = f"{kinds['mark']} / {kinds['xy']} / {kinds['none']}"
+        if kinds["out"]:
+            T[f"{n}: coordinates outside the strip of the row"] = kinds["out"]
         T[f"{n}: one mark given to two blanks of a row"] = sum(c > 1 for c in collections.Counter((k[0], v[1]) for k, v in ans[n].items() if v[0] == "mark").values())
         if truth:
             T[f"{n}: places with a hand-placed centre that it names"] = f"{sum(holds(pts[n][k], *truth[k]) for k in keys if k in truth)} of {sum(k in truth for k in keys)}"

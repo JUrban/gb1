@@ -89,3 +89,12 @@ def test_examples_come_from_the_page_of_the_place_asked_first_and_a_cut_shows_no
     a = LC.level(Image.new("RGB", (20, 20), (120, 115, 90))); b = Image.new("RGB", (20, 20), (150, 148, 140)); b.putpixel((3, 3), (20, 20, 20)); b = LC.level(b)
     assert len(set(np.asarray(b)[10, 10])) == 1 and abs(int(np.asarray(b)[10, 10][0]) - 215) <= 1 and int(np.asarray(b)[3, 3][0]) <= 215
     assert len(set(np.asarray(a)[0, 0])) == 1                                                                              # grey whatever the paper
+
+
+def test_coordinates_outside_the_strip_name_no_place():
+    with tempfile.TemporaryDirectory() as tmp:
+        host = [dict(page="p900", row=1, tag="p900_r01", box=[0, 1400, 2000, 1600], blanks=2, letters=["x", "y"], marks={"1": [100, 1480, 20, 30]})]
+        open(f"{tmp}/places.tsv", "w").write("p900_r01\t1\t-\t310\t540\t80\t-\np900_r01\t2\t-\t310\t1540\t80\t-\n")
+        got = LL.read_places(f"{tmp}/places.tsv", host)
+        assert got[("p900_r01", 1)][0] == "out" and LL.point(got[("p900_r01", 1)], host[0]["marks"]) is None
+        assert got[("p900_r01", 2)] == ("xy", 310.0, 1540.0)

@@ -1,0 +1,24 @@
+{
+ "opus": {
+  "counts": {
+   "hidden controls": 5,
+   "hidden controls: right": 5
+  },
+  "asked": {
+   "r8 p118b03": "y",
+   "r8 p118b04": "y",
+   "r5 p060b02": "y"
+  }
+ },
+ "sonnet": {
+  "counts": {
+   "hidden controls": 5,
+   "hidden controls: right": 5
+  },
+  "asked": {
+   "r5 p060b02": "y",
+   "r8 p118b03": "y",
+   "r8 p118b04": "y"
+  }
+ }
+}

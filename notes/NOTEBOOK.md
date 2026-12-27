@@ -18928,3 +18928,37 @@ The typing has no c on pages 60 and 66 apart from the place asked, so c is shown
 the same rows of pages 31, 32, 43; examples from pages 24, 43, 81 (u) and 53, 55, 60, 66 (a).
 Rule and expectation as registered.  One thing the design still cannot exclude and I name it: a judge sees
 what stands beside the letter (brackets on page 51, neighbours in a row of letters elsewhere).
+
+## H80 result: without the paper, the same letters; page 51 reads u at five of six places (27 Dec 2026, 04:23 UTC)
+
+Eight runs, two at a time, logs clean: locators Opus 50,069, Sonnet 47,375; judges x-y Opus 34,039, Sonnet
+34,249; a-b-c 35,859, 36,051; a-u 35,782, 35,949; 309,373 tokens.  With H79: 12 runs, 506,791.
+Every judge names every hidden control: 5 of 5, 9 of 9, 6 of 6 (20 a model).  In the a-u packet the six
+controls are a and u out of the same rows of pages 31, 32, 43: there the page tells nothing.
+
+| page, row | transcription | first run (colour) | this run (grey, paired controls) | by the rule |
+|---|---|---|---|---|
+| 60, 5 | x | y, 99 and 99 | y, 99 and 99 | stands |
+| 118, 8 | x, x | y, y; 98 each | y, y; 98 each | stands |
+| 66, 14 | c | b, 96 and 92 | b, 96 and 93 | stands |
+| 60, 17 | c | a, 62 and 60 | a, 62 and 55 | stands, low certainty, written over |
+| 51, 27, six places | a | u at five, *cannot tell* at the fourth | u at five (Opus 72, 85, 82, 88, 95; Sonnet 77, 68, 65, 83, 93), *cannot tell* at the fourth (35, 35) | five stand; one open |
+
+*Expectation.*  Met for x-y and a-b-c.  Not met for a-u: I expected fewer places without the paper, and the
+answers are the same place for place.  So the tint was a hole in my design and, as far as a rerun can show,
+not what the judges went by; the first run's remark by the Opus judge ("I judged by the strokes") was true of
+it.  That does not make the first runs evidence: they stay marked (`PROVENANCE.json` of `h78_xy`, `h78_abc`,
+`h79_au`).
+*Page 51 row 27.*  The place I could not decide by looking is read u five times by two judges who see no
+formula; the sixth mark is a blot neither reads.  The identity needs one argument throughout and the ink at
+the sixth place allows it; entered in the doubts file so, with the sixth named as unreadable alone.
+*Where this stands.*  Twelve letters in six rows of five pages, all against the typing, all as the two blind
+typings had them; 25 hidden controls a model in the packets that stand (H77, H80), all right.  All six
+letter-level doubts of the list are through.  The check has not yet been seen to say no to a list, so the next
+use should be one where it can: letters the tables' formulas leave open, or rows where the two blind typings
+differ from each other.
+*Tools.*  Grey cuts at fixed levels; paired pages for controls; `tint`; coordinates outside the strip name no
+place (the two of H78's folder C are now printed as such; its agreement stays 15 of 17); the publishing script
+names the pages of the cuts and whether they are grey.  Tests: 340 pass.
+Published as text: `annotations/letter_locate/h79_p024_p051_p081`, `h80_p031_p032_p043`;
+`annotations/letter_check/h79_au` (not accepted), `h80_xy`, `h80_abc`, `h80_au`.

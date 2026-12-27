@@ -1,0 +1,41 @@
+{
+ "registered_and_reported": "H80",
+ "notebook": "notes/NOTEBOOK.md",
+ "harness": "Claude Code sub-agents, one folder each, no network",
+ "judges": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 35782
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 35949
+  }
+ },
+ "pipeline": "blind letter check (scripts/letter_check.py)",
+ "brief": "config/letter_judge_any.md",
+ "positions": "by two locators (annotations/letter_locate/h79_p024_p051_p081, h80_p031_p032_p043, h78_p060, h78_p053_p055_p066)",
+ "judges_had": "the brief, 10 labelled letters, 12 unlabelled ones (6 hidden controls, 6 asked) each also enlarged; no formula, no page, no row",
+ "pages": {
+  "asked": [
+   "p051"
+  ],
+  "hidden": [
+   "p031",
+   "p032",
+   "p043"
+  ],
+  "shown": [
+   "p024",
+   "p043",
+   "p053",
+   "p055",
+   "p060",
+   "p066",
+   "p081"
+  ]
+ },
+ "cuts": "grey, paper and darkest ink at fixed levels",
+ "pictures": "not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed 82",
+ "note": "Rerun of annotations/letter_check/h79_au with new judges, grey cuts and hidden controls that are a and u out of the same rows."
+}

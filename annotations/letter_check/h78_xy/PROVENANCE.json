@@ -15,6 +15,8 @@
  "pipeline": "blind letter check (scripts/letter_check.py)",
  "brief": "config/letter_judge.md",
  "positions": "annotations/letter_locate/h78_p060, h78_p053_p055_p066, h78_p118: the places on which two locators agree; nobody placed a centre by hand; uses by rule (scripts/letter_locate.py uses)",
- "judges_had": "the brief, 9 labelled letters of the same page, 8 unlabelled ones (5 hidden controls, 3 asked) each also enlarged; no formula, no page, no row",
- "pictures": "not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed N"
+ "judges_had": "the brief, 9 labelled letters, 8 unlabelled ones (5 hidden controls, 3 asked) each also enlarged; no formula, no page, no row",
+ "pictures": "not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed N",
+ "note": "Caution (notebook H79): the cuts are in colour and for the two letters asked on page 118 every labelled cut of that page was a y; a judge could have been led by the paper. Run again as H80 (annotations/letter_check/h80_xy), same letters.",
+ "cuts": "as photographed, in colour"
 }

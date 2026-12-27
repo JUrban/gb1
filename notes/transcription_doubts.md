@@ -722,27 +722,28 @@ reader's own.
 | 38 | 11 and 16 | transcription: "in ab wendnts", "evidenter" | *inabundantes*, *abundanter* | 88 | on the list; confirmed |
 | 40 | 12–13 | transcription: "[Vertauschung?] auf die [Evidenz?]" | *Verzicht auf die Abundanz*: no *in-* sign and no dot as on p. 38 row 11.  The sense wants "giving up the *restriction on* abundance"; the ink does not have it, so the looseness is the writer's and is not to be mended | 80, 87 | on the list; confirmed |
 
-## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76, H77)
+## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76 to H80)
 
 Two locators (Opus and Sonnet, each alone) get a typed formula row with every variable letter replaced by a
 numbered blank and say only where on the page each letter stands; they are told no letter and asked nothing
 about content.  At the places both name, the letters are cut out and shown to two judges (Opus and Sonnet, each
-alone) who see no formula, no row and no page, only labelled letters of the same page and the cut letters, with
-hidden controls among them (17 a model over the three packets, all named rightly).  Where a page has too few
-labelled letters, examples come from other pages of the same hand.  Files: `annotations/letter_locate/`,
-`annotations/letter_check/p123_r10/`, `h78_xy/`, `h78_abc/`.  Notebook H76, H77, H78.
-*A caution on four of the rows below (27 Dec, notebook H79).*  In the packets with examples from other pages
-the cuts kept the colour of the paper, and for the letters asked on pages 118 and 66 and at page 60 row 17 the
-examples of the rival letters did not all come from the same page: a judge could have been led by the paper.
-Page 123 row 10 and page 60 row 5 are free of this.  The others are being run again with grey cuts and
-examples from the asked page (H80); until then read "confirmed" for them as "read so by judges who were not
-shielded from the page".
+alone) who see no formula, no row and no page, only labelled letters and the cut letters, with hidden controls
+among them.  Where a page has too few labelled letters, examples come from other pages of the same hand.
+Files: `annotations/letter_locate/`, `annotations/letter_check/`.
+*A fault found and mended (notebook H79, H80).*  In the first packets with examples from other pages (H78,
+and the packet for page 51) the cuts kept the colour of the paper and the examples of rival letters came from
+pages of different tint; a judge could have been led by the paper, and one judge said so.  All these places
+were put before new judges with grey cuts at fixed levels and with hidden controls taken from pages, and where
+possible rows, that hold both rival letters (H80).  Every letter came out as in the first run; each judge named
+every hidden control (20 a model in the rerun, 5 in the packet of page 123).  The certainties below are those
+of the rerun; page 123 row 10 was never affected.
 
 | page | row | transcription | what was found | status |
 |---|---|---|---|---|
 | 123 | 10 | `(x)(y)(A(x,y) \sim B(x,y))` | both judges read the two arguments of the second relation as **y, x** (certainty 97 and 98; 99 and 99); each names 5 of 5 hidden controls.  With y, x the row says that B is the converse of A, not that the two hold of the same pairs | on the list (section "Formulas of transcribed rows read by two blind readers", line "123, 10": `B(y,x)`); confirmed by a route that shares nothing with it but the photograph, and by the other worker's reading of the image (note 81) |
 | 123 | 11 | `(x)(y)(ABx,y) \sim A(x,y))` | both locators: the last bracket holds **one** letter and no comma (after it come two closing brackets), so the second argument of the last relation has no ink; one adds that before the first pair of letters the ink has one capital and an opening bracket, where the typing has two capitals and no bracket | on the list (same section, line "123, 11": `B(x,y) \sim A(x)`); the build confirmed, the letters not judged |
-| 60 | 5 | `(x)(Ex)(x < y)` | both judges read the letter of the second quantifier as **y** (certainty 99 and 99) | on the list (line "60, 5": `(x)(Ey)(x < y)`); confirmed by this route |
-| 118 | 8 | `(y)A(y) \rightarrow (EX)(x)X(x)` | both judges read the last two letters as **y, y** (98 and 98; 98 and 98) | on the list (line "118, 8": `(EX)(y)X(y)`); confirmed by this route |
-| 66 | 14 | `(y)A(y) \rightarrow A(c)` | both judges read the last argument as **b** (96 and 92) | on the list (line "66, 14": `A(b)`); confirmed by this route |
-| 60 | 17 | `c = 0 \rightarrow (Ex)(x = 0)` | both judges read the first letter as **a**, with low certainty (62 and 60), and both say that one letter is written over another and that the a lies on top | on the list as not decided from the photograph (`a = 0`); now: a over another letter, both judges, low certainty |
+| 60 | 5 | `(x)(Ex)(x < y)` | both judges read the letter of the second quantifier as **y** (certainty 99 and 99; first run the same) | on the list (line "60, 5": `(x)(Ey)(x < y)`); confirmed by this route |
+| 118 | 8 | `(y)A(y) \rightarrow (EX)(x)X(x)` | both judges read the last two letters as **y, y** (98 and 98; 98 and 98; first run the same) | on the list (line "118, 8": `(EX)(y)X(y)`); confirmed by this route |
+| 66 | 14 | `(y)A(y) \rightarrow A(c)` | both judges read the last argument as **b** (96 and 93; first run 96 and 92) | on the list (line "66, 14": `A(b)`); confirmed by this route |
+| 60 | 17 | `c = 0 \rightarrow (Ex)(x = 0)` | both judges read the first letter as **a**, with low certainty (62 and 55; first run 62 and 60), and both say that one letter is written over another and that the a lies on top | on the list as not decided from the photograph (`a = 0`); now: a over another letter, both judges, low certainty |
+| 51 | 27 | `(f(a) + g(a))(f(a) - g(a)) = f^2(a) - g^2(a)` | both judges read the small letter in the brackets as **u** at five of its six places (Opus 72, 85, 82, 88, 95; Sonnet 77, 68, 65, 83, 93) and both say *cannot tell* at the sixth, the argument of g in the second factor (35 and 35): a small blotted mark with neither a bowl nor two clear stems.  The six hidden controls were a and u out of the same rows of pages 31, 32 and 43, all named by both | on the list as not decided from the photograph (`f(u)` … `g^2(u)`); now: u at five places; the sixth is not readable alone, the identity needs one argument throughout and the ink there allows it |
