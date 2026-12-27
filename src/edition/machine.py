@@ -402,6 +402,36 @@ def second_pass_english(r, old, old_de=None):
     return old
 
 
+_LOOP_MARKS = None
+
+
+def loop_marks(page: int, path: str | None = None) -> list:
+    """Lines for block G: the formula marks of the page that the second pass left unread, as a reader of the scholar
+    loop read them (annotations/scholar_loop/ms2930/unread_marks.json, made by scripts/loop_marks.py).  A proposal
+    with its certainty; the mark in the text stays, since no blind reader has typed the sign."""
+    global _LOOP_MARKS
+    if _LOOP_MARKS is None or path:
+        f = path or f"{ROOT}/annotations/scholar_loop/ms2930/unread_marks.json"
+        got = json.load(open(f, encoding="utf-8"))["readings"] if os.path.exists(f) else []
+        if path:
+            return _loop_marks_lines([x for x in got if x["page"] == page])
+        _LOOP_MARKS = got
+    return _loop_marks_lines([x for x in _LOOP_MARKS if x["page"] == page])
+
+
+def _loop_marks_lines(rows: list) -> list:
+    if not rows:
+        return []
+    cell = lambda t: str(t).replace("|", "/").replace("\n", " ").strip()
+    n = len(rows)
+    return ([f"**Formula mark{'s' if n != 1 else ''} left unread, as a reader of the scholar loop read {'them' if n != 1 else 'it'}** (`annotations/scholar_loop/ms2930/unread_marks.json`; "
+             "`reports/scholar_loop.md`, stage 6).  This reader followed the argument of the pages, computed what can be computed, and went to the ink "
+             "for every change.  No reader who did not know the argument has typed the sign, so the mark `¤` stays in the row above and the reading is a "
+             "proposal with the reader's own certainty.\n",
+             "| row | read at the mark | certainty | what the reader saw | ledger line |", "|---|---|---|---|---|"]
+            + [f"| l{x['row']:02d} | {cell(x['reading'])} | {x['certainty'] if x['certainty'] is not None else ''} | {cell(x['seen'])} | {cell(x['ledger'])}: {cell(x['verdict'])} |" for x in rows] + [""])
+
+
 def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub="readings", held_out=False, en=None):
     """kinds: {line: 'T' | 'U' | 'F' | 'X'}.  Returns None when the page has not been read, else
     dict(d={line: [markdown lines]}, e=[...], f=[...], g=[...], n_prop=int)."""
@@ -538,6 +568,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         G += sp.get("second") or []
         G += sp.get("third") or []
         G += sp.get("scholar") or []
+        G += loop_marks(page)
     # evidence for the expert transcription
     n_w = n_1 = 0
     weak = []

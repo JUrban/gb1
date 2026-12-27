@@ -1,0 +1,59 @@
+{
+ "what": "formula marks the edition's second pass left unread, as a reader of the scholar loop read them",
+ "written_by": "scripts/loop_marks.py",
+ "reader": "claude-opus-5-6, stage 6 of the scholar loop (the computed ledger; annotations/scholar_loop/ms2930/ledger/PROVENANCE.json): a reader who had the unit's pages, the lecture account and a checker, and went to the ink for every change",
+ "checked_blind": false,
+ "sources": [
+  "annotations/gaps2930/pNNN.json",
+  "annotations/scholar_loop/ms2930/ledger/cNN/ledger.tsv",
+  "annotations/scholar_loop/ms2930/ledger/cNN/pageNNN/changes.tsv"
+ ],
+ "marks_left": 13,
+ "readings": [
+  {
+   "page": 18,
+   "row": 16,
+   "reading": "$\\mathfrak{F}$",
+   "certainty": 97,
+   "seen": "after the small sign for \"in\" a German F: hooked stem with cross stroke, the same letter as page 17 row 19",
+   "ledger": "c05 L17",
+   "verdict": "holds with a change the ink shows"
+  },
+  {
+   "page": 19,
+   "row": 12,
+   "reading": "$\\mathfrak{G}$",
+   "certainty": 97,
+   "seen": "in the insertion over the brace above row 13: round head and long looped tail, as the German G in quotation marks at the end of row 06",
+   "ledger": "c05 L31",
+   "verdict": "holds with a change the ink shows"
+  },
+  {
+   "page": 28,
+   "row": 6,
+   "reading": "S I.",
+   "certainty": 97,
+   "seen": "longhand S, then I with head and foot stroke, full stop",
+   "ledger": "c07 L63",
+   "verdict": "holds with a change the ink shows"
+  },
+  {
+   "page": 46,
+   "row": 12,
+   "reading": "$a \\mid e$",
+   "certainty": 98,
+   "seen": "longhand a and e left and right of an upright stroke, a horizontal line below them",
+   "ledger": "c11 L51",
+   "verdict": "holds with a change the ink shows"
+  },
+  {
+   "page": 66,
+   "row": 24,
+   "reading": "$\\mathfrak{B}^*(a)$",
+   "certainty": 92,
+   "seen": "inside the encircled insertion under r23: Fraktur B, star, a in brackets",
+   "ledger": "c16 L50",
+   "verdict": "holds with a change the ink shows"
+  }
+ ]
+}

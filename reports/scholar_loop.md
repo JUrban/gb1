@@ -1240,6 +1240,7 @@ scholar_loop.py refscore SREF --rerun ; scholar_loop.py nextscore SWEEP --rerun 
 python scripts/scholar_publish_sweep.py SWEEP DEST --manuscript MS --entry H70 --model sonnet --tokens T.json --list LIST --referee opus=SREF=opus
 scholar_loop.py decide SWEEP SREF SWEEP2 SREF2 DEC --a READER --b READER    # H75: one reader decides between two opposite answers to an item (scholar_next.md + scholar_decide.md)
 scholar_loop.py mergeamend TABLE LATER.tsv[,LATER2.tsv] OUT                 # statuses of a later round into the latest table; changes open lines only
+python scripts/loop_marks.py                                           # what ledger readers read at formula marks the edition left unread -> annotations/scholar_loop/ms2930/unread_marks.json (block G of the edition)
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
 python scripts/letter_locate.py build PAGES.json LOC --locators opus,sonnet ; python scripts/letter_locate.py score LOC [--truth TRUTH.json]   # two locators (brief config/letter_locate.md)
 #   a page of PAGES.json: page, image, lines, text, rows; optional "capitals": true, "signs": {"\\&": "&", "\\lor": "∨", "0": "0"}, "texts": {row: text with ⟦c⟧ for a place named by hand}
@@ -1521,6 +1522,12 @@ The two judges are the evidence and stay two.
 * `annotations/letter_locate/p122/`, `p123/`: the skeletons, both locators' places, the marks and the scores of H76, with the truth file; `annotations/letter_check/p123_r10/`: the first letter check on located places (H77); `annotations/letter_locate/h78_*/` and `annotations/letter_check/h78_xy/`, `h78_abc/`: the same for H78 (with the caution in their `PROVENANCE.json`); `annotations/letter_locate/h79_*/`, `h80_*/` and `annotations/letter_check/h79_au/` (not accepted), `h80_xy/`, `h80_abc/`, `h80_au/`: the packet that showed the fault and the reruns; `annotations/letter_locate/h81_*/` and `annotations/letter_check/h81_abx/`, `h81_bcde/`, `h81_yz012/`: the signs the loop's own verdicts turn on (H81); `annotations/letter_locate/h82_*/` (with the pages files that name capitals and signs as places) and `annotations/letter_check/h82_six/`: capitals, a connective and a zero (H82).
 * `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
+* `annotations/scholar_loop/ms2930/unread_marks.json` (`scripts/loop_marks.py`, from the published ledgers):
+  the formula marks that the edition's second pass left unread and a ledger reader read with the ink, 5 of the
+  13 marks left in the edition (pages 18, 19, 28, 46, 66).  The edition lists them in block G of the page as
+  proposals with the reader's certainty; the mark stays in the row, since no blind reader has typed the sign.
+  The edition's pages also show the blind letter findings of stage 8e at the head of block D, beside the
+  unchanged transcription (14 rows on 10 pages; `ink_checks` in `src/edition/build.py`).
 * `notes/NOTEBOOK.md`, entries H35 to H82: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next

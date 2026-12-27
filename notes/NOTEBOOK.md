@@ -19194,3 +19194,22 @@ transcription, block E and the translation are untouched.  Test added (346 pass)
 *Corrected.*  The entry before this one says a locator pass costs "some 20 thousand a row".  Counted by program
 from the twelve published locator folders: 62 rows, 358 blanks, 1,422,823 tokens; about 23 thousand a row and
 about 4,000 a blank for the pair.  The argument there does not change.
+
+## The loop's readings at formula marks the edition left unread, into block G (27 Dec 2026, 05:18 UTC)
+
+No agent.  Looking for places where the loop corrects our own layer and the edition does not yet show it.
+Counted by program over `annotations/gaps2930/`: 1,031 rows without transcription, 1,326 formulas typed, 69
+printed as doubtful, 13 formula marks left unread (`¤`) on 9 pages.  Of the failing ledger lines of 1929/30,
+45 name a row of our second pass and 11 of those say the ink shows a change; six of the eleven are the bars of
+page 51, which the edition already explains as the ruled line of an inference (its `scholar` note), and one
+is a word.  What was not in the edition: at 5 of the 13 unread marks a ledger reader, who knew the argument
+and went to the ink, read the sign (page 18 row 16, a German F, 97; page 19 row 12, a German G, 97; page 28
+row 6, "S I.", 97; page 46 row 12, a and e beside an upright stroke, 98; page 66 row 24, a German B with a
+star and an argument, 92).  `scripts/loop_marks.py` collects them from the published ledgers into
+`annotations/scholar_loop/ms2930/unread_marks.json`; block G of the five pages lists them as proposals with
+the reader's certainty and what the reader saw (`loop_marks` in `src/edition/machine.py`).  The mark stays
+in the row: the edition prints a formula only if a reader who did not know the argument typed it, and none
+has.  Pages 18, 19, 28, 46, 66 rebuilt; each diff is the six new lines.  Tests: 348 pass.
+*Not done.*  A blind check of these five (German letters as places, which need labelled German letters; the
+transcription has 12 German F and no German G) would cost about 0.25 million tokens for at most five marks.
+The other eight marks have no reading in the ledgers.
