@@ -17799,3 +17799,17 @@ not in the table.
 The folders for 1934 are built as well (private; the same command on `data/ms1934/loop/L12/sweep/list`
 with the ledger of `data/ms1934/loop/L4/ledger`): 11 folders citing 17 result lines; the twelfth item names
 more than twelve pages and was skipped by the builder, to be split before its slice.
+
+## H70: one answer of eight does not stand before its referee; the item goes to an Opus reader (27 Dec 2026, 00:51 UTC)
+
+All eight Sonnet readers handed in and all their checks pass on my rerun (clause (a) holds).  Seven of the
+eight referees are in: 1929/30 *stands* 1, *stands, with a gap* 2; 1927 *stands* 2, *stands, with a gap* 1,
+and **one *does not stand*** (certainty 78; it concerns the item's refuted line, by the referee's closing
+message, which I have by its verdict word and counts only).  That is clause (c) failing for one item.  By the
+rule the item goes to an Opus reader: a new folder of the same item, built by the same command
+(`data/loop/L12/sweep/next1927o`, the item file byte-equal, no hand-in of the first reader and nothing of the
+referee in it), the same prompt.  Not fixed in the registration, fixed here before that reader starts: its
+answer is refereed by a reader of the other model (Sonnet, second brief), and the line of the table changes
+only if the Opus reader's word for it and the status it proposes agree and that referee does not say *does
+not stand*.  The first answer's proposal for the two lines of the item is not applied.  One failing item
+leaves Sonnet as the reader of the sweep; a second one would not.
