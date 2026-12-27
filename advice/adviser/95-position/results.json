@@ -1,0 +1,991 @@
+{
+  "hand": {
+    "geometry": {
+      "at_least": 6,
+      "at_most_minus": 3,
+      "median": 0.0,
+      "n": 176,
+      "negative": 16,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 56,
+        "negative": 3,
+        "positive": 6,
+        "zero": 47
+      },
+      "positive": 21,
+      "selected": 197,
+      "word_medians": {
+        "at_least": 4,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 97,
+        "negative": 9,
+        "positive": 14,
+        "zero": 74
+      },
+      "zero": 139
+    },
+    "geometry_e": {
+      "at_least": 3,
+      "at_most_minus": 1,
+      "median": 0.0,
+      "n": 45,
+      "negative": 5,
+      "page_medians": {
+        "at_least": 2,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 35,
+        "negative": 5,
+        "positive": 5,
+        "zero": 25
+      },
+      "positive": 6,
+      "selected": 47,
+      "word_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 23,
+        "negative": 3,
+        "positive": 5,
+        "zero": 15
+      },
+      "zero": 34
+    },
+    "late": {
+      "at_least": 2,
+      "at_most_minus": 0,
+      "median": 0.0,
+      "n": 42,
+      "negative": 3,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 30,
+        "negative": 2,
+        "positive": 4,
+        "zero": 24
+      },
+      "positive": 6,
+      "selected": 51,
+      "word_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 31,
+        "negative": 2,
+        "positive": 6,
+        "zero": 23
+      },
+      "zero": 33
+    },
+    "long_left": {
+      "at_least": 2,
+      "at_most_minus": 0,
+      "median": 0.0,
+      "n": 13,
+      "negative": 0,
+      "page_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 12,
+        "negative": 0,
+        "positive": 3,
+        "zero": 9
+      },
+      "positive": 3,
+      "selected": 13,
+      "word_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 12,
+        "negative": 0,
+        "positive": 3,
+        "zero": 9
+      },
+      "zero": 10
+    },
+    "long_right": {
+      "at_least": 0,
+      "at_most_minus": 2,
+      "median": 0.0,
+      "n": 18,
+      "negative": 3,
+      "page_medians": {
+        "at_least": 0,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 16,
+        "negative": 3,
+        "positive": 2,
+        "zero": 11
+      },
+      "positive": 2,
+      "selected": 19,
+      "word_medians": {
+        "at_least": 0,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 12,
+        "negative": 3,
+        "positive": 2,
+        "zero": 7
+      },
+      "zero": 13
+    },
+    "parallel": {
+      "both": 0,
+      "left": {
+        "separated": 1,
+        "separated_and_both": 0,
+        "usable": 5
+      },
+      "right": {
+        "separated": 1,
+        "separated_and_both": 0,
+        "usable": 5
+      },
+      "rows": [
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.478751,
+              0.026178
+            ],
+            "right": [
+              0.509739,
+              0.312768
+            ]
+          },
+          "keys": [
+            "006.07.04",
+            "006.07.11",
+            "006.08.04",
+            "006.08.11"
+          ],
+          "word": "f\u00fcsse"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.154059,
+              0.065114
+            ],
+            "right": [
+              0.129533,
+              0.064398
+            ]
+          },
+          "keys": [
+            "006.13.04",
+            "006.13.11",
+            "006.16.04",
+            "006.16.11"
+          ],
+          "word": "wert"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.300709,
+              0.176789
+            ],
+            "right": [
+              0.118296,
+              0.071781
+            ]
+          },
+          "keys": [
+            "016.01.02",
+            "016.01.05",
+            "016.10.01",
+            "016.10.05"
+          ],
+          "word": "der"
+        },
+        {
+          "keys": [
+            "044.31.06",
+            "044.31.09",
+            "044.32.05",
+            "044.32.08"
+          ],
+          "word": "sein"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            -0.075102,
+            0.486525
+          ],
+          "distances": {
+            "left": [
+              0.141867,
+              0.04331
+            ],
+            "right": [
+              0.596272,
+              0.087574
+            ]
+          },
+          "keys": [
+            "089.05.05",
+            "089.05.08",
+            "089.11.05",
+            "089.11.08"
+          ],
+          "word": "dann"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            1.1,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.155143,
+              0.232344
+            ],
+            "right": [
+              0.137427,
+              0.552375
+            ]
+          },
+          "keys": [
+            "089.18.04",
+            "089.18.06",
+            "089.19.02",
+            "089.19.04"
+          ],
+          "word": "ist"
+        }
+      ],
+      "selected": 6,
+      "usable_runs": 5
+    },
+    "positive": {
+      "at_least": 2,
+      "at_most_minus": 2,
+      "median": 0.0,
+      "n": 31,
+      "negative": 3,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 25,
+        "negative": 2,
+        "positive": 4,
+        "zero": 19
+      },
+      "positive": 5,
+      "selected": 32,
+      "word_medians": {
+        "at_least": 1,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 21,
+        "negative": 3,
+        "positive": 4,
+        "zero": 14
+      },
+      "zero": 23
+    },
+    "row": {
+      "at_least": 4,
+      "at_most_minus": 2,
+      "median": 0.0,
+      "n": 91,
+      "negative": 11,
+      "page_medians": {
+        "at_least": 0,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 47,
+        "negative": 5,
+        "positive": 5,
+        "zero": 37
+      },
+      "positive": 12,
+      "selected": 106,
+      "word_medians": {
+        "at_least": 2,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 54,
+        "negative": 8,
+        "positive": 10,
+        "zero": 36
+      },
+      "zero": 68
+    },
+    "row_e": {
+      "at_least": 1,
+      "at_most_minus": 0,
+      "median": 0.0,
+      "n": 20,
+      "negative": 0,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 19,
+        "negative": 0,
+        "positive": 1,
+        "zero": 18
+      },
+      "positive": 1,
+      "selected": 22,
+      "word_medians": {
+        "at_least": 1,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 11,
+        "negative": 0,
+        "positive": 1,
+        "zero": 10
+      },
+      "zero": 19
+    }
+  },
+  "inclusive": {
+    "geometry": {
+      "at_least": 10,
+      "at_most_minus": 8,
+      "median": 0.0,
+      "n": 249,
+      "negative": 30,
+      "page_medians": {
+        "at_least": 2,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 62,
+        "negative": 4,
+        "positive": 5,
+        "zero": 53
+      },
+      "positive": 30,
+      "selected": 286,
+      "word_medians": {
+        "at_least": 3,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 119,
+        "negative": 14,
+        "positive": 14,
+        "zero": 91
+      },
+      "zero": 189
+    },
+    "geometry_e": {
+      "at_least": 4,
+      "at_most_minus": 3,
+      "median": 0.0,
+      "n": 61,
+      "negative": 8,
+      "page_medians": {
+        "at_least": 2,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 39,
+        "negative": 6,
+        "positive": 3,
+        "zero": 30
+      },
+      "positive": 7,
+      "selected": 65,
+      "word_medians": {
+        "at_least": 1,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 26,
+        "negative": 4,
+        "positive": 4,
+        "zero": 18
+      },
+      "zero": 46
+    },
+    "late": {
+      "at_least": 2,
+      "at_most_minus": 1,
+      "median": 0.0,
+      "n": 61,
+      "negative": 6,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 38,
+        "negative": 3,
+        "positive": 5,
+        "zero": 30
+      },
+      "positive": 8,
+      "selected": 72,
+      "word_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 41,
+        "negative": 3,
+        "positive": 8,
+        "zero": 30
+      },
+      "zero": 47
+    },
+    "long_left": {
+      "at_least": 2,
+      "at_most_minus": 0,
+      "median": 0.0,
+      "n": 19,
+      "negative": 2,
+      "page_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 17,
+        "negative": 2,
+        "positive": 4,
+        "zero": 11
+      },
+      "positive": 5,
+      "selected": 19,
+      "word_medians": {
+        "at_least": 2,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 17,
+        "negative": 2,
+        "positive": 5,
+        "zero": 10
+      },
+      "zero": 12
+    },
+    "long_right": {
+      "at_least": 0,
+      "at_most_minus": 2,
+      "median": 0.0,
+      "n": 21,
+      "negative": 4,
+      "page_medians": {
+        "at_least": 0,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 19,
+        "negative": 4,
+        "positive": 3,
+        "zero": 12
+      },
+      "positive": 3,
+      "selected": 23,
+      "word_medians": {
+        "at_least": 0,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 16,
+        "negative": 4,
+        "positive": 3,
+        "zero": 9
+      },
+      "zero": 14
+    },
+    "parallel": {
+      "both": 0,
+      "left": {
+        "separated": 1,
+        "separated_and_both": 0,
+        "usable": 13
+      },
+      "right": {
+        "separated": 1,
+        "separated_and_both": 0,
+        "usable": 13
+      },
+      "rows": [
+        {
+          "keys": [
+            "001.09.02",
+            "001.09.08",
+            "001.12.02",
+            "001.12.07"
+          ],
+          "word": "die"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.324373,
+              0.042094
+            ],
+            "right": [
+              0.389506,
+              0.035118
+            ]
+          },
+          "keys": [
+            "005.05.00",
+            "005.05.05",
+            "005.10.00",
+            "005.10.16"
+          ],
+          "word": "die"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.478751,
+              0.026178
+            ],
+            "right": [
+              0.509739,
+              0.312768
+            ]
+          },
+          "keys": [
+            "006.07.04",
+            "006.07.11",
+            "006.08.04",
+            "006.08.11"
+          ],
+          "word": "f\u00fcsse"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.495793,
+              0.087434
+            ],
+            "right": [
+              0.28335,
+              0.048583
+            ]
+          },
+          "keys": [
+            "006.16.02",
+            "006.16.08",
+            "006.17.02",
+            "006.17.08"
+          ],
+          "word": "hat"
+        },
+        {
+          "keys": [
+            "006.13.05",
+            "006.13.12",
+            "006.17.07",
+            "006.17.12"
+          ],
+          "word": "wahr"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.577781,
+              0.069489
+            ],
+            "right": [
+              0.466077,
+              0.081054
+            ]
+          },
+          "keys": [
+            "006.16.04",
+            "006.16.11",
+            "006.17.04",
+            "006.17.11"
+          ],
+          "word": "wert"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.300709,
+              0.176789
+            ],
+            "right": [
+              0.118296,
+              0.071781
+            ]
+          },
+          "keys": [
+            "016.01.02",
+            "016.01.05",
+            "016.10.01",
+            "016.10.05"
+          ],
+          "word": "der"
+        },
+        {
+          "keys": [
+            "044.31.06",
+            "044.31.09",
+            "044.32.05",
+            "044.32.08"
+          ],
+          "word": "sein"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.494027,
+              0.242042
+            ],
+            "right": [
+              0.509806,
+              0.246317
+            ]
+          },
+          "keys": [
+            "065.19.04",
+            "065.19.13",
+            "065.25.05",
+            "065.25.11"
+          ],
+          "word": "einer"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.487069,
+              0.06694
+            ],
+            "right": [
+              0.614134,
+              0.079678
+            ]
+          },
+          "keys": [
+            "065.16.01",
+            "065.16.06",
+            "065.19.00",
+            "065.19.10"
+          ],
+          "word": "von"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            -0.075102
+          ],
+          "distances": {
+            "left": [
+              0.354293,
+              0.04331
+            ],
+            "right": [
+              0.825121,
+              0.087574
+            ]
+          },
+          "keys": [
+            "089.03.05",
+            "089.03.08",
+            "089.05.05",
+            "089.05.08"
+          ],
+          "word": "dann"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            1.1,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.155143,
+              0.232344
+            ],
+            "right": [
+              0.137427,
+              0.552375
+            ]
+          },
+          "keys": [
+            "089.18.04",
+            "089.18.06",
+            "089.19.02",
+            "089.19.04"
+          ],
+          "word": "ist"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.483473,
+              0.114219
+            ],
+            "right": [
+              0.444735,
+              0.145095
+            ]
+          },
+          "keys": [
+            "090.19.06",
+            "090.19.08",
+            "090.26.03",
+            "090.26.07"
+          ],
+          "word": "der"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.254969,
+              0.110951
+            ],
+            "right": [
+              0.361495,
+              0.122432
+            ]
+          },
+          "keys": [
+            "092.20.05",
+            "092.20.09",
+            "092.21.01",
+            "092.21.06"
+          ],
+          "word": "der"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.144737,
+            -0.022727
+          ],
+          "distances": {
+            "left": [
+              0.492767,
+              0.293936
+            ],
+            "right": [
+              0.688342,
+              0.294084
+            ]
+          },
+          "keys": [
+            "092.20.04",
+            "092.20.08",
+            "092.21.00",
+            "092.21.05"
+          ],
+          "word": "problem"
+        },
+        {
+          "both_at_least": false,
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "distances": {
+            "left": [
+              0.315556,
+              0.083793
+            ],
+            "right": [
+              0.405564,
+              0.104211
+            ]
+          },
+          "keys": [
+            "121.02.01",
+            "121.02.03",
+            "121.13.01",
+            "121.13.03"
+          ],
+          "word": "der"
+        }
+      ],
+      "selected": 16,
+      "usable_runs": 13
+    },
+    "positive": {
+      "at_least": 2,
+      "at_most_minus": 2,
+      "median": 0.0,
+      "n": 40,
+      "negative": 6,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 29,
+        "negative": 5,
+        "positive": 5,
+        "zero": 19
+      },
+      "positive": 8,
+      "selected": 42,
+      "word_medians": {
+        "at_least": 1,
+        "at_most_minus": 1,
+        "median": 0.0,
+        "n": 28,
+        "negative": 6,
+        "positive": 7,
+        "zero": 15
+      },
+      "zero": 26
+    },
+    "row": {
+      "at_least": 4,
+      "at_most_minus": 4,
+      "median": 0.0,
+      "n": 123,
+      "negative": 18,
+      "page_medians": {
+        "at_least": 0,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 53,
+        "negative": 6,
+        "positive": 4,
+        "zero": 43
+      },
+      "positive": 15,
+      "selected": 144,
+      "word_medians": {
+        "at_least": 1,
+        "at_most_minus": 2,
+        "median": 0.0,
+        "n": 64,
+        "negative": 9,
+        "positive": 10,
+        "zero": 45
+      },
+      "zero": 90
+    },
+    "row_e": {
+      "at_least": 1,
+      "at_most_minus": 0,
+      "median": 0.0,
+      "n": 25,
+      "negative": 1,
+      "page_medians": {
+        "at_least": 1,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 21,
+        "negative": 1,
+        "positive": 1,
+        "zero": 19
+      },
+      "positive": 1,
+      "selected": 29,
+      "word_medians": {
+        "at_least": 1,
+        "at_most_minus": 0,
+        "median": 0.0,
+        "n": 13,
+        "negative": 0,
+        "positive": 1,
+        "zero": 12
+      },
+      "zero": 23
+    }
+  },
+  "no_crossing": 0,
+  "status": {
+    "clipped": 4,
+    "empty": 44,
+    "ok": 828,
+    "shared": 6
+  },
+  "target": {
+    "delta": [
+      0.435833,
+      0.45098
+    ],
+    "distances": {
+      "left": [
+        0.094592,
+        0.022492
+      ],
+      "right": [
+        0.073633,
+        0.39211
+      ]
+    },
+    "keys": [
+      "108.13.08",
+      "108.13.13",
+      "108.14.07",
+      "108.14.12"
+    ],
+    "runs": [
+      0.604167,
+      1.04,
+      0.529412,
+      0.980392
+    ]
+  }
+}
