@@ -18844,3 +18844,19 @@ Published as text: `annotations/letter_locate/h78_*`, `annotations/letter_check/
 come out against a list: letters the tables' formulas leave open (`letters_open`), or rows where the two blind
 typings differ from each other.  A dropped digit in a coordinate should be caught by the reader of the hand-in
 (a y outside the strip); not built.
+
+## H79 registered: the place left out of H78, page 51 row 27, a or u (27 Dec 2026, 04:08 UTC)
+
+A scan of all transcribed formula rows outside the reserved pages finds typed u on pages 24, 31, 32, 43, 81,
+90, 92 and 97, so the place can be asked after all.
+*Design.*  One locator folder, two locators: page 24 rows 27 and 28 (the letter u as a value, ten times in
+the typing), page 51 row 27 (the row asked: twelve blanks, six of them the letter in question), page 81 row 17
+(u as a variable, three times).  One packet a-u for two judges: asked the six argument letters of page 51 row
+27; examples and hidden controls by rule from the agreed places, u from pages 24 and 81, a from the folders of
+H78 (pages 53, 55, 60, 66).  General brief, unchanged.
+*Rule.*  As in H78, place by place: both judges count (all hidden controls named) and give the same letter:
+the readers' u confirms the doubt, the typed a marks it as not borne out; otherwise open.
+*Expectation.*  Less sure than before: a look at the photograph could not decide this place, and a and u differ
+in this hand by whether the bowl is closed.  u at all six places from both judges: about one in two.  a at all
+six: one in four.  Mixed or *cannot tell* somewhere: one in four.
+About 0.2 million tokens.
