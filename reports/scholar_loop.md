@@ -1140,6 +1140,12 @@ on the cautious side; both readers had said of one pair of rows that they could 
 Three are printed as doubtful.  Five marks stay.  Cost: 253,849 tokens for the two readers.  What the next
 packet should change: give the typed rows above and below, so that a reader can see which ink is already
 accounted for.
+Two more unread marks were found afterwards, each glued to an opening quotation mark and so not counted by
+the second pass (page 103 l15, page 106 l15; the loop has read the second, at certainty 60): 15 marks in all,
+13 of them in this round.  The ledgers hold eleven further proposals for rows of our own second pass (seven
+changes the reader says the ink shows, four places left open; ten rows of nine pages):
+`annotations/scholar_loop/ms2930/second_pass_proposals.json`.  Block G of those pages lists them; they are not
+applied, since no reader without the argument has looked at the places.
 
 ### Stage 8f: laid down, or claimed?  (H73)
 
@@ -1260,7 +1266,7 @@ scholar_loop.py refscore SREF --rerun ; scholar_loop.py nextscore SWEEP --rerun 
 python scripts/scholar_publish_sweep.py SWEEP DEST --manuscript MS --entry H70 --model sonnet --tokens T.json --list LIST --referee opus=SREF=opus
 scholar_loop.py decide SWEEP SREF SWEEP2 SREF2 DEC --a READER --b READER    # H75: one reader decides between two opposite answers to an item (scholar_next.md + scholar_decide.md)
 scholar_loop.py mergeamend TABLE LATER.tsv[,LATER2.tsv] OUT                 # statuses of a later round into the latest table; changes open lines only
-python scripts/loop_marks.py                                           # what ledger readers read at formula marks the edition left unread -> annotations/scholar_loop/ms2930/unread_marks.json (block G of the edition)
+python scripts/loop_marks.py                                           # what the ledgers read at formula marks the edition left unread, and their other proposals for rows of the second pass -> annotations/scholar_loop/ms2930/{unread_marks,second_pass_proposals}.json (block G of the edition)
 python scripts/loop_marks.py packet data/unread_marks/NAME            # every unread mark and hidden controls, a folder a reader (brief config/unread_mark.md); pictures stay local
 python scripts/loop_marks.py score data/unread_marks/NAME             # hidden controls; the answers at the marks
 python scripts/loop_marks.py publish data/unread_marks/NAME           # what the edition prints at each mark -> annotations/gaps2930/unread_marks_blind.json; then build the pages
@@ -1546,10 +1552,12 @@ The two judges are the evidence and stay two.
 * `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
 * `annotations/scholar_loop/ms2930/unread_marks.json` (`scripts/loop_marks.py`, from the published ledgers):
-  the formula marks that the edition's second pass left unread and a ledger reader read with the ink, 5 of the
-  13 marks left in the edition (pages 18, 19, 28, 46, 66).  `annotations/gaps2930/unread_marks_blind.json`
+  the formula marks that the edition's second pass left unread and a ledger reader read with the ink, 6 of the
+  15 marks left in the edition (pages 18, 19, 28, 46, 66, 106); beside it `second_pass_proposals.json`, the
+  ledgers' other proposals for rows of the second pass (11, not applied; block G of nine pages).
+  `annotations/gaps2930/unread_marks_blind.json`
   (`scripts/loop_marks.py publish`; text files of the round in `annotations/gaps2930/unread_marks_h83/`): what
-  two readers without the argument typed at all 13 marks, and what the edition prints at each (2 printed, 6
+  two readers without the argument typed at 13 of the marks, and what the edition prints at each (2 printed, 6
   as doubtful, 5 marks stay).  Block G of the nine pages lists every reader's answer.
   The edition's pages also show the blind letter findings of stage 8e at the head of block D, beside the
   unchanged transcription (14 rows on 10 pages; `ink_checks` in `src/edition/build.py`).

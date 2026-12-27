@@ -6,7 +6,7 @@
     python scripts/loop_marks.py score DEST                      hidden controls and the answers at the unread marks
     python scripts/loop_marks.py publish DEST                    what the edition prints at each mark -> annotations/gaps2930/unread_marks_blind.json, text files beside it
 
-Reads the published files only: annotations/gaps2930/pNNN.json (rows with `marks_left`) and the ledgers of the
+Reads the published files only: annotations/gaps2930/pNNN.json (rows with a mark `¤` in their text) and the ledgers of the
 scholar loop, annotations/scholar_loop/ms2930/ledger/cNN/{ledger.tsv, pageNNN/changes.tsv}.  A reading is taken where a
 ledger line proposes, for that row, to put something at an unread mark (`rNN.K: ¤ → …` or `unread -> …`) and says that
 the ink shows it; the wording and what the reader saw come from changes.tsv.  The edition prints these as proposals
@@ -37,11 +37,43 @@ def readings(pages, ledgers, changes):
     return sorted(out, key=lambda x: (x["page"], x["row"]))
 
 
+def tokens(text):
+    """The items of a printed row: a formula (with its doubt brackets) is one item, a word is one."""
+    return re.findall(r"\[?\$[^$]*\$\??\]?|[^\s$]+", re.sub(r"<sup>\?</sup>", "", text or ""))
+
+
+def proposals(texts, noted, ledgers, changes, marks):
+    """What the ledgers propose in rows of the second pass beside the readings at unread marks.  texts: {page: {row:
+    printed text}}; noted: {page: the page's scholar note}; marks: {(page, row)} that have a reading at a mark.
+    -> [{page, row, at, kind, text, certainty, seen, ledger, wording, ink, verdict}] for every `change` or `open` line of
+    a changes.tsv at such a row.  Left out: a row the page's scholar note already names; a change the row already shows
+    at that item; the taking out of a word that the ledger names and the row no longer has (the row was built again
+    since).  The ledger counts the items of a row in its own way, so an item number is used only where it fits."""
+    out = []
+    for (unit, page), rows in sorted(changes.items()):
+        for c in rows:
+            m = re.match(r"r0*(\d+)\.(\d+)(\+?)", c[0])
+            if not m or len(c) < 6 or c[1] not in ("change", "open"):
+                continue
+            row, k, plus = int(m.group(1)), int(m.group(2)) - 1, bool(m.group(3)); text = texts.get(page, {}).get(row)
+            if text is None or (page, row) in marks or re.search(rf"\bl{row:02d}\b|\brow {row}\b", noted.get(page, "")):
+                continue
+            toks = tokens(text); new = c[2].strip(); bare = lambda t: t.strip("[]?").rstrip(".,;:")
+            L = re.search(r"L\d+", c[5]); led = ledgers.get((unit, L.group(0))) if L else None
+            was = re.search(re.escape(c[0]) + r": *(.+?) *(?:→|->)", led[7]) if led and len(led) > 7 else None
+            if (plus and any(bare(t) == bare(new) for t in toks[k + 1:k + 3])) or (not plus and new != "-" and k < len(toks) and bare(toks[k]) == bare(new)) \
+                    or (new == "-" and was and not any(bare(t) == bare(was.group(1)) for t in toks)):
+                continue
+            out.append(dict(page=page, row=row, at=c[0], kind=c[1], text=new, certainty=int(c[3]) if c[3].isdigit() else None, seen=c[4], ledger=f"{unit} {c[5]}",
+                            wording=led[7] if led and len(led) > 7 else None, ink=led[8] if led and len(led) > 8 else None, verdict=led[9] if led and len(led) > 9 else None))
+    return sorted(out, key=lambda x: (x["page"], x["row"], x["at"]))
+
+
 def load():
     pages = {}
     for f in sorted(glob.glob(f"{HERE}/annotations/gaps2930/p*.json")):
         d = json.load(open(f, encoding="utf-8")); p = int(re.search(r"p(\d+)\.json$", f).group(1))
-        pages[p] = {int(r): v.get("marks_left", 0) for r, v in d["rows"].items() if v.get("marks_left")}
+        pages[p] = {int(r): v["text"].count("¤") for r, v in d["rows"].items() if "¤" in v["text"]}   # by the text: two marks glued to a quotation mark are not in `marks_left`
     ledgers, changes = {}, {}
     for f in sorted(glob.glob(f"{HERE}/annotations/scholar_loop/ms2930/ledger/c*/ledger.tsv")):
         unit = os.path.basename(os.path.dirname(f))
@@ -118,7 +150,8 @@ def cmd_packet(a):
         p = int(re.search(r"p(\d+)\.json$", f).group(1))
         if p not in RESERVED:
             rows_by_page[p] = json.load(open(f, encoding="utf-8"))["rows"]
-    asked = sorted((p, int(r)) for p, rows in rows_by_page.items() for r, v in rows.items() if v.get("marks_left") == 1 and v["text"].count("¤") == 1)
+    without = set(filter(None, (a.without or "").split(",")))
+    asked = sorted((p, int(r)) for p, rows in rows_by_page.items() for r, v in rows.items() if v["text"].count("¤") == 1 and f"p{p:03d}_l{int(r):02d}" not in without)
     ctl = controls(rows_by_page, {p for p, _ in asked}, a.controls, rng, short=lambda f: 1 <= len(norm(f)) <= 6)
     places = [dict(page=p, row=r, name=f"p{p:03d}_l{r:02d}", kind="asked", text=clean(rows_by_page[p][f"{r:02d}"]["text"]), key=None) for p, r in asked]
     for p, r, k in ctl:
@@ -272,7 +305,9 @@ def main():
     if len(sys.argv) > 1 and sys.argv[1] in ("packet", "score", "publish"):
         ap = argparse.ArgumentParser(); sub = ap.add_subparsers()
         p = sub.add_parser("packet"); p.add_argument("dest"); p.add_argument("--readers", default="opus,sonnet"); p.add_argument("--controls", type=int, default=8)
-        p.add_argument("--seed", type=int, default=83); p.add_argument("--above", type=int, default=120); p.add_argument("--below", type=int, default=120); p.set_defaults(f=cmd_packet)
+        p.add_argument("--seed", type=int, default=83); p.add_argument("--above", type=int, default=120); p.add_argument("--below", type=int, default=120)
+        p.add_argument("--without", help="rows with a mark that are not asked, comma-separated names pNNN_lLL (H83 was built before two marks glued to a quotation mark were found: p103_l15,p106_l15)")
+        p.set_defaults(f=cmd_packet)
         p = sub.add_parser("score"); p.add_argument("dest"); p.set_defaults(f=cmd_score)
         p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--out", default=f"{HERE}/annotations/gaps2930/unread_marks_blind.json")
         p.add_argument("--min-controls", type=int, default=6); p.add_argument("--notebook", default="H83"); p.set_defaults(f=cmd_publish)
@@ -286,6 +321,20 @@ def main():
                    marks_left=sum(sum(v.values()) for v in pages.values()), readings=got), open(out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"unread formula marks: {sum(sum(v.values()) for v in pages.values())} on {sum(bool(v) for v in pages.values())} pages; read by the loop with the ink: {len(got)} "
           f"({', '.join('p%d l%02d' % (x['page'], x['row']) for x in got)}) -> {os.path.relpath(out, HERE)}")
+    texts, noted = {}, {}
+    for f in sorted(glob.glob(f"{HERE}/annotations/gaps2930/p*.json")):
+        d = json.load(open(f, encoding="utf-8")); p = int(re.search(r"p(\d+)\.json$", f).group(1))
+        if p not in RESERVED:
+            texts[p] = {int(r): v["text"] for r, v in d["rows"].items()}; noted[p] = " ".join(d.get("scholar") or [])
+    more = proposals(texts, noted, ledgers, changes, {(x["page"], x["row"]) for x in got})
+    out2 = f"{os.path.dirname(out)}/second_pass_proposals.json"
+    json.dump(dict(what="what the ledgers of the scholar loop propose in rows of the edition's second pass (rows without transcription), beside the readings at unread marks: "
+                        "changes the reader says the ink shows, and places the reader left open with the readings that remain",
+                   written_by="scripts/loop_marks.py", reader="claude-opus-5-6, stage 6 of the scholar loop (annotations/scholar_loop/ms2930/ledger/PROVENANCE.json)",
+                   applied=False, checked_blind=False, proposals=more), open(out2, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    kinds = {k: sum(x["kind"] == k for x in more) for k in ("change", "open")}
+    print(f"other proposals in rows of the second pass: {len(more)} ({kinds['change']} changes, {kinds['open']} left open) in {len({(x['page'], x['row']) for x in more})} rows of "
+          f"{len({x['page'] for x in more})} pages ({', '.join(sorted({'p%d' % x['page'] for x in more}, key=lambda t: int(t[1:])))}) -> {os.path.relpath(out2, HERE)}")
 
 
 if __name__ == "__main__":

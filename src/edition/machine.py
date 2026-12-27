@@ -356,6 +356,8 @@ def second_pass(page: int, sub: str):
     if j.get("words_from") != sub:
         return None
     j["rows"] = {int(k): v for k, v in j["rows"].items()}
+    for v in j["rows"].values():                   # a mark glued to a quotation mark (`„¤`) was not counted when the pass was published
+        v["marks_left"] = max(v.get("marks_left", 0), v["text"].count("¤"))
     apply_marks(j["rows"], marks_read(page)[1])
     return j
 
@@ -490,6 +492,33 @@ def _loop_marks_lines(rows: list) -> list:
              "proposal with the reader's own certainty.\n",
              "| row | read at the mark | certainty | what the reader saw | ledger line |", "|---|---|---|---|---|"]
             + [f"| l{x['row']:02d} | {cell(x['reading'])} | {x['certainty'] if x['certainty'] is not None else ''} | {cell(x['seen'])} | {cell(x['ledger'])}: {cell(x['verdict'])} |" for x in rows] + [""])
+
+
+_PROPOSALS = None
+
+
+def proposal_lines(page: int, path: str | None = None) -> list:
+    """Lines for block G: what the ledgers of the scholar loop propose in rows of the page's second pass beside the
+    unread marks (annotations/scholar_loop/ms2930/second_pass_proposals.json, scripts/loop_marks.py).  Not applied."""
+    global _PROPOSALS
+    if _PROPOSALS is None or path:
+        f = path or f"{ROOT}/annotations/scholar_loop/ms2930/second_pass_proposals.json"
+        got = json.load(open(f, encoding="utf-8"))["proposals"] if os.path.exists(f) else []
+        if not path:
+            _PROPOSALS = got
+    else:
+        got = _PROPOSALS
+    rows = [x for x in got if x["page"] == page]
+    if not rows:
+        return []
+    cell = lambda t: str(t if t is not None else "").replace("|", "/").replace("\n", " ").strip()
+    what = lambda x: ("take out" if x["text"] == "-" else f"put in after item {x['at'].split('.')[1].rstrip('+')}: {cell(x['text'])}" if x["at"].endswith("+") else cell(x["text"]))
+    return (["**What a reader of the scholar loop would change in the rows of the second pass above** (`annotations/scholar_loop/ms2930/second_pass_proposals.json`; "
+             "`reports/scholar_loop.md`, stage 6).  This reader followed the argument of the pages, computed what can be computed, and went to the ink for every change.  "
+             "The rows above are not changed: no reader who did not know the argument has looked at these places.  `open`: the reader could not decide; the readings that "
+             "remain are separated by `/`.\n",
+             "| row, item | kind | proposed | certainty | what the reader saw | ledger line: ink |", "|---|---|---|---|---|---|"]
+            + [f"| l{x['row']:02d}, {x['at'].split('.')[1]} | {x['kind']} | {what(x)} | {cell(x['certainty'])} | {cell(x['seen'])} | {cell(x['ledger'])}: {cell(x['ink'])} |" for x in rows] + [""])
 
 
 def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub="readings", held_out=False, en=None):
@@ -632,6 +661,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         G += sp.get("third") or []
         G += sp.get("scholar") or []
         G += mark_lines(page) or loop_marks(page)
+        G += proposal_lines(page)
     # evidence for the expert transcription
     n_w = n_1 = 0
     weak = []

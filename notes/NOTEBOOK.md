@@ -19286,3 +19286,25 @@ myself.  Left as doubtful.
 *In the edition.*  `second_pass` in `src/edition/machine.py` puts the readings into the row when a page is
 built (the files of the second pass are unchanged and its counts stay); block G lists the loop's reading, both
 readers' answers and what is printed.  Pages 18, 19, 28, 29, 46, 47, 49, 66, 94 rebuilt.  Tests: 351 pass.
+
+## After H83: two marks that were never counted, and the loop's other proposals for our rows (27 Dec 2026, 05:40 UTC)
+
+No agent.  *A count that was wrong.*  Looking through the changes the ledgers propose in rows of our second
+pass, one was at a mark my scan had not listed.  By program: the printed rows of `annotations/gaps2930/` hold
+15 marks, the field `marks_left` sums to 13.  On page 103 l15 and page 106 l15 the mark is glued to an
+opening quotation mark, and the second pass counted only a mark that stands alone.  So "13 marks left unread"
+in `reports/gaps2930.md` and in my entries of today is 15; H83 asked 13 of them.  `scripts/loop_marks.py`
+and the edition (`second_pass`) now count by the printed text; the files of the second pass are unchanged.
+With that the loop has read 6 marks, not 5: the sixth (page 106 l15) at certainty 60.  The H83 packet is still
+rebuilt exactly with `--without p103_l15,p106_l15` (checked: same rows file, same places and keys).
+*The loop's other proposals for rows of the second pass.*  The same script now writes
+`annotations/scholar_loop/ms2930/second_pass_proposals.json`: every change or open place of a ledger in a row
+of the second pass that the edition does not show yet.  Printed by the script: 11 (7 changes, 4 left open) in
+10 rows of 9 pages (26, 36, 38, 47, 66, 67, 71, 104, 121).  Left out by rule: rows the page's scholar note
+names (the bars of page 51), a change the row already shows (page 49 l19, built again on 26 Dec), a taking out
+of a word the row no longer has (page 12 l13).  My first rule compared item numbers and dropped three
+proposals wrongly: the ledger counts the items of a row in its own way; the rule now goes by the ledger's own
+wording.  Block G of the nine pages lists the proposals with what the reader saw; nothing is applied.  One of
+them bears on H83: on page 66 the reader finds no formula of l23's own where the second pass printed a
+doubtful one, only the stroke of the insertion that belongs to l24, which H83 now prints in l24.
+Pages 26, 36, 38, 47, 66, 67, 71, 103, 104, 106, 121 rebuilt.  Tests: 353 pass.

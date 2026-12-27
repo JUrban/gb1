@@ -8,7 +8,7 @@
   "annotations/scholar_loop/ms2930/ledger/cNN/ledger.tsv",
   "annotations/scholar_loop/ms2930/ledger/cNN/pageNNN/changes.tsv"
  ],
- "marks_left": 13,
+ "marks_left": 15,
  "readings": [
   {
    "page": 18,
@@ -53,6 +53,15 @@
    "certainty": 92,
    "seen": "inside the encircled insertion under r23: Fraktur B, star, a in brackets",
    "ledger": "c16 L50",
+   "verdict": "holds with a change the ink shows"
+  },
+  {
+   "page": 106,
+   "row": 15,
+   "reading": "„$n$",
+   "certainty": 60,
+   "seen": "a thickly corrected small letter with two humps behind the low quotation mark, then a small separate stroke; the calculation excludes x and y, not other fresh letters",
+   "ledger": "c26 L06",
    "verdict": "holds with a change the ink shows"
   }
  ]

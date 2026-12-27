@@ -34,6 +34,6 @@
  },
  "compared_with": "annotations/scholar_loop/ms2930/unread_marks.json (what a ledger reader of the scholar loop, claude-opus-5-6, read at five of the marks with the ink)",
  "outcome": "annotations/gaps2930/unread_marks_blind.json",
- "pictures": "not in Git; rebuilt by: python scripts/loop_marks.py packet DEST --readers opus,sonnet --controls 8 --seed 83",
- "note": "the rule that leaves a mark where both readers typed a formula of a neighbouring row was added after the answers were in"
+ "pictures": "not in Git; rebuilt by: python scripts/loop_marks.py packet DEST --readers opus,sonnet --controls 8 --seed 83 --without p103_l15,p106_l15",
+ "note": "the rule that leaves a mark where both readers typed a formula of a neighbouring row was added after the answers were in; two further marks, each glued to an opening quotation mark (p. 103 l15, p. 106 l15), were not counted by the second pass and were found after this round: they were not asked"
 }

@@ -80,3 +80,36 @@ def test_block_g_lists_what_each_reader_typed_at_a_mark():
         assert lines[3] == "| l16 | $F$ (97; ledger c05 L17) | $F$ (90) | $F$ (70) | $F$ | both |"
         assert lines[4] == "| l20 | not read | nothing (55) | $x / y$ | the mark `¤` | not the same |"
         assert M.mark_lines(19, f) == []
+
+
+def test_other_proposals_of_the_ledgers_for_rows_of_the_second_pass():
+    texts = {26: {30: "$A \\to B$ mit Hilfe von i<sup>?</sup> 4<sup>?</sup>)."}, 12: {13: "$x$ $y$"}, 49: {19: "hier kann nur $M$ mit<sup>?</sup> $\\overline{M}$"},
+             51: {4: "$a$"}, 38: {7: "1) $a_k$"}, 18: {16: "in ¤ die"}, 66: {23: "wir [$\\mathfrak{B}^*(a)$?] durch"}}
+    led = lambda n, wording, ink: ["L%02d" % n, "p", "r", "step", "claim", "check", "PASS", wording, ink, "holds"]
+    ledgers = {("c1", "L25"): led(25, "-", "shown 96"), ("c1", "L40"): led(40, "r13.3: falsch → (nothing)", "shown 95"), ("c1", "L38"): led(38, "r19.4", "shown 97"),
+               ("c1", "L03"): led(3, "r04.1", "shown 98"), ("c1", "L05"): led(5, "r07.2+: missing → brace", "shown 97"), ("c1", "L50"): led(50, "r23.4", "shown 85")}
+    changes = {("c1", 26): [["r30.5", "change", "I", "96", "capital I", "L25 (allowed, not required)"]],
+               ("c1", 12): [["r13.3", "change", "-", "95", "nothing there", "L40"]],                        # the row has two items now: built again since
+               ("c1", 49): [["r19.4", "change", "$M$", "97", "an M", "L38"]],                               # the row already shows it at that item
+               ("c1", 51): [["r04.1", "change", "$b$", "98", "a bar", "L03"]],                              # the scholar note names the row
+               ("c1", 38): [["r07.2+", "change", "$\\Big\\}$", "96", "a brace", "L05"]],
+               ("c1", 18): [["r16.2", "change", "$\\mathfrak{F}$", "97", "F", "L17"]],                     # a reading at a mark: in the other file
+               ("c1", 66): [["r23.2", "change", "-", "85", "no formula", "L50"], ["r23.9", "doubt", "x", "50", "", "L50"]]}
+    got = LM.proposals(texts, {51: "The bars of l04 are a ruled line."}, ledgers, changes, {(18, 16)})
+    assert [(x["page"], x["at"], x["text"]) for x in got] == [(26, "r30.5", "I"), (38, "r07.2+", "$\\Big\\}$"), (66, "r23.2", "-")]
+    assert got[0]["ledger"] == "c1 L25 (allowed, not required)" and got[0]["ink"] == "shown 96" and got[2]["certainty"] == 85
+
+
+def test_block_g_lists_the_loops_other_proposals():
+    from edition import machine as M
+    with tempfile.TemporaryDirectory() as tmp:
+        f = f"{tmp}/p.json"
+        json.dump(dict(proposals=[dict(page=66, row=23, at="r23.4", kind="change", text="-", certainty=85, seen="no formula", ledger="c16 L50", ink="shown 92"),
+                                  dict(page=66, row=30, at="r30.2+", kind="change", text="von", certainty=88, seen="angular sign", ledger="c16 L51", ink="shown 92"),
+                                  dict(page=66, row=31, at="r31.1", kind="open", text="aus | und", certainty=60, seen="s-shaped", ledger="c16 L52", ink="unclear")]), open(f, "w"))
+        lines = M.proposal_lines(66, f)
+        assert "The rows above are not changed" in lines[0]
+        assert lines[3] == "| l23, 4 | change | take out | 85 | no formula | c16 L50: shown 92 |"
+        assert lines[4] == "| l30, 2+ | change | put in after item 2: von | 88 | angular sign | c16 L51: shown 92 |"
+        assert lines[5] == "| l31, 1 | open | aus / und | 60 | s-shaped | c16 L52: unclear |"
+        assert M.proposal_lines(67, f) == []
