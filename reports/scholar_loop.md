@@ -43,6 +43,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Can the join of two referees' tables be had without a reader? | By giving the referee the first table's labels, yes: all 16 marks of four proofs are found by the script (2 of 16 without the labels).  But those referees mark 3 steps where the ones without labels marked 10, and four proofs do not say whether that is the list or the draw.  Not adopted until a second draw without labels has been made. | H57 |
 | How far apart are two draws of one referee? | On the same four proofs three Sonnet draws mark 10, 5 and 3 steps (40 minutes; 15 minutes; 15 minutes with the labels).  By the rule set beforehand nothing is concluded about the time limit or the labels; differences of a few marks between arms of four proofs are inside the spread. | H58 |
 | Can the matters that no program decides be worked out, and checked? | 1929/30, seven matters (completeness, infinity, Löwenheim, the class axioms, and others): every reader hands in the argument as a table of steps, 121 in all, 51 on the page and 61 supplied; none finds the page's claim proved as written.  Two referees for each of the six supplied proofs, one of each model: none falls, 7 of 12 reports name a gap, and in two answers both referees name the same step, once with the same counterexample. | H62 |
+| Can the writer mend an **argued** answer, and is the fall in marks the mender's? | 1927, five answers, 25 marked steps handed back with a search over the whole notebook: 24 answered in full (what the ink shows, where the missing condition was found); a new referee marks 2 of the 25 again.  The control, a new referee on the same answers *not* mended, marks 19 of the 25 again.  Under all 14 marked page steps the mender finds the ink as the reader had it: the objections were to what a step cited, not to the reading. | H65, H66 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -85,6 +86,8 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 10b | referee of the mended proof | `scholar_referee2.md` | `mendref` | as stage 9 | `mendscore --after`, `refscore` |
 | 10c | control: one false mark in a true proof's table (H53) | `scholar_falsemark.md` (writers) | `falsemark`, then `mend --false` | `steps_false.tsv`, `report_false.md`, `false.tsv` | `mendscore` |
 | 10j | join of the two referees' tables, for the count of marks that come back | `scholar_mendjoin.md` | `mendjoin` | `join.tsv` | `mendjoinscore` |
+| 10d | mender of an argued answer (stage 8b), with a search over the whole notebook (H65) | `scholar_mend_argue.md` | `mend --brief scholar_mend_argue.md --search ROWS`, then `mendref --brief scholar_referee_argue.md` | `first.md` (before any look), `answer_v2.md`, `steps_v2.tsv`, `mend.tsv` (eight columns: for every mark also what the ink of the cited rows shows and where the missing condition was found), `verdict_v2.tsv`, `changes_v2.tsv`, `checks/run_all.py` | `mendscore --rerun --after`, `refsplit --steps steps_v2.tsv` |
+| 10e | control: a second referee on the same answers **not** mended (H66) | `scholar_referee_argue.md` | `mendref --unmended` | as stage 9d | `mendscore --after CTL --out NAME`, `refsplit` |
 | 11 | doubts list | | `doubts` | a table: place, both arms' readings, the calculation | |
 
 Also built and measured, as instruments and not as stages: masked reading (`round2 --variant masked`,
@@ -737,6 +740,74 @@ version under one prompt, 30 Sonnet referees, not run).
 marks left is a count under that referee, not the number of weak steps left.  Nobody outside the family has
 read a mended proof.
 
+### Stage 10d: the mender of an argued answer, and its control (H65, H66)
+
+The argued answers of stage 8b are tables of steps, each with its source: *on the page* (rows named), *from the
+lecture* account, or *supplied* by the reader.  On 1927 the first referees object to a quarter of the page
+steps (14 of 47 in five answers), on 1929/30 to none of 45 (`refsplit`; the other worker's note 77 found the
+split first).  Two explanations were on the table: the reading of 1927 is a machine reading and may be wrong
+under those steps; or the reader's four units do not hold what the step needs.  The mender's brief is built to
+tell them apart.
+
+*What the mender gets and must do* (`config/scholar_mend_argue.md`).  The first reader's folder and hand-in,
+the referee's report and table, and `tools/search.py` over every row of the notebook as read.  Before looking
+at anything it writes `first.md`: for every marked step, the condition it thinks is missing.  Then a fixed
+order of looking: the ink of the rows the step cites; another place of the notebook; the lecture account; its
+own argument.  Each mark gets a line of `mend.tsv` with the usual decision (mended, corrected, struck, kept)
+and three more columns: the missing condition; what the ink of the cited rows shows (*as reported*, *reads
+otherwise*, *cannot tell*, *no rows*); where the condition was found (*same rows*, a page and row, *lecture
+account*, *supplied*).  The referee of the mended answer gets the same search and is told to open every cited
+row outside its units.
+
+*The scorer was wrong before it was used, and the other worker caught it* (their note 78): a missing answer
+for step S11 was counted through the line of S1, and three blank columns counted as filled; with invented
+replies 19 real lines passed for 24.  `match_label` now compares labels by whole words and numbers,
+`assign_labels` uses no line twice, and a mark counts as answered in full only by its own line with all three
+columns filled by a word of the brief.  The seven earlier mend rounds give the same joins under both rules.
+
+*H65, 1927: five Opus menders, 25 marks; five Sonnet referees of the mended answers.  H66: five Sonnet
+referees of the same answers not mended.*
+
+| of the first referee's 25 marks | second referee, not mended (H66) | second referee, mended (H65) |
+|---|---|---|
+| marked again | **19** | **2** |
+| … of the 14 on page steps | 10 | 0 |
+| … of the 3 on steps from the lecture account | 2 | 0 |
+| … of the 8 on supplied steps | 7 | 2 |
+| marks on the 77 steps the first referee had passed | 8 | 7 |
+| steps marked in all, of 102 | 27 | 9 |
+| claims the referee enters as not true | 8 (the first referee: 7) | 0 |
+| verdicts | 5 *stands, with a gap* | 5 *stands, with a gap* |
+
+The menders: 25 of 25 marks answered by a line of their own (mended 15, corrected 10, none struck or kept), 24
+with the three columns filled (one line lacks a tab), 75 of 75 checks pass on my rerun, all five called the
+search (129 calls).  Rule set beforehand: adopted if at least 20 of 25 are answered in full and the second
+referees mark at most 5 again.  **Adopted.**  The control was registered after the first result and before it
+was run, with its own rule (the fall is the mender's if at least 10 of the 25 come back without mending).
+
+*What the menders say of the cause.*  Under all 14 marked page steps the ink is *as reported* (I had expected
+2 to 5 *reads otherwise*).  The missing condition was found at another place of the notebook for 7 of the 14
+(5 of them on a page outside the reader's units), on the same rows for 2, supplied for 4.  So on 1927 the
+first referees' objections to page steps are not objections to the machine reading: half are the reader's
+reach, the rest its care in citing.  The referees of the mended answers, who opened the cited rows, enter the
+page steps as where the reader says in 36 of 45 and *in part* in 9, none as *no*.
+
+*What the control adds.*  Two draws of the Sonnet referee on the same unmended answers agree on 88 of 102
+steps (kappa 0.64): the second has 19 of the first's 25 marks and 8 of its own.  A new draw finds 7 or 8
+steps that the first passed whether the answer was mended or not, and only 2 of those are the same steps in
+both arms.  So one round of mending answers the marks of the draw it was given, and the mender should be
+given two draws: here their union is 33 steps, of which the menders saw 25.
+
+*Limits.*  The verdict word does not move (*stands, with a gap* fifteen times in three referee rounds, at the
+same certainty); what moves is the table of steps.  "Passes" is the word of a referee of the writer's family:
+that a mended step is right is not shown.  One draw an arm, five answers of one notebook; 1929/30 and 1934
+not run (on 1929/30 the first referees left 5 marks in 105 steps).  The note for the control referee differs
+from the other's by one clause.  The report's label for the stage is 10d; the registration called it 10b,
+which was taken.  Cost: 717,372 tokens for the menders (Opus), 640,862 and 619,002 for the two referee rounds
+(Sonnet).
+Files: `annotations/scholar_loop/ms1927/mend_argue/`, `mend_argue_referee_sonnet/`,
+`mend_argue_referee_control_sonnet/`.
+
 ### Hidden formulas (H44)
 
 *Asked.*  Can the loop read a formula that nobody has read?  In 12 units of 1929/30, four formulas each of
@@ -807,6 +878,11 @@ scholar_loop.py falsemark REF FM                                      # writers 
 scholar_loop.py mend REF MENDF --false FM ; scholar_loop.py mendscore MENDF --rerun    # read the false marks yourself first
 scholar_loop.py mendref MEND MREF --labels                           # built, not adopted (H57): the referee keeps the first table's labels, no join needed
 scholar_loop.py mend REF MEND --programs                             # built, not run: the mender also mends the programs the referee calls weak
+scholar_loop.py mend AREF AMEND --brief scholar_mend_argue.md --search ROWS            # stage 10d: the mender of an argued answer, with the search (ROWS from searchcorpus)
+scholar_loop.py mendref AMEND AMREF --brief scholar_referee_argue.md                   # its referees; they get the search too
+scholar_loop.py mendscore AMEND --rerun --after AMREF ; scholar_loop.py refsplit AMEND AMREF --steps steps_v2.tsv
+scholar_loop.py mendref AMEND ACTL --brief scholar_referee_argue.md --unmended         # 10e, the control: the same answers as they were
+scholar_loop.py mendscore AMEND --after ACTL --out mendscore_control.json
 # 11. the doubts list and the export
 scholar_loop.py doubts --questions SYN/questions.tsv --judge J --informed Q --plain QP --ledger LED --md … --tsv …
 python scripts/scholar_publish.py
@@ -864,6 +940,8 @@ Tokens (readers).  Not in the table:
 Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 100 readers, 7,817,461.
 <!-- /tokens -->
 
+Not in the table (the night of 26 December, H65 and H66, mending the argued answers of 1927 and its control): `claude-opus-5-6` 5 menders, 717,372 tokens; `claude-sonnet-5-6` 10 referees, 1,259,864.
+
 Not in the table (the evening of 26 December, H62, the argued matters of 1929/30): `claude-opus-5-6` 13 readers, 1,854,683 tokens (seven readers, six referees); `claude-sonnet-5-6` 6 referees, 638,827.
 
 For a manuscript of 120 pages (30 units) the stages that are kept cost about: units 9.5 million, whole lecture
@@ -919,6 +997,10 @@ referees are a seventh of that and produce the only proofs that anyone but their
   referee draws an arm (three draws on the same four proofs marked 10, 5 and 3 steps, H58), keep one prompt
   across the rounds, and say what is done with a proof that is not settled after two rounds, which was not a
   third round of the same kind.
+* **A mender sees one draw of the referee.**  Two Sonnet draws on the same five argued answers share 19 marks
+  and have 6 and 8 of their own (H66); a referee of the mended answer finds 7 steps the first had passed.  The
+  mender should get the union of two draws (stage 9d has two referees where both were run), and a round should
+  be judged against a control draw on the unmended answer, as H66 did, and not against a fixed number.
 * **Mending is judged inside the family.**  Stage 10 is measured by planted errors, false marks and new
   referees, all of the same family as the writer.  The scorer finds a marked step in the new referee's table
   only when the label is kept; where the referee names or cuts the step differently, a reader joins the two

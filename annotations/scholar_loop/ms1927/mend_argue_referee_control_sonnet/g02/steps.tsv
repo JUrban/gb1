@@ -1,0 +1,26 @@
+S1	yes	page gloss; second half called informal; nothing depends on it	yes	yes
+S2	yes	S6, S11, S14; non-empty classes; addition continued	yes	yes
+S3	yes	S7-S14; 6a kept as premise	yes	yes
+S4	yes	the row read anew	yes	yes
+S5	yes	axioms 1-4 as on p9	yes	in part: order and transitivity on p9 r19-r21; cancellation is not written there
+S6	yes	6), 1)-5)	yes	-
+S7	yes	6), 5) by halving	yes	-
+S8	yes	6) applied to the extended cut	yes	-
+S9	yes	6a, 6*, least number	yes	-
+S10	yes	6a, 6*, 6**, density S9	no: the argument must show that both restricted classes are non-empty before 6** applies (one line from 6a)	-
+S11	yes	6), 6*) from S7, 6a in the extension	no: needs a magnitude in the old system (empty system: 6 holds vacuously, 6b fails)	-
+S12	yes	hand; 4), 5), 6) argued	no: 1), 2), 3), 6a) asserted without argument; routine; 3) is used in S13	no: sum, difference of M and M+N, solvability are stated without proof on p13 r01-r03, r16-r20
+S13	yes	6a, least number, S12 axiom 3	yes	-
+S14	yes	S12, S13, 6b on the copy of the missed sets, totality	yes	-
+S15	yes	S6-S14	no: same tacit premise as S11 (at least one magnitude)	-
+S16	yes	S17-S19	yes	yes
+S17	yes	p12 r15-r25	no: p12 r24-r25 only defines M+N; the unit-free sum is p13 r01-r03 with S13	in part: correspondence on p12 r16-r23; M+N there is a definition
+S18	yes	S17 in both systems	yes	-
+S19	yes	axioms 1-7; additive increasing maps agreeing at E	yes	-
+S20	not decided	S22, S26; satisfiability	yes	yes
+S21	not decided	S22; satisfiability; properties are formulas (p53)	yes	yes
+S22	yes	choice, induction over formulas	yes	-
+S23	yes	S24, S25	yes	yes
+S24	yes	axiom 5, induction	yes	-
+S25	yes	separation with the outside concept	yes	-
+S26	yes	S22, S25, satisfiability with full separation	yes	-

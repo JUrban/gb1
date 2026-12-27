@@ -1,0 +1,17 @@
+S1	yes	nothing (report of pages 20-21)	yes	yes
+S2	yes	page 21; program K01 (sample)	yes: for the three axioms on presented figures	in part: page 21 says the axioms of number theory seem clear, without limiting this to the first three; the leaf for page 21 then treats induction
+S3	yes	page 31 r03-r08; K04, K05	yes: from S4 (K04, K05 are samples and do not carry it)	yes
+S4	yes	page 31 r08-r10	yes: finitely many detachments from the two premises	yes
+S5	yes	page 21	yes	yes
+S6	yes	comparison of figures (page 57); K02	yes: with the stock non-empty (the empty stock has no longest member)	-
+S7	not decided	page 21, page 22 r00-r06; K10	yes: as a report of the page (K10 is a modern model and does not carry it)	yes
+S8	not decided	page 22 r07 to page 24, page 25 r03-r05	no: the pages give only very doubtful and methodically unsatisfactory for intuition, not that it does not supply	in part: page 24 says at least very questionable
+S9	yes	what precedes (S5 to S8), page 25 r07-r09	yes	yes
+S10	yes	S9, page 25 r10	yes	yes
+S11	yes	the given totality and the argument of S3-S4	yes: the totality holds only numerals, the step premise is that of axiom 4	-
+S12	yes	pages 31-32	no: the end also needs that the things are used up in the second order (page 32 r07-r10) and S13	yes
+S13	yes	a further thing in the second list would reuse a number	no: this gives only that the second list is not longer; the case m<k (thing numbered m+1 must be one of b1..bm) is not argued	in part: page 32 r07-r10 already says the things are used up in the second order; the final inference is not written
+S14	yes	axioms 1-3 and independence of number from order, or Dedekind definition	yes: by the first route (needs only the case of S13 that is argued); the alternative fails, a definition gives no contradiction with k things	-
+S15	yes	S14	yes	yes
+S16	yes	axioms 2-4 of page 9; Dedekind definition or S14	no: axiom 1 (closure) and the existence of at least one magnitude are needed; the empty system meets axioms 2-4	-
+S17	yes	S16	yes: once S16 is completed	yes

@@ -1,0 +1,19 @@
+S1	yes	rows of p050 r17-r21; boundedness presupposed from p017 (not openable)	yes	yes
+S2	yes	S4 and the listed means (p055 r28-r31, p047 r08-r11)	yes	in part: p050 r22 says V is not among the formed relations; the reason 'as an expression' is the reader's
+S3	yes	S4 and a condition carried over from p028 r01-r07	yes	in part: p050 r23-p051 r01 say independent of the boundary; the condition is not on these pages
+S4	yes	p051 r01-r03	yes	yes
+S5	yes	S3 and S4	yes	in part: p051 r04 says the formalism is extended; 'proves the form claim' is the reader's
+S6	yes	p051 r05-r10	yes	yes
+S7	yes	S13 (with S9-S12) and S8	yes	in part: p051 r11-r12 give the expectation and the one word; the justification is supplied
+S8	yes	Loewenheim-Skolem; V = the one real; K = all relations	yes	-
+S9	yes	arithmetisation (Goedel, from memory)	yes	-
+S10	yes	induction on number of signs, excluded middle	yes	-
+S11	yes	induction on n; Sat_0 finite case distinction over finitely many B's; S9	yes	-
+S12	yes	(b), i.e. S10 and S11	yes	-
+S13	yes	Cantor diagonal on S12	yes	-
+S14	yes	finite sums expressible; S11; c at most 1/2	yes	-
+S15	yes	ternary gaps: different beginnings give disjoint intervals	yes	-
+S16	yes	S10, S11, S14, S15, gapless pairing	yes	-
+S17	yes	(h): increasing c_n, S16, S15, S13	yes	-
+S18	yes	only: quantifying over K becomes quantifying over the index e	no: D(e,x) indexes one-place predicates; two-place R needs pairing of the arguments (or satisfaction on pairs), available from + and times	-
+S19	yes	S6, p044 r05-r11, S13, S8	yes	in part: p051 r13-r15 state it; the reading of the domain and both consequences are the reader's

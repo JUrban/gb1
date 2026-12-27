@@ -1,0 +1,18 @@
+S1	yes	the numbers are no finished totality	yes	yes
+S2	yes	p63 r05-r06, r20-r25	yes	yes
+S3	yes	p63 r25-r28	yes	yes
+S4	yes	p64 r15-r21, p65 r00-r04	yes	yes
+S5	yes	S3, S4 ('hence') and the named principle on conclusions	yes	in part: the conclusion is at p63 r28, p64 r01 and p70 r15-r16, but it follows S3 directly; S4 comes later on the page and the 'hence' from it is the reader's
+S6	yes	p64 r09-r12	yes	yes
+S7	yes	p65 r05-r09	yes	yes
+S8	yes	S12, the S14 model and its mirror image	yes	yes
+S9	yes	S12 and mirror model; stipulations unfolded with P settled	yes	yes
+S10	yes	p65 r16-r17	yes	yes
+S11	yes	p61 r16-r19 (rows opened; no photograph)	yes	yes
+S12	not decided	posited premise; pages 61, 65 as support	yes (a premise, not derived; the literal p61 sentence, 'admits only finite ways', gives the converse inclusion unless read as a definition)	-
+S13	yes	induction over formulas and derivations	yes (one line only, but standard soundness)	-
+S14	yes	the two-stage model; K01, K04	yes (the second alternative needs the mirror model, which S8 supplies)	-
+S15	yes	compactness, a nonstandard model on top of the numerals	yes	-
+S16	yes	a presented a refutes the general judgement	yes	-
+S17	yes	a method uses P only through single findings	yes	-
+S18	not decided	(i), (ii); K15, K09	no: the main implication follows, but the closing clause on bounds is not given by K09 or K15 (the K15 model has no notion of a bound or of a search distinct from the conclusion)	-

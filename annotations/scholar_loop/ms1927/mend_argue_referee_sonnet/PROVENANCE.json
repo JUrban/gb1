@@ -1,0 +1,28 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "harness": "Claude Code sub-agents, one folder a reader, no network, at most two at a time",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "model": "claude-sonnet-5-6",
+ "stage": "referee of a mended argued matter",
+ "brief": "config/scholar_referee_argue.md",
+ "registered_and_reported": "H65, H66",
+ "readers": 5,
+ "readers_had": "the item, the pages and photographs of its units, the account, the tables, the same search, and the mended answer with its table of steps, verdict and programs; nothing of the first referee and not the mender's answers to the marks",
+ "sources": [
+  "data/loop/L11/mend_argue/ref_sonnet"
+ ],
+ "tokens": {
+  "readers": 5,
+  "tokens": 640862,
+  "each": {
+   "g01": 154673,
+   "g02": 134093,
+   "g03": 118377,
+   "g05": 121025,
+   "g06": 112694
+  },
+  "model": "claude-sonnet-5-6"
+ }
+}

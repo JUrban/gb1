@@ -1,0 +1,14 @@
+# Missing conditions, written before looking at any page, photograph or search
+
+Marked steps (fourth column of referee/steps.tsv begins with `no`): S1, S2, S5, S11, S12, S15, S16, S17.
+
+- S1: The step reports a sentence of the page and argues nothing. For its content to follow, it would have to cite, for the first half, 6) => 6a) (S6); for the second half, that a unit magnitude alpha is given and that for every proper lower class M of fractions without greatest element the cut "x <= (p/m)*alpha for some p/m in M" has two non-empty classes and that its generating magnitude beta has exactly M as its set of fractions below it (parts from S7, density from S9). Stated missing condition: a unit alpha is given, "numerically determinable" means "determined by a cut of the fractions".
+- S2: That the system contains at least one magnitude (needed in 6 => 6b, S11); then S6, S11, S14 give "6) iff 6a) and 6b)". Without it the claim, taken as an equivalence over 1)-5), is false for the empty system.
+- S5: Cancellation (from alpha+gamma = beta+gamma follows alpha = beta) is not in the rows cited, by the referee's account. Missing: a line from the axioms: if alpha and beta differ, one is the other plus delta (axiom 4), so alpha+gamma would be (beta+gamma)+delta, which differs from beta+gamma (axiom 3), using the laws of addition (1, 2).
+- S11: That the old system S contains a magnitude (alpha is taken from it). The claim is false for the empty system; true claim: a non-empty system with 1)-6) has no proper extension with 1)-6a).
+- S12: Statement and proof of 1), 2), 3) and 6a) for the normal sets, besides 4), 5), 6). For 3) one needs: for a normal set M and a fraction r there is p in M with p+r not in M (Archimedean property of the fractions). For 6a): a fraction r in M and a fraction s outside N, and n with n*r > s. Also the exact definition of "normal set" (non-empty, not all, downward closed, no greatest element).
+- S15: The same as S11: a magnitude exists. With it S6-S14 give both equivalences.
+- S16: The same: both systems contain a magnitude (for the reals the axioms may give one themselves, since a unit E is named). "Every division" in the full sense is already named.
+- S17: The rows of p12 assert the correspondence with a hint of proof. Missing: 6a) (so that the set of a magnitude is a proper non-empty one, and different magnitudes have different sets) and that every normal set is reached: 6) with parts (S7) and density (S9), or 6**) with 6a) and 6*). All follow from 6) by S6-S8, so the condition is "the system satisfies 6), not 6**) alone", and a unit alpha exists.
+
+About S10 (not marked in the table, named in the report): that the restricted cut has two non-empty classes follows from S9 and 6a), which the step cites; I expect nothing has to change there beyond perhaps a clause.

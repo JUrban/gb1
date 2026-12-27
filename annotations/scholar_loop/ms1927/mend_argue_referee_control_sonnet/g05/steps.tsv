@@ -1,0 +1,18 @@
+S1	yes	p62 r14-r15	yes	yes
+S2	yes	p63 r05-r25	yes	yes
+S3	not decided	p63 r25-r28, the standpoint as stated	yes (a report of the page)	yes
+S4	not decided	p64 r15-r21, p65 r00-r04	yes (a report of the page)	yes
+S5	yes	S3, S4 (hence); p70 r15-r16	no: needs an account of which inferences are finite (S12); the reader says so	yes (the reading noch not confirmed by me)
+S6	yes	p64 r09-r12, a definition does not give the relation	yes	yes
+S7	yes	p65 r05-r09, same for the other pair	yes	yes
+S8	yes	S6, S7 stipulations	no: not presupposing a relation does not bar an inference; needs S12-S14	yes
+S9	no	S8 (that means), stipulated opposites	no: with stipulated opposites and settled findings double negation holds; not mended (only the plain denial of there-is refuses it)	yes
+S10	yes	p65 r16-r17	yes (a report)	yes
+S11	yes	p61 running text	yes	yes (no photograph)
+S12	no	nothing: an assumption; pages 61, 65 as support	no: as worded (every staged model) it needs findings settled once present, else S13 refutes it	-
+S13	no	induction over formulas and derivations	no: excluded middle for findings fails unless findings are settled (J03); answer.md states the condition, the step does not	-
+S14	yes	the two-stage model and its mirror	yes	-
+S15	yes	compactness, nonstandard model, induction for P	yes	-
+S16	yes	a presented a with not-P(a)	yes (second pair needs P(a), symmetric)	-
+S17	yes	a method that uses P only through findings	yes (for deterministic methods of that kind only)	-
+S18	no	a search ends given the denial (Markov)	no: the step is also refused by not granting that the search ends, with no bound asked (S14, S15 do so)	-

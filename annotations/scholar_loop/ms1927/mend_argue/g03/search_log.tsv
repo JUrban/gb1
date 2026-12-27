@@ -1,0 +1,27 @@
+row	51 r12		31	375	f4b21b6c4535
+row	51 r14		20	214	f4b21b6c4535
+row	51 r03		17	189	f4b21b6c4535
+row	50 r22		3	87	f4b21b6c4535
+open	47 r00 r40		0	0	f4b21b6c4535
+open	46 r00 r40		0	0	f4b21b6c4535
+open	44 r00 r40		0	0	f4b21b6c4535
+open	45 r00 r40		0	0	f4b21b6c4535
+words	abzählbar abzählung	51	0	2	f4b21b6c4535
+words	vereinigungsmenge obere grenze gesamtheit	51	5	54	f4b21b6c4535
+words	skolem löwenheim	51	0	1	f4b21b6c4535
+words	reduzierbarkeit axiom	51	16	91	f4b21b6c4535
+words	numerierung nummer paar	51	2	26	f4b21b6c4535
+words	inbegriff zirkel gesamtheit prädikate	51	12	84	f4b21b6c4535
+open	41 r00 r40		0	0	f4b21b6c4535
+open	27 r14 r40		0	0	f4b21b6c4535
+open	28 r00 r40		0	0	f4b21b6c4535
+open	26 r08 r16		0	0	f4b21b6c4535
+open	55 r24 r36		0	0	f4b21b6c4535
+open	108 r10 r24		0	0	f4b21b6c4535
+open	117 r14 r26		0	0	f4b21b6c4535
+open	43 r00 r40		0	0	f4b21b6c4535
+formula	(EP)(x)(A(x) \rightleftarrows P(x))	51	6	17	f4b21b6c4535
+words	mannigfaltigkeit grundbeziehungen logik bereich	51	6	21	f4b21b6c4535
+words	erwarten erwartung erwartet	51	0	1	f4b21b6c4535
+open	30 r00 r30		0	0	f4b21b6c4535
+words	allgemeines verfahren gesetz dualbruch anderes	28	19	71	f4b21b6c4535

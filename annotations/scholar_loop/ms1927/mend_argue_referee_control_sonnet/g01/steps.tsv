@@ -1,0 +1,22 @@
+S1	yes	definitions of pages 12-13; equal pairs as one	yes	yes
+S2	yes	pages 13-14 assert it; 7) by the set itself	yes	in part: 1)-5) are on page 13; only 6) and 7) on the cited rows
+S3	yes	Archimedes, excluded middle for membership	yes: the easy halves (M.X inside E, not all, no greatest) are omitted but immediate	-
+S4	yes	S2 (the seven properties)	yes	yes
+S5	yes	preceding pages; 6a) with 6**)	yes	yes
+S6	yes	a system of things satisfying the axioms (pages 68, 70), page 27	yes	-
+S7	yes	the paradoxes, if each set is a thing	yes	yes
+S8	yes	text of the two restrictions	yes	yes
+S9	not decided	no reason given	no: the page gives none, as the reader says	yes
+S10	not decided	Cantor with axioms 2), 3), 4)	no: the ordinal contradiction of page 40 is not treated (answer.md admits it), so "each" is not reached	-
+S11	yes	the one-thing world of the null set	yes	-
+S12	no	digit model of membership, induction	no: axiom 6) as written on page 54 has no non-emptiness clause and fails for {null set}; needs that clause	-
+S13	yes	page 108	yes	yes
+S14	yes	recursion for the difference, laws of addition	yes	yes
+S15	yes	excluded middle, induction, comparability (S14)	yes	yes
+S16	yes	S15; induction on nesting; uniform replacement of a term	yes	in part: pages 84 and 97 say the choice axioms are dispensable for numbers; the inner-first replacement is not written
+S17	no	pages 93-96; B(eps) becomes (Ea)(Aa & Ba)	no: a term whose parameter is bound by a quantifier needs replacement inside the binder; pages 93-96 and the reader treat only free parameters	in part: page 116 r02-r03 has the removal; the formula is on page 94
+S18	yes	S17, once for each epsilon	no: only after S17 covers bound parameters	yes
+S19	yes	S16-S18; end formula has no epsilon	yes: given S18	in part: page 93 announces removal for numerical end formulas
+S20	yes	finite conjunctions over end-piece terms (pages 91-92)	no: the terms of the end piece do not serve above the obstacle (the reader says so)	yes
+S21	no	S16-S18 and S20	no: rests on the failing S20	yes
+S22	yes	Gentzen, Presburger from memory	yes: as an added principle	-

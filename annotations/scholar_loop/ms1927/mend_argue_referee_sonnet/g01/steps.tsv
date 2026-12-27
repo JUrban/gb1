@@ -1,0 +1,22 @@
+S1	yes	p012-p013 definitions	yes	yes
+S2	yes	report of rows p014 (and R031)	yes	in part: p014 gives only 6) and 7); 1)-5) are claimed on p013 r12-r27
+S3	yes	Archimedes; membership decided for every pair	yes	-
+S4	yes	report of p014 r27-r29	yes	yes
+S5	yes	p014 r29-r30; 6a) from p012	yes	yes
+S6	yes	system of things (p027, p068, p070) and S3	yes	-
+S7	yes	report of p052 r16-r18	yes	yes
+S8	yes	report of p052 r20-p053 r04	yes	yes
+S9	yes	report of p052 r19	yes	yes
+S10	yes	Cantor with axioms 2)-4); for ordinals restriction 1), uniqueness, no other axiom	no: restriction 1) only forbids; the sets {x}, {x,y,z}, the parts and W need axiom 2) of p054 (J05)	-
+S11	yes	nothing (the one-thing model)	yes	-
+S12	yes	induction for formulas with quantifiers (and the recursion of T)	yes	-
+S13	yes	p108	yes	yes
+S14	yes	recursion for delta, laws of addition	yes	yes
+S15	yes	excluded middle, induction, order of S14	yes	yes
+S16	yes	induction on nesting; S15	yes	-
+S17	yes	S15, induction on formula, recursion equations without epsilon	yes	yes
+S18	yes	induction on number of introduced epsilons (S17)	yes	yes
+S19	yes	S15-S18	yes	-
+S20	yes	p091 r23-p092 r25; five-line counterexample	yes	yes
+S21	yes	S15-S19; assertion p116 r04-r05	yes	yes
+S22	yes	Gentzen 1936, Presburger 1929, from memory	yes (the Presburger case only without the general recursion schema)	-

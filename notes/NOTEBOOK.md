@@ -17416,3 +17416,49 @@ marks on steps the first referee passed 5 to 10; all five *stands, with a gap* o
 
 *What it cannot show.*  One draw an arm, one family, five answers.  The note for the control referee differs
 from the second referees' by one clause.
+
+## H66 result: without mending 19 of the 25 marks come back; after mending 2 (26 Dec 2026, 23:58 UTC)
+
+Five Sonnet referees on the five answers as they were (the control folders: answer, table and programs
+byte for byte those of the first referees; nothing of the first referee or the mender inside), two at a
+time: 619,002 tokens, 149 tool calls, "outside paths: none" for all five.  Scored by `mendscore … --after
+ref_unmended --out mendscore_h66.json` and `refsplit`; counts only.
+
+| of the first referee's 25 marks | second referee, answer not mended (H66) | second referee, answer mended (H65) |
+|---|---|---|
+| marked again | **19** | **2** |
+| … of the 14 on page steps | 10 | 0 |
+| … of the 3 on steps from the lecture account | 2 | 0 |
+| … of the 8 on supplied steps | 7 | 2 |
+| marks on steps the first referee had passed (77) | 8 | 7 |
+| steps marked in all, of 102 | 27 | 9 |
+| claims entered as not true | 8 | 0 |
+| verdicts | 5 *stands, with a gap* (70 to 82) | 5 *stands, with a gap* (70 to 82) |
+| search calls of the five referees | 32 | 106 |
+
+*Against the expectation.*  Marked again 12 to 18: **19**, one above; the tool did not let the referee
+pass steps by finding the missing condition itself.  Page-step marks again 6 to 11: 10.  New marks 5 to 10:
+8.  Verdicts as expected.
+
+*The rule* (10 or more come back without mending): **the fall to 2 is the mender's.**  Stage 10d stays as
+adopted; the report gives both numbers.
+
+*What else the control shows.*
+* **Two draws of the Sonnet referee on the same answers** agree on 88 of 102 steps (both mark 19, the first
+  alone 6, the second alone 8, neither 69; kappa 0.64).  A draw is a fair sample of the marks another draw
+  would make and no more: the second has 19 of the first's 25, the first 19 of the second's 27.
+* **The new marks are not the mender's doing.**  8 new marks without mending, 7 with; only 2 labels are the
+  same in both.  Each draw finds a handful of steps the others passed, mended or not; one round of mending
+  answers the marks of the draw it was given and leaves those.
+* **So the mender should be given two draws.**  The union of the first referee's and the control's marks is
+  33 steps of 102; the menders of H65 saw 25 of them.  For the argued matters of 1929/30 stage 9d already
+  runs two referees (one of each model); on 1927 only one answer had both.
+* **The verdict word is not a measure of mending:** five times *stands, with a gap* in all three referee
+  rounds, at the same certainty.  What moves is the table of steps and the count of claims the referee
+  enters as not true (7, 8, then 0).
+* The referees of the mended answers searched three times as often (106 calls against 32): the mended
+  steps cite rows outside the units, and the referees opened them.
+
+*What it does not show.*  That a mended step is right: the judge is of the writer's family, and "passes"
+is that family's word.  One draw an arm; five answers of one notebook.  Cost of H65 and H66 together:
+1,977,236 tokens (717,372 Opus, 1,259,864 Sonnet).

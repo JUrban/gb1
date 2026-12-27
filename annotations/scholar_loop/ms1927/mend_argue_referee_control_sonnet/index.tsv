@@ -1,0 +1,6 @@
+# referee folder, the answer it referees, the steps the first referee had marked
+g01	g01	S9, S10, S17, S20, S21
+g02	g02	S1, S2, S5, S11, S12, S15, S16, S17
+g03	g03	S2, S3, S7, S8, S16, S19
+g05	g05	S8, S9, S18
+g06	g06	S8, S16, S17

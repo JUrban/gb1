@@ -1,0 +1,26 @@
+S1	yes	S6 and S17 by hand	yes	yes
+S2	yes	U, continued addition, S6, S11, S14	yes	in part: the two components stand p10 r04-r15; U as a hypothesis is the reader's, drawn from the given unit of r03
+S3	yes	6a) kept, U, S7-S14	yes	yes
+S4	yes	report of the row	yes	yes
+S5	yes	p9 order rows; axioms 2)-4)	yes	yes
+S6	yes	axiom 6), supplied cut argument (uses 5) for a non-empty class)	yes	in part: the assertion stands p10 r01-r02; no proof there
+S7	yes	axiom 6), halving by 5), cancellation	yes	-
+S8	yes	axiom 6) on the extended cut	yes	-
+S9	yes	6a), 6*), least number	yes	-
+S10	yes	6**), density S9 (restricted classes non-empty by 6a), 6*), not said)	yes	-
+S11	yes	U, 6), 6*) by S7, 1)-6a) in the extension, S5	yes	-
+S12	yes	axiom-by-axiom argument, least number, totality of normal sets	yes	in part: p13 r14-r19 asserts the first four (numbered differently) without proof
+S13	yes	6a), least number; one inclusion of the sum equation, S12 axiom 3) for one-to-one	no: the inclusion phi(beta)+phi(gamma) in phi(beta+gamma) is not argued (one line: a*alpha<n*beta and b*alpha<k*gamma give (a*k+b*n)*alpha<n*k*(beta+gamma))	in part: p12 r15-r17 states, with parts alpha/m, that the set is normal and that different magnitudes give different sets
+S14	yes	S12, S13, adjoining the normal sets not reached, 6b)	yes	-
+S15	yes	S6-S8, S10, S11, S14	yes	in part: the division is asserted p10 r04-r20
+S16	yes	S17-S19, U, full reading of every division	yes	yes
+S17	yes	S6, S7, S13, cut x<=p*alpha/m	yes	yes
+S18	yes	S17 in both systems	yes	-
+S19	yes	S17, real axioms 1)-7), additive increasing maps agreeing at E	yes	-
+S20	not decided	satisfiability, S22 and S26	yes	yes
+S21	not decided	satisfiability, formulas of p53	yes	yes
+S22	yes	closure under choice of witnesses, induction on formulas	yes	-
+S23	yes	S24, S25	yes	yes
+S24	yes	axiom 5), induction on the number of elements	yes	in part: p54 r05-r07 names axiom 5) as giving an infinite set; no proof
+S25	yes	S24, separation with the outside enumeration	yes	-
+S26	yes	S22, S25, a model with full separation assumed	yes	-

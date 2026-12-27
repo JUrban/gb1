@@ -1,0 +1,19 @@
+open	11 r00 r40		0	0	3f22a8b8008a
+open	12 r00 r40		0	0	3f22a8b8008a
+open	13 r00 r40		0	0	3f22a8b8008a
+open	11 r00 r13		0	0	3f22a8b8008a
+open	14 r00 r30		0	0	3f22a8b8008a
+open	108 r00 r22		0	0	3f22a8b8008a
+open	107 r10 r30		0	0	3f22a8b8008a
+words	Grösse existiert Einheit System Grössen mindestens ein Ding	10	50	146	3f22a8b8008a
+words	Einheitsgrösse	10	2	0	3f22a8b8008a
+words	Grössen Axiome System Existenz	108	14	193	3f22a8b8008a
+open	25 r15 r30		0	0	3f22a8b8008a
+open	26 r00 r30		0	0	3f22a8b8008a
+row	12 r20		51	227	3f22a8b8008a
+open	25 r05 r15		0	0	3f22a8b8008a
+open	15 r00 r10		0	0	3f22a8b8008a
+open	53 r09 r14		0	0	3f22a8b8008a
+row	9 r04		52	469	3f22a8b8008a
+words	eindeutig Lösung Addition folgt	9	25	54	3f22a8b8008a
+row	13 r16		1	20	3f22a8b8008a
