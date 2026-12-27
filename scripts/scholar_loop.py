@@ -1562,7 +1562,7 @@ def main():
     p.add_argument("--only", help="items to build, as section and number: b1,b3"); p.add_argument("--show", action="store_true")
     p.add_argument("--search", help="a rows file made by `searchcorpus`: the folder gets tools/search.py and tools/lecture_rows.tsv"); p.add_argument("--brief", help="another brief of config/ as TASK.md"); p.set_defaults(f=cmd_nextturn)
     p = sub.add_parser("searchcorpus"); p.add_argument("ledgers"); p.add_argument("out"); p.add_argument("--reserved", default=""); p.set_defaults(f=cmd_searchcorpus)
-    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--scope", help="a file of lines `R287<TAB>sentence`: added to the source column of an amended line"); p.add_argument("--page-only", action="store_true", help="with --referee: no amendment where a referee does not say that the statement proved is the page's"); p.add_argument("--lines", action="store_true", help="the sweep: a line changes where the reader's lines.tsv has a proof or refutation word for it that fits the proposed status, whatever the item's verdict word"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--scope", help="a file of lines `R287<TAB>sentence`: added to the source column of an amended line"); p.add_argument("--page-only", action="store_true", help="with --referee: no amendment where a referee does not say that the statement proved is the page's"); p.add_argument("--narrow", action="store_true", help="with --page-only: a line held only because the referee finds the statement proved the page's in part gets the status of a proof in a narrower form"); p.add_argument("--lines", action="store_true", help="the sweep: a line changes where the reader's lines.tsv has a proof or refutation word for it that fits the proposed status, whatever the item's verdict word"); p.add_argument("--hold", help="result lines not to amend, by id: R097,R100 (a status the referees call the wrong word)"); p.add_argument("--second", help="folders of second referees, called for some answers only: their verdicts count where there is one"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--lines", action="store_true", help="the sweep: a referee for every item with a proved or refuted line and a proposed status"); p.add_argument("--planted", action="store_true"); p.add_argument("--only"); p.add_argument("--brief", help="the referee's brief in config/ (default scholar_referee.md)"); p.add_argument("--flawbrief", help="the writers' brief in config/ (default scholar_flaw.md)"); p.add_argument("--flawfrom", help="other referee folders whose flaw/NAME/answer_flawed.md may be used"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
@@ -2020,6 +2020,8 @@ def cmd_sweepscore(a):
 
 NOPROOF = ("laid down", "claimed and proved on the page", "claimed, no proof on the page", "cannot tell")
 LAID = "laid down by the page"
+NARROW = "stated, proved by a reader in a narrower form"
+NARROW_FROM = ("stated, proof supplied by a reader", "proved on the page with a repair")
 
 
 def noproof_answers(d):
@@ -2356,7 +2358,11 @@ def cmd_nextscore(a):
                        "the referee finds the statement proved to be the page's only in part" if a.referee and getattr(a, "page_only", False) and not page_yes(ref[e["reader"]][1]) else
                        "a referee calls a proposed status the wrong word" if e["reader"] in wrong_all or i in wrong_status.get(e["reader"], ()) else "no such line in the table" if i not in at else
                        "another wording than the seven statuses" if st == "another wording" else "the line has that status already" if at[i][6].strip().lower() == st else "")
-                if why:
+                if why.endswith("only in part") and getattr(a, "narrow", False) and st in NARROW_FROM and i in at and UNPROVED.search(at[i][6].strip().lower()):
+                    # a refereed proof of less than the line says: its own status, with the way to the referee's report (H74)
+                    T["entered as proved in a narrower form"] += 1; T[f"entered as proved in a narrower form: {at[i][6].strip().lower()} -> {NARROW}"] += 1
+                    new[i] = (NARROW, f"{e['reader']} ({e['verdict']}); referee: {ref[e['reader']][0]}, the statement is the page's: {ref[e['reader']][1]}; what is proved and what is not: the referee's report of {e['reader']}")
+                elif why:
                     T[f"amendment not applied: {why}"] += 1
                 else:
                     T["amendment applied"] += 1; T[f"amendment applied: {at[i][6].strip().lower()} -> {st}"] += 1

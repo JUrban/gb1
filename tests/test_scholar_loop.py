@@ -591,3 +591,8 @@ def test_blind_referee_for_lines_called_nothing_to_prove_has_hidden_controls_and
         assert sc["asked, two referees: both laid down"] == 1 and sc["asked, two referees: first laid down, second claimed"] == 1
         am = {c[0]: c for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/np/results_amended.tsv", encoding="utf-8"))}
         assert am["R001"][9] == SL.LAID and "two blind referees" in am["R001"][10] and am["R004"][9] == "-"
+
+
+def test_the_status_of_a_proof_in_a_narrower_form_is_no_debt_and_no_proof_status():
+    assert not SL.UNPROVED.search(SL.NARROW) and SL.NARROW not in SL.NARROW_FROM and SL.NARROW != SL.LAID
+    assert not SL.line_fits("proved", SL.NARROW)          # no reader can propose it: only the scorer enters it

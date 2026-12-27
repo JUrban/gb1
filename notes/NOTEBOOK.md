@@ -18552,3 +18552,21 @@ next table.
 answers, key, counts, table; no page texts); 1934 in counts only.  One reader's remark, for the builder: a
 source page named in brackets is not copied into the folder.
 *Not done.*  The five held lines; the same question for the other 669 lines of the tables.
+
+## H74 registered: the seven lines proved "in part" get a status of their own; no reader (27 Dec 2026, 03:22 UTC)
+
+*Why.*  Seven lines of 1927 (in four items) have a proof by the sweep reader that its Opus referee lets stand,
+or stand with a gap, while finding that the statement proved is the page's only in part.  The rule of H70
+holds them, so the table shows them as *tested only*: lines without a proof.  That is false in the other
+direction: there is a refereed proof, of less than the line says.
+*Rule* (`nextscore … --page-only --narrow`, no agent).  A line whose only obstacle is the "in part" clause,
+whose proposed status is a proof status and which the table has as *tested only* or *not checked*, gets the
+status *stated, proved by a reader in a narrower form*, with the item and the way to the referee's report in
+the last column.  The status is counted neither with the proofs of lines as stated nor with the lines without
+a proof.  The clause works by item, as before: a line beside the restricted one in the same item gets the
+same status.
+*Check.*  The table scored again must be the stored one in every line but these; I expect seven lines in
+1927 and none in 1929/30 and 1934 (no referee said "in part" there).  If another line differs, nothing is
+entered and the cause is found first.
+*What it does not do.*  The table still cannot say *what* the narrower statement is; that stands in the
+referee's report, and the column for it is still wanted (report, section 7).
