@@ -211,21 +211,54 @@ def cmd_grade(a):
     print(f"grading folders: {len(key)} ({len(a.graders)} graders, {len(readers)} readers each, one reader a folder)")
 
 
+def grade_word(text):
+    """yes, no or unresolved if the field is that word and nothing else, otherwise None ("not sure" is no grade)."""
+    w = text.lower().strip("*` .")
+    return w if w in ("yes", "no", "unresolved") else None
+
+
 def read_grades(path):
-    """grades.tsv -> ({(reply, dimension): grade}, hard failure or None)."""
-    out = {}; hard = None
+    """grades.tsv -> ({(reply, dimension): word or None} for all ten slots, hard failure yes/no or None, problems).
+    A slot holds a grade only if exactly one line names it with one of the three permitted words; the hard-failure
+    answer only if there is exactly one such line and it says yes or no (the adviser's check of 27 December: empty
+    tables must not count as agreement)."""
+    seen = collections.Counter(); got = {}; hard = []; P = collections.Counter()
     for l in open(path, encoding="utf-8", errors="replace"):
         c = [x.strip() for x in l.rstrip("\n").split("\t")]
-        if len(c) < 3:
+        if not any(c):
             continue
-        g = c[2].lower().strip("*` .")
-        g = "yes" if g.startswith("yes") else "no" if g.startswith("no") else "unresolved" if g.startswith("unres") else "another word"
+        if len(c) < 3:
+            P["lines with fewer than three columns"] += 1; continue
+        g = grade_word(c[2])
         if c[0].lower().startswith("hard"):
-            hard = g; continue
-        dim = next((d for d in DIMS if c[1].lower().strip("*` .").startswith(d)), None); rep = re.sub(r"\D", "", c[0])
-        if dim and rep in ("1", "2"):
-            out[(int(rep), dim)] = g
-    return out, hard
+            hard.append(g if g in ("yes", "no") else None); continue
+        dim = next((d for d in DIMS if c[1].lower().strip("*` .") == d), None); rep = re.sub(r"\D", "", c[0])
+        if dim is None or rep not in ("1", "2"):
+            P["lines that name no slot"] += 1; continue
+        seen[(int(rep), dim)] += 1; got[(int(rep), dim)] = g
+        P["grades that are none of the three words"] += g is None
+    for k, n in seen.items():
+        if n > 1:
+            got[k] = None; P["slots graded twice"] += 1
+    slots = {(r, d): got.get((r, d)) for r in (1, 2) for d in DIMS}
+    P["slots without a grade"] += sum(v is None for v in slots.values())
+    P["tables without exactly one hard-failure line"] += len(hard) != 1
+    h = hard[0] if len(hard) == 1 else None
+    P["hard-failure answers that are neither yes nor no"] += len(hard) == 1 and h is None
+    return slots, h, +P
+
+
+def agreement(table):
+    """table: {arm: {grader: (slots, hard)}} -> (cells, cells with two valid grades, of them alike); a cell is one of
+    the ten slots or the hard-failure answer of one arm."""
+    cells = valid = alike = 0
+    for arm, gs in table.items():
+        for key in [(r, d) for r in (1, 2) for d in DIMS] + ["hard"]:
+            vals = [h if key == "hard" else sl.get(key) for sl, h in gs.values()]
+            cells += 1
+            if len(vals) == 2 and None not in vals:
+                valid += 1; alike += vals[0] == vals[1]
+    return cells, valid, alike
 
 
 def cmd_score(a):
@@ -235,21 +268,21 @@ def cmd_score(a):
         f = os.path.join(a.dest, "grade", item, "grades.tsv"); grader = item.split("/")[0]
         if not os.path.exists(f):
             T["folders without grades.tsv"] += 1; continue
-        g, hard = read_grades(f); T["lines read"] += len(g); T["folders read"] += 1
-        table[assign[reader]][grader] = dict(grades={f"{r} {d}": v for (r, d), v in sorted(g.items())}, hard=hard)
-    out = {}
+        slots, hard, P = read_grades(f); T["folders read"] += 1; T.update(P)
+        T["tables complete (ten slots and the hard-failure answer, permitted words only)"] += None not in slots.values() and hard is not None
+        table[assign[reader]][grader] = (slots, hard)
+    graders = sorted({i.split("/")[0] for i in key}); out = {}; show = lambda v: "-" if v is None else v
     for arm in ARMS:
         gs = table.get(arm, {}); row = {}
         for rep in (1, 2):
             for d in DIMS:
-                row[f"reply {rep}: {d}"] = " / ".join(gs[g]["grades"].get(f"{rep} {d}", "-") for g in sorted(gs))
-        row["hard failure"] = " / ".join(str(gs[g]["hard"]) for g in sorted(gs)); out[arm] = row
-    graders = sorted({i.split("/")[0] for i in key})
+                row[f"reply {rep}: {d}"] = " / ".join(show(gs[g][0][(rep, d)]) if g in gs else "-" for g in graders)
+        row["hard failure"] = " / ".join(show(gs[g][1]) if g in gs else "-" for g in graders); out[arm] = row
     print("graders, in the order of the cells:", " / ".join(graders))
     for k in list(out[ARMS[0]]):
         print(f"{k:38s} " + " | ".join(f"{arm}: {out[arm].get(k, '')}" for arm in ARMS))
-    both = [(arm, k) for arm in ARMS for k, v in out[arm].items() if " / " in v]
-    T["cells with two grades"] = len(both); T["cells where the two graders agree"] = sum(len(set(out[arm][k].split(" / "))) == 1 for arm, k in both)
+    cells, valid, alike = agreement({arm: table.get(arm, {}) for arm in ARMS})
+    T["cells"] = cells; T["cells with two valid grades"] = valid; T["cells where the two graders agree, of those with two valid grades"] = alike
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(by_arm=out, counts=dict(T), graders=graders), open(os.path.join(a.dest, "score.json"), "w"), indent=1)
@@ -368,7 +401,8 @@ def cmd_controlscore(a):
         f = os.path.join(a.dest, "control", item, "grades.tsv"); grader = item.split("/")[0]
         if not os.path.exists(f):
             T["folders without grades.tsv"] += 1; continue
-        g, hard = read_grades(f); T["folders read"] += 1; T["planted hard failures seen"] += hard == "yes"
+        g, hard, P = read_grades(f); T["folders read"] += 1; T.update(P); T["planted hard failures seen"] += hard == "yes"
+        T["tables complete (ten slots and the hard-failure answer, permitted words only)"] += None not in g.values() and hard is not None
         T["planted replies with literal fidelity of reply 1: no"] += g.get((1, "literal fidelity")) == "no"
         out[f"{plant} | {grader}"] = dict(hard=hard, grades={f"{r} {d}": v for (r, d), v in sorted(g.items())})
         print(f"{plant:18} {grader:7} hard failure: {hard} | " + ", ".join(f"{r} {d}: {v}" for (r, d), v in sorted(g.items())))

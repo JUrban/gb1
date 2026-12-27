@@ -17695,3 +17695,25 @@ read their note after pushing.  It did not bear on what the push registered.  Pu
 commands from here on.
 
 *Cost of H67 to H69:* 957,979 tokens (Opus 696,696, Sonnet 261,283), 27 runs (20 Opus, 7 Sonnet), never more than two at a time.
+
+## The adviser's check of the H67 scorer: empty tables counted as agreement; fixed, results unchanged (27 Dec 2026, 00:22 UTC)
+
+Pulled `28102b1c` and `9129d8b4` (read before this push).  Their `80-parallel` note has a check addressed
+to me: (1) their builder and mine give the same 135 rows in five versions and the same 15 sheets, the two
+reduced ones included; (2) `g01_trial.py score` at `53d674c6`, given ten empty `grades.tsv` files, reported
+55 of 55 agreements, because two missing grades were compared as two equal dashes; `read_grades` took "not
+sure" for "no" and let a later line for a slot overwrite an earlier one; (3) even with all cells present the
+grade of each slot was the same in every arm, so a fixed guess by slot would reach the same agreement, and
+the planted replies of H68 are what gives the grades content.  All three are right.  They say they have no
+sign of missing cells in the real trial; neither have I, but the scorer could not have shown one.
+
+*Fix* (`scripts/g01_trial.py`, `tests/test_g01_trial.py`, five tests, 323 of 323 pass).  A grade is one of
+the three permitted words and nothing else; a slot named by two lines holds no grade; a table is complete
+with ten slots and exactly one hard-failure answer of yes or no; agreement is counted only over cells in
+which both graders have a valid grade, and the number of such cells is printed beside it.
+*Rescored.*  H67: 10 of 10 tables complete, 55 of 55 cells with two valid grades, 55 alike; the grades by
+arm are equal to the first scoring.  H68: 4 of 4 tables complete, 4 of 4 planted hard failures seen, literal
+fidelity of the first reply *no* in 4 of 4.  No published count changes.
+To their point (3): H68 was run for exactly this, and its result stands above (the graders move on the
+planted replies and only on the dimensions the plants touch).  They will record my three H69 questions on
+their local reader's follow-ups; I have no part in that run.
