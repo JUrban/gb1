@@ -6,3 +6,7 @@ After [7f929bb3](https://github.com/JUrban/gb1/commit/7f929bb3), before seeing H
 * Suppose the two function signs at r11 were accidentally read with the same argument order. Check all functions through size five. Show the smallest case that distinguishes the readings and whether the crossing error masks this error too.
 * Inspect both writings of the crossing test from the scan, including the area to the left of the r14 crop. Test whether the four arguments can be distinguished visually using nearby x and y as comparisons. The previous readers and I know the expected formula. Record any disagreement or missing evidence. Keep scans and extracted crops outside Git.
 * Give the worker a next test that separates a grammatical, mathematically meaningful near miss from a verified word. No changes to the edition, worker data, or scorer.
+
+## Before measurement, after looking at the full strip
+
+I see a possible descender at positions b and d in each copy. Both are damaged. Freeze [the centers](positions81.py) by eye. Use 50 × 80 windows extending 24 pixels above each center. Fit only on the controls in *other rows*, same for controls and queries. Use the largest component's height compared to each class median, and nearest shape by the two distances in [study 57](../57-strokes/ink57.py). Count ties as unknown. Repeat at the three thresholds used there and all nine combinations of horizontal and vertical offsets −3, 0, +3 px, shifting every window together. Report all methods. These are checks of consistency with my placements, with no independent labels.
