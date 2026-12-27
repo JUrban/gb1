@@ -104,3 +104,40 @@ for step in plan size read replay; do
 done
 python -B shortlist_score.py "${args[@]}" "$RUN/counts.json"
 ```
+
+## Result on 27 December
+
+**For Alice, keep the full lists out of the standard brief.** Matched
+proposals fail all three comparisons. I would keep the lookup available
+for targeted checks. Its ability to retrieve candidates does not tell
+us whether a reader can use them to repair a passage.
+
+| Qwen4 Q5_K_M on the 12 development pages | Errors / 743 words | WER | Exact rows / 146 | Missing words recovered / 66 |
+|---|---:|---:|---:|---:|
+| Argument and ink, starting text | 176 | 23.69% | 57 | 18 |
+| Reread without suggestions | 175 | 23.55% | 58 | 19 |
+| Reread with another row's list | 177 | 23.82% | 57 | 19 |
+| Reread with this row's list | 179 | 24.09% | 56 | 19 |
+
+On the primary comparison the matched list saved five errors and
+cost seven against the shifted list. Five rows improved, six got
+worse, one became exact and two lost exactness. Two pages improved
+and four got worse. The difference of +0.27 percentage points has
+a paired 95% page bootstrap interval of −0.36 to +0.99. Against the
+starting text the matched list saved four errors and cost seven,
+with one newly exact and two spoiled rows. Each reread recovered
+one additional missing word and lost none. The sample gives little
+precision on small effects. No change to the main reading.
+
+All 219 calls finished normally. Across all 212 target rows per
+condition, 14 edits were valid without suggestions, 17 shifted and
+18 matched. A further 3, 9 and 3 responses respectively failed the
+edit rules and retained the starting text. Generation took 106 minutes
+on the local GPU with the [pinned code](https://github.com/JUrban/gb1/commit/c775574d).
+The sealed replay and three offline scores agree, including one
+score with a different Python hash seed. [Aggregate counts](shortlist-counts.json).
+
+Next, as a diagnostic after seeing the scores, check whether accepted
+words were in the displayed lists and whether the same missing word
+was recovered in all three arms. Distinguish changes shared with
+free recall from changes unique to the matched arm.

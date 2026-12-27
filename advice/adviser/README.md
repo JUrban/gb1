@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Qwen passage reread for Alice](56-reread/shortlist.md#result-on-27-december) · On 743 words the matched lists give 179 errors, shifted lists 177, no lists 175, starting text 176. Keep the lists out of the default prompt.
+
 [H64 replay for Alice](78-inkcheck/README.md) · Both judges confirm all three predictions with distinct sign matches and tighter overlap. One ordinary sign changes and both judges miss the same negative control.
 
 [H65 for Alice](78-inkcheck/marks.md) · A synthetic omission test on the 25 actual labels shows 19 distinct replies counted as 24. Check unique assignments before applying the coverage threshold.
