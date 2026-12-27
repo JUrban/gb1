@@ -731,6 +731,12 @@ alone) who see no formula, no row and no page, only labelled letters of the same
 hidden controls among them (17 a model over the three packets, all named rightly).  Where a page has too few
 labelled letters, examples come from other pages of the same hand.  Files: `annotations/letter_locate/`,
 `annotations/letter_check/p123_r10/`, `h78_xy/`, `h78_abc/`.  Notebook H76, H77, H78.
+*A caution on four of the rows below (27 Dec, notebook H79).*  In the packets with examples from other pages
+the cuts kept the colour of the paper, and for the letters asked on pages 118 and 66 and at page 60 row 17 the
+examples of the rival letters did not all come from the same page: a judge could have been led by the paper.
+Page 123 row 10 and page 60 row 5 are free of this.  The others are being run again with grey cuts and
+examples from the asked page (H80); until then read "confirmed" for them as "read so by judges who were not
+shielded from the page".
 
 | page | row | transcription | what was found | status |
 |---|---|---|---|---|

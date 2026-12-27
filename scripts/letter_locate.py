@@ -248,31 +248,56 @@ def cmd_score(a):
 
 def cmd_uses(a):
     """uses DEST[,DEST2] OUT.tsv --classes x,y --asked FILE: the list of uses for `spec`, made by rule.  The places of
-    FILE (page_rNN<TAB>blank) are asked.  Of the other places on which the locators agree and whose typed letter is one
-    of the classes, in the order of page, row and blank, every third of a letter is a hidden control and the others
-    are shown, up to --shown and --hidden of each letter; the rest is not used."""
+    FILE (page_rNN<TAB>blank) are asked.  The other places on which the locators agree and whose typed letter is one
+    of the classes are taken letter by letter and page by page: the pages of the asked places first, then the others;
+    on each page the second, fifth, eighth place of a letter is a hidden control and the others are shown; the pages
+    are gone through in turn, one place at a time, up to --shown and --hidden of each letter.  So every letter is
+    shown, where the typing has it there, on the page of the place asked: a judge must not be able to tell the
+    letter from the page (H79)."""
     asked = []
     for l in open(a.asked, encoding="utf-8"):
         c = l.split()
         if len(c) >= 2 and c[1].isdigit():
             asked.append((c[0], int(c[1])))
-    classes = a.classes.split(","); pool = []
+    classes = a.classes.split(","); pool = collections.defaultdict(lambda: collections.defaultdict(list)); first = {k[0].split("_")[0] for k in asked}
     for dest in a.dest.split(","):
         host = json.load(open(f"{dest}/host-only.json")); marks = {h["tag"]: h["marks"] for h in host}
         names = sorted(n for n in os.listdir(dest) if os.path.isdir(f"{dest}/{n}"))[:2]
         ans = {n: read_places(f"{dest}/{n}/places.tsv", host) for n in names}
-        for h in host:
+        for h in sorted(host, key=lambda h: h["tag"]):
             for b in range(1, h["blanks"] + 1):
                 k = (h["tag"], b); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names)
                 if k not in asked and h["letters"][b - 1] in classes and same(p, q):
-                    pool.append((k, h["letters"][b - 1]))
-    seen = collections.Counter(); n = collections.Counter(); out = [(k, "asked") for k in asked]
-    for k, lab in sorted(pool):
-        seen[lab] += 1; use = "hidden" if seen[lab] % 3 == 0 else "shown"
-        if n[(lab, use)] < (a.hidden if use == "hidden" else a.shown):
-            n[(lab, use)] += 1; out.append((k, use))
+                    pool[h["letters"][b - 1]][h["page"]].append(k)
+    n = collections.Counter(); out = [(k, "asked") for k in asked]; said = []
+    for lab in classes:
+        pages = sorted(pool[lab], key=lambda pg: (pg not in first, pg)); depth = max([len(pool[lab][pg]) for pg in pages] or [0])
+        for i in range(depth):
+            for pg in pages:
+                if i < len(pool[lab][pg]):
+                    use = "hidden" if i % 3 == 1 else "shown"
+                    if n[(lab, use)] < (a.hidden if use == "hidden" else a.shown):
+                        n[(lab, use)] += 1; out.append((pool[lab][pg][i], use))
+        said.append(f"{lab}: {n[(lab, 'shown')]} shown, {n[(lab, 'hidden')]} hidden, of {sum(len(v) for v in pool[lab].values())} agreed places on {len(pages)} pages"
+                    + ("" if not first - set(pool[lab]) else f" (none on {', '.join(sorted(first - set(pool[lab])))})"))
     open(a.out, "w", encoding="utf-8").write("".join(f"{k[0]}\t{k[1]}\t{u}\n" for k, u in sorted(out)))
-    print("asked: " + str(len(asked)) + "; " + "; ".join(f"{c}: {n[(c, 'shown')]} shown, {n[(c, 'hidden')]} hidden, {seen[c]} agreed places" for c in classes))
+    print("asked: " + str(len(asked)) + "; " + "; ".join(said))
+
+
+def cmd_tint(a):
+    """tint SPEC.json: the paper colour of every cut of a spec, by page and by label, so that one sees whether a page
+    could give a letter away.  Printed: places, the mean colour of the brighter half of the cut, red minus blue."""
+    import numpy as np
+    from PIL import Image
+    sp = json.load(open(a.spec)); W, H, up = sp.get("window", [90, 120, 45]); ims = {}; T = collections.defaultdict(list)
+    for p in sp["places"]:
+        f = os.path.join(HERE, p.get("image", sp.get("image")))
+        if f not in ims:
+            ims[f] = np.asarray(Image.open(f).convert("RGB")).astype(float)
+        c = ims[f][p["v"] - up:p["v"] - up + H, p["u"] - W // 2:p["u"] + W // 2].reshape(-1, 3); m = c[c.sum(1) >= np.percentile(c.sum(1), 50)].mean(0)
+        T[(os.path.basename(f)[:-4], "asked" if p["use"] == "asked" else p["label"])].append(m)
+    for (pg, lab), v in sorted(T.items()):
+        m = np.mean(v, 0); print(f"{pg}\t{lab}\t{len(v)}\t{round(m[0])},{round(m[1])},{round(m[2])}\t{round(m[0] - m[2])}")
 
 
 def cmd_spec(a):
@@ -305,7 +330,7 @@ def cmd_spec(a):
                     T["places left out: typed letter outside the classes"] += 1; continue
                 places.append(dict(row=h["row"], role=f"{h['page']}b{b:02d}", u=round(x), v=round(y), label=lab, use=use, image=f"data/pages/{h['page']}.png")); T[use] += 1
     T["places of the list that no folder has"] = len(set(uses) - seen)
-    json.dump(dict(origin=[0, 0], classes=classes, window=[int(x) for x in a.window.split(",")],
+    json.dump(dict(origin=[0, 0], classes=classes, window=[int(x) for x in a.window.split(",")], normalise=not a.colour,
                    note="centres: scripts/letter_locate.py, the places on which two locators who saw no letter of the formula agree; labels of the shown and hidden places: the typed letters",
                    places=places), open(a.out, "w"), indent=1)
     for k in sorted(T):
@@ -319,7 +344,9 @@ def main():
     p = sub.add_parser("uses"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True); p.add_argument("--asked", required=True)
     p.add_argument("--shown", type=int, default=5); p.add_argument("--hidden", type=int, default=3); p.set_defaults(f=cmd_uses)
     p = sub.add_parser("spec"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--classes", required=True)
-    p.add_argument("--uses", required=True); p.add_argument("--window", default="64,120,45"); p.set_defaults(f=cmd_spec)
+    p.add_argument("--uses", required=True); p.add_argument("--window", default="64,120,45"); p.add_argument("--colour", action="store_true", help="cuts as photographed (H77, H78); the default is grey at fixed levels")
+    p.set_defaults(f=cmd_spec)
+    p = sub.add_parser("tint"); p.add_argument("spec"); p.set_defaults(f=cmd_tint)
     a = ap.parse_args(); a.f(a)
 
 

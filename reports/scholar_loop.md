@@ -1035,6 +1035,14 @@ controls a model, all right.  *What this is.*  The same family of models has rea
 third way and agrees with itself where it differed from the transcriber; it is no human reading.  But the
 three ways share no step: one types the whole row, one sees no letter, one sees no formula.  The five places
 stand in `notes/transcription_doubts.md` with this evidence.
+*A fault in H78, found in H79.*  The next packet (page 51, a or u) was not entered: a judge remarked, and a
+measurement confirmed, that the cuts kept the colour of the paper and that the examples of the two letters
+came from pages of different tint, the asked letters sharing the tint of one of them.  The hidden controls of
+such a packet are told apart by the paper alone.  Looked for in H78: for the two letters of page 118 every
+labelled cut of that page was a y and every x came from page 60; weaker pointers of the same kind at page 66
+and at page 60 row 17.  Page 123 row 10 and page 60 row 5 are free of it.  Mended in the tools (grey cuts at
+fixed levels; examples of every letter from the asked page first; a report of the paper colour by page and
+label) and run again as H80.
 
 ### Stage 8f: laid down, or claimed?  (H73)
 

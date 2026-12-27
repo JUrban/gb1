@@ -55,10 +55,36 @@ def test_a_page_is_built_scored_against_centres_and_turned_into_a_spec():
         assert T["the two agree on a place"] == "2 of 4" and T["  of these, the agreed place is the hand-placed one"] == 2 and T["  of these, it is another place"] == 0
         assert T["blanks that neither could place"] == 0
         open(f"{tmp}/uses.tsv", "w").write("p900_r01\t1\thidden\np900_r01\t2\tasked\np900_r01\t3\tasked\np900_r09\t1\tshown\n")   # blank 3: the locators differ; r09: no such row
-        LL.cmd_spec(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/spec.json", classes="x,y", uses=f"{tmp}/uses.tsv", window="64,120,45"))
+        LL.cmd_spec(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/spec.json", classes="x,y", uses=f"{tmp}/uses.tsv", window="64,120,45", colour=False))
         sp = json.load(open(f"{tmp}/spec.json"))
         assert [(p["role"], p["use"], p["label"]) for p in sp["places"]] == [("p900b01", "hidden", "x"), ("p900b02", "asked", None)]
-        assert abs(sp["places"][0]["u"] - 131) <= 2 and sp["window"] == [64, 120, 45] and sp["places"][0]["image"] == "data/pages/p900.png"
+        assert abs(sp["places"][0]["u"] - 131) <= 2 and sp["window"] == [64, 120, 45] and sp["places"][0]["image"] == "data/pages/p900.png" and sp["normalise"] is True
         open(f"{tmp}/asked.tsv", "w").write("p900_r01\t2\n")
         LL.cmd_uses(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/uses2.tsv", classes="x,y", asked=f"{tmp}/asked.tsv", shown=5, hidden=3))
         assert open(f"{tmp}/uses2.tsv").read() == "p900_r01\t1\tshown\np900_r01\t2\tasked\n"       # blanks 3 and 4: no agreed place
+
+
+def test_examples_come_from_the_page_of_the_place_asked_first_and_a_cut_shows_no_tint():
+    import letter_check as LC
+    from PIL import Image
+    import numpy as np
+    with tempfile.TemporaryDirectory() as tmp:
+        host = []; lines = {"a": [], "b": []}
+        for page, rows in (("p010", {1: "xxxy", 2: "xx"}), ("p020", {1: "xyxx"}), ("p030", {1: "yyy"})):
+            for r, letters in rows.items():
+                tag = f"{page}_r{r:02d}"; host.append(dict(page=page, row=r, tag=tag, box=[0, 0, 9, 9], blanks=len(letters), letters=list(letters), marks={str(i + 1): [10 * i, 0, 8, 20] for i in range(len(letters))}))
+                for n in lines:
+                    lines[n] += [f"{tag}\t{i + 1}\t{i + 1}\t-\t-\t90\t-" for i in range(len(letters))]
+        os.makedirs(f"{tmp}/D/a"); os.makedirs(f"{tmp}/D/b"); json.dump(host, open(f"{tmp}/D/host-only.json", "w"))
+        for n in lines:
+            open(f"{tmp}/D/{n}/places.tsv", "w").write("\n".join(lines[n]) + "\n")
+        open(f"{tmp}/asked.tsv", "w").write("p020_r01\t3\n")
+        LL.cmd_uses(types.SimpleNamespace(dest=f"{tmp}/D", out=f"{tmp}/uses.tsv", classes="x,y", asked=f"{tmp}/asked.tsv", shown=3, hidden=1))
+        got = [l.split("\t") for l in open(f"{tmp}/uses.tsv").read().split("\n") if l]
+        use = {(c[0], int(c[1])): c[2] for c in got}
+        assert use[("p020_r01", 3)] == "asked" and use[("p020_r01", 1)] == "shown" and use[("p020_r01", 2)] == "shown"      # x and y of the asked page are shown first
+        assert sum(u == "shown" for u in use.values()) == 6 and sum(u == "hidden" for u in use.values()) == 2
+        assert use[("p020_r01", 4)] == "hidden" and use[("p010_r01", 1)] == "shown"                                          # the second x of a page is a control
+    a = LC.level(Image.new("RGB", (20, 20), (120, 115, 90))); b = Image.new("RGB", (20, 20), (150, 148, 140)); b.putpixel((3, 3), (20, 20, 20)); b = LC.level(b)
+    assert len(set(np.asarray(b)[10, 10])) == 1 and abs(int(np.asarray(b)[10, 10][0]) - 215) <= 1 and int(np.asarray(b)[3, 3][0]) <= 215
+    assert len(set(np.asarray(a)[0, 0])) == 1                                                                              # grey whatever the paper

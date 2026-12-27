@@ -18860,3 +18860,51 @@ the readers' u confirms the doubt, the typed a marks it as not borne out; otherw
 in this hand by whether the bowl is closed.  u at all six places from both judges: about one in two.  a at all
 six: one in four.  Mixed or *cannot tell* somewhere: one in four.
 About 0.2 million tokens.
+
+## H79 result, not accepted: u at five of six places, but the pictures gave the page away; the same fault in one packet of H78 (27 Dec 2026, 04:14 UTC)
+
+Four runs, logs clean: locators Opus 62,951, Sonnet 62,336; judges Opus 36,012, Sonnet 36,119; 197,418 tokens.
+Locators agree on 34 of 34 blanks.  Packet a-u: 10 shown, 6 hidden, 6 asked.  Each judge names 6 of 6 hidden
+controls.  At the six places asked: both read u at five (Opus 68, 85, 72, 87, 95; Sonnet 70, 62, 55, 68, 96)
+and both say *cannot tell* at one (the fourth of the six).
+**I do not enter this.**  The Opus judge wrote in its last line that paper and ink differ between the a
+examples and the u examples, and that the items show the same two tints.  Measured (mean colour of the brighter
+half of each cut): the u examples, all from page 24, are 113, 111, 86; the six asked cuts of page 51 are 114,
+111, 87; the a examples of pages 53, 55 and 60 are 134 to 143 in red and 119 to 127 in blue.  The asked letters
+look like the u pictures before any stroke is read, and the hidden controls are told apart by the paper alone,
+so six of six says nothing.  The judges describe strokes (two peaks, an open top, no bowl), and that may be
+what they saw; the design cannot show it.
+*The same fault, looked for in H78.*  The uses rule took examples in the order of pages until its caps were
+full.  In the x-y packet every x shown or hidden came from page 60 and the only cuts of page 118 with a label
+were y: for the two letters asked on page 118 the paper pointed to y.  (Page 60 row 5 in that packet had x and
+y of its own page: unaffected.)  In the a-b-c packet the pages are close in tint (red minus blue 12 to 18), and
+the one labelled cut of page 66 was a b, the letter both judges then read there; a weak pointer, but one.
+H77 (one page) and H71, H72 (one page) are free of it.
+So of H78's five letters, the one of page 60 row 5 stands as reported; the two of page 118 and the one of
+page 66 are confirmed by judges who could have been led by the paper; page 60 row 17 had a and b of its own
+page and c from elsewhere, so the paper spoke for a or b against c there too.
+This is my design error: I let examples come from other pages without asking what else a page gives away.
+The report and the doubts file get a note now and the outcome of the rerun after.
+
+*Mended in the tools* (tests pass, 339).  `letter_check.py`: with `normalise` in the spec every cut is
+grey, its paper and its darkest ink at fixed levels.  `letter_locate.py uses`: for each letter the pages of
+the asked places come first and the pages are gone through in turn, so a letter is shown from the asked page
+wherever the typing has it there; on each page the second, fifth, … place of a letter is the hidden control.
+`letter_locate.py tint SPEC` prints the paper colour of the cuts by page and label.  `spec` now writes
+`normalise` unless `--colour` is given.
+
+## H80 registered: the three packets with examples from other pages, again, without the paper (27 Dec 2026, 04:14 UTC)
+
+*Design.*  One more locator folder, two locators: rows that hold a and u side by side (page 31 row 29, page 32
+row 15, page 43 row 15) and page 43 row 21; 32 blanks.  Then three packets, grey cuts at fixed levels, uses by
+the new rule, two new judges each (Opus, Sonnet), general brief unchanged:
+*x-y*: the three places of H78 (page 60 row 5; page 118 row 8, two letters); page 118 now gives x and y.
+*a-b-c*: the two places of H78 (page 60 row 17; page 66 row 14), with the new folder's a, b, c as well.
+*a-u*: the six places of page 51 row 27; a and u from the same rows of pages 31, 32, 43 first.
+*Rule.*  A letter stands as read where both judges of this run count (all hidden controls named), give the
+same letter, and it is the letter both judges gave in the first run.  Where this run differs from the first,
+or a judge says *cannot tell*, the place is open and listed so.
+*Expectation.*  x-y and a-b-c: the same letters as before; the letters differ in build, and I do not think a
+tint draws a tail below the line.  a-u is where the paper could have done the work: I expect u from both
+judges at the clearest two or three places and more *cannot tell* than the one before.
+About 0.35 million tokens.

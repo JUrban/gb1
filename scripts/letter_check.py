@@ -66,6 +66,16 @@ def tally(key, answers):
     return T, asked
 
 
+def level(crop, paper=215, ink=40):
+    """A cut in grey with its paper (the 80th percentile of brightness) and its darkest ink (the 2nd) put at fixed
+    levels, so that neither the tint nor the exposure of a page shows in the picture."""
+    import numpy as np
+    from PIL import Image
+    g = np.asarray(crop.convert("L")).astype(float); hi = np.percentile(g, 80); lo = min(np.percentile(g, 2), hi - 60)     # a cut with hardly any ink is not stretched into noise
+    out = np.clip((g - lo) / (hi - lo), 0, 1.2) * (paper - ink) + ink
+    return Image.fromarray(np.clip(out, 0, 255).astype("uint8")).convert("RGB")
+
+
 def cmd_build(a):
     from PIL import Image, ImageDraw
     spec = json.load(open(a.spec)); shown, hidden, asked = split_places(spec["places"]); W, H, up = spec.get("window", [90, 120, 45])
@@ -75,7 +85,10 @@ def cmd_build(a):
         f = p.get("image", spec.get("image"))
         if f not in ims:
             ims[f] = Image.open(os.path.join(HERE, f)).convert("RGB")
-        return ims[f].crop((ox + p["u"] - W // 2, oy + p["v"] - up, ox + p["u"] + W // 2, oy + p["v"] - up + H)).resize((W * z, H * z), Image.LANCZOS)
+        c = ims[f].crop((ox + p["u"] - W // 2, oy + p["v"] - up, ox + p["u"] + W // 2, oy + p["v"] - up + H))
+        if spec.get("normalise"):      # no colour, paper and ink at fixed levels: a picture must not tell which page it is from
+            c = level(c)
+        return c.resize((W * z, H * z), Image.LANCZOS)
 
     def sheet(cells, cols, z=2):
         rows = (len(cells) + cols - 1) // cols; s = Image.new("RGB", (cols * (W * z + 10) + 10, rows * (H * z + 34) + 10), "white"); d = ImageDraw.Draw(s)
