@@ -728,9 +728,15 @@ Two locators (Opus and Sonnet, each alone) get a typed formula row with every va
 numbered blank and say only where on the page each letter stands; they are told no letter and asked nothing
 about content.  At the places both name, the letters are cut out and shown to two judges (Opus and Sonnet, each
 alone) who see no formula, no row and no page, only labelled letters of the same page and the cut letters, with
-hidden controls among them.  Files: `annotations/letter_locate/`, `annotations/letter_check/p123_r10/`.
+hidden controls among them (17 a model over the three packets, all named rightly).  Where a page has too few
+labelled letters, examples come from other pages of the same hand.  Files: `annotations/letter_locate/`,
+`annotations/letter_check/p123_r10/`, `h78_xy/`, `h78_abc/`.  Notebook H76, H77, H78.
 
 | page | row | transcription | what was found | status |
 |---|---|---|---|---|
 | 123 | 10 | `(x)(y)(A(x,y) \sim B(x,y))` | both judges read the two arguments of the second relation as **y, x** (certainty 97 and 98; 99 and 99); each names 5 of 5 hidden controls.  With y, x the row says that B is the converse of A, not that the two hold of the same pairs | on the list (section "Formulas of transcribed rows read by two blind readers", line "123, 10": `B(y,x)`); confirmed by a route that shares nothing with it but the photograph, and by the other worker's reading of the image (note 81) |
 | 123 | 11 | `(x)(y)(ABx,y) \sim A(x,y))` | both locators: the last bracket holds **one** letter and no comma (after it come two closing brackets), so the second argument of the last relation has no ink; one adds that before the first pair of letters the ink has one capital and an opening bracket, where the typing has two capitals and no bracket | on the list (same section, line "123, 11": `B(x,y) \sim A(x)`); the build confirmed, the letters not judged |
+| 60 | 5 | `(x)(Ex)(x < y)` | both judges read the letter of the second quantifier as **y** (certainty 99 and 99) | on the list (line "60, 5": `(x)(Ey)(x < y)`); confirmed by this route |
+| 118 | 8 | `(y)A(y) \rightarrow (EX)(x)X(x)` | both judges read the last two letters as **y, y** (98 and 98; 98 and 98) | on the list (line "118, 8": `(EX)(y)X(y)`); confirmed by this route |
+| 66 | 14 | `(y)A(y) \rightarrow A(c)` | both judges read the last argument as **b** (96 and 92) | on the list (line "66, 14": `A(b)`); confirmed by this route |
+| 60 | 17 | `c = 0 \rightarrow (Ex)(x = 0)` | both judges read the first letter as **a**, with low certainty (62 and 60), and both say that one letter is written over another and that the a lies on top | on the list as not decided from the photograph (`a = 0`); now: a over another letter, both judges, low certainty |

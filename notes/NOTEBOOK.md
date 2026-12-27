@@ -18805,3 +18805,42 @@ I expect some blanks unplaced.  Judges: page 60 row 5 y; page 118 row 8 y, y; pa
 judges.  Page 60 row 17: no agreement or a *cannot tell*, since two readers with the whole row could not say.
 A missed control somewhere would not surprise me in the a-b-c packet: three letters, and c has few examples.
 About 0.6 million tokens (six locator runs, four judge runs), two at a time.
+
+## H78 result: all five letters read against the transcription by both blind judges; every control right (27 Dec 2026, 04:07 UTC)
+
+Ten runs, two at a time, logs clean ("outside paths: none" for each).  Locators: Opus 48,883, 50,685, 60,491;
+Sonnet 54,958, 54,900, 65,252 (335,169).  Judges: Opus 35,011, 34,605; Sonnet 35,061, 34,116 (138,793).
+473,962 tokens in all.
+
+*Locators.*  The two agree on 22 of 22 blanks (page 60), 24 of 24 (pages 53, 55, 66) and 15 of 17 (page 118):
+61 of 63, and on all five asked places.  The two misses are both in one row of page 118, where the Sonnet
+locator's y coordinate lacks a digit (540 for about 1540; x within 5 pixels); by the rule they are left out,
+and they were examples, not asked places.  No blank was left unplaced, also in the rows of shorthand words.
+Expectation (at least 50 of 63, all asked places): met; the unplaced blanks I expected in rows of words did not
+occur.
+*Judges*, uses made by rule from the agreed places.  x-y: 9 shown, 5 hidden, 3 asked.  a-b-c: 14 shown, 7
+hidden, 2 asked.  Each judge names all its hidden controls (5 of 5 and 7 of 7), so all four count.
+
+| page, row | transcription | Opus | Sonnet | the two blind typings |
+|---|---|---|---|---|
+| 60, 5, second quantifier | x | y, 99 | y, 99 | y |
+| 118, 8, last two letters | x, x | y, y; 98, 98 | y, y; 98, 98 | y, y |
+| 66, 14, last argument | c | b, 96 | b, 92 | b |
+| 60, 17, first letter | c | a, 62 | a, 60 | a |
+
+By the rule all five are confirmed by this route.  The fifth with a caution of its own: both judges, knowing
+nothing of the place, say that one letter is written over another and that the a lies on top; the certainty is
+low, and the list had the place as not decided.  Expectations: the first four met; for the fifth I had
+expected no agreement or a *cannot tell*, and the judges agree.  The missed control I thought possible in the
+packet of three letters did not happen.
+*Over H77 and H78.*  Seven letters in five rows of four pages, all read against the typing, as two blind
+readers of the whole row had typed them before; 17 hidden controls a model, all right.  Nothing here shows the
+letter check disagreeing with the blind typings, which makes it a confirmation and not yet a filter: the
+places came from a list of two-reader agreements, so a high rate was to be expected.  What it adds is the kind
+of evidence: no formula before the judge, no letter before the locator.
+`notes/transcription_doubts.md` has the five places in the new section; the report has stage 8e extended.
+Published as text: `annotations/letter_locate/h78_*`, `annotations/letter_check/h78_xy`, `h78_abc`.
+*Open from this.*  Page 51 row 27 (a or u, six places): no labelled u near it.  A test where the check could
+come out against a list: letters the tables' formulas leave open (`letters_open`), or rows where the two blind
+typings differ from each other.  A dropped digit in a coordinate should be caught by the reader of the hand-in
+(a y outside the strip); not built.

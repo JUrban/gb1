@@ -50,7 +50,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
 | Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  With a status of their own for the seven lines of 1927 whose refereed proof covers less than the line (H74), still *tested only* or *not checked*: none in 1929/30, 6 in 1927 (5 after H75), 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b, H74 |
 | Can one more reader settle the two lines the sweep left unknown? | One of the two.  The line no reader had reached: an Opus reader proves it by hand, a Sonnet referee lets the proof stand with a gap and says it covers the page's statement in part, so the line is entered as *proved in a narrower form*.  The item two models had decided two ways went to a *decider* (one Opus reader with both answers and both referees' reports, told to find where they part): its word is *not reached*; it sides with neither and places the parting in the statement each answer took to be claimed, not in the ink or in a computation.  The line keeps its status and no further reader is put on it.  Of 727 lines, 6 are still *tested only* or *not checked*. | H75 |
-| Can the blind letter check run without a person placing the letters? | Yes, on the two pages where a person had placed them.  Two locators who see the typed row with every variable letter blanked, and numbered boxes on the ink, name all 39 hand-placed centres (25 on a page of struck rows, 14 on a page run once) and agree with each other; no agreed place is wrong.  The first check on located places: at a row where the transcription and another reader's image reading differ in the order of two letters, both judges name 5 of 5 hidden controls and read the order the transcription does not have. | H76, H77 |
+| Can the blind letter check run without a person placing the letters? | Yes, on the two pages where a person had placed them.  Two locators who see the typed row with every variable letter blanked, and numbered boxes on the ink, name all 39 hand-placed centres (25 on a page of struck rows, 14 on a page run once) and agree with each other; no agreed place is wrong.  The first check on located places: at a row where the transcription and another reader's image reading differ in the order of two letters, both judges name 5 of 5 hidden controls and read the order the transcription does not have.  Then the four other doubts of the blind typings that turn on single letters (five letters, three pages; examples from other pages of the hand): both judges read all five against the transcription, every hidden control right (12 a model). | H76, H77, H78 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
@@ -1017,6 +1017,25 @@ judge names 5 of 5 controls; both read the two letters asked as y, x (certainty 
 converse.  The doubt stood on the list already, from two blind typings of the row (26 December); it now
 rests on three routes that share nothing but the photograph.  Two runs, 67,376 tokens.
 
+*The other letter-level doubts of the two blind typings (H78).*  Of the 45 places where two blind readers of
+a row photograph typed the same formula against the transcription, six differ from it in variable letters
+alone.  One is the row above.  One (page 51: a or u, six times) has no labelled example of the rival letter
+near it and was left out.  The four others (pages 60 twice, 66 and 118; five letters) went through the chain
+with nobody placing anything.  Three locator folders, two locators each: 16 transcribed rows on five pages, 63
+blanks, several of them single letters in lines of shorthand words; the two agree on 61, on every letter
+asked, and the two misses are one locator's dropped digit in a coordinate.  Two packets for the judges, with
+examples from other pages of the hand where a page has too few (a general brief for any set of letters,
+`config/letter_judge_any.md`; which place is shown, hidden or asked is made by rule, `letter_locate.py uses`):
+x-y with 9 shown, 5 hidden, 3 asked, and a-b-c with 14 shown, 7 hidden, 2 asked.  Each judge names every
+hidden control, 12 a model.  At all five letters both judges read the letter of the two blind typings and not
+the transcription's: four with certainty 92 to 99; the fifth, which the list had as written over and not
+decided, with 62 and 60, both saying that one letter lies over another and naming the one on top.  Ten runs,
+473,962 tokens.  With H77: seven letters in five rows of four pages, all against the typing; 17 hidden
+controls a model, all right.  *What this is.*  The same family of models has read the same photographs a
+third way and agrees with itself where it differed from the transcriber; it is no human reading.  But the
+three ways share no step: one types the whole row, one sees no letter, one sees no formula.  The five places
+stand in `notes/transcription_doubts.md` with this evidence.
+
 ### Stage 8f: laid down, or claimed?  (H73)
 
 *Asked.*  After the sweep 43 lines of the three tables were still *stated, tested only* or *not checked*; of
@@ -1224,6 +1243,8 @@ Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 reader
 
 Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.  H70 on 1934: `claude-sonnet-5-6` 13 readers, 997,712; `claude-opus-5-6` 11 referees, 929,686.  H73 and H73b, eight blind referees: `claude-opus-5-6` 224,387, `claude-sonnet-5-6` 229,263.
 
+Not in the table (27 December, H78, four more letter-level doubts): `claude-opus-5-6` 3 locators, 160,059 tokens, 2 judges, 69,616; `claude-sonnet-5-6` 3 locators, 175,110, 2 judges, 69,177.
+
 Not in the table (27 December, H76 and H77, placing letters and the first letter check on located places): `claude-opus-5-6` 2 locators, 111,288 tokens, 1 judge, 33,788; `claude-sonnet-5-6` 2 locators, 119,343, 1 judge, 33,588.
 
 Not in the table (27 December, H75, the line not reached and the decider): `claude-opus-5-6` 2 readers, 218,836 tokens; `claude-sonnet-5-6` 1 referee, 73,245.
@@ -1392,10 +1413,10 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * `annotations/scholar_loop/ms2930/laid_down/`, `ms1927/laid_down/`: stage 8f, the lines as the referees got
   them, both referees' answers, `key.tsv`, the counts, and the table with the new status
   (`results_amended.tsv`; export: `scripts/scholar_publish_noproof.py`).
-* `annotations/letter_locate/p122/`, `p123/`: the skeletons, both locators' places, the marks and the scores of H76, with the truth file; `annotations/letter_check/p123_r10/`: the first letter check on located places (H77).
+* `annotations/letter_locate/p122/`, `p123/`: the skeletons, both locators' places, the marks and the scores of H76, with the truth file; `annotations/letter_check/p123_r10/`: the first letter check on located places (H77); `annotations/letter_locate/h78_*/` and `annotations/letter_check/h78_xy/`, `h78_abc/`: the same for H78.
 * `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
-* `notes/NOTEBOOK.md`, entries H35 to H77: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H78: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next
 
@@ -1416,7 +1437,9 @@ Not prepared, in the order I would take them (each needs its registration first)
    their matched trial (does the conclusion of the row before pull the letter?), letters as pictures only.
    The program exists since their note 83 (`letters_open` in the checker); what it can and cannot name is
    in the section on stage 8e.  Since H76 the letters need no hand to place them, so the check can be run
-   wherever a list names rows; the next list is the letter-level doubts of the two blind typings.
+   wherever a list names rows.  The letter-level doubts of the two blind typings are through it (H78); the
+   next list would be the letters the tables' formulas leave open (`letters_open`), which needs the typed row
+   of each formula, and page 51 needs a labelled u from somewhere.
 2. *A column for a corrected statement* in the table of stage 7, so that the eight lines of 1927 proved in
    a narrower form say what was proved and not only where to read it; and the column "what the page does" of
    stage 8f for all lines, not for 58.
