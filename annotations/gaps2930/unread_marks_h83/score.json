@@ -1,0 +1,244 @@
+{
+ "readers": {
+  "opus": {
+   "answers": 21,
+   "controls": 8,
+   "controls_right": 8,
+   "controls_missed": [],
+   "typed": 20,
+   "nothing": 1,
+   "cannot_read": 0
+  },
+  "sonnet": {
+   "answers": 21,
+   "controls": 8,
+   "controls_right": 8,
+   "controls_missed": [],
+   "typed": 21,
+   "nothing": 0,
+   "cannot_read": 0
+  }
+ },
+ "asked": [
+  {
+   "name": "p018_l16",
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{F}$",
+     "certainty": "90"
+    },
+    "sonnet": {
+     "answer": "$\\mathfrak{F}$",
+     "certainty": "70"
+    }
+   },
+   "readers_alike": true,
+   "loop": "$\\mathfrak{F}$",
+   "as_the_loop": [
+    "opus",
+    "sonnet"
+   ]
+  },
+  {
+   "name": "p019_l12",
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{G}$",
+     "certainty": "70"
+    },
+    "sonnet": {
+     "answer": "$\\{ (\\mathfrak{C} \\to (\\mathfrak{F} \\to \\mathfrak{C})) \\to (\\mathfrak{F} \\to \\mathfrak{C}) \\} \\to (\\mathfrak{U} \\to \\mathfrak{C})$",
+     "certainty": "65"
+    }
+   },
+   "readers_alike": false,
+   "loop": "$\\mathfrak{G}$",
+   "as_the_loop": [
+    "opus"
+   ]
+  },
+  {
+   "name": "p028_l06",
+   "answers": {
+    "opus": {
+     "answer": "$I$",
+     "certainty": "85"
+    },
+    "sonnet": {
+     "answer": "$S I$",
+     "certainty": "60"
+    }
+   },
+   "readers_alike": false,
+   "loop": "S I.",
+   "as_the_loop": [
+    "sonnet"
+   ]
+  },
+  {
+   "name": "p028_l17",
+   "answers": {
+    "opus": {
+     "answer": "$A \\lor B \\to A \\circ B$",
+     "certainty": "40"
+    },
+    "sonnet": {
+     "answer": "$A \\lor B \\to A \\circ B$",
+     "certainty": "40"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p029_l07",
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "55"
+    },
+    "sonnet": {
+     "answer": "$\\xi$",
+     "certainty": "55"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p046_l12",
+   "answers": {
+    "opus": {
+     "answer": "$a \\mid e$",
+     "certainty": "50"
+    },
+    "sonnet": {
+     "answer": "$a \\mid e$ $i \\mid o$",
+     "certainty": "50"
+    }
+   },
+   "readers_alike": false,
+   "loop": "$a \\mid e$",
+   "as_the_loop": [
+    "opus"
+   ]
+  },
+  {
+   "name": "p047_l07",
+   "answers": {
+    "opus": {
+     "answer": "$P$",
+     "certainty": "92"
+    },
+    "sonnet": {
+     "answer": "$P$",
+     "certainty": "95"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p047_l19",
+   "answers": {
+    "opus": {
+     "answer": "$+(A \\& M)$",
+     "certainty": "35"
+    },
+    "sonnet": {
+     "answer": "$A \\lor M$ $B \\lor M$",
+     "certainty": "35"
+    }
+   },
+   "readers_alike": false,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p047_l20",
+   "answers": {
+    "opus": {
+     "answer": "$A \\lor M \\ B \\lor M$",
+     "certainty": "50"
+    },
+    "sonnet": {
+     "answer": "$A \\lor M$ $B \\lor M$",
+     "certainty": "35"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p049_l20",
+   "answers": {
+    "opus": {
+     "answer": "$III$",
+     "certainty": "75"
+    },
+    "sonnet": {
+     "answer": "$III$",
+     "certainty": "45"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p049_l28",
+   "answers": {
+    "opus": {
+     "answer": "$+(M \\& P) \\ +(M \\& \\overline{P})$",
+     "certainty": "50"
+    },
+    "sonnet": {
+     "answer": "$+ (M \\& P)$ $+ (M \\& \\overline{P})$",
+     "certainty": "40"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  },
+  {
+   "name": "p066_l24",
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{B}^*(a)$",
+     "certainty": "88"
+    },
+    "sonnet": {
+     "answer": "$\\mathfrak{B}^* (a)$",
+     "certainty": "85"
+    }
+   },
+   "readers_alike": true,
+   "loop": "$\\mathfrak{B}^*(a)$",
+   "as_the_loop": [
+    "opus",
+    "sonnet"
+   ]
+  },
+  {
+   "name": "p094_l04",
+   "answers": {
+    "opus": {
+     "answer": "$a$",
+     "certainty": "45"
+    },
+    "sonnet": {
+     "answer": "$a$",
+     "certainty": "30"
+    }
+   },
+   "readers_alike": true,
+   "loop": null,
+   "as_the_loop": []
+  }
+ ]
+}

@@ -4,6 +4,7 @@
     python scripts/loop_marks.py [OUT.json]                      the loop's readings at unread marks, from the published ledgers
     python scripts/loop_marks.py packet DEST [--readers opus,sonnet --controls 8 --seed 83]    folders for readers who type what stands at a mark
     python scripts/loop_marks.py score DEST                      hidden controls and the answers at the unread marks
+    python scripts/loop_marks.py publish DEST                    what the edition prints at each mark -> annotations/gaps2930/unread_marks_blind.json, text files beside it
 
 Reads the published files only: annotations/gaps2930/pNNN.json (rows with `marks_left`) and the ledgers of the
 scholar loop, annotations/scholar_loop/ms2930/ledger/cNN/{ledger.tsv, pageNNN/changes.tsv}.  A reading is taken where a
@@ -190,13 +191,91 @@ def cmd_score(a):
     json.dump(score, open(f"{a.dest}/score.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 
+MODELS = {"opus": "claude-opus-5-6", "sonnet": "claude-sonnet-5-6"}
+
+
+def within(run, seq):
+    """Is `run` a contiguous part of `seq` (tuples of signs)?"""
+    return any(tuple(seq[i:i + len(run)]) == tuple(run) for i in range(len(seq) - len(run) + 1))
+
+
+def decide(answers, loop, near, counting):
+    """What the edition does at an unread mark after the round.  answers {reader: answer}; loop: what a reader of the
+    scholar loop read there with the ink, or None; near: for the row itself, the row above and the row below, the signs
+    of the formulas the edition has typed there, in order (one tuple a row); counting: the readers who passed the
+    hidden controls.  -> (decision, what is printed at the mark or None, why).
+    A mark the loop read: printed if all counting readers (two or more) typed the same, doubtful if one did.  Another
+    mark: doubtful if all typed the same, unless that is a run of four or more signs the edition already has in the
+    same or a neighbouring row (the readers typed that row's ink)."""
+    typed = {n: norm(answers.get(n) or "nothing") for n in counting}
+    typed = {n: v for n, v in typed.items() if isinstance(v, tuple) and v}
+    if loop:
+        same = sorted(n for n, v in typed.items() if v == norm(loop))
+        text = loop if loop.startswith("$") else loop.strip().rstrip(".").strip()
+        if len(counting) >= 2 and len(same) == len(counting):
+            return "printed", text, "both readers typed what the reader of the loop read"
+        if same:
+            return "printed as doubtful", f"[{text}?]", "one of the two readers typed what the reader of the loop read"
+        return "the mark stays", None, "neither reader typed what the reader of the loop read"
+    if len(counting) >= 2 and len(typed) == len(counting) and len(set(typed.values())) == 1:
+        run = next(iter(typed.values()))
+        if len(run) >= 4 and any(within(run, seq) for seq in near):
+            return "the mark stays", None, "both readers typed a formula that the edition already has in this row or in the row above or below"
+        return "printed as doubtful", f"[{answers[sorted(counting)[0]].strip()}?]", "both readers typed it; no reader who had the argument has read this mark"
+    return "the mark stays", None, "the two readers did not type the same"
+
+
+def cmd_publish(a):
+    """publish DEST: the round's outcome for the edition (annotations/gaps2930/unread_marks_blind.json) and its text
+    files (no pictures) under annotations/gaps2930/unread_marks_NAME/."""
+    host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
+    names = {x["name"] for x in host["places"]}; readers = sorted(score["readers"])
+    counting = [n for n in readers if score["readers"][n]["controls_right"] >= a.min_controls]
+    ans = {n: read_answers(f"{a.dest}/{n}/answers.tsv", names) for n in readers}
+    loop = {(x["page"], x["row"]): x for x in json.load(open(f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json", encoding="utf-8"))["readings"]}
+    marks = []; tally = {}
+    for x in host["places"]:
+        if x["kind"] != "asked":
+            continue
+        rows = json.load(open(f"{HERE}/annotations/gaps2930/p{x['page']:03d}.json", encoding="utf-8"))["rows"]
+        near = [sum((norm(f) for f in re.findall(r"\$[^$]*\$", rows[k]["text"])), ()) for k in (f"{x['row'] + d:02d}" for d in (-1, 0, 1)) if k in rows]
+        lp = loop.get((x["page"], x["row"]))
+        decision, printed, why = decide({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, near, counting)
+        tally[decision] = tally.get(decision, 0) + 1
+        marks.append(dict(page=x["page"], row=x["row"], loop=dict(reading=lp["reading"], certainty=lp["certainty"], ledger=lp["ledger"]) if lp else None,
+                          answers={n: dict(zip(("answer", "certainty", "note"), ans[n].get(x["name"], ("", "", "")))) for n in readers},
+                          decision=decision, printed=printed, why=why))
+    name = os.path.basename(os.path.normpath(a.dest)); pub = f"{HERE}/annotations/gaps2930/unread_marks_{name}"
+    for n in readers:
+        os.makedirs(f"{pub}/{n}", exist_ok=True)
+        for fn in ("answers.tsv", "done.txt"):
+            shutil.copy(f"{a.dest}/{n}/{fn}", f"{pub}/{n}/{fn}")
+    shutil.copy(f"{a.dest}/{readers[0]}/rows.md", f"{pub}/rows.md"); shutil.copy(f"{a.dest}/score.json", f"{pub}/score.json")
+    json.dump(dict(what="which rows were asked and which were hidden controls, with the formula the edition has at a control's mark (kept from the readers during the round)",
+                   seed=host["seed"], places=[dict(name=x["name"], kind=x["kind"], key=x["key"]) for x in host["places"]]), open(f"{pub}/places.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    out = dict(what="The formula marks that the second pass of the edition of 1929/30 left unread, as two readers typed them who had the row as printed with its mark and the "
+                    "photograph of the row, and neither the argument nor the reading of the scholar loop; with what the edition prints at each mark.",
+               written_by="scripts/loop_marks.py publish", notebook=a.notebook, brief="config/unread_mark.md", files=os.path.relpath(pub, HERE),
+               readers={n: MODELS.get(n, n) for n in readers}, counting=counting,
+               controls={n: [score["readers"][n]["controls_right"], score["readers"][n]["controls"]] for n in readers},
+               rule="A mark that a reader of the scholar loop read with the ink (annotations/scholar_loop/ms2930/unread_marks.json): printed as that reader read it if both "
+                    "readers typed the same, as doubtful if one did.  Another mark: printed as doubtful if both typed the same, unless what they typed is a run of four or "
+                    "more signs that the edition already has in the same row or in the row above or below.  Otherwise the mark stays.", marks=marks)
+    json.dump(out, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(f"marks: {len(marks)}; " + ", ".join(f"{k}: {v}" for k, v in sorted(tally.items())) + f"; counting readers: {', '.join(counting)} -> {os.path.relpath(a.out, HERE)}, {os.path.relpath(pub, HERE)}/")
+    for m in marks:
+        print(f"  p{m['page']:03d} l{m['row']:02d}: {m['decision']}" + (f" {m['printed']}" if m["printed"] else "") + f" ({m['why']})")
+
+
 def main():
     import argparse
-    if len(sys.argv) > 1 and sys.argv[1] in ("packet", "score"):
+    if len(sys.argv) > 1 and sys.argv[1] in ("packet", "score", "publish"):
         ap = argparse.ArgumentParser(); sub = ap.add_subparsers()
         p = sub.add_parser("packet"); p.add_argument("dest"); p.add_argument("--readers", default="opus,sonnet"); p.add_argument("--controls", type=int, default=8)
         p.add_argument("--seed", type=int, default=83); p.add_argument("--above", type=int, default=120); p.add_argument("--below", type=int, default=120); p.set_defaults(f=cmd_packet)
         p = sub.add_parser("score"); p.add_argument("dest"); p.set_defaults(f=cmd_score)
+        p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--out", default=f"{HERE}/annotations/gaps2930/unread_marks_blind.json")
+        p.add_argument("--min-controls", type=int, default=6); p.add_argument("--notebook", default="H83"); p.set_defaults(f=cmd_publish)
         a = ap.parse_args(); return a.f(a)
     pages, ledgers, changes = load(); got = readings(pages, ledgers, changes)
     out = sys.argv[1] if len(sys.argv) > 1 else f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json"

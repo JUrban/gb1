@@ -1121,6 +1121,26 @@ local); it waits for a reader who has not seen the answers.  Not yet within reac
 changes of German and Greek letters, indices and bars (table lines R028, R044, R045, R078, R089, R097, R156,
 R169).
 
+*The marks our own second pass left unread (H83).*  The loop also corrects our own layer.  The edition of the
+rows without transcription had 13 formula marks that nobody had typed, on 9 pages.  A ledger reader, who knew
+the argument and went to the ink, had read five of them (`annotations/scholar_loop/ms2930/unread_marks.json`,
+made from the published ledgers by `scripts/loop_marks.py`).  All 13 then went before two readers (Opus,
+Sonnet), each alone, who had the row as printed with its mark and the photograph of the row, no ledger and no
+argument (brief `config/unread_mark.md`), with 8 hidden controls among them: rows of the same pages with a
+typed formula of one to six signs taken out.  Each reader typed all 8 controls as the edition has them.  Of
+the five marks the loop had read, both readers typed the loop's reading at two (a German F on page 18, a
+German B with star and argument in an insertion on page 66): these are now printed.  At the other three one
+reader typed it and the other went wrong in a way its note shows (the formula of the row above; the first
+letter of a name taken for the shorthand word before it; a whole small table of which the row is the upper
+line): these are printed as doubtful.  So no reading of the loop at a mark was contradicted, and every one was
+typed by a reader who did not know why it should stand there.  Of the eight marks the loop had not read, both
+typed the same at six; three of the six are, sign for sign, a formula the edition already has in the row above
+or below, so the readers typed the neighbour's ink and the mark stays (a rule added after the answers were in,
+on the cautious side; both readers had said of one pair of rows that they could not tell the two marks apart).
+Three are printed as doubtful.  Five marks stay.  Cost: 253,849 tokens for the two readers.  What the next
+packet should change: give the typed rows above and below, so that a reader can see which ink is already
+accounted for.
+
 ### Stage 8f: laid down, or claimed?  (H73)
 
 *Asked.*  After the sweep 43 lines of the three tables were still *stated, tested only* or *not checked*; of
@@ -1241,6 +1261,9 @@ python scripts/scholar_publish_sweep.py SWEEP DEST --manuscript MS --entry H70 -
 scholar_loop.py decide SWEEP SREF SWEEP2 SREF2 DEC --a READER --b READER    # H75: one reader decides between two opposite answers to an item (scholar_next.md + scholar_decide.md)
 scholar_loop.py mergeamend TABLE LATER.tsv[,LATER2.tsv] OUT                 # statuses of a later round into the latest table; changes open lines only
 python scripts/loop_marks.py                                           # what ledger readers read at formula marks the edition left unread -> annotations/scholar_loop/ms2930/unread_marks.json (block G of the edition)
+python scripts/loop_marks.py packet data/unread_marks/NAME            # every unread mark and hidden controls, a folder a reader (brief config/unread_mark.md); pictures stay local
+python scripts/loop_marks.py score data/unread_marks/NAME             # hidden controls; the answers at the marks
+python scripts/loop_marks.py publish data/unread_marks/NAME           # what the edition prints at each mark -> annotations/gaps2930/unread_marks_blind.json; then build the pages
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
 python scripts/letter_locate.py build PAGES.json LOC --locators opus,sonnet ; python scripts/letter_locate.py score LOC [--truth TRUTH.json]   # two locators (brief config/letter_locate.md)
 #   a page of PAGES.json: page, image, lines, text, rows; optional "capitals": true, "signs": {"\\&": "&", "\\lor": "∨", "0": "0"}, "texts": {row: text with ⟦c⟧ for a place named by hand}
@@ -1524,11 +1547,13 @@ The two judges are the evidence and stay two.
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
 * `annotations/scholar_loop/ms2930/unread_marks.json` (`scripts/loop_marks.py`, from the published ledgers):
   the formula marks that the edition's second pass left unread and a ledger reader read with the ink, 5 of the
-  13 marks left in the edition (pages 18, 19, 28, 46, 66).  The edition lists them in block G of the page as
-  proposals with the reader's certainty; the mark stays in the row, since no blind reader has typed the sign.
+  13 marks left in the edition (pages 18, 19, 28, 46, 66).  `annotations/gaps2930/unread_marks_blind.json`
+  (`scripts/loop_marks.py publish`; text files of the round in `annotations/gaps2930/unread_marks_h83/`): what
+  two readers without the argument typed at all 13 marks, and what the edition prints at each (2 printed, 6
+  as doubtful, 5 marks stay).  Block G of the nine pages lists every reader's answer.
   The edition's pages also show the blind letter findings of stage 8e at the head of block D, beside the
   unchanged transcription (14 rows on 10 pages; `ink_checks` in `src/edition/build.py`).
-* `notes/NOTEBOOK.md`, entries H35 to H82: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H83: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next
 

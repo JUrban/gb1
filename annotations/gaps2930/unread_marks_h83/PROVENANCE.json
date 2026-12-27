@@ -1,0 +1,39 @@
+{
+ "registered_and_reported": "H83",
+ "notebook": "notes/NOTEBOOK.md",
+ "harness": "Claude Code sub-agents, one folder each, no network",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 118963,
+   "tool_calls": 61
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 134886,
+   "tool_calls": 67
+  }
+ },
+ "pipeline": "unread formula marks before readers without the argument (scripts/loop_marks.py packet, score, publish)",
+ "brief": "config/unread_mark.md",
+ "readers_had": "the brief; for each of 21 rows the row as the edition prints it with one mark, an overview of the page's width with the row's band marked, four tiles enlarged twice (the row with 120 pixels above and below); two notation sheets.  No other row of the page, no ledger, no reading of the scholar loop",
+ "rows": {
+  "asked": 13,
+  "hidden_controls": 8,
+  "pages": [
+   "p018",
+   "p019",
+   "p028",
+   "p029",
+   "p046",
+   "p047",
+   "p049",
+   "p066",
+   "p094"
+  ]
+ },
+ "compared_with": "annotations/scholar_loop/ms2930/unread_marks.json (what a ledger reader of the scholar loop, claude-opus-5-6, read at five of the marks with the ink)",
+ "outcome": "annotations/gaps2930/unread_marks_blind.json",
+ "pictures": "not in Git; rebuilt by: python scripts/loop_marks.py packet DEST --readers opus,sonnet --controls 8 --seed 83",
+ "note": "the rule that leaves a mark where both readers typed a formula of a neighbouring row was added after the answers were in"
+}

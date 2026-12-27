@@ -1,0 +1,111 @@
+{
+ "what": "which rows were asked and which were hidden controls, with the formula the edition has at a control's mark (kept from the readers during the round)",
+ "seed": 83,
+ "places": [
+  {
+   "name": "p018_l16",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p018_l18",
+   "kind": "control",
+   "key": "$\\mathfrak{A} \\to \\mathfrak{B}$"
+  },
+  {
+   "name": "p019_l12",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p019_l15",
+   "kind": "control",
+   "key": "$\\mathfrak{U} \\to \\mathfrak{C}$"
+  },
+  {
+   "name": "p019_l20",
+   "kind": "control",
+   "key": "$\\mathfrak{G}$"
+  },
+  {
+   "name": "p028_l06",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p028_l07",
+   "kind": "control",
+   "key": "$A \\to B$"
+  },
+  {
+   "name": "p028_l16",
+   "kind": "control",
+   "key": "$\\lor$"
+  },
+  {
+   "name": "p028_l17",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p029_l07",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p046_l12",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p047_l07",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p047_l19",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p047_l20",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p049_l07",
+   "kind": "control",
+   "key": "$P$"
+  },
+  {
+   "name": "p049_l20",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p049_l27",
+   "kind": "control",
+   "key": "$P$"
+  },
+  {
+   "name": "p049_l28",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p066_l24",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p094_l04",
+   "kind": "asked",
+   "key": null
+  },
+  {
+   "name": "p094_l21",
+   "kind": "control",
+   "key": "$x$"
+  }
+ ]
+}

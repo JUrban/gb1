@@ -1,0 +1,1 @@
+typed: 21, nothing: 0, cannot read: 0

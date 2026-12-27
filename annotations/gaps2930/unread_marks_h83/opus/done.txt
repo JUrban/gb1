@@ -1,0 +1,1 @@
+typed something: 20 rows; nothing: 1; cannot read: 0

@@ -356,7 +356,67 @@ def second_pass(page: int, sub: str):
     if j.get("words_from") != sub:
         return None
     j["rows"] = {int(k): v for k, v in j["rows"].items()}
+    apply_marks(j["rows"], marks_read(page)[1])
     return j
+
+
+_MARKS = None
+
+
+def marks_read(page: int, path: str | None = None):
+    """annotations/gaps2930/unread_marks_blind.json (scripts/loop_marks.py publish): the formula marks that the second
+    pass left unread, as two readers without the argument typed them, with what is printed at each.
+    -> (the file without its marks, the marks of the page)."""
+    global _MARKS
+    if _MARKS is None or path:
+        f = path or f"{ROOT}/annotations/gaps2930/unread_marks_blind.json"
+        got = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else dict(marks=[])
+        if path:
+            return {k: v for k, v in got.items() if k != "marks"}, [m for m in got["marks"] if m["page"] == page]
+        _MARKS = got
+    return {k: v for k, v in _MARKS.items() if k != "marks"}, [m for m in _MARKS["marks"] if m["page"] == page]
+
+
+def apply_marks(rows: dict, marks: list) -> int:
+    """Put what a later round read at an unread mark into the row's text.  Only a row with exactly one mark is touched.
+    The second pass's own counts of the row stay as they are; `marks_read_later` says that the mark now carries a
+    reading.  A formula printed without doubt also goes to the row's formulas for the translation, if they can be
+    counted off one to one.  -> how many marks were filled."""
+    n = 0
+    for m in marks:
+        r = rows.get(m["row"])
+        if not r or not m.get("printed") or r["text"].count("¤") != 1 or r.get("marks_left") != 1:
+            continue
+        items = re.findall(r"\$[^$]*\$|¤", r["text"]); at = r.get("at_marks")
+        if m["decision"] == "printed" and at and len(at) == len(items) and at[items.index("¤")] is None:
+            r["at_marks"] = [m["printed"] if k == items.index("¤") else f for k, f in enumerate(at)]
+        r["text"] = re.sub(r"¤(<sup>\?</sup>)?", lambda _: m["printed"], r["text"]); r["marks_read_later"] = 1; n += 1
+    return n
+
+
+def mark_lines(page: int, path: str | None = None) -> list:
+    """Lines for block G: the marks of the page that the second pass left unread, what each reader typed there and what
+    the row above now prints."""
+    head, marks = marks_read(page, path)
+    if not marks:
+        return []
+    cell = lambda t: str(t or "").replace("|", "/").replace("\n", " ").strip()
+    names = sorted(head.get("readers") or {}); ctl = head.get("controls") or {}
+    ans = lambda m, n: (lambda a: f"{cell(a.get('answer')) or '-'}" + (f" ({cell(a.get('certainty'))})" if a.get("certainty") else ""))(m["answers"].get(n) or {})
+    out = [f"**The formula mark{'s' if len(marks) != 1 else ''} the second pass left unread, before two readers who did not know the argument** "
+           f"(`annotations/gaps2930/unread_marks_blind.json`; notebook {head.get('notebook', '')}).  Two readers ({', '.join(head['readers'][n] for n in names)}), each alone, got the row as the "
+           "second pass printed it, with its mark, and the photograph of the row; they had no ledger and no argument, and typed what stands at the mark.  Among their rows "
+           "were hidden controls, rows of the same pages with a typed formula taken out: "
+           + "; ".join(f"{head['readers'][n]} typed {ctl[n][0]} of {ctl[n][1]} as the edition has them" for n in names if n in ctl) + ".  "
+           "A mark that a reader of the scholar loop had read with the ink (`annotations/scholar_loop/ms2930/unread_marks.json`; `reports/scholar_loop.md`, stage 6) is printed "
+           "as that reader read it if both typed the same, and as doubtful (`[…?]`) if one did.  Another mark is printed as doubtful if both typed the same, unless what they "
+           "typed is a formula the edition already has in the same row or in the row above or below.  Otherwise the mark stays.\n",
+           "| row | reader of the scholar loop | " + " | ".join(head["readers"][n] for n in names) + " | now printed at the mark | why |", "|---|---|" + "---|" * len(names) + "---|---|"]
+    for m in marks:
+        lp = m.get("loop")
+        out.append(f"| l{m['row']:02d} | " + (f"{cell(lp['reading'])} ({lp['certainty']}; ledger {cell(lp['ledger'])})" if lp else "not read") + " | "
+                   + " | ".join(ans(m, n) for n in names) + f" | {cell(m['printed']) if m.get('printed') else 'the mark `¤`'} | {cell(m['why'])} |")
+    return out + [""]
 
 
 _TF = None
@@ -541,13 +601,16 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         c = sp.get("counts") or {}
         nf = sum(r["formulas"] for r in sp_rows.values()); nd = sum(r["doubtful_formulas"] for r in sp_rows.values())
         nm = sum(r["marks_left"] for r in sp_rows.values())
+        nl = sum(r.get("marks_read_later", 0) for r in sp_rows.values())
         G.append(f"**Second pass against the photograph** (`reports/gaps2930.md`, `annotations/gaps2930/`).  {len(sp_rows)} row{'s' if len(sp_rows) != 1 else ''} of this page "
                  "without transcription "
                  f"{'are' if len(sp_rows) != 1 else 'is'} shown above as read in a second pass.  A reader went through all rows without transcription with the enlarged photograph of each row, "
                  "the notation sheets and the expert's transcription of the other rows of the page as context, and typed every formula; a "
                  f"second reader typed the formulas again without seeing the first.  {nf} formulas typed, {nd} of them printed `[$…$?]` "
                  "because the first reader was unsure or the second typed a formula of four or more symbols otherwise"
-                 + (f"; {nm} formula mark{'s' if nm != 1 else ''} left unread" if nm else "") + ".  Nobody has checked these rows against the manuscript.\n")
+                 + (f"; {nm} formula mark{'s' if nm != 1 else ''} left unread" if nm else "")
+                 + (f" ({nl} of them {'carries' if nl == 1 else 'carry'} a reading from a later round, below)" if nm and nl else "")
+                 + ".  Nobody has checked these rows against the manuscript.\n")
         if sp.get("starting_text") != sp.get("words_from"):
             G.append("The words of the rows with shorthand are the reading of the table above, unchanged.  The first reader of this pass worked "
                      "from an older machine reading of these rows and did not see the words printed here; the formulas were put at the formula "
@@ -568,7 +631,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         G += sp.get("second") or []
         G += sp.get("third") or []
         G += sp.get("scholar") or []
-        G += loop_marks(page)
+        G += mark_lines(page) or loop_marks(page)
     # evidence for the expert transcription
     n_w = n_1 = 0
     weak = []

@@ -19244,3 +19244,45 @@ the same by at least one reader; the name at the end of page 28 row 6 and the Ge
 plain, the two that stand in insertions (page 19 row 12, page 66 row 24) are where I expect a miss.  Of the
 other eight, at most three typed alike by both.
 About 0.2 million tokens, two agents.
+
+## H83 result: eight of the thirteen unread marks now carry a reading (27 Dec 2026, 05:33 UTC)
+
+Two runs, 253,849 tokens (Opus 118,963 in 61 tool calls, Sonnet 134,886 in 67); both tool logs: no path
+outside the reader's folder.  Folder `data/unread_marks/h83` (pictures local); text files published under
+`annotations/gaps2930/unread_marks_h83/`, outcome `annotations/gaps2930/unread_marks_blind.json`.
+*Controls.*  Each reader typed 8 of 8 hidden controls as the edition has them; both count.
+*The five marks the loop had read.*  Typed as the loop read them by both: page 18 l16 (German F; 90, 70) and
+page 66 l24 (German B with star and argument, in the insertion below the line; 88, 85).  By one: page 19 l12
+(Opus the German G in the insertion, 70; Sonnet typed the braced formula of the row above), page 28 l06
+(Sonnet "S I", 60; Opus typed the I alone, 85, taking the S for the abbreviation of the word before the mark),
+page 46 l12 (Opus a and e beside the stroke, 50; Sonnet the whole small table of a, e, i, o, of which the row
+is the upper line).  None of the five was typed by neither.
+*The eight the loop had not read.*  Alike from both at six: page 47 l07 (a P written above a struck letter;
+92, 95), page 49 l20 (a Roman three in the margin, overwritten; 75, 45), page 94 l04 (a small a; 45, 30), and
+three that are, sign for sign, a formula the edition already has in a neighbouring row (page 28 l17 the
+formula of l18; page 47 l20 that of l19; page 49 l28 the last two formulas of l29).  Not alike: page 29 l07
+(one reader a Greek xi, 55; the other sees the same zigzag and takes it for shorthand, 55), page 47 l19.
+*By the rule.*  Printed: 2.  Printed as doubtful: 6 (three of the loop's readings with one reader; three marks
+the loop had not read with both).  The mark stays: 5.
+*Departures.*  (1) The registered rule would have printed the three neighbour formulas as doubtful.  They are
+not printed: a rule added after the answers were in, `decide` in `scripts/loop_marks.py` (what both typed
+is a run of four or more signs the edition has in the same row or the row above or below).  Both readers had
+written that the bands of page 47 l19 and l20 are the same and that they could not tell the two marks apart.
+(2) The reading at page 28 l06 is a name, not a formula; it is printed as text.
+*Against the expectation.*  Controls: met.  The loop's five: at least three by one reader expected, five
+found, two of them by both.  I expected the misses at the two insertions; the insertion of page 66 was read by
+both, and the misses were of other kinds.  The other eight: at most three alike expected, six found, of which
+three are the neighbour's ink; so three stand, as expected, but for a reason I had not foreseen.
+*What it shows.*  (a) Where a reader with the argument says the ink shows a sign at a mark, a reader without
+the argument types the same sign: five of five by at least one of two.  The second pass had left these marks
+because a single letter or a name at a mark is unlike a formula, or stands in an insertion; knowing what must
+stand there is what found them.  (b) A flaw of the packet: the reader saw one typed row and a band that also
+holds the neighbours' ink, and had no way to know which ink is already typed.  The second pass gave its readers
+the other rows of the page; this packet should have given the rows above and below.  (c) Opus's note on page
+28 l06 is a reading of its own: the S may be the word before the mark.  The edition's typed word and the S are
+then one outline and not two.  Counting by eye on the overview I find as many outlines as typed items with the
+S and the I as the last one, which speaks for the loop's reading; I cannot read the outline before the S
+myself.  Left as doubtful.
+*In the edition.*  `second_pass` in `src/edition/machine.py` puts the readings into the row when a page is
+built (the files of the second pass are unchanged and its counts stay); block G lists the loop's reading, both
+readers' answers and what is printed.  Pages 18, 19, 28, 29, 46, 47, 49, 66, 94 rebuilt.  Tests: 351 pass.

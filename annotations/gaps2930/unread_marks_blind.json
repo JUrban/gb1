@@ -1,0 +1,308 @@
+{
+ "what": "The formula marks that the second pass of the edition of 1929/30 left unread, as two readers typed them who had the row as printed with its mark and the photograph of the row, and neither the argument nor the reading of the scholar loop; with what the edition prints at each mark.",
+ "written_by": "scripts/loop_marks.py publish",
+ "notebook": "H83",
+ "brief": "config/unread_mark.md",
+ "files": "annotations/gaps2930/unread_marks_h83",
+ "readers": {
+  "opus": "claude-opus-5-6",
+  "sonnet": "claude-sonnet-5-6"
+ },
+ "counting": [
+  "opus",
+  "sonnet"
+ ],
+ "controls": {
+  "opus": [
+   8,
+   8
+  ],
+  "sonnet": [
+   8,
+   8
+  ]
+ },
+ "rule": "A mark that a reader of the scholar loop read with the ink (annotations/scholar_loop/ms2930/unread_marks.json): printed as that reader read it if both readers typed the same, as doubtful if one did.  Another mark: printed as doubtful if both typed the same, unless what they typed is a run of four or more signs that the edition already has in the same row or in the row above or below.  Otherwise the mark stays.",
+ "marks": [
+  {
+   "page": 18,
+   "row": 16,
+   "loop": {
+    "reading": "$\\mathfrak{F}$",
+    "certainty": 97,
+    "ledger": "c05 L17"
+   },
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{F}$",
+     "certainty": "90",
+     "note": "(1515, 2380); German capital F with cross stroke, after \"in\", before \"die Formel\""
+    },
+    "sonnet": {
+     "answer": "$\\mathfrak{F}$",
+     "certainty": "70",
+     "note": "(1500, 2390) capital with crossbar after the short stroke read as \"in\", before the shorthand \"die Formel\""
+    }
+   },
+   "decision": "printed",
+   "printed": "$\\mathfrak{F}$",
+   "why": "both readers typed what the reader of the loop read"
+  },
+  {
+   "page": 19,
+   "row": 12,
+   "loop": {
+    "reading": "$\\mathfrak{G}$",
+    "certainty": 97,
+    "ledger": "c05 L31"
+   },
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{G}$",
+     "certainty": "70",
+     "note": "(625, 1755); in the insertion above the line, between \"sich aus\" and \"durch\"; tall loop with a looped descender, same sign as in p019_l20; read as German capital G"
+    },
+    "sonnet": {
+     "answer": "$\\{ (\\mathfrak{C} \\to (\\mathfrak{F} \\to \\mathfrak{C})) \\to (\\mathfrak{F} \\to \\mathfrak{C}) \\} \\to (\\mathfrak{U} \\to \\mathfrak{C})$",
+     "certainty": "65",
+     "note": "(250-1790, 1660) the braced formula line in the row band"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[$\\mathfrak{G}$?]",
+   "why": "one of the two readers typed what the reader of the loop read"
+  },
+  {
+   "page": 28,
+   "row": 6,
+   "loop": {
+    "reading": "S I.",
+    "certainty": 97,
+    "ledger": "c07 L63"
+   },
+   "answers": {
+    "opus": {
+     "answer": "$I$",
+     "certainty": "85",
+     "note": "(1510, 935); Roman numeral one with bars above and below; the S-shaped sign before it at (1440, 930) I take as the abbreviation for \"System\""
+    },
+    "sonnet": {
+     "answer": "$S I$",
+     "certainty": "60",
+     "note": "(1500, 935) S and Roman I with bars, at the end of the row"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[S I?]",
+   "why": "one of the two readers typed what the reader of the loop read"
+  },
+  {
+   "page": 28,
+   "row": 17,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$A \\lor B \\to A \\circ B$",
+     "certainty": "40",
+     "note": "(840-1520, 2390); formula of the row, left of the framed remark that holds the typed words; uncertain whether the mark means this or the single unread sign at (1690, 2350) at the start of the remark (a slanting stroke with two short bars at its foot, like a slanted E)"
+    },
+    "sonnet": {
+     "answer": "$A \\lor B \\to A \\circ B$",
+     "certainty": "40",
+     "note": "(900-1500, 2420) formula on the lower line of the band, before the boxed note"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "both readers typed a formula that the edition already has in this row or in the row above or below"
+  },
+  {
+   "page": 29,
+   "row": 7,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "nothing",
+     "certainty": "55",
+     "note": "(920, 815); before \"von 0\" stands a tall zigzag outline with a small curl at the foot, which I take as shorthand (it resembles a Greek xi); the rest of the row before it is shorthand too"
+    },
+    "sonnet": {
+     "answer": "$\\xi$",
+     "certainty": "55",
+     "note": "(900, 810) zigzag letter with a lower stroke, like xi"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "the two readers did not type the same"
+  },
+  {
+   "page": 46,
+   "row": 12,
+   "loop": {
+    "reading": "$a \\mid e$",
+    "certainty": 98,
+    "ledger": "c11 L51"
+   },
+   "answers": {
+    "opus": {
+     "answer": "$a \\mid e$",
+     "certainty": "50",
+     "note": "(1210-1430, 1420); upper line of a small cross table, a left and e right of the upright stroke, brace to the right and then the word; lower line of the table (y 1520) has i and o"
+    },
+    "sonnet": {
+     "answer": "$a \\mid e$ $i \\mid o$",
+     "certainty": "50",
+     "note": "(1200-1400, 1470) small table of a, e, i, o divided by a cross, left of the brace"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[$a \\mid e$?]",
+   "why": "one of the two readers typed what the reader of the loop read"
+  },
+  {
+   "page": 47,
+   "row": 7,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$P$",
+     "certainty": "92",
+     "note": "(690, 920); written above a letter that is crossed out (650, 1010)"
+    },
+    "sonnet": {
+     "answer": "$P$",
+     "certainty": "95",
+     "note": "(690, 940) P written above a struck-out M"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[$P$?]",
+   "why": "both readers typed it; no reader who had the argument has read this mark"
+  },
+  {
+   "page": 47,
+   "row": 19,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$+(A \\& M)$",
+     "certainty": "35",
+     "note": "(1480-1750, 2460); last formula before the closing bracket and the words at the right edge; a crossed-out sign stands before the plus; place uncertain because the row is a block of several lines"
+    },
+    "sonnet": {
+     "answer": "$A \\lor M$ $B \\lor M$",
+     "certainty": "35",
+     "note": "(200-400, 2420-2510) two stacked formulas at the start of the row"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "the two readers did not type the same"
+  },
+  {
+   "page": 47,
+   "row": 20,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$A \\lor M \\ B \\lor M$",
+     "certainty": "50",
+     "note": "(200-400, 2420 and 2500); two formulas one below the other at the left, before \"ist erfüllt\"; uncertain whether both or only the lower one is meant"
+    },
+    "sonnet": {
+     "answer": "$A \\lor M$ $B \\lor M$",
+     "certainty": "35",
+     "note": "(200-400, 2420-2510) two stacked formulas at the start of the row"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "both readers typed a formula that the edition already has in this row or in the row above or below"
+  },
+  {
+   "page": 49,
+   "row": 20,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$III$",
+     "certainty": "75",
+     "note": "(145, 1750); Roman numeral with bars above and below in the left margin, full stop follows; overwritten with further zigzag strokes, so the number is not quite certain"
+    },
+    "sonnet": {
+     "answer": "$III$",
+     "certainty": "45",
+     "note": "(150, 1750) Roman numeral with bars above and below, heavily overwritten, at the start of the row"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[$III$?]",
+   "why": "both readers typed it; no reader who had the argument has read this mark"
+  },
+  {
+   "page": 49,
+   "row": 28,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$+(M \\& P) \\ +(M \\& \\overline{P})$",
+     "certainty": "50",
+     "note": "(1260-1570 and 1680-1980, 2565); two formulas side by side just below the words, after the colon; nothing follows the colon on its own line; under each stands M -> S"
+    },
+    "sonnet": {
+     "answer": "$+ (M \\& P)$ $+ (M \\& \\overline{P})$",
+     "certainty": "40",
+     "note": "(1270-1980, 2570) the two formulas below the colon"
+    }
+   },
+   "decision": "the mark stays",
+   "printed": null,
+   "why": "both readers typed a formula that the edition already has in this row or in the row above or below"
+  },
+  {
+   "page": 66,
+   "row": 24,
+   "loop": {
+    "reading": "$\\mathfrak{B}^*(a)$",
+    "certainty": 92,
+    "ledger": "c16 L50"
+   },
+   "answers": {
+    "opus": {
+     "answer": "$\\mathfrak{B}^*(a)$",
+     "certainty": "88",
+     "note": "(760-900, 2580); in the insertion below the line, led in before \"Umbenennung\""
+    },
+    "sonnet": {
+     "answer": "$\\mathfrak{B}^* (a)$",
+     "certainty": "85",
+     "note": "(800, 2580) insertion below the line, led in by a caret stroke"
+    }
+   },
+   "decision": "printed",
+   "printed": "$\\mathfrak{B}^*(a)$",
+   "why": "both readers typed what the reader of the loop read"
+  },
+  {
+   "page": 94,
+   "row": 4,
+   "loop": null,
+   "answers": {
+    "opus": {
+     "answer": "$a$",
+     "certainty": "45",
+     "note": "(600, 600); single letter after \"die\" and one outline; could also be German capital A; followed by a blotted, corrected sign at (710, 580) that I cannot read"
+    },
+    "sonnet": {
+     "answer": "$a$",
+     "certainty": "30",
+     "note": "(620, 600) longhand a; the sign after it (710, 580) not identified"
+    }
+   },
+   "decision": "printed as doubtful",
+   "printed": "[$a$?]",
+   "why": "both readers typed it; no reader who had the argument has read this mark"
+  }
+ ]
+}
