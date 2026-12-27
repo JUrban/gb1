@@ -1,0 +1,17 @@
+R002	laid down	axiom	98	p005 r14-r22	The four statements are introduced under the heading of the axioms; the later remarks on them are not part of this line.
+R027	claimed, no proof on the page	theorem	65	p011 r03-r15	The laws are announced as theorems one proves, and 5) and 6) in particular get no argument, while 4) has only a short reason and 8) only a note on which half needs proof.
+R030	laid down	definition	97	p012 r24-r27	Sum and product are introduced expressly as a definition, in terms of the magnitudes.
+R031	claimed, no proof on the page	consequence	55	p013 r01-r03	The set of pairs is asserted as the way to see that the earlier definition does not depend on the unit, and its agreement with that definition is not derived.
+R034	laid down	definition	65	p013 r07-r12	The particular numbers are given as being certain sets of pairs, in a definitional setting, and the membership criterion for order stands within that definition.
+R036	claimed, no proof on the page	consequence	80	p013 r20-r36	Exclusivity of the two cases and uniqueness of the inverse are only said to follow from what precedes, and the closing identities are stated with no derivation.
+R037	laid down	axiom	92	p014 r01-r24	Both statements carry axiom numbers continuing the list and are later spoken of as part of an axiom system.
+R043	claimed and proved on the page	derived formula	65	p016 r07-r23	The page says how the representation is obtained and gives the step-by-step construction yielding a unique sequence of digits.
+R062	laid down	remark	65	p027 r07-r09	It occurs in a motivating passage as a description of what a dyadic fraction is, with nothing to be derived.
+R067	claimed, no proof on the page	example	55	p030 r19-r30	In the cancelled passage parallelism is presented as an example and the case of number is merely said to behave likewise, without any verification of the properties.
+R070	laid down	definition	98	p033 r19-r22	The page says that Dedekind defines the notion in this way.
+R071	laid down	definition	98	p033 r22-r26	The wording of the page names a collection with this closure property, which is a definition.
+R093	laid down	convention	95	p045 r13-r23; p046 r01-r22	The signs are introduced one by one with their readings, as notation to be used later.
+R095	laid down	axiom	92	p046 r20-r25; p047 r07-r11	The number-theoretic axioms are written down in signs as an exercise in notation, and induction is formulated as an axiom in the insert on page 051.
+R097	laid down	convention	85	p047 r13-r20	The struck passage introduces the sign and states the conditions under which it is to denote a thing.
+R099	laid down	definition	90	p050 r08-r21	The conditions are listed as requirements on a relation and gathered under one predicate of relations.
+R102	laid down	axiom	95	p051 r05-r10	The formulas are brought in as the axiom of reducibility, and what follows discusses its standing without proving it.

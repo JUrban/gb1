@@ -1,0 +1,17 @@
+R104	052	Not every collection is a set; first restriction	From a set a one gets only the x in a with P(x); then Russell's set shows only that b is not in a	(all x. (E(x,b) <-> E(x,a) & ~E(x,x))) -> ~E(b,a)
+R107	053	Zermelo's axioms: uniqueness, 1a, 1b, 2, 3, 4	Extensionality; a thing; adjunction; separation; union; power set	-
+R110	054	Axiom 5), infinity	A set with the null set and with x also x+(x)	-
+R155	071-072	Consistency as a finite question	Show that no two proof figures end in a formula and its negation	-
+R164	076	Formulas for and, or	Six formulas	(A & B -> A) & (A & B -> B) & (A -> (B -> A & B)) & (A -> A | B) & (B -> A | B) & ((A -> C) -> ((B -> C) -> (A | B -> C)))
+R168	076-077	Axioms and rules for all and there is	(a)Aa->Ab; Ab->(Ea)Aa; two rules, the variable not free on the other side	((all a. A(a)) -> A(b)) & (A(b) -> (ex a. A(a)))
+R186	113	Remark on relations of agreement	Reflexivity, symmetry, transitivity give replaceability only where no other basic relation occurs	-
+R187	113, 093	Restricted epsilon	If Sol(A) (exactly one thing has A) is proved, eps_a Aa may be introduced with A(eps_a Aa)	-
+R192	081	Epsilon without the condition	Ab -> A(eps_a Aa), with equality of choice as second axiom	-
+R196	082	Number axioms in the formal system	a' unequal 0; d(a')=a; induction as a formula	-
+R198	082, 115	Variant with the predicate Z	Axioms restricted to numbers; equality axiom with premise Za & Zb	-
+R200	083, 116	Comparability	a unequal b -> a<b or b<a	-
+R210	089, 115	The same with Z	Only d(k') is reduced; all formulas are correct	-
+R222	096	The same with parameters: induction	D(a,u) & K(a,u) -> (Eb)(D(b,u') & K(b,u'))	-
+R224	116	Theorems on d(a,b)	d(0,c)=0; d(a,b)>0 -> a=b+d(a,b); d(a',b')=d(a,b); d(a+c,b+c)=d(a,b); d(d(a,b),c)=d(a,b+c); a<b excludes b<a; a<b or b<a or a=b	-
+R226	098	The least-number epsilon	Ab->A(eps); Ab->eps<=b; eps unequal 0->A(eps)	-
+R233	100	Choice for functions	A(g) -> A(eps_f A(f)); equality of choice	-

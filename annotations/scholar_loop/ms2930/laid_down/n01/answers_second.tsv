@@ -1,0 +1,8 @@
+R245	laid down	definition	92	p106 r04-r06	The page asks what the phrase for the value of a function means and answers with a notation and two alternative formulas, with no derivation owed.
+R249	laid down	definition	95	p107 r15-r19	Fractions, their order, their equality and the cut are introduced as explanations and abbreviations, not as results.
+R252	laid down	axiom	95	p109 r08-r23	The formulas stand under the numbered heading of axioms about the second kind of things.
+R253	laid down	axiom	95	p109 r24-r30; p110 r01-r19	The existence requirements, choice included, follow the heading of axioms about the third kind of things and are listed without argument.
+R254	laid down	axiom	92	p111 r01-r10	It is item 1 of group IV, named as an axiom in parentheses and then written out as a formula.
+R257	claimed, no proof on the page	remark	57	p111 r21-r22; p112 r01-r05	The definition and the two laws are set up, but the line's wording is the assertion that only these still need to be demanded, which the page states without showing that the other identity laws follow.
+R259	laid down	definition	68	p112 r15-r20	Both are headed or announced as definitions, the second being offered as sufficient once the extra axiom is added, a remark the page does not argue but which the line's wording does not stress.
+R261	claimed and proved on the page	derived formula	95	p114 r12-r16	The page starts from a self-implication for each quantifier and says that each of the two formulas is obtained from it by the rules just given.

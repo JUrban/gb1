@@ -1,0 +1,17 @@
+R002	laid down	axiom	97	p5 r14-r22	The four statements are listed as the axioms after the basic relation has been chosen; the later remarks on them are not part of the line.
+R027	claimed, no proof on the page	theorem	66	p11 r15-r26	The laws are announced as theorems that one proves, but the page gives only hints (a reason in brackets for 4, a remark that half of 7 and 8 suffices) and no derivation of them.
+R030	laid down	definition	95	p12 r24-r27	Sum and product are introduced under the word definition, by saying what is to be understood by the two signs.
+R031	claimed, no proof on the page	consequence	64	p13 r01-r03	Sum was already defined by magnitudes on p12; this description by pairs is asserted in order to show independence of the units, and no reason for it is given (read alone it could pass for a second definition).
+R034	claimed, no proof on the page	consequence	62	p13 r07-r11	The examples themselves are definitions, but the last part, the equivalence between being smaller than M and the pair belonging to M, is asserted although smaller was defined by proper subset in r03-r04, and it is not proved.
+R036	claimed, no proof on the page	consequence	82	p13 r20-r28	The exclusion and the uniqueness are only said to follow from what precedes, and the equations for fractions are stated bare.
+R037	laid down	axiom	56	p14 r01-r02, r18-r23, r24-r30	The page treats 1) to 7) as an axiom system that can stand by itself; against this, p13 r12-r13 introduces the list as properties of the constructed system, and r23 gives a short reason for 7).
+R043	claimed and proved on the page	theorem	60	p16 r07-r21	The representation is obtained by a step by step construction (largest whole number, rest, repetition), which is an outline of a proof; the bounds and the uniqueness are only asserted along the way.
+R062	laid down	remark	68	p27 r06-r09	The page explains what is meant by the law of a dyadic fraction, namely a function with two values, as part of a motivating remark, not as a result.
+R067	claimed, no proof on the page	example	64	p30 r18-r23 (struck)	The two cases are offered as examples of the relations discussed before; that they have the required properties is taken for granted and not checked.
+R070	laid down	definition	98	p33 r19-r21	The page reports it expressly as a definition of the word infinite.
+R071	laid down	definition	97	p33 r21-r24	The word chain is introduced by saying when a totality is so called.
+R093	laid down	convention	93	p45 r11-r20, p46 r01-r18	The signs are introduced one after the other with their readings, and the fixed domain is a requirement for the use of variables.
+R095	laid down	axiom	92	p46 r18-r21, p47 (p51 r17-r21)	The page sets out to write down the number axioms in signs and formulates induction with a free predicate variable; the remark on p68 about a model is a different statement.
+R097	laid down	convention	80	p47 r13-r20 (struck)	The sign is introduced as a notation, with the two conditions under which it is to denote a thing.
+R099	laid down	definition	88	p50 r05-r14	The conditions are listed as requirements on a relation that is to give a real number, and are then gathered under one sign.
+R102	laid down	axiom	95	p51 r05-r10	The two formulas are introduced as an axiom that is to remove the difficulty; the doubts that follow are a further remark.

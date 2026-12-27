@@ -1,0 +1,17 @@
+R104	laid down	convention	75	p52 r16-r20, p53 r01	The page introduces the point as a restriction adopted to avoid the paradoxes, the leading idea of the axiom system, and derives nothing from it there.
+R107	laid down	axiom	96	p53 r05-r34	The items are set up as the axiomatic system, with no derivation owed.
+R110	laid down	axiom	98	p54 r05-r08	It is introduced as a special axiom that is needed and is named as such.
+R155	laid down	programme	82	p72 r02-r06	The page states what would have to be shown, as the form the problem takes, and does not assert that it has been shown.
+R164	laid down	axiom	80	p76 r00-r04	The six formulas stand under a heading for the two connectives with no derivation, and the exercises that follow concern other formulas.
+R168	laid down	axiom	92	p76 r19-r28, p77 r00-r04	The two formulas and two rules are given as the formalisation of the transfinite inferences, without proof.
+R186	claimed, no proof on the page	remark	72	p113 r15-r21	The page asserts how far the three properties secure replaceability and only announces a return to it later.
+R187	laid down	rule	90	p93 r02-r08, p113 r20-r23	The introduction of the symbol once uniqueness is proved is stated as a rule of procedure.
+R192	laid down	axiom	94	p81 r15-r30	The formula is postulated as a logical choice axiom and the equality formula is named an axiom.
+R196	laid down	axiom	92	p82 r03-r13	The formulas are given as the number axioms; the side remark on a derivable formula is not part of the line.
+R198	laid down	axiom	93	p82 r14-r21, p115 r17-r21	The predicate and the restricted formulas are introduced as a change of the axioms.
+R200	claimed and proved on the page	theorem	88	p116 r23-r26	It is only announced on p83, but p116 draws it from a comparison result proved by induction.
+R210	claimed and proved on the page	consequence	62	p89 r03-r10, p115 r01-r16	The assertion that all formulas come out correct is backed by an outline argument from correct initial formulas and preserved inferences.
+R222	claimed and proved on the page	derived formula	92	p96 r19-r24	The page says the formula is wanted and then derives it in steps.
+R224	claimed and proved on the page	theorem	75	p116 r08-r24	Most items carry a note of induction, case distinction or direct consequence, though the exclusion formula at r20 has no method of its own.
+R226	laid down	axiom	96	p98 r00-r05	The three formulas stand under a heading naming them axioms.
+R233	laid down	axiom	96	p100 r01-r03	Both formulas are labelled as axioms.

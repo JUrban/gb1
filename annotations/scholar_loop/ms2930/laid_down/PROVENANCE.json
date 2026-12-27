@@ -1,0 +1,30 @@
+{
+ "pipeline": "scholar loop, stage 8f: a blind look at what the page does with a line (laid down, or claimed)",
+ "entry": "H73, H73b",
+ "manuscript": "ms2930",
+ "brief": "config/scholar_noproof.md",
+ "commands": [
+  "scholar_loop.py noproof SWEEP FIRST --seed N",
+  "scholar_loop.py noproof SWEEP SECOND --same FIRST",
+  "scholar_loop.py noproofscore FIRST --second SECOND --amend"
+ ],
+ "first_referee": {
+  "model": "claude-opus-5-6",
+  "tokens": {
+   "n01": 46208
+  },
+  "total": 46208
+ },
+ "second_referee": {
+  "model": "claude-sonnet-5-6",
+  "tokens": {
+   "n01": 46332
+  },
+  "total": 46332
+ },
+ "harness": "Claude Code sub-agents, one folder a referee, no network, no programs, at most two at a time",
+ "seed": 731,
+ "what_a_referee_saw": "TASK.md, LINES.tsv (number, pages, title, statement, statement for the checker), the text of the pages the lines cite; no status, no note, no table, no ledger, no photographs, no answer of anyone",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md"
+}

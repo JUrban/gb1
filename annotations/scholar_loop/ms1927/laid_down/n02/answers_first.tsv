@@ -1,0 +1,17 @@
+R104	claimed, no proof on the page	consequence	58	p052 r16-r20, p053 r01	The restriction itself is set up as a guiding idea, but that not every collection is admissible is asserted as shown by the paradoxes, and neither the argument nor the consequence that b is not in a is written out.
+R107	laid down	axiom	95	p053 r05-r24	The numbered items stand under the announcement of an axiomatic treatment and of existence axioms, and no proof is offered or owed.
+R110	laid down	axiom	97	p054 r05-r08	The page says a special axiom is needed for an infinite set and states it as number 5), labelled axiom of infinity.
+R155	laid down	programme	75	p071 r19-r20, p072 r00-r06	The page formulates what has to be shown (no two proof figures with contradictory end formulas) as the problem to be solved, not as a result; that the problem is thereby finite is only a comment on it.
+R164	laid down	axiom	72	p076 r00-r04	The six formulas are listed under a heading for the two signs, without derivation, and the exercises to be proved are announced only after them; the page does not itself use the word axiom.
+R168	laid down	axiom, rule	92	p076 r16-r28, p077 r00-r04	The two formulas are numbered as starting points and the two rules are given as permissions (one may write), afterwards called requirements; only applications follow.
+R186	claimed, no proof on the page	remark	82	p113 r15-r18	The page asserts that the three properties bring about replaceability only for restricted statements, gives no argument and promises to return to it.
+R187	laid down	rule	93	p093 r02-r08, p113 r20-r23	It is introduced as a rule: once the uniqueness condition is proved the symbol may be introduced and the formula taken as an initial formula.
+R192	laid down	axiom	93	p081 r15-r30	The formula is postulated and named a logical axiom of choice, and equality of choice is demanded as an axiom in place of the earlier provable formula.
+R196	laid down	axiom	92	p082 r03-r13	Each of the three is introduced with the word axiom; the only derived formula there is a different one, about equal successors.
+R198	laid down	axiom	92	p082 r14-r21, p115 r17-r21	The page introduces the sign Z and states the altered axioms, headed as a modification with a list of axioms.
+R200	claimed and proved on the page	theorem	85	p083 r15-r16, p116 r20-r26	Page 83 only says that it can be proved, but page 116 obtains it (also) from the preceding formula, for which induction on b is indicated.
+R210	claimed and proved on the page	consequence	74	p089 r02-r08, p115 r17-r23	That the figure consists of correct formulas only is asserted as the outcome of the procedure and a reason is given in outline: the initial formulas are correct, hence the end formula too.
+R222	claimed and proved on the page	derived formula	90	p096 r14-r24	The formula is announced as what is wanted and is then reached by a chain of formulas from the earlier (1) and (2).
+R224	claimed and proved on the page	theorem	92	p116 r08-r24	The formulas are introduced as a theorem one proves, with the induction variable or the distinction of cases noted beside most of them.
+R226	laid down	axiom	95	p098 r00-r05	The three formulas stand under the heading of axioms for the choice function, and the proofs that follow are of other statements drawn from them.
+R233	laid down	axiom	94	p100 r01-r04	Both formulas are labelled as axioms (choice and equality of choice); the only addition is a remark that one can be dispensed with for numbers.

@@ -53,7 +53,7 @@ README = """# The scholar loop: what its readers wrote
 
 Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
 stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
-`notes/NOTEBOOK.md`, entries H35 to H70.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+`notes/NOTEBOOK.md`, entries H35 to H73.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
 tokens, sources).
 
     ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
@@ -106,6 +106,10 @@ tokens, sources).
                            refutation and a proposed status
     sweep_reread/, sweep_reread_referee_sonnet/     1927: the one item whose answer did not stand, read again by an
                            Opus reader, and its Sonnet referee; both lines of the item are held
+    laid_down/             H73, H73b (by scripts/scholar_publish_noproof.py): what the page does with a line (laid down,
+                           or claimed), asked blind of an Opus and of a Sonnet referee for the lines a sweep reader
+                           called "nothing to prove", with hidden controls: the lines as given, both answers,
+                           key.tsv, the counts, results_amended.tsv (the table with the status "laid down by the page")
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
@@ -121,7 +125,7 @@ hand" in `ledger/` and `results/` has been checked by nobody but its writer, apa
 **1927.**  The folders of the units h01, h02 and n01 to n22 cover pages on which this project measures readings
 against a working transcription that is kept private.  Whoever measures on those pages should not read these
 files word by word; the same holds for the argued answers of 1927 and everything made from them (`argue/`,
-`argue_referee_*/`, `mend_argue*/`) and for the sweep of 1927 (`sweep*/`), whose matters reach into those pages.
+`argue_referee_*/`, `mend_argue*/`) and for the sweep of 1927 (`sweep*/`, `laid_down/`), whose matters reach into those pages.
 
 The 1934 manuscript went through the same stages; its files are not published, only counts (see the report).
 """

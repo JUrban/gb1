@@ -1,0 +1,8 @@
+R245	106	Two definitions of the value of a function	The pair is in b; or every pair in b with this first member has this second member	-
+R249	107	Fractions and Dedekind cuts	Pairs of numbers with the usual order and equality	-
+R252	109	Group II: pairs	Existence, uniqueness, members determined	-
+R253	109-110	Group III: construction of classes	Unit class, Boolean operations, identity, element relation, domain, converse, product, re-bracketing, choice	-
+R254	111	Separation by classes	A class whose members lie in a set has the members of a set	-
+R257	111-112	Identity defined by extensionality	Only two laws of replacement remain to be demanded	-
+R259	112	Two definitions of the ordinals	Without and with the axiom of foundation	-
+R261	114	(X)F(X)->F(A) and F(A)->(EX)F(X)	From A->A by the converse rules	-

@@ -18510,3 +18510,45 @@ the stage is not adopted for it; no third referee.
 Controls that both referees call `laid down` although the table has a proof status for them are listed (by
 number; 1927 and 1934 in counts) as lines whose status speaks of a reader's proof of a statement the page
 lays down.  No status of a control changes.
+
+## H73b result: two blind referees agree on all 34 lines; 29 are entered as laid down by the page; stage 8f adopted (27 Dec 2026, 03:19 UTC)
+
+*Runs.*  Four Sonnet referees on the same four folders (`noproof --same`), 229,263 tokens (46,332; 53,832;
+63,784; 65,315); logs: outside paths none.  With the four Opus referees of H73: 453,650 tokens for 58 lines.
+
+| | 1929/30 | 1927 | 1934 | all |
+|---|---:|---:|---:|---:|
+| lines asked | 2 | 22 | 10 | 34 |
+| both referees: laid down | 2 | 22 | 10 | 34 |
+| status *laid down by the page* (Opus certainty 80 or more) | 2 | 18 | 9 | 29 |
+| held: certainty under 80 | 0 | 4 | 1 | 5 |
+| controls: both claimed | 2 | 10 | 5 | 17 |
+| controls: both laid down | 4 | 0 | 0 | 4 |
+| controls: the two on two sides | 0 | 2 | 1 | 3 |
+| folders where they part on more than one control | 0 | 0 | 0 | 0 |
+
+*Against the expectation.*  All four met: 21 of 24 controls on the same side (20 asked for), 34 of 34 lines
+(31), four of the four controls of 1929/30 laid down for Sonnet too (three), 29 lines with the status (26).
+*By the rule:* 29 lines are entered; **stage 8f is adopted in the form of two blind referees.**
+The tables after it (`…/laid_down/results_amended.tsv`; 1934 private): still *tested only* or *not checked*
+are 0 lines of 1929/30, 13 of 1927, 1 of 1934.  Of these 14, five are the lines held here, seven were proved in
+a restricted form, one belongs to the failed item and one was not reached.
+1929/30 now reads: 104 proved on the page, 88 with a repair, 82 proof supplied by a reader, 12 fail as
+written, 6 left open, 2 laid down.  Every line of that table has a settled status.
+
+*The four controls both referees call laid down* (1929/30: R245, R249, R254, R259).  The table's notes say
+what the earlier readers had done: R254 "axiom; true for the hereditarily finite sets", R259 "definitions on
+the page; equivalence argued", R249 "tested for small numbers", R245 "for x in the domain only".  So the
+readers knew; the status had no word for it, and an earlier round of amendment wrote a proof status over an
+axiom (the notes of R249 and R254 say the first table had them as *tested only*).
+None of the four is changed now (the rule changes asked lines only).
+
+*What I got wrong, twice.*  The registration of H73 took a status for a kind; and before that, the count of
+"lines without a proof" in the H70 entries took every *tested only* for a debt.  Both come from one column
+doing two jobs.  The report now says so under the flaws, and asks for a column "what the page does" in the
+next table.
+
+*Published.*  `annotations/scholar_loop/ms2930/laid_down/` and `ms1927/laid_down/` (lines as given, both
+answers, key, counts, table; no page texts); 1934 in counts only.  One reader's remark, for the builder: a
+source page named in brackets is not copied into the folder.
+*Not done.*  The five held lines; the same question for the other 669 lines of the tables.

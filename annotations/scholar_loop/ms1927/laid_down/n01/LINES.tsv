@@ -1,0 +1,17 @@
+R002	005	Axiom system 1)-4) for the numbers	1) one and only one successor; 2) one and only one number without predecessor; 3) different numbers have different successors; 4) induction	-
+R027	011	Laws of parts 4)-8)	p(a/n)=(pa)/n; a/n+b/n=(a+b)/n; a/(mn)=(a/m)/n; pa/m = or < qa/n iff np = or < mq	-
+R030	012	Sum and product of measures	M+N is the measure of b+c; M.N the measure in the unit a of the c with measure N in the unit b	-
+R031	013	Sum on normal sets	M+N = {(pn+qm, mn): (p,m) in M, (q,n) in N}	-
+R034	013	Examples of normal sets	1: p<m; 2: p<2m; (m/n) likewise; root of 2: p.p<2m.m; (m/n)<M iff (m,n) in M	-
+R036	013	Consequences of 1)-5)	The two cases of 3) exclude each other; inverse unique; (n)+E=(n'); (n).M=(1) gives M=(1/n); (k'/n)=(k/n)+(1/n); (n).(k/n)=(k)	-
+R037	014	Axioms 6), 7) for the positive reals	6) every M is exceeded by a whole number; 7) every normal set of pairs is {(m,n): (m/n)<M} for some M	-
+R043	016	Decimal fraction of a positive real	(a0)+M1=M, 10Mn=(an)+M(n+1), rests in (0,1], digits below 10, row unique	-
+R062	027	Law of a dyadic fraction	A dyadic fraction is a function of the place with values 0 and 1	-
+R067	030 (cancelled)	Examples: direction, cardinal number	Parallelism and equinumerosity are such relations	-
+R070	033	Dedekind's definition of infinite	A set is infinite iff it has a one-one map onto a proper part	-
+R071	033	Definition of chain	K is a chain if with a it contains f(a)	-
+R093	045-046	Meaning of the signs	&, or, ->, free variables, all, there is, fixed domain	-
+R095	046-047, 051, 068	The number axioms in signs	(x)(Ey)Seq(x,y); (Ex)(y)~Seq(y,x); induction with a free predicate variable	-
+R097	047 (struck)	Descriptions	eps_x A(x) denotes a thing if exactly one thing has A	-
+R099	050	Reals as relations	S(R): some pair, not all, closed downwards, none greatest	-
+R102	051	Axiom of reducibility	To every formula A(x) there is an admitted predicate P with the same extension; likewise for relations	-
