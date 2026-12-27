@@ -34,3 +34,15 @@ Use all components with at least 10% of the largest component's area
 for the second check. Add a size-only comparator using Euclidean
 distance between width and height in pixels. Test sensitivity to two
 pixels extra on every side of every window. Do not adjust the crops.
+
+### Exploratory check after the window results
+
+The shape comparisons all favour A and *auch*. Remove the hand-set
+crop boundaries downstream of the centres. In a square of radius 70
+around each point, threshold at Otsu. Use the closest ink component
+of at least 12 pixels. Use H84 points as given on the two questions,
+box centres for all other signs. Check the same shape metrics with
+these automatic cuts, then perturb each query or control point by
+−12, 0 and 12 pixels on each axis while keeping the references fixed.
+This is a test of dependence on the chosen crop. It does not discover
+a mark from scratch.
