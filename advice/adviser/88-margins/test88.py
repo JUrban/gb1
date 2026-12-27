@@ -61,3 +61,32 @@ class TestEdges(TestCase):
     def test_mapping(self):
         self.assertEqual(set(m.ids().values()), set(range(1, 239)))
         self.assertTrue(all(p not in m.RESERVED for p, _ in m.ids()))
+
+    def test_crossing(self):
+        # One stroke is wholly outside, one touches from inside by four
+        # pixels, and one reaches five. Only the last qualifies.
+        self.assertEqual(
+            m.crossing_score(
+                [(68, 40, -10, 15, 6), (91, 50, -3, 30, 7), (85, 110, -5, 10, 10)],
+                "top",
+                200,
+            ),
+            85,
+        )
+        self.assertEqual(
+            m.crossing_score(
+                [(47, 53, 211, 30, 9), (90, 130, 196, 20, 10), (100, 139, 195, 18, 35)],
+                "bottom",
+                200,
+            ),
+            100,
+        )
+
+    def test_survey(self):
+        rows = audit.load()
+        self.assertEqual(len(rows), 238)
+        self.assertEqual({(x["page"], x["edge"]): x["id"] for x in rows}, m.ids())
+        for r in rows:
+            self.assertLessEqual(r["valid"], r["possible"])
+            self.assertGreaterEqual(r["pixels"], r["pieces"] * 40)
+            self.assertEqual(bool(r["pieces"]), r["largest_xywh"] != "-")

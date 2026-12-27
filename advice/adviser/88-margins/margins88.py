@@ -133,6 +133,15 @@ def strip(rgb, valid, edge):
     return Image.fromarray(img)
 
 
+def crossing_score(marks, edge, height):
+    """Exploratory score. Require ink reaching 5 px into the old view."""
+    return sum(
+        outside
+        for outside, x, y, w, h in marks
+        if (y + h >= 5 if edge == "top" else y <= height - 5)
+    )
+
+
 def one(job):
     rec, rows, numbers, folder = job
     p = rec["page"]
@@ -162,6 +171,7 @@ def one(job):
                 len(marks),
                 score,
                 biggest,
+                crossing_score(marks, e, rec["size"][1]),
             )
         )
         if folder:
@@ -190,7 +200,7 @@ def sheets(folder, numbers):
         result.save(folder / f"sheet{1 + off // 20:02}.png")
 
 
-def run(workers, folder):
+def run(workers, folder, crossing=False):
     if folder:
         if folder.resolve().is_relative_to(ROOT):
             raise ValueError("use a new directory outside Git")
@@ -207,13 +217,15 @@ def run(workers, folder):
     if folder:
         sheets(folder, numbers)
     wr = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
-    wr.writerow("id page edge gap valid possible pieces pixels largest_xywh".split())
-    wr.writerows(metrics)
+    fields = "id page edge gap valid possible pieces pixels largest_xywh".split()
+    wr.writerow(fields + ["crossing"] if crossing else fields)
+    wr.writerows(metrics if crossing else (m[:-1] for m in metrics))
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--strips", type=Path)
+    ap.add_argument("--crossing", action="store_true", help="append exploratory score")
     opts = ap.parse_args()
-    run(opts.workers, opts.strips)
+    run(opts.workers, opts.strips, opts.crossing)

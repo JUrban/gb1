@@ -101,6 +101,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d31bbbfa](https://github.com/JUrban/gb1/commit/d31bbbfa).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Camera margins for c17 L70 and c22 S13](88-margins/README.md) · The photos retain writing below 69.26 and 92.21. Checking extra ink found 6 useful edges in 12 reviews versus 3 by line boxes. [Extract a strip](88-margins/extract88.py) before requesting another photograph.
+
 [H84 on p. 28 and c07 L71](87-links/README.md) · The original photo retains the missing bottom line. [Extended view](87-links/edge87.py) preserves every old pixel. The box likely resumes that line. A five-value example shows exactly where the two “or” rules must mix.
 
 [H84 on p. 67](86-place/README.md) · The two readers point to different signs. Both shape comparisons favour 𝔄 followed by *auch*. [Blinded follow-up](86-place/README.md#a-blinded-follow-up) includes the pair on 67.11 that both methods reverse.
