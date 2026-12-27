@@ -88,6 +88,22 @@ def level(crop, paper=215, ink=40):
     return Image.fromarray(np.clip(out, 0, 255).astype("uint8")).convert("RGB")
 
 
+FONTS = ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/share/fonts/dejavu/DejaVuSans.ttf", "/usr/share/fonts/TTF/DejaVuSans.ttf")
+
+
+def label_font(classes):
+    """The font of the labels on a sheet.  Letters and digits are drawn in the default font, as on every earlier
+    sheet.  A class that is another sign (a connective) needs a font that has it: a label must not show an empty box
+    where the sign should stand, so without such a font the sheet is not built."""
+    from PIL import ImageFont
+    if all(c.isascii() for c in classes):
+        return None
+    for f in FONTS:
+        if os.path.exists(f):
+            return ImageFont.truetype(f, 13)
+    raise SystemExit("no font found that can draw the labels of " + ", ".join(classes))
+
+
 def cmd_build(a):
     from PIL import Image, ImageDraw
     spec = json.load(open(a.spec)); shown, hidden, asked = split_places(spec["places"]); W, H, up = spec.get("window", [90, 120, 45])
@@ -102,10 +118,12 @@ def cmd_build(a):
             c = level(c)
         return c.resize((W * z, H * z), Image.LANCZOS)
 
+    font = label_font(spec["classes"])
+
     def sheet(cells, cols, z=2):
         rows = (len(cells) + cols - 1) // cols; s = Image.new("RGB", (cols * (W * z + 10) + 10, rows * (H * z + 34) + 10), "white"); d = ImageDraw.Draw(s)
         for i, (text, p) in enumerate(cells):
-            x, y = 10 + (i % cols) * (W * z + 10), 10 + (i // cols) * (H * z + 34); d.text((x + 2, y + 2), text, fill="black"); s.paste(cut(p, z), (x, y + 22))
+            x, y = 10 + (i % cols) * (W * z + 10), 10 + (i // cols) * (H * z + 34); d.text((x + 2, y + 2), text, fill="black", font=font); s.paste(cut(p, z), (x, y + 22))
         return s
     os.makedirs(a.dest, exist_ok=False); host = dict(spec=os.path.relpath(os.path.abspath(a.spec), HERE), seed=a.seed, judges={})
     for j in a.judges.split(","):

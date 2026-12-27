@@ -125,3 +125,15 @@ def test_a_judges_answer_keeps_capitals_apart_and_knows_other_ways_of_writing_a_
     assert LC.answer_word("a", ["a", "A"]) == "a" and LC.answer_word("A", ["a", "A"]) == "A"
     assert LC.answer_word("v", ["&", "∨"]) == "∨" and LC.answer_word("v", ["u", "v"]) == "v" and LC.answer_word("and", ["&", "∨"]) == "&"
     assert LC.answer_word("c", ["A", "B"]) is None and LC.answer_word("or", ["x", "y"]) is None
+
+
+def test_a_label_with_a_sign_outside_ascii_is_not_drawn_as_an_empty_box():
+    import letter_check as LC
+    import numpy as np
+    from PIL import Image, ImageDraw
+    assert LC.label_font(["x", "y", "A", "0", "&"]) is None          # as on every earlier sheet
+    font = LC.label_font(["&", "∨"])
+
+    def ink(text):
+        im = Image.new("L", (60, 30), 255); ImageDraw.Draw(im).text((2, 2), text, fill=0, font=font); return np.asarray(im)
+    assert (ink("∨") < 128).sum() > 0 and not (ink("∨") == ink("\uffff")).all()
