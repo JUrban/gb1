@@ -1,0 +1,31 @@
+{
+ "source": "the formulas of edition/pages/p122.md, rows 3, 5, 6 (read from the photograph by two readers of the project), 7 and 9 (expert transcription); places lettered left to right in each row as in advice/adviser/82-pivots",
+ "letters": {
+  "r3 a": "x",
+  "r3 b": "y",
+  "r3 c": "x",
+  "r3 d": "y",
+  "r3 e": "y",
+  "r3 f": "x",
+  "r5 a": "x",
+  "r5 b": "y",
+  "r5 c": "x",
+  "r5 d": "y",
+  "r5 e": "x",
+  "r5 f": "x",
+  "r5 g": "y",
+  "r5 h": "y",
+  "r6 a": "x",
+  "r6 b": "y",
+  "r6 c": "y",
+  "r6 d": "x",
+  "r6 e": "y",
+  "r6 f": "x",
+  "r7 a": "x",
+  "r7 b": "y",
+  "r9 a": "x",
+  "r9 b": "y",
+  "r9 c": "y",
+  "r9 d": "x"
+ }
+}

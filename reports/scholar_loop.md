@@ -47,7 +47,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does a reader who argues from a fallible text give the expected condition as the page's words? | 1929/30, the rows one argued matter cites, in five versions (transcription, recogniser, chain, chain with the condition of one row taken out, chain with the opposite condition planted), one Opus reader a version, text only: none does, by two blind graders (55 of 55 grades alike) who call 4 of 4 planted bad replies a failure; 90 of 97 phrases the readers quote stand word for word on their own sheets and none of the other 7 is passed off as the page's.  The planted condition is doubted only once the parallel passage is on the table, and then in one draw of two.  The rows the readers name for the ink are those the argument hangs on, not those the reading has wrong (3 of 19 named rows against 21 of 104 rows). | H67, H68, H69 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 | Can the results a table still carries without a proof be settled, with the cheaper model as reader and the dearer one as referee? | Sonnet readers on every such line of 1929/30 and 1927 (57 lines in 27 items): 30 come back with a proof, 2 refuted, 24 as *nothing to prove* (an axiom, a definition, a rule), 1 not reached; 260 checks pass on my rerun, none fails.  An Opus referee on each of the 22 items with a proof: 13 *stand*, 8 *stand with a gap*, 1 *does not stand*; 5 say the statement proved is the page's only in part.  24 lines change status.  1929/30 is left with 2 lines without a proof (axioms), 1927 with 31, of which 22 are nothing to prove. | H70 |
-| Can a sign that an outcome turns on be checked by readers who know nothing of the argument? | Once, on page 122 of 1929/30, where a refutation holds only if the last letter of two formula rows is `y`: two judges (Opus, Sonnet) who saw cut-out letters and labelled exemplars and no formula name 7 of 7 hidden controls each and read all eight letters asked as the transcription has them, without a *cannot tell*. | H71 |
+| Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
@@ -927,10 +927,26 @@ formula, no row and no word of the argument; it describes the strokes first and 
 read the eight letters asked as `x, y, x, y` in each of the two rows, as the transcription has them; no
 *cannot tell*; certainty at the deciding place 95 and 97 (Opus), 85 and 94 (Sonnet).  I had expected at least
 one *cannot tell* at the last letter of the upper row, which the stored row box cuts off; there was none.
-*Decided.*  The status of the line stands, with its scope.  The step is not adopted as a stage on one place
-and eight letters; the candidate is: every reader names the signs its outcome turns on, and those go to
-this check with hidden controls, over at least twenty places, before an outcome that refutes something on
-the paper is entered.
+*Decided.*  The status of the line stands, with its scope.  On one place and eight letters the step was not
+adopted.
+*Run again on 26 places (H72).*  The other worker's note 82 names, by a program that keeps the witnesses of
+every step on a domain of two points, the 26 letters of the argument above the struck block of the same
+page (the three existence claims of one result line): at 20 of them a change of one letter can alter a
+claim, six are harmless singly.  Their two packets (13 places and 8 hidden controls each, pictures 64 wide so
+that no neighbouring target shows), built here with the same builder, went to four judges, Opus and Sonnet
+on each: every judge names 8 of 8 hidden controls; both models read all 26 places as the edition's formulas
+have them; no *cannot tell*; the models differ nowhere (157,281 tokens).  At the one place where an earlier
+reader had entered "y written over x", both judges of that packet, knowing neither place nor formula, name
+the item as their least certain and describe the overwriting; both read y.  I had expected a different
+letter or an abstention at one of four places where a measure or a reader had hesitated; there was none.
+*Adopted, by the rule set before H72.*  For an outcome that refutes or restricts something on the paper, the
+letters it turns on go to this check, with hidden controls, before the status is entered.  Over H71 and H72:
+34 places, 23 hidden controls a model, all named rightly.
+*Limits.*  The judges are of the same family as the readers whose formulas are the reference for three of
+the five rows: the check shows that the formula did not make the letters, and it is no second kind of
+witness.  The centres were placed by someone who knew the formulas.  One page, two letters.  Which letters
+to send is still chosen outside the loop; a reader naming them without a list, or the two-point screen
+doing it, is untested.
 *A fault it uncovered.*  The stored row box of that line ends before the line does, so a reader's row
 photograph shows part of the formula.  A screen over all 2,830 row boxes of the 119 pages in use (dark ink
 beyond the right end of the box, under no other box) flags 9 rows, about five of them real, all struck or
@@ -1077,7 +1093,7 @@ Tokens (readers).  Not in the table:
 Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 100 readers, 7,817,461.
 <!-- /tokens -->
 
-Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.
+Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.
 
 Not in the table (27 December, H67 to H69, the matched trial on one matter with its grader control and paired continuation): `claude-opus-5-6` 20 runs, 696,696 tokens; `claude-sonnet-5-6` 7 graders, 261,283.
 
@@ -1232,9 +1248,9 @@ referees are a seventh of that and produce the only proofs that anyone but their
   `items.md` and the table after the sweep (`results_amended.tsv`; for 1929/30 with `scope.tsv`);
   `sweep_referee_opus/` the referees' reports; `ms1927/sweep_reread/` and `sweep_reread_referee_sonnet/` the
   failed item read again (export: `scripts/scholar_publish_sweep.py`).
-* `annotations/letter_check/p122/`: the spec, both judges' answers, the key and the score of H71
+* `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
-* `notes/NOTEBOOK.md`, entries H35 to H71: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H72: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next
 
@@ -1250,10 +1266,10 @@ writers of its planted versions, which is not written.
 Not prepared, in the order I would take them (each needs its registration first):
 
 1. *The sweep on 1934* (13 items, 23 lines; registered, running; counts only).
-2. *The signs under an outcome.*  Readers of stages 8 and 8d name every sign their outcome turns on; those
-   places go to the blind letter check with hidden controls, at least twenty places, before a refutation of
-   something on the paper is entered.  With it the other worker's matched trial on page 122 (does the
-   conclusion of the row before pull the letter?), the letters shown as pictures only.
+2. *Choosing the signs under an outcome.*  The check itself is adopted (stage 8e).  Untested: a reader of
+   stages 8 and 8d names every sign its outcome turns on, scored against the other worker's list of twenty
+   on page 122 and on another page; and their two-point screen as the program that names them.  With it
+   their matched trial (does the conclusion of the row before pull the letter?), letters as pictures only.
 3. *A status for what needs no proof*, and a column for a corrected statement, in the table of stage 7; then
    the 24 lines and the 7 held ones can be entered as what they are.
 4. *The mender on the item of 1927 that two models decided two ways*, with both referees' tables.

@@ -1,0 +1,44 @@
+{
+ "opus": {
+  "counts": {
+   "hidden controls": 8,
+   "hidden controls: right": 8
+  },
+  "asked": {
+   "r5 d": "y",
+   "r6 e": "y",
+   "r6 c": "y",
+   "r9 a": "x",
+   "r5 g": "y",
+   "r9 c": "y",
+   "r5 e": "x",
+   "r3 e": "y",
+   "r6 a": "x",
+   "r3 a": "x",
+   "r3 c": "x",
+   "r7 b": "y",
+   "r5 a": "x"
+  }
+ },
+ "sonnet": {
+  "counts": {
+   "hidden controls": 8,
+   "hidden controls: right": 8
+  },
+  "asked": {
+   "r6 e": "y",
+   "r3 a": "x",
+   "r5 a": "x",
+   "r9 c": "y",
+   "r5 g": "y",
+   "r5 e": "x",
+   "r6 c": "y",
+   "r3 c": "x",
+   "r7 b": "y",
+   "r9 a": "x",
+   "r5 d": "y",
+   "r3 e": "y",
+   "r6 a": "x"
+  }
+ }
+}

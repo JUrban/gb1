@@ -1,0 +1,268 @@
+{
+ "page": "p122",
+ "image": "data/pages/p122.png",
+ "origin": [
+  0,
+  0
+ ],
+ "classes": [
+  "x",
+  "y"
+ ],
+ "window": [
+  64,
+  120,
+  45
+ ],
+ "note": "H72: packet A of the adviser's note 82 (advice/adviser/82-pivots/places82.py); the ten shown letters are those of H71; hidden controls are bound variables of quantifiers",
+ "places": [
+  {
+   "row": 11,
+   "role": "Y1a",
+   "u": 838,
+   "v": 1910,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "Y1b",
+   "u": 896,
+   "v": 1916,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "Y2a",
+   "u": 1307,
+   "v": 1915,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "Y2b",
+   "u": 1364,
+   "v": 1910,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "E1",
+   "u": 808,
+   "v": 2134,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "U1",
+   "u": 1003,
+   "v": 2143,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "E2",
+   "u": 1258,
+   "v": 2135,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "V1",
+   "u": 1411,
+   "v": 2140,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 13,
+   "role": "V2",
+   "u": 1890,
+   "v": 2136,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 14,
+   "role": "Ey",
+   "u": 793,
+   "v": 2299,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 3,
+   "role": "a",
+   "u": 568,
+   "v": 454,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 3,
+   "role": "c",
+   "u": 898,
+   "v": 444,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 3,
+   "role": "e",
+   "u": 1187,
+   "v": 449,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 3,
+   "role": "binder1",
+   "u": 365,
+   "v": 450,
+   "use": "hidden",
+   "label": "x"
+  },
+  {
+   "row": 5,
+   "role": "a",
+   "u": 561,
+   "v": 760,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 5,
+   "role": "d",
+   "u": 1098,
+   "v": 745,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 5,
+   "role": "e",
+   "u": 1510,
+   "v": 751,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 5,
+   "role": "g",
+   "u": 1742,
+   "v": 750,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 5,
+   "role": "binder2",
+   "u": 366,
+   "v": 759,
+   "use": "hidden",
+   "label": "y"
+  },
+  {
+   "row": 5,
+   "role": "binder3",
+   "u": 1283,
+   "v": 744,
+   "use": "hidden",
+   "label": "x"
+  },
+  {
+   "row": 6,
+   "role": "a",
+   "u": 859,
+   "v": 907,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 6,
+   "role": "c",
+   "u": 1195,
+   "v": 924,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 6,
+   "role": "e",
+   "u": 1701,
+   "v": 916,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 6,
+   "role": "binder2",
+   "u": 647,
+   "v": 906,
+   "use": "hidden",
+   "label": "y"
+  },
+  {
+   "row": 6,
+   "role": "binder3",
+   "u": 1431,
+   "v": 924,
+   "use": "hidden",
+   "label": "y"
+  },
+  {
+   "row": 7,
+   "role": "b",
+   "u": 1250,
+   "v": 1146,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 7,
+   "role": "binder1",
+   "u": 814,
+   "v": 1124,
+   "use": "hidden",
+   "label": "x"
+  },
+  {
+   "row": 9,
+   "role": "a",
+   "u": 1020,
+   "v": 1415,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 9,
+   "role": "c",
+   "u": 1605,
+   "v": 1422,
+   "use": "asked",
+   "label": null
+  },
+  {
+   "row": 9,
+   "role": "binder2",
+   "u": 800,
+   "v": 1392,
+   "use": "hidden",
+   "label": "y"
+  },
+  {
+   "row": 9,
+   "role": "binder3",
+   "u": 1345,
+   "v": 1408,
+   "use": "hidden",
+   "label": "x"
+  }
+ ]
+}

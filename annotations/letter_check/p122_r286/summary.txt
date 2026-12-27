@@ -1,0 +1,12 @@
+controls A opus {'hidden controls': 8, 'hidden controls: right': 8}
+controls A sonnet {'hidden controls': 8, 'hidden controls: right': 8}
+controls B opus {'hidden controls': 8, 'hidden controls: right': 8}
+controls B sonnet {'hidden controls': 8, 'hidden controls: right': 8}
+opus | asked places answered: 26 | as the reference: 26 | other letter: [] | cannot tell: [] | no answer: []
+sonnet | asked places answered: 26 | as the reference: 26 | other letter: [] | cannot tell: [] | no answer: []
+places with both models: 26 | the models differ at: []
+r5 e reference x | opus x (96), sonnet x (97)
+r5 h reference y | opus y (95), sonnet y (90)
+r6 d reference x | opus x (95), sonnet x (89)
+r9 c reference y | opus y (88), sonnet y (80)
+lowest certainties at asked places: [(78, 'r6 f', 'sonnet'), (80, 'r6 b', 'sonnet'), (80, 'r9 c', 'sonnet'), (88, 'r9 c', 'opus'), (89, 'r6 d', 'sonnet'), (90, 'r5 h', 'sonnet')]

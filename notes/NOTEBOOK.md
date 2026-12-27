@@ -18217,3 +18217,55 @@ status is entered.  If a judge fails its controls it is not adopted, and the nar
 first.
 *Published afterwards*: specs, answers, key and score under `annotations/letter_check/p122_r286/`; the
 pictures stay outside Git.
+
+## H72 result: 26 letters of page 122 read as the reference by four blind judges; stage 8e adopted (27 Dec 2026, 01:54 UTC)
+
+*Runs.*  Four judges, two at a time: packet A and packet B, each before Opus and Sonnet (39,060, 39,106,
+39,023 and 40,092 tokens; 28 tool calls each; all four logs "outside paths: none").  The prompt of H71 with
+the folder changed and the budget raised from 30 to 36 tool calls for 21 items instead of 15.  The packets were
+built by my own script from the adviser's list of places (`places82.py` parsed, not imported); before the
+judges started I looked at one sheet of items as the host, to see that the centres fall on letters in my
+page image: they do.
+
+*What came back.*
+| | Opus | Sonnet |
+|---|---:|---:|
+| hidden controls right (A, B) | 8 of 8, 8 of 8 | 8 of 8, 8 of 8 |
+| places asked, read as the reference | 26 of 26 | 26 of 26 |
+| of them the 20 where one letter can change a claim | 20 | 20 |
+| of them the 6 that are harmless singly | 6 | 6 |
+| *cannot tell* | 0 | 0 |
+
+The two models differ at no place.  At the four places where a measure of the adviser's or an earlier
+reader had hesitated: 05e x (certainty 96 and 97), 05h y (95, 90), 06d x (95, 89), 09c y (88, 80).
+*Against the expectation.*  (i) met: 8 of 8 for every judge.  (ii) met: 26 of 26.  (iii) **missed**: I had
+expected another letter or a *cannot tell* at one of the four places from at least one judge; there is
+none.  (iv) met: no difference between the models.
+*One thing the judges did that was not asked.*  09c is the place the adviser's screen puts first and where
+our earlier reader had entered "y written over x".  Both judges of packet A, who know neither the place
+nor the formula, name that item in their closing message as their least certain among the places asked,
+and both say why: heavy ink at the upper left, perhaps a letter written over another.  Both still read y.
+So the check returns more than a letter: its lowest certainties and its stroke notes point at the place
+where the hand corrected itself.  (The lowest certainty of all is Sonnet's 78 at 06f, a small cross run
+into the bracket; Opus names the same item as its least certain in packet B, at 90.)
+
+*By the rule.*  All four judges pass their controls, no place gets another letter from both models, the
+models differ nowhere: nothing goes to the doubts file, nothing is listed for a human reader, R286 stands
+as it is.  **Stage 8e is adopted**: for an outcome that refutes or restricts something on the paper, the
+letters it turns on go to this check, with hidden controls, before the status is entered.
+*A slip in my registration.*  I wrote "34 places with 30 hidden controls a model".  The places are 34 (8
+and 26); the hidden controls are 23 a model (7 in H71, 16 in H72), 46 over both models, all named
+rightly.
+
+*What it does not show.*  (a) The reference of rows 3, 5 and 6 is our own readers' reading, and the judges are
+of the same family: this is the family reading the same letters again without the formula, so it shows
+that the context did not make these letters, and it is no second kind of witness.  The adviser's optical
+measures are of another kind; they part from the reference at three of the 26 (the height measure at 05e
+and 06d, the two shape measures at 05h), and the judges side with the reference at all three places.  (b) The centres were placed by
+someone who knew the formulas.  (c) One page, one hand, two letters.  (d) Which letters to send is still
+chosen outside the loop: by the adviser's program here, by a note of theirs in H71.  The selection test
+they propose (a reader names the decisive places without the list) is the next step, and their two-point
+screen is the candidate to do it without a reader.
+
+*Published*: `annotations/letter_check/p122_r286/` (the two specs, the four answer files, keys, scores, the
+reference letters, the brief as given, `summary.txt`); the pictures stay outside Git.

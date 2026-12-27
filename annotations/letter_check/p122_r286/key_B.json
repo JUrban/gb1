@@ -1,0 +1,178 @@
+{
+ "spec": "data/loop/L12/letters/r286/B.json",
+ "seed": 886,
+ "judges": {
+  "opus": {
+   "1": [
+    "r3 binder2",
+    "y"
+   ],
+   "2": [
+    "r9 d",
+    null
+   ],
+   "3": [
+    "r5 b",
+    null
+   ],
+   "4": [
+    "r7 a",
+    null
+   ],
+   "5": [
+    "r6 binder4",
+    "x"
+   ],
+   "6": [
+    "r9 binder4",
+    "y"
+   ],
+   "7": [
+    "r6 b",
+    null
+   ],
+   "8": [
+    "r6 f",
+    null
+   ],
+   "9": [
+    "r5 f",
+    null
+   ],
+   "10": [
+    "r7 binder2",
+    "y"
+   ],
+   "11": [
+    "r3 d",
+    null
+   ],
+   "12": [
+    "r5 binder1",
+    "x"
+   ],
+   "13": [
+    "r5 h",
+    null
+   ],
+   "14": [
+    "r5 binder4",
+    "y"
+   ],
+   "15": [
+    "r3 b",
+    null
+   ],
+   "16": [
+    "r9 binder1",
+    "x"
+   ],
+   "17": [
+    "r6 d",
+    null
+   ],
+   "18": [
+    "r3 f",
+    null
+   ],
+   "19": [
+    "r6 binder1",
+    "x"
+   ],
+   "20": [
+    "r5 c",
+    null
+   ],
+   "21": [
+    "r9 b",
+    null
+   ]
+  },
+  "sonnet": {
+   "1": [
+    "r6 b",
+    null
+   ],
+   "2": [
+    "r5 binder1",
+    "x"
+   ],
+   "3": [
+    "r3 f",
+    null
+   ],
+   "4": [
+    "r5 b",
+    null
+   ],
+   "5": [
+    "r3 b",
+    null
+   ],
+   "6": [
+    "r7 a",
+    null
+   ],
+   "7": [
+    "r5 binder4",
+    "y"
+   ],
+   "8": [
+    "r5 h",
+    null
+   ],
+   "9": [
+    "r5 f",
+    null
+   ],
+   "10": [
+    "r7 binder2",
+    "y"
+   ],
+   "11": [
+    "r9 d",
+    null
+   ],
+   "12": [
+    "r6 d",
+    null
+   ],
+   "13": [
+    "r9 binder1",
+    "x"
+   ],
+   "14": [
+    "r6 binder4",
+    "x"
+   ],
+   "15": [
+    "r3 binder2",
+    "y"
+   ],
+   "16": [
+    "r6 binder1",
+    "x"
+   ],
+   "17": [
+    "r9 b",
+    null
+   ],
+   "18": [
+    "r5 c",
+    null
+   ],
+   "19": [
+    "r9 binder4",
+    "y"
+   ],
+   "20": [
+    "r6 f",
+    null
+   ],
+   "21": [
+    "r3 d",
+    null
+   ]
+  }
+ }
+}
