@@ -1,0 +1,10 @@
+A opus controls 8 asked 13 least confident (88, 'r9 c')
+A sonnet controls 8 asked 13 least confident (80, 'r9 c')
+B opus controls 8 asked 13 least confident (90, 'r6 f')
+B sonnet controls 8 asked 13 least confident (78, 'r6 f')
+opus match at flagged 20 of 20 elsewhere 6 of 6
+sonnet match at flagged 20 of 20 elsewhere 6 of 6
+05e x ('x', 96) ('x', 97)
+05h y ('y', 95) ('y', 90)
+06d x ('x', 95) ('x', 89)
+09c y ('y', 88) ('y', 80)

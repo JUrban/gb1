@@ -1,0 +1,36 @@
+table slot symbol original valid_through_3 changed_witnesses_at_2
+R147 1 A xy xy,yx xx,yx,yy
+R147 2 A xy xx,xy,yx,yy xx,yx,yy
+R162 1 A xy xy xx,yx,yy
+R162 2 A xy xy xx,yx,yy
+R166 1 A xy xy xx,yx,yy
+R166 2 B xy xx,xy xx,yx,yy
+R166 3 A xy xx,xy xx,yx,yy
+R166 4 B xy xy xx,yx,yy
+R181 1 A xy xy,yx xx,yx,yy
+R181 2 B xy xy,yx xx,yx,yy
+R181 3 A xy xy,yx xx,yx,yy
+R181 4 B xy xy,yx xx,yx,yy
+R183 1 A xy xy xx,yx,yy
+R183 2 A xy xy xx,yx,yy
+R184 1 A xy xx,xy xx,yx,yy
+R184 2 B xy xy xx,yx,yy
+R184 3 A xy xy xx,yx,yy
+R184 4 B xy xx,xy xx,yx,yy
+R189,R201 1 A xy xy,yy xx,yx,yy
+R189,R201 2 A xy xx,xy xx,yx,yy
+R190,R221 1 A xy xx,xy,yx,yy xx,yx,yy
+R219 1 A xy xx,xy,yx,yy xx,yx,yy
+double 22
+double_invalid2 14
+double_invalid3only 0
+double_not_flagged 0
+double_witness_only 8
+fixed_letters 22
+single 44
+single_invalid2 32
+single_invalid3only 0
+single_not_flagged 0
+single_witness_only 12
+slots 22
+unique 8
