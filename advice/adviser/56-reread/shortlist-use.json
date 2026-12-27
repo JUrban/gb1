@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "empty": {
+      "all": 2,
+      "all_lost": 0,
+      "all_saved": 1,
+      "alone": 3,
+      "alone_lost": 2,
+      "alone_saved": 0,
+      "edits": 14,
+      "in_displayed_list": 0,
+      "in_matched_list": 2,
+      "scored": 7,
+      "two": 2,
+      "two_lost": 0,
+      "two_saved": 2,
+      "unlisted": 7,
+      "unlisted_lost": 2,
+      "unlisted_saved": 3
+    },
+    "matched": {
+      "all": 2,
+      "all_lost": 0,
+      "all_saved": 1,
+      "alone": 8,
+      "alone_lost": 7,
+      "alone_saved": 1,
+      "edits": 18,
+      "in_displayed_list": 5,
+      "in_matched_list": 5,
+      "listed": 3,
+      "listed_lost": 2,
+      "listed_saved": 1,
+      "scored": 12,
+      "two": 2,
+      "two_lost": 0,
+      "two_saved": 2,
+      "unlisted": 9,
+      "unlisted_lost": 5,
+      "unlisted_saved": 3
+    },
+    "shifted": {
+      "all": 2,
+      "all_lost": 0,
+      "all_saved": 1,
+      "alone": 7,
+      "alone_lost": 3,
+      "alone_saved": 1,
+      "edits": 17,
+      "in_displayed_list": 5,
+      "in_matched_list": 3,
+      "listed": 2,
+      "listed_lost": 0,
+      "listed_saved": 1,
+      "scored": 9,
+      "unlisted": 7,
+      "unlisted_lost": 3,
+      "unlisted_saved": 1
+    }
+  },
+  "gains_by_row_and_spelling": {
+    "empty+matched+shifted": 1
+  },
+  "replay": "ff2754ac88636ae46911639056212c7bc68811f01601c6492d7ee98142bfe9bb",
+  "shared": {
+    "edits": 8,
+    "errors": 173,
+    "lost": 0,
+    "saved": 3,
+    "scored": 4,
+    "with_free_recall": 4
+  }
+}

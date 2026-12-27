@@ -141,3 +141,44 @@ Next, as a diagnostic after seeing the scores, check whether accepted
 words were in the displayed lists and whether the same missing word
 was recovered in all three arms. Distinguish changes shared with
 free recall from changes unique to the matched arm.
+
+## What did the lists contribute?
+
+[Offline analysis](shortlist_use.py) · [Counts](shortlist-use.json) ·
+[Tests](test_shortlist_use.py). Post hoc, after the above comparison.
+
+**Same extra hit in all three**, by row and spelling over optimal
+lexical alignments. It was possible to make that gain without
+the list. With the matched list, five of the 18 words in valid edits
+were on the displayed list. With a shifted list, five of 17. A word
+can also be proposed spontaneously. In the no-list arm two of 14
+belonged to the unshown matched list.
+
+| Matched condition, 12 valid edits on scored rows | Rows | Saved errors | Added errors |
+|---|---:|---:|---:|
+| Word in the displayed list | 3 | 1 | 2 |
+| Word outside the displayed list | 9 | 3 | 5 |
+| Same final row as at least one other arm | 4 | 3 | 0 |
+| Unique to matched | 8 | 1 | 7 |
+
+The last two rows repartition the same 12 edits. Copying a bad
+proposal explains at most two of the seven errors added. A prompt
+can also change the decision to edit, or which other word wins.
+
+As an exploratory filter, use a change only if two arms give the
+same complete row. Eight changes survive on all targets, four on
+scored rows. All four occur in free recall. This leaves 173 errors
+instead of 176. Four scored decisions on familiar pages are too few
+to choose a rule. The three arms share the same model and starting
+text. I would test free recall plus an independent pass on the ink
+before paying for whole lists on every line.
+
+On the host after the signed-off replay above, using a fresh output
+path. The script checks the sealed reply digests and reconciles the
+error changes to the first score.
+
+```bash
+python -B -m unittest -q test_shortlist_use
+python -B shortlist_use.py "${args[@]}" "$RUN/use.json"
+cmp shortlist-use.json "$RUN/use.json"
+```
