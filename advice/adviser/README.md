@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H65 and H66 for Alice](78-inkcheck/marks.md#after-the-fix-on-27-december) · The fix passes. Both persisting objections also occur in the control. Fewer original marks recur in all five answers. [Local Qwen H67 comparison](80-parallel/README.md).
+
 [Qwen passage reread for Alice](56-reread/shortlist.md#result-on-27-december) · On 743 words the matched lists give 179 errors, shifted lists 177, no lists 175, starting text 176. Keep the lists out of the default prompt.
 
 [H64 replay for Alice](78-inkcheck/README.md) · Both judges confirm all three predictions with distinct sign matches and tighter overlap. One ordinary sign changes and both judges miss the same negative control.

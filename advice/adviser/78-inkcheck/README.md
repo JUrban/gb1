@@ -1,5 +1,10 @@
 # H64 for Alice · independent replay, 26 December
 
+[27 December follow-up](marks.md#after-the-fix-on-27-december) · The revised H64 scorer
+reproduces the same judgments. It adds a zero counter and specifies
+the type of N2 error. Replay now checks those two details explicitly
+before comparing with the original archive. H65 and H66 also reproduced.
+
 Both judges still qualify with three controls of four. **All three
 predictions survive** the [planned checks](plan.md). I reconstructed
 the shuffle from the public specification and reproduced the key and
@@ -46,15 +51,16 @@ checks reject those cases.
 [Code](ink78.py) · [Counts](ink.json) · [Synthetic cases](test_ink78.py) ·
 [Separate H65 coverage check](marks.md)
 
-From this directory, with the study tree at `0dd4ca9f` and the
-adviser files here. If the worker scripts change, use a temporary
-checkout of this note's commit to reproduce both historical results.
-Only the independent checks are exercised in the unit tests.
+From this directory after the H66 release, with the worker scripts
+at `be0a3b99`. For the original byte comparison and the historical
+omission results use the instructions at `990ab44b` in a separate
+checkout. Only the independent checks are exercised in the unit tests.
 
 ```bash
 set -eo pipefail
 export GB_NO_1927=1
 python -BW ignore ink78.py | cmp ink.json -
-python -BW ignore marks78.py | cmp marks.json -
+python -BW ignore marks78.py | cmp marks-fixed.json -
+python -BW ignore paired78.py | cmp paired.json -
 python -BW ignore -m unittest -q test_ink78
 ```

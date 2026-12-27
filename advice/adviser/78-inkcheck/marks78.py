@@ -10,7 +10,7 @@ sys.path[:0] = [str(ROOT/"scripts"),str(ROOT/"src")]
 import scholar_loop as loop
 
 REF = ROOT/"annotations/scholar_loop/ms1927/argue_referee_sonnet"
-KEY = "marks with the eight columns"
+KEY = "marks with the three new columns filled"
 
 
 def complete(row):
@@ -40,7 +40,8 @@ def fake(label):
 
 
 def trial(marks,rows,path):
-    worker = loop.mend_where(marks,rows,str(path))[KEY]
+    counts = loop.mend_where(marks,rows,str(path))
+    worker = counts[KEY if hasattr(loop,"assign_labels") else "marks with the eight columns"]
     joined = loop.mend_join(marks,rows)
     return dict(unique_complete=len(exact(marks,rows)),worker_columns=worker,
                 worker_answered=sum(v for k,v in joined.items() if k.startswith("marks answered: ")))
@@ -73,6 +74,7 @@ def study():
         omit = {"S11","S12","S15","S16","S17","S5"} if path.parent.name=="g02" else set()
         assert omit <= set(labels)
         totals["missing_six"].update(trial(labels,[r for r in rows if r[0] not in omit],path))
+    assert totals["full"]["worker_columns"]==25
     return dict(single_omissions=singles,synthetic=totals)
 
 

@@ -3,6 +3,7 @@ import unittest
 
 import ink78 as k
 import marks78 as m
+import paired78 as p
 
 
 class TestInk(unittest.TestCase):
@@ -52,6 +53,20 @@ class TestInk(unittest.TestCase):
 
 
 class TestMarks(unittest.TestCase):
+    def test_return_forms(self):
+        row = m.fake("A")
+        self.assertTrue(p.filled(row[:-1]+["supplied with an explanation"]))
+        self.assertFalse(p.filled(row[:-1]+["suppliedness"]))
+        self.assertFalse(p.filled(row[:-1]))
+        self.assertTrue(p.filled(row[:-1]+["page: p061 r12"]))
+
+    def test_pairing(self):
+        r = {"S1":["S1","","","no, unsupported"], "S11":["S11","","","yes"]}
+        self.assertEqual(p.marks(r,r),{"S1"})
+        self.assertEqual(p.cells(r,{"S1"},{"S11","S1"},{"S11"}),{"110":1,"011":1})
+        self.assertRaises(AssertionError,p.marks,r,{"S1":r["S1"]})
+        self.assertRaises(AssertionError,p.marks,r,dict(r,S1=["S1","","","not clear"]))
+
     def test_labels(self):
         marks = ["S1","S11"]
         one, eleven = map(m.fake,marks)

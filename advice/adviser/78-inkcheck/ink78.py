@@ -17,8 +17,26 @@ sys.path.insert(0,str(ROOT/"scripts"))
 import inkcheck as worker
 
 
+def archived(score):
+    """Translate only the two new reporting details of ec68a30f back to H64's old format."""
+    old = "wrong: an outline named where there is none"
+    new = old+" (as same beginning)"
+    for data in score.values():
+        counts = data["counts"]
+        added = "outlines called the same sign that are no partner, over all tasks"
+        if added in counts:
+            assert counts.pop(added)==0
+            assert "negative: "+old not in counts
+            counts["negative: "+old] = counts.pop("negative: "+new)
+            for t in data["tasks"].values():
+                if t.get("verdict")==new:
+                    assert t["relation"]=="same beginning" and t["kind"]=="negative"
+                    t["verdict"] = old
+    return score
+
+
 def replay():
-    """Rebuild the assignment and compare the worker score byte for byte in a temporary directory."""
+    """Rebuild the assignment and check the published score in a temporary directory."""
     spec = json.loads((DATA/"spec.json").read_bytes())
     rng = random.Random(spec["seed"])
     rng.shuffle(spec["find"])
@@ -43,7 +61,9 @@ def replay():
             shutil.copytree(DATA/judge,folder/"judges"/judge)
         with contextlib.redirect_stdout(io.StringIO()):
             worker.cmd_score(Namespace(dest=str(folder),show=False))
-        assert (folder/"score.json").read_bytes()==(DATA/"score.json").read_bytes()
+        result = (folder/"score.json").read_bytes()
+        record = (DATA/"score.json").read_bytes()
+        assert result==record or archived(json.loads(result))==json.loads(record)
     return key,dict(candidate_slots=seen.total(),distinct_rows=len(seen))
 
 

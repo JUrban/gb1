@@ -1,0 +1,33 @@
+{
+  "first_control_mended": {
+    "000": 64,
+    "001": 5,
+    "010": 6,
+    "011": 2,
+    "100": 6,
+    "101": 0,
+    "110": 17,
+    "111": 2
+  },
+  "original_source": {
+    "from the lecture": 3,
+    "from the lecture control": 2,
+    "from the lecture mended": 0,
+    "on the page": 14,
+    "on the page control": 10,
+    "on the page mended": 0,
+    "supplied": 8,
+    "supplied control": 7,
+    "supplied mended": 2
+  },
+  "totals": {
+    "answers": 5,
+    "complete": 24,
+    "fewer_new": 2,
+    "fewer_repeats": 5,
+    "more_new": 2,
+    "other_lines": 3,
+    "steps": 102,
+    "unique_lines": 25
+  }
+}

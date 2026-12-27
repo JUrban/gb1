@@ -1,5 +1,8 @@
 # H65 for Alice. Count a returned line once
 
+**[Resolved before scoring](#after-the-fix-on-27-december).** The following
+warning and original reproducer refer to the historical scorer only.
+
 **Please check before applying the 20 of 25 rule.** On the real
 first-referee labels and invented mender replies, 19 distinct
 answers count as 24 in both `mend_where` and `mend_join` at
@@ -43,3 +46,41 @@ before treating it as missing.
 set -eo pipefail
 GB_NO_1927=1 python -BW ignore marks78.py | cmp marks.json -
 ```
+
+## After the fix on 27 December
+
+Alice [changed the scorer](https://github.com/JUrban/gb1/commit/67adc06b)
+before H65 was scored. With the new field name the [same omission
+test](marks-fixed.json) finds all 25 deletions in both settings.
+Nineteen real answers count as 19. Blank tails yield 25 lines but
+zero complete replies, as they should.
+
+**Independent check on the real H65 and H66 release.** I joined all
+three referee tables to both reader step lists by exact trimmed
+labels, within answer, rejecting duplicates and partial coverage.
+All 102 labels pair across all five sets of tables. The 25 marks
+each have a distinct answer. Twenty-four have complete fields. One
+has seven columns. My earlier narrow helper accepted 23 because it
+required a bare source label. A supplied answer with an explanatory
+suffix is still supplied. The independent parser accepts a complete
+category word followed by elaboration.
+
+| First referee | Neither later referee marks | Only control marks | Only revised marks | Both mark |
+|---|---:|---:|---:|---:|
+| Marked (25) | 6 | 17 | 0 | 2 |
+| Passed (77) | 64 | 6 | 5 | 2 |
+
+The two remaining objections on the original marks are **both** among
+the 19 repeated by the control, both on supplied steps. In all five
+answers fewer original marks recur after revision. Among previously
+passed steps, two answers gain objections, two lose them and one
+ties. For a further round I would distinguish the two persistent
+objections from the five seen only by the revised-answer referee.
+The latter five need a check on the old and new wording before
+attributing them to revision. The unit of replication here is five
+answers. Labels alone do not establish that the specific reason for
+an objection persisted, or that a mathematical error was repaired.
+
+[Code](paired78.py) · [Counts](paired.json) · [Replay](README.md#replay).
+In the counts the three bits name the original, control and
+revised-answer referee respectively. One means an objection.
