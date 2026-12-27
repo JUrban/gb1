@@ -87,6 +87,7 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 8d | the sweep: one reader for the results of each unit that are still without a proof (H70) | `scholar_next.md` | `sweeplist`, `nextturn --sections c` | as stage 8, and `lines.tsv` | `sweepscore`, `nextscore --lines --page-only` |
 | 8e | the letters an outcome turns on, before judges who see no formula (H71, H72); the letters placed by two locators who see the formula with its letters blanked (H76 to H82) | `letter_locate.md`, `letter_judge.md` | `letter_locate.py build`, `spec`; `letter_check.py build` | `places.tsv`; `answers.tsv` | `letter_locate.py score`; `letter_check.py score` |
 | 8f | what the page does with a line (laid down, or claimed), asked blind of two referees of two models (H73) | `scholar_noproof.md` | `noproof`, `noproof --same` | `noproof.tsv` | `noproofscore --second --amend` |
+| 8g | our own layer: the formula marks a second pass left unread, and single signs a ledger would change in rows without transcription, typed by two readers who have the row with a mark, the rows above and below and the photograph, and no argument; hidden controls with a formula taken out and with a mark where nothing stands (H83, H84) | `unread_mark.md` | `loop_marks.py`, `loop_marks.py packet --context 2 --planted N` | `answers.tsv` | `loop_marks.py score`, `publish --rule h84`; then build the edition's pages |
 | 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
 | 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
 | 9b | a second referee of the other model (H49) | the same brief, reader `claude-sonnet-5-6` | `referee --brief scholar_referee2.md` into a second folder | the same | `refscore` |
@@ -1615,7 +1616,9 @@ Not prepared, in the order I would take them (each needs its registration first)
    (H81), and five signs that are capitals, a connective and a zero (H82).  Next in reach: the same for the
    ledgers of 1927 and 1934 (by counts only, private); German and Greek letters and indices as places, which
    eight table lines of 1929/30 turn on; and the letters the tables' formulas leave open (`letters_open`),
-   which needs the typed row of each formula.
+   which needs the typed row of each formula.  Stage 8g on the two other manuscripts: their readings leave
+   30 formula marks (1927) and 50 (1934) unread; with one control to every two marks about 1.5 million
+   tokens at the cost of H83 and H84 (12,525 tokens a row for the pair of readers), 1934 by counts only.
 2. *A column for a corrected statement* in the table of stage 7, so that the eight lines of 1927 proved in
    a narrower form say what was proved and not only where to read it; and the column "what the page does" of
    stage 8f for all lines, not for 58.
