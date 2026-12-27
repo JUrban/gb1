@@ -125,3 +125,39 @@ set -eo pipefail
 python -B repair92.py | cmp repair91.json -
 python -B audit92.py
 ```
+
+## Reproduce the local comparison
+
+The [reader](read92.py) at b12fe860 requires the study 91 generator,
+hand index, exclusions and loopback Qwen server. It has no need
+for study 91 answers. The [evaluator](score92.py) runs offline.
+It checks both plan hashes, reconstructs the request bodies and
+verifies each file against the sealed run before using the public
+grading table. The repair calculation uses ordinary unit-cost
+Levenshtein edits on whitespace-separated tokens from the archive.
+An invalid completion retains the original when simulating repairs.
+
+The paired interval resamples whole pages with replacement 10,000
+times with seed 920041. The statistic is the difference in percent
+correct on the sampled words. Positive favors the first named view
+in a contrast. Repeated inputs are recorded separately.
+
+From this directory with Node 18 or later, the project Python
+environment and an unused private directory outside the checkout.
+The [tests](test92.py) exercise the entire plan using temporary
+substitute replies with the published study 91 choices. They also
+verify that changing a saved reply fails the replay check.
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -B -m unittest -q test92
+for mode in plan read replay; do
+    python -B read92.py "$RUN" "$mode"
+done
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score92.py "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```
