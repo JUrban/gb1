@@ -1,0 +1,42 @@
+03a order ((), 'order') False True
+03b order ((), 'order') False True
+03c order (((0, 1),), 'order') True False
+03d order (((0, 1),), 'order') True False
+03e order (((0, 1),), 'order') True False
+03f order (((0, 1),), 'order') True False
+05a -
+05b -
+05c split (((0, 1),), 'split', 0) True False
+05d split (((0, 1),), 'split', 0) True False
+05e -
+05f -
+05g -
+05h -
+06a jump (((0, 1),), 'jump', 0) True False
+06b jump (((0, 1),), 'jump', 0) True False
+06c jump (((0, 1),), 'jump', 0) True False
+06d jump (((0, 1),), 'jump', 0) True False
+06e jump (((0, 1),), 'jump', 0) True False
+06f jump (((0, 1),), 'jump', 0) True False
+07a later (((0, 1),), 'later') (0,) ()
+07b later (((0, 1),), 'later') (0,) ()
+09a last (((0, 1),), 'last') (1,) (0, 1)
+09b last (((0, 1),), 'last') (1,) (0, 1)
+09c first (((0, 1),), 'first') (0,) (0, 1)
+09d first (((0, 1),), 'first') (0,) (0, 1)
+05a+05b split (((0, 1),), 'split', 0) True False
+05a+05e split (((0, 1),), 'split', 1) False True
+05a+05f split (((0, 1),), 'split', 1) False True
+05a+05g split (((0, 1),), 'split', 1) False True
+05a+05h split (((0, 1),), 'split', 1) False True
+05b+05e split (((0, 1),), 'split', 1) False True
+05b+05f split (((0, 1),), 'split', 1) False True
+05b+05g split (((0, 1),), 'split', 1) False True
+05b+05h split (((0, 1),), 'split', 1) False True
+05e+05f -
+05e+05g -
+05e+05h split (((0, 1),), 'split', 0) True False
+05f+05g split (((0, 1),), 'split', 0) True False
+05f+05h -
+05g+05h -
+07a+07b later (((0, 1),), 'later') (0,) (1,)

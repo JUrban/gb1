@@ -56,7 +56,8 @@ def evidence():
         tree, word = scan(rows[k])
         assert tree == rows[k] and tree[:2] == ("ex", "Y")
         for key, c in zip(seq, word, strict=True):
-            assert labels.setdefault(key, c) == c
+            if labels.setdefault(key, c) != c:
+                raise ValueError(f"Inconsistent argument at {key}")
     return rows, slots, labels
 
 
