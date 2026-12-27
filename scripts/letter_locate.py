@@ -249,11 +249,14 @@ def cmd_score(a):
 def cmd_uses(a):
     """uses DEST[,DEST2] OUT.tsv --classes x,y --asked FILE: the list of uses for `spec`, made by rule.  The places of
     FILE (page_rNN<TAB>blank) are asked.  The other places on which the locators agree and whose typed letter is one
-    of the classes are taken letter by letter and page by page: the pages of the asked places first, then the others;
-    on each page the second, fifth, eighth place of a letter is a hidden control and the others are shown; the pages
-    are gone through in turn, one place at a time, up to --shown and --hidden of each letter.  So every letter is
-    shown, where the typing has it there, on the page of the place asked: a judge must not be able to tell the
-    letter from the page (H79)."""
+    of the classes are taken letter by letter.  A page that has two or more of the letters is *paired*: there the
+    page cannot tell which letter a cut shows.  Hidden controls, up to --hidden a letter: first from the asked pages
+    that are paired (the second, fifth, … place of the letter, so that the first stays an example), then from the
+    other paired pages (the first, fourth, …), and only if that does not fill the number from pages with one of the
+    letters (the second, fifth, …; counted as weak in the printed line).  Examples, up to --shown a letter: the
+    places left, the asked pages first, then the paired ones, then the others, the pages gone through in turn one
+    place at a time.  So a judge sees every letter in the ink of the page asked wherever the typing has it there,
+    and a control is right only by its strokes (H79, H80)."""
     asked = []
     for l in open(a.asked, encoding="utf-8"):
         c = l.split()
@@ -269,17 +272,24 @@ def cmd_uses(a):
                 k = (h["tag"], b); p, q = (point(ans[n][k], marks[h["tag"]]) for n in names)
                 if k not in asked and h["letters"][b - 1] in classes and same(p, q):
                     pool[h["letters"][b - 1]][h["page"]].append(k)
-    n = collections.Counter(); out = [(k, "asked") for k in asked]; said = []
+    paired = {pg for pg in {pg for lab in classes for pg in pool[lab]} if sum(pg in pool[lab] for lab in classes) >= 2}
+    out = [(k, "asked") for k in asked]; said = []
     for lab in classes:
-        pages = sorted(pool[lab], key=lambda pg: (pg not in first, pg)); depth = max([len(pool[lab][pg]) for pg in pages] or [0])
-        for i in range(depth):
-            for pg in pages:
-                if i < len(pool[lab][pg]):
-                    use = "hidden" if i % 3 == 1 else "shown"
-                    if n[(lab, use)] < (a.hidden if use == "hidden" else a.shown):
-                        n[(lab, use)] += 1; out.append((pool[lab][pg][i], use))
-        said.append(f"{lab}: {n[(lab, 'shown')]} shown, {n[(lab, 'hidden')]} hidden, of {sum(len(v) for v in pool[lab].values())} agreed places on {len(pages)} pages"
-                    + ("" if not first - set(pool[lab]) else f" (none on {', '.join(sorted(first - set(pool[lab])))})"))
+        pages = sorted(pool[lab], key=lambda pg: (pg not in first, pg not in paired, pg)); hid = []
+
+        def take(pgs, start):
+            for i in range(start, max([len(pool[lab][pg]) for pg in pgs] or [0]), 3):
+                for pg in pgs:
+                    if i < len(pool[lab][pg]) and len(hid) < a.hidden:
+                        hid.append(pool[lab][pg][i])
+        take([pg for pg in pages if pg in first and pg in paired], 1); take([pg for pg in pages if pg not in first and pg in paired], 0)
+        strong = len(hid); take([pg for pg in pages if pg not in paired], 1)
+        rest = {pg: [k for k in pool[lab][pg] if k not in hid] for pg in pages}; shown = []
+        for i in range(max([len(v) for v in rest.values()] or [0])):
+            shown += [rest[pg][i] for pg in pages if i < len(rest[pg]) and len(shown) + sum(i < len(rest[q]) for q in pages[:pages.index(pg)]) < a.shown]
+        shown = shown[:a.shown]; out += [(k, "hidden") for k in hid] + [(k, "shown") for k in shown]
+        said.append(f"{lab}: {len(shown)} shown, {len(hid)} hidden" + (f" ({len(hid) - strong} of them from pages with one of the letters only)" if len(hid) > strong else "")
+                    + f", of {sum(len(v) for v in pool[lab].values())} agreed places on {len(pages)} pages" + ("" if not first - set(pool[lab]) else f" (none on {', '.join(sorted(first - set(pool[lab])))})"))
     open(a.out, "w", encoding="utf-8").write("".join(f"{k[0]}\t{k[1]}\t{u}\n" for k, u in sorted(out)))
     print("asked: " + str(len(asked)) + "; " + "; ".join(said))
 

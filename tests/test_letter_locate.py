@@ -84,7 +84,8 @@ def test_examples_come_from_the_page_of_the_place_asked_first_and_a_cut_shows_no
         use = {(c[0], int(c[1])): c[2] for c in got}
         assert use[("p020_r01", 3)] == "asked" and use[("p020_r01", 1)] == "shown" and use[("p020_r01", 2)] == "shown"      # x and y of the asked page are shown first
         assert sum(u == "shown" for u in use.values()) == 6 and sum(u == "hidden" for u in use.values()) == 2
-        assert use[("p020_r01", 4)] == "hidden" and use[("p010_r01", 1)] == "shown"                                          # the second x of a page is a control
+        assert use[("p020_r01", 4)] == "hidden" and use[("p010_r01", 1)] == "shown"                                          # the second x of the asked page is a control
+        assert use[("p010_r01", 4)] == "hidden" and use[("p030_r01", 1)] == "shown" and use[("p030_r01", 2)] == "shown"      # the y control comes from a page that has x too, not from the page of y alone
     a = LC.level(Image.new("RGB", (20, 20), (120, 115, 90))); b = Image.new("RGB", (20, 20), (150, 148, 140)); b.putpixel((3, 3), (20, 20, 20)); b = LC.level(b)
     assert len(set(np.asarray(b)[10, 10])) == 1 and abs(int(np.asarray(b)[10, 10][0]) - 215) <= 1 and int(np.asarray(b)[3, 3][0]) <= 215
     assert len(set(np.asarray(a)[0, 0])) == 1                                                                              # grey whatever the paper

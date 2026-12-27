@@ -18908,3 +18908,23 @@ or a judge says *cannot tell*, the place is open and listed so.
 tint draws a tail below the line.  a-u is where the paper could have done the work: I expect u from both
 judges at the clearest two or three places and more *cannot tell* than the one before.
 About 0.35 million tokens.
+
+## H80, amended before any judge was started: controls from pages that hold both letters (27 Dec 2026, 04:18 UTC)
+
+Locator folder E: both locators place 32 of 32 blanks by a mark and agree on 32 of 32 (Opus 50,069 tokens,
+Sonnet 47,375; logs clean).
+Building the a-u packet by the rule registered above I saw that its hidden controls would again come from pages
+with one of the two letters only (a from pages 53, 55, 60; u from 24, 43, 81).  Grey cuts take the tint away,
+but not the pen, the size or the blur of a page; a control that can be got right by knowing the page tests
+nothing.  Changed before any judge saw a folder (the three folders built by the first rule were removed
+unopened): a page with two or more of the letters is *paired*; hidden controls come first from asked pages that
+are paired, then from other paired pages, and from single-letter pages only if those do not give enough (the
+tool then prints how many).  Examples: asked pages first, then paired, then the others.  Tests pass (339).
+The packets as built (grey, levels fixed):
+*x-y*: 9 shown, 5 hidden, 3 asked; all three pages have both letters; hidden from pages 60, 66, 118.
+*a-b-c*: 15 shown, 9 hidden, 2 asked; hidden from pages 31, 32, 43 and 60, all with at least two of the letters.
+The typing has no c on pages 60 and 66 apart from the place asked, so c is shown from pages 53 and 55 only.
+*a-u*: 10 shown, 6 hidden, 6 asked; page 51 has no labelled a or u; the six hidden controls are a and u out of
+the same rows of pages 31, 32, 43; examples from pages 24, 43, 81 (u) and 53, 55, 60, 66 (a).
+Rule and expectation as registered.  One thing the design still cannot exclude and I name it: a judge sees
+what stands beside the letter (brackets on page 51, neighbours in a row of letters elsewhere).
