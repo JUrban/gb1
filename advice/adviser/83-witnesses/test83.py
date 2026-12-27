@@ -3,6 +3,7 @@
 import unittest
 from itertools import product
 
+import joint83 as joint
 import transfer83 as t
 
 
@@ -68,6 +69,86 @@ class TestTransfer(unittest.TestCase):
                 " ".join(a for a, v in outs.items() if not v[1][0])
             )
         self.assertEqual(seen, accepted)
+
+    def test_joint(self):
+        propagated = 0
+        kept = 0
+        cost = [0, 0]
+        for tree in t.corpus():
+            orig = "".join(s for _, _, s in t.sites(tree))
+            options = joint.survivors(tree)
+            kept += len(options)
+            self.assertIn(orig, options)
+            for reading in options:
+                # Transposition reverses each argument pair, leaving xx and yy alone.
+                transposed = "".join(
+                    reading[i : i + 2][::-1] for i in range(0, len(reading), 2)
+                )
+                self.assertIn(transposed, options)
+            for b in (False, True):
+                routes = dict(joint.paths(options, b))
+                self.assertEqual(set(routes), set(options))
+                cost[int(b)] += len(routes[orig])
+                for reading, indices in routes.items():
+                    self.assertEqual(len(indices), len(set(indices)))
+                    self.assertEqual(
+                        [
+                            v
+                            for v in options
+                            if all(v[i - 1] == reading[i - 1] for i in indices)
+                        ],
+                        [reading],
+                    )
+            for position in routes[orig]:
+                distance = joint.one_wrong(options, orig, position)
+                self.assertIn(distance, (1, 2))
+                propagated += distance == 2
+        self.assertEqual(propagated, 22)
+        self.assertEqual(kept, 337)
+        self.assertEqual(cost, [34, 34])
+
+    def test_continuations(self):
+        # Read only the consequent on 78 r03, withholding the repeated premise.
+        def row(page, line):
+            d = (
+                (t.ROOT / f"edition/pages/p{page:03}.md")
+                .read_text()
+                .split("## D.")[1]
+                .split("## E.")[0]
+            )
+            return d.split(f"**l{line:02}**")[1].split("- **l")[0]
+
+        target = row(78, 3).splitlines()[0].split("\\seq")[1].strip().rstrip("$")
+        self.assertEqual(target, "A(a,b)")
+        display = (
+            row(94, 23).split("formulas read from the photograph")[1].split("$")[1]
+        )
+        self.assertEqual(display, r"(z)(Ex)(Ey)(\overline{A(x,y)} \vee A(z,z))")
+
+        def atom(s):
+            return f"A({s[0]},{s[1]})"
+
+        same_order = [
+            s for s in t.ALTS if atom(s.translate(str.maketrans("xy", "ab"))) == target
+        ]
+        either = [
+            s
+            for s in t.ALTS
+            if any(
+                atom(s.translate(str.maketrans("xy", args))) == target
+                for args in ("ab", "ba")
+            )
+        ]
+        self.assertEqual(same_order, ["xy"])
+        self.assertEqual(either, ["xy", "yx"])
+        self.assertEqual(
+            [
+                s
+                for s in t.ALTS
+                if r"(z)(Ex)(Ey)(\overline{" + atom(s) + r"} \vee A(z,z))" == display
+            ],
+            ["xy"],
+        )
 
     def test_exclusions(self):
         for s in (
