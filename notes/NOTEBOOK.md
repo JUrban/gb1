@@ -17783,3 +17783,19 @@ and the reader derived that equation by a program-checked derivation and calls t
 So what the reader calls proved is a consequence, not an axiom.  Written here before a referee is built:
 clause (b) is decided for R251 by the Opus referee of that item (does the derivation stand, and is the
 equation a consequence on the page); for R252 and R253 it holds as written.  Nothing else of the rule changes.
+
+## H70, before any amendment: a hand-in that says two things of one line (27 Dec 2026, 00:41 UTC)
+
+Six of the eight readers are in.  One of them (1927) gives a line the word *nothing to prove* in `lines.tsv`
+and proposes for the same line, in `verdict.tsv`, the status *stated, proof supplied by a reader*.  The
+registration did not foresee the two files disagreeing.  The stricter reading, fixed here before any table is
+amended: a line takes a new status only where the reader's `lines.tsv` has *proved*, *proved by hand* or
+*refuted* for it, the status proposed in `verdict.tsv` fits that word, and no referee says *does not stand*;
+a line on which the two files disagree is held (`nextscore --hold`) and counted.  *Nothing to prove* changes
+no status: the table has no status for an axiom or a definition, which two readers have now pointed out;
+those lines are counted apart and leave the count of lines without a proof only in the report's wording,
+not in the table.
+
+The folders for 1934 are built as well (private; the same command on `data/ms1934/loop/L12/sweep/list`
+with the ledger of `data/ms1934/loop/L4/ledger`): 11 folders citing 17 result lines; the twelfth item names
+more than twelve pages and was skipped by the builder, to be split before its slice.
