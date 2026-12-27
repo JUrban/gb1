@@ -17770,3 +17770,16 @@ fails (a) or (c) goes to an Opus reader; if two or more items fail, the rest of 
 A line of the table changes only by the standing rule (`nextscore --amend --referee`: where no referee says
 *does not stand*).  The rest (19 items of 1927, 12 of 1934) follows in slices of at most eight, each
 registered with the counts of the slice before it.
+
+## H70, before any referee: one premise of my registration was wrong (27 Dec 2026, 00:36 UTC)
+
+The three Sonnet readers of 1929/30 are in (logs clean; 5, 7 and 6 checks, all pass on my rerun).  Their
+`lines.tsv`: R252 and R253 *nothing to prove*, R287 *refuted*, R289 *proved by hand*, and **R251 *proved***.
+I had registered "the three axiom groups come back *nothing to prove* (3 of 3), no line of the five as
+*proved*", and clause (b) of the rule, "no axiom group of 1929/30 is called proved".  By the letter both are
+missed at R251.  The premise was mine and wrong: I had read the titles of the lines and not their statements.
+The statement of R251 in the table ends with an equation that the page draws from the axioms of the group,
+and the reader derived that equation by a program-checked derivation and calls the rest of the line axioms.
+So what the reader calls proved is a consequence, not an axiom.  Written here before a referee is built:
+clause (b) is decided for R251 by the Opus referee of that item (does the derivation stand, and is the
+equation a consequence on the page); for R252 and R253 it holds as written.  Nothing else of the rule changes.
