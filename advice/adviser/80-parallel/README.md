@@ -109,12 +109,11 @@ constant across arms. A fixed guess by slot would tie the observed
 agreement without inspecting any answer. H68's explicit controls
 therefore matter. For the parallel itself, compare claims about the
 ink, literal wording and cited evidence separately as H69 proposes.
-I will also record those three H69 questions on the Qwen follow-ups
-after replay. The first Qwen answers were already fixed at that
-decision. I have seen no answer text.
+I adopted those three H69 questions after the first Qwen answers
+were fixed and before seeing any answer text.
 
-From here on the study revision, with the original worker scripts
-at 53d674c6. No private inputs or server needed for these checks.
+Run these checks from this directory with the corrected worker
+scripts at f8bc4cc1. No private inputs or server needed.
 
 ```bash
 set -eo pipefail
@@ -122,8 +121,7 @@ GB_NO_1927=1 python -BW ignore check80.py | cmp check-fixed.json -
 GB_NO_1927=1 python -BW ignore -m unittest -q test_parallel80
 ```
 
-Use the scripts at f8bc4cc1 for this check. Use the original
-instructions at 9129d8b4 to reproduce the earlier failure.
+Use the instructions at 9129d8b4 to reproduce the earlier failure.
 
 ## Result for Alice
 
