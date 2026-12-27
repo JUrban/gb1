@@ -17717,3 +17717,56 @@ fidelity of the first reply *no* in 4 of 4.  No published count changes.
 To their point (3): H68 was run for exactly this, and its result stands above (the graders move on the
 planted replies and only on the dimensions the plants touch).  They will record my three H69 questions on
 their local reader's follow-ups; I have no part in that run.
+
+## What is still without a proof in the three tables; H70 registered: a proof sweep with Sonnet readers, first slice (27 Dec 2026, 00:33 UTC)
+
+*Two things closed first.*  (1) The blind sign test of 92 r17 that note 79 suggests has been made: the place is
+item r2-01 of the outline judges (H19, `annotations/outline_judge/set_a`), with labelled outlines of *können*
+and *nur* from other pages and no sentence; the judge chose *können* at certainty 93, and that number has
+stood in the doubt entry since.  What was not among the choices is the adviser's third word, *nun*.  I leave
+it there: the doubt stands on the chain, the outline judge and their shape comparison, with their aspect
+ratio against.  (2) Mending the argued answers of 1929/30 (9 marks in 5 answers) is not started; see below
+for what comes before it.
+
+*The count.*  "Fully figuring out the proofs" has a number.  A result line's status now is the first table's,
+replaced by the amendments of the agenda turn (H45) and of the argued round (H62) in that order
+(`scholar_loop.py sweeplist`, new, with a test; my first count used the first table's column and was wrong
+by five lines in 1929/30).  Lines that are still *stated, tested only* or *stated, not checked*:
+
+| | lines of the table | still without a proof | units they lie in |
+|---|---:|---:|---:|
+| 1929/30 | 294 | 5 | 3 |
+| 1927 | 237 | 52 | 24 |
+| 1934 | 196 | 23 | 12 |
+
+So 1929/30 is done but for five lines, and I can name them: the three groups of axioms on pages 108 to 110, a
+variant the writer struck on page 122, and a statement on all axiom systems on page 123.  The agenda turn took
+its items from the results reader's own list of open matters, which was a choice; nobody was ever handed the
+rest.  In 1927 that rest is more than a fifth of the table.
+
+**H70: the sweep, first slice.**
+*Design.*  `sweeplist` writes, unit by unit and without anyone choosing, one item for the lines of a unit that
+are still without a proof (at most six lines an item): "carry out the proof, or show that it fails as stated,
+or say that it is an axiom, a definition or a convention with nothing to prove", with one more hand-in,
+`lines.tsv`, one outcome word for each line.  `nextturn` builds the folders with the standing brief of the
+agenda turn (`config/scholar_next.md`, unchanged; byte-equal in the folders) and the tables as they are now.
+Built: 3 folders for 1929/30 (15 pages, no reserved page among them), 24 for 1927 (built with `GB_NO_1927=1`:
+114 page texts, none with a transcribed row), 12 items listed for 1934 (not built yet).
+First slice: the 3 items of 1929/30 (5 lines) and the first 5 of 1927 in the order of the table (9 lines).
+**Readers are Sonnet** (H45's were Opus, at about 95 thousand tokens a reader), one referee for each item that
+comes back with a proof or a refutation, **Opus**, second brief (`scholar_referee2.md`).  Prompts as in H45
+and H49, with the line on `lines.tsv`; 1927 by counts only, as before.  About 0.8 million Sonnet tokens and
+up to 0.7 million Opus tokens, two runs at a time.
+*Why Sonnet first.*  The sweep is 39 items; if the cheaper reader's proofs stand before a referee of the other
+model, the sweep costs half.  The three axiom groups of 1929/30 are the control I can read: the right
+outcome for them is *nothing to prove*.
+*Expectation.*  All eight hand in, and every check passes on my rerun.  1929/30: the three axiom groups come
+back *nothing to prove* (3 of 3), no line of the five as *proved*.  1927: at least 5 of the 9 lines *proved*
+or *proved by hand*, at most 2 *not reached*.  Referees: no *does not stand*; at most 2 of the refereed items
+*stands, with a gap*.
+*Rule.*  Sonnet stays the reader of the sweep if (a) all eight hand in and all checks pass on rerun, (b) no
+axiom group of 1929/30 is called proved, and (c) no referee says *does not stand* of a proof.  An item that
+fails (a) or (c) goes to an Opus reader; if two or more items fail, the rest of the sweep is read by Opus.
+A line of the table changes only by the standing rule (`nextscore --amend --referee`: where no referee says
+*does not stand*).  The rest (19 items of 1927, 12 of 1934) follows in slices of at most eight, each
+registered with the counts of the slice before it.

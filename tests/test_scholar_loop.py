@@ -446,3 +446,15 @@ def test_the_control_folder_holds_the_answer_as_it_was_before_mending():
         assert not os.path.exists(f"{d}/ctl/readers/g01/tools/NEED_FIRST") and not os.path.exists(f"{d}/ctl/readers/g01/mend.tsv")
         i = json.load(open(f"{d}/ctl/readers/index.json"))[0]
         assert i["mended"] is False and i["marks_before"] == ["S1"]
+
+
+def test_the_status_of_a_line_is_the_last_amendment_and_the_sweep_lists_what_is_still_unproved():
+    first = [["R001", "c01", "3", "t", "s", "f", "stated, tested only", "-", "-"], ["R002", "c01,c02", "4-5 (insert)", "t", "s", "f", "stated, not checked", "-", "-"],
+             ["R003", "c02", "7", "t", "s", "f", "proved on the page", "-", "-"], ["R004", "c02", "8", "t", "s", "f", "stated, tested only", "-", "-"]]
+    a1 = [r + ["stated, proof supplied by a reader", "t01"] if r[0] == "R001" else r + ["-", "-"] for r in first]
+    a2 = [r + ["stated, tested only", "g02"] if r[0] == "R003" else r + ["-", "-"] for r in first]
+    now = SL.status_now(first, [a1, a2])
+    assert now == {"R001": "stated, proof supplied by a reader", "R002": "stated, not checked", "R003": "stated, tested only", "R004": "stated, tested only"}
+    assert SL.sweep_items(first, now) == [("c01", [4, 5], ["R002"]), ("c02", [7, 8], ["R003", "R004"])]
+    assert SL.sweep_items(first, now, per_item=1)[1:] == [("c02", [7], ["R003"]), ("c02", [8], ["R004"])]
+    assert SL.next_pages("1. Unit c02, pages 7, 8: the results R003, R004 stand") == [7, 8]

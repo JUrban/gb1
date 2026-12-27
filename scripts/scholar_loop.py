@@ -1552,6 +1552,8 @@ def main():
     p = sub.add_parser("resultscore"); p.add_argument("dest"); p.set_defaults(f=cmd_resultscore)
     p = sub.add_parser("maskfscore"); p.add_argument("out"); p.add_argument("--other", help="the folder of another arm, scored before"); p.set_defaults(f=cmd_maskfscore)
     p = sub.add_parser("resultscompare"); p.add_argument("a"); p.add_argument("b"); p.set_defaults(f=cmd_resultscompare)
+    p = sub.add_parser("sweeplist"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--amended", help="results_amended.tsv of the earlier rounds, in order, with commas"); p.add_argument("--per-item", type=int, default=6); p.add_argument("--skip", help="result lines to leave out"); p.set_defaults(f=cmd_sweeplist)
+    p = sub.add_parser("sweepscore"); p.add_argument("dest"); p.set_defaults(f=cmd_sweepscore)
     p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
     p.add_argument("--sections", default="a,c", help="sections of open_v3.md to build folders for; b = claims no program decides (kind argue, brief config/scholar_argue.md)")
@@ -1890,6 +1892,103 @@ def cmd_searchcorpus(a):
         f.write("unit\tpage\trow\tlayer\ttext\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows))
     by = collections.Counter(r[3] for r in rows)
     print(f"pages: {len({r[1] for r in rows})}; rows: {len(rows)}; by layer: " + ", ".join(f"{k} {v}" for k, v in sorted(by.items())) + f"; rows with a formula: {sum('$' in r[4] for r in rows)}")
+
+
+UNPROVED = re.compile(r"stated, (tested only|not checked)")
+
+
+def status_now(first, amended):
+    """{id: status} after the amendments: column 7 of the first table, replaced by column 10 of each amended table in
+    the order given, where that column holds a status.  first and amended are lists of rows (lists of fields)."""
+    out = {c[0].strip(): c[6].strip() for c in first if len(c) > 6 and re.match(r"[RSX]\d", c[0].strip())}
+    for tab in amended:
+        for c in tab:
+            if len(c) > 9 and c[0].strip() in out and c[9].strip() not in ("", "-"):
+                out[c[0].strip()] = c[9].strip()
+    return out
+
+
+def sweep_items(first, now, per_item=6):
+    """The results the table still has as stated and only tested or not checked, unit by unit (the first unit a line
+    names), as [(unit, pages, [ids])]; a unit with more than per_item such lines gives more than one item."""
+    by = collections.OrderedDict()
+    for c in first:
+        k = c[0].strip()
+        if k in now and UNPROVED.search(now[k]):
+            by.setdefault(c[1].split(",")[0].strip(), []).append((k, [int(x) for x in re.findall(r"\d{1,3}", re.sub(r"\([^)]*\)", " ", c[2]))]))
+    out = []
+    for unit, ls in by.items():
+        for i in range(0, len(ls), per_item):
+            part = ls[i:i + per_item]; pages = []
+            for _, ps in part:
+                pages += [q for q in ps if q not in pages]
+            out.append((unit, pages, [k for k, _ in part]))
+    return out
+
+
+def cmd_sweeplist(a):
+    """sweeplist RES DEST --amended FILE,FILE: a folder like RES (tables, account) whose open_v3.md lists, unit by
+    unit, the results still without a proof after the amendments of the earlier rounds, as items of section (c)
+    for `nextturn`; DEST/results.tsv carries the status of every line as it is now."""
+    rows = lambda f: [l.rstrip("\n").split("\t") for l in open(f, encoding="utf-8", errors="replace") if l.strip()]
+    first = rows(f"{a.res}/results.tsv"); now = status_now(first, [rows(f) for f in (a.amended.split(",") if a.amended else [])])
+    items = sweep_items(first, now, a.per_item); skip = set(a.skip.split(",")) if a.skip else set()
+    os.makedirs(a.dest, exist_ok=False); T = collections.Counter()
+    with open(f"{a.dest}/results.tsv", "w", encoding="utf-8") as f:
+        for c in first:
+            k = c[0].strip(); c = (c + [""] * 9)[:9]
+            if k in now and now[k] != c[6].strip():
+                c[8] = (c[8] + "; " if c[8].strip() not in ("", "-") else "") + f"status amended in an earlier round (first table: {c[6].strip()})"; c[6] = now[k]; T["lines whose status was amended in an earlier round"] += 1
+            f.write("\t".join(c) + "\n")
+    for n in ("slips.tsv", "cross.tsv", "lecture_v3.md"):
+        if os.path.exists(f"{a.res}/{n}"):
+            shutil.copy(f"{a.res}/{n}", f"{a.dest}/{n}")
+    body = ["# Results still without a proof, unit by unit", "", "Made by script from the table of results and the amendments of the earlier rounds; nobody chose the items.", "",
+            "## (c) What a next round should compute", ""]
+    for unit, pages, ids in items:
+        if skip & set(ids):
+            ids = [k for k in ids if k not in skip]; T["lines left out by --skip"] += 1
+            if not ids:
+                continue
+        T["items"] += 1; T["result lines in the items"] += len(ids)
+        body.append(f"{T['items']}. Unit {unit}, pages {', '.join(map(str, pages))}: the results {', '.join(ids)} stand in the table as *stated, tested only* or *stated, not checked*. "
+                    "For each of them: carry out the proof, every step computed or derived; or show that it fails as stated; or say that it is an axiom, a definition or a convention "
+                    "and that there is nothing to prove. Beside the files of the brief hand in `lines.tsv`, tab-separated, one line for each of these results: "
+                    "its number, then one of `proved`, `proved by hand`, `refuted`, `nothing to prove`, `not reached`, then one sentence.")
+    open(f"{a.dest}/open_v3.md", "w", encoding="utf-8").write("\n".join(body) + "\n")
+    T["lines of the table"] = len(first); T["lines without a proof now"] = sum(bool(UNPROVED.search(v)) for v in now.values())
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+
+
+LINE_WORDS = ("proved by hand", "proved", "refuted", "nothing to prove", "not reached")
+
+
+def cmd_sweepscore(a):
+    """sweepscore NEXT: over the folders of a sweep, the lines of the readers' lines.tsv by outcome, against the result
+    lines their items cite."""
+    T = collections.Counter()
+    for x in json.load(open(f"{a.dest}/readers/index.json")):
+        d = f"{a.dest}/readers/{x['reader']}"; cited = [c for c in x.get("cited", []) if c.startswith("R")]; T["items"] += 1; T["result lines cited"] += len(cited)
+        if not os.path.exists(f"{d}/done.txt"):
+            T["items not handed in"] += 1; continue
+        got = {}
+        if os.path.exists(f"{d}/lines.tsv"):
+            for l in open(f"{d}/lines.tsv", encoding="utf-8", errors="replace"):
+                c = [y.strip() for y in l.rstrip("\n").split("\t")]
+                m = re.match(r"R0*(\d+)$", c[0]) if c and c[0] else None
+                if m and len(c) > 1:
+                    w = c[1].lower().strip("`* .")
+                    got.setdefault("R%03d" % int(m.group(1)), []).append(w if w in LINE_WORDS else None)
+        else:
+            T["items without lines.tsv"] += 1
+        for k in cited:
+            v = got.get(k)
+            T["lines: " + ("no line" if not v else "two lines" if len(v) > 1 else "another word" if v[0] is None else v[0])] += 1
+        T["lines of lines.tsv that name no cited result"] += sum(k not in cited for k in got)
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.dest}/sweepscore.json", "w"), indent=1)
 
 
 def cmd_nextturn(a):
