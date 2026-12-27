@@ -100,6 +100,20 @@ def problems(de, en):
     return out
 
 
+ABBR = re.compile(r"\b(?:e\.g\.|i\.e\.|resp\.|etc\.|cf\.|viz\.|[A-Za-zÄÖÜäöü]{1,3}\.|\d+\.)")
+
+
+def stops(par):
+    """Full stops that end something: outside formulas, abbreviations and numbers apart."""
+    return len(re.findall(r"\.(?=\s|$|[)\]~”\"])", ABBR.sub(" ", protect(NOTE.sub(" ", par))[0])))
+
+
+def stops_added(german, english):
+    """{name: (German, English)} for the sections whose English has more full stops than the German.  Not a failure: a remark."""
+    G, E = sections(german), sections(english)
+    return {n: (stops(G[n]), stops(E[n])) for n in G if n in E and stops(E[n]) > stops(G[n])}
+
+
 def check(german, english):
     """{name: [(kind, detail)]} for every section of the German; an empty list is a section that passes."""
     G, E = sections(german), sections(english)
@@ -129,6 +143,8 @@ def main():
     for name, ps in bad.items():
         for kind, detail in ps:
             print(f"{name}: {kind}: {detail}")
+    for name, (x, y) in stops_added(open(g, encoding="utf-8").read(), open(e, encoding="utf-8").read()).items():
+        print(f"{name}: remark, not a problem: {y} full stops where the German has {x}; if you ended a sentence the German does not end, take the stop out")
     print(f"{len(res)} sections, {len(bad)} with a problem")
     return 1 if bad else 0
 

@@ -72,3 +72,44 @@ def test_batches_keep_the_reading_order_and_part_the_two_controls_of_a_page():
 
 def test_struck_passages_are_left_out_of_the_text_in_one_file():
     assert E.unstruck("now ~~not~~ $a$ is ~~$b$~~ ⟨…⟩ ⟨…⟩ derivable , if") == "now $a$ is ⟨…⟩ derivable, if"
+
+
+def test_packet_check_publish_on_a_small_folder_and_a_changed_page_is_not_published():
+    import argparse, json, shutil, tempfile
+    root = tempfile.mkdtemp(); keep = (E.HERE, E.DIRS)
+    try:
+        for f in (E.BRIEF, E.GUIDE, "scripts/ms1927/english_check.py"):
+            os.makedirs(os.path.dirname(os.path.join(root, f)), exist_ok=True); shutil.copy(os.path.join(HERE, f), os.path.join(root, f))
+        d = os.path.join(root, "edition/ms1927"); os.makedirs(d)
+        page = lambda text: "# 1927 notebook, page 1\n\n## Reading\n\nrows\n\n## Running German text (machine reading)\n\nIn the writer's order.\n\n" + text + "\n"
+        open(os.path.join(d, "p001.md"), "w", encoding="utf-8").write(page(DE))
+        open(os.path.join(d, "p002.md"), "w", encoding="utf-8").write(page("die formel $a$ ist ~~nicht~~ ableitbar"))
+        json.dump([dict(file="p001.md", number=1, photo="IMG_1.jpeg"), dict(file="p002.md", number=2, photo="IMG_1.jpeg")], open(os.path.join(d, "pages.json"), "w"))
+        E.HERE, E.DIRS = root, ["edition/ms1927"]
+        dest = os.path.join(root, "data/run")
+        E.cmd_packet(argparse.Namespace(dest=dest, chars=30000, controls="", gaps=0, seed=1, only=None, batches=None))
+        r = os.path.join(dest, "b01/reader")
+        assert sorted(os.listdir(r)) == ["GUIDE.md", "TASK.md", "check.py", "german.md"] and "⟨…⟩" in open(os.path.join(r, "german.md"), encoding="utf-8").read()
+        open(os.path.join(r, "english.md"), "w", encoding="utf-8").write("## t01\n\n" + EN + "\n\n## t02\n\nthe formula $a$ is ~~not~~ derivable\n")
+        E.cmd_check(argparse.Namespace(dest=dest, show_controls=False))
+        assert json.load(open(os.path.join(dest, "score.json")))["total"]["accepted"] == 2
+        open(os.path.join(d, "p002.md"), "w", encoding="utf-8").write(page("die formel $b$ ist ableitbar"))        # the reading changed after the packet
+        E.cmd_publish(argparse.Namespace(dest=dest, runs=None, model="a-model"))
+        out = os.path.join(d, "en")
+        assert sorted(os.listdir(out)) == ["PROVENANCE.json", "README.md", "p001.md", "text.md"]
+        one = open(os.path.join(out, "p001.md"), encoding="utf-8").read()
+        assert EN in one and "machine translation of a machine reading" in one and "(../p001.md)" in one and "`a-model`" in one
+        assert "~~" not in open(os.path.join(out, "text.md"), encoding="utf-8").read() and "not translated" in open(os.path.join(out, "README.md"), encoding="utf-8").read()
+        prov = json.load(open(os.path.join(out, "PROVENANCE.json"), encoding="utf-8"))
+        assert list(prov["pages"]) == ["p001"] and prov["not_translated"] == ["p002"]
+        assert open(os.path.join(d, "p001.md"), encoding="utf-8").read() == page(DE)                                # the page file is not touched
+    finally:
+        E.HERE, E.DIRS = keep; shutil.rmtree(root)
+
+
+def test_a_full_stop_the_german_has_not_is_remarked_on_and_abbreviations_are_no_stops():
+    g = "## t01\n\nzB ist $a.$ ableitbar. dann gilt 1. der satz von Br. und 2. der andere\n"
+    assert C.stops("zB ist $a.$ ableitbar. dann gilt 1. der satz von Br. und 2. der andere") == 1
+    assert C.stops_added(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of Br. and 2. the other\n") == {}
+    assert C.stops_added(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of Br. and 2. the other.\n") == {"t01": (1, 2)}
+    assert C.check(g, "## t01\n\ne.g. $a.$ is derivable. then holds 1. the theorem of Br. and 2. the other.\n") == {"t01": []}     # a remark, no failure

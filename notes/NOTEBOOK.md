@@ -19467,3 +19467,25 @@ needs a place before it needs a name.  Nothing changes in the edition.
 would mend none and break seven words of the recogniser, mend one and break three of the Opus image reading.
 That is the outcome of H22 by another road: an endings stage does not pay on a reading that already had the
 line.  No stage.
+
+## H85, the pilot batch stands; the brief changed in two lines before the other four (27 Dec 2026, 21:01 UTC)
+
+One Sonnet reader, 67,867 tokens in 9 tool calls (my estimate was 40,000), tool log: no path outside its
+folder.  By program (`english.py check`): 21 of 21 pages pass the structural check, 0 translator's notes, no
+paragraph with formulas in another order; the hidden control (page 30 of 1929/30 with five glossary terms
+taken out): 0 of 5 supplied, 5 of 5 gaps kept.  By the rules the batch stands.
+*Read by me:* the English of two development pages (the notebook's pages 3 and 8) beside their German.  Word
+for word where English allows; the holes stay holes ("from the ⟨…⟩ of the finite (the finitary ⟨…⟩"); a run of
+five doubtful words is five brackets; struck passages keep their tildes; formulas untouched.
+*Two things the reader did that the brief did not say.*  (1) It kept the German's lower case at the start of
+sentences (130 sentence starts, 1 with a capital) although the brief asked for ordinary capitals.  (2) It set
+a full stop where the German has none: 10 more than the German on 9 of the 21 pages (counted by the new
+`stops` of the checker, abbreviations and numbers apart).
+*Changed before batch 2* (a departure from the registered brief, in the direction of "translate what stands
+there"): the brief now asks for what the pilot did with capitals (follow the German), and says in bold to set
+no full stop the German does not have; the checker remarks on a page with more full stops than the German
+(a remark, not a failure, since the count can be off by an abbreviation).  The pilot batch is not run again:
+no rule failed, and its ten stops are counted and said in the published note.  Folders of batches 2 to 5
+rebuilt with the new brief and checker before any reader opened them; their `german.md` is byte for byte the
+first build's (sha256 compared).  Tests: 368 pass.
+*Cost, revised:* five batches at the pilot's price are about 0.34 million tokens.

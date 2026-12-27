@@ -44,8 +44,10 @@ the same paragraph breaks as the German (one English paragraph for one German pa
 
 Abbreviations: zB → e.g.; dh → i.e.; bzw → resp.; usw → etc.  Names stay as written.
 
-The chain writes most words without capitals and is careless with full stops.  Write English with ordinary
-capitals; set no full stop where the German has none.
+The chain writes most words without capitals and often has no full stop where a sentence ends.  Follow it in
+both: begin a sentence in lower case where the German does (names, and words the German writes with a capital
+that English also writes so, keep theirs), and **set no full stop that the German does not have**, also not
+where a sentence plainly ends.  Commas are yours to set as English needs them.
 
 A German token that is no word you can identify (a misreading, a stump): do not guess what it should have
 been.  Leave it as it stands and put `{Tr.: not a word}` after it.  Where you had to choose between two
@@ -58,7 +60,9 @@ three notes a page, never about the mathematics, never a correction of the Germa
 2. Write `english.md` **in one step**, all pages.  Do not write a file for each page and do not write drafts.
 3. Run `/project/rocm-venv/bin/python -I -B check.py` in your folder.  It prints, for every page, what does not
    match (a formula that is not character for character the German one, another number of `⟨…⟩`, `¤`, `[…?]` or
-   `~~…~~`, a page far too long or too short, a page that is still German).
+   `~~…~~`, a page far too long or too short, a page that is still German).  It also remarks on a page that has
+   more full stops than the German; that is no problem by its count, but look at the page and take out a stop
+   you added.
 4. Mend what it names with small edits to `english.md` and run it again, until it prints `0 with a problem`
    or you have tried three times.  Say in `done.txt` what is left.
 5. Write `done.txt`: one line with the number of pages, one with the last line the check printed.

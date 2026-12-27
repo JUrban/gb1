@@ -45,9 +45,9 @@ def german(path):
     return parts[2].strip() if len(parts) == 3 else ""
 
 
-def sources(dirs=DIRS, root=HERE):
+def sources(dirs=None, root=None):
     """The pages in reading order: the earlier pages, then the pages of the frozen run."""
-    out = []
+    dirs, root, out = dirs or DIRS, root or HERE, []
     for d in dirs:
         for e in json.load(open(os.path.join(root, d, "pages.json"), encoding="utf-8")):
             path = os.path.join(root, d, e["file"])
@@ -63,9 +63,9 @@ def sources(dirs=DIRS, root=HERE):
 # ---------------------------------------------------------------- controls
 
 
-def glossary(root=HERE):
+def glossary(root=None):
     """[(German stems, English stems)] from the guide's glossary: entries with a one-word form of six letters or more on both sides."""
-    g = open(os.path.join(root, GUIDE), encoding="utf-8").read().split("## Glossary")[1]
+    g = open(os.path.join(root or HERE, GUIDE), encoding="utf-8").read().split("## Glossary")[1]
     alts = lambda s: [x.strip().lower() for x in re.split(r"[,/]", re.sub(r"\([^)]*\)", "", s)) if x.strip()]
     out = []
     for a, b in re.findall(r"^\| (.+?) \| (.+?) \|$", g, flags=re.M):
@@ -126,9 +126,9 @@ def chrf(hyp, ref, n=6, beta=2.0):
     return 0.0 if p + r_ == 0 else (1 + beta ** 2) * p * r_ / (beta ** 2 * p + r_)
 
 
-def controls(pages, gaps, seed, root=HERE):
+def controls(pages, gaps, seed, root=None):
     """Two items a page of the 1929/30 lecture: the transcription as it stands, and with words taken out."""
-    gloss, out = glossary(root), []
+    root = root or HERE; gloss, out = glossary(root), []
     for pg in pages:
         de = C.paragraphs(open(os.path.join(root, f"transcription/de/p{pg:03d}.md"), encoding="utf-8").read())
         en = C.paragraphs(open(os.path.join(root, f"transcription/en/p{pg:03d}.md"), encoding="utf-8").read())
@@ -177,7 +177,10 @@ def cmd_packet(a):
     ctrls = controls([int(x) for x in a.controls.split(",") if x], a.gaps, a.seed) if a.controls else []
     batches = plan(srcs, ctrls, a.chars, a.seed)
     brief = open(os.path.join(HERE, BRIEF), encoding="utf-8").read()
+    want = {int(x) for x in a.batches.split(",")} if a.batches else None
     for n, b in enumerate(batches, 1):
+        if want and n not in want:
+            continue
         d = os.path.join(a.dest, f"b{n:02d}"); r = os.path.join(d, "reader")
         if os.path.exists(d):
             raise SystemExit(f"{d} exists; build into a new folder")
@@ -194,7 +197,7 @@ def cmd_packet(a):
         open(os.path.join(r, "TASK.md"), "w", encoding="utf-8").write(brief)
         shutil.copy(os.path.join(HERE, GUIDE), os.path.join(r, "GUIDE.md"))
         shutil.copy(os.path.join(HERE, "scripts/ms1927/english_check.py"), os.path.join(r, "check.py"))
-        json.dump(dict(german_sha=sha(g), sections=host, seed=a.seed), open(os.path.join(d, "host-only.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        json.dump(dict(german_sha=sha(g), brief_sha=sha(brief), sections=host, seed=a.seed), open(os.path.join(d, "host-only.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         print(f"b{n:02d}: {len(b)} sections ({sum(x['kind'] == 'page' for x in b)} pages, {sum(x['kind'] != 'page' for x in b)} controls), {len(g)} characters")
     print(len(batches), "batches in", a.dest)
 
@@ -233,10 +236,13 @@ def cmd_check(a):
         low = sum(C.order(x, y) < 0.7 for n in ok for x, y in zip(C.paragraphs(G[n]), C.paragraphs(E[n])))
         notes = sum(len(C.NOTE.findall(E[n])) for n in ok)
         words = sum(len(C.words(E[n])) for n in ok)
-        tot.update(pages=len(pages), accepted=len(ok), notes=notes, order=low, words=words); kinds.update(bk)
-        score["batches"][b] = dict(done=True, pages=len(pages), accepted=len(ok), failures=dict(bk), formula_order_low=low, translators_notes=notes, english_words=words,
+        g_text, e_text = open(os.path.join(a.dest, b, "reader", "german.md"), encoding="utf-8").read(), open(os.path.join(a.dest, b, "reader", "english.md"), encoding="utf-8").read()
+        added = {n: v for n, v in C.stops_added(g_text, e_text).items() if n in ok}
+        stops_more = sum(y - x for x, y in added.values())
+        tot.update(pages=len(pages), accepted=len(ok), notes=notes, order=low, words=words, stops_added=stops_more, pages_with_a_stop_added=len(added)); kinds.update(bk)
+        score["batches"][b] = dict(done=True, pages=len(pages), accepted=len(ok), failures=dict(bk), formula_order_low=low, translators_notes=notes, english_words=words, full_stops_added=stops_more, pages_with_a_stop_added=len(added),
                                    failed=sorted(host["sections"][n]["key"] for n in pages if res[n]))
-        line = f"{b}: {len(ok)} of {len(pages)} pages pass" + (f"; failures by kind {dict(bk)}" if bk else "") + f"; {notes} translator's notes; {low} paragraphs with formulas in another order"
+        line = f"{b}: {len(ok)} of {len(pages)} pages pass" + (f"; failures by kind {dict(bk)}" if bk else "") + f"; {notes} translator's notes; {low} paragraphs with formulas in another order; {stops_more} full stops more than the German on {len(added)} pages"
         for n, h in host["sections"].items():
             if h["kind"] == "page":
                 continue
@@ -341,7 +347,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("packet"); p.add_argument("dest"); p.add_argument("--chars", type=int, default=30000); p.add_argument("--controls", default="30,53,89,118")
-    p.add_argument("--gaps", type=int, default=5); p.add_argument("--seed", type=int, default=1927); p.add_argument("--only", help="page keys, comma separated (e001, p030, …)"); p.set_defaults(f=cmd_packet)
+    p.add_argument("--gaps", type=int, default=5); p.add_argument("--seed", type=int, default=1927); p.add_argument("--only", help="page keys, comma separated (e001, p030, …)")
+    p.add_argument("--batches", help="write only these batches of the plan (numbers, comma separated)"); p.set_defaults(f=cmd_packet)
     p = sub.add_parser("check"); p.add_argument("dest"); p.add_argument("--show-controls", action="store_true"); p.set_defaults(f=cmd_check)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--runs"); p.add_argument("--model", default="claude-sonnet-5-6"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
