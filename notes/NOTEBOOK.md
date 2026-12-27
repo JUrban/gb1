@@ -18325,3 +18325,60 @@ logs (Sonnet 3,023,870; Opus 2,803,989).
 What is owed after it, in the order of the report's last section: the choice of the signs under an outcome;
 a status for what needs no proof and a place for a corrected statement; the mender on the one item two
 models decided two ways; the mending of the argued answers of 1929/30 and 1934.
+
+## The adviser's note 83 (what a true formula can tell the letter judge), read and counted again with my own tools (27 Dec 2026, 03:03 UTC)
+
+*What the note says.*  (1) Their replay of H72 from my archive: assignments, hidden controls and scores agree
+(26 of 26 asked signs and 16 of 16 controls for each model).  (2) On nine proved two-variable formulas of the
+1929/30 table outside page 122 and the reserved pages, with one argument pair changed at a time: the statement
+fixes 8 of 22 pairs wholly and 22 of 44 letters; every change alters some set of witnesses, so their "witness"
+measure of note 82 flags everything and selects nothing.  (3) A control they propose: two rows where all four
+pairs are compatible and one where the pair is forced, put to a fresh reader who is asked whether the theorem
+forces the pair.
+
+*My count, not their program* (`transfer83.py` read in full, not run).  A new function in the readers'
+checker, `letters_open(s, n)` of `config/scholar_tools/logic.py` (with `places`): for every predicate place
+whose arguments are bound letters, the argument tuples with which the statement holds on 1 to n points.  My own
+selection of rows from the published table finds the same nine formulas in the same eleven lines; all 22
+places have the same set of pairs as their table, at two points and at three; 8 of 22 places and 22 of 44
+letters fixed.  Their finding stands.  One new test; 331 of 331 pass.
+
+*The same count over all three tables* (lines carried as holding, formula column as typed, one place changed
+at a time, two points; `S/h73/open_all.py`):
+| | 1929/30 | 1927 | 1934 |
+|---|---:|---:|---:|
+| lines that hold and carry a formula | 137 | 46 | 90 |
+| formulas with a predicate place, counted | 66 | 30 | 34 |
+| places where two or more bound letters could stand | 57 | 37 | 32 |
+| of these, fixed wholly by the statement | 14 | 9 | 9 |
+| letters at these places / fixed by the statement | 120 / 37 | 60 / 13 | 51 / 13 |
+| formulas with at least one place left open | 16 | 9 | 7 |
+The reserved pages of 1929/30 are left out.  At no place is the letter pair as typed one with which the
+statement fails.  Five lines of 1934 carry a formula that fails on two points as typed: two are denials, three
+state something of a particular structure and are no logical laws; no fault of the table.
+**So where a formula offers a choice of letters, a proof of it vouches for about a quarter of them** (63 of
+231).  The other three quarters rest on the ink alone, whatever the tables say of the line.
+
+*What follows for the loop.*
+1. The rule "the mathematics may choose between readings that the ink allows" has a precondition that a
+   program can test: the statement must fail with the rival letter.  The brief of the agenda and sweep readers
+   (`config/scholar_next.md`) now says so at `changes.tsv`: before a letter is argued from the mathematics,
+   `letters_open` is run; where the statement holds with the letter of the text as well, only the ink may be
+   cited.  This is a change of brief for runs from now on; no earlier answer is rescored.
+2. For stage 8e (the blind letter check under an outcome that refutes or restricts) the places are named by the
+   same function read the other way: for a statement that fails, it lists the readings of one place that would
+   make it hold.  Those are the letters the outcome turns on.  Page 122 was done by the adviser's hand list; a
+   program now gives the list for any formula the checker can read.
+3. What the count does not license: sending all the open places to letter judges.  The formulas of these rows
+   were typed blind from the photographs by two readers of two models, a third where they differed, on all
+   1,310 rows the transcription leaves out and on all 241 transcribed rows that qualified (entries of 26 Dec);
+   that is the evidence these letters rest on, and it is of the right kind.  A letter check of some hundred
+   more places would cost several hundred thousand tokens for an expected yield under one slip.  Not run.
+4. The adviser's proposed control (two rows open, one forced, a fresh reader asked whether the theorem forces
+   the pair) I do not run: a reader with the checker in its folder can enumerate, so the answer measures
+   whether it was asked, and three rows are no measurement.  What can be measured at no cost is the next run
+   that hands in a `changes.tsv` line on a formula letter: whether the function was run and what it said.
+
+*Limits.*  One place at a time: two letters changed together are not counted (the adviser's table has them:
+14 of 22 reversals refuted).  The formula column is a normalised typing, not the row.  Two points; the
+adviser's hand proofs cover the twenty surviving changes of their nine formulas, mine cover none of the others.

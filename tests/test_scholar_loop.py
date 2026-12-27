@@ -62,6 +62,24 @@ def test_checker_many_valued_tables_and_small_domains():
     assert LG.satisfiable_upto("all x. ex y. (R(x,y) & ~(x = y))", 2)[0] == 2
 
 
+def test_letters_a_statement_leaves_open():
+    # the exchange of two all-signs holds with the pair reversed as well: the statement fixes neither place
+    got = LG.letters_open("(all x. all y. A(x,y)) -> all y. all x. A(x,y)", 2)
+    assert [(i, name, args) for i, name, args, _ in got] == [(1, "A", ("x", "y")), (2, "A", ("x", "y"))]
+    assert set(got[0][3]) == {("x", "y"), ("y", "x")} and len(got[1][3]) == 4
+    # a statement that turns on the two places having the same letters fixes them at both
+    got = LG.letters_open("all x. all y. (A(x,y) | ~A(x,y))", 2)
+    assert [keep for _, _, _, keep in got] == [[("x", "y")], [("x", "y")]]
+    # one letter fixed, the other open, at each place
+    got = LG.letters_open("(ex y. all x. R(x,y)) -> all x. ex y. R(x,y)", 2)
+    assert [set(keep) for _, _, _, keep in got] == [{("x", "y"), ("x", "x")}, {("x", "y"), ("y", "y")}]
+    # a statement that fails, and that no reading of one place alone would make hold
+    got = LG.letters_open("(all x. ex y. R(x,y)) -> ex y. all x. R(x,y)", 2)
+    assert [keep for _, _, _, keep in got] == [[], []]
+    # a place with a free letter is no place of this count; places come in the order of writing
+    assert [p[1:] for p in LG.places("P(a) -> all x. (Q(x) | ex z. S(x,z))")] == [("Q", ("x",), ("x",)), ("S", ("x", "z"), ("x", "z"))]
+
+
 def test_from_tex_takes_plain_propositional_formulas_only():
     assert LG.from_tex(r"$A \seq (B \seq A)$") == "A -> (B -> A)"
     assert LG.from_tex(r"$\overline{A \vee A} \vee A$") == "~(A | A) | A"

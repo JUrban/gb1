@@ -26,6 +26,8 @@ Two-valued propositional logic:   taut(s)  contradiction(s)  equiv(s, t)  follow
 Substitution and inference:       subst(s, {"A": "B -> C"})  instance_of(s, schema)  mp(a, a_imp_b, b)
 Many-valued tables:               matrix_taut(s, tables, designated, values)
 Finite domains (predicate logic): valid_upto(s, n)  satisfiable_upto(s, n)   (no countermodel up to n is not a proof)
+Letters a statement leaves open:  letters_open(s, n)   for each predicate place, the arguments with which s holds up to n:
+                                  one tuple = the statement fixes the letters; several = only the ink can say which stands
 Printing:                         show(parse(s))
 From the page:                    from_tex(r"$\overline{A} \lor B$") gives "~(A) | B" for a plain propositional formula of
                                   text.md and None for anything else.  It knows nothing of his dots, of brackets left
@@ -326,6 +328,49 @@ def satisfiable_upto(s, n, limit=2_000_000):
             if holds(f, dom, interp, env):
                 return k, interp, env
     return None
+
+
+def places(s):
+    """The predicate occurrences of a formula all of whose arguments are bound variables, in the order of writing:
+    a list of (path into the tree, predicate, arguments as written, the variables bound at that place)."""
+    out = []
+
+    def walk(f, bound, path):
+        k = f[0]
+        if k == "pred":
+            if f[2] and all(a in bound for a in f[2]):
+                out.append((path, f[1], tuple(f[2]), tuple(dict.fromkeys(bound))))
+        elif k in ("all", "ex"):
+            walk(f[2], bound + (f[1],), path + (2,))
+        elif k not in ("var", "eq"):
+            for i, x in enumerate(f[1:], 1):
+                walk(x, bound, path + (i,))
+
+    walk(_f(s), (), ())
+    return out
+
+
+def _put(f, path, args):
+    if not path:
+        return ("pred", f[1], tuple(args))
+    j = path[0]
+    return f[:j] + (_put(f[j], path[1:], args),) + f[j + 1:]
+
+
+def letters_open(s, n=2, limit=2_000_000):
+    """What a statement leaves open in its letters.  For every place of places(s): the argument tuples, over the
+    variables bound there, with which the formula holds in every structure with 1 to n elements.  Returns a list of
+    (number of the place, predicate, arguments as written, [tuples that hold]).
+    For a statement that holds, a place with one tuple is fixed by the statement: there a proof can choose between
+    two readings that the ink allows.  A place with several tuples is not fixed: the statement is true with each of
+    them, so no proof can say which one stands on the page, and only the ink can.  For a statement that fails, the
+    tuples listed are the readings of that one place that would make it hold.
+    (No countermodel up to n is not a proof: a tuple listed may still fail on a larger domain.)"""
+    f = _f(s); out = []
+    for i, (path, name, args, bound) in enumerate(places(f), 1):
+        keep = [t for t in itertools.product(bound, repeat=len(args)) if valid_upto(_put(f, path, t), n, limit) is None]
+        out.append((i, name, args, keep))
+    return out
 
 
 _TEX = re.compile(r"\\(?:mathfrak|frak)\s*\{\s*([A-Za-z])\s*\}|\\fr([A-Za-z])(?![A-Za-z])|\\([A-Za-z]+)|\\(.)|([A-Za-z])|(.)", re.S)

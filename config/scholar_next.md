@@ -97,4 +97,8 @@ repair`, `stated, proof supplied by a reader`, `stated, tested only`, `stated, n
 
   (`doubt` on rows marked `T`, `change` on rows marked `M` or unmarked; `keep` for a reading you were asked
   about and confirm.)
+  Where the token is a letter of a formula and your argument is the mathematics, run `letters_open` of
+  `tools/logic.py` on the statement first.  It lists, for each place, the letters with which the statement
+  holds.  If it holds with the letter that stands in the text as well, the mathematics has no say at that
+  place: only what you saw in the ink can be your ground there, and the argument column says so.
 * last, `done.txt` with one line: the verdict and the number of checks that pass.
