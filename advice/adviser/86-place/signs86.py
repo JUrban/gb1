@@ -9,7 +9,10 @@ import cv2
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent / "57-strokes"))
+from ink57 import compare as compare  # noqa: E402
+from ink57 import features as features  # noqa: E402
 from ink57 import from_original  # noqa: E402
+from ink57 import threshold as threshold  # noqa: E402
 
 # Groups in the order (page, first row, last row, x0, y0, signs).
 # Rectangles relative to the unscaled strip, exclusive ends.
