@@ -1,0 +1,12 @@
+Statement (a), (b)	yes	set-up: finitely many first-level axioms, new variables P1..Pn	yes (it is what steps 1-5 prove; in (a) the basic predicates must be those that occur in the axioms)
+Free individual variables (before the proof)	yes	meaning for all values; K04	yes, by the meaning of (x); K04 alone is a sample and would not give it
+1	yes	induction on A, carried out in 2-4	yes
+2	yes	the assignment P:=S; meaning of =	yes (the Pi are different from one another, as "new variables" implies)
+3	yes	induction hypothesis, truth tables	yes
+4	yes	same domain, induction hypothesis for each value of x, Pi are predicate letters	yes (the lemma is stated for all values v)
+5	yes	the lemma for closed formulas; the construction of F	yes ("just these variables" if every basic predicate occurs in an axiom; else add a trivial conjunct)
+So the class of the n-tuples	yes	(b)	yes
+The condition "finitely many": the lecture's usage	yes	account of p. 90: axioms A1..Ak	yes
+The condition "finitely many": example A_n	yes	induction on subformulas of depth r with at most q-r variables assigned; K05, K06	yes (r >= 1 at a quantifier leaves at most q-1 things used; P is true of all on both sides)
+An axiom meant for every predicate	yes	it needs (X); a schema is an infinite list	no: a free formula variable needs no (X) in writing; needed is the rule of p. 114 (such a premise is interderivable with its closure by (X)), available in the account; side remark, no step of the proof
+Outcome	yes	steps 1-5	yes, for finitely many axioms

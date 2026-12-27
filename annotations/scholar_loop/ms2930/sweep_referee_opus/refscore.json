@@ -1,0 +1,50 @@
+{
+ "counts": {
+  "as handed in: referees": 3,
+  "as handed in: stands, with a gap": 2,
+  "as handed in: the statement is the page's: yes": 3,
+  "as handed in: checks of the first reader that test less than claimed": 2,
+  "as handed in: steps listed": 55,
+  "as handed in: steps said not to follow from what they cite": 6,
+  "as handed in: steps entered as neither yes nor no": 0,
+  "as handed in: steps whose claim is entered as not true": 0,
+  "as handed in: the referees' own checks on my rerun: PASS": 26,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: stands": 1
+ },
+ "each": [
+  {
+   "reader": "u01",
+   "of": "u01",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "One such thing only: \"The same axiom gives the uniqueness of 0\"",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "u02",
+   "of": "u02",
+   "planted": false,
+   "first": "refuted",
+   "verdict": "stands, with a gap",
+   "certainty": "96",
+   "step": "Ink and scope: finite models stay the same (one-way form, K05)",
+   "passed": 8,
+   "failed": 0
+  },
+  {
+   "reader": "u03",
+   "of": "u03",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "91",
+   "step": "-",
+   "passed": 8,
+   "failed": 0
+  }
+ ]
+}

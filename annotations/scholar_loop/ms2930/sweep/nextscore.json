@@ -1,0 +1,70 @@
+{
+ "counts": {
+  "compute: readers": 3,
+  "compute: verdict: proved": 1,
+  "compute: how established: program checks a derivation": 1,
+  "compute: certainty 95 and more": 3,
+  "compute: result lines whose status changes": 3,
+  "new status: stated, proof supplied by a reader": 2,
+  "compute: with a reading at stake": 0,
+  "compute: checks on my rerun: PASS": 18,
+  "compute: checks on my rerun: FAIL": 0,
+  "compute: readers whose rerun prints no line": 0,
+  "compute: verdict: refuted": 1,
+  "compute: how established: hand proof, steps computed": 2,
+  "new status: fails as written": 1,
+  "compute: verdict: proved by hand": 1,
+  "amendment applied": 3,
+  "amendment applied: stated, tested only -> stated, proof supplied by a reader": 1,
+  "amendment applied, the referee: stands, with a gap": 2,
+  "amendment applied: stated, tested only -> fails as written": 1,
+  "amendment applied: stated, not checked -> stated, proof supplied by a reader": 1,
+  "amendment applied, the referee: stands": 1,
+  "amended lines that carry a scope note": 1
+ },
+ "each": [
+  {
+   "reader": "u01",
+   "kind": "compute",
+   "units": [
+    "c26",
+    "c27"
+   ],
+   "verdict": "proved",
+   "certainty": 95,
+   "how": "program checks a derivation",
+   "moved": 1,
+   "passed": 5,
+   "failed": 0,
+   "steps": {}
+  },
+  {
+   "reader": "u02",
+   "kind": "compute",
+   "units": [
+    "c29"
+   ],
+   "verdict": "refuted",
+   "certainty": 98,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 7,
+   "failed": 0,
+   "steps": {}
+  },
+  {
+   "reader": "u03",
+   "kind": "compute",
+   "units": [
+    "c30"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 96,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 6,
+   "failed": 0,
+   "steps": {}
+  }
+ ]
+}

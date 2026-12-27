@@ -17904,3 +17904,28 @@ referees: at most one *does not stand*, at most four *with a gap*.
 An item of this slice that fails (a) or (c) goes to an Opus reader; from the second failing item of this
 slice on (three in all), the rest of the sweep is read by Opus.  Lines change by the rule of the entry
 "before any amendment".
+
+## H70, the item that failed: the Opus reader says the opposite, and its referee marks a claim as not true; both lines held (27 Dec 2026, 01:02 UTC)
+
+The Opus reader of the failed item of 1927 handed in (10 checks, all pass on my rerun; log clean).  For the
+line the Sonnet reader had *refuted* it has *proved by hand*, by its closing message under one assumption
+that the page does not state, with the strict reading refuted.  For the item's other line both readers write
+*nothing to prove* in `lines.tsv` and propose a proof status in `verdict.tsv`.  The Sonnet referee of the
+Opus answer: *stands, with a gap*, certainty 60, the statement proved the page's *in part*; of 23 steps it
+enters 3 as not following and 1 claim as not true (9 checks of its own, all pass).
+
+By the rule as I wrote it the first line would now change (the reader's word and status agree, and the
+referee does not say *does not stand*).  I hold it (`nextscore --hold`), which is stricter than the rule:
+two readers gave opposite words for the line, the second answer's referee is at 60 and enters a claim of it
+as not true, and what is proved is not the page's statement as it stands.  A line like that is a case for
+the mender of stage 10 with both referees' tables, not for the table.  The other line is held by the rule
+(the two files disagree).  So the item changes nothing, and it cost four runs.
+
+Where the first slice leaves the tables: 1929/30 three lines changed; 1927 five lines to *stated, proof
+supplied by a reader* (referees: *stands* for 1, *with a gap* for 4), written into the table when the sweep
+of 1927 is through.  For the cost line: the two extra runs were 96,194 tokens (Opus reader) and 94,018
+(Sonnet referee).
+
+What the slice says about the two models, as far as eight items can: seven of eight Sonnet answers stood
+before an Opus referee; on the eighth the Opus reader did not settle the line either.  Nothing here says
+that an Opus reader would have done better on the seven; that was not run, and I do not run it.

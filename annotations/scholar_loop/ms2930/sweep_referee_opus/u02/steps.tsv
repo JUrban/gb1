@@ -1,0 +1,19 @@
+The formula (reading, sense of F)	yes	rows r11, r13, r15; page 121 r07/r11 for F	yes
+Step 1	yes	V = D - U; Y is the graph of s (K02 beside it)	yes
+Step 2	yes	step 1 ("so")	yes
+Step 3 (only if)	yes	definition of O; step 2; s a bijection (set-up, not named)	yes
+Step 4 (if)	yes	U as in step 2; induction upward and downward	yes
+Classification: at most countable	yes	k -> s^k a maps the integers onto D (Claim)	yes
+Classification: map one-to-one	yes	the Claim and the case hypothesis	yes
+Classification: s^i a = s^j a	yes	s one-to-one; least positive n (division with remainder not named, standard)	yes
+Consequences: n things	yes	classification; K01 for n = 1..4	yes
+Consequences: countably infinite D	yes	carrying over the successor of the integers; the Claim	yes
+Consequences: uncountable D	yes	classification: D would be countable	yes
+Countermodel	yes	U(x) <-> U(x+1) for all x makes U constant; K03	yes
+Ink and scope: one-way form fails on the integers	yes	U = the numbers >= 0; K04	yes
+Ink and scope: finite models stay the same	yes	K05 (n = 1..4 only)	no: for all n it needs the argument that going round a finite cycle from U one must pass from U to V; not given, available from the classification
+Ink and scope: table's wording fits the one-way form on all domains	yes	the integers (K04) and n = 1..4 (K05)	no: also needs one-way implies two-way, then the classification, and the finite argument of the line before; not given, available
+Ink and scope: expresses at most countable; same domains as r02-r06	yes	the consequences; R286	yes
+Ink and scope: what the first reader's outline recalls	not decided	first/unit.md	no: the file is not in the referee's folder
+Ink and scope: scribbled member excludes only the domain of one thing	yes	K06 (n = 1..4 only)	no: needs the classification (a single orbit with s a = a is {a}), which the proof has
+Proposed table change	yes	the Claim, classification and countermodel; cycle taken as finite closed cycle	yes

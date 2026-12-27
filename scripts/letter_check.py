@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""A blind check of single signs in a formula: the judge sees the letters cut out, with labelled examples from the
+same page, and nothing of the formula or of the argument that hangs on them.
+
+    python scripts/letter_check.py build SPEC.json DEST --judges A,B --seed 7
+    python scripts/letter_check.py score DEST
+
+SPEC.json: {"page": "p122", "image": "data/pages/p122.png", "origin": [220, 1800], "classes": ["x", "y"],
+            "window": [90, 120, 45], "places": [{"row": 11, "role": "Y1a", "u": 618, "v": 110, "label": "x", "use": "shown"}, …]}
+`use` is `shown` (a labelled example), `hidden` (a control: its label is known and not shown) or `asked` (a place in
+question, no label).  DEST/JUDGE gets TASK.md (config/letter_judge.md), exemplars.png, items.png and items/NN.png;
+the order of the items differs from judge to judge.  DEST/host-only.json says which item is which place.
+A judge hands in answers.tsv: item<TAB>one of the classes or `cannot tell`<TAB>certainty<TAB>strokes seen.
+
+Why: a result can turn on one letter that no calculation on small cases can see (the adviser's note 81).  The
+argument may say where to look; it must have no say in what is seen.
+"""
+import argparse, collections, json, os, random, shutil
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def split_places(places):
+    """(shown, hidden, asked) by the `use` of each place; a shown or hidden place must have a label, an asked one none."""
+    out = {"shown": [], "hidden": [], "asked": []}
+    for p in places:
+        if p["use"] not in out:
+            raise ValueError(f"use of r{p['row']} {p['role']}: {p['use']}")
+        if (p["use"] == "asked") != (p.get("label") is None):
+            raise ValueError(f"r{p['row']} {p['role']}: a label goes with shown or hidden, none with asked")
+        out[p["use"]].append(p)
+    return out["shown"], out["hidden"], out["asked"]
+
+
+def item_order(hidden, asked, seed, judge):
+    """The unlabelled places in the order one judge sees them: [(number from 1, place)]."""
+    ps = sorted(hidden + asked, key=lambda p: (p["row"], p["role"])); random.Random(f"{seed}:{judge}").shuffle(ps)
+    return list(enumerate(ps, 1))
+
+
+def answer_word(text, classes):
+    w = text.lower().strip("`* .")
+    return w if w in classes or w == "cannot tell" else None
+
+
+def read_answers(path, classes, n):
+    """{item number: word or None}: an item named twice or with another word holds no answer."""
+    seen = collections.Counter(); out = {}
+    for l in open(path, encoding="utf-8", errors="replace"):
+        c = [x.strip() for x in l.rstrip("\n").split("\t")]
+        if len(c) >= 2 and c[0].lstrip("0").isdigit() and 1 <= int(c[0]) <= n:
+            k = int(c[0]); seen[k] += 1; out[k] = answer_word(c[1], classes)
+    return {k: (out.get(k) if seen[k] == 1 else None) for k in range(1, n + 1)}
+
+
+def tally(key, answers):
+    """key: {item: (place name, label or None)}; counts over the hidden controls and the words at the asked places."""
+    T = collections.Counter(); asked = {}
+    for k, (name, lab) in key.items():
+        a = answers.get(k)
+        if lab is None:
+            asked[name] = a or "no answer"
+        else:
+            T["hidden controls"] += 1
+            T["hidden controls: " + ("no answer" if a is None else "cannot tell" if a == "cannot tell" else "right" if a == lab else "wrong")] += 1
+    return T, asked
+
+
+def cmd_build(a):
+    from PIL import Image, ImageDraw
+    spec = json.load(open(a.spec)); shown, hidden, asked = split_places(spec["places"]); W, H, up = spec.get("window", [90, 120, 45])
+    im = Image.open(os.path.join(HERE, spec["image"])).convert("RGB"); ox, oy = spec["origin"]
+    cut = lambda p, z: im.crop((ox + p["u"] - W // 2, oy + p["v"] - up, ox + p["u"] + W // 2, oy + p["v"] - up + H)).resize((W * z, H * z), Image.LANCZOS)
+
+    def sheet(cells, cols, z=2):
+        rows = (len(cells) + cols - 1) // cols; s = Image.new("RGB", (cols * (W * z + 10) + 10, rows * (H * z + 34) + 10), "white"); d = ImageDraw.Draw(s)
+        for i, (text, p) in enumerate(cells):
+            x, y = 10 + (i % cols) * (W * z + 10), 10 + (i // cols) * (H * z + 34); d.text((x + 2, y + 2), text, fill="black"); s.paste(cut(p, z), (x, y + 22))
+        return s
+    os.makedirs(a.dest, exist_ok=False); host = dict(spec=os.path.relpath(os.path.abspath(a.spec), HERE), seed=a.seed, judges={})
+    for j in a.judges.split(","):
+        d = os.path.join(a.dest, j); os.makedirs(os.path.join(d, "items")); order = item_order(hidden, asked, a.seed, j)
+        ex = sorted(shown, key=lambda p: (p["label"], p["row"], p["role"]))
+        sheet([(f"this is {p['label']}", p) for p in ex], 5).save(os.path.join(d, "exemplars.png"))
+        sheet([(f"item {k:02d}", p) for k, p in order], 5).save(os.path.join(d, "items.png"))
+        for k, p in order:
+            cut(p, 4).save(os.path.join(d, "items", f"{k:02d}.png"))
+        shutil.copy(os.path.join(HERE, "config", "letter_judge.md"), os.path.join(d, "TASK.md"))
+        host["judges"][j] = {str(k): [f"r{p['row']} {p['role']}", p.get("label")] for k, p in order}
+    json.dump(host, open(os.path.join(a.dest, "host-only.json"), "w"), indent=1)
+    print(f"judges: {len(host['judges'])}; shown with a label: {len(shown)}; hidden controls: {len(hidden)}; asked: {len(asked)}; items a judge: {len(hidden) + len(asked)}")
+
+
+def cmd_score(a):
+    host = json.load(open(os.path.join(a.dest, "host-only.json"))); spec = json.load(open(os.path.join(HERE, host["spec"]))); classes = spec["classes"]
+    out = {}; words = collections.defaultdict(dict)
+    for j, key in host["judges"].items():
+        f = os.path.join(a.dest, j, "answers.tsv")
+        if not os.path.exists(f):
+            print(f"{j}: no answers.tsv"); continue
+        key = {int(k): tuple(v) for k, v in key.items()}; T, asked = tally(key, read_answers(f, classes, len(key)))
+        out[j] = dict(counts=dict(T), asked=asked)
+        print(f"{j}: " + "; ".join(f"{k}: {T[k]}" for k in sorted(T)))
+        for name, w in asked.items():
+            words[name][j] = w
+    for name in sorted(words):
+        print(f"{name}: " + ", ".join(f"{j} {w}" for j, w in sorted(words[name].items())))
+    json.dump(out, open(os.path.join(a.dest, "score.json"), "w"), indent=1)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("build"); p.add_argument("spec"); p.add_argument("dest"); p.add_argument("--judges", default="A,B"); p.add_argument("--seed", type=int, default=7); p.set_defaults(f=cmd_build)
+    p = sub.add_parser("score"); p.add_argument("dest"); p.set_defaults(f=cmd_score)
+    a = ap.parse_args(); a.f(a)
+
+
+if __name__ == "__main__":
+    main()

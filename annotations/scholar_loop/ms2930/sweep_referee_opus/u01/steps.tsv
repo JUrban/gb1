@@ -1,0 +1,24 @@
+Outcome: groups are axioms and conventions, one corollary (109 r03)	yes	the rows of pages 108 to 110	yes
+R251 Used: typing, 1), 2) with x e a+(b) iff x e a or x = b	yes	108 r22, r24, r25, r26; the formula of 2) from its name	yes (the reading is declared; 103 "Hinzunahme eines Elements zu einer Menge" and the unit set in 104 r11 support it)
+R251 To show: for every A-thing a an A-thing c with a as only element	yes	109 r03	yes (this is the page's claim, spelled out)
+Proof 1: 0 from 1), c = 0+(a) from 2)	yes	1), 2)	yes
+Proof 2: x e c iff (x e 0 or x = a)	yes	2)	yes
+Proof 3: x e 0 is false	yes	typing 108 r22 and 1)	yes (without the typing it fails, J03; the typing is cited)
+Proof 4: x e c iff x = a	yes	the two lines before	yes
+One such thing only: c = d	yes	same elements, 108 r23	yes
+One such thing only: the sign (a) is justified	yes	existence and uniqueness just shown	yes
+One such thing only: "The same axiom gives the uniqueness of 0"	yes	108 r23 alone (with the condition 1) on 0)	no: the typing of 108 r22 is also needed (J05); it is available, being listed under "Used"
+"aus 2)": without 1) the statement does not follow	yes	the model p={p}, q={p,q} (K05)	yes
+"aus 2)": no fault of the page, 0 was introduced just before	yes	the order of 108 r24 and 109 r03	yes (a judgement of wording, not a step of the proof)
+Reader's remark: 108 r22 from right to left follows	yes	a e (a), the corollary, the two laws of r21	yes
+Reader's remark: it uses 1) and 2)	yes	it uses the corollary	yes (1) cannot be spared, J09)
+Reader's remark: the page does not assert this	yes	page 108	yes
+R252: r08, r10 name and explain the basic relation	yes	109 r08, r10	yes
+R252: r12, r17, r18, r19, r20, r21, r23 are demands	yes	109, heading "Axiome"	yes
+R252: r14, r15 are struck	yes	109, the ink	yes (r13 is struck too and is not mentioned)
+R252: the words of the table's title name axioms	yes	r12, r18, r19	yes
+R253: 109 r27 fixes the kinds, r29 and r30 demand the unit class	yes	109 r27, r29, r30	yes
+R253: 110 r01 is a naming convention, r02 is struck	yes	110 r01, r02	yes
+R253: 110 r03 to r19 demand existence, no row draws a consequence	yes	110 r03 to r19	yes
+R253: superfluity is said on page 112, another result line	yes	112 r06 to r10; R258	yes
+What remains open: joint satisfiability not asserted, not proved	yes	pages 108 to 110	yes

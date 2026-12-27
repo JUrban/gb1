@@ -465,3 +465,35 @@ def test_scope_notes_are_read_by_result_line_and_other_lines_are_left_out():
         f = os.path.join(d, "scope.tsv")
         open(f, "w", encoding="utf-8").write("# a comment\nR287\tthe wording that fails is   the table's\nR300\t\nnot a line\tx\n")
         assert SL.scope_notes(f) == {"R287": "the wording that fails is the table's"}
+
+
+def _letter_check():
+    spec = importlib.util.spec_from_file_location("letter_check", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "letter_check.py"))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+def test_letter_check_keeps_labels_from_the_asked_places_and_orders_items_by_judge():
+    LC = _letter_check()
+    P = [dict(row=1, role="a", u=0, v=0, label="x", use="shown"), dict(row=1, role="b", u=0, v=0, label="y", use="hidden"),
+         dict(row=2, role="c", u=0, v=0, label=None, use="asked"), dict(row=2, role="d", u=0, v=0, label=None, use="asked")]
+    shown, hidden, asked = LC.split_places(P)
+    assert [len(shown), len(hidden), len(asked)] == [1, 1, 2]
+    o1, o2 = LC.item_order(hidden, asked, 7, "A"), LC.item_order(hidden, asked, 7, "A")
+    assert o1 == o2 and sorted(k for k, _ in o1) == [1, 2, 3] and all(p["use"] != "shown" for _, p in o1)
+    for bad in (dict(P[2], label="x"), dict(P[0], label=None), dict(P[0], use="other")):
+        try:
+            LC.split_places([bad]); assert False
+        except ValueError:
+            pass
+
+
+def test_letter_check_counts_only_the_permitted_words_and_one_line_an_item():
+    LC = _letter_check()
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "answers.tsv")
+        open(f, "w", encoding="utf-8").write("1\tx\t90\tcross\n2\tY\t80\ttail\n3\tprobably x\t40\t-\n4\tcannot tell\t10\t-\n5\tx\t50\t-\n5\ty\t50\t-\n9\tx\t1\t-\n")
+        got = LC.read_answers(f, ["x", "y"], 6)
+        assert got == {1: "x", 2: "y", 3: None, 4: "cannot tell", 5: None, 6: None}
+        T, asked = LC.tally({1: ("r1 a", "x"), 2: ("r1 b", "x"), 3: ("r1 c", "y"), 4: ("r1 d", "y"), 5: ("r2 a", None), 6: ("r2 b", None)}, got)
+        assert T["hidden controls"] == 4 and T["hidden controls: right"] == 1 and T["hidden controls: wrong"] == 1 and T["hidden controls: no answer"] == 1 and T["hidden controls: cannot tell"] == 1
+        assert asked == {"r2 a": "no answer", "r2 b": "no answer"}
