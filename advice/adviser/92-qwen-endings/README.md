@@ -56,3 +56,20 @@ exclusions and the equivalent calculation on study 91's published
 choices. This diagnostic uses known locations and clean context.
 It cannot measure an autonomous repair pipeline. Keep all original
 readings unchanged and release only code, aggregates and digests.
+
+## Preflight
+
+The [masked generator](masked.mjs) and [reader](read92.py) reproduce
+all 249 study 91 contexts exactly after dropping the leading card
+number. No other card enters a request. The unrelated continuation
+comes from the masked index on another panel page. Rank candidates
+by slot count, visible word count and the pattern of breaks and gaps.
+Ties prefer a fresh source, then a seeded draw. All 63 controls
+match both counts, 51 also match the pattern exactly.
+
+There are 312 calls with 302 distinct bodies. Each occurrence gets
+its own file even if the request body repeats. Peak context with
+budgets is 1,658 tokens. Two simultaneous requests on the local server.
+
+* Plan SHA-256 `ffb5a7e9ecfbeeabd1943c2e80b3b1263ffd92c45238858e9d58476e2466b2d0`
+* Sizes SHA-256 `17ffa862d91197362e69bf58869a87b309b260b4925b6d548687041acf264f43`
