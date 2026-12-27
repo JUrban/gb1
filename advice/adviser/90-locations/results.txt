@@ -1,0 +1,61 @@
+New
+Questions, unique positions, pages 730 574 85
+Groups, represented sides 50 98
+visible blank real mirror asked fixed update real-minus-mirror margin
+Available 0.60974 0.58249 0.62466 0.59951 0.55420 0.53651 0.62015 0.01497
+Both 48 0.61524 0.59171 0.63101 0.60944 0.55253 0.52877 0.62145 0.01373
+Missing side at chance 0.61018 0.58527 0.62521 0.60229 0.55231 0.53207 0.61837 0.01407
+Both, asked-fixed wins ties losses 19 10 19
+Both, drop one pair, asked-fixed 0.01539 0.02958
+Both n 14 0.52434 0.55246 0.56065 0.56600 0.57089 0.49377 0.58758 0.01947
+Both s 14 0.68232 0.61669 0.67975 0.64415 0.53347 0.56859 0.68874 0.01524
+Both e 16 0.62240 0.59425 0.64109 0.61635 0.55155 0.49997 0.58801 0.00835
+Both r 4 0.66997 0.63150 0.66637 0.61236 0.55883 0.62717 0.63828 0.00985
+Raw counts
+visible win tie loss 509 0 221
+blank win tie loss 479 0 251
+real win tie loss 500 0 230
+mirror win tie loss 482 0 248
+asked win tie loss 246 292 192
+fixed win tie loss 204 358 168
+update win tie loss 513 0 217
+mirror to real fixed 58 lost 40
+visible to real fixed 45 lost 54
+visible to update fixed 52 lost 48
+Real margin higher tied lower 384 23 323
+Opposed 77 win tie loss 44 20 13
+Both wrong about side 13
+Missing side kein+e solche+r
+Previous
+Questions, unique positions, pages 393 393 91
+Groups, represented sides 2 58
+visible blank real mirror asked fixed update real-minus-mirror margin
+Available 0.79694 0.81471 0.82241 0.82973 0.64141 0.51848 0.77972 0.04835
+Drop 67.14.01 0.79694 0.81471 0.83203 0.82973 0.64942 0.52168 0.78933 0.04914
+Contribution to real minus mirror (percentage points)
+n beziehungen 7 1 1 +0.0000
+n denselben 4 1 1 +0.0000
+n diesen 5 0 2 -0.4444
+n disjunktion 8 1 0 +0.1389
+n ersten 9 1 0 +0.1235
+n haben 19 2 1 +0.0585
+n müssen 4 1 0 +0.2778
+n werden 24 1 0 +0.0463
+n zwischen 7 2 0 +0.3175
+ung bezeichnung 5 0 1 -0.7692
+ung beziehung 8 1 0 +0.4808
+ung voraussetzung 4 0 1 -0.9615
+Raw counts
+visible win tie loss 332 0 61
+blank win tie loss 331 0 62
+real win tie loss 347 0 46
+mirror win tie loss 343 0 50
+asked win tie loss 169 176 48
+fixed win tie loss 162 136 95
+update win tie loss 333 0 60
+mirror to real fixed 11 lost 7
+visible to real fixed 21 lost 6
+visible to update fixed 7 lost 6
+Real margin higher tied lower 328 5 60
+Opposed 56 win tie loss 38 10 8
+Both wrong about side 2
