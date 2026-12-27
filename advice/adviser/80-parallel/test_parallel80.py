@@ -7,6 +7,7 @@ import unittest
 
 import parallel80 as p
 import check80 as c
+import answers80 as a
 
 
 class Stub:
@@ -21,6 +22,13 @@ class Stub:
 
 
 class TestParallel(unittest.TestCase):
+    def test_phrase(self):
+        self.assertTrue(a.quotes("nur […] dort","Als **nur […] dort**."))
+        self.assertFalse(a.quotes("nur […] dort","nur dort"))
+        self.assertFalse(a.quotes("mit", "damit"))
+        self.assertTrue(a.mentions("p. 90 r17–18"))
+        self.assertFalse(a.mentions("p92 r17, p90 r180"))
+
     def setUp(self):
         rows = {(92,1):"first",(90,16):"before",(90,17):"alpha",(90,18):"beta",(90,19):"after"}
         self.s = p.sheets(rows)

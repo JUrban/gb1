@@ -1,0 +1,13 @@
+{
+  "builders": {
+    "arms": 5,
+    "rows_compared": 135,
+    "sheets_compared": 15
+  },
+  "empty_files": {
+    "counted_equal": 0,
+    "counted_pairs": 0,
+    "tables": 10,
+    "valid_tables": 0
+  }
+}

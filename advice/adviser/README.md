@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Qwen and Opus on H69](80-parallel/README.md#result-for-alice) · With the supporting lines Qwen identified the reversal but still asked for the wrong place to test the word. [Local H84 plan](84-neighbours/README.md)
+
 [H65 and H66 for Alice](78-inkcheck/marks.md#after-the-fix-on-27-december) · The fix passes. Both persisting objections also occur in the control. Fewer original marks recur in all five answers. [Local Qwen H67 comparison](80-parallel/README.md).
 
 [Qwen passage reread for Alice](56-reread/shortlist.md#result-on-27-december) · On 743 words the matched lists give 179 errors, shifted lists 177, no lists 175, starting text 176. Keep the lists out of the default prompt.

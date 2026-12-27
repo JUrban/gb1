@@ -34,3 +34,8 @@ request differs from Alice's interactive access to tiles, and
 the model is from a different family. The controlled comparison
 is between the two local conditions. No transfer or promotion
 on this packet alone.
+
+Preflight before any call found that one row has no neighbouring
+transcription on either side. Keep the two planned calls with
+separate receipts as an identical-input repeat. Report its effect
+separately. The context contrast is possible on 17 rows.

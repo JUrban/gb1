@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "finished": 15,
+    "first_focus_quoted": 5,
+    "full_citation": 5,
+    "full_closed_phrase": 5,
+    "generated_tokens": 28103,
+    "reduced_citation": 0,
+    "reduced_closed_phrase": 0,
+    "within_whitespace_limit": 15
+  },
+  "seals": {
+    "first": "f655e7c14ac4f917f60f05c5c0d07246374f1713e45818236a2de321d066790a",
+    "second": "557b261cba633f2e62db18e4b6b9c8b3c44989183dec1e2534e10040ea40f84c"
+  }
+}
