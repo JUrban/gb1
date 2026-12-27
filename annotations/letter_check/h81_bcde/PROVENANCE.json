@@ -1,0 +1,40 @@
+{
+ "registered_and_reported": "H81",
+ "notebook": "notes/NOTEBOOK.md",
+ "harness": "Claude Code sub-agents, one folder each, no network",
+ "judges": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 36433
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 36702
+  }
+ },
+ "pipeline": "blind letter check (scripts/letter_check.py)",
+ "brief": "config/letter_judge_any.md",
+ "positions": "by two locators (annotations/letter_locate/h81_p031_p032_p051_p063, h81_p104_p105, h80_p031_p032_p043, h78_p053_p055_p066, h78_p060)",
+ "judges_had": "the brief, 14 labelled letters, 13 unlabelled ones (10 hidden controls, 3 asked) each also enlarged; no formula, no page, no row",
+ "pages": {
+  "asked": [
+   "p031",
+   "p105"
+  ],
+  "hidden": [
+   "p031",
+   "p032",
+   "p105"
+  ],
+  "shown": [
+   "p031",
+   "p032",
+   "p043",
+   "p053",
+   "p055",
+   "p105"
+  ]
+ },
+ "cuts": "grey, paper and darkest ink at fixed levels",
+ "pictures": "not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed 84"
+}

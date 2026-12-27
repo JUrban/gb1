@@ -19002,3 +19002,45 @@ with five classes and small raised digits among the examples, one miss a judge w
 *Not covered.*  The ledger's changes of capitals, German letters, Greek letters, indices and bars (lines R028,
 R044, R045, R053, R078, R089, R097, R156, R169): the skeleton blanks lower-case letters only.
 About 0.6 million tokens, two agents at a time.
+
+## H81 result: the loop's readers were not led by the mathematics at any of the twelve signs (27 Dec 2026, 04:41 UTC)
+
+Twelve runs, two at a time, logs clean.  Locators: F1 Opus 63,063, Sonnet 62,404; F2 67,796, 73,923; G 55,048,
+56,224 (378,458).  Judges: {a, b, x} 37,110, 36,447; {b, c, d, e} 36,433, 36,702; {y, z, 0, 1, 2} 37,107, 36,963
+(220,762).  599,220 tokens.  (The registration says six rows; they are seven, page 60 having two.)
+*Locators.*  36 of 36, 30 of 32, 28 of 28: 94 of 96, every sign asked among them; the two misses are the two
+letters of a fraction on page 39, not needed.  Digits named as places were placed like letters.  In one row of
+page 60 the stored row box covers two lines of the same build; both locators took the same one and said so.
+*Judges.*  Every judge names every hidden control: 9, 10, 9 (28 a model).
+
+| | place | typed | wanted or changed to | Opus | Sonnet | by the rule |
+|---|---|---|---|---|---|---|
+| A | 63, 8, two brackets | x, x | reader: a, a | a 96, a 94 | a 95, a 95 | change stands |
+| A | 31, 22, third letter | c | reader: d | d 98 | d 98 | change stands |
+| A | 51, 26, after the minus | 2 | reader: y | y 93 | y 93 | change stands |
+| B | 60, 13 | 1, b | mathematics: 0, b | 1 93, b 97 | 1 96, b 97 | failure on the ink |
+| B | 60, 14 | 0, a | mathematics: 1, a | 0 93, a 85 | 0 94, a 75 | failure on the ink |
+| B | 104, 10, under the bar | y, z | mathematics: z, y | y 98, **2** 80 | y 99, **2** 97 | first: on the ink; second: open |
+| B | 105, 12, above the struck letter; last | e, c | mathematics: last e | e 90, c 98 | e 88, c 97 | failure on the ink |
+
+*Against the expectation.*  (A) four of four (three expected).  (B) seven of eight as typed, as expected, but
+the one that is not is another than I named: the overwritten place came back e from both, and the second
+letter under the bar on page 104 came back as a digit.  No control missed (I had allowed one).
+*The digit.*  Both judges answer 2 where z is typed; 2 was a class because of page 51.  I looked at the cut
+afterwards: a sign with a round head, a diagonal and a flat foot, like the quantifier's z of the same row,
+which was among the labelled z; the other labelled z are angular.  So the judges did what the brief asks and
+named the nearest shape, and a wide class set let them name a sign that cannot stand in the place.  For the
+line it does not matter: the first letter is y, the second is not y, and the axiom needs z first.  For the
+tool it does: classes that look alike in this hand (z and 2) should not share a packet unless the place can
+hold both; kept as a note in the report, no rerun.
+*What it shows.*  At the four signs where a reader of the loop changed the transcription for a reason from the
+mathematics, judges who know no formula read the reader's sign, with the transcription's among their choices.
+At the seven signs where the mathematics asked for another and the reader refused, the judges read what is
+typed.  The rule (context ranks, the ink decides) held in the ledger wherever this check can look.  All of it
+is one family of models; a human reading of these seven rows would be the real test and is cheap to ask for.
+*Entered.*  `notes/transcription_doubts.md`: three new rows (pages 63, 31, 51) and the places read as typed.
+Report: stage 8e, section 1, costs, section 7.  No table line changes status.  Tests: 341 pass.
+Published as text: `annotations/letter_locate/h81_*`, `annotations/letter_check/h81_abx`, `h81_bcde`,
+`h81_yz012`.
+*Open.*  The same for the ledgers of 1927 and 1934 (counts only); capitals, German and Greek letters, indices
+as places (nine table lines of 1929/30).

@@ -722,7 +722,7 @@ reader's own.
 | 38 | 11 and 16 | transcription: "in ab wendnts", "evidenter" | *inabundantes*, *abundanter* | 88 | on the list; confirmed |
 | 40 | 12–13 | transcription: "[Vertauschung?] auf die [Evidenz?]" | *Verzicht auf die Abundanz*: no *in-* sign and no dot as on p. 38 row 11.  The sense wants "giving up the *restriction on* abundance"; the ink does not have it, so the looseness is the writer's and is not to be mended | 80, 87 | on the list; confirmed |
 
-## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76 to H80)
+## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76 to H81)
 
 Two locators (Opus and Sonnet, each alone) get a typed formula row with every variable letter replaced by a
 numbered blank and say only where on the page each letter stands; they are told no letter and asked nothing
@@ -747,3 +747,17 @@ of the rerun; page 123 row 10 was never affected.
 | 66 | 14 | `(y)A(y) \rightarrow A(c)` | both judges read the last argument as **b** (96 and 93; first run 96 and 92) | on the list (line "66, 14": `A(b)`); confirmed by this route |
 | 60 | 17 | `c = 0 \rightarrow (Ex)(x = 0)` | both judges read the first letter as **a**, with low certainty (62 and 55; first run 62 and 60), and both say that one letter is written over another and that the a lies on top | on the list as not decided from the photograph (`a = 0`); now: a over another letter, both judges, low certainty |
 | 51 | 27 | `(f(a) + g(a))(f(a) - g(a)) = f^2(a) - g^2(a)` | both judges read the small letter in the brackets as **u** at five of its six places (Opus 72, 85, 82, 88, 95; Sonnet 77, 68, 65, 83, 93) and both say *cannot tell* at the sixth, the argument of g in the second factor (35 and 35): a small blotted mark with neither a bowl nor two clear stems.  The six hidden controls were a and u out of the same rows of pages 31, 32 and 43, all named by both | on the list as not decided from the photograph (`f(u)` … `g^2(u)`); now: u at five places; the sixth is not readable alone, the identity needs one argument throughout and the ink there allows it |
+| 63 | 8 | `\mathfrak A \rightarrow \mathfrak B(x)` and `\mathfrak B(x) \rightarrow \mathfrak A` | both judges read the letter in each of the two brackets as **a** (96 and 95; 94 and 95), with x among the letters offered | new on this list.  A reader of the scholar loop, who knew the formula, had changed x to a from the mathematics and the ink (ledger c16 L03, table line R148); now shown to judges who knew neither (H81) |
+| 31 | 22 | `a\,b\,c \rightarrow c` | both judges read the third letter as **d** (98 and 98), with c among the letters offered | new on this list; as above (ledger c08 L21, table line R081) |
+| 51 | 26 | `(x + y)(x - 2) = x^2 - y^2` | both judges read the sign after the minus as **y** (93 and 93), with 2 among the signs offered and labelled 2s before them, one of them from this row | new on this list; as above (ledger c13 L12, table line R126) |
+
+*Read as typed in the same run (H81), recorded because a verdict of the loop rests on them.*  Page 60 rows 13
+and 14: the digit and the letter of each row are **1, b** and **0, a** (93 and 96, 97 and 97; 93 and 94, 85
+and 75), as the transcription has them; the substitution that would give row 15 is the other way round, so the
+slip is the writer's.  Page 105 row 12 (a row of the second pass): the last letter is **c** (98 and 97) and the
+letter above the struck one in the premise is **e** (90 and 88), as typed; the conclusion that would hold needs
+e in the last place.  Page 104 row 10 (second pass): under the bar the first letter is **y** (98 and 99), as
+typed, where the axiom would need z; the second was read as the digit **2** by both judges (80 and 97), where
+z is typed.  A 2 cannot stand there, and neither judge reads the y that the other order would need.  To my eye,
+and I know the formula, it is a z with a round head, like the z of the quantifier in the same row, which the
+judges had before them as a labelled z; the digit was among their classes for another place.

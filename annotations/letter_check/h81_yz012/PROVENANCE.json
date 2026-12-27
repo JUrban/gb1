@@ -1,0 +1,42 @@
+{
+ "registered_and_reported": "H81",
+ "notebook": "notes/NOTEBOOK.md",
+ "harness": "Claude Code sub-agents, one folder each, no network",
+ "judges": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 37107
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 36963
+  }
+ },
+ "pipeline": "blind letter check (scripts/letter_check.py)",
+ "brief": "config/letter_judge_any.md",
+ "positions": "by two locators (annotations/letter_locate/h81_p031_p032_p051_p063, h81_p038_p039_p060, h81_p104_p105, h78_p060, h78_p053_p055_p066, h78_p118)",
+ "judges_had": "the brief, 16 labelled letters, 14 unlabelled ones (9 hidden controls, 5 asked) each also enlarged; no formula, no page, no row",
+ "pages": {
+  "asked": [
+   "p051",
+   "p060",
+   "p104"
+  ],
+  "hidden": [
+   "p038",
+   "p051",
+   "p060",
+   "p104"
+  ],
+  "shown": [
+   "p039",
+   "p051",
+   "p060",
+   "p066",
+   "p104"
+  ]
+ },
+ "cuts": "grey, paper and darkest ink at fixed levels",
+ "pictures": "not in Git; rebuilt by: python scripts/letter_check.py build spec.json DEST --judges opus,sonnet --seed 85",
+ "note": "At page 104 row 10, second letter under the bar, both judges answer with the digit 2, which was among the classes for another place of the packet; the typing has z there. See notebook H81."
+}

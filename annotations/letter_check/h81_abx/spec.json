@@ -1,0 +1,272 @@
+{
+ "origin": [
+  0,
+  0
+ ],
+ "classes": [
+  "a",
+  "b",
+  "x"
+ ],
+ "window": [
+  64,
+  120,
+  45
+ ],
+ "normalise": true,
+ "note": "centres: scripts/letter_locate.py, the places on which two locators who saw no letter of the formula agree; labels of the shown and hidden places: the typed letters",
+ "places": [
+  {
+   "row": 26,
+   "role": "p051b01",
+   "u": 494,
+   "v": 2372,
+   "label": "x",
+   "use": "shown",
+   "image": "data/pages/p051.png"
+  },
+  {
+   "row": 7,
+   "role": "p063b01",
+   "u": 477,
+   "v": 894,
+   "label": "x",
+   "use": "shown",
+   "image": "data/pages/p063.png"
+  },
+  {
+   "row": 7,
+   "role": "p063b02",
+   "u": 720,
+   "v": 898,
+   "label": "x",
+   "use": "hidden",
+   "image": "data/pages/p063.png"
+  },
+  {
+   "row": 7,
+   "role": "p063b03",
+   "u": 1114,
+   "v": 908,
+   "label": "a",
+   "use": "shown",
+   "image": "data/pages/p063.png"
+  },
+  {
+   "row": 7,
+   "role": "p063b04",
+   "u": 1473,
+   "v": 911,
+   "label": "a",
+   "use": "hidden",
+   "image": "data/pages/p063.png"
+  },
+  {
+   "row": 8,
+   "role": "p063b01",
+   "u": 883,
+   "v": 1079,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p063.png"
+  },
+  {
+   "row": 8,
+   "role": "p063b02",
+   "u": 1354,
+   "v": 1114,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p063.png"
+  },
+  {
+   "row": 21,
+   "role": "p031b01",
+   "u": 1196,
+   "v": 2085,
+   "label": "a",
+   "use": "shown",
+   "image": "data/pages/p031.png"
+  },
+  {
+   "row": 21,
+   "role": "p031b02",
+   "u": 1256,
+   "v": 2063,
+   "label": "b",
+   "use": "hidden",
+   "image": "data/pages/p031.png"
+  },
+  {
+   "row": 22,
+   "role": "p031b02",
+   "u": 1172,
+   "v": 2143,
+   "label": "b",
+   "use": "shown",
+   "image": "data/pages/p031.png"
+  },
+  {
+   "row": 10,
+   "role": "p032b01",
+   "u": 466,
+   "v": 1130,
+   "label": "a",
+   "use": "shown",
+   "image": "data/pages/p032.png"
+  },
+  {
+   "row": 10,
+   "role": "p032b02",
+   "u": 534,
+   "v": 1114,
+   "label": "b",
+   "use": "hidden",
+   "image": "data/pages/p032.png"
+  },
+  {
+   "row": 13,
+   "role": "p060b02",
+   "u": 1686,
+   "v": 1705,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 14,
+   "role": "p060b02",
+   "u": 1627,
+   "v": 1807,
+   "label": null,
+   "use": "asked",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 15,
+   "role": "p060b01",
+   "u": 942,
+   "v": 1899,
+   "label": "x",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 15,
+   "role": "p060b02",
+   "u": 1058,
+   "v": 1902,
+   "label": "x",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 18,
+   "role": "p060b05",
+   "u": 1507,
+   "v": 2098,
+   "label": "x",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 3,
+   "role": "p060b01",
+   "u": 591,
+   "v": 448,
+   "label": "x",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 3,
+   "role": "p060b02",
+   "u": 718,
+   "v": 436,
+   "label": "a",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 3,
+   "role": "p060b06",
+   "u": 1417,
+   "v": 430,
+   "label": "a",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 10,
+   "role": "p060b02",
+   "u": 834,
+   "v": 1437,
+   "label": "b",
+   "use": "shown",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 10,
+   "role": "p060b03",
+   "u": 1413,
+   "v": 1458,
+   "label": "b",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 12,
+   "role": "p060b05",
+   "u": 1578,
+   "v": 1633,
+   "label": "a",
+   "use": "hidden",
+   "image": "data/pages/p060.png"
+  },
+  {
+   "row": 8,
+   "role": "p053b01",
+   "u": 412,
+   "v": 931,
+   "label": "a",
+   "use": "shown",
+   "image": "data/pages/p053.png"
+  },
+  {
+   "row": 8,
+   "role": "p053b02",
+   "u": 502,
+   "v": 912,
+   "label": "b",
+   "use": "shown",
+   "image": "data/pages/p053.png"
+  },
+  {
+   "row": 3,
+   "role": "p055b03",
+   "u": 732,
+   "v": 239,
+   "label": "b",
+   "use": "shown",
+   "image": "data/pages/p055.png"
+  },
+  {
+   "row": 12,
+   "role": "p066b01",
+   "u": 444,
+   "v": 1285,
+   "label": "x",
+   "use": "shown",
+   "image": "data/pages/p066.png"
+  },
+  {
+   "row": 13,
+   "role": "p066b03",
+   "u": 1006,
+   "v": 1404,
+   "label": "b",
+   "use": "shown",
+   "image": "data/pages/p066.png"
+  }
+ ]
+}
