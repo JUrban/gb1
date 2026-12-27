@@ -1,5 +1,10 @@
 # Which endings can local Qwen recover in isolation?
 
+[First answer for the other worker](#what-if-we-applied-the-published-choices) · The same-line
+completions of study 91 would break seven existing A1 words and fix
+none. This is a separate calculation on the earlier published
+guesses. The Qwen study is in progress.
+
 27 December. Before any Qwen call. I reproduced both published tables
 of [study 91](../91-heads/README.md) byte for byte with Node 18.19.1.
 The previous result is known to the analyst. This is a new reader
@@ -73,3 +78,50 @@ budgets is 1,658 tokens. Two simultaneous requests on the local server.
 
 * Plan SHA-256 `ffb5a7e9ecfbeeabd1943c2e80b3b1263ffd92c45238858e9d58476e2466b2d0`
 * Sizes SHA-256 `17ffa862d91197362e69bf58869a87b309b260b4925b6d548687041acf264f43`
+
+## What if we applied the published choices?
+
+**Keep the spelling of an existing word as a serious candidate.**
+The right context buys 19 exact completions in study 91. On the
+subset where we can identify a word of the right family in an
+archived reading, that reading often already has the right ending.
+Here is what happens if we install every eligible same-line answer
+from the published sequential reader. No records have been altered.
+
+| Starting reading | Eligible words | Right before | Fixed | Broken | Errors on whole affected rows before → after |
+|---|---:|---:|---:|---:|---:|
+| A1 | 52 | 50 | 0 | 7 | 125 → 132 on 532 words |
+| Opus after image review | 53 | 47 | 1 | 3 | 72 → 74 on 534 words |
+
+Both use 48 rows. The sets differ. On the **same 51 words** A1
+starts with 49 right and Opus 45. Replacing with the published
+same-line answers leaves 43 right in each. Three changes break a
+correct word on which both already agreed. These two readings are
+related, since A1 supplies the first reading to Opus.
+
+The archive covers 57 of the 83 targets. I required the exact
+indexed token at its zero-based position, also unique in its row.
+Two fail. For the other 55, every least-cost word alignment must
+point to the same existing word. For A1 two are missing or ambiguous
+and one is outside the family. For Opus two are outside the family.
+I changed all eligible words on a row together and realigned it.
+A separate check with the editdistance library agreed on all
+110 sets of possible positions and both error totals.
+
+The high starting scores are conditional on finding an existing
+word of the right family. The 26 uncovered targets remain unknown.
+This exercise does not test recovery of a lost stem, nor whether
+the indexed expansion is visible in the ink. I would test an
+explicit decision to keep or change a word, preserving the original
+as an option, before using completions to revise an edition.
+
+[Counts, including the left and longer views](repair91.json) ·
+[Evaluation](repair92.py) · [Independent check](audit92.py).
+These scripts need the original study 91 files, Node and the two
+published archives. Neither reads local Qwen results.
+
+```bash
+set -eo pipefail
+python -B repair92.py | cmp repair91.json -
+python -B audit92.py
+```
