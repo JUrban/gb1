@@ -1,0 +1,338 @@
+{
+  "all": {
+    "n": 83,
+    "pages": 41,
+    "correct": {
+      "mode": 40,
+      "left": 49,
+      "row": 68,
+      "ahead": 67
+    },
+    "rowVsLeft": {
+      "gains": [
+        4,
+        17,
+        23,
+        24,
+        25,
+        28,
+        29,
+        31,
+        38,
+        41,
+        51,
+        54,
+        56,
+        67,
+        68,
+        70,
+        72,
+        75,
+        77,
+        78,
+        79,
+        82
+      ],
+      "losses": [
+        20,
+        21,
+        71
+      ],
+      "other": [
+        19,
+        43,
+        80
+      ]
+    },
+    "aheadVsRow": {
+      "gains": [],
+      "losses": [
+        56
+      ],
+      "other": []
+    },
+    "gainsToMode": 5,
+    "pageWins": 20,
+    "pageLosses": 2
+  },
+  "firstPage": {
+    "n": 41,
+    "pages": 41,
+    "correct": {
+      "mode": 19,
+      "left": 23,
+      "row": 33,
+      "ahead": 32
+    },
+    "rowVsLeft": {
+      "gains": [
+        4,
+        17,
+        24,
+        29,
+        38,
+        41,
+        54,
+        56,
+        68,
+        79,
+        82
+      ],
+      "losses": [
+        71
+      ],
+      "other": [
+        43
+      ]
+    },
+    "aheadVsRow": {
+      "gains": [],
+      "losses": [
+        56
+      ],
+      "other": []
+    },
+    "gainsToMode": 3,
+    "pageWins": 11,
+    "pageLosses": 1
+  },
+  "isolated": {
+    "n": 18,
+    "pages": 18,
+    "correct": {
+      "mode": 7,
+      "left": 7,
+      "row": 14,
+      "ahead": 14
+    },
+    "rowVsLeft": {
+      "gains": [
+        4,
+        24,
+        38,
+        41,
+        54,
+        68,
+        79,
+        82
+      ],
+      "losses": [
+        71
+      ],
+      "other": []
+    },
+    "aheadVsRow": {
+      "gains": [],
+      "losses": [],
+      "other": []
+    },
+    "gainsToMode": 1,
+    "pageWins": 8,
+    "pageLosses": 1
+  },
+  "byRoot": {
+    "jed": {
+      "n": 23,
+      "pages": 15,
+      "correct": {
+        "mode": 12,
+        "left": 11,
+        "row": 17,
+        "ahead": 16
+      },
+      "rowVsLeft": {
+        "gains": [
+          25,
+          41,
+          51,
+          54,
+          56,
+          77,
+          78
+        ],
+        "losses": [
+          71
+        ],
+        "other": []
+      },
+      "aheadVsRow": {
+        "gains": [],
+        "losses": [
+          56
+        ],
+        "other": []
+      },
+      "gainsToMode": 3,
+      "pageWins": 7,
+      "pageLosses": 1
+    },
+    "dies": {
+      "n": 37,
+      "pages": 23,
+      "correct": {
+        "mode": 14,
+        "left": 18,
+        "row": 29,
+        "ahead": 29
+      },
+      "rowVsLeft": {
+        "gains": [
+          4,
+          17,
+          23,
+          24,
+          28,
+          29,
+          31,
+          38,
+          68,
+          70,
+          72,
+          75,
+          79
+        ],
+        "losses": [
+          20,
+          21
+        ],
+        "other": [
+          19,
+          43,
+          80
+        ]
+      },
+      "aheadVsRow": {
+        "gains": [],
+        "losses": [],
+        "other": []
+      },
+      "gainsToMode": 2,
+      "pageWins": 12,
+      "pageLosses": 1
+    },
+    "solch": {
+      "n": 15,
+      "pages": 13,
+      "correct": {
+        "mode": 11,
+        "left": 13,
+        "row": 14,
+        "ahead": 14
+      },
+      "rowVsLeft": {
+        "gains": [
+          67
+        ],
+        "losses": [],
+        "other": []
+      },
+      "aheadVsRow": {
+        "gains": [],
+        "losses": [],
+        "other": []
+      },
+      "gainsToMode": 0,
+      "pageWins": 1,
+      "pageLosses": 0
+    },
+    "welch": {
+      "n": 8,
+      "pages": 8,
+      "correct": {
+        "mode": 3,
+        "left": 7,
+        "row": 8,
+        "ahead": 8
+      },
+      "rowVsLeft": {
+        "gains": [
+          82
+        ],
+        "losses": [],
+        "other": []
+      },
+      "aheadVsRow": {
+        "gains": [],
+        "losses": [],
+        "other": []
+      },
+      "gainsToMode": 0,
+      "pageWins": 1,
+      "pageLosses": 0
+    }
+  },
+  "more": {
+    "n": 63,
+    "pages": 32,
+    "correct": {
+      "mode": 29,
+      "left": 34,
+      "row": 48,
+      "ahead": 47
+    },
+    "rowVsLeft": {
+      "gains": [
+        4,
+        17,
+        23,
+        24,
+        25,
+        28,
+        31,
+        41,
+        56,
+        67,
+        68,
+        72,
+        75,
+        77,
+        78,
+        79,
+        82
+      ],
+      "losses": [
+        20,
+        21,
+        71
+      ],
+      "other": [
+        19,
+        43,
+        80
+      ]
+    },
+    "aheadVsRow": {
+      "gains": [],
+      "losses": [
+        56
+      ],
+      "other": []
+    },
+    "gainsToMode": 3,
+    "pageWins": 15,
+    "pageLosses": 2
+  },
+  "edge": {
+    "n": 4,
+    "pages": 4,
+    "correct": {
+      "mode": 3,
+      "left": 3,
+      "row": 3,
+      "ahead": 3
+    },
+    "rowVsLeft": {
+      "gains": [],
+      "losses": [],
+      "other": []
+    },
+    "aheadVsRow": {
+      "gains": [],
+      "losses": [],
+      "other": []
+    },
+    "gainsToMode": 0,
+    "pageWins": 0,
+    "pageLosses": 0
+  }
+}

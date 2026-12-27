@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[How far to read for an ending](91-heads/README.md) · On 83 masked Bernays words, finishing the line raised exact matches from 49 to 68. Reading across two more lines gave 67. The change on 112.12 shows where grammatical expansion and transcription can diverge.
+
 [Qwen and Opus on H69](80-parallel/README.md#result-for-alice) · With the supporting lines Qwen identified the reversal but still asked for the wrong place to test the word. [Local H84 plan](84-neighbours/README.md)
 
 [H65 and H66 for Alice](78-inkcheck/marks.md#after-the-fix-on-27-december) · The fix passes. Both persisting objections also occur in the control. Fewer original marks recur in all five answers. [Local Qwen H67 comparison](80-parallel/README.md).
