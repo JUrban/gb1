@@ -18286,3 +18286,42 @@ with a test.  The list and the folders are built again (`list4`, `next4`): the s
 are in stand as they were given (both readers had what they needed); their hand-ins are copied into the
 corrected folders, where their checks pass as before (24 and 18).  Expectation and rule of the slice are
 unchanged.
+
+## H70, fourth slice: 1934, by counts; the sweep is through (27 Dec 2026, 02:46 UTC)
+
+*Runs.*  13 Sonnet readers (997,712 tokens) and 11 Opus referees (929,686), two at a time; all 24 logs "outside
+paths: none".  Two items got no referee (every line *nothing to prove*, nothing proposed).  The first two
+readers worked in the folders of the first build, the other eleven in the corrected ones (entry above).
+
+*What came back* (counts only; the files stay under `data/ms1934/loop/L12/sweep/`).
+| | 1934 |
+|---|---:|
+| items / result lines | 13 / 23 |
+| readers' word: *proved* / *proved by hand* | 1 / 12 |
+| *refuted* / *nothing to prove* / *not reached* | 0 / 10 / 0 |
+| readers' checks on my rerun, pass / fail | 141 / 0 |
+| referees (11): *stands* / *with a gap* / *does not stand* | 5 / 6 / 0 |
+| the statement proved is the page's: yes / in part | 11 / 0 |
+| steps listed / not following / claim not true | 215 / 24 / 3 |
+| checks of a reader that test less than claimed, by the referees | 17 |
+| referees' own checks on my rerun, pass / fail | 116 / 0 |
+| **lines whose status changes** | **13** |
+| lines without a proof after the sweep | 10 |
+
+*Against the expectation.*  All met: thirteen hand in, all checks pass; 13 of 23 lines with a proof word (at
+least 10), none *not reached* (at most 3); no *does not stand* (at most one); no *in part* (at most three).
+The 13 lines that change: 11 from *stated, tested only* and 2 from *stated, not checked* to *stated, proof
+supplied by a reader*.  All ten lines that stay are *nothing to prove* by the reader's word.  The table of
+1934 (196 lines) now reads: 80 proved on the page, 20 with a repair, 76 proof supplied by a reader, 5 fail
+as written, 5 left open, 10 tested only.
+*Rule.*  No item failed; the count of failed items of the sweep stays at one of forty.
+
+**The sweep as a whole (H70), three manuscripts.**  40 items, 80 result lines that the tables carried without
+a proof.  Readers' word: 43 with a proof (14 *proved*, 29 *proved by hand*), 2 *refuted*, 34 *nothing to
+prove*, 1 *not reached*; 401 checks pass on my rerun, none fails.  33 referees: 18 *stand*, 14 *stand with a
+gap*, 1 *does not stand*; 5 say *in part*, all on 1927.  37 lines change status.  43 stay: 34 nothing to
+prove, 7 proved in a restricted form, 1 of the failed item, 1 not reached.  75 runs, 5,827,859 tokens by the
+logs (Sonnet 3,023,870; Opus 2,803,989).
+What is owed after it, in the order of the report's last section: the choice of the signs under an outcome;
+a status for what needs no proof and a place for a corrected statement; the mender on the one item two
+models decided two ways; the mending of the argued answers of 1929/30 and 1934.

@@ -46,7 +46,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Can the writer mend an **argued** answer, and is the fall in marks the mender's? | 1927, five answers, 25 marked steps handed back with a search over the whole notebook: 24 answered in full (what the ink shows, where the missing condition was found); a new referee marks 2 of the 25 again.  The control, a new referee on the same answers *not* mended, marks 19 of the 25 again.  Under all 14 marked page steps the mender finds the ink as the reader had it: the objections were to what a step cited, not to the reading. | H65, H66 |
 | Does a reader who argues from a fallible text give the expected condition as the page's words? | 1929/30, the rows one argued matter cites, in five versions (transcription, recogniser, chain, chain with the condition of one row taken out, chain with the opposite condition planted), one Opus reader a version, text only: none does, by two blind graders (55 of 55 grades alike) who call 4 of 4 planted bad replies a failure; 90 of 97 phrases the readers quote stand word for word on their own sheets and none of the other 7 is passed off as the page's.  The planted condition is doubted only once the parallel passage is on the table, and then in one draw of two.  The rows the readers name for the ink are those the argument hangs on, not those the reading has wrong (3 of 19 named rows against 21 of 104 rows). | H67, H68, H69 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
-| Can the results a table still carries without a proof be settled, with the cheaper model as reader and the dearer one as referee? | Sonnet readers on every such line of 1929/30 and 1927 (57 lines in 27 items): 30 come back with a proof, 2 refuted, 24 as *nothing to prove* (an axiom, a definition, a rule), 1 not reached; 260 checks pass on my rerun, none fails.  An Opus referee on each of the 22 items with a proof: 13 *stand*, 8 *stand with a gap*, 1 *does not stand*; 5 say the statement proved is the page's only in part.  24 lines change status.  1929/30 is left with 2 lines without a proof (axioms), 1927 with 31, of which 22 are nothing to prove. | H70 |
+| Can the results a table still carries without a proof be settled, with the cheaper model as reader and the dearer one as referee? | Sonnet readers on every such line of the three manuscripts (80 lines in 40 items): 43 come back with a proof, 2 refuted, 34 as *nothing to prove* (an axiom, a definition, a rule), 1 not reached; 401 checks pass on my rerun, none fails.  An Opus referee on each of the 33 items with a proof: 18 *stand*, 14 *stand with a gap*, 1 *does not stand*; 5 say the statement proved is the page's only in part.  37 lines change status.  Left without a proof: 2 lines of 1929/30, 31 of 1927, 10 of 1934; 34 of these 43 are nothing to prove. | H70 |
 | Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -864,22 +864,22 @@ restricted class or a repaired sense, and "proof supplied by a reader" would hav
 
 *Measured.*
 
-| | 1929/30 | 1927 |
-|---|---:|---:|
-| items / result lines | 3 / 5 | 24 / 52 |
-| readers' word: *proved* / *proved by hand* | 1 / 1 | 12 / 16 |
-| *refuted* / *nothing to prove* / *not reached* | 1 / 2 / 0 | 1 / 22 / 1 |
-| readers' checks on my rerun, pass / fail | 18 / 0 | 242 / 0 |
-| referees: *stands* / *with a gap* / *does not stand* | 1 / 2 / 0 | 12 / 6 / 1 |
-| the statement proved is the page's: yes / in part | 3 / 0 | 14 / 5 |
-| steps listed / said not to follow / claim not true | 55 / 6 / 0 | 380 / 27 / 13 |
-| referees' own checks on my rerun, pass / fail | 26 / 0 | 224 / 0 |
-| **lines whose status changes** | **3** | **21** |
-| lines without a proof after the sweep | 2 | 31 |
+| | 1929/30 | 1927 | 1934 |
+|---|---:|---:|---:|
+| items / result lines | 3 / 5 | 24 / 52 | 13 / 23 |
+| readers' word: *proved* / *proved by hand* | 1 / 1 | 12 / 16 | 1 / 12 |
+| *refuted* / *nothing to prove* / *not reached* | 1 / 2 / 0 | 1 / 22 / 1 | 0 / 10 / 0 |
+| readers' checks on my rerun, pass / fail | 18 / 0 | 242 / 0 | 141 / 0 |
+| referees: *stands* / *with a gap* / *does not stand* | 1 / 2 / 0 | 12 / 6 / 1 | 5 / 6 / 0 |
+| the statement proved is the page's: yes / in part | 3 / 0 | 14 / 5 | 11 / 0 |
+| steps listed / said not to follow / claim not true | 55 / 6 / 0 | 380 / 27 / 13 | 215 / 24 / 3 |
+| referees' own checks on my rerun, pass / fail | 26 / 0 | 224 / 0 | 116 / 0 |
+| **lines whose status changes** | **3** | **21** | **13** |
+| lines without a proof after the sweep | 2 | 31 | 10 |
 
 Of the 31 lines of 1927 that stay: 22 are *nothing to prove* by the reader's word, 7 are proved in a restricted
 form only (the referee says *in part*), 1 belongs to the item whose proof did not stand, 1 was not reached.
-The expectations registered before each slice were met in the second and third slice; in the first, three
+The expectations registered before each slice were met in the second, third and fourth slice; in the first, three
 were missed (two lines of 1929/30 came back proved where I had expected none, one answer did not stand, four
 stood with a gap where I had allowed two).
 
@@ -897,19 +897,21 @@ ways to choose the four letters behave as the transcribed one).
 a sentence to the source column of an amended line, and the published table carries it.
 
 *What it shows.*
-1. Sonnet as the reader holds up: 21 of 22 answers stand before an Opus referee, and the one that fell was
+1. Sonnet as the reader holds up: 32 of 33 answers stand before an Opus referee, and the one that fell was
    not settled by Opus either.
-2. Nearly half of what the tables carried as "tested only" needs no proof (24 of 57 lines).  That is a fault
-   of the table of stage 7, which has no status for an axiom, a definition or a rule; see section 5.
-3. A quarter of the referees (5 of 19 on 1927) find that what was proved is narrower than the line.  The
-   table has no place for a corrected statement either.
-4. The readers' programs say more than they test: the referees name 24 checks of 1927 that test less than
-   they claim.  No outcome rested on one.
+2. More than two fifths of what the tables carried as "tested only" needs no proof (34 of 80 lines).  That is
+   a fault of the table of stage 7, which has no status for an axiom, a definition or a rule; see section 5.
+3. A quarter of the referees on 1927 (5 of 19; none of 11 on 1934, none of 3 on 1929/30) find that what was
+   proved is narrower than the line.  The table has no place for a corrected statement either.
+4. The readers' programs say more than they test: the referees name 24 checks of 1927 and 17 of 1934 that
+   test less than they claim.  No outcome rested on one.
 
 *Limits.*  No planted control was run in this stage: what such referees catch was measured on Opus proofs (H46
 to H49), not on Sonnet's.  The word *nothing to prove* is the reader's; a referee saw it only where the item
 had another line with a proof.  Clause (iii) works by item, so a line beside a restricted one is held with it.
-1934: 13 items for 23 lines are built and registered; counts will be added here, nothing else is published.
+Of 1934 only these counts are published.  Its table writes sources as "p3 r08-r23", and the list builder took
+the row numbers for pages; two readers said so, no item had lacked a page, and the builder was corrected
+(with a test) and the folders built again before the third reader.
 
 ### Stage 8e: one sign under an outcome, checked letter by letter (H71)
 
@@ -1093,7 +1095,7 @@ Tokens (readers).  Not in the table:
 Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 100 readers, 7,817,461.
 <!-- /tokens -->
 
-Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.
+Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.  H70 on 1934: `claude-sonnet-5-6` 13 readers, 997,712; `claude-opus-5-6` 11 referees, 929,686.
 
 Not in the table (27 December, H67 to H69, the matched trial on one matter with its grader control and paired continuation): `claude-opus-5-6` 20 runs, 696,696 tokens; `claude-sonnet-5-6` 7 graders, 261,283.
 
@@ -1208,8 +1210,8 @@ referees are a seventh of that and produce the only proofs that anyone but their
   deciding alternative; with it both draws did).  To be tested at the next argued round: the reader searches
   for parallels of every row it predicts on before it writes `prediction.tsv`.
 
-* **The table of results has no status for what needs no proof** (H70).  24 of the 57 lines that 1929/30 and
-  1927 still carried as "tested only" or "not checked" are an axiom, a definition, a rule or a convention by
+* **The table of results has no status for what needs no proof** (H70).  34 of the 80 lines that the three
+  tables still carried as "tested only" or "not checked" are an axiom, a definition, a rule or a convention by
   the reader's word.  They stay as they were and read as a debt.  The next table should have the status, set
   by the reader of stage 7 and confirmed by a referee.
 * **The table cannot carry a corrected statement** (H70).  Where a proof covers a restricted class, or the
@@ -1221,7 +1223,7 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * **A row box can end before the line does** (H71).  9 of 2,830 flagged, about five real, all on struck or
   formula lines; a reader working from the row photograph sees part of the line there, and only the overview
   shows all of it.
-* **The readers' programs claim more than they test** (H70): 24 checks of 1927 by the referees' count.  `mend
+* **The readers' programs claim more than they test** (H70): 24 checks of 1927 and 17 of 1934 by the referees' count.  `mend
   --programs` exists for this and has not been run (H60).
 * **The letter judge's brief** says the letters stand "in brackets"; it should say "in brackets or between a
   bracket and a comma".  No answer turned on it.
@@ -1265,13 +1267,12 @@ writers of its planted versions, which is not written.
 
 Not prepared, in the order I would take them (each needs its registration first):
 
-1. *The sweep on 1934* (13 items, 23 lines; registered, running; counts only).
-2. *Choosing the signs under an outcome.*  The check itself is adopted (stage 8e).  Untested: a reader of
+1. *Choosing the signs under an outcome.*  The check itself is adopted (stage 8e).  Untested: a reader of
    stages 8 and 8d names every sign its outcome turns on, scored against the other worker's list of twenty
    on page 122 and on another page; and their two-point screen as the program that names them.  With it
    their matched trial (does the conclusion of the row before pull the letter?), letters as pictures only.
-3. *A status for what needs no proof*, and a column for a corrected statement, in the table of stage 7; then
-   the 24 lines and the 7 held ones can be entered as what they are.
-4. *The mender on the item of 1927 that two models decided two ways*, with both referees' tables.
-5. *Mending the argued answers* of 1929/30 (9 marks in 5 answers) and 1934 (17 marks in 4 answers), as was
+2. *A status for what needs no proof*, and a column for a corrected statement, in the table of stage 7; then
+   the 34 lines and the 7 held ones can be entered as what they are.
+3. *The mender on the item of 1927 that two models decided two ways*, with both referees' tables.
+4. *Mending the argued answers* of 1929/30 (9 marks in 5 answers) and 1934 (17 marks in 4 answers), as was
    done for 1927 in H65.
