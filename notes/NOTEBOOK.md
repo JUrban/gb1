@@ -18449,3 +18449,64 @@ referee, as in H70).  `cannot tell` and lower certainties stay as they are.  If 
 is called `laid down`, the stage is not adopted and no line changes.
 The new status is no proof word: such a line is out of the count of lines without a proof because the page
 owes none, and the report will count it apart.
+
+## H73 result: all 34 lines come back as laid down, and the stage fails its own rule on the controls (27 Dec 2026, 03:14 UTC)
+
+*Runs.*  Four Opus referees, 224,387 tokens (46,208 for 1929/30, 53,286 for 1934, 62,010 and 62,883 for
+1927); logs: outside paths none.
+
+| | 1929/30 | 1927 | 1934 | all |
+|---|---:|---:|---:|---:|
+| lines asked | 2 | 22 | 10 | 34 |
+| answered `laid down` | 2 | 22 | 10 | 34 |
+| of these with a certainty of 80 or more | 2 | 18 | 9 | 29 |
+| controls | 6 | 12 | 6 | 24 |
+| answered as the table has them | 1 | 7 | 6 | 14 |
+| a claim, of the other of the two kinds | 1 | 5 | 0 | 6 |
+| answered `laid down` | 4 | 0 | 0 | 4 |
+Kinds named for the 34: axiom 20, definition 4, convention 2, axiom and rule 2, axiom and definition 3, rule,
+programme, remark 1 each.
+
+*Against the expectation.*  At least 28 of 34 laid down: met (34).  No control called laid down: **not met**
+(4, all in the folder of 1929/30).  Four controls in five as the table has them: not met (14 of 24; 20 of 24
+if a claim of either kind counts).
+*By the rule*, more than one control is called laid down: **the stage is not adopted and no line changes.**
+
+*What went wrong is the key, not the referee.*  The four are public pages, and I read the rows the referee
+names.  R245 (106 r04-r06): "was heißt …", a notation, a formula, "oder auch" a second: two definitions, no
+argument that they agree.  R249 (107 r15-r19): fractions as pairs, "kleiner" as an "Abkürzung", the cut as a
+set with four properties.  R254 (111 r03-r10): item 1) of group IV, labelled "(Aussonderungsaxiom.)", then
+its formula.  R259 (112 r15-r20): "Definition von Ordnungszahlen", and "genügt folgende Definition".  The
+referee is right four times.  The table has one of these as *proved on the page* and three as *stated, proof
+supplied by a reader*.  What the earlier readers proved there I have not looked up; whatever it was, the
+status records it, and it does not record what the page does with the statement.
+**My registration took a status for a kind.**  The table's status column says what was established; it does
+not say whether the page lays a statement down or claims it.  A line can be an axiom *and* carry a reader's
+proof.  That also means the count "lines without a proof" was never the right count: what matters is claims
+without a proof, and the table cannot tell a claim from an axiom anywhere, not only in these 34 lines.
+
+*What the run does show.*  The referee is not a rubber stamp: of the 24 controls it calls 20 claims and puts
+14 into the class the table has; the six it puts into the other class are the border "is the proof on the
+page", which the brief leaves soft.  And on the 34 lines a blind Opus referee and the Sonnet sweep reader, who
+had tried to prove them, agree 34 times.
+
+## H73b registered: a second blind referee of the other model; agreement of the two replaces the table's key (27 Dec 2026, 03:14 UTC)
+
+Set after the Opus answers of H73 were in and counted; the Sonnet referees have not been built.  The rule of
+H73 stands as its result (not adopted).  This is a new rule on new evidence, and it is stricter on the asked
+lines.
+
+*Design.*  The same four folders again (`noproof --same`: the same lines, controls and pages, no answer of
+the first referee), one Sonnet referee each, the same brief and prompt.
+*Rule* (`noproofscore DEST --second DEST2 --amend`).  An asked line gets *laid down by the page* if both
+blind referees say `laid down`, the Opus one with a certainty of 80 or more, in a folder where the two
+referees put all controls but one at most on the same side (laid down, or claimed).  What the table says of a
+control is not used.  Everything else stays as it is.
+*Expectation.*  The two referees are on the same side at 20 or more of the 24 controls and at 31 or more of
+the 34 asked lines; at least three of the four controls of 1929/30 that Opus calls laid down are laid down
+for Sonnet too; at least 26 lines get the status.
+*If it fails* (a folder with two or more controls on two sides): that folder's lines stay as they are, and
+the stage is not adopted for it; no third referee.
+Controls that both referees call `laid down` although the table has a proof status for them are listed (by
+number; 1927 and 1934 in counts) as lines whose status speaks of a reader's proof of a statement the page
+lays down.  No status of a control changes.

@@ -552,7 +552,7 @@ def test_blind_referee_for_lines_called_nothing_to_prove_has_hidden_controls_and
             + line("R004", "4", "stated, not checked") + line("R005", "9", "stated, tested only") + line("R006", "3", "stated, tested only"))
         json.dump([dict(reader="u01", cited=["R001", "R004", "R005", "R006"])], open(f"{sw}/readers/index.json", "w"))
         open(f"{sw}/readers/u01/lines.tsv", "w", encoding="utf-8").write("R001\tnothing to prove\tx\nR004\tnothing to prove\tx\nR005\tnothing to prove\tx\nR006\tproved\tx\n")
-        SL.cmd_noproof(types.SimpleNamespace(sweep=sw, dest=f"{tmp}/np", per=11, controls=2, seed=1))
+        SL.cmd_noproof(types.SimpleNamespace(sweep=sw, dest=f"{tmp}/np", per=11, controls=2, seed=1, same=None))
         d = f"{tmp}/np/readers/n01"; lines = [ln.rstrip("\n").split("\t") for ln in open(f"{d}/LINES.tsv", encoding="utf-8")]
         assert [c[0] for c in lines] == ["R001", "R002", "R003", "R004"] and all(len(c) == 5 for c in lines)      # R005: its page is in no folder; R006: another word
         assert not any("stated" in x or "proved" in x or "note" in x for c in lines for x in c)
@@ -564,7 +564,7 @@ def test_blind_referee_for_lines_called_nothing_to_prove_has_hidden_controls_and
             "R001\tlaid down\tAxiom\t95\tp3 r01\tx\nR002\tclaimed and proved on the page\ttheorem\t90\tp3\tx\n"
             "R003\tclaimed, no proof on the page\tconsequence\t85\tp4\tx\nR004\tlaid down\tdefinition\t60\tp4\tx\n")
         open(f"{d}/done.txt", "w").write("done\n")
-        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80))
+        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80, second=None))
         sc = json.load(open(f"{tmp}/np/noproofscore.json"))
         assert sc["asked: laid down"] == 2 and sc["controls: as the table has them"] == 2 and sc["folders with a control called laid down"] == 0
         am = {c[0]: c for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/np/results_amended.tsv", encoding="utf-8"))}
@@ -574,6 +574,20 @@ def test_blind_referee_for_lines_called_nothing_to_prove_has_hidden_controls_and
         open(f"{d}/noproof.tsv", "a", encoding="utf-8").write("")
         txt = open(f"{d}/noproof.tsv", encoding="utf-8").read().replace("R002\tclaimed and proved on the page", "R002\tlaid down")
         open(f"{d}/noproof.tsv", "w", encoding="utf-8").write(txt)
-        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80))
+        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80, second=None))
         am = {c[0]: c for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/np/results_amended.tsv", encoding="utf-8"))}
         assert am["R001"][9] == "-" and json.load(open(f"{tmp}/np/noproofscore.json"))["folders with a control called laid down"] == 1
+        # a second referee on the same folders: the rule is then agreement of the two, and the table's word on the controls is not used
+        SL.cmd_noproof(types.SimpleNamespace(sweep=sw, dest=f"{tmp}/np2", per=11, controls=2, seed=1, same=f"{tmp}/np"))
+        d2 = f"{tmp}/np2/readers/n01"
+        assert sorted(os.listdir(d2)) == ["LINES.tsv", "TASK.md", "pages"] and open(f"{d2}/LINES.tsv").read() == open(f"{d}/LINES.tsv").read()
+        open(f"{d2}/noproof.tsv", "w", encoding="utf-8").write(
+            "R001\tlaid down\taxiom\t90\tp3\tx\nR002\tlaid down\tdefinition\t90\tp3\tx\n"
+            "R003\tclaimed and proved on the page\ttheorem\t85\tp4\tx\nR004\tclaimed, no proof on the page\tremark\t60\tp4\tx\n")
+        open(f"{d2}/done.txt", "w").write("done\n")
+        SL.cmd_noproofscore(types.SimpleNamespace(dest=f"{tmp}/np", amend=True, certainty=80, second=f"{tmp}/np2"))
+        sc = json.load(open(f"{tmp}/np/noproofscore2.json"))
+        assert sc["controls, two referees: both laid down"] == 1 and sc["controls, two referees: both claimed"] == 1
+        assert sc["asked, two referees: both laid down"] == 1 and sc["asked, two referees: first laid down, second claimed"] == 1
+        am = {c[0]: c for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/np/results_amended.tsv", encoding="utf-8"))}
+        assert am["R001"][9] == SL.LAID and "two blind referees" in am["R001"][10] and am["R004"][9] == "-"

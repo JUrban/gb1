@@ -1554,8 +1554,8 @@ def main():
     p = sub.add_parser("resultscompare"); p.add_argument("a"); p.add_argument("b"); p.set_defaults(f=cmd_resultscompare)
     p = sub.add_parser("sweeplist"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--amended", help="results_amended.tsv of the earlier rounds, in order, with commas"); p.add_argument("--per-item", type=int, default=6); p.add_argument("--skip", help="result lines to leave out"); p.set_defaults(f=cmd_sweeplist)
     p = sub.add_parser("sweepscore"); p.add_argument("dest"); p.set_defaults(f=cmd_sweepscore)
-    p = sub.add_parser("noproof"); p.add_argument("sweep"); p.add_argument("dest"); p.add_argument("--per", type=int, default=11, help="lines asked in one folder, at most"); p.add_argument("--controls", type=int, default=6, help="hidden controls in one folder, half of each kind"); p.add_argument("--seed", type=int, default=0); p.set_defaults(f=cmd_noproof)
-    p = sub.add_parser("noproofscore"); p.add_argument("dest"); p.add_argument("--amend", action="store_true"); p.add_argument("--certainty", type=int, default=80); p.set_defaults(f=cmd_noproofscore)
+    p = sub.add_parser("noproof"); p.add_argument("sweep"); p.add_argument("dest"); p.add_argument("--per", type=int, default=11, help="lines asked in one folder, at most"); p.add_argument("--controls", type=int, default=6, help="hidden controls in one folder, half of each kind"); p.add_argument("--seed", type=int, default=0); p.add_argument("--same", help="an earlier DEST: the same folders again, for a second referee"); p.set_defaults(f=cmd_noproof)
+    p = sub.add_parser("noproofscore"); p.add_argument("dest"); p.add_argument("--amend", action="store_true"); p.add_argument("--certainty", type=int, default=80); p.add_argument("--second", help="the folders of a second referee (noproof --same)"); p.set_defaults(f=cmd_noproofscore)
     p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
     p.add_argument("--sections", default="a,c", help="sections of open_v3.md to build folders for; b = claims no program decides (kind argue, brief config/scholar_argue.md)")
@@ -2040,6 +2040,15 @@ def cmd_noproof(a):
     status and no note) and pages/pageNNN.md, the text of every page its lines cite as the sweep readers had it.  Among
     the lines stand hidden controls from the same units: lines the table has as proved on the page and lines with a
     proof supplied by a reader.  The key goes to DEST/key.json, outside the folders."""
+    if getattr(a, "same", None):                                 # the same lines and pages again, for a second referee who sees no answer
+        for x in json.load(open(f"{a.same}/readers/index.json")):
+            d = f"{a.dest}/readers/{x['reader']}"; os.makedirs(d)
+            for f in ("TASK.md", "LINES.tsv"):
+                shutil.copyfile(f"{a.same}/readers/{x['reader']}/{f}", f"{d}/{f}")
+            shutil.copytree(f"{a.same}/readers/{x['reader']}/pages", f"{d}/pages")
+        for f in ("readers/index.json", "key.json"):
+            shutil.copyfile(f"{a.same}/{f}", f"{a.dest}/{f}")
+        print(f"{len(os.listdir(a.dest + '/readers')) - 1} folders as in {a.same} -> {a.dest}"); return
     rng = random.Random(a.seed)
     rows = collections.OrderedDict((c[0], c) for c in (ln.rstrip("\n").split("\t") for ln in open(f"{a.sweep}/results_amended.tsv", encoding="utf-8")) if len(c) >= 10)
     now = {k: (c[9] if c[9] != "-" else c[6]) for k, c in rows.items()}
@@ -2076,45 +2085,75 @@ def cmd_noproof(a):
     print(f"{len(asked)} lines called nothing to prove in {n} folders; {len(left)} left out (a page of theirs is in no sweep folder) -> {a.dest}")
 
 
-def cmd_noproofscore(a):
-    """noproofscore DEST [--amend]: the referees' answers on the lines asked and on the hidden controls, in counts.  With
-    --amend, DEST/results_amended.tsv is the sweep's table with the status `laid down by the page` for every asked line
-    whose referee says `laid down` with a certainty of a.certainty or more, in a folder where no control is called laid down."""
-    K = json.load(open(f"{a.dest}/key.json")); T = collections.Counter(); ans = {}; spoiled = set()
-    for x in json.load(open(f"{a.dest}/readers/index.json")):
-        d = f"{a.dest}/readers/{x['reader']}"; T["folders"] += 1
+def noproof_read(dest):
+    """({line: (answer, kind, certainty)}, counts) of the referees of one noproof folder set."""
+    T = collections.Counter(); ans = {}
+    for x in json.load(open(f"{dest}/readers/index.json")):
+        d = f"{dest}/readers/{x['reader']}"; T["folders"] += 1
         if not os.path.exists(f"{d}/done.txt"):
             T["folders not handed in"] += 1; continue
         got = noproof_answers(d); T["lines answered that are not in the folder"] += sum(k not in x["lines"] for k in got)
         for k in x["lines"]:
             ans[k] = got.get(k, ("no line", "", None))
+    return ans, T
+
+
+def cmd_noproofscore(a):
+    """noproofscore DEST [--second DEST2] [--amend]: the referees' answers on the lines asked and on the hidden
+    controls, in counts.  With --amend, DEST/results_amended.tsv is the sweep's table with the status `laid down by the
+    page` for the asked lines that pass the rule.  Without --second the rule is the registered one of H73: the referee
+    says `laid down` with a certainty of a.certainty or more, in a folder where no control is called laid down.  With
+    --second (a second referee, of another model, on the same folders) it is the rule of H73b: both referees say `laid
+    down`, the first with that certainty, in a folder where the two put all controls but one at most on the same side
+    (laid down, or claimed); what the table says of the controls is then not used."""
+    K = json.load(open(f"{a.dest}/key.json")); ans, T = noproof_read(a.dest); spoiled = set()
+    two = getattr(a, "second", None); ans2 = {}
+    if two:
+        ans2, T2 = noproof_read(two)
+        for k, v in T2.items():
+            T["second referee: " + k] += v
+    side = lambda w: "laid down" if w == "laid down" else "claimed" if w and w.startswith("claimed") else "none"
+    apart = collections.Counter()
     for e in K["key"]:
         w, kind, cert = ans.get(e["line"], ("not handed in", "", None)); w = w or "another word"
         T[f"{e['kind']}: {w}"] += 1; T[f"{e['kind']}: lines"] += 1
-        if e["kind"].startswith("control") and w == "laid down":
-            spoiled.add(e["reader"])
+        w2 = (ans2.get(e["line"], ("not handed in", "", None))[0] or "another word") if two else None
         if e["kind"].startswith("control"):
             want = "claimed and proved on the page" if e["kind"].endswith("page") else "claimed, no proof on the page"
             T["controls: as the table has them" if w == want else "controls: a claim, the other of the two" if w.startswith("claimed") else "controls: " + w] += 1
-        elif w == "laid down":
-            T[f"asked, laid down: kind {kind.lower() or '?'}"] += 1; T["asked, laid down: certainty " + (f"{a.certainty} or more" if cert is not None and cert >= a.certainty else f"under {a.certainty} or none")] += 1
-    T["folders with a control called laid down"] = len(spoiled)
+            if two:
+                same = side(w) == side(w2) and side(w) != "none"
+                T["controls, two referees: " + (f"both {side(w)}" if same else "on two sides, or one gives no answer")] += 1; apart[e["reader"]] += not same
+            elif w == "laid down":
+                spoiled.add(e["reader"])
+        else:
+            if w == "laid down":
+                T[f"asked, laid down: kind {kind.lower() or '?'}"] += 1; T["asked, laid down: certainty " + (f"{a.certainty} or more" if cert is not None and cert >= a.certainty else f"under {a.certainty} or none")] += 1
+            if two:
+                T["asked, two referees: " + (f"both {side(w)}" if side(w) == side(w2) and side(w) != "none" else f"first {side(w)}, second {side(w2)}")] += 1
+    if two:
+        spoiled = {r for r, n in apart.items() if n > 1}
+        T["folders where the two referees part on more than one control"] = len(spoiled)
+    else:
+        T["folders with a control called laid down"] = len(spoiled)
     if a.amend:
         out = []
         byline = {e["line"]: e for e in K["key"]}
         for ln in open(f"{K['sweep']}/results_amended.tsv", encoding="utf-8"):
             c = ln.rstrip("\n").split("\t"); e = byline.get(c[0])
-            if e and e["kind"] == "asked" and e["reader"] not in spoiled:
-                w, kind, cert = ans.get(c[0], (None, "", None))
-                if w == "laid down" and cert is not None and cert >= a.certainty:
-                    c[9] = LAID; c[10] = f"a sweep reader: nothing to prove; a blind referee: laid down ({kind.lower() or 'no kind'}), certainty {cert}"; T["amendment applied: " + (c[6]) + " -> " + LAID] += 1
+            if e and e["kind"] == "asked":
+                w, kind, cert = ans.get(c[0], (None, "", None)); w2 = ans2.get(c[0], (None, "", None))[0] if two else "laid down"
+                why = ("the folder is not used" if e["reader"] in spoiled else "the referee says " + str(w) if w != "laid down" else "the second referee says " + str(w2) if w2 != "laid down"
+                       else "certainty under the bar" if cert is None or cert < a.certainty else None)
+                if why is None:
+                    c[9] = LAID; c[10] = f"a sweep reader: nothing to prove; {'two blind referees' if two else 'a blind referee'}: laid down ({kind.lower() or 'no kind'}), certainty {cert}"; T["amendment applied: " + c[6] + " -> " + LAID] += 1
                 else:
-                    T["amendment not applied: " + ("the referee says " + str(w) if w != "laid down" else "certainty under the bar")] += 1
+                    T["amendment not applied: " + why] += 1
             out.append("\t".join(c) + "\n")
         open(f"{a.dest}/results_amended.tsv", "w", encoding="utf-8").write("".join(out))
     for k in sorted(T):
         print(f"{k}: {T[k]}")
-    json.dump(dict(T), open(f"{a.dest}/noproofscore.json", "w"), indent=1)
+    json.dump(dict(T), open(f"{a.dest}/noproofscore{'2' if two else ''}.json", "w"), indent=1)
 
 
 def cmd_nextturn(a):
