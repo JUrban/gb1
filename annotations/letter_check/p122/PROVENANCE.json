@@ -1,0 +1,22 @@
+{
+ "pipeline": "blind letter check (scripts/letter_check.py)",
+ "brief": "config/letter_judge.md",
+ "registered_and_reported": "H71",
+ "notebook": "notes/NOTEBOOK.md",
+ "judges": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 38718,
+   "tool_calls": 22
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 37804,
+   "tool_calls": 22
+  }
+ },
+ "judges_had": "the brief, ten labelled letters of the same page, fifteen unlabelled ones (7 hidden controls, 8 asked) each also enlarged; no formula, no page, no row",
+ "harness": "Claude Code sub-agents, one folder a judge, no network",
+ "pictures": "not in Git; rebuilt by: python scripts/letter_check.py build annotations/letter_check/p122/spec.json DEST --judges opus,sonnet --seed 7",
+ "positions": "advice/adviser/81-cuts/positions81.py"
+}

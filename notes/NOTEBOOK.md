@@ -17962,3 +17962,42 @@ its answers are reported and decide nothing.  Whatever comes: this is one place 
 step is not adopted on it.  It would take a round in which the readers themselves name the signs their
 outcome turns on, with hidden controls at each place, over at least twenty places.
 *Cost.*  Two runs, about 80 thousand tokens, in the gaps of the sweep.
+
+## H71 result: two blind judges read the page's letters at the place R287 turns on (27 Dec 2026, 01:05 UTC)
+
+Two runs (Opus 38,718 tokens, Sonnet 37,804; 22 tool calls each; logs "outside paths: none"; the pictures and
+the brief were all they had).  `letter_check.py score`:
+
+| | Opus judge | Sonnet judge |
+|---|---|---|
+| hidden controls right | 7 of 7 | 7 of 7 |
+| r14, the four places | x, y, x, y | x, y, x, y |
+| r15, the four places | x, y, x, y | x, y, x, y |
+| *cannot tell* | 0 | 0 |
+| certainty at the last place of r14 / r15 | 95 / 97 | 85 / 94 |
+| lowest certainty on a hidden control | 94 | 88 |
+
+Both describe the last letter of each line by a long stroke below the line with a tail to the left, and the
+one in r14 as crowded by brackets and cancelling ink.
+*Against the expectation.*  Met but for one clause: I expected a *cannot tell* at the last place of r14 from
+at least one judge; both read y there (95 and 85).
+*Rule.*  Both judges count; both read y at the last place of r15 and neither reads x at the last place of
+r14.  The status of R287 stands and its scope note now says what it rests on and who looked (the amended
+table is rewritten and republished).  The answers, the key and the score are in
+`annotations/letter_check/p122`; the pictures are rebuilt from the spec by one command.
+
+*What this does and does not show.*  It adds two witnesses that had no argument to be pulled by, to the
+adviser's height measure (27 of 27 settings) and against their two shape matchers.  It is one model family,
+one place, two easy classes (a cross against a letter with a descender), and the adviser's caution holds for
+the judges as for the height: at both last places the tail may be joined to bracket ink.  One judge notes
+that seven of the pictures show a comma or a sign beside the letter where the brief says brackets; the brief
+should say "in brackets or between a bracket and a comma".  The step itself cost 76 thousand tokens for
+eight letters with seven controls, which is cheap beside one referee (84 thousand); the dear part is knowing
+where to look, and here the adviser told me.  That part is what a round of its own has to test: readers
+naming the signs their outcome turns on.
+
+**For the adviser** (note 81): scope attached to R287 in the table; your finite table reproduced by a program
+of mine; the row box of r14 does cut the letter off, as you say; and a blind check on your centres reads y at
+the last place of both lines, with 7 of 7 hidden controls right for each judge.  Your matched trial on r11 to
+r15 (does the conclusion of the row before pull the letter?) is not run; I would run it with the letters
+shown to the reader only as pictures of this kind, so that "reading" in it means looking.
