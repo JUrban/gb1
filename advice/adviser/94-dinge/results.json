@@ -1,0 +1,1315 @@
+{
+  "component_status": {
+    "clipped": 3,
+    "empty": 4,
+    "ok": 464
+  },
+  "controls": 65,
+  "counts": {
+    "excluded_ge": {
+      "abgeleitete": {
+        "hump": 1.5,
+        "left": 1.0,
+        "n": 5,
+        "right": 3.0,
+        "whole": 2.0,
+        "width": 2.0
+      },
+      "ableitbare": {
+        "hump": 2.0,
+        "left": 3.0,
+        "n": 4,
+        "right": 2.0,
+        "whole": 2.0,
+        "width": 1.0
+      },
+      "allgemeine": {
+        "hump": 4.0,
+        "left": 13.0,
+        "n": 18,
+        "right": 9.0,
+        "whole": 11.0,
+        "width": 9.0
+      },
+      "analogie": {
+        "hump": 3.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 4.0
+      },
+      "andere": {
+        "hump": 3.0,
+        "left": 13.0,
+        "n": 27,
+        "right": 15.0,
+        "whole": 11.0,
+        "width": 17.0
+      },
+      "ausgezeichnete": {
+        "hump": 2.0,
+        "left": 9.0,
+        "n": 10,
+        "right": 8.0,
+        "whole": 8.0,
+        "width": 2.0
+      },
+      "beide": {
+        "hump": 8.0,
+        "left": 5.0,
+        "n": 8,
+        "right": 6.0,
+        "whole": 5.0,
+        "width": 3.0
+      },
+      "diese": {
+        "hump": 63.0,
+        "left": 42.0,
+        "n": 74,
+        "right": 55.0,
+        "whole": 45.0,
+        "width": 23.0
+      },
+      "disjunktive": {
+        "hump": 11.0,
+        "left": 5.0,
+        "n": 16,
+        "right": 13.0,
+        "whole": 8.0,
+        "width": 13.0
+      },
+      "eigentliche": {
+        "hump": 3.0,
+        "left": 4.0,
+        "n": 7,
+        "right": 6.0,
+        "whole": 5.0,
+        "width": 3.0
+      },
+      "eine": {
+        "hump": 68.0,
+        "left": 96.0,
+        "n": 96,
+        "right": 94.0,
+        "whole": 95.0,
+        "width": 96.0
+      },
+      "endliche": {
+        "hump": 10.0,
+        "left": 2.0,
+        "n": 25,
+        "right": 23.0,
+        "whole": 18.0,
+        "width": 22.0
+      },
+      "erste": {
+        "hump": 13.0,
+        "left": 11.0,
+        "n": 14,
+        "right": 14.0,
+        "whole": 14.0,
+        "width": 14.0
+      },
+      "formelvariable": {
+        "hump": 5.0,
+        "left": 8.0,
+        "n": 12,
+        "right": 2.0,
+        "whole": 4.0,
+        "width": 6.0
+      },
+      "freie": {
+        "hump": 2.0,
+        "left": 6.0,
+        "n": 8,
+        "right": 8.0,
+        "whole": 6.0,
+        "width": 2.0
+      },
+      "habe": {
+        "hump": 15.0,
+        "left": 23.0,
+        "n": 38,
+        "right": 28.0,
+        "whole": 29.0,
+        "width": 24.5
+      },
+      "identische": {
+        "hump": 44.0,
+        "left": 49.0,
+        "n": 95,
+        "right": 54.0,
+        "whole": 51.0,
+        "width": 34.0
+      },
+      "jede": {
+        "hump": 22.0,
+        "left": 23.0,
+        "n": 48,
+        "right": 32.0,
+        "whole": 31.0,
+        "width": 29.5
+      },
+      "konjunktive": {
+        "hump": 2.0,
+        "left": 4.0,
+        "n": 8,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 3.0
+      },
+      "logische": {
+        "hump": 34.0,
+        "left": 23.0,
+        "n": 44,
+        "right": 26.0,
+        "whole": 25.0,
+        "width": 18.0
+      },
+      "mathematische": {
+        "hump": 2.0,
+        "left": 2.0,
+        "n": 2,
+        "right": 1.0,
+        "whole": 1.0,
+        "width": 0.0
+      },
+      "paare": {
+        "hump": 1.0,
+        "left": 2.0,
+        "n": 2,
+        "right": 0.0,
+        "whole": 2.0,
+        "width": 2.0
+      },
+      "solche": {
+        "hump": 12.0,
+        "left": 9.0,
+        "n": 18,
+        "right": 14.0,
+        "whole": 14.0,
+        "width": 8.0
+      },
+      "s\u00e4tze": {
+        "hump": 10.0,
+        "left": 5.0,
+        "n": 10,
+        "right": 9.0,
+        "whole": 9.0,
+        "width": 5.0
+      },
+      "triviale": {
+        "hump": 2.0,
+        "left": 0.0,
+        "n": 3,
+        "right": 2.0,
+        "whole": 1.0,
+        "width": 1.0
+      },
+      "unsere": {
+        "hump": 4.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 4.0
+      },
+      "variable": {
+        "hump": 82.0,
+        "left": 78.0,
+        "n": 156,
+        "right": 96.0,
+        "whole": 91.0,
+        "width": 123.5
+      },
+      "verschiedene": {
+        "hump": 0.0,
+        "left": 3.0,
+        "n": 5,
+        "right": 1.0,
+        "whole": 3.0,
+        "width": 0.5
+      },
+      "weitere": {
+        "hump": 0.0,
+        "left": 1.0,
+        "n": 2,
+        "right": 0.0,
+        "whole": 1.0,
+        "width": 1.0
+      },
+      "welche": {
+        "hump": 2.0,
+        "left": 3.0,
+        "n": 3,
+        "right": 2.0,
+        "whole": 3.0,
+        "width": 3.0
+      },
+      "w\u00fcrde": {
+        "hump": 3.0,
+        "left": 3.0,
+        "n": 6,
+        "right": 3.0,
+        "whole": 2.0,
+        "width": 1.0
+      }
+    },
+    "ge": {
+      "aussage": {
+        "hump": 2.0,
+        "n": 2
+      },
+      "einige": {
+        "hump": 1.0,
+        "n": 1
+      },
+      "frage": {
+        "hump": 2.0,
+        "n": 10
+      },
+      "grundlage": {
+        "hump": 2.0,
+        "n": 2
+      },
+      "menge": {
+        "hump": 16.0,
+        "n": 22
+      },
+      "zugeh\u00f6rige": {
+        "hump": 1.0,
+        "n": 1
+      },
+      "z\u00e4hlige": {
+        "hump": 4.0,
+        "n": 4
+      }
+    },
+    "matched_long": {
+      "ableitbare": {
+        "hump": 2.0,
+        "left": 3.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 2.0
+      },
+      "allgemeine": {
+        "hump": 4.0,
+        "left": 11.0,
+        "n": 18,
+        "right": 7.0,
+        "whole": 10.0,
+        "width": 5.0
+      },
+      "andere": {
+        "hump": 3.0,
+        "left": 20.0,
+        "n": 27,
+        "right": 24.0,
+        "whole": 24.0,
+        "width": 17.0
+      },
+      "ausgezeichnete": {
+        "hump": 1.0,
+        "left": 6.0,
+        "n": 9,
+        "right": 6.0,
+        "whole": 6.0,
+        "width": 3.0
+      },
+      "beide": {
+        "hump": 4.0,
+        "left": 1.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 3.0,
+        "width": 0.0
+      },
+      "diese": {
+        "hump": 63.0,
+        "left": 36.0,
+        "n": 74,
+        "right": 58.0,
+        "whole": 37.0,
+        "width": 33.0
+      },
+      "disjunktive": {
+        "hump": 11.0,
+        "left": 8.0,
+        "n": 16,
+        "right": 2.0,
+        "whole": 3.0,
+        "width": 14.0
+      },
+      "eigentliche": {
+        "hump": 3.0,
+        "left": 4.0,
+        "n": 6,
+        "right": 5.0,
+        "whole": 6.0,
+        "width": 2.0
+      },
+      "eine": {
+        "hump": 66.0,
+        "left": 10.0,
+        "n": 94,
+        "right": 73.0,
+        "whole": 29.0,
+        "width": 94.0
+      },
+      "endliche": {
+        "hump": 10.0,
+        "left": 11.0,
+        "n": 25,
+        "right": 25.0,
+        "whole": 16.0,
+        "width": 20.0
+      },
+      "erste": {
+        "hump": 13.0,
+        "left": 6.0,
+        "n": 14,
+        "right": 12.0,
+        "whole": 10.0,
+        "width": 12.0
+      },
+      "formelvariable": {
+        "hump": 5.0,
+        "left": 7.0,
+        "n": 12,
+        "right": 7.0,
+        "whole": 8.0,
+        "width": 6.0
+      },
+      "freie": {
+        "hump": 2.0,
+        "left": 4.0,
+        "n": 8,
+        "right": 7.0,
+        "whole": 5.0,
+        "width": 3.0
+      },
+      "habe": {
+        "hump": 15.0,
+        "left": 18.0,
+        "n": 38,
+        "right": 25.0,
+        "whole": 24.0,
+        "width": 16.5
+      },
+      "identische": {
+        "hump": 44.0,
+        "left": 46.0,
+        "n": 95,
+        "right": 56.0,
+        "whole": 56.0,
+        "width": 34.0
+      },
+      "jede": {
+        "hump": 22.0,
+        "left": 19.0,
+        "n": 48,
+        "right": 6.0,
+        "whole": 5.0,
+        "width": 4.5
+      },
+      "konjunktive": {
+        "hump": 2.0,
+        "left": 6.0,
+        "n": 8,
+        "right": 3.0,
+        "whole": 3.0,
+        "width": 2.0
+      },
+      "logische": {
+        "hump": 34.0,
+        "left": 18.0,
+        "n": 44,
+        "right": 18.0,
+        "whole": 22.0,
+        "width": 19.0
+      },
+      "mathematische": {
+        "hump": 1.0,
+        "left": 0.0,
+        "n": 1,
+        "right": 0.0,
+        "whole": 0.0,
+        "width": 1.0
+      },
+      "menge": {
+        "hump": 15.0,
+        "left": 8.0,
+        "n": 21,
+        "right": 16.0,
+        "whole": 15.0,
+        "width": 8.5
+      },
+      "paare": {
+        "hump": 0.0,
+        "left": 0.0,
+        "n": 1,
+        "right": 1.0,
+        "whole": 0.0,
+        "width": 1.0
+      },
+      "solche": {
+        "hump": 12.0,
+        "left": 7.0,
+        "n": 18,
+        "right": 18.0,
+        "whole": 16.0,
+        "width": 13.0
+      },
+      "unsere": {
+        "hump": 4.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 4.0
+      },
+      "variable": {
+        "hump": 82.0,
+        "left": 87.0,
+        "n": 156,
+        "right": 70.0,
+        "whole": 74.0,
+        "width": 119.5
+      },
+      "weitere": {
+        "hump": 0.0,
+        "left": 1.0,
+        "n": 1,
+        "right": 1.0,
+        "whole": 1.0,
+        "width": 0.0
+      },
+      "w\u00fcrde": {
+        "hump": 3.0,
+        "left": 0.0,
+        "n": 6,
+        "right": 3.0,
+        "whole": 1.0,
+        "width": 3.0
+      }
+    },
+    "matched_short": {
+      "ableitbare": {
+        "hump": 2.0,
+        "left": 3.0,
+        "n": 4,
+        "right": 2.0,
+        "whole": 2.0,
+        "width": 1.0
+      },
+      "allgemeine": {
+        "hump": 4.0,
+        "left": 13.0,
+        "n": 18,
+        "right": 9.0,
+        "whole": 11.0,
+        "width": 9.0
+      },
+      "andere": {
+        "hump": 3.0,
+        "left": 13.0,
+        "n": 27,
+        "right": 15.0,
+        "whole": 11.0,
+        "width": 17.0
+      },
+      "ausgezeichnete": {
+        "hump": 1.0,
+        "left": 9.0,
+        "n": 9,
+        "right": 8.0,
+        "whole": 8.0,
+        "width": 2.0
+      },
+      "beide": {
+        "hump": 4.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 3.0
+      },
+      "diese": {
+        "hump": 63.0,
+        "left": 42.0,
+        "n": 74,
+        "right": 55.0,
+        "whole": 45.0,
+        "width": 23.0
+      },
+      "disjunktive": {
+        "hump": 11.0,
+        "left": 5.0,
+        "n": 16,
+        "right": 13.0,
+        "whole": 8.0,
+        "width": 13.0
+      },
+      "eigentliche": {
+        "hump": 3.0,
+        "left": 3.0,
+        "n": 6,
+        "right": 6.0,
+        "whole": 4.0,
+        "width": 2.0
+      },
+      "eine": {
+        "hump": 66.0,
+        "left": 94.0,
+        "n": 94,
+        "right": 92.0,
+        "whole": 93.0,
+        "width": 94.0
+      },
+      "endliche": {
+        "hump": 10.0,
+        "left": 2.0,
+        "n": 25,
+        "right": 23.0,
+        "whole": 18.0,
+        "width": 22.0
+      },
+      "erste": {
+        "hump": 13.0,
+        "left": 11.0,
+        "n": 14,
+        "right": 14.0,
+        "whole": 14.0,
+        "width": 14.0
+      },
+      "formelvariable": {
+        "hump": 5.0,
+        "left": 8.0,
+        "n": 12,
+        "right": 2.0,
+        "whole": 4.0,
+        "width": 6.0
+      },
+      "freie": {
+        "hump": 2.0,
+        "left": 6.0,
+        "n": 8,
+        "right": 8.0,
+        "whole": 6.0,
+        "width": 2.0
+      },
+      "habe": {
+        "hump": 15.0,
+        "left": 23.0,
+        "n": 38,
+        "right": 28.0,
+        "whole": 29.0,
+        "width": 24.5
+      },
+      "identische": {
+        "hump": 44.0,
+        "left": 49.0,
+        "n": 95,
+        "right": 54.0,
+        "whole": 51.0,
+        "width": 34.0
+      },
+      "jede": {
+        "hump": 22.0,
+        "left": 23.0,
+        "n": 48,
+        "right": 32.0,
+        "whole": 31.0,
+        "width": 29.5
+      },
+      "konjunktive": {
+        "hump": 2.0,
+        "left": 4.0,
+        "n": 8,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 3.0
+      },
+      "logische": {
+        "hump": 34.0,
+        "left": 23.0,
+        "n": 44,
+        "right": 26.0,
+        "whole": 25.0,
+        "width": 18.0
+      },
+      "mathematische": {
+        "hump": 1.0,
+        "left": 1.0,
+        "n": 1,
+        "right": 1.0,
+        "whole": 1.0,
+        "width": 0.0
+      },
+      "menge": {
+        "hump": 15.0,
+        "left": 20.0,
+        "n": 21,
+        "right": 17.0,
+        "whole": 18.0,
+        "width": 14.5
+      },
+      "paare": {
+        "hump": 0.0,
+        "left": 1.0,
+        "n": 1,
+        "right": 0.0,
+        "whole": 1.0,
+        "width": 1.0
+      },
+      "solche": {
+        "hump": 12.0,
+        "left": 9.0,
+        "n": 18,
+        "right": 14.0,
+        "whole": 14.0,
+        "width": 8.0
+      },
+      "unsere": {
+        "hump": 4.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 4.0
+      },
+      "variable": {
+        "hump": 82.0,
+        "left": 78.0,
+        "n": 156,
+        "right": 96.0,
+        "whole": 91.0,
+        "width": 123.5
+      },
+      "weitere": {
+        "hump": 0.0,
+        "left": 0.0,
+        "n": 1,
+        "right": 0.0,
+        "whole": 0.0,
+        "width": 0.0
+      },
+      "w\u00fcrde": {
+        "hump": 3.0,
+        "left": 3.0,
+        "n": 6,
+        "right": 3.0,
+        "whole": 2.0,
+        "width": 1.0
+      }
+    },
+    "short": {
+      "abgeleitete": {
+        "hump": 1.5,
+        "left": 1.0,
+        "n": 5,
+        "right": 3.0,
+        "whole": 2.0,
+        "width": 2.0
+      },
+      "ableitbare": {
+        "hump": 2.0,
+        "left": 3.0,
+        "n": 4,
+        "right": 2.0,
+        "whole": 2.0,
+        "width": 1.0
+      },
+      "allgemeine": {
+        "hump": 4.0,
+        "left": 13.0,
+        "n": 18,
+        "right": 9.0,
+        "whole": 11.0,
+        "width": 9.0
+      },
+      "analogie": {
+        "hump": 3.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 4.0
+      },
+      "andere": {
+        "hump": 3.0,
+        "left": 13.0,
+        "n": 27,
+        "right": 15.0,
+        "whole": 11.0,
+        "width": 17.0
+      },
+      "ausgezeichnete": {
+        "hump": 2.0,
+        "left": 9.0,
+        "n": 10,
+        "right": 8.0,
+        "whole": 8.0,
+        "width": 2.0
+      },
+      "beide": {
+        "hump": 8.0,
+        "left": 5.0,
+        "n": 8,
+        "right": 6.0,
+        "whole": 5.0,
+        "width": 3.0
+      },
+      "diese": {
+        "hump": 63.0,
+        "left": 42.0,
+        "n": 74,
+        "right": 55.0,
+        "whole": 45.0,
+        "width": 23.0
+      },
+      "disjunktive": {
+        "hump": 11.0,
+        "left": 5.0,
+        "n": 16,
+        "right": 13.0,
+        "whole": 8.0,
+        "width": 13.0
+      },
+      "eigentliche": {
+        "hump": 3.0,
+        "left": 4.0,
+        "n": 7,
+        "right": 6.0,
+        "whole": 5.0,
+        "width": 3.0
+      },
+      "eine": {
+        "hump": 68.0,
+        "left": 96.0,
+        "n": 96,
+        "right": 94.0,
+        "whole": 95.0,
+        "width": 96.0
+      },
+      "endliche": {
+        "hump": 10.0,
+        "left": 2.0,
+        "n": 25,
+        "right": 23.0,
+        "whole": 18.0,
+        "width": 22.0
+      },
+      "erste": {
+        "hump": 13.0,
+        "left": 11.0,
+        "n": 14,
+        "right": 14.0,
+        "whole": 14.0,
+        "width": 14.0
+      },
+      "formelvariable": {
+        "hump": 5.0,
+        "left": 8.0,
+        "n": 12,
+        "right": 2.0,
+        "whole": 4.0,
+        "width": 6.0
+      },
+      "frage": {
+        "hump": 2.0,
+        "left": 7.0,
+        "n": 10,
+        "right": 0.0,
+        "whole": 3.0,
+        "width": 8.0
+      },
+      "freie": {
+        "hump": 2.0,
+        "left": 6.0,
+        "n": 8,
+        "right": 8.0,
+        "whole": 6.0,
+        "width": 2.0
+      },
+      "habe": {
+        "hump": 15.0,
+        "left": 23.0,
+        "n": 38,
+        "right": 28.0,
+        "whole": 29.0,
+        "width": 24.5
+      },
+      "identische": {
+        "hump": 44.0,
+        "left": 49.0,
+        "n": 95,
+        "right": 54.0,
+        "whole": 51.0,
+        "width": 34.0
+      },
+      "jede": {
+        "hump": 22.0,
+        "left": 23.0,
+        "n": 48,
+        "right": 32.0,
+        "whole": 31.0,
+        "width": 29.5
+      },
+      "konjunktive": {
+        "hump": 2.0,
+        "left": 4.0,
+        "n": 8,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 3.0
+      },
+      "logische": {
+        "hump": 34.0,
+        "left": 23.0,
+        "n": 44,
+        "right": 26.0,
+        "whole": 25.0,
+        "width": 18.0
+      },
+      "mathematische": {
+        "hump": 2.0,
+        "left": 2.0,
+        "n": 2,
+        "right": 1.0,
+        "whole": 1.0,
+        "width": 0.0
+      },
+      "menge": {
+        "hump": 16.0,
+        "left": 21.0,
+        "n": 22,
+        "right": 18.0,
+        "whole": 19.0,
+        "width": 15.5
+      },
+      "paare": {
+        "hump": 1.0,
+        "left": 2.0,
+        "n": 2,
+        "right": 0.0,
+        "whole": 2.0,
+        "width": 2.0
+      },
+      "solche": {
+        "hump": 12.0,
+        "left": 9.0,
+        "n": 18,
+        "right": 14.0,
+        "whole": 14.0,
+        "width": 8.0
+      },
+      "s\u00e4tze": {
+        "hump": 10.0,
+        "left": 5.0,
+        "n": 10,
+        "right": 9.0,
+        "whole": 9.0,
+        "width": 5.0
+      },
+      "triviale": {
+        "hump": 2.0,
+        "left": 0.0,
+        "n": 3,
+        "right": 2.0,
+        "whole": 1.0,
+        "width": 1.0
+      },
+      "unsere": {
+        "hump": 4.0,
+        "left": 4.0,
+        "n": 4,
+        "right": 4.0,
+        "whole": 4.0,
+        "width": 4.0
+      },
+      "variable": {
+        "hump": 82.0,
+        "left": 78.0,
+        "n": 156,
+        "right": 96.0,
+        "whole": 91.0,
+        "width": 123.5
+      },
+      "verschiedene": {
+        "hump": 0.0,
+        "left": 3.0,
+        "n": 5,
+        "right": 1.0,
+        "whole": 3.0,
+        "width": 0.5
+      },
+      "weitere": {
+        "hump": 0.0,
+        "left": 1.0,
+        "n": 2,
+        "right": 0.0,
+        "whole": 1.0,
+        "width": 1.0
+      },
+      "welche": {
+        "hump": 2.0,
+        "left": 3.0,
+        "n": 3,
+        "right": 2.0,
+        "whole": 3.0,
+        "width": 3.0
+      },
+      "w\u00fcrde": {
+        "hump": 3.0,
+        "left": 3.0,
+        "n": 6,
+        "right": 3.0,
+        "whole": 2.0,
+        "width": 1.0
+      }
+    }
+  },
+  "panel": {
+    "cards": {
+      "01": {
+        "box": [
+          572,
+          1723,
+          109,
+          59
+        ],
+        "hump": 0.016949,
+        "key": "088.11.03",
+        "word": "dinge"
+      },
+      "02": {
+        "box": [
+          1624,
+          1747,
+          120,
+          51
+        ],
+        "hump": 0.058824,
+        "key": "108.14.12",
+        "left": 0.035812,
+        "right": 0.431937,
+        "whole": 0.192771,
+        "width": 0.051293,
+        "word": "dinge"
+      },
+      "03": {
+        "box": [
+          1182,
+          260,
+          111,
+          52
+        ],
+        "hump": 0.057692,
+        "key": "046.02.03",
+        "word": "dinge"
+      },
+      "04": {
+        "box": [
+          1528,
+          374,
+          86,
+          50
+        ],
+        "hump": 0.12,
+        "key": "046.03.09",
+        "word": "dinge"
+      },
+      "05": {
+        "box": [
+          920,
+          2644,
+          114,
+          58
+        ],
+        "hump": 0.025862,
+        "key": "088.17.04",
+        "word": "dinge"
+      },
+      "06": {
+        "box": [
+          528,
+          1463,
+          100,
+          49
+        ],
+        "hump": 0.0,
+        "key": "108.12.04",
+        "left": 0.038186,
+        "right": 0.068396,
+        "whole": 0.104766,
+        "width": 0.086178,
+        "word": "dinge"
+      },
+      "07": {
+        "box": [
+          1203,
+          1737,
+          104,
+          51
+        ],
+        "hump": 0.009804,
+        "key": "108.14.07",
+        "left": 0.036205,
+        "right": 0.082566,
+        "whole": 0.065994,
+        "width": 0.046957,
+        "word": "dinge"
+      },
+      "08": {
+        "box": [
+          1147,
+          1631,
+          109,
+          48
+        ],
+        "hump": 0.020833,
+        "key": "108.13.08",
+        "left": 0.051221,
+        "right": 0.113398,
+        "whole": 0.074876,
+        "width": 0.0,
+        "word": "dinge"
+      },
+      "09": {
+        "box": [
+          1629,
+          1637,
+          126,
+          50
+        ],
+        "hump": 0.08,
+        "key": "108.13.13",
+        "left": 0.117693,
+        "right": 0.449823,
+        "whole": 0.258587,
+        "width": 0.100083,
+        "word": "dinge"
+      },
+      "10": {
+        "box": [
+          1345,
+          1479,
+          99,
+          51
+        ],
+        "hump": 0.0,
+        "key": "108.12.09",
+        "left": 0.040275,
+        "right": 0.143232,
+        "whole": 0.087906,
+        "width": 0.096228,
+        "word": "dinge"
+      },
+      "11": {
+        "box": [
+          539,
+          530,
+          116,
+          46
+        ],
+        "hump": 0.01087,
+        "key": "123.04.02",
+        "left": 0.075069,
+        "right": 0.168848,
+        "whole": 0.114769,
+        "width": 0.017392,
+        "word": "dingen"
+      }
+    },
+    "distances": {
+      "108.13.08/108.13.13": {
+        "left": 0.062999,
+        "right": 0.453188,
+        "whole": 0.203894,
+        "width": 0.144934
+      },
+      "108.13.08/108.14.07": {
+        "left": 0.094592,
+        "right": 0.046653,
+        "whole": 0.078437,
+        "width": 0.046957
+      },
+      "108.13.08/108.14.12": {
+        "left": 0.022492,
+        "right": 0.39211,
+        "whole": 0.163381,
+        "width": 0.096144
+      },
+      "108.13.13/108.14.07": {
+        "left": 0.15601,
+        "right": 0.449196,
+        "whole": 0.259097,
+        "width": 0.191891
+      },
+      "108.13.13/108.14.12": {
+        "left": 0.057293,
+        "right": 0.073633,
+        "whole": 0.06421,
+        "width": 0.04879
+      },
+      "108.14.07/108.14.12": {
+        "left": 0.129929,
+        "right": 0.411298,
+        "whole": 0.235279,
+        "width": 0.143101
+      }
+    }
+  },
+  "summary": {
+    "excluded_ge": {
+      "comparisons": 772,
+      "hump": {
+        "above": 14,
+        "macro": 0.53609,
+        "pooled": 0.56153,
+        "tied": 3
+      },
+      "left": {
+        "above": 19,
+        "macro": 0.61728,
+        "pooled": 0.58808,
+        "tied": 6
+      },
+      "pairs": 31,
+      "right": {
+        "above": 22,
+        "macro": 0.64754,
+        "pooled": 0.69689,
+        "tied": 5
+      },
+      "whole": {
+        "above": 21,
+        "macro": 0.66131,
+        "pooled": 0.65933,
+        "tied": 5
+      },
+      "width": {
+        "above": 12,
+        "macro": 0.54109,
+        "pooled": 0.61528,
+        "tied": 4
+      }
+    },
+    "ge": {
+      "comparisons": 42,
+      "hump": {
+        "above": 6,
+        "macro": 0.84675,
+        "pooled": 0.66667,
+        "tied": 0
+      },
+      "pairs": 7
+    },
+    "matched_long": {
+      "comparisons": 752,
+      "hump": {
+        "above": 11,
+        "macro": 0.51639,
+        "pooled": 0.55984,
+        "tied": 3
+      },
+      "left": {
+        "above": 10,
+        "macro": 0.48347,
+        "pooled": 0.45346,
+        "tied": 2
+      },
+      "pairs": 26,
+      "right": {
+        "above": 18,
+        "macro": 0.67868,
+        "pooled": 0.60505,
+        "tied": 1
+      },
+      "whole": {
+        "above": 16,
+        "macro": 0.5749,
+        "pooled": 0.50798,
+        "tied": 2
+      },
+      "width": {
+        "above": 10,
+        "macro": 0.53415,
+        "pooled": 0.58112,
+        "tied": 3
+      }
+    },
+    "matched_short": {
+      "comparisons": 752,
+      "hump": {
+        "above": 11,
+        "macro": 0.51639,
+        "pooled": 0.55984,
+        "tied": 3
+      },
+      "left": {
+        "above": 16,
+        "macro": 0.64198,
+        "pooled": 0.59973,
+        "tied": 5
+      },
+      "pairs": 26,
+      "right": {
+        "above": 19,
+        "macro": 0.68581,
+        "pooled": 0.70479,
+        "tied": 4
+      },
+      "whole": {
+        "above": 19,
+        "macro": 0.67463,
+        "pooled": 0.66356,
+        "tied": 3
+      },
+      "width": {
+        "above": 12,
+        "macro": 0.53589,
+        "pooled": 0.62367,
+        "tied": 2
+      }
+    },
+    "short": {
+      "comparisons": 804,
+      "hump": {
+        "above": 15,
+        "macro": 0.5317,
+        "pooled": 0.56157,
+        "tied": 3
+      },
+      "left": {
+        "above": 21,
+        "macro": 0.63,
+        "pooled": 0.5995,
+        "tied": 6
+      },
+      "pairs": 33,
+      "right": {
+        "above": 23,
+        "macro": 0.63308,
+        "pooled": 0.69154,
+        "tied": 5
+      },
+      "whole": {
+        "above": 22,
+        "macro": 0.65649,
+        "pooled": 0.66045,
+        "tied": 5
+      },
+      "width": {
+        "above": 14,
+        "macro": 0.55389,
+        "pooled": 0.62002,
+        "tied": 4
+      }
+    }
+  }
+}
