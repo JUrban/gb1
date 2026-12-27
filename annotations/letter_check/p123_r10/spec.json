@@ -1,0 +1,132 @@
+{
+ "page": "p123",
+ "image": "data/pages/p123.png",
+ "origin": [
+  0,
+  0
+ ],
+ "classes": [
+  "x",
+  "y"
+ ],
+ "window": [
+  64,
+  120,
+  45
+ ],
+ "note": "centres: scripts/letter_locate.py, the places on which two locators who saw no letter of the formula agree; labels of the shown and hidden places: the typed letters",
+ "places": [
+  {
+   "row": 9,
+   "role": "b01",
+   "u": 805,
+   "v": 1314,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 9,
+   "role": "b02",
+   "u": 1032,
+   "v": 1314,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 9,
+   "role": "b03",
+   "u": 1372,
+   "v": 1314,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 10,
+   "role": "b01",
+   "u": 436,
+   "v": 1461,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 10,
+   "role": "b02",
+   "u": 501,
+   "v": 1463,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 10,
+   "role": "b03",
+   "u": 777,
+   "v": 1468,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 10,
+   "role": "b04",
+   "u": 830,
+   "v": 1469,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 10,
+   "role": "b05",
+   "u": 1173,
+   "v": 1444,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 10,
+   "role": "b06",
+   "u": 1269,
+   "v": 1462,
+   "label": null,
+   "use": "asked"
+  },
+  {
+   "row": 11,
+   "role": "b01",
+   "u": 236,
+   "v": 1608,
+   "label": "x",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "b02",
+   "u": 300,
+   "v": 1610,
+   "label": "y",
+   "use": "shown"
+  },
+  {
+   "row": 11,
+   "role": "b03",
+   "u": 556,
+   "v": 1607,
+   "label": "x",
+   "use": "hidden"
+  },
+  {
+   "row": 11,
+   "role": "b04",
+   "u": 608,
+   "v": 1608,
+   "label": "y",
+   "use": "hidden"
+  },
+  {
+   "row": 11,
+   "role": "b05",
+   "u": 984,
+   "v": 1598,
+   "label": "x",
+   "use": "hidden"
+  }
+ ]
+}

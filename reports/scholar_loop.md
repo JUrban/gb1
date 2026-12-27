@@ -50,6 +50,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Can the letters that an outcome turns on be checked by readers who know nothing of the argument? | On page 122 of 1929/30, 34 letters `x` or `y` in two runs: the eight under a refutation (H71) and the 26 of the argument above it, at 20 of which one letter can change a claim (H72, places from the other worker's note 82).  Judges who see cut-out letters and labelled examples and no formula, Opus and Sonnet: all 23 hidden controls a model named rightly, all 34 letters read as the edition has them, no *cannot tell*, no difference between the models.  Unasked, both judges single out the one letter that was written over another. | H71, H72 |
 | Which lines of a table owe a proof at all? | Asked blind (the line and the page text, no status) of an Opus and of a Sonnet referee for the 34 lines a sweep reader had called *nothing to prove*: both say *laid down* (an axiom, a definition, a rule) of all 34; 29 get the new status *laid down by the page*, 5 are held for a low certainty.  With a status of their own for the seven lines of 1927 whose refereed proof covers less than the line (H74), still *tested only* or *not checked*: none in 1929/30, 6 in 1927 (5 after H75), 1 in 1934.  Of 24 hidden controls the two agree on 21, and both call four of them laid down that the table had as proved or with a proof supplied: the status column records what a reader did, not what the page does. | H73, H73b, H74 |
 | Can one more reader settle the two lines the sweep left unknown? | One of the two.  The line no reader had reached: an Opus reader proves it by hand, a Sonnet referee lets the proof stand with a gap and says it covers the page's statement in part, so the line is entered as *proved in a narrower form*.  The item two models had decided two ways went to a *decider* (one Opus reader with both answers and both referees' reports, told to find where they part): its word is *not reached*; it sides with neither and places the parting in the statement each answer took to be claimed, not in the ink or in a computation.  The line keeps its status and no further reader is put on it.  Of 727 lines, 6 are still *tested only* or *not checked*. | H75 |
+| Can the blind letter check run without a person placing the letters? | Yes, on the two pages where a person had placed them.  Two locators who see the typed row with every variable letter blanked, and numbered boxes on the ink, name all 39 hand-placed centres (25 on a page of struck rows, 14 on a page run once) and agree with each other; no agreed place is wrong.  The first check on located places: at a row where the transcription and another reader's image reading differ in the order of two letters, both judges name 5 of 5 hidden controls and read the order the transcription does not have. | H76, H77 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
@@ -84,7 +85,7 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 8b | the matters no program decides: one reader for each item of section (b) of that list (H62) | `scholar_argue.md` | `nextturn --sections b` | `answer.md`, `steps.tsv` (the argument step by step), `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun` |
 | 8c | the answer's prediction about the ink, checked by judges who are told nothing of the argument (H64) | `inkcheck_judge.md` | `inkcheck.py build SPEC DEST NAMES` | `answers.tsv`, `best.tsv`, `signs.tsv` | `inkcheck.py score` |
 | 8d | the sweep: one reader for the results of each unit that are still without a proof (H70) | `scholar_next.md` | `sweeplist`, `nextturn --sections c` | as stage 8, and `lines.tsv` | `sweepscore`, `nextscore --lines --page-only` |
-| 8e | the letters an outcome turns on, before judges who see no formula (H71, H72) | `letter_judge.md` | `letter_check.py build` | `answers.tsv` | `letter_check.py score` |
+| 8e | the letters an outcome turns on, before judges who see no formula (H71, H72); the letters placed by two locators who see the formula with its letters blanked (H76, H77) | `letter_locate.md`, `letter_judge.md` | `letter_locate.py build`, `spec`; `letter_check.py build` | `places.tsv`; `answers.tsv` | `letter_locate.py score`; `letter_check.py score` |
 | 8f | what the page does with a line (laid down, or claimed), asked blind of two referees of two models (H73) | `scholar_noproof.md` | `noproof`, `noproof --same` | `noproof.tsv` | `noproofscore --second --amend` |
 | 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
 | 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
@@ -970,7 +971,7 @@ letters it turns on go to this check, with hidden controls, before the status is
 34 places, 23 hidden controls a model, all named rightly.
 *Limits.*  The judges are of the same family as the readers whose formulas are the reference for three of
 the five rows: the check shows that the formula did not make the letters, and it is no second kind of
-witness.  The centres were placed by someone who knew the formulas.  One page, two letters.  Which letters
+witness.  In H71 and H72 the centres were placed by someone who knew the formulas (since H76 two locators place them, below).  One page, two letters.  Which letters
 to send is still chosen outside the loop; a reader naming them without a list is untested.
 *What a proof can say of a letter at all* (after the other worker's note 83, counted again here).  The
 checker has a function for it, `letters_open(s, n)`: for each predicate place of a formula, the letters with
@@ -988,6 +989,33 @@ looked at by two judges who see neither each other nor the formula.
 photograph shows part of the formula.  A screen over all 2,830 row boxes of the 119 pages in use (dark ink
 beyond the right end of the box, under no other box) flags 9 rows, about five of them real, all struck or
 formula lines.  The boxes are pinned and stay; the letter check cuts from the page and does not use them.
+
+*Placing without a hand (H76).*  Both runs above stand on centres that a person placed.
+`scripts/letter_locate.py` takes the person out.  It makes the *skeleton* of a row, the typed row with every
+variable letter replaced by a numbered blank; it finds the connected pieces of ink of letter size in the
+row's strip of the page, ruled lines taken out, and draws each as a numbered box on enlarged tiles with
+rulers in page coordinates; and a *locator* (brief `config/letter_locate.md`) says for each blank which box
+holds its letter, or gives coordinates, or says that the place is not there.  The locator is told no letter
+and names none.  Two locators, Opus and Sonnet, work alone, and a letter is placed where both name the same
+place.  Tried against the other worker's hand-placed centres: on page 122 (the development page: four
+struck rows, 25 centres) each locator names 25 of 25 and the two agree on all 27 blanks; on page 123 (run
+once, brief and marks unchanged: three plain rows, 14 centres) each names 14 of 14, the two agree on 14 of
+15 blanks, and no agreed place is another place than the hand-placed one.  The fifteenth blank neither could
+place: the typed row has a second argument there and the ink has none, as each says on its own; so a locator
+also checks the typed build of a row against the ink without being asked anything about content.  By the
+rule set beforehand (at least 11 of 14 agreed, no agreed place wrong) the placing is **adopted**.  The point
+taken for the cut lies within 18 pixels of the hand-placed centre in x and 14 in y; the cut is 64 wide.
+Four runs, 230,631 tokens.  *Limits*: 39 centres on two pages, two letters, formulas with brackets and
+capitals to count along; "right" means the place another worker chose by hand.
+
+*The first run with nobody's hand in it (H77).*  Row 10 of page 123.  The transcription has the two relations
+of the row with their arguments in the same order; the other worker's reading of the image has the second
+in the other order.  One says that the relations hold of the same pairs, the other that one is the converse
+of the other, and no calculation can choose: both are well-formed and the row lays something down.  From the
+locators' places: 7 letters shown with their typed labels, 5 hidden controls, the 2 arguments asked.  Each
+judge names 5 of 5 controls; both read the two letters asked as y, x (certainty 97 and 98; 99 and 99): the
+converse.  The doubt stood on the list already, from two blind typings of the row (26 December); it now
+rests on three routes that share nothing but the photograph.  Two runs, 67,376 tokens.
 
 ### Stage 8f: laid down, or claimed?  (H73)
 
@@ -1109,7 +1137,10 @@ python scripts/scholar_publish_sweep.py SWEEP DEST --manuscript MS --entry H70 -
 scholar_loop.py decide SWEEP SREF SWEEP2 SREF2 DEC --a READER --b READER    # H75: one reader decides between two opposite answers to an item (scholar_next.md + scholar_decide.md)
 scholar_loop.py mergeamend TABLE LATER.tsv[,LATER2.tsv] OUT                 # statuses of a later round into the latest table; changes open lines only
 # 8e. single letters an outcome turns on, before judges who see no formula (brief config/letter_judge.md)
+python scripts/letter_locate.py build PAGES.json LOC --locators opus,sonnet ; python scripts/letter_locate.py score LOC [--truth TRUTH.json]   # two locators (brief config/letter_locate.md)
+python scripts/letter_locate.py spec LOC SPEC.json --page pNNN --classes x,y --uses USES.tsv       # the agreed places as a spec; USES.tsv: row, blank, shown / hidden / asked
 python scripts/letter_check.py build SPEC.json DEST --judges opus,sonnet --seed N ; python scripts/letter_check.py score DEST
+python scripts/letter_publish.py locate LOC OUT --entry H76 --tokens JSON ; python scripts/letter_publish.py check DEST OUT --entry H77 --tokens JSON --spec SPEC.json --uses USES.tsv
 # 8f. laid down, or claimed: two blind referees of two models for the lines a sweep reader calls nothing to prove (brief config/scholar_noproof.md)
 scholar_loop.py noproof SWEEP NP --seed N ; scholar_loop.py noproof SWEEP NP2 --same NP     # one Opus referee a folder of NP, one Sonnet referee a folder of NP2
 scholar_loop.py noproofscore NP --second NP2 --amend ; python scripts/scholar_publish_noproof.py NP NP2 DEST --manuscript MS --tokens T.json
@@ -1192,6 +1223,8 @@ Of these, H49 to H58 (the afternoon of 26 December): `claude-opus-5-6` 75 reader
 <!-- /tokens -->
 
 Not in the table (27 December, H70 and H71, the sweep over 1929/30 and 1927 and the letter check): `claude-sonnet-5-6` 27 readers, 1,932,140 tokens, 1 referee, 94,018, 1 letter judge, 37,804; `claude-opus-5-6` 22 referees, 1,778,109 tokens, 1 reader, 96,194, 1 letter judge, 38,718.  Two at a time throughout.  H72, four letter judges: `claude-opus-5-6` 78,083, `claude-sonnet-5-6` 79,198.  H70 on 1934: `claude-sonnet-5-6` 13 readers, 997,712; `claude-opus-5-6` 11 referees, 929,686.  H73 and H73b, eight blind referees: `claude-opus-5-6` 224,387, `claude-sonnet-5-6` 229,263.
+
+Not in the table (27 December, H76 and H77, placing letters and the first letter check on located places): `claude-opus-5-6` 2 locators, 111,288 tokens, 1 judge, 33,788; `claude-sonnet-5-6` 2 locators, 119,343, 1 judge, 33,588.
 
 Not in the table (27 December, H75, the line not reached and the decider): `claude-opus-5-6` 2 readers, 218,836 tokens; `claude-sonnet-5-6` 1 referee, 73,245.
 
@@ -1359,9 +1392,10 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * `annotations/scholar_loop/ms2930/laid_down/`, `ms1927/laid_down/`: stage 8f, the lines as the referees got
   them, both referees' answers, `key.tsv`, the counts, and the table with the new status
   (`results_amended.tsv`; export: `scripts/scholar_publish_noproof.py`).
+* `annotations/letter_locate/p122/`, `p123/`: the skeletons, both locators' places, the marks and the scores of H76, with the truth file; `annotations/letter_check/p123_r10/`: the first letter check on located places (H77).
 * `annotations/letter_check/p122/`, `p122_r286/`: the specs, the judges' answers, the keys and the scores of H71 and H72
   (`scripts/letter_check.py`, brief `config/letter_judge.md`).
-* `notes/NOTEBOOK.md`, entries H35 to H72: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H77: registration and result of every experiment, with the departures.
 
 ## 7. Ready to run next
 
@@ -1381,8 +1415,9 @@ Not prepared, in the order I would take them (each needs its registration first)
    on page 122 and on another page; and their two-point screen as the program that names them.  With it
    their matched trial (does the conclusion of the row before pull the letter?), letters as pictures only.
    The program exists since their note 83 (`letters_open` in the checker); what it can and cannot name is
-   in the section on stage 8e.
-2. *A column for a corrected statement* in the table of stage 7, so that the seven lines of 1927 proved in
+   in the section on stage 8e.  Since H76 the letters need no hand to place them, so the check can be run
+   wherever a list names rows; the next list is the letter-level doubts of the two blind typings.
+2. *A column for a corrected statement* in the table of stage 7, so that the eight lines of 1927 proved in
    a narrower form say what was proved and not only where to read it; and the column "what the page does" of
    stage 8f for all lines, not for 58.
 3. *The five lines held for a low certainty of "laid down"* (four of 1927, one of 1934): a referee with the

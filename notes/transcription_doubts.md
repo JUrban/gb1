@@ -722,12 +722,15 @@ reader's own.
 | 38 | 11 and 16 | transcription: "in ab wendnts", "evidenter" | *inabundantes*, *abundanter* | 88 | on the list; confirmed |
 | 40 | 12–13 | transcription: "[Vertauschung?] auf die [Evidenz?]" | *Verzicht auf die Abundanz*: no *in-* sign and no dot as on p. 38 row 11.  The sense wants "giving up the *restriction on* abundance"; the ink does not have it, so the looseness is the writer's and is not to be mended | 80, 87 | on the list; confirmed |
 
-## Found while placing the letters of formulas on the page (27 Dec 2026, notebook H76)
+## Letters cut out and judged blind, at places found by locators who see no letter (27 Dec 2026, notebook H76, H77)
 
-Two locators (Opus and Sonnet, each alone) were given a typed formula row with every variable letter replaced
-by a numbered blank and asked only where on the page each letter stands.  They were told no letter and asked
-nothing about content.
+Two locators (Opus and Sonnet, each alone) get a typed formula row with every variable letter replaced by a
+numbered blank and say only where on the page each letter stands; they are told no letter and asked nothing
+about content.  At the places both name, the letters are cut out and shown to two judges (Opus and Sonnet, each
+alone) who see no formula, no row and no page, only labelled letters of the same page and the cut letters, with
+hidden controls among them.  Files: `annotations/letter_locate/`, `annotations/letter_check/p123_r10/`.
 
-| page | row | transcription | what both report |
-|---|---|---|---|
-| 123 | 11 | `(x)(y)(ABx,y) \sim A(x,y))` | the last bracket holds **one** letter and no comma (after it come two closing brackets), so the second argument of the last relation has no ink; one of the two adds that before the first pair of letters the ink has one capital and an opening bracket, where the typing has two capitals and no bracket.  The other worker's hand-placed centres on this row (note 81) name the places the same way.  Not read letter by letter here |
+| page | row | transcription | what was found | status |
+|---|---|---|---|---|
+| 123 | 10 | `(x)(y)(A(x,y) \sim B(x,y))` | both judges read the two arguments of the second relation as **y, x** (certainty 97 and 98; 99 and 99); each names 5 of 5 hidden controls.  With y, x the row says that B is the converse of A, not that the two hold of the same pairs | on the list (section "Formulas of transcribed rows read by two blind readers", line "123, 10": `B(y,x)`); confirmed by a route that shares nothing with it but the photograph, and by the other worker's reading of the image (note 81) |
+| 123 | 11 | `(x)(y)(ABx,y) \sim A(x,y))` | both locators: the last bracket holds **one** letter and no comma (after it come two closing brackets), so the second argument of the last relation has no ink; one adds that before the first pair of letters the ink has one capital and an opening bracket, where the typing has two capitals and no bracket | on the list (same section, line "123, 11": `B(x,y) \sim A(x)`); the build confirmed, the letters not judged |

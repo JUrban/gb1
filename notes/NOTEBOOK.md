@@ -18744,3 +18744,26 @@ tell*, the place stays open and is listed as such.
 someone looking at these letters one by one against a typing whose next row has a slip in it.  I hold this at
 about two to one.
 About 80 thousand tokens.
+
+## H77 result: both blind judges read the order the transcription does not have (27 Dec 2026, 03:57 UTC)
+
+Two judges, logs clean: Opus 33,788 tokens, Sonnet 33,588; 67,376.  Spec from the locators' agreed places of
+page 123 (one blank left out: no place), 7 shown, 5 hidden, 2 asked, cut 64 wide.
+Each judge names 5 of 5 hidden controls.  At the two places asked, both read **y, x**: Opus with certainty 97
+and 98, Sonnet 99 and 99; no *cannot tell*.  By the rule that is what the ink shows for this stage: the second
+relation of row 10 has its arguments in the other order than the typing, so the row lays down the converse.
+Expectation met (I had it at two to one).
+*What was new and what was not.*  The doubt itself stood in `notes/transcription_doubts.md` since 26 December:
+two blind readers of the row photograph had both typed the second relation with y, x, and for row 11 the build
+that the locators now report.  I had not looked it up before registering; the registration names the other
+worker's label as the rival reading, which is true, and should have named the list as well.  New is the route:
+letters placed by two locators who saw none of them, read by two judges who saw no formula.  Three routes now
+agree against the typing at this row (blind typing of the row, the other worker's reading of the image, blind
+single letters), and they share no step but the photograph and the family of the models.
+The section of the doubts file written for H76 an hour ago is rewritten to say so.
+Published: `annotations/letter_locate/p122`, `p123` (skeletons, places, marks, scores, truth),
+`annotations/letter_check/p123_r10` (spec, uses, answers, key, score); no pictures.
+*The chain as it now runs*, for one page of three rows: two locators (about 97 thousand tokens), two judges
+(about 67 thousand).  Next: the other letter-level doubts of the two blind typings.  A count by program over
+the 45 listed places, outside the reserved pages: at six the two typings have the same number of variable
+letters and differ in some of them (pages 51, 60 twice, 66, 118, 123); page 123 is done.

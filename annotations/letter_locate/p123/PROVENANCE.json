@@ -1,0 +1,20 @@
+{
+ "registered_and_reported": "H76",
+ "notebook": "notes/NOTEBOOK.md",
+ "harness": "Claude Code sub-agents, one folder each, no network",
+ "locators": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 45210
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 51572
+  }
+ },
+ "pipeline": "placing the letters of a typed formula on the page (scripts/letter_locate.py)",
+ "brief": "config/letter_locate.md",
+ "locators_had": "the brief, the skeleton of each row (the typed row with every variable letter replaced by a numbered blank), tiles of the page strip with numbered marks and rulers; no letter of a blank",
+ "pictures": "not in Git; rebuilt by scripts/letter_locate.py build from the page image, the stored row boxes and the typed rows",
+ "centres_placed_by_hand": "advice/adviser/81-cuts/positions81.py, by scripts/letter_locate_truth.py"
+}
