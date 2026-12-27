@@ -1554,6 +1554,8 @@ def main():
     p = sub.add_parser("resultscompare"); p.add_argument("a"); p.add_argument("b"); p.set_defaults(f=cmd_resultscompare)
     p = sub.add_parser("sweeplist"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--amended", help="results_amended.tsv of the earlier rounds, in order, with commas"); p.add_argument("--per-item", type=int, default=6); p.add_argument("--skip", help="result lines to leave out"); p.set_defaults(f=cmd_sweeplist)
     p = sub.add_parser("sweepscore"); p.add_argument("dest"); p.set_defaults(f=cmd_sweepscore)
+    p = sub.add_parser("decide"); p.add_argument("a_next"); p.add_argument("a_ref"); p.add_argument("b_next"); p.add_argument("b_ref"); p.add_argument("dest"); p.add_argument("--a", required=True); p.add_argument("--b", required=True); p.add_argument("--prefix", default="d"); p.set_defaults(f=cmd_decide)
+    p = sub.add_parser("mergeamend"); p.add_argument("base"); p.add_argument("later"); p.add_argument("out"); p.set_defaults(f=cmd_mergeamend)
     p = sub.add_parser("noproof"); p.add_argument("sweep"); p.add_argument("dest"); p.add_argument("--per", type=int, default=11, help="lines asked in one folder, at most"); p.add_argument("--controls", type=int, default=6, help="hidden controls in one folder, half of each kind"); p.add_argument("--seed", type=int, default=0); p.add_argument("--same", help="an earlier DEST: the same folders again, for a second referee"); p.set_defaults(f=cmd_noproof)
     p = sub.add_parser("noproofscore"); p.add_argument("dest"); p.add_argument("--amend", action="store_true"); p.add_argument("--certainty", type=int, default=80); p.add_argument("--second", help="the folders of a second referee (noproof --same)"); p.set_defaults(f=cmd_noproofscore)
     p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
@@ -2156,6 +2158,59 @@ def cmd_noproofscore(a):
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(T), open(f"{a.dest}/noproofscore{'2' if two else ''}.json", "w"), indent=1)
+
+
+GIVEN = ("TASK.md", "ITEM.md", "lecture_v3.md", "tables", "tools", "units")
+HANDIN = ("answer.md", "lines.tsv", "verdict.tsv", "changes.tsv", "steps.tsv")
+
+
+def cmd_decide(a):
+    """decide A AREF B BREF DEST --a NAME --b NAME: one folder for a reader who decides between two answers to the
+    same item that came out in opposite ways (H75).  DEST/readers/dNN holds what reader B was given (the item, the
+    units, the tables, the tools), the brief of the agenda turn with config/scholar_decide.md appended, and in a/ and
+    b/ the two hand-ins, each with its referee's report, table and programs in referee/.  DEST is a folder like
+    those of nextturn: `referee` and `nextscore` work on it."""
+    xb = next(x for x in json.load(open(f"{a.b_next}/readers/index.json")) if x["reader"] == a.b)
+    idx = json.load(open(f"{a.dest}/readers/index.json")) if os.path.exists(f"{a.dest}/readers/index.json") else []
+    name = f"{a.prefix}{len(idx) + 1:02d}"; d = f"{a.dest}/readers/{name}"; os.makedirs(d)
+    src = f"{a.b_next}/readers/{a.b}"
+    for f in GIVEN:
+        if os.path.isdir(f"{src}/{f}"):
+            shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True, ignore=shutil.ignore_patterns("__pycache__"))
+        elif os.path.exists(f"{src}/{f}"):
+            shutil.copy(f"{src}/{f}", f"{d}/{f}")
+    with open(f"{d}/TASK.md", "a", encoding="utf-8") as f:
+        f.write(open(f"{HERE}/config/scholar_decide.md", encoding="utf-8").read())
+    for side, nx, rf, r in (("a", a.a_next, a.a_ref, a.a), ("b", a.b_next, a.b_ref, a.b)):
+        os.makedirs(f"{d}/{side}/referee")
+        for f in HANDIN:
+            if os.path.exists(f"{nx}/readers/{r}/{f}"):
+                shutil.copy(f"{nx}/readers/{r}/{f}", f"{d}/{side}/{f}")
+        for sub, base in (("checks", f"{nx}/readers/{r}/checks"), ("referee/checks", f"{rf}/readers/{r}/checks")):
+            if os.path.isdir(base):
+                shutil.copytree(base, f"{d}/{side}/{sub}", ignore=shutil.ignore_patterns("__pycache__"))
+        for f in ("report.md", "steps.tsv", "referee.tsv"):
+            if os.path.exists(f"{rf}/readers/{r}/{f}"):
+                shutil.copy(f"{rf}/readers/{r}/{f}", f"{d}/{side}/referee/{f}")
+    idx.append(dict(xb, reader=name, decides=[f"{a.a_next}/readers/{a.a}", f"{a.b_next}/readers/{a.b}"]))
+    json.dump(idx, open(f"{a.dest}/readers/index.json", "w"), indent=1)
+    print(f"{name}: item of {a.a} and {a.b}, lines {', '.join(xb.get('cited', []))}; a/: {len(os.listdir(d + '/a'))} entries, b/: {len(os.listdir(d + '/b'))} entries -> {d}")
+
+
+def cmd_mergeamend(a):
+    """mergeamend BASE F1,F2 OUT: the table BASE with the status and the reason of later tables (columns 10 and 11)
+    taken over for the lines that BASE still has as tested only or not checked.  No other line changes."""
+    later = {}
+    for f in a.later.split(","):
+        for c in (ln.rstrip("\n").split("\t") for ln in open(f, encoding="utf-8")):
+            if len(c) > 10 and c[9].strip() not in ("", "-"):
+                later[c[0].strip()] = (c[9], c[10])
+    n = 0; out = []
+    for c in (ln.rstrip("\n").split("\t") for ln in open(a.base, encoding="utf-8")):
+        if len(c) > 10 and c[0].strip() in later and UNPROVED.search(c[9] if c[9] != "-" else c[6]):
+            c[9], c[10] = later[c[0].strip()]; n += 1
+        out.append("\t".join(c) + "\n")
+    open(a.out, "w", encoding="utf-8").write("".join(out)); print(f"lines taken over: {n} -> {a.out}")
 
 
 def cmd_nextturn(a):

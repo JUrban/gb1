@@ -18584,3 +18584,30 @@ down, 11 fail as written, 4 left open, 5 tested only, 1 not checked.  The six op
 models decided two ways), R106 (not reached), R037, R062, R155, R164 (laid down for both blind referees, the
 Opus certainty under 80).
 Over the three tables, 727 lines: 7 are still *tested only* or *not checked* (0, 6, 1).
+
+## H75 registered: the two real unknowns of 1927, a line not reached and an item two models decided two ways (27 Dec 2026, 03:27 UTC)
+
+*Why.*  Of the six lines of 1927 still open, four are held for a low certainty of "laid down".  Two are
+unknown: R106, which the Sonnet reader of its item did not reach, and R026, which a Sonnet reader refuted (its
+Opus referee: does not stand) and an Opus reader then settled the other way (its Sonnet referee enters a claim
+as not true).
+
+*Design.*
+(a) R106.  A list of its own (`sweeplist list1927 list1927b --amended` the latest table, the five other
+lines skipped), one item, one **Opus** reader with the sweep's prompt; a **Sonnet** referee if it comes back
+with a proof or a refutation.
+(b) R026.  A new builder, `scholar_loop.py decide A AREF B BREF DEST`: one Opus reader gets the item and its
+units as the second reader had them, and in `a/` and `b/` both hand-ins, each with its referee's report,
+table and programs.  The brief is the agenda brief with `config/scholar_decide.md` appended: write down what
+you expect before opening the two answers; find the point where they part; let the page decide a difference
+about the page and a program a difference about a step; answer every step a referee marked on the side you
+take; hand in a complete answer and `decide.tsv`.  Then two referees of the decision, one Opus and one Sonnet
+(second brief); they get the decision alone, not the two earlier answers.
+*Rule.*  R106 as in H70 (`--lines --page-only --narrow`).  R026 changes if the decider's own word fits the
+status, its checks pass on my rerun and neither referee says *does not stand*; if either says "in part", the
+narrower-form status; otherwise it stays, the item is recorded as not decided by the loop, and no further
+reader is put on it.  The results go into the latest table by `mergeamend`, which changes open lines only.
+*Expectation.*  R106: a proof word, and the referee lets it stand.  R026: I have no ground for the direction.
+I expect the point of parting to be what the page claims and not a computation, since both earlier answers
+passed their own programs; and at least one of the two referees to name a gap.
+1927 by counts only.  About half a million tokens (three Opus runs, two Sonnet runs).

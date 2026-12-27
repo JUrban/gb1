@@ -596,3 +596,28 @@ def test_blind_referee_for_lines_called_nothing_to_prove_has_hidden_controls_and
 def test_the_status_of_a_proof_in_a_narrower_form_is_no_debt_and_no_proof_status():
     assert not SL.UNPROVED.search(SL.NARROW) and SL.NARROW not in SL.NARROW_FROM and SL.NARROW != SL.LAID
     assert not SL.line_fits("proved", SL.NARROW)          # no reader can propose it: only the scorer enters it
+
+
+def test_a_decider_gets_both_answers_with_their_referees_and_a_later_table_changes_open_lines_only():
+    import json, types
+    with tempfile.TemporaryDirectory() as tmp:
+        for nx, rf, r, word in ((f"{tmp}/A", f"{tmp}/AR", "u03", "refuted"), (f"{tmp}/B", f"{tmp}/BR", "o01", "proved")):
+            d = f"{nx}/readers/{r}"; os.makedirs(f"{d}/checks"); os.makedirs(f"{d}/units/h01"); os.makedirs(f"{d}/tools"); os.makedirs(f"{d}/tables"); os.makedirs(f"{rf}/readers/{r}/checks")
+            open(f"{d}/TASK.md", "w").write("the standing brief\n"); open(f"{d}/ITEM.md", "w").write("item\n"); open(f"{d}/units/h01/whole.md", "w").write("text\n")
+            open(f"{d}/answer.md", "w").write(word); open(f"{d}/lines.tsv", "w").write(f"R026\t{word}\tx\n"); open(f"{d}/checks/run_all.py", "w").write("print('K01 PASS')\n")
+            open(f"{rf}/readers/{r}/report.md", "w").write("report on " + word); open(f"{rf}/readers/{r}/steps.tsv", "w").write("1\tx\n")
+            json.dump([dict(reader=r, kind="compute", section="c", number=3, units=["h01"], pages=[11], cited=["R026"])], open(f"{nx}/readers/index.json", "w"))
+        SL.cmd_decide(types.SimpleNamespace(a_next=f"{tmp}/A", a_ref=f"{tmp}/AR", b_next=f"{tmp}/B", b_ref=f"{tmp}/BR", dest=f"{tmp}/D", a="u03", b="o01", prefix="d"))
+        d = f"{tmp}/D/readers/d01"
+        assert open(f"{d}/TASK.md").read().startswith("the standing brief") and "settled twice" in open(f"{d}/TASK.md").read()
+        assert open(f"{d}/a/answer.md").read() == "refuted" and open(f"{d}/b/answer.md").read() == "proved"
+        assert open(f"{d}/a/referee/report.md").read() == "report on refuted" and os.path.exists(f"{d}/b/checks/run_all.py") and os.path.exists(f"{d}/units/h01/whole.md")
+        assert not os.path.exists(f"{d}/answer.md") and not os.path.exists(f"{d}/checks")          # the decider starts with no hand-in of its own
+        x = json.load(open(f"{tmp}/D/readers/index.json"))[0]
+        assert x["reader"] == "d01" and x["cited"] == ["R026"] and x["kind"] == "compute"
+        line = lambda k, st, am="-", why="-": "\t".join([k, "h01", "11", "t", "s", "-", st, "L", "n", am, why]) + "\n"
+        open(f"{tmp}/base.tsv", "w").write(line("R026", "stated, tested only") + line("R027", "proved on the page") + line("R028", "stated, tested only", "laid down by the page", "x"))
+        open(f"{tmp}/later.tsv", "w").write(line("R026", "stated, tested only", "fails as written", "d01") + line("R027", "proved on the page", "fails as written", "d01") + line("R028", "stated, tested only", "fails as written", "d01"))
+        SL.cmd_mergeamend(types.SimpleNamespace(base=f"{tmp}/base.tsv", later=f"{tmp}/later.tsv", out=f"{tmp}/out.tsv"))
+        got = {c[0]: c[9] for c in (ln.rstrip("\n").split("\t") for ln in open(f"{tmp}/out.tsv"))}
+        assert got == {"R026": "fails as written", "R027": "-", "R028": "laid down by the page"}
