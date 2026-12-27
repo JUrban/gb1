@@ -18022,3 +18022,68 @@ whose word is a proof or a refutation and for which a status is proposed; a line
 own word for it calls for the proposed status and the referee does not say *does not stand*.  Run on the
 first slice it gives what I had by hand: five lines applied, one not applied because the referee does not
 let the proof stand, one because the reader's word for the line calls for another status.
+
+## H70, second slice: all seven refereed answers stand; a stricter rule for "in part"; third slice registered (27 Dec 2026, 01:22 UTC)
+
+*Runs.*  8 Sonnet readers (u06 to u13) and 7 Opus referees (the item whose reader proposed no change got
+none), two at a time; all 15 logs "outside paths: none".  One stated addition to the referees' prompt: a
+sentence that the reader's `lines.tsv` is in the folder and that a line called *nothing to prove* or *not
+reached* has no proof to referee.  Tokens of the sweep so far by the logs, 33 runs: 2,681,547 (Sonnet
+1,316,583; Opus 1,364,964); of these 1927: 13 Sonnet readers 995,675 and 12 Opus referees 1,018,090.
+
+*What came back* (1927, counts only):
+
+| | first slice (5 items) | second slice (8 items) |
+|---|---:|---:|
+| result lines | 9 | 25 |
+| *proved* / *proved by hand* | 1 / 4 | 7 / 7 |
+| *refuted* | 1 | 0 |
+| *nothing to prove* | 3 | 10 |
+| *not reached* | 0 | 1 |
+| readers' checks on my rerun, pass / fail | 44 / 0 | 100 / 0 |
+| referees: *stands* / *with a gap* / *does not stand* | 2 / 2 / 1 | 4 / 3 / 0 |
+| the statement proved is the page's: yes / in part | 4 / 1 | 5 / 2 |
+
+Over the twelve referees of 1927: 260 steps listed, 22 entered as not following, 11 claims entered as not
+true, 14 checks of the readers said to test less than claimed; 139 checks of the referees' own, all pass on
+my rerun.
+*Against the expectation.*  All met: eight hand in, all checks pass; 14 of 25 lines with a proof word (I had
+said at least 12); 1 *not reached* (at most 3); no *does not stand* (at most one); 3 *with a gap* (at most
+four).  Not foreseen: 10 of the 25 lines are *nothing to prove*.  With the first slice that is 13 of 34: more
+than a third of what the table of 1927 carries as "tested only" is, in the readers' word, an axiom, a
+definition or a convention.
+*Rule.*  No item of this slice fails; the count of failed items stays at one; Sonnet stays the reader.
+
+**A stricter rule, written before any line of 1927 is put into the table.**  Two referees of this slice say
+the statement proved is the page's only *in part* (a restricted class, a chosen definition, a repaired
+sense), and still *stands, with a gap*.  By the rule as written their four lines would become *stated, proof
+supplied by a reader*.  That would say more than was shown.  From here on a line changes only if the referee
+says the statement proved is the page's (`nextscore --page-only`, new); a line whose referee says *in part*
+is held and counted apart as "proved in a restricted form".  Applied to both slices: 15 lines of 1927 change
+(12 from *tested only* and 2 from *not checked* to *stated, proof supplied by a reader*, 1 from *not checked*
+to *proved on the page with a repair*), 4 are held as *in part*, and the two of the failed item stay as they
+were.  For 1929/30 the option changes nothing (three referees, three times *yes*).
+
+*A side screen, for the fault found on page 122.*  How many stored row boxes end before the line does?
+Counting dark ink only (pixels darker than 0.8 of the page's Otsu threshold, so that show-through from the
+back of the leaf stays out), in the middle half of the row's band, beyond the right end of the box and
+under no other box: 9 of 2,830 rows on the 119 pages that are not reserved have three or more letter-sized
+pieces there (with all ink it is 106, nearly all show-through: 1 of 12 sampled was real).  Looked at, about
+five of the nine are real: 35 r24 (words after the formula), 35 r26 and a line on 124 (struck lines with
+no box of their own), 68 r22 and 122 r14 (a box over part of a formula line).  All are struck or formula
+lines.  So the fault is rare, and where it is, a reader's row photograph shows part of the line and only
+the overview shows all of it.  The boxes are pinned and I leave them; the letter check cuts from the page
+image and does not depend on them.
+
+### Third slice, registered
+
+The remaining eleven items of 1927 (`u14` to `u24`; 18 result lines).  Sonnet readers, the same prompt; an
+Opus referee for every item with a line that has a proof or refutation word and a proposed status
+(`referee --lines`), the prompt of the second slice.  1927 by counts only.  About 0.8 million Sonnet and up to
+0.9 million Opus tokens.
+*Expectation*, from 34 lines so far (19 with a proof word, 1 refuted, 13 nothing to prove, 1 not reached):
+all eleven hand in and all checks pass; of the 18 lines at least 8 with a proof word and at most 2 *not
+reached*; referees: at most one *does not stand*, at most two *in part*.
+*Rule.*  As before.  One item has failed so far; an item that fails goes to an Opus reader; from the third
+failing item of the sweep on, the rest is read by Opus.  Lines change by `nextscore --lines --page-only`.
+After this slice the table of 1927 is written and published, and the report gets its section.
