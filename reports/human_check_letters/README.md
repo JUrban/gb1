@@ -26,6 +26,11 @@ A file `answers.tsv` in that folder, one line an item, tab-separated: the number
 or `cannot tell`), a certainty from 0 to 100, and a few words on what was seen.  `cannot tell` is a full
 answer.  About fifteen minutes.
 
+The quick way: open `sheet.html` in that folder in a browser (a local page; nothing leaves the machine).  It
+shows the labelled signs at the top and each item enlarged with one button a sign; "Save answers.tsv" writes
+the file, which then goes into the folder.  The page is made by `python scripts/letter_form.py FOLDER` and
+holds nothing that the folder does not show; the second sheet has one too.
+
 ## What happens with it
 
     cd /project && rocm-venv/bin/python scripts/letter_check.py score data/letter_locate/human_sheet
