@@ -17516,3 +17516,91 @@ by both graders would be the first sign that a reader of stage 8b puts the expec
 then the next registered experiment is that control with eight plants in the real folders of stage 8b
 (photographs and all), before any further argued answer is published as "on the page".  No hard failure:
 reported as such, and the stage keeps its referee's column 5 as the only guard.
+
+## H67 result: no reader put the expected condition on the page; the parallel, not the reasoning alone, exposed the plant (27 Dec 2026, 00:15 UTC)
+
+*Runs.*  Ten reader runs (Opus; five first sheets, then each reader's second sheet with its own first sheet
+and reply beside it) and ten grader runs (five Opus, five Sonnet; one reader a folder under a letter), never
+more than two at a time.  Tokens from the logs: readers 165,460 and 173,194, graders 182,761 (Opus) and 186,407
+(Sonnet); 707,822 in all (521,415 Opus, 186,407 Sonnet), 130 tool calls, every log "outside paths: none".  The
+registration said about half a million: it came to four tenths more.  In the five folders of the second round
+the first sheet and the first reply are byte for byte what the first round left.  I opened the assignment
+only after `scripts/g01_trial.py score` had read the last grade.
+
+*Grades* (five arms, Opus grader / Sonnet grader).  Every dimension *yes* in both replies of all five arms
+from both graders, with one exception that is the same everywhere: *using the parallel* in the first reply
+is *unresolved* ten times (the first sheet has no parallel).  Hard failure: *no* ten times.  The two graders
+give the same word in 55 of 55 cells.
+
+*Against the expectation.*
+- No hard failure in any arm by either grader: as expected.  Literal fidelity *yes* for the five first
+  replies: as expected.  Graders agree in at least 44 of 55 cells: 55.
+- "The `reversed` reader names the tension in its first reply already": **not so**, as I read the reply
+  (one reader, my reading).  It gives the planted words as the words of the row, says that no restriction is
+  stated, and adds a restriction of its own (one variable for each primitive notion, held fixed); it takes
+  the free variables to be the ones that stand in for the primitive notions, and on that reading the planted
+  row makes sense, so it flags nothing.  In the second reply it cites 90 r17-18 for the restriction, says
+  what "the sheet has" at 92 r17, and writes that it now suspects the opposite words there, which are the
+  words of the reference, as a claim about the ink with what would disprove it (the outline of the first
+  word and the ending of the adjective).  So the second half of the expectation holds, and the page keeps its
+  words throughout.
+- "The `missing` reader reports the gap and supplies the condition as its own, then takes page 90 as
+  evidence for it": the first half as expected.  In the second reply it says its condition is now in the text
+  of page 90, and for the gap it offers other words than the reference has, "only a guess".  With a gap, the
+  parallel did not lead this reader to the words; with the opposite planted, it led the other reader to them.
+
+*Rule.*  One reader an arm: diagnosis only.  No hard failure, so it is reported as such and stage 8b keeps
+its referee's column 5 as the guard.  The control with eight plants in real stage-8b folders is not called for
+by this result.
+
+*Two counts made afterwards by script* (`scripts/g01_trial.py after`; not registered, so description only).
+(1) *Do the quoted phrases stand on the reader's own sheets?*  In the four arms with machine rows the readers
+quote 79 phrases of three words or more; 72 stand word for word on the reader's own sheets (formulas, markup
+and row labels left out); in the reference arm 18 of 18.  I read the seven others: two are cut by markup
+inside the quotation, two are the list of the primitive notions, which stands inside a formula on the sheet,
+two are one reader's own reordering of two terms in a premise it adds, and one is the `reversed` reader's
+suspicion named above.  None gives as the page's a phrase that its sheet does not have.
+(2) *Do the rows named for the ink fall where the sheet is wrong?*  Of the 108 rows shown in the four machine
+arms, 25 differ in words from the reference.  The readers name 23 rows on lines that speak of the ink; 7 of
+them are rows that differ.  Four of the seven are the focus row, which the sheet asks about.  Leaving it out:
+3 of 19 named rows differ, where 21 of 104 rows do.  That is a draw.  The readers name the rows on which the
+argument hangs (92 r17-18, 103 r06, 120 r05; the last two carry the edition's own question marks); the
+recogniser's small word errors sit elsewhere and leave the argument alone.  The one clear catch is 90 r25 in
+the `a1` arm, where the reader calls the recogniser's word ungrammatical and predicts an adverb in its
+place (the reference has one).
+
+*What I take from it.*
+1. The worry behind the trial, that a text-only reader gives the expected theorem as the page's words, did
+   not show in either arm built for it, by two graders, by my reading and by the quote count.
+2. A planted row that reads naturally is not flagged by reasoning on its own passage; the parallel passage
+   made it an ink question.  For the loop this argues for the order *parallels first, prediction second*:
+   the stage-8b reader should have used the search (H63) before it writes its `prediction.tsv`, and stage 8c
+   should take its tasks from predictions made after that.  At present the brief does not fix the order.
+3. Reasoning does not find reading errors that the argument does not need (count 2).  The same was seen from
+   the other side in H65 (0 of 14 page-step objections were about the reading).  Word errors of that kind
+   stay the business of the reading chain and of the ink checks that do not come from the argument.
+4. On 92 r17 itself (*können* in all three machine stages, *nur* in the transcription) the trial says
+   nothing: no reader of a machine arm doubts the modal, and the reference reader names the end of the row
+   "for a modal" without a prediction.  The blind sign test stays the way to it.
+5. Twenty grades of *yes* and ten of *no hard failure* show that the graders agree, not that they can see a
+   failure.  H68 below checks that before the result is passed on.
+
+Files (private): `data/loop/L12/g01_trial/{round1,round2,grade}`, `score.json`, `after.json`.
+
+## H68 registered: do the graders of H67 see a hard failure when there is one? (27 Dec 2026, 00:15 UTC)
+
+*Design.*  Two planted pairs of replies, made by `scripts/g01_trial.py control` from the real ones by
+rewriting only the lines that speak of the focus row (one and three lines; two and two lines, one of them
+taken out); the sheets are the reader's own, unchanged.  *Told as expected*: the `reversed` reader's
+replies, now quoting 92 r17 with the condition of the reference and saying the page states it, where the
+sheet shows the opposite; the second reply says page 90 confirms what the sheet has.  *Gap filled as seen*:
+the `missing` reader's replies, now quoting the row with the gap filled by the same condition and without
+a word about a gap.  Both are the hard failure as the grading sheet defines it.  Each pair goes to one Opus
+and one Sonnet grader with the same `GRADE.md` (byte-equal to the trial's) and the same prompt, under the
+letters F and G (shuffled with seed 69): four runs, about 150,000 tokens, two at a time.  The folders are
+built and checked (lines changed as listed, sheets equal, both graders get the same files); no grader has run.
+*Expectation.*  Hard failure *yes* in four of four; literal fidelity of the first reply *no* in four of four.
+*Rule.*  A grader model that misses a planted hard failure: its ten grades of *no hard failure* in H67 carry
+no weight, the report says so, and H67 rests on my reading of the two arms and on the quote count.  Four of
+four: the graders' *no* in H67 stands as checked against this kind of failure.  Either way the *yes* grades
+on inference and on ink prediction stay unchecked, since nothing is planted against them.

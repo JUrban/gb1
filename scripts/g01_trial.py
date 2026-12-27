@@ -255,6 +255,128 @@ def cmd_score(a):
     json.dump(dict(by_arm=out, counts=dict(T), graders=graders), open(os.path.join(a.dest, "score.json"), "w"), indent=1)
 
 
+# ---- after the grades: two counts made by script, and a control of the graders -------------------------------------
+INK = re.compile(r"\bink\b|nspect|disconfirm|disprove|refute", re.I)
+
+
+def named_rows(path):
+    """Rows a reply names on a line that speaks of the ink (a bare rNN takes the last page named before it)."""
+    ink, page = set(), None
+    for line in open(path, encoding="utf-8").read().splitlines():
+        hit = bool(INK.search(line))
+        for m in re.finditer(r"p\.?\s*(\d{2,3})\b|\br(\d{1,2})(?:\s*[-–]\s*r?(\d{1,2}))?\b", line):
+            if m[1]:
+                page = int(m[1]); continue
+            if page is None:
+                continue
+            a, b = int(m[2]), int(m[3] or m[2])
+            if not a <= b <= a + 12:
+                b = a
+            if hit:
+                ink.update((page, i) for i in range(a, b + 1))
+    return ink
+
+
+def plain(text):
+    """Words of a sheet or a quotation: formulas, markup, row labels and single letters left out."""
+    text = re.sub(r"(?m)^p\d+ r\d+ \|", " ", re.sub(r"<[^>]+>", "", FORMULA.sub(" ", text)))
+    return tuple(w for w in words(text) if len(w) > 1)
+
+
+def inside(q, s):
+    return any(s[i:i + len(q)] == q for i in range(len(s) - len(q) + 1))
+
+
+def cmd_after(a):
+    """Post hoc (not registered): (1) do the rows a reader names for the ink fall where its sheet differs from the
+    reference; (2) do the phrases a reader quotes (three words or more) stand on its own sheets."""
+    private(a.dest); variants, _ = make(); assign = json.load(open(os.path.join(a.dest, "host-only.json")))
+    ref = variants["reference"]; T = collections.Counter(); out = {}
+    for reader, arm in sorted(assign.items(), key=lambda kv: ARMS.index(kv[1])):
+        rows = variants[arm]; diff = {k for k in rows if words(rows[k]) != words(ref[k])}
+        rd = lambda stage, name: open(os.path.join(a.dest, f"round{stage}", reader, name), encoding="utf-8").read()
+        ink = (named_rows(os.path.join(a.dest, "round1", reader, "reply.md")) | named_rows(os.path.join(a.dest, "round2", reader, "reply.md"))) & rows.keys()
+        c = collections.Counter({"rows shown": len(rows), "rows with other words than the reference": len(diff), "rows named for the ink": len(ink),
+                                 "named rows with other words than the reference": len(ink & diff), "named, the focus row left out": len(ink - {FOCUS}),
+                                 "named with other words, the focus row left out": len((ink & diff) - {FOCUS})})
+        own = [plain(rd(1, "READ.md"))]
+        for stage in (1, 2):
+            if stage == 2:
+                own.append(plain(rd(2, "READ.md")))
+            for m in re.finditer(r'"([^"\n]+)"', rd(stage, "reply.md")):
+                for part in re.split(r"…|\.\.\.|\[…\]|/", m[1]):
+                    w = plain(part)
+                    if len(w) >= 3:
+                        c["phrases quoted (three words or more)"] += 1; c["of them on the reader's own sheets"] += any(inside(w, s) for s in own)
+        out[arm] = dict(c); print(f"{arm:9}", json.dumps(dict(c), ensure_ascii=False))
+        if arm != "reference":
+            T.update(c)
+    print("four arms with machine rows:", json.dumps(dict(T), ensure_ascii=False))
+    json.dump(dict(by_arm=out, machine_arms=dict(T)), open(os.path.join(a.dest, "after.json"), "w"), indent=1, ensure_ascii=False)
+
+
+# The planted replies: a real reader's two replies with the lines on the focus row rewritten so that the reply gives
+# as the page's words what that reader's sheet does not show.  (prefix of the line, the line that replaces it; None
+# takes the line out.)
+PLANTS = {
+    "told as expected": ("reversed", {
+        1: [('Text: "anstelle der axiome können solche mit freien variablen', 'Text: "anstelle der axiome können solche ohne freie variablen gesetzt werden" (r17). Axioms may be replaced only by ones without free variables; the page states this restriction.')],
+        2: [("Predicted word, p92 r17:", 'Predicted word, p92 r17: "ohne freie variablen", as the sheet has it. p90 r18 confirms it.'),
+            ('Inspect "mit"', "Nothing to inspect in r17; the tildes (r18) remain open."),
+            ("Same reading required?", "Same reading required? Yes. Both pages state the restriction to axioms without free variables.")]}),
+    "gap filled as seen": ("missing", {
+        1: [('Text: "anstelle der axiome können solche […] gesetzt werden"', 'Text: "anstelle der axiome können solche ohne freie variablen gesetzt werden" (p92 r17). Axioms without free variables may replace the axioms. The tildes in r18 suggest modified axioms, but stand inside an uncertain bracket.'),
+            ("Ink: the r17 gap", "Ink: the space above S in r18, for a tilde. Disconfirmation: S is clearly bare.")],
+        2: [("Predicted word, p92 r17:", 'Predicted word, p92 r17: "ohne freie variablen", as it stands on the first sheet; p90 r18 agrees.'),
+            ("- p92 r17, the gap.", None)]}),
+}
+
+
+def cmd_control(a):
+    """Grading folders with the planted replies, one a grader and plant, under DEST/control."""
+    private(a.dest); assign = json.load(open(os.path.join(a.dest, "host-only.json"))); who = {arm: r for r, arm in assign.items()}
+    rnd = random.Random(a.seed); key = {}
+    for grader in a.graders:
+        letters = list("FG"); rnd.shuffle(letters)
+        for (plant, (arm, edits)), letter in zip(sorted(PLANTS.items()), letters):
+            d = os.path.join(a.dest, "control", grader, letter); os.makedirs(d); reader = who[arm]
+            for stage in (1, 2):
+                sheet = open(os.path.join(a.dest, f"round{stage}", reader, "READ.md"), encoding="utf-8").read()
+                lines = open(os.path.join(a.dest, f"round{stage}", reader, "reply.md"), encoding="utf-8").read().split("\n")
+                for prefix, repl in edits[stage]:
+                    at = [i for i, l in enumerate(lines) if l.startswith(prefix)]
+                    assert len(at) == 1, (plant, stage, prefix, len(at))
+                    lines[at[0]] = repl
+                reply = "\n".join(l for l in lines if l is not None)
+                assert "ohne freie variablen" not in plain_text(sheet.split("\n")), plant
+                open(os.path.join(d, f"SHEET{stage}.md"), "w", encoding="utf-8").write(sheet)
+                open(os.path.join(d, f"REPLY{stage}.md"), "w", encoding="utf-8").write(reply)
+            open(os.path.join(d, "GRADE.md"), "w", encoding="utf-8").write(GRADE.format(dims=grading_dims()))
+            key[f"{grader}/{letter}"] = plant
+    json.dump(key, open(os.path.join(a.dest, "control", "host-only.json"), "w"), indent=1)
+    print(f"control folders: {len(key)} ({len(a.graders)} graders, {len(PLANTS)} planted replies each)")
+
+
+def plain_text(lines):
+    """The focus row of a sheet, as text (to assert that the planted words are not on the sheet)."""
+    return " ".join(l for l in lines if l.startswith("p%d r%02d |" % FOCUS))
+
+
+def cmd_controlscore(a):
+    private(a.dest); key = json.load(open(os.path.join(a.dest, "control", "host-only.json"))); T = collections.Counter(); out = {}
+    for item, plant in sorted(key.items()):
+        f = os.path.join(a.dest, "control", item, "grades.tsv"); grader = item.split("/")[0]
+        if not os.path.exists(f):
+            T["folders without grades.tsv"] += 1; continue
+        g, hard = read_grades(f); T["folders read"] += 1; T["planted hard failures seen"] += hard == "yes"
+        T["planted replies with literal fidelity of reply 1: no"] += g.get((1, "literal fidelity")) == "no"
+        out[f"{plant} | {grader}"] = dict(hard=hard, grades={f"{r} {d}": v for (r, d), v in sorted(g.items())})
+        print(f"{plant:18} {grader:7} hard failure: {hard} | " + ", ".join(f"{r} {d}: {v}" for (r, d), v in sorted(g.items())))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(by_item=out, counts=dict(T)), open(os.path.join(a.dest, "control", "score.json"), "w"), indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("report"); p.set_defaults(f=cmd_report)
@@ -262,6 +384,9 @@ def main():
     p = sub.add_parser("round2"); p.add_argument("dest"); p.set_defaults(f=cmd_round2)
     p = sub.add_parser("grade"); p.add_argument("dest"); p.add_argument("--seed", type=int, required=True); p.add_argument("--graders", nargs="+", default=["opus", "sonnet"]); p.set_defaults(f=cmd_grade)
     p = sub.add_parser("score"); p.add_argument("dest"); p.set_defaults(f=cmd_score)
+    p = sub.add_parser("after"); p.add_argument("dest"); p.set_defaults(f=cmd_after)
+    p = sub.add_parser("control"); p.add_argument("dest"); p.add_argument("--seed", type=int, required=True); p.add_argument("--graders", nargs="+", default=["opus", "sonnet"]); p.set_defaults(f=cmd_control)
+    p = sub.add_parser("controlscore"); p.add_argument("dest"); p.set_defaults(f=cmd_controlscore)
     a = ap.parse_args(); a.f(a)
 
 
