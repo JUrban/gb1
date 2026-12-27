@@ -1908,6 +1908,13 @@ def status_now(first, amended):
     return out
 
 
+def source_pages(text):
+    """The page numbers in the source column of a result line: `43-44, 46` and `p59 r29-r39, p61 r01` alike.  What
+    stands in brackets is left out, and so are row references (`r08-r23`), which are no pages."""
+    z = re.sub(r"\([^)]*\)", " ", text); z = re.sub(r"r\d+(?:\.\d+)?(?:\s*[-–]\s*r?\d+(?:\.\d+)?)?", " ", z)
+    return [int(x) for x in re.findall(r"\d{1,3}", z)]
+
+
 def sweep_items(first, now, per_item=6):
     """The results the table still has as stated and only tested or not checked, unit by unit (the first unit a line
     names), as [(unit, pages, [ids])]; a unit with more than per_item such lines gives more than one item."""
@@ -1915,7 +1922,7 @@ def sweep_items(first, now, per_item=6):
     for c in first:
         k = c[0].strip()
         if k in now and UNPROVED.search(now[k]):
-            by.setdefault(c[1].split(",")[0].strip(), []).append((k, [int(x) for x in re.findall(r"\d{1,3}", re.sub(r"\([^)]*\)", " ", c[2]))]))
+            by.setdefault(c[1].split(",")[0].strip(), []).append((k, source_pages(c[2])))
     out = []
     for unit, ls in by.items():
         for i in range(0, len(ls), per_item):

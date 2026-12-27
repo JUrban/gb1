@@ -514,3 +514,9 @@ def test_a_line_changes_only_where_the_readers_own_word_calls_for_the_status():
 def test_page_yes_is_a_plain_yes_for_every_part():
     assert SL.page_yes("yes") and SL.page_yes("Yes, as written") and SL.page_yes("yes / yes")
     assert not SL.page_yes("in part") and not SL.page_yes("yes / in part") and not SL.page_yes("no") and not SL.page_yes("-")
+
+
+def test_the_pages_of_a_source_column_leave_out_rows_and_brackets():
+    assert SL.source_pages("43-44, 46") == [43, 44, 46] and SL.source_pages("12 (struck)") == [12]
+    assert SL.source_pages("p59 r29-r39") == [59] and SL.source_pages("p5 r18, p6 r00") == [5, 6]
+    assert SL.source_pages("p50 r36-r40 (p46 r36-r41)") == [50] and SL.source_pages("p3 r08-p4 r02") == [3, 4]

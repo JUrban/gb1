@@ -18269,3 +18269,20 @@ screen is the candidate to do it without a reader.
 
 *Published*: `annotations/letter_check/p122_r286/` (the two specs, the four answer files, keys, scores, the
 reference letters, the brief as given, `summary.txt`); the pictures stay outside Git.
+
+## H70, the 1934 slice after two readers: the list took row numbers for pages; folders built again (27 Dec 2026, 01:57 UTC)
+
+The first two Sonnet readers of the 1934 slice (u01, u02; logs clean; 24 and 18 checks pass on my rerun) both
+say that their item names pages that are row numbers.  They are right.  The table of 1934 writes its
+sources as "p3 r08-r23", the two other tables as "43-44", and `sweeplist` took every number in the column
+for a page.  For 1927 and 1929/30 the corrected reading changes no line (0 of 237, 0 of 294); for 1934 it
+changes all 196.  The effect on the folders: every item got the unit it needs and one more that it does
+not, and a page list in ITEM.md that is partly wrong.  No item lacked a page (with the pages read rightly
+each of the 13 items lies in one unit, and that unit was in its folder).  It also explains why the very
+first build had an item "naming more than 12 pages".
+*Done before any further reader.*  `source_pages` in `scripts/scholar_loop.py` leaves out row references,
+with a test.  The list and the folders are built again (`list4`, `next4`): the same 13 items with the same
+23 lines, one unit each.  The remaining eleven readers get the corrected folders.  The two answers that
+are in stand as they were given (both readers had what they needed); their hand-ins are copied into the
+corrected folders, where their checks pass as before (24 and 18).  Expectation and rule of the slice are
+unchanged.
