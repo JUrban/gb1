@@ -1,0 +1,23 @@
+Claim (r19)	yes	the reading of r19	yes: photograph agrees; but the naive concept named in the same sentence is an alternative the later verdict passes over
+Sense A, model: all recursion equations hold	yes	definition of the model, K01	yes (checked by hand in general; K01 is a sample)
+Sense A, bullet 1): fails at 1	yes	model, K02	yes
+Sense A, bullet 2): fails at 1	yes	model, K02	yes
+Sense A, bullet 3): fails at 1	yes	model, K02	yes
+Sense A, conclusion: each of the three needs induction	yes	the model (K01, K02)	no: follows for the recursion equations alone; for number axioms 1)-3) of page 5 a model where every number but 1 is a successor is needed (J01, J02), and then the cut axiom must be left out
+Sense A, reference to L08 for successors	yes	ledger line h01:L08, not rerun	yes: supplied independently for 1), 2) and 3) by J01, J02
+Sense B, bullet 1a: 1) is pure regrouping	yes	the figures of page 57	yes, if associativity may be used any number of times
+Sense B, bullet 1b: p(qa)=(pq)a is pure regrouping	no	the figures of page 57	no: by the product of pages 6 and 57 the direct half is q(pa)=(pq)a; this half needs pq=qp (J04)
+Sense B, bullet 1c: 2) needs commutativity	yes	abab against aabb, K03	yes
+Sense B, bullet 2a: at least (2p-2)/3 exchanges	yes	count of sign changes, K04, K05	yes
+Sense B, bullet 2b: a proof for all p is an induction	not decided	the growing number of exchanges	no: only that no fixed number of exchanges serves all p; the same count would hit 1) as well (J05)
+Sense B, bullet 3: page 59 says this itself	no	page 59, (a+b)c=ac+bc	no: page 59 gets it from commutativity of addition and the definition, naming no new induction; for magnitudes commutativity is an axiom, so page 59 supports the remark
+Smallest true statements, recursive multiples	yes	Sense A	no: same further premises as the conclusion of Sense A
+Smallest true statements, figures	not decided	Sense B	no: rests on bullets 2b and 3; for magnitudes 2) follows from axiom and definition in the manner of page 59
+What is not decided: no known standard separates 2) from pq=qp	no	nothing	no: page 59 separates them, and a structure with 1), 2) and without 3) exists (L09, J07)
+The proofs themselves, step of 2)	yes	commutativity	yes, with associativity and the recursion; base p=1 is trivial and not written; the inductions for 1) and 3) are not given
+R030, step 1	yes	R029, magnitude axiom 1)	yes
+R030, step 2	yes	R029 with unit beta	yes
+R030, independence of the unit left to page 13	yes	page 13, r01	yes
+Status R026: fails as written	not decided	Senses A and B	no: shown for multiples by recursion only; the naive reading named in the sentence is conceded to be open
+Status R030	yes	steps 1, 2 and R029	yes
+Faults found: the account's sentence is to be withdrawn	no	K03-K05, page 59	no: only that 2) uses commutativity and is not mere regrouping; that the remark is a slip is not shown

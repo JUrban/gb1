@@ -1,0 +1,17 @@
+Outcome	yes	sections 1-6 below	no: they cover formulas without bound variables only; the page's rows do not make that restriction (closed in report.md)
+Setting	yes	definitions; unique reading assumed	yes as a convention; it leaves out bound variables, though r19-r20 speak of free ones and give an epsilon expression
+1 (first paragraph)	yes	induction on the tree; wider sense of functional (r15-r16)	yes
+1 (wider sense needed; narrow included in wide)	yes	a' with a := phi(b); r01-r07; K03	yes for the example; the inclusion follows from the definitions, K03 only samples it
+2	yes	a is bound in eps_a(a=0)	yes
+3	yes	induction on E, hypothesis (m(x))[n] = k(x)	yes, without binders; with them a capture condition is needed
+4 (one place)	yes	section 3 with k(a) = a-gothic, section 1	yes; m = identity, n = (a := a-gothic) and k = identity elsewhere are not written out but are plain
+4 (all places of H)	yes	induction on H, the other parts unchanged	yes for places with one argument, F containing A included; places A(s,t) are not covered here
+4 (also if the functional contains a)	yes	nothing cited; section 3	yes: section 3 puts no condition on the functional
+4 (how the second step must be taken)	yes	example H, F; K08	yes; the sentence on A0 and A0' needs that a occurs in F, which r19-r20 demand
+5 (equality)	yes	section 3; c not in F, or c = a	yes; case c = a checked apart: m is then the identity
+5 (proviso needed)	yes	F = (a = c); K06	yes, for every functional other than c
+6 (stipulation)	yes	reading of 87 r00	yes
+6 (cannot be dropped)	yes	A0 -> A0 with 0=0 and 0=1; K11	yes; to respect r19-r20 take a=0 and a=1, which give the same two formulas
+Remark (at once or through c, d)	yes	section 3; F = (a = b); K09, K10	yes if the second step is made at once; one after the other, c and d must also be new to the arguments, which is not said
+Remark (page has one argument place)	no	the text examined	no: 86 r06 and r08 name formula variables with several functionals, A(a, b); only the rule r21-r23 is worded for one
+Checks and limits	no	11 checks	no: K07 is called a test of section 4, but its equality holds by construction; the limits themselves are stated openly

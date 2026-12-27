@@ -1,0 +1,28 @@
+R054 case split	yes	excluded middle for ex x.P	yes
+R054 case 1	yes	or-introduction	yes
+R054 case 2	yes	ex-introduction, contradiction, a arbitrary	yes
+R054 K02 decides it	yes	two-valued structures of 1 and 2 elements	yes (one one-place predicate)
+R054 growing domain can fail	yes	K03, a two-state model	yes (refutes derivability without excluded middle)
+R059 closed under equal pairs	yes	the four properties	yes (uses no greatest, not closure alone)
+R059 sign for sign false	yes	K04	yes
+R059 Sum, product normal	yes	bounds u, v; larger x; witnesses s, t	yes
+R059 1) laws	yes	laws of the rationals; max(x1,x2); M(N+P) closed downward	yes
+R059 Order	yes	downward closed sets are comparable	yes
+R059 2) M+N differs from M	yes	w=(w-y)+y; Archimedes	yes
+R059 3) M+X=N	yes	definition of X; no greatest in N; Archimedes; 2)	yes
+R059 4) unit	yes	xe<x; no greatest in M	yes
+R059 5) inverse	yes	definition of X; choice of h; Archimedes	yes
+R059 6)	yes	integer above an outside pair; 3)	yes
+R059 7)	yes	M=S; closure both ways	yes
+R057 I1-8	yes	linear algebra; cross product	yes
+R057 II1-3	yes	parameter t	yes
+R057 Pasch	yes	signs of an affine f	yes
+R057 III1	yes	B'=A'+length times u	yes
+R057 III2	yes	equality of lengths	yes
+R057 III3	yes	lengths add	yes
+R057 III4	yes	orthonormal u, n; s=sqrt(1-c^2)>0	yes
+R057 III5	yes	law of cosines	yes
+R057 IV	yes	direction of the line; 2x2 system	yes
+R057 V1	yes	Archimedes in R	yes
+R057 V2	yes	order, congruence, III1-3 and V1 kept; bisection	no: uniqueness of laying off a segment on a ray is also needed (for "shorter" and for the N copies); available, since the axiom keeps it too; closed in report.md
+R057 conclusion	yes	the interpretation I-V	yes, once V2 is closed

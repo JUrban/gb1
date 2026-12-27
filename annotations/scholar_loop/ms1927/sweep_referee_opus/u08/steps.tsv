@@ -1,0 +1,17 @@
+R073 K01	yes	premises (1)-(4)	yes
+R073 K03, K02	yes	finite models, search on 1-4 things	yes
+R073 page 38	yes	K04 (base), K05 (step), an induction not written out	no: also that every member of the series is an object, from premises (1), (2); available in K01; closed in report.md
+R073 slip at r19	yes	phi(a) is the thought of a; slip S13	yes
+R077 clauses	yes	they are definitions	yes
+R077 formula (K06)	yes	derivation of 47 lines, no premises	yes
+R077 recursion (K07)	yes	test on 6 things, offered as a test only	yes
+R081 L1	yes	swap of one element; Q containing x is not empty; equinumerosity principle	yes (comprehension taken to cover two-place relations)
+R081 L2	yes	closure; property E; L1	yes
+R081 L3 base	yes	'not 0' is handed on; F(0,0) impossible	yes (both are the last part of L1, not named there)
+R081 L3 step	yes	L2, one-one, closure, claim for c	yes
+R081 L4 base	yes	L1; definition of F	yes
+R081 L4 step	yes	L1, L2, L3, definition of F	yes (a is finite, needed for L3, goes along in the induction)
+R081 L5	yes	induction on the number; x outside R; L1	yes
+R081 Theorem	yes	L4, L1, L5	yes
+R081 Second clause	yes	no number exceeds itself, by the definition of greater (K13)	yes
+R081 no finite model (K12)	yes	count of sizes on 1-5 things	no: the general count, d things give d+1 sizes; immediate, and nothing rests on it

@@ -1,0 +1,5 @@
+R093	nothing to prove	These are explanations of signs; the one side claim, that a sign for "there is" is needed, holds by a hand argument when "all" stands only in front of a whole formula.
+R094	proved	Transitivity follows for all numbers from associativity of addition by induction, with x<y defined by a reader as (Em)(y = x+m).
+R095	nothing to prove	The formulas are laid down as axioms; that no finite model exists once uniqueness and injectivity are added is a hand pigeonhole argument.
+R096	proved	The equivalences for same extension, one-ness and a reader's two-ness formula are derived by the rules of a small proof kernel.
+R097	nothing to prove	The struck passage stipulates when a description may be used, and its two conditions are the one-ness of R096.

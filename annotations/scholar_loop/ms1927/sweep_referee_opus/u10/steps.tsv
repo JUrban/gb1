@@ -1,0 +1,26 @@
+Outcome	no	the programs	no: for R094 the steps with (Em) and the passage to (x)(y)(z) are by hand, as the answer itself says further down; the results are right, and J01 runs these steps too
+Outcome, comparison with the photographs	yes	own look at p. 46 r14, r21; p. 51 r21; p. 52 r03, r06	yes: I looked at the same rows and see the same formulas
+R093, signs explained	yes	the wording of pp. 45-46	yes
+R093, preservation under parts	yes	no quantifier inside; the atoms keep their values	yes
+R093, (Ex)A(x) not preserved	yes	the example {0,1} with part {0}, K11	yes
+R093, so no such formula says it	yes	the two lines before	yes: with all quantifiers (x) in front, the restriction the answer names
+R094, definitions taken	yes	a+1 = a', a+b' = (a+b)', x<y as (Em)(y = x+m); p. 47 r22	yes: and all three stand in the lecture itself, pp. 6-7, text in units/n07/whole.md
+R094.1	yes	the two equations for +	yes
+R094.2	yes	the equations for + and the assumption for c	yes
+R094.3	yes	induction, lines 1 and 2	yes
+R094.4	yes	y = x+m, z = y+n, and line 3 just before (not named)	yes: with line 3, which is needed (J02), and the definition of < with m+n as witness
+R094, r14 the same as r10	yes	the meaning of free variables	yes
+R094, page 7 could not be checked	no	page not in the folder	no: no photograph, but its text is in units/n07/whole.md, with the definition of < and the sentence claimed
+R095, laid down as axioms	yes	p. 46 r20-r21, p. 51 r21	yes
+R095, two-thing model	yes	K13	yes: the same model satisfies the induction axiom too (J09)
+R095, no finite model	yes	uniqueness of successor, injectivity, pigeonhole	yes: uniqueness of the successor is not even needed, one successor of each thing may be chosen
+R095, added clauses are a reader's	yes	the page does not write them	yes: for the page; in words they are axioms 1) and 3) of p. 5, text in whole.md
+R096, same extension	yes	K01 and the definition of extension	yes
+R096, one-ness	yes	K02-K04, a circle of three implications	yes
+R096, two-ness	yes	K05, K06, both directions	yes: the formula is a reader's, the page sets it as an exercise
+R096, exactly one, exactly two	yes	K07	yes: for the sizes 1-6 it names, and six suffice for these formulas
+R097, stipulation	yes	p. 47 r13-r18, struck	yes
+R097, two conditions are one-ness	yes	r15, r16 and R096	yes: they are the middle formula of K02-K03
+R097, example needs uniqueness	yes	none given	yes: J10; existence is r21
+Status	yes	the above	yes
+Open, page 68	yes	page not in the folder	yes: nothing depends on it; its text is in whole.md and gives the model of K13

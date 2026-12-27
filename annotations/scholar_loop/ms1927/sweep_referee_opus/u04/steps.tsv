@@ -1,0 +1,24 @@
+R037, nothing to prove	yes	page 14 r01-r02, r18-r22; r27 lists 1)-7) as an axiom system	yes
+R037 6), S properly inside (a+1)	yes	a/b not in S; order of the fractions	yes
+R037 6), solvability of M+X=(k)	yes	proper inclusion and axiom 3	no: axiom 3 says only that one of S+X=(a+1), (a+1)+X=S is solvable; also needed that a sum properly contains its summand (R033, or the sum formula of page 13), which is available but not named
+R037 7), r in S gives (r) properly inside S	yes	M = S; S normal	yes
+R037 7), (r)<S gives r in S	yes	proper inclusion, S closed downwards	yes
+R046 opening, a real is a normal set	yes	7) and R039	yes
+R046 1), four properties of the function, one to one	yes	the defining conditions of page 12 rewritten, equal pairs as one	yes
+R046 2) sufficient, S is a normal set	yes	bound N; a fraction between p and q_k	yes
+R046 2) sufficient, each q_k in S and conditions of page 16	yes	q_k < q_(k+1); definition of S	yes
+R046 2) necessary	yes	conditions 1 and 2 of page 16, axiom 6	yes
+R046 2) every S occurs	yes	enumeration of all pairs; S has no greatest member	yes
+R046 2) uniqueness, a sequence determines M	yes	conditions 2 and 3 (M a normal set, so closed downwards)	yes
+R046 2) uniqueness, mutual exceeding gives the same real	yes	the determination just stated	yes
+R046 2) both properties needed, increase strict	yes	constant sequence; unbounded sequence	yes
+R046 3) from S to digits, j_n exists	yes	S bounded	yes
+R046 3) from S to digits, j_(n+1) in its range, d_n = j_n/g^n	yes	the two identities; j_n greatest; S normal	yes
+R046 3) no period 0	yes	no greatest member; maximality of j_n	yes
+R046 3) the digits give back S	yes	g^-n < q'-q; d_n + g^-n not in S; positive d_n in S	yes
+R046 3) every row occurs, the set is normal	yes	some d_n > 0; bounded by a_0+1; the form of the set (other two conditions as in 2), not said)	yes
+R046 3) every row occurs, once	yes	a later nonzero digit; d_m <= d_n + g^-n	yes
+R046 3) the page's digits agree	yes	definition of M_(n+1); d_n < M <= d_n + g^-n from the bullets before	yes
+R046 one function, a_0 = 0 gives exactly (0,1]	yes	nothing named; the correspondence of 3)	yes
+R046 one function, code with 0 and 1	yes	the explicit code; the first 0 marks the end of a_0	yes
+Status, R046 proved, R037 unchanged	yes	the steps above	yes

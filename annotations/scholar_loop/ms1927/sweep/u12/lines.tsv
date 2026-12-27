@@ -1,0 +1,3 @@
+R110	nothing to prove	It is axiom 5) of the system, stated as an axiom on the page.
+R112	proved by hand	Zermelo's chain argument from axioms 1-4 and axiom 6 for disjoint non-empty sets, its steps checked on finite sets.
+R125	proved by hand	A model of the definitions by words in two signs makes all three laws fail, so the definitions alone do not give them.

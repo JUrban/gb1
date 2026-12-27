@@ -1,0 +1,17 @@
+R147 Meaning	yes	definition of an infinite sum as limit of partial sums; some laws are false for series	yes (if one law fails, being a law of finite sums is no proof for series); its aside that the true laws get their proof from the limit method is shown for two laws only
+R147.1 partial sums 1, 0, 1, 0, no limit	yes	computation (K01, first 2000)	yes (the alternation is evident for all terms)
+R147.1 bracketings give 0 and 1, hence 0 = 1	yes	computation (K02)	yes
+R147.2 S_2m increasing, at least 1/2, below 1	yes	the two groupings into positive terms	yes
+R147.2 S_2m tends to L in [1/2, 1], S_N tends to L	yes	boundedness and monotony just shown; h_(2m+1) tends to 0; monotone convergence, named at the end	yes
+R147.2 blocks use every index exactly once	yes	cases n odd, n = 2 mod 4, n = 0 mod 4 (K04)	yes (the hand cases are general; K04 is a sample)
+R147.2 block identity	yes	multiplication by 4k(2k-1) (K03)	yes
+R147.2 T_3m = S_2m/2, tends to L/2; T_(3m+1), T_(3m+2) follow	yes	block identity; terms tending to 0 (K05)	yes
+R147.2 sum L/2 is not L	yes	L >= 1/2 > 0	yes
+R147.3 linearity	yes	partial sums c s_N + t_N; standard limit laws	yes
+R147.3 inserting brackets keeps the sum	yes	partial sums form a subsequence of s_N	yes
+R147.3 converse direction false	yes	step 1	yes
+R148 Proof, left to right	yes	instantiation, detachment, existential elimination, negation introduction (K06)	yes
+R148 Proof, right to left	yes	arbitrary a, negation introduction, double negation, generalisation (K06)	yes
+R148 Proof of the second equivalence	yes	"the same, without the double negation" (K07)	yes (the full derivation is in the program)
+R148 particular judgements are existential as they stand	yes	their form	yes
+R148 Condition: with import, fails exactly when nothing is S	yes	what import adds, with the Claim (K10)	yes (from the definition and the Claim; not from K10, which tests one direction, up to 4 things)

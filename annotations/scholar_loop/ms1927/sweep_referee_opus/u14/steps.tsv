@@ -1,0 +1,14 @@
+What is to be shown, 1-3	yes	rows r16-r20 of page 062	yes
+What is to be shown, two writings of impossibility	yes	the page gives no formula	yes
+1a	yes	assumptions h and n; n applied to h; discharge of n, then h	yes
+1b	yes	assumptions h and n; new a with E(a) from h; n at a applied to E(a)	yes
+2a	yes	identity	yes
+2b	yes	assumptions n and h; new a with E(a) from h; n at a	yes
+3	yes	assumptions u and h; new a with not-E(a) from h; u at a	yes
+Outcome (minimal logic, no further principle)	yes	the derivations 1a-3 and their checks K01-K05	yes
+K06-K08	yes	three refused wrong proofs, one of each kind	yes
+K09	yes	the page text, rows r16-r20	yes
+Remark 1	yes	the checker formula of R139, the ledger's L07, and 2b	yes
+Remark 2	yes	the list is struck and has no proof on the page	yes
+Remark 3	yes	own look at the overview and rows r18-r20	yes
+What remains open	yes	1a-3	yes

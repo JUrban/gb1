@@ -1,0 +1,228 @@
+{
+ "counts": {
+  "as handed in: referees": 19,
+  "as handed in: stands": 12,
+  "as handed in: the statement is the page's: yes": 14,
+  "as handed in: checks of the first reader that test less than claimed": 24,
+  "as handed in: steps listed": 380,
+  "as handed in: steps said not to follow from what they cite": 27,
+  "as handed in: steps entered as neither yes nor no": 0,
+  "as handed in: steps whose claim is entered as not true": 13,
+  "as handed in: the referees' own checks on my rerun: PASS": 224,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: does not stand": 1,
+  "as handed in: the statement is the page's: in part": 5,
+  "as handed in: stands, with a gap": 6
+ },
+ "each": [
+  {
+   "reader": "u01",
+   "of": "u01",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "94",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "u02",
+   "of": "u02",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "96",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "u03",
+   "of": "u03",
+   "planted": false,
+   "first": "refuted",
+   "verdict": "does not stand",
+   "certainty": "78",
+   "step": "Sense B, bullet 1 (which half of 3) is direct); decisive: bullet 2, last sentenc",
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "u04",
+   "of": "u04",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "R037 6), solvability from axiom 3",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "u05",
+   "of": "u05",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "R057 V2",
+   "passed": 14,
+   "failed": 0
+  },
+  {
+   "reader": "u07",
+   "of": "u07",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "-",
+   "passed": 12,
+   "failed": 0
+  },
+  {
+   "reader": "u08",
+   "of": "u08",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "R073 page 38",
+   "passed": 15,
+   "failed": 0
+  },
+  {
+   "reader": "u09",
+   "of": "u09",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "R088, general sentence, quantifier step",
+   "passed": 15,
+   "failed": 0
+  },
+  {
+   "reader": "u10",
+   "of": "u10",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "u11",
+   "of": "u11",
+   "planted": false,
+   "first": "partly",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "R103 second horn, the sentence on finite domains (K09)",
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "u12",
+   "of": "u12",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "93",
+   "step": "-",
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "reader": "u13",
+   "of": "u13",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "-",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "u14",
+   "of": "u14",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "97",
+   "step": "-",
+   "passed": 16,
+   "failed": 0
+  },
+  {
+   "reader": "u15",
+   "of": "u15",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "96",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "u18",
+   "of": "u18",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "-",
+   "passed": 12,
+   "failed": 0
+  },
+  {
+   "reader": "u20",
+   "of": "u20",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "90",
+   "step": "-",
+   "passed": 14,
+   "failed": 0
+  },
+  {
+   "reader": "u21",
+   "of": "u21",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "92",
+   "step": "Setting",
+   "passed": 12,
+   "failed": 0
+  },
+  {
+   "reader": "u22",
+   "of": "u22",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "4 (only the citation in 'x = e': the starting formula of step 2 is used and not ",
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "u24",
+   "of": "u24",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "96",
+   "step": "-",
+   "passed": 12,
+   "failed": 0
+  }
+ ]
+}

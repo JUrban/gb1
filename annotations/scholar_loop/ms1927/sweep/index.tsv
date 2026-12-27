@@ -1,0 +1,25 @@
+# reader, kind of item, section and number in the list of items, units, pages
+u01	compute	(c) 1	d02	5
+u02	compute	(c) 2	d03	8
+u03	compute	(c) 3	h01	11, 12
+u04	compute	(c) 4	h02, n01	14, 16, 17
+u05	compute	(c) 5	n02	22, 25
+u06	compute	(c) 6	n03	27
+u07	compute	(c) 7	n04	30, 33
+u08	compute	(c) 8	n05	34, 38, 36
+u09	compute	(c) 9	n06	40, 42
+u10	compute	(c) 10	n07, n08	45, 46, 47, 51, 52
+u11	compute	(c) 11	n08	50, 51, 52, 53
+u12	compute	(c) 12	n09	54, 57
+u13	compute	(c) 13	n21	108, 110
+u14	compute	(c) 14	n11	62
+u15	compute	(c) 15	n12	67
+u16	compute	(c) 16	n13	71, 72
+u17	compute	(c) 17	n14	76, 77
+u18	compute	(c) 18	n22, n18	113, 93
+u19	compute	(c) 19	n15	81
+u20	compute	(c) 20	n16, n22	82, 115, 83
+u21	compute	(c) 21	n17	86
+u22	compute	(c) 22	n18	93
+u23	compute	(c) 23	n19	98
+u24	compute	(c) 24	n20	100

@@ -1,0 +1,23 @@
+Outcome (R026)	no	Claims A-C, under (G)	no: under (G) the third equation needs no induction either; needs 1) and 2) assumed as laws instead of (G)
+(G)	yes	assumption named by the reader; naive number concept	yes (an assumption, not derived; the page does not state it)
+Claim A1	yes	(G)	yes
+Claim A2	yes	(G)	yes
+Claim A3	not decided	(G): p groups of q terms are pq terms	no: with the page's product they are q.p terms; needs pq=qp or a'b=ab+b
+Claim B	yes	Claim A, 1), axiom 3)	no: relies on A3's product order; with the page's order the halves swap; other case pq<qp by symmetry
+Claim C	yes	model in the Weyl ring	yes for independence from the listed ring laws; no for independence from (G), which the model does not interpret
+Claim C, 1) and 2) only	yes	model K05	yes
+Claim D	yes	induction; program K01	yes
+Claim E	yes	3), arithmetic of numbers; K02	yes (order and uniqueness by hand, using 2) and axioms 3), 4))
+Claim E, unique part	yes	2), axiom 3)	yes
+Strict reading	yes	nonstandard numbers, polynomial magnitudes; K03, K04	yes (addition of numbers left unstated; componentwise works)
+Ink	yes	the reader's look at r19	yes
+R030 definition	yes	r25, r26 wording	yes
+R030 1	yes	R029 with 6a) and 6**)	yes (R029 used, not reproved)
+R030 2	yes	7)	yes
+Density	yes	6a), parts	yes
+Sum, inclusion	yes	K08	yes
+Sum, converse	yes	density; K09	yes (case without lower bound needs a small part of alpha)
+Product, inclusion	yes	K08, monotony	yes
+Product, converse	yes	density for unit beta; K10	yes
+Both sets by pairs alone	yes	the four inclusions above	yes (up to equal pairs)
+Open	yes	list of what rests on argument	yes, but does not say that the third equation follows from (G)

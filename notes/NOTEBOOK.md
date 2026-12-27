@@ -18087,3 +18087,83 @@ reached*; referees: at most one *does not stand*, at most two *in part*.
 *Rule.*  As before.  One item has failed so far; an item that fails goes to an Opus reader; from the third
 failing item of the sweep on, the rest is read by Opus.  Lines change by `nextscore --lines --page-only`.
 After this slice the table of 1927 is written and published, and the report gets its section.
+
+## H70, third slice and the whole of 1927: 21 of 52 lines now have a refereed proof; 1934 registered (27 Dec 2026, 01:45 UTC)
+
+*Runs of the third slice.*  11 Sonnet readers (u14 to u24; 709,575 tokens) and 7 Opus referees (509,339), two
+at a time.  Four items got no referee: their readers call every line *nothing to prove* (two propose a
+status all the same; by the rule of the line that is held).  Logs: 17 of 18 "outside paths: none".  The
+eighteenth (a referee) shows a path under /home; I looked for it in the log by script: it is in no tool call
+of the referee, only in a text the harness returned, where it had saved the over-long output of the
+referee's first command.  The referee reports the same and says it did not open the file.  So the rule broken
+is "keep command output short", once.
+
+*Third slice against its expectation.*  All met: eleven hand in, all checks pass on my rerun (98); 9 of the 18
+lines with a proof word (at least 8), none *not reached* (at most 2); referees: 6 *stands*, 1 *with a gap*,
+none *does not stand* (at most one); 2 say *in part* (at most two).  6 lines change.
+
+**1927, all 24 items (52 result lines).**
+
+| | |
+|---|---:|
+| readers' word: *proved* / *proved by hand* | 12 / 16 |
+| *refuted* / *nothing to prove* / *not reached* | 1 / 22 / 1 |
+| readers' checks on my rerun, pass / fail | 242 / 0 |
+| referees (19): *stands* / *with a gap* / *does not stand* | 12 / 6 / 1 |
+| the statement proved is the page's: yes / in part | 14 / 5 |
+| steps listed by the referees / not following / claim not true | 380 / 27 / 13 |
+| checks of a reader that test less than claimed, by the referees | 24 |
+| referees' own checks on my rerun, pass / fail | 224 / 0 |
+| **lines whose status changes** | **21** |
+| held: the referee says *in part* (a restricted form is proved) | 7 |
+| held: the referee does not let the proof stand | 1 |
+| held: the reader's own word is *nothing to prove* (3 of them with a status proposed all the same) | 22 |
+| held: *not reached* | 1 |
+
+Of the 21: 18 go from *stated, tested only* and 2 from *stated, not checked* to *stated, proof supplied by a
+reader*, 1 from *stated, not checked* to *proved on the page with a repair*.  The table of 1927 (237 lines) now
+reads: 82 proved on the page, 23 with a repair, 86 proof supplied by a reader, 11 fail as written, 4 left
+open, and 31 still without a proof (29 tested only, 2 not checked); it was 52.  1929/30 (294): 2 without a
+proof, both groups of axioms.
+*Tokens of the sweep*, 51 runs by the logs: 3,900,461 (Sonnet 2,026,158; Opus 1,874,303).  1927: 24 Sonnet
+readers 1,705,250, 19 Opus referees 1,527,429, the re-read of the failed item 96,194 (Opus) and its referee
+94,018 (Sonnet).
+
+**What this says about the loop.**
+1. *Sonnet reads, Opus referees.*  Of 22 Sonnet answers before an Opus referee (3 of 1929/30, 19 of 1927) one
+   did not stand, and the Opus reader on that item did not settle it either.  The division of work is cheaper
+   than two Opus runs an item (Sonnet tokens are priced at half), and it puts another model on the second look.
+2. *Nearly half of what the table called "tested only" is nothing to prove.*  24 of 57 lines (2 of 5 in
+   1929/30, 22 of 52 in 1927) are, by the reader's word, an axiom, a definition, a rule or a convention.
+   The table has no status for that, so they stay *stated, tested only*, which reads as a debt that is none.
+   This is a fault of stage 7 (the table), found by stage 8: the next table should have the status, and the
+   referee of the item should be asked to confirm it (where an item had a referee, the closing messages say
+   it did).
+3. *"In part" is a real class.*  5 of 19 referees say the proof is of a restricted or repaired statement.
+   The rule holds those lines (7); it is coarse, since the referee's word is for the item and a line beside
+   the restricted one is held with it.  The table cannot carry a corrected statement, which is the same
+   flaw as on page 122 of 1929/30.
+4. *The readers' programs are weaker than they say*: 24 checks test less than claimed, by the referees; no
+   outcome rested on one.
+
+*Published* (by script, nothing read by me word for word): `annotations/scholar_loop/ms1927/sweep/` (24
+answers, lines, programs, the amended table), `sweep_referee_opus/` (19 reports), `sweep_reread/` and
+`sweep_reread_referee_sonnet/` (the failed item read again).  The README of the folder names them and puts
+them under the caution for 1927.  Its text in `scripts/scholar_publish.py` had fallen behind the file (the
+argued stages were added to the file only); both are the same again.  The referees' PROVENANCE now says in
+how many folders the referee had the reader's `lines.tsv`.
+
+### Fourth slice, registered: the 1934 manuscript
+
+The list for 1934 built again with at most three lines an item, so that no item names more pages than a
+folder holds: 13 items, 23 result lines, 2 to 4 pages an item (the first build, 11 folders for 17 lines, is
+not used).  Folders checked by script: 13, each TASK.md byte-equal to the brief, no file with *advice*,
+*reference* or *host-only* in its name.  Sonnet readers with the prompt of the sweep; an Opus referee for
+every item with a line that has a proof or refutation word and a proposed status.  Everything stays under
+`data/ms1934/loop/L12/sweep/`; I see counts only and publish counts only.  About 0.85 million Sonnet and up
+to 1.0 million Opus tokens.
+*Expectation*, from the 57 lines so far (30 with a proof word, 2 refuted, 24 nothing to prove, 1 not reached):
+all thirteen hand in and all checks pass; of 23 lines at least 10 with a proof word and at most 3 *not
+reached*; referees: at most one *does not stand*, at most three *in part*.
+*Rule.*  As before: lines change by `nextscore --lines --page-only`; an item that fails goes to an Opus
+reader; one item has failed so far, and from the third on the rest is read by Opus.

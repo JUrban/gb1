@@ -1,0 +1,2 @@
+R147	proved by hand	Two laws of finite sums (removing brackets, reordering) are shown false for series by a hand proof with checked identities, and linearity and inserting brackets are proved by limits.
+R148	proved	The equivalence, without existential import, is derived in natural deduction and every line is checked by program.

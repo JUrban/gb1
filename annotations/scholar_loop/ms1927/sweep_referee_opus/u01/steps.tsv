@@ -1,0 +1,13 @@
+Outcome: nothing to prove in 1)-4)	yes	they are assumed as axioms (r12-r22)	yes
+Axioms 1)-4), restatement	yes	r16-r22	yes (compared with the page as read)
+The names n' and 1 are justified	yes	existence and uniqueness in 1) and 2)	yes
+Method for K01-K06	yes	Herbrand's theorem	yes (only the easy half is needed: unsatisfiable instances refute the denial)
+Remark 1) = existence plus uniqueness (K01, K02)	yes	the search, both directions	yes
+Remark 2) = existence plus uniqueness (K03, K04)	yes	the search, for an arbitrary property Q	yes (the property "follows none" is an instance)
+Remark 3) = one-to-one (K05)	yes	the search, both directions	yes (for the relation; to say it of the operation ' one uses 1), which the answer names as the ground of the sign n')
+Basic function: 1) becomes a logical truth (K06)	yes	the search with a function sign s, s(n)=m	yes
+Basic function: uniqueness in 2) keeps its content (K07)	yes	constant function 1 on {1,2,3}	yes
+4), predicates to sets	yes	every set S gives the predicate "x in S"	yes
+4), sets to predicates	yes	every admitted P has a set {x : P(x)}	yes (fails without this assumption, which is stated)
+K08, control	yes	the search fails on two formulas that are not valid	yes (a control only, no part of the proof)
+Not part of this item	yes	existence of a system, R003 and page 6 are set aside	yes (R002 does not claim them)

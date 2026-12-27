@@ -1,0 +1,15 @@
+R196: axioms, nothing to prove	yes	page 82 r04-r13 are axioms	yes
+R196: extra remark, x=0 or x=(dx)'	yes	0=0, d(x')=x, induction (K07)	yes
+R198: nothing to prove	yes	a choice of axioms; page states no consequence	yes
+R198: countermodel (S25)	yes	four-element structure (K08)	yes
+R198: derivation under page 115	yes	not-Z as predicate on d(a')=a, three substitutions (K09)	yes
+R198: premise kept plus Za -> Zd(a)	yes	K10	yes
+R199.1 A0	yes	the two initial equations, equality axiom	yes
+R199.1 Step	yes	induction hypothesis, equality axiom, recursion equations	yes
+R199.1 Generalise, induction	yes	A0, Step, induction axiom	yes
+R199.1 parameters	yes	same derivation (K02); several by argument	yes
+R199.2 t_k for every numeral	yes	induction on the numeral, second equation, equality axiom	yes
+R199.2 any other value s	yes	equality axiom	yes
+R199.3 one sequence for each m	yes	induction on m in the intended numbers	yes
+R199.3 y satisfies both equations	yes	sequences agree where both are defined	yes
+R199.4 delta as part of a recursion	yes	schema with a=0, b(u,n)=n (K06)	yes

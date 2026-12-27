@@ -1,0 +1,22 @@
+R084 L1	yes	definition of ordinal (first elements), the set {x}	yes
+R084 L2, x⊆a and comparability, first elements pass to x	yes	x⊆a (that a is transitive is not said)	yes
+R084 L2, transitivity of x	yes	comparability in a; {x,u} and {x,u,v} have no first element	yes
+R084 L3, b\a has a first element g	yes	a⊆b, a≠b; the program adds extensionality, which is among the tools listed	yes
+R084 L3, g⊆a	yes	b transitive ("an element of g is in b"), g first in b\a	yes
+R084 L3, a⊆g and g=a, hence a∈b	yes	comparability in b, a transitive, extensionality, g∈b	yes
+R084 L4, k=a∩b is an ordinal	yes	nothing in the text; it follows from the definition: transitivity of a and b, comparability and first elements of a; derived in burali.py lemma4	yes
+R084 L4, k=a or k=b	yes	L3 for k,a and k,b; L1 (k is an element of a)	yes
+R084 L4, comparability	yes	a⊆b or b⊆a, L3	yes
+R084 Theorem, O transitive and comparable	yes	assumption on O, L2, L4	yes
+R084 Theorem, every non-empty S⊆O has a first element	yes	w∈S an ordinal, first elements in w; that w is transitive is used, not named, and is part of the definition	yes
+R084 Theorem, O∈O, contradiction	yes	assumption on O, L1 with a=x=O	yes
+R088 example 1	yes	H at a	yes
+R088 example 2	yes	H; decision over all sets of types	yes
+R088 examples fail without H	yes	K13 (countermodels)	yes
+R088 general, atom t∈M	yes	H at t, bound variables of E renamed	yes
+R088 general, other atoms	yes	unchanged by the replacement	yes
+R088 general, negation and connectives	yes	truth-functionality (K14)	yes
+R088 general, quantifiers	no	"H has no free variable"	no: H is closed only if E has no free variable but its argument, which the claim does not require; with E(t): t=p and φ: ∀p(p∈M) the claim fails. Needed: no parameter of E is bound in φ (rename the bound variables of φ)
+R088 also covers quantifiers over sets and predicates	no	the induction, provided M stays after ∈	no: also needed that no quantifier of φ binds a predicate or set letter occurring in E; φ: ∀E(a∈M) is a counterexample
+R088 the provisos are needed (renaming)	yes	example ∃y(y∈M), K16	yes
+R088 what is not covered: M∈M iff not M∈M, no such object	yes	instance a=M of the definition (K17 only tests up to 4 things)	yes

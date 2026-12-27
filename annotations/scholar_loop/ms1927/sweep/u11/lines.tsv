@@ -1,0 +1,6 @@
+R099	nothing to prove	The four conditions define S(R); a reader's side lemma (the relations with S are exactly the sets x/y<c with c>0) is proved in answer.md.
+R101	proved by hand	The defining expression of V is not one of the admitted expressions, and for every countable delimitation containing the rational cuts some P gives a V equivalent to none of them; it is false that this holds for every P.
+R102	nothing to prove	The axiom of reducibility is introduced as an axiom.
+R103	proved by hand	With finitely many arithmetical basic relations the diagonal predicate, written with one (ER), refutes the axiom; as a demand, the axiom says by itself that every such extension is already admitted.
+R106	not reached	Proved by hand that axioms 1a-4 with uniqueness have a model (the finite sets); that the two restrictions avoid all paradoxes in the system with infinity is a consistency claim not proved here.
+R107	nothing to prove	These are axioms; that all of them hold together in the hereditarily finite sets is shown in answer.md.

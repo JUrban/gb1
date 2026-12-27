@@ -1980,6 +1980,11 @@ def line_words(folder):
     return {k: (v[0] if len(v) == 1 else None) for k, v in got.items()}
 
 
+def page_yes(text):
+    """Whether a referee's entry on "is the statement proved the page's" is a plain yes (for every part, where it names several)."""
+    return all(q.strip().lower().startswith("yes") for q in str(text).split(" / "))
+
+
 def line_fits(word, status):
     """Whether the status a reader proposes for a line is the one its own word for that line calls for."""
     return (word in ("proved", "proved by hand") and status in PROOF_STATUS) or (word == "refuted" and status == "fails as written")
@@ -2201,7 +2206,7 @@ def cmd_nextscore(a):
                        "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] and e["kind"] != "argue" else      # an argument no program decides may have nothing to run
                        "no referee's verdict" if a.referee and e["reader"] not in ref else
                        "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else
-                       "the referee finds the statement proved to be the page's only in part" if a.referee and getattr(a, "page_only", False) and not all(q.strip().lower().startswith("yes") for q in ref[e["reader"]][1].split(" / ")) else
+                       "the referee finds the statement proved to be the page's only in part" if a.referee and getattr(a, "page_only", False) and not page_yes(ref[e["reader"]][1]) else
                        "a referee calls a proposed status the wrong word" if e["reader"] in wrong_all or i in wrong_status.get(e["reader"], ()) else "no such line in the table" if i not in at else
                        "another wording than the seven statuses" if st == "another wording" else "the line has that status already" if at[i][6].strip().lower() == st else "")
                 if why:

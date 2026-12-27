@@ -509,3 +509,8 @@ def test_a_line_changes_only_where_the_readers_own_word_calls_for_the_status():
         open(os.path.join(d, "lines.tsv"), "w", encoding="utf-8").write("R26\tProved by hand.\tx\nR030\tnothing to prove\tx\nR031\tperhaps\tx\nR032\tproved\tx\nR032\trefuted\tx\nnote\tproved\n")
         assert SL.line_words(d) == {"R026": "proved by hand", "R030": "nothing to prove", "R031": None, "R032": None}
         assert SL.line_words(os.path.join(d, "none")) == {}
+
+
+def test_page_yes_is_a_plain_yes_for_every_part():
+    assert SL.page_yes("yes") and SL.page_yes("Yes, as written") and SL.page_yes("yes / yes")
+    assert not SL.page_yes("in part") and not SL.page_yes("yes / in part") and not SL.page_yes("no") and not SL.page_yes("-")

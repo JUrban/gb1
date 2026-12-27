@@ -1,0 +1,48 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "harness": "Claude Code sub-agents, one folder a reader, no network, at most two at a time",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "model": "claude-sonnet-5-6",
+ "stage": "sweep: one reader for the results of each unit that the table still has as stated and only tested or not checked",
+ "brief": "config/scholar_next.md (the item asks for one more file, lines.tsv)",
+ "registered_and_reported": "H70",
+ "items": 24,
+ "readers": 24,
+ "readers_had": "the item with the lines of the tables it cites (statuses as amended by the earlier rounds), the ledger readers' folders of at most two units (pages, photographs, first reader, ledger, programs), the account, a checker",
+ "sources": [
+  "data/loop/L12/sweep/next1927"
+ ],
+ "tokens": {
+  "readers": 24,
+  "tokens": 1705250,
+  "each": {
+   "u01": 63342,
+   "u02": 52296,
+   "u03": 80193,
+   "u04": 80057,
+   "u05": 79891,
+   "u06": 63795,
+   "u07": 60917,
+   "u08": 86802,
+   "u09": 122474,
+   "u10": 85036,
+   "u11": 80308,
+   "u12": 80684,
+   "u13": 59880,
+   "u14": 62455,
+   "u15": 55837,
+   "u16": 57548,
+   "u17": 62864,
+   "u18": 78932,
+   "u19": 68067,
+   "u20": 82990,
+   "u21": 60757,
+   "u22": 63839,
+   "u23": 56548,
+   "u24": 59738
+  },
+  "model": "claude-sonnet-5-6"
+ }
+}

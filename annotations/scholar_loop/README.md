@@ -2,7 +2,7 @@
 
 Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
 stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
-`notes/NOTEBOOK.md`, entries H35 to H48.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+`notes/NOTEBOOK.md`, entries H35 to H70.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
 tokens, sources).
 
     ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
@@ -46,6 +46,15 @@ tokens, sources).
                            proof made (true proofs only), and a new Sonnet referee on what came back
     mendref_with_labels_sonnet/    H57: the referee of a mended proof is given the labels of the first table
     mendref_short_prompt_control_sonnet/    H58: the same referee without the labels, under the 15-minute prompt
+    sweep/                 H70 (by scripts/scholar_publish_sweep.py): one Sonnet reader for the results of each unit that
+                           the table still had as stated and only tested, or not checked; lines.tsv (the reader's
+                           own word for each result line: proved, proved by hand, refuted, nothing to prove, not
+                           reached), items.md, results_amended.tsv (the table after the sweep), scope.tsv where a
+                           new status needs a note on what exactly fails
+    sweep_referee_opus/    the Opus referees of those answers: one for each item with a line that has a proof or a
+                           refutation and a proposed status
+    sweep_reread/, sweep_reread_referee_sonnet/     1927: the one item whose answer did not stand, read again by an
+                           Opus reader, and its Sonnet referee; both lines of the item are held
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
@@ -61,6 +70,6 @@ hand" in `ledger/` and `results/` has been checked by nobody but its writer, apa
 **1927.**  The folders of the units h01, h02 and n01 to n22 cover pages on which this project measures readings
 against a working transcription that is kept private.  Whoever measures on those pages should not read these
 files word by word; the same holds for the argued answers of 1927 and everything made from them (`argue/`,
-`argue_referee_*/`, `mend_argue*/`), whose matters reach into those pages.
+`argue_referee_*/`, `mend_argue*/`) and for the sweep of 1927 (`sweep*/`), whose matters reach into those pages.
 
 The 1934 manuscript went through the same stages; its files are not published, only counts (see the report).

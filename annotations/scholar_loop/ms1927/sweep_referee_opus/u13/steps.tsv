@@ -1,0 +1,14 @@
+R137, trial division (K01)	yes	no divisor from 2 to 256, integer root 256	yes
+R137, order of 3 (K02)	yes	3 has order 65536 modulo 65537	yes
+R137, struck example (K03)	yes	65537 prime and above 60000	yes
+R120, language and axioms	yes	list of pages 53-54, separation as a schema over formulas; choice for non-empty sets (R113, S17)	yes
+R120, 1: M transitive, extensionality	yes	construction of the levels	yes
+R120, 1: pair, a+(c), subsets, union, power set, omega, representatives	yes	level bounds	yes
+R120, 1: all these stay in M, so M is a model	yes	omega+omega is a limit; M transitive (stated at the start of the step)	yes (left unsaid: 1a, M is not empty; transitivity makes the union, power set and successor in M the true ones)
+R120, 2	yes	all subsets of omega lie in M; Cantor	yes
+R120, 3: construction, N countable	yes	countably many formulas and finite tuples	yes (choice of enumerations, available in ZFC)
+R120, 3: induction on the formula	yes	induction hypothesis; closure of N under the f; the N_k increase	yes
+R120, 3: N satisfies every axiom and is infinite	yes	the induction; M satisfies the axioms and is infinite	yes
+R120, 4	yes	steps 2 and 3	yes
+What it rests on (remark, not used in the proof)	yes	step 3 applied to any given model	no: for two models out of correspondence also the upward theorem (compactness) is needed; step 3 gives only the countable model
+The reading of separation matters (remark, not used in the proof)	yes	full separation, power set, Cantor, a set w with infinitely many elements	yes (that w exists: axiom 5 and distinctness of the successors, not said)

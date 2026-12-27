@@ -1,0 +1,31 @@
+{
+ "counts": {
+  "compute: readers": 1,
+  "compute: verdict: proved by hand": 1,
+  "compute: how established: hand proof, steps computed": 1,
+  "compute: certainty 85 to 94": 1,
+  "compute: result lines whose status changes": 2,
+  "new status: stated, proof supplied by a reader": 2,
+  "compute: with a reading at stake": 0,
+  "compute: checks on my rerun: PASS": 10,
+  "compute: checks on my rerun: FAIL": 0,
+  "compute: readers whose rerun prints no line": 0,
+  "amendment not applied: held back by hand (the reason is in the notebook)": 2
+ },
+ "each": [
+  {
+   "reader": "o01",
+   "kind": "compute",
+   "units": [
+    "h01"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 85,
+   "how": "hand proof, steps computed",
+   "moved": 2,
+   "passed": 10,
+   "failed": 0,
+   "steps": {}
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+R084	proved	With von Neumann's definition of ordinal (a reader's choice) a set of all ordinals is shown to be its own element and hence contradictory, every step checked by program.
+R088	proved by hand	The two examples are decided completely by program, and the general sentence is proved by induction only for statements in which M occurs after "belongs to"; for other occurrences the page gives no rule.

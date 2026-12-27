@@ -1,0 +1,14 @@
+Statement	yes	rows r03-r12 of the page; definitions supplied by the reader	yes
+1) and 2), main definition	yes	clauses of the stated definition of an ordered set	yes
+1) and 2), asymmetry form (K01)	yes	asymmetry with b=a; 2) assumed	yes
+1) and 2), exactly-one form (K02)	yes	a=a and exactly one of three; 2) assumed	yes
+1) and 2), reflexive form, 1) (K03)	yes	a<b contains a different from b	yes
+1) and 2), reflexive form, 2) (K03)	yes	transitivity and antisymmetry of the reflexive order	yes
+Antisymmetry is needed (K04)	yes	a computed counterexample	yes
+4)	yes	the stated definition of a well-ordered set	yes
+4), two wordings of first (K05)	yes	in an ordered set; computed for one pair	yes
+4), non-empty cannot be dropped (K06)	yes	the empty set has no element	yes
+Hence the three claims hold	yes	the steps before it	yes
+What rests on what: three elements suffice (K01-K04)	yes	universal statements in at most three letters, cut down	yes
+What rests on what: K05 covers every S	yes	both wordings are for-all statements over x in S	yes
+Outcome	yes	the steps before it; d03:L43, L46	yes

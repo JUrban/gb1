@@ -1,0 +1,1 @@
+compute	proved by hand	95	hand proof, steps computed	R226: stated, proof supplied by a reader	-	5	R226 consists of axioms, so there is nothing to derive; the tested remark that they fix the value is now proved, existence by hand and uniqueness by a program-checked derivation.

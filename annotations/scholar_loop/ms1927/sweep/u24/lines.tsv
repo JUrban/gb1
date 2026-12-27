@@ -1,0 +1,2 @@
+R233	nothing to prove	The two formulas are put down as axioms, and a choice function on extensions satisfies both on a finite domain.
+R234	proved by hand	The code and formulas are definitions, and the segment formula and the well-ordering formula are shown to express what they are said to express for sets of any size, finite cases checked by program.

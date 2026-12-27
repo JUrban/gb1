@@ -1,0 +1,25 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "harness": "Claude Code sub-agents, one folder a reader, no network, at most two at a time",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "model": "claude-opus-5-6",
+ "stage": "sweep: one reader for the results of each unit that the table still has as stated and only tested or not checked",
+ "brief": "config/scholar_next.md (the item asks for one more file, lines.tsv)",
+ "registered_and_reported": "H70",
+ "items": 1,
+ "readers": 1,
+ "readers_had": "the item with the lines of the tables it cites (statuses as amended by the earlier rounds), the ledger readers' folders of at most two units (pages, photographs, first reader, ledger, programs), the account, a checker",
+ "sources": [
+  "data/loop/L12/sweep/next1927o"
+ ],
+ "tokens": {
+  "readers": 1,
+  "tokens": 96194,
+  "each": {
+   "o01": 96194
+  },
+  "model": "claude-opus-5-6"
+ }
+}

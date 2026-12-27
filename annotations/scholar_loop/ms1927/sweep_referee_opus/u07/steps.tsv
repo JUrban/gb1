@@ -1,0 +1,18 @@
+R067 To show (K14)	yes	reflexivity, symmetry, transitivity give the pair R(x,x) and R(x,z), R(y,z) give R(x,y)	yes
+R067 (a) 1	yes	x = x and premise (i)	yes
+R067 (a) 2	yes	symmetry of equality and of "no common point", with (i)	yes
+R067 (a) 3, case l = m or m = n	yes	equals for equals	yes
+R067 (a) 3, case of a common point P	yes	(i) for l, m and m, n; P on l, so not on m; premise (ii)	yes
+R067 (a) What the premises carry: K04, K07	yes	the instance list without (ii); a model with two lines through one point missing a third	yes
+R067 (a) What the premises carry: K06	yes	two distinct parallel lines a, b, and strict parallelism	yes
+R067 (a) What the premises carry: "smallest addition"	yes	K06, one pair of parallels	no: also needs that every line has a parallel; true in the plane, not among the premises named; a remark, not used in the proof
+R067 (a) kinds of one characteristic	yes	R066 with steps 1-3	yes
+R067 (b) 1	yes	R(x,y) := x = y on F	yes
+R067 (b) 2	yes	the converse of R; its clauses are those of R exchanged in pairs	yes
+R067 (b) 3, partners exist both ways (K10, K11)	yes	existence clauses of R and S, definition of T	yes
+R067 (b) 3, partner in H unique (K12)	yes	definition of T, uniqueness for R, then for S	yes
+R067 (b) 3, partner in F unique (K13)	yes	definition of T, uniqueness for S, then for R	yes
+R067 (b) "only assumption"	no	converse and composite are given by formulas	no: step 1 also needs the identity on F as a relation; it is given there by a formula, so nothing is lost
+R070 nothing to prove	yes	rows r19-r21 introduce a definition	yes
+R070 Aside, no finite set falls under it	yes	induction on n, exchange of c with n+1	yes
+R071 nothing to prove	yes	rows r22-r24 introduce a definition	yes

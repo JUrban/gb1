@@ -1,0 +1,2 @@
+R026	proved by hand	With multiples as finite sums (page 10) that may be freely regrouped and reordered, 1), 2) and p(qa)=(pq)a need no further induction, while the rest of 3) is exactly pq=qp and fails in a model without induction; with multiples given by recursion alone the remark is false, since 1) and 2) can fail too.
+R030	nothing to prove	The sentences define M+N and M.N; that they define exactly one normal set each, independent of the unit, is proved by hand in answer.md from R029, 6a) and 7).

@@ -1,0 +1,1 @@
+compute	proved by hand	95	hand proof, steps computed	R208: stated, proof supplied by a reader	-	11	The assertions of R208 (closure under substitution, the example, two-step substitution, change of variable) are proved by induction for formulas without bound variables, with the second step taken inside the inserted formula; the definitions need no proof.

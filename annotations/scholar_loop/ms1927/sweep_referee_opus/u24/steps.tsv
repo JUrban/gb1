@@ -1,0 +1,16 @@
+R233: nothing to prove	yes	the page puts both formulas down as axioms (r01, r02); a choice function on extensions satisfies both (K01)	yes
+R234, code of f	yes	r08-r10: meaning of the values 0 to 3; K02	yes (converse and comparability come from the order signs and from "both belong to the set", not from K02)
+(1) A(h,f) says h is a downward closed subset of M	yes	r15-r17 read off; K03	yes
+(2) matrix true for a, so a is first in M\h	yes	h a segment, M\h non-empty (r20), instances b in M\h and b = a	yes
+(2) a first in M\h, so the matrix is true for a	yes	h closed downwards, 2 and 3 converse	yes
+(2) r19-r24 says every proper segment has a first element outside it	yes	both directions of (2)	yes
+(3) claim: formula iff transitive and every non-empty subset has a first element	yes	(3a), (3b)	yes
+(3a) well-ordered gives the formula	yes	M\h non-empty has a first element; (2)	yes
+(3b) of two good segments one contains the other	yes	comparability, downward closure	yes
+(3b) the union W is a segment and transitive on it	yes	three elements lie in one member of the chain	yes
+(3b) W is good: first of S in H is first of S	yes	H good and closed downwards, comparability	yes
+(3b) W not all of M: a first element a of M\W exists and every u in W precedes a	yes	formula, (2), W closed downwards, comparability	yes
+(3b) W with a added is closed downwards, transitive, has first elements, so is good	yes	a first outside W; every u in W precedes a; W good	yes (transitivity is only asserted; triples with a at the start or in the middle are excluded by the converse property, with a last by downward closure)
+(3b) contradiction, hence W = M	yes	W contains every good segment, a outside W	yes
+(4) r20 is needed when M is all numbers; a number outside M satisfies the matrix for h = M	yes	r09, r08: f(a,a) = 1 in M, f(a,b) = 0 for a outside; K08	yes
+What rests on argument: form with subsets follows from (3b)	yes	(3b), h ranging over all functions with values 0, 1	yes

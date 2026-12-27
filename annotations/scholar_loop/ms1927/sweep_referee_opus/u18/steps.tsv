@@ -1,0 +1,24 @@
+R184 (i)	yes	a and b are the same thing	yes
+R184 (ii) 1	yes	second axiom for E, Ax taken as x = a	yes (Aa is a = a, evident; every predicate of the domain is allowed)
+R184 (ii) 2	yes	E(a,a), the first axiom for E	yes
+R184 (ii) conclusion, every domain	yes	1 and 2	yes
+R184 calculus 1	yes	second axiom for =, Ax as a ~ x	yes
+R184 calculus 2	yes	first axiom for ~	yes
+R184 calculus 3	yes	1, 2	yes
+R184 calculus, converse	yes	the same with the signs exchanged; K01, K02	yes (the hypotheses on the two signs are symmetric)
+R184 all relations on 1 to 4 things	yes	K03	yes (a finite check, not used in the proof)
+R184 remark: both axioms are needed	yes	the second alone holds of every part of identity; K04	no: this shows only that the first is needed; for the second one needs a relation with the first alone, e.g. the total relation on two things (J03). Outside the proof
+R184 remark: every A is needed	yes	empty and universal predicate, total relation on two things; K05	yes
+R186 claim	yes	the induction below	yes
+R186 x not in F	yes	F(a) and F(b) are the same formula	yes (to be read: x not free in F, as the program does)
+R186 E(x,x)	yes	reflexivity	yes
+R186 E(x,t)	yes	symmetry, transitivity	yes (J08)
+R186 E(s,x)	yes	likewise: symmetry, transitivity	yes (J08; symmetry is used for the way back)
+R186 not, and, or, ->, <->	yes	propositional logic from the hypothesis for the parts	yes (J09; needs the equivalence, which is the hypothesis)
+R186 (y)G	yes	axiom for all, hypothesis, rule for all, y not free in the antecedent; a and b exchanged	yes (y differs from a, b by the convention in the claim; J10)
+R186 (Ey)G	yes	axiom for there-is, hypothesis, rule for there-is; a and b exchanged	yes (same convention; J10)
+R186 program K06, K07, K08	yes	K06, K07, K08	yes (K07 does not compare the last line; compared here, all 1500 are right)
+R186 'only': a further predicate	yes	two things, E total, P of the first; K09	yes
+R186 condition: operation signs	yes	an equivalence and an operation on three things; K10; page 114	yes (J11)
+R187 classification	yes	the page states when a term may be formed and which starting formula it has	yes (page 093 calls it a rule); no proof to referee
+R187 remark on the premise	yes	K11, K12	yes (at once from the meaning of the premise, for every domain; J12)

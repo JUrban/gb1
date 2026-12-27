@@ -1,0 +1,3 @@
+R067	proved	Parallelism (with a line counted as parallel to itself, using the parallel axiom) and equinumerosity are reflexive, symmetric and transitive, each step checked by program.
+R070	nothing to prove	It is a definition.
+R071	nothing to prove	It is a definition, and the remark that the function need not be one-one fixes its scope.

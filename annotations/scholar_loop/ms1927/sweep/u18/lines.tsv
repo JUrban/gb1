@@ -1,0 +1,3 @@
+R184	proved	Identity satisfies both axioms, and any relation that does so for every predicate coincides with it (two-step derivation checked by program; singleton argument for any domain).
+R186	proved by hand	Induction on formulas in the agreement relation alone, without operation signs, with derivations checked on instances; a further predicate gives a two-element countermodel to replaceability.
+R187	nothing to prove	It is a rule for introducing a term under a proved premise, and the checks confirm on small domains that the premise is needed.

@@ -1,0 +1,3 @@
+R196	nothing to prove	The three formulas are axioms of the system.
+R198	nothing to prove	The relativised formulas are a choice of axioms; the loss of a'=b' -> a=b under the premise Za & Zb (S25) is confirmed by a four-element model.
+R199	proved by hand	Uniqueness is a checked derivation; the value for every numeral and the existence of the function in the numbers rest on written inductions.

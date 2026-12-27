@@ -72,9 +72,10 @@ def main():
         if os.path.exists(os.path.join(folder, "refscore.json")):
             shutil.copyfile(os.path.join(folder, "refscore.json"), os.path.join(dst, "refscore.json"))
         rt = {k: v for k, v in tok.get(name, {}).items() if k in {x["reader"] for x in ridx}}
+        with_lines = sum(os.path.exists(os.path.join(folder, "readers", x["reader"], "proof", "lines.tsv")) for x in ridx)
         prov(dst, manuscript=a.manuscript, model=MODELS[model], stage="referee: a second reader, of another model than the first, tries to break each answer of the sweep",
              brief="config/scholar_referee2.md", registered_and_reported=a.entry, readers=len(ridx),
-             readers_had="the item, the pages with photographs, the first reader's answer, verdict and programs (not its lines.tsv); not the other referees",
+             readers_had="the item, the pages with photographs, the first reader's answer, verdict and programs; its lines.tsv in " + str(with_lines) + " of " + str(len(ridx)) + " folders (the builder copies it from the second slice on); not the other referees",
              sources=[os.path.relpath(os.path.abspath(folder), HERE)], tokens=dict(readers=len(rt), tokens=sum(rt.values()), each=rt, model=MODELS[model]))
     print(f"readers published: {len(done)} of {len(idx)} items; referee folders: {len(a.referee)}")
 

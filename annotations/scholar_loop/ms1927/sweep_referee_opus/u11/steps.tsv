@@ -1,0 +1,28 @@
+Setting	yes	definition; countably many expressions	yes
+R099 side lemma, R depends on the fraction only	yes	conditions 4 and 3 (K01, K02)	yes
+R099 side lemma, D={q<c}, c=sup D	yes	D not empty, not all, closed downwards, no greatest	yes
+R099 converse	yes	immediate (K03)	yes
+R101.1	yes	form of the expression; the page's own reason	yes
+R101.2	yes	P true of one admitted real only (K04)	yes
+R101.3	yes	rational cuts admitted, density (K05), uncountably many c against countably many expressions	yes
+R101.4, V is the cut of c, c>0	yes	union of the cuts of the t_n; A true somewhere	yes
+R101.4, A(k) iff V at t_(k-1)+4^-k/2	yes	tail at most 4^-k/3 (K06)	yes
+R101.4, V admitted would make A admitted	yes	'this recursion', and R103	yes, with the arithmetisation of recursion that R103 uses; an explicit form without recursion is in report.md
+R102	yes	introduced as an axiom	yes
+R103 first horn, coding, a(x), Cl(R,e)	yes	standard arithmetisation	yes; a(x) must be a finite code with a default value, since there are infinitely many variables
+R103 (i)	yes	finite disjunction over d<=e	yes
+R103 (ii)	yes	induction on d, parts have smaller codes (K07)	yes
+R103, A(x) has only x free	yes	inspection	yes
+R103, contradiction at x=e	yes	(i), (ii), supposed P with code e	yes
+R103, relation form	yes	R(x,x) is admitted if R is	yes
+R103 second horn, the demand presupposes the extensions	yes	the axiom itself	yes
+R103 second horn, no finite arithmetical base satisfies it	yes	first horn	yes
+R103 second horn, not all relations are forced	yes	Loewenheim-Skolem, cited	yes
+R103 second horn, finite domains force a full range (K09)	no	K09, which lets A be any set of things	no: needs that every thing can be defined from the basic relations; the axiom speaks only of expressions A with x alone free, and = alone on two things is a counterexample
+R106 coding, uniqueness, 1a, 1b	yes	binary digits (K10, K11)	yes; a+2^x needs the page's condition that x is not in a
+R106 axioms 2, 3, 4	yes	finite sets have codes (K12-K14)	yes
+R106 no contradiction from uniqueness and 1a-4	yes	the model, granted arithmetic	yes
+R106 Russell's part of a is not in a	yes	K15	yes
+R106 not reached with infinity; Goedel	yes	second incompleteness theorem, cited	yes
+R107	yes	axioms; model of R106	yes
+Table, R101 'proved on the page with a repair'	no	R101.1-4	no: the page gives only R101.1; the proof for suitable P (R101.3, R101.4) is the reader's

@@ -1,0 +1,3 @@
+R073	proved	Derived by checked natural deduction from the page's informal premises, which remain assumptions, with the known slip of the pen on page 34 set right.
+R077	proved	The formula of the table is derived in both directions by checked steps; the three clauses themselves are definitions, and their counting sense is only tested up to 6 things.
+R081	proved by hand	Under the equinumerosity principle for numbers as things, the number of the finite numbers is not finite (hand proof, lemmas tested on small cases), and no number exceeds all numbers if none exceeds itself (derivation checked).

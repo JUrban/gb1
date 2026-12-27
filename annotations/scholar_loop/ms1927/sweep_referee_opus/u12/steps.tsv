@@ -1,0 +1,33 @@
+R110: axiom, nothing to prove	yes	the page, r06-r08, calls it the axiom of infinity	yes
+R110 side remark: each nk transitive, not in itself	yes	induction on k; transitivity of nk	yes
+R110 side remark: nk pairwise different, set infinite (K01)	yes	the line before	yes (with nj in nk for j<k, clear from the construction)
+R112 1: pairs, b*, the set of all b*	yes	1b, union, power set, separation	yes (U needs the set with elements m and T(m), given by 1b; the set of all b* lies in T(T(T(U))))
+R112 1: b* non-empty and disjoint	yes	b is not empty; a pair determines b	yes
+R112 1: R and the choice function f	yes	axiom 6) for disjoint non-empty sets	yes
+R112 2: T(m) is closed	yes	definition of closed	yes
+R112 2: K is closed (K07)	yes	definition of K as intersection of all closed F; K07 is only a finite test	yes, from the definition: what every closed F must contain lies in all of them
+R112 3: m is in G	yes	members of K are subsets of m	yes
+R112 3: intersections of members of G	yes	two cases: some Ci within A, or none; Ci in G	yes (D in K by step 2, not repeated)
+R112 3: C empty	yes	C' = C	yes
+R112 3: m is in H	yes	nothing named; C is a subset of m	yes
+R112 3: H, intersections	yes	one member within C', or all contain C	yes
+R112 3: H, A within C'	yes	A' is within A	yes
+R112 3: H, A = C	yes	equality	yes
+R112 3: H, C properly within A	yes	A' in K, C in G, A minus A' is {f(A)}	yes
+R112 3: H = K, so C' in G, so G = K	yes	H and G closed, K the smallest closed set	yes
+R112 4: C(B) in K, e in B	yes	K closed; C(B)' lacks e	yes
+R112 4: f(R(x)) = x	yes	the line before with B = {x}	yes
+R112 4: R(e) = C(B)	yes	step 3 (H for C = C(B)); C(B)' lacks e	yes
+R112 4: reflexive	yes	clear	yes (x is in every set of which R(x) is the intersection)
+R112 4: transitive	yes	y in R(x) gives R(y) within R(x)	yes
+R112 4: antisymmetric	yes	R(x) = R(y) and f(R(x)) = x	yes
+R112 4: first element, total, m well-ordered (K06)	yes	B lies within R(e); case {x,y}	yes
+R125 model: equations for a+1, a+(b1)	yes	joining words is associative	yes
+R125 model: equations for a.1, a.(b1)	yes	replacement goes sign by sign	yes
+R125 model: successor one-to-one, 1 no successor, induction fails	yes	words; y is not reached from 1	yes
+R125 model: laws of r12, r15, r17 hold	yes	the same two reasons	yes
+R125: a+b = b+a fails (K10)	yes	y+1 = yx, 1+y = xy	yes
+R125: ab = ba fails (K11)	yes	1.y = x, y.1 = y	yes (with every sign replaced, as the model says; not if only each 1 is replaced, then y,11 serves)
+R125: (a+b)c = ac+bc fails (K12)	yes	xyxy against xxyy	yes
+R125: hence not derivable from the definitions	yes	the model and the three failures	yes, the definitions taken as the recursion equations
+R125 limit: single instances are settled by writing out (K13)	yes	the definitions, applied to given numerals	yes

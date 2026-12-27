@@ -1,0 +1,1 @@
+R208	proved by hand	The definitions need no proof; the assertions about substitution are proved by induction for formulas without bound variables, with calculations checked on bounded cases.
