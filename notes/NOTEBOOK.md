@@ -19614,3 +19614,60 @@ search on a page (limit (a) of H86); about 70,000 tokens.  (b) The same English 
 1929/30, which have the local model's (595 rows; its chrF on the control pages was 0.82 to 0.88 against 0.90
 to 0.97 here); one batch.  (c) The unread-mark stage on the readings of 1927 and 1934, as before, held for
 the user's word.
+
+## Pulled: ten notes of the other worker (85 to 90, 93 to 96); the reader limit stays at one (28 Dec 2026, 00:59 UTC)
+
+The user's word of 28 Dec 2026: pull and go on, one Sonnet or Opus reader at a time (as on 27 Dec).  It came
+as the answer to my question whether to run the unread-mark stage on the notebook of 1927 at about 0.56
+million tokens, one reader at a time; I read it as a yes and say so to the user.  The pull brought 33
+commits, all under `advice/adviser`, no file of mine changed.  Read: the ten READMEs in full, the plan of
+88.  None of their code was run.  What they say that bears on my work, and what I do with it:
+* *87, 88 (the page edge).*  The straightened page of 1929/30 ends inside the writing at the bottom of page
+  28, and the photograph has the rest.  Over the other 236 top and bottom edges they found by eye 13 with
+  ink that helps to recognise a sign (12 at the bottom, 1 at the top).  Three things in my ledgers asked for
+  "a photograph that shows the lower edge" (c07 L71 on page 28, c17 L70 on page 69, c22 S13 on page 92):
+  the photographs were there all the time.  This is a fault of my page stage, and nothing in it is special
+  to this manuscript: the quadrilateral is fitted to a paper mask, and where it lies inside the paper, the
+  writing outside it is lost to every later stage.  **Taken, as H88 below**: an audit of the edges for all
+  three manuscripts, my own program.
+* *89 (page 68, last word).*  The loop's reader had said that the word runs out of the picture and begins
+  like an *-ung*; the cut-off ink has the stroke that all four copies of the loop's word predict and none of
+  47 copies of the standing reading.  Their general rule built on it failed its own test (a gain of 2.6
+  points where 5 were asked).  Taken as a place for H89; no rule.
+* *85 (the context of H84).*  `page_rows` in `loop_marks.py` gives the reader the rows of the second pass
+  and the transcribed rows; first-reading rows that were never in the second pass drop out, 13 rows in 10 of
+  the 18 prompts, among them the words that name the operation at page 106 l15.  Right, and a fault of the
+  packet.  To mend before the stage runs again.
+* *86, 96 (a place before a name).*  At page 67 l01 the two readers of H84 pointed at two different signs
+  (83 pixels apart, separate ink), the second at the next word.  I had said "may not have looked at the same
+  letter"; they show it.  Their note 96 shows the other side: a reader who is given a word finds ink for
+  it (a parenthesis read as a short word, by two sets of examples).  To build into the scorer of stage 8g:
+  two answers count as two readings of one sign only if their points fall on the same ink.
+* *90, 93, 94, 95 (endings).*  A local patch decides close calls as often wrongly as rightly (52 against
+  48); restoring the first reading where the second pass added an n fixes 4 and harms 3; on page 108 rows 13
+  and 14 the first reading kept a contrast between two endings that the second pass levelled, and their
+  blind grouping supports the contrast; position on the line does not explain it.  All of it agrees with my
+  H21 and H22: no endings stage.  The contrast on page 108 goes to `notes/transcription_doubts.md` as a
+  doubt on our own second-pass row, nothing changed.
+
+## H88 registered: an audit of the page edges, all three manuscripts, no reader (28 Dec 2026, 00:59 UTC)
+
+*What.*  `scripts/edge_audit.py scan`: every page is built again from its photograph with the page stage's
+transform, 130 pixels wider on all four sides; the stored page is put into the middle, so the old page is in
+it pixel for pixel (the difference before that is recorded: rounding).  Ink with the page's own threshold.
+Per edge: `crossing`, the area beyond the edge of strokes that run across it (5 pixels or more on both
+sides, 40 pixels of area beyond, not on the table, not running out of the extension); `beyond`, strokes
+wholly beyond it on paper; how far the paper goes on.  Top, bottom, and, which their audit left out, the
+outer side and the gutter side.  The six reserved pages of 1929/30 are not measured.
+*Key for 1929/30.*  Their labels by eye (`88-margins/survey.tsv`, `review.tsv`, read as tables): 14 top and
+bottom edges with writing (page 28 among them), 2 unsure, 18 tips of strokes, 10 marks of a sheet behind.
+One person's labels, made on their extension; mine is built by another program.
+*Rule.*  Flag = a stroke across the edge.  The audit becomes a step of the pipeline if on 1929/30 it flags
+12 or more of the 14 edges labelled as writing and no more than 40 of the 238 top and bottom edges.  Then
+the notebooks of 1927 and 1934 are scanned with nothing changed, and counts reported (1934: counts only;
+1927: I open strips of the development pages only).  For the sides there is no key: I look at the flagged
+outer edges of 1929/30 myself and count how many show writing.
+*Expectation.*  1929/30: 12 to 14 of 14, with 25 to 45 edges flagged.  The notebooks: the same page stage,
+so the same order, 5 to 10 in a hundred bottom edges; fewer at the top, where writing starts lower.
+Gutter: more, since a word that runs across the fold is cut by design, and the other leaf has it.
+*Next, if it holds.*  H89: the strips before a reader, for the four places of 1929/30 the ledgers wait on.
