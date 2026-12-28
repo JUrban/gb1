@@ -1,8 +1,8 @@
 # Independent Bernays research
 
-[Local Qwen argument test](110-qwen-argument/README.md) · Compare H91 and the revised empty places of study 101 in separate text calls. Twenty repeated prompts check answer stability.
+[Qwen sign result](109-qwen-signs/README.md#result-on-28-december) · Every image was reported unavailable. Reading the side fields separately finds 13/16 printed patterns, but false differences on 11/17 identical manuscript pairs. [Availability check](115-qwen-vision/README.md)
 
-[Local Qwen sign test](109-qwen-signs/README.md) · Can the reader distinguish a parenthesis from the next letter at two scales? Replayed the detectors in studies 106 to 108 and fixed 202 image requests.
+[Local Qwen argument test](110-qwen-argument/README.md) · Compare H91 and the revised empty places of study 101 in separate text calls. Twenty repeated prompts check answer stability.
 
 [Qwen on real endings](97-ending-check/README.md#result-on-28-december) · On 69 disagreements, text suggested one harmful switch. With the photograph no spelling won in both orders. The server counted image tokens on all 146 image calls.
 

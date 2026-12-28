@@ -1,0 +1,496 @@
+{
+  "pins": {
+    "packet.json": "9bc2a125724f3543b37a9e91a37dc140956024d4fcac86482193592396df16ea",
+    "plan.json": "29faa0d3f24205fbe2cedd3246b5fff25afa9909ee85961fd107c016ab518d7c",
+    "sizes.json": "838c56560babdb04456f0951fac579dcd4acf3df77c6dcd744991f1a11a405a4"
+  },
+  "replay": "305c56f1602d340019ac4e2eefce6ddae837a80f2d74b1c56c3d25cb190a82bb",
+  "results": {
+    "agree": {
+      "closing_negatives": {
+        "other": {
+          "correct": 0,
+          "n": 11,
+          "unanswered": 11,
+          "wrong": 0
+        },
+        "y": {
+          "correct": 0,
+          "n": 6,
+          "unanswered": 6,
+          "wrong": 0
+        }
+      },
+      "manuscript": {
+        "exact": 0,
+        "left": {
+          "all": {
+            "correct": 0,
+            "n": 85,
+            "unanswered": 85,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 29,
+            "unanswered": 29,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 56,
+            "unanswered": 56,
+            "wrong": 0
+          }
+        },
+        "n": 85,
+        "right": {
+          "all": {
+            "correct": 0,
+            "n": 85,
+            "unanswered": 85,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 17,
+            "unanswered": 17,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 68,
+            "unanswered": 68,
+            "wrong": 0
+          }
+        },
+        "total": {
+          "correct": 0,
+          "n": 170,
+          "unanswered": 170,
+          "wrong": 0
+        }
+      },
+      "pairs": {
+        "equal": {
+          "false_difference": 0,
+          "n": 17
+        },
+        "single_change": {
+          "both": 0,
+          "centres": 85,
+          "exclusive": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "reversed": 0,
+            "rows": 0,
+            "wins": 0,
+            "wrong": 0,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0,
+            "wins": 0
+          },
+          "n": 55,
+          "neither": 55,
+          "photos": 11,
+          "rows": 24
+        },
+        "two_changes_excluded": 11
+      },
+      "printed": {
+        "exact": 0,
+        "left": {
+          "all": {
+            "correct": 0,
+            "n": 16,
+            "unanswered": 16,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          }
+        },
+        "n": 16,
+        "right": {
+          "all": {
+            "correct": 0,
+            "n": 16,
+            "unanswered": 16,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          }
+        },
+        "total": {
+          "correct": 0,
+          "n": 32,
+          "unanswered": 32,
+          "wrong": 0
+        }
+      }
+    },
+    "enlarged": {
+      "closing_negatives": {
+        "other": {
+          "correct": 0,
+          "n": 11,
+          "unanswered": 11,
+          "wrong": 0
+        },
+        "y": {
+          "correct": 0,
+          "n": 6,
+          "unanswered": 6,
+          "wrong": 0
+        }
+      },
+      "manuscript": {
+        "exact": 0,
+        "left": {
+          "all": {
+            "correct": 0,
+            "n": 85,
+            "unanswered": 85,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 29,
+            "unanswered": 29,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 56,
+            "unanswered": 56,
+            "wrong": 0
+          }
+        },
+        "n": 85,
+        "right": {
+          "all": {
+            "correct": 0,
+            "n": 85,
+            "unanswered": 85,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 17,
+            "unanswered": 17,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 68,
+            "unanswered": 68,
+            "wrong": 0
+          }
+        },
+        "total": {
+          "correct": 0,
+          "n": 170,
+          "unanswered": 170,
+          "wrong": 0
+        }
+      },
+      "pairs": {
+        "equal": {
+          "false_difference": 0,
+          "n": 17
+        },
+        "single_change": {
+          "both": 0,
+          "centres": 85,
+          "exclusive": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "reversed": 0,
+            "rows": 0,
+            "wins": 0,
+            "wrong": 0,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0,
+            "wins": 0
+          },
+          "n": 55,
+          "neither": 55,
+          "photos": 11,
+          "rows": 24
+        },
+        "two_changes_excluded": 11
+      },
+      "printed": {
+        "exact": 0,
+        "left": {
+          "all": {
+            "correct": 0,
+            "n": 16,
+            "unanswered": 16,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          }
+        },
+        "n": 16,
+        "right": {
+          "all": {
+            "correct": 0,
+            "n": 16,
+            "unanswered": 16,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          }
+        },
+        "total": {
+          "correct": 0,
+          "n": 32,
+          "unanswered": 32,
+          "wrong": 0
+        }
+      }
+    },
+    "manuscript_bar": false,
+    "native": {
+      "closing_negatives": {
+        "other": {
+          "correct": 0,
+          "n": 11,
+          "unanswered": 11,
+          "wrong": 0
+        },
+        "y": {
+          "correct": 0,
+          "n": 6,
+          "unanswered": 6,
+          "wrong": 0
+        }
+      },
+      "manuscript": {
+        "exact": 0,
+        "left": {
+          "all": {
+            "correct": 0,
+            "n": 85,
+            "unanswered": 85,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 29,
+            "unanswered": 29,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 56,
+            "unanswered": 56,
+            "wrong": 0
+          }
+        },
+        "n": 85,
+        "right": {
+          "all": {
+            "correct": 0,
+            "n": 85,
+            "unanswered": 85,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 17,
+            "unanswered": 17,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 68,
+            "unanswered": 68,
+            "wrong": 0
+          }
+        },
+        "total": {
+          "correct": 0,
+          "n": 170,
+          "unanswered": 170,
+          "wrong": 0
+        }
+      },
+      "pairs": {
+        "equal": {
+          "false_difference": 0,
+          "n": 17
+        },
+        "single_change": {
+          "both": 0,
+          "centres": 85,
+          "exclusive": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "reversed": 0,
+            "rows": 0,
+            "wins": 0,
+            "wrong": 0,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0,
+            "wins": 0
+          },
+          "n": 55,
+          "neither": 55,
+          "photos": 11,
+          "rows": 24
+        },
+        "two_changes_excluded": 11
+      },
+      "printed": {
+        "exact": 0,
+        "left": {
+          "all": {
+            "correct": 0,
+            "n": 16,
+            "unanswered": 16,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          }
+        },
+        "n": 16,
+        "right": {
+          "all": {
+            "correct": 0,
+            "n": 16,
+            "unanswered": 16,
+            "wrong": 0
+          },
+          "negative": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          },
+          "positive": {
+            "correct": 0,
+            "n": 8,
+            "unanswered": 8,
+            "wrong": 0
+          }
+        },
+        "total": {
+          "correct": 0,
+          "n": 32,
+          "unanswered": 32,
+          "wrong": 0
+        }
+      }
+    },
+    "printed_check": false,
+    "scale_change": {
+      "manuscript": {
+        "both_correct": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither_correct": 85
+      },
+      "printed": {
+        "both_correct": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither_correct": 16
+      }
+    },
+    "status": {
+      "1": {
+        "unavailable": 101
+      },
+      "4": {
+        "unavailable": 101
+      }
+    }
+  }
+}

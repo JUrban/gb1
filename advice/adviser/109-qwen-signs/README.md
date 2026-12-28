@@ -113,3 +113,54 @@ for n in 1 2; do
 done
 cmp "$RUN"/aggregate-{1,2}.json
 ```
+
+## Result on 28 December
+
+**The availability check failed.** All 202 replies reported
+“unavailable”. The [registered score](counts.json) is therefore
+202 abstentions, including all 32 printed controls. No comparisons
+were decided. The log matched offline replay. Both scores and a
+third evaluation agreed byte for byte. All 202 prompt lengths
+matched the server preflight.
+
+### Do the other fields contain a visual signal?
+
+I examined this after seeing the abstentions. In spite of the
+availability answer, 198 replies made definite decisions on both
+sides, one on just one side and three on neither. The
+[diagnostic](side109.py) reads only those fields from the same
+sealed responses. It leaves the registered result above unchanged.
+
+| Ignoring availability, exploratory | Native | Enlarged |
+|---|---:|---:|
+| Printed, both sides correct of 16 | 13 | 10 |
+| Manuscript, both sides correct of 85 | 54 | 39 |
+| Correct / wrong / open sides of 170 | 123 / 45 / 2 | 103 / 62 / 5 |
+| Correct / wrong exclusive comparisons of 55 | 24 / 16 | 11 / 15 |
+| Any false difference on 17 equal pairs | 11 | 10 |
+
+For each of four printed letters the prompt is identical across
+its four sign patterns. Shuffle the four labels within each letter
+independently. Only 8 of 331,776 assignments match or beat 13 exact
+at native size and 144 match or beat ten enlarged. This strongly
+suggests that the answers respond to the image. The test is
+exploratory, on artificial controls.
+
+On the manuscript, enlargement gained nine complete readings and
+lost 24. Always guessing both present gets 39 complete readings but
+124 correct sides, one more side than the native diagnostic.
+At native size all 17 absent closing signs were called absent,
+including the six followed by a y. But 20 of 68 true closing signs
+were missed. All 16 wrong exclusive comparisons chose a side on
+which the letters actually agreed. The seven-tenths or better
+individual side score hides frequent false differences.
+
+Use the [next test](../115-qwen-vision/README.md) to check availability
+on genuine missing-image inputs. Keep these votes out of the edition.
+[Diagnostic counts](sides.json)
+
+```bash
+python -B -m unittest -q test_side109
+python -B score109.py "$RUN" | cmp - counts.json
+python -B side109.py "$RUN" | cmp - sides.json
+```
