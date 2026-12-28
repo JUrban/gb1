@@ -21,6 +21,7 @@ next to the formula, and reads as typed; not whether the writer meant one formul
 | `outcome.json` | for each place the two readings, the answer and what follows |
 | `check.json` | the formula score over the blocks with a held-back transcription, before and after, in sums |
 | `PROVENANCE.json` | model, cost, chain, departures, hashes |
+| `keyed_h101/` | a check with no reader made afterwards (H101): the same question where there is a key, the transcribed rows of 1929/30; two scripts and their sums |
 
 **Hidden controls**, dealt evenly to the two sittings, each sitting gated by itself (at most one of its
 ten answered wrongly).
@@ -67,6 +68,14 @@ each.
   the text twice (a check by program made after scoring, a departure from the registered rule on the
   cautious side; the rule alone gives 10 printed).  The eight at a row's edge fit what the edge audit of
   the photographs showed: line ends that the first reader's picture cut short.
+* **The same question where there is a key** (H101, `keyed_h101/`, no reader): on the transcribed rows of
+  1929/30 two blind formula readers typed 242 and 139 keyed formulas of four or more symbols.  At an end
+  they left ink off 13 and 10 times; where they have more than the key (8 places, the same for both) it is
+  a bracket the transcription lacks at seven and a conclusion typed as the lower part of a fraction at
+  one: no added ink at all.  Where the two differ and one typing is a run inside the other (13 places),
+  the key has the longer at 11, neither at 2, the shorter at 0.  The caution the keys support is the
+  boundary, where a reader places the ends without a mark: the 1927 draft has the shorter typing at 3 of
+  the 5 keyed end disputes of that notebook.
 * The one-sign differences are the uncertain ones: of six decided, two reach certainty 80.
 * No key reaches these places but the one; the reader is of the first reader's make; no reader of another
   make has looked.  Every answer is in the page files.

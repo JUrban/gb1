@@ -21637,3 +21637,56 @@ transcription or in rows a reader has decided.
 formulas were typed by an editor who decides where a formula ends by sense, which a blind reader cannot.
 Two blind readers at a mark are not a collator and a second reader, but they are the same two makes on
 the same hand.  Cost: none.
+
+## H101 result: against the transcription of 1929/30 a blind reader never typed ink that is not there at an end; at 13 end disputes the key has the longer typing at 11 and the shorter at none (28 Dec 2026, 23:10 UTC)
+
+No reader, no tokens.  Scripts and sums: `annotations/ms1927/arbiter_ink_h100/keyed_h101/`.
+
+*A1, each blind reader against the key* (242 keyed formulas of four or more symbols on transcribed rows;
+the second reader was given 139 of them, the rows on which the first differed anywhere).
+
+| | the same | the reader's is a run inside the key's | the key's is a run inside the reader's | otherwise different |
+|---|---|---|---|---|
+| first blind reader (Sonnet) | 191 | 13 | 8 | 30 |
+| second blind reader (Opus) | 89 | 10 | 8 | 32 |
+
+Expected: the reader's the shorter at 70 % or more of the differences at an end.  By the bare count it is
+13 of 21 and 10 of 18: **the expectation failed as written.**  Then I looked at the eight places where a
+reader has more than the key (development material: transcribed rows, no reserved page).  They are the
+same eight for both readers.  At seven the extra is one bracket that the transcription's formula lacks
+(a closing one at six, an opening one at one); at the eighth both readers type premise and conclusion as a
+fraction where the transcription underlines the premise and has the conclusion apart (page 63 row 5,
+already listed in that page's record as "another way of typing the same ink").  Seven are slips or
+typing habits of the key and the eighth is real ink divided otherwise; none is a reader putting in ink
+that is not there.  **So at an end a blind reader left ink off 13 and 10 times and put ink in that is not there 0 times,
+in 242 and 139 formulas.**
+*A2, the two readers against each other.*  Both typed and differ at 20 formulas; at 13 one typing is a run
+inside the other.  In all 13 the longer is the second reader's; **the key has the longer at 11, neither at
+2 (both nearer the longer), the shorter at 0.**  The longer has four or more signs more at 12 and more at
+the right end at 12.  Expected 10 to 25 disputes and the longer at 70 % or more: met.  A weakness of the
+design that I saw only on running it: the second reader got the rows on which the first differed from the
+key, so a dispute in which the first was right and the second wrong had less room to occur.  A1 answers
+it: on its 139 formulas the second reader, too, never typed past the key's end but for the key's own
+missing brackets.
+*B, the development blocks of 1927* (`keyed.py`, eight blocks): one end dispute, and the draft has
+another formula than both.  Nothing to learn.
+
+*By the rule* (the key has the longer at 80 % or more of 10 or more disputes: 11 of 13): **a default for
+end disputes that no reader has decided: print the longer, as doubtful, unless its extra run stands in the
+text already.**  Its scope tonight, by its own words:
+* 1927, long formulas: all 28 were before the reader of H100; none is touched.
+* 1927, short formulas (6 and 2 open at an end): **held back, a departure on the cautious side.**  The
+  notebook's own key reaches four short places of this kind and has the shorter at 2, the longer at 1 and
+  another formula at 1.  A rule learned from readers typing at a given mark does not overrule the nearer
+  key; here the two readers also choose where a formula begins and ends, which at a mark they do not.
+* The gap rows of 1929/30 and the 1934 manuscript: not counted yet.  The public records of the gap rows
+  hold the rendered tables only; the count of end disputes there, with what the third blind typing has at
+  each, is the next step with no reader, baseline first, registered by itself.
+
+*What H100 and H101 say together.*  On this hand, with these two makes of reader, a typing that stops
+short is the common fault at a formula's end and a typing that runs past the ink is rare: 0 in 381 keyed
+readings at marks; in H100, 23 of 25 for the longer by a reader's judgment with five absent runs all
+refused.  The one caution that the key supports is the boundary: where readers place the ends themselves,
+the longer typing can be the next thing taken in (two doubles of fifteen runs in H100; the three keyed
+places of 1927 where the draft has the shorter).  So the stage's order stays: argument, ink at the end in
+question, the doubles check, and the mark stays on what is printed second.

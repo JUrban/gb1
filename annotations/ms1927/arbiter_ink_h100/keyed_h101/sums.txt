@@ -1,0 +1,26 @@
+2 both typed, differently 20
+2 end disputes 13
+2 not an end dispute 7
+formulas of four or more symbols 242
+formulas the second reader was given 139
+2 end dispute, the longer is the second reader's | the key has neither 2
+2 end dispute, the longer is the second reader's | the key has the longer 11
+1 first blind reader | the key's is a run inside the reader's 8
+1 first blind reader | the reader's is a run inside the key's 13
+1 first blind reader | otherwise different 30
+1 first blind reader | same 191
+1 second blind reader | the key's is a run inside the reader's 8
+1 second blind reader | the reader's is a run inside the key's 10
+1 second blind reader | otherwise different 32
+1 second blind reader | same 89
+2 end dispute | the key has neither 2
+2 end dispute | the key has the longer 11
+2 end dispute, key has neither | nearer the longer 2
+2 end dispute, signs more | 2-3 1
+2 end dispute, signs more | 4+ 12
+2 end dispute, the longer has more at | both 1
+2 end dispute, the longer has more at | right 12
+first blind reader | extra run is one or two signs 9
+first blind reader | places 8
+second blind reader | extra run is one or two signs 9
+second blind reader | places 8
