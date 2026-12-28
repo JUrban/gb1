@@ -387,6 +387,11 @@
     "protocol": "paired development word edits with full and forecast-specific counts",
     "inference": false
   },
+  "argument-counts": {
+    "model": "frozen Qwen4 page-local formula and empty answers",
+    "protocol": "H91 formula controls and study 101 matched pairs with independent display replays",
+    "inference": false
+  },
   "sign-counts": {
     "model": "frozen Qwen4 single-letter classifications",
     "protocol": "per-side and whole-letter decisions and matched contrasts at two scales",
