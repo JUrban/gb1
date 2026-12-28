@@ -321,8 +321,10 @@ def pieces_of(par):
 def carry(old_de, old_en, new_de):
     """The English for a German text that differs from the translated one only at formulas and unread formula marks:
     a mark `¤` settled since (printed as a doubtful formula `[$…$ ?]`, or taken out; scripts/ms1927/marks.py), or a
-    formula in whose place another reading is now printed as doubtful (scripts/ms1927/arbiter.py).
-    -> (english, marks changed, formulas changed), or None if the German changed in any other way or the place in
+    formula in whose place another reading is now printed as doubtful (scripts/ms1927/arbiter.py), or a doubtful
+    formula `[$…$ ?]` that is now printed plain, the same formula (the two readers turned out to have typed the
+    same; scripts/ms1927/formula_check.py).
+    -> (english, marks changed, formulas changed, doubts taken off), or None if the German changed in any other way or the place in
     the English is not certain.  A formula or mark of the English is taken for the German one only if it stands once
     in the paragraph, or the formulas and marks stand in the same order in both languages and the same formula or
     mark does not stand again within two of them (two marks on either side of one formula could have changed
@@ -330,12 +332,13 @@ def carry(old_de, old_en, new_de):
     pd, pe, pn = C.paragraphs(old_de), C.paragraphs(old_en), C.paragraphs(new_de)
     if not len(pd) == len(pe) == len(pn):
         return None
-    out, marks, formulas = [], 0, 0
+    out, marks, formulas, cleared = [], 0, 0, 0
+    plain = lambda x: (re.fullmatch(r"\[(\$(?:\\.|[^\\$])*\$) ?\?\]", x) or [None, None])[1]      # the formula inside a doubtful one
     for d, e, g in zip(pd, pe, pn):
         if d == g:
             out.append(e); continue
         Td, Ad = pieces_of(d); Te, Ae = pieces_of(e)
-        slot = lambda x: r"\s*(¤|" + SETTLED + r"|)\s*" if x == "¤" else r"\s*(" + re.escape(x) + "|" + SETTLED + r")\s*"
+        slot = lambda x: r"\s*(¤|" + SETTLED + r"|)\s*" if x == "¤" else r"\s*(" + re.escape(x) + ("|" + re.escape(plain(x)) if plain(x) else "") + "|" + SETTLED + r")\s*"
         m = re.fullmatch(r"\s*" + "".join(re.escape(t.strip()) + (slot(Ad[k]) if k < len(Ad) else "") for k, t in enumerate(Td)) + r"\s*", g)
         if m is None or sorted(Ad) != sorted(Ae):
             return None
@@ -348,7 +351,8 @@ def carry(old_de, old_en, new_de):
                 j = k
             else:
                 return None
-            now[j] = m.group(k + 1); marks += x == "¤"; formulas += x != "¤"
+            now[j] = m.group(k + 1); off = x != "¤" and now[j] == plain(x)
+            marks += x == "¤"; cleared += off; formulas += x != "¤" and not off
         new = Te[0]
         for j, rest in enumerate(Te[1:]):
             if now[j] == "":                                                # the mark goes, with one of the blanks around it
@@ -358,7 +362,7 @@ def carry(old_de, old_en, new_de):
         if not changed or C.problems(g, new):
             return None
         out.append(new)
-    return ("\n\n".join(out), marks, formulas) if marks + formulas else None
+    return ("\n\n".join(out), marks, formulas, cleared) if marks + formulas + cleared else None
 
 
 def cmd_publish(a):
@@ -397,7 +401,7 @@ def cmd_publish(a):
                     stale.append(h["key"]); continue
                 done[h["key"]] = dict(english=got[0] if got else E[n], batch=tag + b, model=(runs.get(tag + b) or {}).get("model", a.model), **cur[h["key"]])
                 if got:
-                    done[h["key"]].update(carried=got[1], swapped=got[2], translated_sha=h["sha"])
+                    done[h["key"]].update(carried=got[1], swapped=got[2], cleared=got[3], translated_sha=h["sha"])
                 if tag:
                     done[h["key"]]["again"] = True
     stale = [k for k in stale if k not in done]
@@ -420,12 +424,13 @@ def cmd_publish(a):
                                        f"([the review]({os.path.relpath(rev_path, out)})); this page was {'' if x['key'] in sampled else 'not '}among them.")
             if x.get("again"):
                 said += "  **This page was translated anew after unread formula marks of its German were settled** (the page file says how)."
-            if x.get("carried") or x.get("swapped"):
-                c, w = x.get("carried", 0), x.get("swapped", 0)
+            if x.get("carried") or x.get("swapped") or x.get("cleared"):
+                c, w, o = x.get("carried", 0), x.get("swapped", 0), x.get("cleared", 0)
                 what = ([f"{c} unread formula mark{'s' if c != 1 else ''} of the German {'were' if c != 1 else 'was'} settled"] if c else []) + \
-                       ([f"at {w} formula{'s' if w != 1 else ''} of the German the second reading was printed in place of the first"] if w else [])
+                       ([f"at {w} formula{'s' if w != 1 else ''} of the German the second reading was printed in place of the first"] if w else []) + \
+                       ([f"{o} formula{'s' if o != 1 else ''} of the German {'are' if o != 1 else 'is'} no longer printed as doubtful (the two readers had typed the same formula)"] if o else [])
                 said += (f"  **After the translation {' and '.join(what)}** (the page file says how); the English was changed at "
-                         f"{'those places' if c + w != 1 else 'that place'} by program (`english.py`, `carry`) and was not translated anew.")
+                         f"{'those places' if c + w + o != 1 else 'that place'} by program (`english.py`, `carry`) and was not translated anew.")
             body = [f"# {x['title']}: English", "", " · ".join(nav), "", NOTE.format(back=f"{back}/{x['file']}", sha=x["sha"][:16], model=x["model"], review=said), "", en, ""]
             open(os.path.join(out, x["file"]), "w", encoding="utf-8").write("\n".join(body))
             f = C.feats(en)
@@ -449,7 +454,8 @@ def cmd_publish(a):
                     chain="gb1 chain v3 reading (see the parent folder), then translation step t1: one reader a batch of pages, text only, accepted by scripts/ms1927/english_check.py",
                     brief=BRIEF, guide=GUIDE, pages={x["key"]: dict(dict(file=x["file"], batch=x["batch"], model=x["model"], german_sha256=x["sha"]),
                                           **(dict(translated_german_sha256=x["translated_sha"], formula_marks_settled_since_by_program=x.get("carried", 0),
-                                                 **(dict(formulas_read_otherwise_since_by_program=x["swapped"]) if x.get("swapped") else {})) if x.get("carried") or x.get("swapped") else {})) for x in mine},
+                                                 **(dict(formulas_read_otherwise_since_by_program=x["swapped"]) if x.get("swapped") else {}),
+                                                 **(dict(formula_doubts_taken_off_since_by_program=x["cleared"]) if x.get("cleared") else {})) if x.get("carried") or x.get("swapped") or x.get("cleared") else {})) for x in mine},
                     runs={b: r for b, r in runs.items() if any(x["batch"] == b for x in mine)},
                     controls=score.get("controls"), **(dict(controls_of_pages_translated_anew=later) if later and any(x.get("again") for x in mine) else {}), not_translated=sorted(s["key"] for s in allp if s["key"] not in done),
                     review=dict(rev[0], run=runs.get("review"), pages_compared=sorted(sampled & {x["key"] for x in mine})) if rev else None)
@@ -478,8 +484,8 @@ def cmd_publish(a):
         open(os.path.join(HERE, "edition/ms1927/notebook_en.md"), "w", encoding="utf-8").write("\n".join(head + out))
         print(f"edition/ms1927/notebook_en.md: {len(main_s)} + {len(early)} pages")
     print(f"published {len(done)}; failed the check {len(failed)}; German changed since the packet {len(stale)}; "
-          f"carried over by program {sum(1 for x in done.values() if x.get('carried') or x.get('swapped'))} pages ({sum(x.get('carried', 0) for x in done.values())} marks settled, "
-          f"{sum(x.get('swapped', 0) for x in done.values())} formulas read otherwise)")
+          f"carried over by program {sum(1 for x in done.values() if x.get('carried') or x.get('swapped') or x.get('cleared'))} pages ({sum(x.get('carried', 0) for x in done.values())} marks settled, "
+          f"{sum(x.get('swapped', 0) for x in done.values())} formulas read otherwise, {sum(x.get('cleared', 0) for x in done.values())} doubts taken off)")
 
 
 # ---------------------------------------------------------------- review: a second reader compares English and German

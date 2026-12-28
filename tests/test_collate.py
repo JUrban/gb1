@@ -446,6 +446,22 @@ def test_the_second_reading_is_paired_with_the_first_row_by_row():
 
 
 
+def test_braces_that_print_nothing_do_not_make_two_readings_of_one_formula():
+    import formula_check as F
+    tok = lambda text, row, **kw: dict(dict(text=text, row=row, k=None, struck=False, cert=90), **kw)
+    first = [tok("$(x) A(x) \\to B \\vee C$", 1), tok("$\\overline{A} \\vee B$", 2), tok("$a_{n+1} = b$", 3)]
+    second = [tok("$(x) {A(x) \\to B} \\vee C$", 1), tok("$\\overline{A \\vee B}$", 2), tok("$a_n{+1} = b$", 3)]
+    cnt, _ = F.compare(first, second, "P")
+    assert first[0]["second"]["same"] and cnt["same, but for braces that print nothing"] == 1                 # a group that is no command's argument
+    assert not first[1]["second"]["same"] and not first[2]["second"]["same"]                                   # what a bar or an index reaches is ink
+    os.environ["GB_SAME_AS_PRINTED"] = "0"
+    try:
+        cnt, _ = F.compare(first, second, "P")
+        assert not first[0]["second"]["same"] and cnt["same, but for braces that print nothing"] == 0         # as the pages were built before
+    finally:
+        del os.environ["GB_SAME_AS_PRINTED"]
+
+
 def test_the_provenance_record_names_the_stages_each_page_went_through():
     import json, tempfile
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))

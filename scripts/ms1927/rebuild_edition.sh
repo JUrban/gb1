@@ -11,7 +11,7 @@ O=$1
 [ -e "$O" ] && { echo "$O exists"; exit 1; }
 mkdir -p "$O"
 export GB_NO_1927=1 HF_HOME=$PWD/.cache/hf HF_HUB_OFFLINE=1 OPENCV_FOR_THREADS_NUM=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 HIP_VISIBLE_DEVICES= CUDA_VISIBLE_DEVICES=
-NB="--neighbours"; [ "$2" = old ] && { export GB_COLLATE_MOVES=none GB_KEEP_BELOW_CUTOFF=0 GB_COLLATE_RULINGS=none; NB=""; }
+NB="--neighbours"; [ "$2" = old ] && { export GB_COLLATE_MOVES=none GB_KEEP_BELOW_CUTOFF=0 GB_COLLATE_RULINGS=none GB_SAME_AS_PRINTED=0; NB=""; }
 P="rocm-venv/bin/python -W ignore -B"; D=annotations/ms1927/collation; F=annotations/ms1927/formulas_second
 for n in 79 20; do
   $P scripts/ms1927/collate.py apply data/ms1927/N$n $(paste -sd, $D/n${n}_dirs.txt) --out $O/a$n --map $D/edition_map.json > $O/apply$n.log 2>&1 || { echo "apply $n failed"; tail -3 $O/apply$n.log; exit 1; }

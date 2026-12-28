@@ -24,13 +24,20 @@ import argparse, collections, json, os, re, sys
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
 import collate as C                                      # noqa: E402
-from formulas import fnorm, dist                         # noqa: E402
+from formulas import fnorm, fprinted, dist               # noqa: E402
 
 FORMULA = re.compile(r"^\$[^$]+\$$")
 
 
 def symbols(text):
     return tuple(fnorm(text) or ())
+
+
+def same_formula(a, b):
+    """Two typings of one piece of writing are the same formula: the same signs, also where one reader put braces
+    that print nothing (`{A \\to B} \\vee C` beside `A \\to B \\vee C`; formulas.fprinted).  GB_SAME_AS_PRINTED=0:
+    as until 28 Dec 2026, when such a pair counted as two readings and the formula was printed as doubtful."""
+    return symbols(a) == symbols(b) or (os.environ.get("GB_SAME_AS_PRINTED", "1") != "0" and fprinted(a) == fprinted(b))
 
 
 def length_class(n):
@@ -111,8 +118,9 @@ def compare(tokens, other, page, read=None, neighbours=False):
             if j is None:
                 tokens[idx]["second"] = dict(text=None, same=False); cnt[(k, "no formula there")] += 1
             else:
-                same = sym == B[key][j][1]
+                same = same_formula(A[key][i][2], B[key][j][2])
                 tokens[idx]["second"] = dict(text=B[key][j][2], same=same); cnt[(k, "same" if same else "different")] += 1
+                cnt["same, but for braces that print nothing"] += same and sym != B[key][j][1]
     # `neighbours`: writing between two rows is given to the one by one reader and to the other by the other: a
     # formula of four or more symbols for which the second reader has none in its row, and the same symbols, alone,
     # in the row above or below, is the same formula.  Shorter ones can agree by chance.  Not for a run whose
@@ -186,6 +194,7 @@ def main():
         print(f"   {k:5s} symbols: {s + d + n:4d} formulas of the collator; the second reader has the same {s}, another {d}, none {n}")
     print(f"   formulas only the second reader has: {tot['only the second reader']}")
     print(f"   of the same: typed by the second reader in the row above or below: {tot['same, one row apart']}")
+    print(f"   of the same: typed with braces that print nothing by one of the two: {tot['same, but for braces that print nothing']}")
     print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 
 

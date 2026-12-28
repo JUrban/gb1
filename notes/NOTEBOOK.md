@@ -20298,3 +20298,46 @@ a stroke before any candidate).
 readings, on development pages of 1929/30.
 
 Tests: 409 of 409.  Supplied files: 299 unchanged.
+
+## Braces that print nothing are no second reading: 7 doubt marks of the 1927 notebook come off by program (28 Dec 2026, 11:23 UTC)
+
+Step (c) of the list above, without a reader.  H92's table has 17 pairs that "differ only in brackets, commas
+or dots", all 17 answered `either`.  Counted by kind (sums): 4 differ in round brackets, which is ink; the
+other 13 differ only in braces `{ }`, which are typing.  A brace pair says something where it is the argument
+of a bar, an index or exponent sign or a command; a pair that follows an ordinary sign prints nothing:
+`{A \to B} \vee C` and `A \to B \vee C` are the same signs in the same places.  The comparison of the two
+readings (`fnorm`) kept every brace pair around more than one sign, rightly for the score against a
+transcription, wrongly for the question "did two readers read the same".
+
+*Change.*  `formulas.fprinted`: `fnorm` after dropping the brace pairs whose opening brace does not follow a
+bar, `^`, `_`, a closing brace or a command; nothing is dropped in a formula with a command of two arguments
+or one written between its arguments (`\frac`, `\over`, `\sqrt` …) or where a font switch stands first
+inside the pair.  `formula_check.same_formula` uses it where the second reading is compared with the first
+(`GB_SAME_AS_PRINTED=0` keeps the old comparison; `rebuild_edition.sh OUT old` sets it).  The score against
+a transcription is untouched.  Tests on made-up formulas: eight pairs that must be the same, thirteen that
+must stay apart (bar over one or two signs, index, exponent, fraction, underline, `\over`, root, font
+switch, round brackets, set braces).
+
+*Effect, counted before anything was copied.*
+- 1927, the 92 collated pages: of 1,013 pairs with two typed formulas, 841 were the same and stay the same;
+  of the 172 that differed, 8 are the same as printed (7 of four or more signs, 1 shorter), all on two pages
+  outside the held-back blocks (70 and 80).  **7 doubt marks come off** (87 long formulas with two readings
+  before, 80 now).  The letters and marks stages give the same logs; four files of the edition change
+  (two pages, `pages.json`, `text.md`).
+- 1927, the 18 earlier pages: 15 pairs listed as typed differently, none the same as printed: unchanged.
+- 1929/30: the third reading of the doubtful formulas (`data/gaps2930/G3`): none of the 37 that matched
+  neither earlier reading matches one as printed, and none of the 65 formulas the third reader typed
+  otherwise than the transcription is the same as printed.  The habit is one reader's on two pages; the
+  rule costs nothing elsewhere.
+- No key can check the seven (the held-back transcription does not reach those pages); the ground is that
+  the two typings print the same formula.
+
+*The English followed by program*: `english.py carry` now also takes a doubtful formula that is printed
+plain as the same formula (`[$…$ ?]` to `$…$`), found by the same rule as before (it stands once in the
+paragraph, or the order of formulas is the same in both languages); 2 pages, 7 places, no translation.
+Tests: one new for the comparison in `formula_check`, one for `fprinted`, one for `carry`.
+
+*For H92's record*: its packet asked 8 places where the two candidates print the same formula (answered
+`either`, as they should be).  The record stays as run.
+
+Counted after the rebuild: 119 places where two typed formulas differ (80 long, 39 short), 127 before (87, 40).  A second rebuild differs from the edition in 0 files.  Tests: 412 of 412.  Supplied files: 299 unchanged.

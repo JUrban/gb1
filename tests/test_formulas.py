@@ -49,3 +49,21 @@ def test_letter_command_leaves_outer_brace():
     assert fnorm(r"\overline{ \mathcal S }") == fnorm(r"\overline{\mathcal{S}}") == ["‾", "SCS"]
     assert fnorm(r"\overline{ \mathfrak A \lor \mathfrak B }") == ["‾", "{", "FRA", "∨", "FRB", "}"]
     assert fnorm(r"\mathfrak A}") == ["FRA", "}"] and fnorm(r"\mathfrak{A}}") == ["FRA", "}"]
+
+
+def test_braces_that_print_nothing_are_no_difference_between_two_typings():
+    from formulas import fprinted, fnorm
+    same = [("${A \\to B}$", "$A \\to B$"), ("$(x){A(x) \\to B}$", "$(x) A(x) \\to B$"), ("$A \\to {B \\vee C}$", "$A \\rightarrow B \\vee C$"),
+            ("$a_n{+1}$", "$a_n+1$"), ("$\\mathfrak{A}{(x)}$", "$\\mathfrak A(x)$"), ("${{A \\vee B}} \\to C$", "$A \\vee B \\to C$"),
+            ("$\\neg{A \\vee B}$", "$\\neg A \\vee B$"), ("$\\overline{A}{} \\vee B$", "$\\overline A \\vee B$")]
+    for a, b in same:
+        assert fprinted(a) == fprinted(b), (a, b)
+        assert fnorm(a) != fnorm(b) or a.count("{}"), (a, b)                # the strict comparison holds them apart
+    other = [("$\\overline{A \\vee B}$", "$\\overline{A} \\vee B$"), ("$a_{n+1}$", "$a_n+1$"), ("$a_{n}{+1}$", "$a_{n+1}$"), ("$x^{a+b}$", "$x^a+b$"),
+             ("$\\frac{a}{b+c}$", "$\\frac{a}{b}+c$"), ("$\\overline{A}{B \\vee C}$", "$\\overline{A B} \\vee C$"), ("$\\underline{ab}c$", "$\\underline{a}bc$"),
+             ("${a \\over b} + c$", "$a \\over b + c$"), ("$\\sqrt[3]{x+y}$", "$\\sqrt[3]x+y$"), ("${\\bf A} B$", "$\\bf A B$"),
+             ("$(A \\to B)$", "$A \\to B$"), ("$\\{A, B\\}$", "$A, B$"), ("$\\widetilde{ab}$", "$\\widetilde{a}b$")]
+    for a, b in other:
+        assert fprinted(a) != fprinted(b), (a, b)
+    for a in ["$\\overline{A \\vee B} \\to \\mathfrak{A}$", "$a_{n+1} \\leq b^{2}$", "$(x)(Ey) F(x,y)$", "$\\{a, b\\}$", "$A {$", "$\\frac{a}{b}$"]:
+        assert fprinted(a) == fnorm(a), a                                  # nothing to drop: the same list as the strict one

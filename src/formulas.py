@@ -56,12 +56,15 @@ def expand(tex, macros, rounds=4):
 
 def plain_letters(symbols):
     return [t[2:] if t[:2] in ("FR", "SC") and len(t) == 3 else t for t in symbols if t not in STYLES]
-def fnorm(tex):
+def _signs(tex):
     s = tex.replace("$", " ")
     for a, b in SYN:
         s = re.sub(a, b, s)
     toks = re.findall(r"FR[A-Za-z]|SC[A-Za-z]|\\[a-zA-Z]+|[^\s]", s)
-    toks = [t for t in toks if t not in (",", ".", ";", ":")]           # punctuation between formulas is the sentence's
+    return [t for t in toks if t not in (",", ".", ";", ":")]           # punctuation between formulas is the sentence's
+
+
+def _single(toks):
     # braces: a pair around a single symbol (or nothing) is typing; a pair around more is scope and stays
     while True:
         for i, t in enumerate(toks):
@@ -73,6 +76,50 @@ def fnorm(tex):
         else:
             break
     return toks
+
+
+def fnorm(tex):
+    return _single(_signs(tex))
+
+
+# commands whose reach is set by the braces around them or after them in a way the rule below does not follow
+REACH = re.compile(r"\\(?:frac|dfrac|tfrac|binom|stackrel|overset|underset|sqrt|substack|over|atop|above|choose|brace|brack)(?![a-zA-Z])")
+
+
+def fprinted(tex):
+    """`fnorm` of the formula as it prints: without the brace pairs that are the argument of nothing.
+
+    `{A \\to B} \\vee C` and `A \\to B \\vee C` print the same signs in the same places; the braces say something only
+    where they are the argument of a bar, an index or exponent sign or a command (`\\overline{A \\vee B}`,
+    `a_{n+1}`, `\\underline{ab}`), or the second argument of one (`\\frac{a}{b+c}`).  So a pair is dropped only if
+    the sign before its opening brace is an ordinary one (or there is none): not a bar, `^`, `_`, a closing brace
+    or anything that begins with a backslash; never in a formula with a command of two arguments or one written
+    between its arguments (`\\over`), and never where a font switch stands first inside the pair.
+
+    For comparing two typings of one piece of writing (scripts/ms1927/formula_check.py): two readers who typed the
+    same signs and grouped them differently for no command read the same formula.  The score against a
+    transcription keeps `fnorm`."""
+    toks = _signs(tex)
+    if not REACH.search(tex):
+        while True:
+            for i, t in enumerate(toks):
+                if t != "{" or (i and (toks[i - 1] in ("‾", "^", "_", "}") or toks[i - 1].startswith("\\"))):
+                    continue
+                if i + 1 < len(toks) and toks[i + 1] in STYLES + ("\\rm", "\\it", "\\sf", "\\tt"):
+                    continue
+                d, j = 0, None
+                for k in range(i, len(toks)):
+                    d += (toks[k] == "{") - (toks[k] == "}")
+                    if d == 0:
+                        j = k; break
+                if j is None:
+                    continue
+                del toks[j]; del toks[i]; break
+            else:
+                break
+    return _single(toks)
+
+
 def dist(a, b):
     prev = list(range(len(b) + 1))
     for i, x in enumerate(a, 1):
