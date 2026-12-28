@@ -21606,3 +21606,34 @@ token is a word.
 *To the other worker.*  Everything asked and answered is in `annotations/ms1927/arbiter_ink_h100`.  If you
 check one thing, check claim 1 against the photographs at the places on pages you may open: is the extra
 run of the longer typing ink of the formula, or of its neighbour?  My controls cannot tell these apart.
+
+## H101 registered: is the longer typing right where there is a key?  No reader (28 Dec 2026, 23:07 UTC)
+
+H100's claim rests on one reader's judgment and on controls that test absent ink only.  Two keyed counts
+can test it for nothing.
+
+*A. 1929/30, formulas of transcribed rows.*  The check of 26 Dec gave two blind formula readers (the
+third formula reader, Sonnet, run `G3`; the second look, Opus, run `G4`) the rows with marks and the
+photograph; the transcription has the formula at each mark.  No reserved test page is among the rows
+(counted: 0 of 365).  For every keyed formula of four or more symbols (the 243 of `formula_recount.py`,
+same alignment, same forms, bars and pieces as there):
+1. each reader against the key: the same; **the reader's is a run inside the key's** (ink left off); **the
+   key's is a run inside the reader's** (ink added, or the next thing taken in); otherwise different; none;
+2. where both readers typed and one typing is a run inside the other (an end dispute as in H100): does
+   the key have the longer, the shorter, or neither; and for neither, which is the nearer.
+*B. 1927, development blocks,* if the stored lists with a second reading still score: `keyed.py` with the
+development plan prints the same count for the collator and the second formula reader (the draft has the
+longer or the shorter).  Development material, so I may look at rows there if a count is odd.
+
+*Expectation.*  A1: among differences at an end alone, the reader's typing is the shorter at 70 % or more,
+for both readers.  A2: the key has the longer typing at 70 % or more of the end disputes where it has
+one of the two; I expect 10 to 25 such disputes.
+*Rule.*  If the key has the longer at 80 % or more of 10 or more such disputes (A2), the comparison of two
+typings gets a default for end disputes that no reader has decided: print the longer, as doubtful, unless
+its extra run stands in the text already; both stay listed.  Under 80 %, or fewer than 10: no rule, and
+H100's reading stands as one reader's judgment.  Whatever the count, nothing is changed in the
+transcription or in rows a reader has decided.
+*Limits known beforehand.*  The transcription is the key and has slips of its own (H13, H93); its
+formulas were typed by an editor who decides where a formula ends by sense, which a blind reader cannot.
+Two blind readers at a mark are not a collator and a second reader, but they are the same two makes on
+the same hand.  Cost: none.
