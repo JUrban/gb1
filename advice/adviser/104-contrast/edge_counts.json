@@ -1,0 +1,96 @@
+{
+  "affected": {
+    "argument_end": {
+      "drop_helps": 1,
+      "must_edit": 1,
+      "one_run_explains": 0,
+      "one_sign_explains": 0,
+      "same_sign": 0
+    },
+    "ink_end": {
+      "drop_helps": 0,
+      "kept": 1,
+      "one_run_explains": 0,
+      "one_sign_explains": 0,
+      "same_sign": 0
+    },
+    "other_ink_end": {
+      "drop_helps": 0,
+      "fixed_edge": 1,
+      "one_run_explains": 0,
+      "one_sign_explains": 0,
+      "same_sign": 1
+    },
+    "paired": {
+      "equal_length": 0,
+      "fixed_both": 0,
+      "longer_proposal": 1,
+      "must_edit_interior": 0,
+      "n": 1,
+      "one_run_either": 0,
+      "shorter_proposal": 0,
+      "single_edit": 0,
+      "swaps_first_letter": 0,
+      "wraps_final_letter": 1
+    }
+  },
+  "controls": {
+    "left": {
+      "drop_helps": 0,
+      "fixed_edge": 4,
+      "one_run_explains": 0,
+      "one_sign_explains": 0,
+      "same_sign": 4
+    },
+    "right": {
+      "drop_helps": 3,
+      "kept": 1,
+      "must_edit": 3,
+      "one_run_explains": 4,
+      "one_sign_explains": 0,
+      "same_sign": 0
+    },
+    "totals": {
+      "equal_length": 0,
+      "fixed_both": 0,
+      "longer_proposal": 1,
+      "must_edit_interior": 3,
+      "n": 4,
+      "one_run_either": 4,
+      "shorter_proposal": 3,
+      "single_edit": 0,
+      "swaps_first_letter": 0,
+      "wraps_final_letter": 0
+    }
+  },
+  "real": {
+    "left": {
+      "drop_helps": 0,
+      "fixed_edge": 2,
+      "must_edit": 1,
+      "one_run_explains": 0,
+      "one_sign_explains": 0,
+      "same_sign": 2
+    },
+    "right": {
+      "drop_helps": 0,
+      "fixed_edge": 1,
+      "kept": 2,
+      "one_run_explains": 0,
+      "one_sign_explains": 0,
+      "same_sign": 1
+    },
+    "totals": {
+      "equal_length": 1,
+      "fixed_both": 0,
+      "longer_proposal": 2,
+      "must_edit_interior": 0,
+      "n": 3,
+      "one_run_either": 0,
+      "shorter_proposal": 0,
+      "single_edit": 1,
+      "swaps_first_letter": 1,
+      "wraps_final_letter": 2
+    }
+  }
+}

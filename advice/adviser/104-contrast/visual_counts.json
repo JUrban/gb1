@@ -1,0 +1,269 @@
+{
+  "classes": {
+    "both": {
+      "letters": 5,
+      "n": 49,
+      "pages": 7,
+      "photos": 6,
+      "rows": 19
+    },
+    "none": {
+      "letters": 24,
+      "n": 125,
+      "pages": 16,
+      "photos": 14,
+      "rows": 34
+    },
+    "one": {
+      "letters": 12,
+      "n": 95,
+      "pages": 14,
+      "photos": 11,
+      "rows": 33
+    }
+  },
+  "grid": {
+    "displaced/opus/centre": {
+      "at_point": 1,
+      "n": 9,
+      "ties": 0,
+      "votes": 9
+    },
+    "displaced/opus/sides": {
+      "at_point": 1,
+      "n": 9,
+      "ties": 0,
+      "votes": 3
+    },
+    "displaced/sonnet/centre": {
+      "at_point": 1,
+      "n": 9,
+      "ties": 0,
+      "votes": 9
+    },
+    "displaced/sonnet/sides": {
+      "at_point": 0,
+      "n": 9,
+      "ties": 0,
+      "votes": 1
+    },
+    "other/opus/centre": {
+      "at_point": 1,
+      "n": 9,
+      "ties": 0,
+      "votes": 8
+    },
+    "other/opus/sides": {
+      "at_point": 0,
+      "n": 9,
+      "ties": 0,
+      "votes": 0
+    },
+    "other/sonnet/centre": {
+      "at_point": 1,
+      "n": 9,
+      "ties": 0,
+      "votes": 9
+    },
+    "other/sonnet/sides": {
+      "at_point": 0,
+      "n": 9,
+      "ties": 0,
+      "votes": 0
+    }
+  },
+  "held_photo": {
+    "centre": {
+      "agreement": {
+        "balanced_accuracy": 0.724,
+        "both_n": 31,
+        "both_votes": 29,
+        "none_n": 124,
+        "none_votes": 51,
+        "one_n": 75,
+        "one_votes": 46,
+        "ties": 0
+      },
+      "all": {
+        "balanced_accuracy": 0.7182,
+        "both_n": 49,
+        "both_votes": 47,
+        "none_n": 125,
+        "none_votes": 52,
+        "one_n": 95,
+        "one_votes": 63,
+        "ties": 0
+      },
+      "hand": {
+        "balanced_accuracy": 0.5714,
+        "both_n": 18,
+        "both_votes": 18,
+        "none_n": 1,
+        "none_votes": 1,
+        "one_n": 20,
+        "one_votes": 17,
+        "ties": 0
+      }
+    },
+    "centre/same_letter": {
+      "agreement": {
+        "balanced_accuracy": 0.8122,
+        "both_n": 29,
+        "both_skipped": 2,
+        "both_votes": 22,
+        "none_n": 44,
+        "none_skipped": 80,
+        "none_votes": 5,
+        "one_n": 38,
+        "one_skipped": 37,
+        "one_votes": 6,
+        "ties": 0
+      },
+      "all": {
+        "balanced_accuracy": 0.7993,
+        "both_n": 47,
+        "both_skipped": 2,
+        "both_votes": 40,
+        "none_n": 45,
+        "none_skipped": 80,
+        "none_votes": 6,
+        "one_n": 58,
+        "one_skipped": 37,
+        "one_votes": 20,
+        "ties": 0
+      },
+      "hand": {
+        "balanced_accuracy": 0.6429,
+        "both_n": 18,
+        "both_votes": 18,
+        "none_n": 1,
+        "none_votes": 1,
+        "one_n": 20,
+        "one_votes": 14,
+        "ties": 0
+      },
+      "unrestricted_on_same_subset": {
+        "balanced_accuracy": 0.665,
+        "both_n": 47,
+        "both_skipped": 2,
+        "both_votes": 47,
+        "none_n": 45,
+        "none_skipped": 80,
+        "none_votes": 22,
+        "one_n": 58,
+        "one_skipped": 37,
+        "one_votes": 47,
+        "ties": 0
+      }
+    },
+    "sides": {
+      "agreement": {
+        "balanced_accuracy": 0.8659,
+        "both_n": 31,
+        "both_votes": 23,
+        "none_n": 124,
+        "none_votes": 0,
+        "one_n": 75,
+        "one_votes": 2,
+        "ties": 0
+      },
+      "all": {
+        "balanced_accuracy": 0.882,
+        "both_n": 49,
+        "both_votes": 41,
+        "none_n": 125,
+        "none_votes": 1,
+        "one_n": 95,
+        "one_votes": 15,
+        "ties": 0
+      },
+      "hand": {
+        "balanced_accuracy": 0.6667,
+        "both_n": 18,
+        "both_votes": 18,
+        "none_n": 1,
+        "none_votes": 1,
+        "one_n": 20,
+        "one_votes": 13,
+        "ties": 0
+      }
+    },
+    "sides/same_letter": {
+      "agreement": {
+        "balanced_accuracy": 0.7847,
+        "both_n": 29,
+        "both_skipped": 2,
+        "both_votes": 25,
+        "none_n": 44,
+        "none_skipped": 80,
+        "none_votes": 3,
+        "one_n": 38,
+        "one_skipped": 37,
+        "one_votes": 21,
+        "ties": 0
+      },
+      "all": {
+        "balanced_accuracy": 0.7439,
+        "both_n": 47,
+        "both_skipped": 2,
+        "both_votes": 43,
+        "none_n": 45,
+        "none_skipped": 80,
+        "none_votes": 4,
+        "one_n": 58,
+        "one_skipped": 37,
+        "one_votes": 40,
+        "ties": 0
+      },
+      "hand": {
+        "balanced_accuracy": 0.5238,
+        "both_n": 18,
+        "both_votes": 18,
+        "none_n": 1,
+        "none_votes": 1,
+        "one_n": 20,
+        "one_votes": 19,
+        "ties": 0
+      },
+      "unrestricted_on_same_subset": {
+        "balanced_accuracy": 0.8585,
+        "both_n": 47,
+        "both_skipped": 2,
+        "both_votes": 41,
+        "none_n": 45,
+        "none_skipped": 80,
+        "none_votes": 1,
+        "one_n": 58,
+        "one_skipped": 37,
+        "one_votes": 15,
+        "ties": 0
+      }
+    }
+  },
+  "held_photo_grid": {
+    "both": {
+      "always": 5,
+      "centre_yes": 41,
+      "mixed": 39,
+      "never": 5
+    },
+    "none": {
+      "centre_yes": 1,
+      "mixed": 2,
+      "never": 123
+    },
+    "one": {
+      "always": 2,
+      "centre_yes": 15,
+      "mixed": 32,
+      "never": 61
+    }
+  },
+  "total": {
+    "letters": 24,
+    "n": 269,
+    "pages": 21,
+    "photos": 17,
+    "rows": 61
+  }
+}

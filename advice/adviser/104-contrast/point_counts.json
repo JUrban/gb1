@@ -1,0 +1,160 @@
+{
+  "inventory": {
+    "agreement": {
+      "centres": 265,
+      "rows": 55,
+      "targets": 161
+    },
+    "hand": {
+      "centres": 39,
+      "rows": 7,
+      "targets": 25
+    }
+  },
+  "scores": {
+    "local/agreement": {
+      "fix": 38,
+      "harm": 9,
+      "median_x_order": 37.5,
+      "median_x_structure": 18.4,
+      "n": 161,
+      "order": 66,
+      "structure": 95
+    },
+    "local/agreement/one_formula": {
+      "fix": 31,
+      "harm": 9,
+      "median_x_order": 27.0,
+      "median_x_structure": 15.67,
+      "n": 139,
+      "order": 65,
+      "structure": 87
+    },
+    "local/hand": {
+      "fix": 16,
+      "harm": 1,
+      "median_x_order": 62.0,
+      "median_x_structure": 14.42,
+      "n": 25,
+      "order": 4,
+      "structure": 19
+    },
+    "local/hand/one_formula": {
+      "fix": 16,
+      "harm": 1,
+      "median_x_order": 62.0,
+      "median_x_structure": 14.42,
+      "n": 25,
+      "order": 4,
+      "structure": 19
+    },
+    "local/opus": {
+      "fix": 15,
+      "harm": 1,
+      "median_x_order": 67.0,
+      "median_x_structure": 12.0,
+      "n": 25,
+      "order": 4,
+      "structure": 18
+    },
+    "local/opus/one_formula": {
+      "fix": 15,
+      "harm": 1,
+      "median_x_order": 67.0,
+      "median_x_structure": 12.0,
+      "n": 25,
+      "order": 4,
+      "structure": 18
+    },
+    "local/sonnet": {
+      "fix": 16,
+      "harm": 1,
+      "median_x_order": 67.0,
+      "median_x_structure": 13.33,
+      "n": 25,
+      "order": 3,
+      "structure": 18
+    },
+    "local/sonnet/one_formula": {
+      "fix": 16,
+      "harm": 1,
+      "median_x_order": 67.0,
+      "median_x_structure": 13.33,
+      "n": 25,
+      "order": 3,
+      "structure": 18
+    },
+    "outer/agreement": {
+      "fix": 38,
+      "harm": 10,
+      "median_x_order": 62.2,
+      "median_x_structure": 36.2,
+      "n": 161,
+      "order": 28,
+      "structure": 56
+    },
+    "outer/agreement/one_formula": {
+      "fix": 28,
+      "harm": 5,
+      "median_x_order": 57.0,
+      "median_x_structure": 32.46,
+      "n": 115,
+      "order": 22,
+      "structure": 45
+    },
+    "outer/hand": {
+      "fix": 9,
+      "harm": 4,
+      "median_x_order": 62.0,
+      "median_x_structure": 45.76,
+      "n": 25,
+      "order": 7,
+      "structure": 12
+    },
+    "outer/hand/one_formula": {
+      "fix": 9,
+      "harm": 4,
+      "median_x_order": 62.0,
+      "median_x_structure": 45.76,
+      "n": 25,
+      "order": 7,
+      "structure": 12
+    },
+    "outer/opus": {
+      "fix": 9,
+      "harm": 6,
+      "median_x_order": 59.5,
+      "median_x_structure": 42.17,
+      "n": 25,
+      "order": 7,
+      "structure": 10
+    },
+    "outer/opus/one_formula": {
+      "fix": 9,
+      "harm": 6,
+      "median_x_order": 59.5,
+      "median_x_structure": 42.17,
+      "n": 25,
+      "order": 7,
+      "structure": 10
+    },
+    "outer/sonnet": {
+      "fix": 9,
+      "harm": 5,
+      "median_x_order": 59.5,
+      "median_x_structure": 42.17,
+      "n": 25,
+      "order": 6,
+      "structure": 10
+    },
+    "outer/sonnet/one_formula": {
+      "fix": 9,
+      "harm": 5,
+      "median_x_order": 59.5,
+      "median_x_structure": 42.17,
+      "n": 25,
+      "order": 6,
+      "structure": 10
+    }
+  }
+}
