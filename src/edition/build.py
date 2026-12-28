@@ -313,6 +313,12 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
     if mr and mr["f"]:
         L.append("Machine translation of the machine proposals above. Words of class U are left out as `⟨…⟩`; "
                  "`[word?]` renders a doubtful reading. This is only as good as the proposal it translates.\n")
+        later = {k: v for k, v in (mr.get("f_by") or {}).items() if k}
+        if later:
+            n, rest = sum(later.values()), (mr.get("f_by") or {}).get(None, 0)
+            L.append(f"{n} of the {n + rest} rows with words were translated by " + ", ".join(f"`{k}`" for k in sorted(later)) + " from the rows as printed in block E, "
+                     "word by word under the brief of the notebooks (`config/translate_reading.md`; a program accepted the page: every formula and mark as in the German; "
+                     "`reports/gaps2930.md`)" + (f"; the other {rest} carr{'ies' if rest == 1 else 'y'} the older English" if rest else "") + ".\n")
         L += mr["f"] + [""]
     # ---------------- G
     L.append("## G. Evidence and confidence log\n")

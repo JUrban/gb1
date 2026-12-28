@@ -345,6 +345,37 @@ def english(path=None):
     return {(int(r["page"]), int(r["line"])): r.get("english", "") for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="\t") if r.get("english")}
 
 
+_ROWS_EN = None
+
+
+def rows_english(path=None):
+    """{(page, line): (hash of the row's German as printed, English, translator)} from
+    transcription/machine_rows_english.tsv: a later translation of the machine-read rows as block E prints them
+    (scripts/english2930.py)."""
+    global _ROWS_EN
+    if _ROWS_EN is None or path:
+        import csv
+        p = path or f"{ROOT}/transcription/machine_rows_english.tsv"
+        got = {}
+        if os.path.exists(p):
+            got = {(int(r["page"]), int(r["line"])): (r["german_sha"], r["english"], r["by"]) for r in csv.DictReader(open(p, encoding="utf-8"), delimiter="\t")}
+        if path:
+            return got
+        _ROWS_EN = got
+    return _ROWS_EN
+
+
+def row_english(page, lid, german, older, own=False, table=None):
+    """(English of a machine-read row, its translator or None for the older route).  The later translation is used
+    only while the row's German is the text that was translated (the hash of the row as printed), and never in
+    place of English the second pass made for the row itself."""
+    import hashlib
+    got = (rows_english() if table is None else table).get((page, lid))
+    if got and not own and got[0] == hashlib.sha256(german.encode("utf-8")).hexdigest()[:16]:
+        return got[1], got[2]
+    return older, None
+
+
 def second_pass(page: int, sub: str):
     """annotations/gaps2930/pNNN.json (scripts/gaps2930.py publish): the rows without a transcription after the
     chain's second pass against the photograph (formulas typed by two readers), or None.  The file names the reading
@@ -566,7 +597,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
     lines, model = got
     cal = calibration()
     D, E, Fb, G = {}, [], [], []
-    props, emptied = {}, {}
+    props, emptied, f_by = {}, {}, {}
     sp = second_pass(page, sub)
     sp_rows = sp["rows"] if sp else {}
     for lid in sorted(set(lines) | set(sp_rows)):
@@ -579,8 +610,9 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
             E.append(f"- l{lid:02d}: {r['text']}")
             pr = proposal(lines[lid], cal, page) if kinds[lid] == "U" and lid in lines else None
             t = second_pass_english(r, (en or {}).get((page, lid)), pr["text"] if pr else None)
+            t, by = row_english(page, lid, r["text"], t, own=bool(r.get("english")))
             if t:
-                Fb.append(f"- l{lid:02d}: {t}")
+                Fb.append(f"- l{lid:02d}: {t}"); f_by[by] = f_by.get(by, 0) + (1 if by or not (r["kind"] == "F" or r.get("formulas_only")) else 0)
             if pr is not None:
                 props[lid] = pr                    # the word table of block G shows the reading before the second pass
             continue
@@ -598,9 +630,9 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         props[lid] = pr
         D[lid] = [f"  \n  <sub>machine proposal (not part of the transcription): {pr['text']}</sub>"]
         E.append(f"- l{lid:02d}: {pr['text']}")
-        t = (en or {}).get((page, lid))
+        t, by = row_english(page, lid, pr["text"], (en or {}).get((page, lid)))
         if t:
-            Fb.append(f"- l{lid:02d}: {t}")
+            Fb.append(f"- l{lid:02d}: {t}"); f_by[by] = f_by.get(by, 0) + 1
     if props:
         G.append("**Machine proposals for untranscribed lines.** Reading of the ink by the recogniser (`reports/recogniser.md`), "
                  "ranked with a lexicon and a language model. p = calibrated probability that the word is right "
@@ -728,6 +760,6 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         G += ["| row | transcription | both readers | sorted as | what was seen |", "|---|---|---|---|---|"]
         G += [f"| l{d['row']:02d} | `{cell(' '.join(d['transcription'].split()))}` | {cell(d['second'])} | {d['kind']} | {cell(d['seen'])}"
               f"{'' if d.get('looked_at') else ' (from the typed formula alone; the photograph was not looked at)'} |" for d in sorted(tf, key=lambda d: d["row"])] + [""]
-    return dict(d=D, e=E, f=Fb, g=G, n_prop=len(props), props=props, model=model,
+    return dict(d=D, e=E, f=Fb, g=G, f_by=f_by, n_prop=len(props), props=props, model=model,
                 second_pass=dict(rows=sum(r["formulas"] > 0 for r in sp_rows.values()), formulas=sum(r["formulas"] for r in sp_rows.values()),
                                  doubtful=sum(r["doubtful_formulas"] for r in sp_rows.values())) if sp else None)

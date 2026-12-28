@@ -20984,3 +20984,40 @@ bracket lost at the cut".  So no reader round follows from H96; it would repeat 
 *Left, and not a difference of reading* (no rule now): a ruled line that one reader typed as an underline
 (page 44, three formulas), a formula running over two rows that the readers cut at different places (pages
 78, 104), a label behind a colon that one reader typed inside the formula (page 35 row 11).
+
+## H97 registered: the English of the machine-read rows of 1929/30 by the translator of the notebooks (28 Dec 2026, 16:12 UTC)
+
+*Why.*  Open since H87 (b).  The rows of the lecture that have no transcription and carry a machine reading
+are the only English in the three editions still made by the local model (chrF 0.82 to 0.88 on the control
+pages, against 0.90 to 0.97 for the translator of the two notebooks), and it is the manuscript the handoff
+is about.  *Baseline, printed before anything else:* put through the notebooks' acceptance check as if it
+were a translator's file, the English these rows print today passes on **45 of 77 pages** (rows with a
+changed formula 33, with a lost or added mark 76, one row far too long).
+
+*Design.*  `scripts/english2930.py sources` (new, tests) takes the rows as block E of the built pages
+prints them: rows with at least one word, not the six test pages, not the 37 rows whose English the second
+pass made itself: **562 rows on 77 pages, 31,188 characters**, one row a paragraph, the raised question
+mark of a word taken off (the older English never had it).  `english.py packet` as in H85 to H87: two
+batches (38 and 39 pages), brief `config/translate_reading.md` as it stands, and the same controls: pages
+30, 53, 89 and 118 of the lecture once as transcribed (chrF against the reviewed English) and once with
+five glossary words taken out (must come back as holes), the two of a page never in one batch.
+**Two Sonnet translators (claude-sonnet-5-6), one after the other.  Cost stated beforehand: about 165,000
+tokens** (H87: 80,000 to 85,000 a batch of this size).
+*Into the pages* (new in `src/edition/machine.py`, `row_english`; a full build without the new table
+changes no file): a row's new English is printed only while the row's German is the text that was
+translated (hash of the row as printed); otherwise the older English stands.  The page says how many of
+its rows carry which.
+
+*Expected.*  Pages accepted by the program 73 or more of 77; chrF on the four plain controls 0.90 to 0.95;
+planted words supplied 0 of 20; about 165,000 tokens.
+*Rule.*  The rows of the accepted pages are published if (a) at most 1 of the 20 planted words is supplied,
+(b) every plain control is at least 0.03 above the local model on that page (0.83, 0.83, 0.82, 0.88) and
+(c) 70 or more pages are accepted.  A page the program does not accept keeps the older English.  If (a) or
+(b) fails nothing is published.  One correction round is allowed for a batch's failing pages only if the
+translator stopped before running the check; otherwise failures stand.
+*Also reported, by program:* English words per German word by row for both Englishes (rows over 2.0, as a
+sign of added words), and the rows that are the same in both.  I read a sample of 20 rows drawn by seed
+(no test page is in the packet) and say what I see; I do not read the rest.
+*Limits known beforehand.*  A row is a fragment and stays one; the translator sees the machine-read rows
+of a page in order, not the transcribed rows between them.  chrF is measured on transcribed pages, not on
+fragments.  No reviewer round is registered.
