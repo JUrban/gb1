@@ -1,0 +1,173 @@
+{
+  "lengths1927": {
+    "equal": {
+      "n": 3,
+      "nearest": [
+        1,
+        0,
+        2
+      ],
+      "run": [
+        1,
+        0,
+        2
+      ]
+    },
+    "longer": {
+      "n": 14,
+      "nearest": [
+        3,
+        10,
+        1
+      ],
+      "run": [
+        3,
+        7,
+        4
+      ]
+    },
+    "nearest_distant_shorter_longer_pass": [
+      15.64,
+      7.7,
+      2.67
+    ],
+    "run_distant_shorter_longer_pass": [
+      0.88,
+      0.58,
+      24.54
+    ],
+    "shorter": {
+      "n": 12,
+      "nearest": [
+        11,
+        1,
+        0
+      ],
+      "run": [
+        4,
+        1,
+        7
+      ]
+    }
+  },
+  "lengths2930_real": {
+    "equal": {
+      "n": 8,
+      "nearest": [
+        1,
+        3,
+        4
+      ],
+      "run": [
+        3,
+        4,
+        1
+      ]
+    },
+    "longer": {
+      "n": 2,
+      "nearest": [
+        1,
+        0,
+        1
+      ],
+      "run": [
+        0,
+        0,
+        2
+      ]
+    },
+    "nearest_distant_shorter_longer_pass": [
+      3.84,
+      2.45,
+      0.71
+    ],
+    "run_distant_shorter_longer_pass": [
+      0.52,
+      0.32,
+      6.16
+    ],
+    "shorter": {
+      "n": 5,
+      "nearest": [
+        1,
+        4,
+        0
+      ],
+      "run": [
+        0,
+        2,
+        3
+      ]
+    }
+  },
+  "loci": {
+    "ambiguous": {
+      "argument": {
+        "tie": 4
+      },
+      "nearest": [
+        1,
+        3,
+        0
+      ],
+      "questions": 4,
+      "run": [
+        0,
+        2,
+        2
+      ]
+    },
+    "gap_inside": {
+      "argument": {
+        "first": 2,
+        "tie": 6
+      },
+      "nearest": [
+        2,
+        5,
+        1
+      ],
+      "questions": 8,
+      "run": [
+        2,
+        4,
+        2
+      ]
+    },
+    "several_edits": {
+      "argument": {
+        "first": 4,
+        "tie": 10
+      },
+      "nearest": [
+        11,
+        3,
+        0
+      ],
+      "questions": 14,
+      "run": [
+        5,
+        2,
+        7
+      ]
+    },
+    "substitution_inside": {
+      "argument": {
+        "first": 2,
+        "tie": 1
+      },
+      "nearest": [
+        1,
+        0,
+        2
+      ],
+      "questions": 3,
+      "run": [
+        1,
+        0,
+        2
+      ]
+    }
+  }
+}

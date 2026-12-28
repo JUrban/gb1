@@ -1,0 +1,130 @@
+{
+  "after_group_expansion": {
+    "signs": {
+      "argument": {
+        "first": 8,
+        "tie": 15
+      },
+      "focus": {
+        "ambiguous": 1,
+        "gap_inside": 5,
+        "several_edits": 15,
+        "substitution_inside": 2
+      },
+      "free_end_one_edit": 8,
+      "leaves": 19,
+      "lengths": {
+        "equal": 3,
+        "first_longer": 7,
+        "second_longer": 13
+      },
+      "nearest_expanded": {
+        "first": 15,
+        "second": 5,
+        "tie": 3
+      },
+      "nearest_original": {
+        "first": 15,
+        "second": 5,
+        "tie": 3
+      },
+      "ordinary_one_edit": 6,
+      "places": 23,
+      "runs_expanded": {
+        "first": 8,
+        "second": 3,
+        "tie": 12
+      },
+      "runs_original": {
+        "first": 8,
+        "second": 3,
+        "tie": 12
+      }
+    },
+    "style": {
+      "argument": {
+        "tie": 6
+      },
+      "focus": {
+        "several_edits": 6
+      },
+      "free_end_one_edit": 0,
+      "leaves": 1,
+      "lengths": {
+        "equal": 6
+      },
+      "nearest_expanded": {
+        "second": 4,
+        "tie": 2
+      },
+      "nearest_original": {
+        "second": 6
+      },
+      "ordinary_one_edit": 0,
+      "places": 6,
+      "runs_expanded": {
+        "second": 6
+      },
+      "runs_original": {
+        "second": 5,
+        "tie": 1
+      }
+    }
+  },
+  "audit": {
+    "capital_contrasts": 6,
+    "changed_kind": 6,
+    "changed_long_signs": 7,
+    "changed_raw_pairs": 7,
+    "context_formulas_changed": 0,
+    "display_pairs_changed": 7,
+    "group_count": 7,
+    "lowercase_contrasts": 12,
+    "post_brace_pairs": 119,
+    "spurious_prefixes": 7
+  },
+  "distinct_group_bodies": 1,
+  "h93": {
+    "counts": {
+      "contexts": 0,
+      "groups": 5,
+      "nearest_changes_on_scored": 0,
+      "pairs": 3,
+      "run_changes_on_scored": 0
+    },
+    "updated": {
+      "made": {
+        "nearest": [
+          10,
+          2,
+          3
+        ],
+        "run": [
+          10,
+          3,
+          2
+        ]
+      },
+      "readers": {
+        "nearest": [
+          3,
+          7,
+          5
+        ],
+        "run": [
+          3,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "nearest_changed": 2,
+  "reclassified_rows": 6,
+  "runs_changed": 1,
+  "using_printed_containment": {
+    "ends": 1,
+    "signs": 22,
+    "style": 6
+  }
+}
