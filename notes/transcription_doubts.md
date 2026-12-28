@@ -775,3 +775,24 @@ ink has three signs where the typing has one letter.  Both agree with what reade
 the mathematics and the photograph (ledger c07 L83: a brace of three lines; L85: `(A → C) → ((B → C) → (A ∨ B →
 C))`, where the second capital also differs from the typing).  Neither locator knew a letter or was asked
 about content.
+
+*Places at the cut edge of the page picture, typed by two readers who saw the page built wider (H89).*  Each
+reader alone, with the row's band from the page rebuilt 130 pixels wider and the typed row without its end;
+no neighbouring rows, no argument (`annotations/edges/h89/`).  Listed, nothing applied.
+
+| page | row | transcription | what the readers typed | note |
+|---|---|---|---|---|
+| 120 | 17 | `vollst. Ind. $(Y)$ für alle $X$` | both a closing square bracket **]** after the last sign (85 and 80), followed by a drawn line | the bracket that row 16 opens (`$(EY)[$`) is closed nowhere in the transcription |
+| 89 | 13 | `Element vorkommt.` | both a closing round bracket **)** at the right edge (80 and 55) | agrees with the observation in the first table of this file (89, 13: a remark in brackets at the right, not transcribed) |
+| 125 | 4 | `$b$ gehört zu der Kette von $a$` followed by the mark for formulas left out | the line of ink goes on after the last word with two outlines and a formula; both typed its end as a closing bracket and a colon (60 and 65) | found because a hidden control built on this row failed; the piece is in no layer of the edition (our rows 5 to 7 are the formulas of the lines below) |
+
+Not listed as a doubt: page 100 row 15, where one reader saw a closing bracket struck through (65) and the
+other a brace (30); row 16 ends in the bracket.
+
+*An ending on page 108, rows 13 and 14 (the other worker's notes 93 to 95).*  Both rows have the shape *von
+A - Dinge oder von B - Dinge sein*, and the edition prints *Dinge* at all four places.  The other worker
+grouped the outlines with their addresses hidden: the two after B share a further low hump with the one
+indexed *Dingen* of page 123 row 4, the two after A go with the *Dinge* of row 12; position on the line does
+not explain it.  Our first reading had *Dinge … Dingen* in row 13 and the second pass levelled it.  *Dinge …
+Dingen* stands as a live alternative in both rows; whether the stroke is the ending is open, and nothing is
+changed (no endings stage: H21, H22).

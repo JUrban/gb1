@@ -1,0 +1,6 @@
+item	verdict	answer	reason
+e08	right	$\overline{IV}.$	page 29 row 4 ends in the Roman numeral IV; the reader typed the numeral with its serif bar and the full stop: the row's end.  The judge compared the letters `iv` of a word with signs of a formula
+e20	right	$):$	page 56 row 19 ends `in (9)):`, typed outside a formula; the judge as registered compared only letters and digits outside formulas and could not see a bracket there (repaired after the first reader's answers were seen)
+e46	built wrongly	$)$	page 120 row 16: the transcriber's row runs over two lines of ink; the mark stands before the end of the first line, which ends in the bracket both readers typed, not in the row's last sign
+e53	built wrongly	$):$	page 125 row 4: the line of ink goes on after the transcriber's last word with two outlines and a formula (the transcription has its mark for formulas left out there); the mark stands in that formula, and both readers typed its end
+e24	built wrongly	shorthand	page 69 rows 18 and 19 stand on one line: beyond the mark set after the end of row 18 stands row 19, which both readers called shorthand

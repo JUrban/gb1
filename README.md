@@ -296,8 +296,13 @@ Working notes with every experiment, dead end and decision are in
   marked by eye, and more at the sides, which nobody had looked at: ends of formulas cut at the right edge,
   and lines of a left leaf that run across the fold.  Flagged: 70 edges on 54 of 119 pages of 1929/30, 29
   edges on 27 of 117 page pictures of the 1927 notebook, 59 edges on 45 of 63 of 1934.  Every reading here
-  was made from the cut pages; for the two notebooks, where there is no transcription, the ends of those
-  lines are simply missing.  A pass over the flagged edges is the next step.
+  was made from the cut pages.  A first pass of two readers over the 37 flagged side edges of 1929/30 (H89,
+  `annotations/edges/h89/`, 0.2 million tokens) found that the cut had cost our rows nothing there: at all
+  12 cut ends of second-pass rows where both typed a sign, both typed the end we have.  Against the
+  transcription it found a closing bracket at two row ends and one piece of a line that no layer has
+  (`notes/transcription_doubts.md`).  Both readers got all 15 sound hidden controls; 3 of 18 controls were
+  built on rows whose typed text and line of ink do not match, which is a finding of its own.  Top and bottom
+  edges, and the two notebooks, are not done.
 
 ## Ground rules of the edition
 

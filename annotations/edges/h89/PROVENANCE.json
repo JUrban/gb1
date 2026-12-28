@@ -1,0 +1,47 @@
+{
+ "registered_and_reported": "H89",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "22e90904",
+ "harness": "Claude Code sub-agents, one folder each, one after the other, no network, no programs",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 98513,
+   "tool_calls": 63
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 103708,
+   "tool_calls": 63
+  }
+ },
+ "tokens_in_all": 202221,
+ "pipeline": "scripts/edge_audit.py scan (which edges) -> scripts/edge_pass.py packet (pictures of the page built 130 pixels wider, hidden controls) -> two readers, each alone -> scripts/edge_pass.py score, publish",
+ "brief": "config/edge_pass.md",
+ "readers_had": "the brief, the sheet of the hand's notation, and for each of 55 rows one picture (the row's band from the wider page, reduced to 1000 pixels, and the place at the old edge enlarged twice, the old edge as two red ticks) with the typed row without its last 40 in a hundred pieces; no neighbouring rows, no ledger, no argument",
+ "rows": {
+  "asked": 55,
+  "flagged_side_edges": 37,
+  "of_them_on_transcribed_rows": 12,
+  "of_them_on_second_pass_rows": 25,
+  "hidden_controls": 18,
+  "of_them_mark_before_the_rows_end": 12,
+  "of_them_mark_after_it": 6,
+  "page_number_edges_without_a_typed_row_left_out": 3,
+  "controls_built_wrongly": 3
+ },
+ "departures": [
+  "overview pictures reduced from 1500 to 1000 pixels after registration, before any reader opened the packet (the items were checked to be the registered ones)",
+  "the judge was repaired after the first reader's answers were seen: brackets and numerals typed outside a formula are compared, the braces that group what a bar covers are not, the edition's brackets of doubt are not; score.json holds the repaired judge's numbers, the notebook both",
+  "the readers cost 202,221 tokens against 160,000 stated"
+ ],
+ "pictures": "not in Git (data/edge_pass/h89 on the machine that made them)",
+ "files": {
+  "items.tsv": "b39cc2cddabc94717e835724b2fd4ee388f556c752e41040c356fbed294cfd46",
+  "rows.md": "e3bed7485798bdc7ecfce0e199f3721bbc67a5036de8e3afeaf41a0b495bc5c4",
+  "opus/answers.tsv": "33e75cf331b56e4969591e0ff7a0727187f954aceedbd070d061dc28ae356cf3",
+  "sonnet/answers.tsv": "67b685d5db2c88b46ce07afc7f6a09118b98ef931da2fa33ba54187ff556e839",
+  "score.json": "88673dfaad24d0e6ece08a3c5bd1a1f02c284b79d4e3fb18fc881ceb0896fd50",
+  "overrules.tsv": "1b7ba121ef752ed47288c5fd1232f8b5a2b7ff3cf44d0735e48043969f493f50"
+ }
+}

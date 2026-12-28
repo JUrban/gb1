@@ -1,0 +1,55 @@
+e01	$)$	row	92	closing bracket crossing the old edge
+e02	shorthand	row	85	tail of the last shorthand word runs past the edge
+e03	nothing	-	95	bare paper beyond the period
+e04	nothing	facing page	85	ink left of the fold is the end of a row of the other leaf
+e05	$))$	row	85	two closing brackets at the edge
+e06	nothing	facing page	90	ink left of the fold belongs to the other leaf
+e07	nothing	facing page	55	sign with a hook under it, cut off by the overlying leaf edge
+e08	$\overline{IV}.$	row	65	overlined roman numeral with period, overline crosses the edge
+e09	nothing	-	95	bare paper beyond the mark
+e10	$))))))$	row	40	crowded fan of closing bracket strokes at the paper edge; count uncertain
+e11	nothing	other row	80	only ink of the row above reaches the mark
+e12	$C$	row	65	last letter, its top hook reaches the edge
+e13	nothing	facing page	75	underlined shorthand left of the fold, other leaf
+e14	nothing	other sheet	60	short dash on the strip beyond the page
+e15	nothing	number	70	page number with arc
+e16	$\overline{\mathfrak{B}}$	row	88	barred German letter crossing the edge
+e17	nothing	-	92	bare paper
+e18	$\}$	row	70	closing brace at the edge
+e19	nothing	number	65	page number with arc
+e20	$):$	row	80	closing bracket and colon
+e21	nothing	facing page	85	shorthand left of the fold, other leaf
+e22	$)$	row	85	closing bracket at the paper edge
+e23	$)$	row	88	closing bracket crossing the edge
+e24	shorthand	row	88	shorthand word beyond the edge
+e25	nothing	other row	65	only the slanting formula of the row above comes near the mark
+e26	nothing	facing page	88	slanting formula left of the fold, other leaf
+e27	$)$	row	55	closing bracket of the right-hand column formula
+e28	$c)$	row	80	last argument and closing bracket
+e29	nothing	facing page	60	large curved stroke left of the fold
+e30	$)$	row	65	outer closing bracket beyond the edge
+e31	$)$	row	55	closing bracket after the last word
+e32	$))$	row	65	two closing brackets at the edge
+e33	nothing	other row	65	row ends before the mark; the word crossing above is another row
+e34	$\mathfrak{B}.$	row	72	German letter and period
+e35	$)$	row	88	closing bracket after the dots
+e36	nothing	facing page	90	bracket and brace left of the fold, other leaf
+e37	$\}$	row	30	bracket-like stroke with scribbled cross strokes at the edge
+e38	nothing	-	95	bare paper
+e39	$y)$	row	80	last argument and closing bracket
+e40	nothing	facing page	90	bracket left of the fold, other leaf
+e41	$]$	row	75	closing square bracket
+e42	$\}$	row	78	closing brace
+e43	shorthand	row	90	end of the shorthand word
+e44	$]$	row	85	closing square bracket
+e45	$0)$	row	78	argument and closing bracket
+e46	$)$	row	50	closing bracket under the long overline, which runs past the edge
+e47	$]$	row	80	closing square bracket, followed by a drawn line
+e48	shorthand	row	88	end of shorthand word and colon
+e49	nothing	facing page	88	ink left of the fold, other leaf
+e50	$]$	row	85	closing square bracket
+e51	$)$	row	72	closing bracket
+e52	$))$	row	60	two closing brackets under the end of the overline
+e53	$):$	row	65	closing bracket and colon
+e54	nothing	facing page	90	barred formula end left of the fold, other leaf
+e55	shorthand	row	90	end of shorthand word

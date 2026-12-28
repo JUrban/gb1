@@ -1,0 +1,59 @@
+item	page	row	side	kind	source	edge	by_eye	mark_x	typed_row
+e01	14	16	right	edge	second pass	gutter	writing	1985	auch $(A \to D) \& (B \to D) \& (C \to D) \to (A \vee B \vee C \to D)$
+e04	15	15	left	edge	second pass	gutter	writing	0	$(A \to B) \to (\overline{B} \to \overline{A})$
+e02	15	5	right	edge	second pass	outer	writing	1991	$\varphi(f, w, f) = \beta$ koeffizientenbestimmung(?). es bleiben in der
+-	21	0	right	edge	-	-	number	-	no typed row at the place
+e05	22	9	right	edge	expert	gutter	writing	1985	$(A \rightarrow  B)  \rightarrow  ((A  \rightarrow  C) \rightarrow  (A  \rightarrow  B \& C))$ $(B  \rightarrow  A)  \rightarrow  ((C  \rightarrow  A)  \rightarrow  (B\lor C  \rightarrow  A))$
+e06	23	9	left	edge	expert	gutter	writing	0	und so weiter. Aber es soll nur nach rechts geklammert werden. Bedeutung!
+e07	28	11	left	edge	second pass	outer	writing	0	$((A \to B) \to C) \to (\overline{A} \to C)$
+-	29	0	right	edge	-	-	number	-	no typed row at the place
+e10	35	12	right	edge	second pass	outer	writing	1962	[$B \to (C \to (D \to S))$?] $\mathfrak{P}_2$ $A \to (B \to (C \to (D \to (E \to (F \to (U \to V))))))$
+e11	47	14	right	edge	second pass	outer	writing	1959	haben(?) und der zweite ebenfalls(?) eine solche(?), eine entsprechende Beziehung zwischen $A$ und $B$ zu gewinnen.
+e12	48	11	right	edge	second pass	gutter	writing	2002	$M \to P$ setzen wir in der zweiten $P$ für $A$ und $S$ für $B$, so
+e13	49	29	left	edge	second pass	gutter	writing	0	$\overline{+(S \& P)}$ $+(M \& S)$ $+(M \& P)$ $+(M \& \overline{P})$
+e14	51	2	right	edge	second pass	outer	number	1988	$M \to P$ $-(M \& \overline{P})$
+e15	54	0	left	edge	expert	outer	number	0	5) Für die Negation: Weglassen doppelter Negation. Ersetzungsregel bei Anwendung
+e18	55	11	right	edge	second pass	outer	writing	1971	$\to \{Zw(a,b,c) \to (Zw(a,b,d) \vee Zw(d,b,c))\}$
+e19	56	0	left	edge	expert	outer	number	0	Es ist zu beweisen:
+e21	61	11	left	edge	second pass	gutter	writing	0	$(Ex)(\mathfrak{A}(x) \& \mathfrak{C}(x))$
+e22	61	15	right	edge	second pass	outer	writing	1967	der Kettenschluss liefert(?): $\mathfrak{A}(a) \& \mathfrak{C}(a) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x))$
+e23	69	5	right	edge	second pass	outer	writing	1958	$A(a,b) \vee \overline{A(a,b)}$ (Einsetzung in $A \vee \overline{A}$)
+e25	72	23	right	edge	second pass	gutter	writing	1970	$(x) A(x) \to A(a)$ $(Ex) A(x) \& B \to (Ex)(A(x) \& B)$
+e26	73	17	left	edge	second pass	gutter	writing	0	$\sim (\mathfrak{A}(a) \& (z) \mathfrak{B}(b,z) \& \mathfrak{C})$
+e27	75	11	right	edge	second pass	outer	writing	1958	$A(a) \to (Ex) A(x)$ $\overline{(x)} \overline{\overline{A(x)}} \to (Ex) \overline{A(x)}$
+e29	80	18	left	edge	second pass	outer	writing	0	$(Ez)\alpha(r,s,z)$ wird aus $(x)(y)(Ez)\alpha(x,y,z)$ erhalten.
+e30	83	8	right	edge	second pass	outer	writing	1985	$((y)A(1,y) \vee (y)A(2,y)) \to ((Ex)A(x,1) \& (Ex)A(x,2))$
+e31	89	13	right	edge	expert	outer	writing	1977	Element vorkommt.
+e32	96	10	right	edge	second pass	gutter	writing	1968	[$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\mathfrak{B}(\dots w) \& \overline{A(\dots)}) \vee A(x,u_1,v_1))$?]
+e36	97	18	left	edge	expert	gutter	writing	0	auf die Form bringen.
+e35	97	11	right	edge	expert	outer	writing	1984	Erleds? Allzeichen. Entsprechend „Erledigung“ der Seinszeichen. Bestandteil $(Ex)(\overline{A(x)}\,\&\dots )$
+e37	100	15	right	edge	expert	gutter	writing	1971	einstelligen Prädikatenkalküls identische Formel des einstelligen Prädikatenkalküls sogar ableitbar ist.
+e40	101	6	left	edge	expert	gutter	writing	0	$A(x,x),A(y,y), B(x,x),B(y,y)$ usw beibehält.
+e41	101	14	right	edge	second pass	outer	writing	1979	$[(Ex)(Ey)(A(x) \& A(y) \& x \neq y) \to (z) A(z)]$
+e42	105	18	right	edge	second pass	outer	writing	1965	$\& (u)(u \varepsilon x \to (Ev)(Ey) \Phi(u, v, y) \& y \varepsilon b)\}$
+e44	117	16	right	edge	expert	outer	writing	1986	Wir bekommen $Z(a) \sim (X)[X(0)\,\&\, (x)(y)(X(x)\,\&\, Sq(x,y)  \rightarrow  X(y))  \rightarrow  X(a)]$
+-	120	0	left	edge	-	-	number	-	no typed row at the place
+e47	120	17	right	edge	expert	outer	writing	1962	vollst. Ind. $(Y)$ für alle $X$
+e49	121	5	left	edge	second pass	outer	writing	0	~~$(X)(EY)[(x)(y)(X(x,y) \to Y(x,y)) \& Trans(Y)]$~~
+e50	121	11	right	edge	second pass	outer	writing	2002	[$(EY)[(x)(Ey) Y(x,y) \& (x)(y)(z)(Y(x,y) \& Y(x,z) \to y = z)]$?]
+e51	123	16	right	edge	expert	outer	writing	1965	$ \mathfrak U  \mathfrak m  \mathfrak k  \mathfrak e  \mathfrak i  \mathfrak n  \mathfrak d _{x,y}A(x,y) \sim  \mathfrak E  \mathfrak i  \mathfrak n  \mathfrak d _{x,y}A(x,y)\,\&\, \mathfrak E  \mathfrak i  \mathfrak n  \mathfrak d _{x,y}A(y,x)$
+e52	124	5	right	edge	second pass	gutter	writing	2008	$\& (x)(y)(x = y \vee A(x,y) \vee A(y,x))$
+e54	125	6	left	edge	second pass	gutter	writing	0	$\sim (X)\{X(a) \& (u)(v)(X(u) \& A(u,v) \to X(v))$
+e46	120	16	right	cut	expert	-	-	1585	Abzählbarkeit: $(EY)[$ Umk. eind. $(Y)\,\&\,(Ex)(y)\overline{Y(y,x)}\,\&\,(x)(Ey)Y(x,y) \,\&$
+e28	80	3	right	cut	expert	-	-	1475	Beziehung $a + b = c$. $\alpha(a,b,c)$
+e16	54	6	right	cut	expert	-	-	1295	Ersetzbarkeit von $ \mathfrak A  \sim  \mathfrak B $ durch $\overline{ \mathfrak A } \sim \overline{ \mathfrak B }$
+e39	101	2	right	cut	expert	-	-	1468	Bemerkung: Wenn eine Formel $(Ex)(y) \mathfrak A (x,y)$
+e53	125	4	right	cut	expert	-	-	1511	$b$ gehört zu der Kette von $a$
+e34	97	8	right	cut	expert	-	-	1628	$(x)( \mathfrak A (x)\,\&\, \mathfrak B )$ ist überführt wie in $(x) \mathfrak A (x)\,\&\, \mathfrak B $
+e45	117	17	right	cut	expert	-	-	921	Nun kann man ableiten $Z(0)$
+e08	29	4	right	cut	expert	-	-	1480	von den übrigen Formeln I, II, III, IV
+e55	125	10	right	cut	expert	-	-	1056	Anzahlen als Eigenschaften von Prädikate
+e43	117	8	right	cut	expert	-	-	1049	Nur noch Axiom der vollständigen Induktion
+e20	56	19	right	cut	expert	-	-	1083	Nunmehr erhalten wir (durch Vertauschung von $c$ und $d$ in (9)):
+e48	120	18	right	cut	expert	-	-	1461	Äquivalenz zweier Mengen, alle Formeln für die zugehörige Prädikate.
+e03	15	11	right	nothing	expert	-	-	1484	Entsprechendes Dual für disjunktive Normalform.
+e24	69	18	right	nothing	expert	-	-	1468	Ebenso für die Seinszeichen. Bemerkung über die Dualität!
+e17	55	3	right	nothing	expert	-	-	1636	$Zw(a,b,c)$: „$b$?? zwischen $a$ und $c$“.
+e38	100	16	right	nothing	expert	-	-	933	Aber mit noch einfachere Überlegung.)
+e09	35	4	right	nothing	expert	-	-	1150	evidente Implikationsformel das. Beispiel.
+e33	97	7	right	nothing	expert	-	-	1737	der hinter den Seinszeichen in disjunktive Normalform gebracht werden.

@@ -1,0 +1,158 @@
+{
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "answered": 55,
+   "of": 55,
+   "cut_right": 9,
+   "cut": 12,
+   "cut_formula_right": 5,
+   "cut_formula": 7,
+   "nothing_right": 5,
+   "nothing": 6,
+   "edges": {
+    "the row's end as typed": 19,
+    "not the row's end as typed": 11,
+    "nothing": 2,
+    "shorthand": 5
+   },
+   "edges_by_source": {
+    "expert": {
+     "the row's end as typed": 5,
+     "not the row's end as typed": 7
+    },
+    "second pass": {
+     "the row's end as typed": 14,
+     "not the row's end as typed": 4,
+     "nothing": 2,
+     "shorthand": 5
+    }
+   },
+   "belongs": {
+    "row": 21,
+    "facing page": 10,
+    "other row": 3,
+    "other sheet": 1,
+    "number": 2
+   },
+   "by_eye": {
+    "cut_right": 10,
+    "cut": 12,
+    "nothing_right": 5,
+    "nothing": 6,
+    "sound_cut_right": 10,
+    "sound_cut": 10,
+    "sound_nothing_right": 5,
+    "sound_nothing": 5,
+    "built_wrongly_same_answer_as_named": 3
+   }
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "answered": 55,
+   "of": 55,
+   "cut_right": 9,
+   "cut": 12,
+   "cut_formula_right": 5,
+   "cut_formula": 7,
+   "nothing_right": 5,
+   "nothing": 6,
+   "edges": {
+    "the row's end as typed": 16,
+    "nothing": 16,
+    "shorthand": 1,
+    "not the row's end as typed": 4
+   },
+   "edges_by_source": {
+    "expert": {
+     "the row's end as typed": 4,
+     "nothing": 5,
+     "not the row's end as typed": 3
+    },
+    "second pass": {
+     "the row's end as typed": 12,
+     "nothing": 11,
+     "shorthand": 1,
+     "not the row's end as typed": 1
+    }
+   },
+   "belongs": {
+    "row": 21,
+    "facing page": 11,
+    "other row": 2,
+    "other sheet": 1,
+    "number": 2
+   },
+   "by_eye": {
+    "cut_right": 10,
+    "cut": 12,
+    "nothing_right": 5,
+    "nothing": 6,
+    "sound_cut_right": 10,
+    "sound_cut": 10,
+    "sound_nothing_right": 5,
+    "sound_nothing": 5,
+    "built_wrongly_same_answer_as_named": 3
+   }
+  }
+ },
+ "edges": {
+  "asked": 37,
+  "both_alike": 16,
+  "alike_by_outcome": {
+   "the row's end as typed": 13,
+   "nothing": 1,
+   "not the row's end as typed": 2
+  },
+  "alike_by_eye": {
+   "number": 0,
+   "writing": 16
+  },
+  "by_eye_number_called_so": {
+   "opus": 2,
+   "sonnet": 2
+  },
+  "by_eye_number": 3
+ },
+ "edges_by_side": {
+  "right": {
+   "asked": 24,
+   "both_typed": 19,
+   "both_the_rows_end_as_typed": 16,
+   "of_them_by_source": {
+    "expert": 4,
+    "second pass": 12
+   },
+   "both_typed_the_same_and_not_the_rows_end": [
+    "p089 l13",
+    "p120 l17"
+   ],
+   "whose_alike": 23,
+   "whose": {
+    "row": 20,
+    "other row": 2,
+    "facing page": 0,
+    "number": 0,
+    "other sheet": 1
+   }
+  },
+  "left": {
+   "asked": 13,
+   "both_typed": 0,
+   "both_the_rows_end_as_typed": 0,
+   "of_them_by_source": {
+    "expert": 0,
+    "second pass": 0
+   },
+   "both_typed_the_same_and_not_the_rows_end": [],
+   "whose_alike": 12,
+   "whose": {
+    "row": 0,
+    "other row": 0,
+    "facing page": 10,
+    "number": 2,
+    "other sheet": 0
+   }
+  }
+ }
+}

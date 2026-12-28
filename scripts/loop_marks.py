@@ -130,9 +130,22 @@ in the last column what stands there.
 """
 
 
-def page_rows(page, rows_by_page):
+def first_reading(page, cache={}):
+    """{row: text} of the rows of a page that the edition prints with the first reading (block E, machine proposals)."""
+    if not cache:
+        import csv
+        cache[0] = {}
+        for r in csv.DictReader(open(f"{HERE}/transcription/machine_readings.tsv", encoding="utf-8"), delimiter="\t"):
+            cache.setdefault(int(r["page"]), {})[int(r["line"])] = clean(r["proposal"])
+    return cache.get(page, {})
+
+
+def page_rows(page, rows_by_page, first=True):
     """{row: text} of a page as it is typed: rows of the second pass as the edition prints them, rows with a
-    transcription in the transcriber's words with the formulas typed."""
+    transcription in the transcriber's words with the formulas typed, and (first) the other rows as the first
+    reading has them.  Without these a reader of a row lacks neighbours that the edition prints: 224 of 595
+    first-reading rows on 61 pages, among them the words that name the operation at page 106 row 15 (the other
+    worker's note 85)."""
     sys.path[:0] = [f"{HERE}/scripts/ms1927", f"{HERE}/scripts", f"{HERE}/src", HERE]
     import alignfmt, gaps2930
     from formulas import macros_of
@@ -150,6 +163,9 @@ def page_rows(page, rows_by_page):
         for m in json.load(open(f, encoding="utf-8"))["marks"]:
             if m["page"] == page and m.get("printed") and m.get("old") in (None, "¤") and out.get(m["row"], "").count("¤") == 1:
                 out[m["row"]] = re.sub(r"¤(\(\?\))?", lambda _: m["printed"], out[m["row"]])
+    if first and page not in RESERVED:
+        for r, t in first_reading(page).items():
+            out.setdefault(r, t)
     return out
 
 
@@ -293,22 +309,79 @@ def cmd_score(a):
         if pl:
             print(f"{n}: formula taken out, typed as the edition has it: {len(right) - len(plr)} of {len(ctl) - len(pl)}; mark where nothing stands, answered nothing: {len(plr)} of {len(pl)}")
         print(f"{n}: answers {len(ans[n])} of {len(places)}; hidden controls typed as the edition has them: {len(right)} of {len(ctl)}; typed {kinds.count('typed')}, nothing {kinds.count('nothing')}, cannot read {kinds.count('cannot read')}")
+    inks = {}
     for x in places:
         if x["kind"] != "asked":
             continue
         got = {n: ans[n].get(x["name"], ("", "", "")) for n in readers}; nn = {n: norm(v[0]) if v[0] else None for n, v in got.items()}
         typed = [v for v in nn.values() if isinstance(v, tuple) and v]; lp = dict(reading=x["loop"]) if x.get("loop") else loop.get((x["page"], x["row"]))
+        spots = [place_of(v[2]) for v in got.values()]
+        if x["page"] not in inks:
+            inks[x["page"]] = page_ink(x["page"])
         row = dict(name=x["name"], answers={n: dict(answer=v[0], certainty=v[1]) for n, v in got.items()},
+                   same_place=same_place(spots[0], spots[1], inks[x["page"]]) if len(spots) == 2 else None,
                    readers_alike=len(typed) == len(readers) and len(set(typed)) == 1, loop=lp["reading"] if lp else None,
                    as_the_loop=sorted(n for n, v in nn.items() if lp and v == norm(lp["reading"])))
         score["asked"].append(row)
         print(f"{x['name']}: " + "; ".join(f"{n} {v[0] or '-'} ({v[1] or '-'})" for n, v in got.items()) + f" | alike: {'yes' if row['readers_alike'] else 'no'}"
+              + ("" if row["same_place"] is not False else " | NOT AT THE SAME INK")
               + (f" | the row has {x['old']}" if x.get("old") else "")
               + (f" | loop {lp['reading']}: as the loop {', '.join(row['as_the_loop']) or 'none'}" if lp else " | no loop reading"))
     json.dump(score, open(f"{a.dest}/score.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 
 MODELS = {"opus": "claude-opus-5-6", "sonnet": "claude-sonnet-5-6"}
+
+
+def place_of(note):
+    """The place a reader names at the head of a note, `(x, y)` with numbers or ranges `a-b`: (x0, y0, x1, y1), or None."""
+    m = re.match(r"\s*\(\s*(\d{1,4})(?:\s*[-–]\s*(\d{1,4}))?\s*,\s*(\d{1,4})(?:\s*[-–]\s*(\d{1,4}))?", note or "")
+    if not m:
+        return None
+    x0, x1, y0, y1 = int(m.group(1)), int(m.group(2) or m.group(1)), int(m.group(3)), int(m.group(4) or m.group(3))
+    return (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+
+
+def ink_at(mask_stats, box, reach=30):
+    """The piece of ink a place lies on: the label of the connected piece nearest to the middle of the place, within
+    `reach` pixels of it; None if there is none.  mask_stats = (labels, stats) of the page's ink."""
+    import numpy as np
+    lab, st = mask_stats
+    cx, cy = (box[0] + box[2]) // 2, (box[1] + box[3]) // 2
+    y0, y1, x0, x1 = max(0, cy - reach), min(lab.shape[0], cy + reach + 1), max(0, cx - reach), min(lab.shape[1], cx + reach + 1)
+    win = lab[y0:y1, x0:x1]
+    ys, xs = np.nonzero(win)
+    if not len(ys):
+        return None
+    k = int(np.argmin((ys + y0 - cy) ** 2 + (xs + x0 - cx) ** 2))
+    return int(win[ys[k], xs[k]])
+
+
+def same_place(a, b, mask_stats=None, pad=40):
+    """Do two readers' places name the same ink?  True if the places, each widened by `pad`, meet, or (with the
+    page's ink) both lie on one piece of ink; False if neither; None if a place is not given.  Two answers are two
+    readings of one sign only if this holds: at page 67 row 1 the readers of H84 typed two letters at two signs 125
+    pixels apart, and the second was the next word (the other worker's note 86)."""
+    if a is None or b is None:
+        return None
+    if a[0] - pad <= b[2] + pad and b[0] - pad <= a[2] + pad and a[1] - pad <= b[3] + pad and b[1] - pad <= a[3] + pad:
+        return True
+    if mask_stats is not None:
+        ia, ib = ink_at(mask_stats, a), ink_at(mask_stats, b)
+        return ia is not None and ia == ib
+    return False
+
+
+def page_ink(page):
+    """(labels, stats) of the connected pieces of ink of a page of 1929/30, or None without the page picture."""
+    path = f"{HERE}/data/pages/p{page:03d}.png"
+    if not os.path.exists(path):
+        return None
+    import cv2
+    sys.path[:0] = [f"{HERE}/src", HERE]
+    from ink import darkness, ink_mask
+    n, lab, st, _ = cv2.connectedComponentsWithStats(ink_mask(darkness(cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB))), connectivity=8)
+    return lab, st
 
 
 def within(run, seq):
@@ -342,7 +415,7 @@ def decide(answers, loop, near, counting):
     return "the mark stays", None, "the two readers did not type the same"
 
 
-def decide2(answers, loop, now, near, counting):
+def decide2(answers, loop, now, near, counting, same_ink=None):
     """The rule of the round in which the readers also had the typed rows above and below (H84).  now: what the row
     prints at the place, or None for an unread mark; loop: what a reader of the scholar loop read there, `-` if that
     reader found nothing of the row's own, None if there is no proposal.  -> (decision, printed or None, why);
@@ -364,6 +437,9 @@ def decide2(answers, loop, now, near, counting):
             return "printed as doubtful", f"[{text}?]", "one of the two readers typed what the reader of the loop read"
         if now is not None and alike and next(iter(typed.values())) == norm(now):
             return stays, None, "both readers typed what the row has"
+        if same_ink is False:
+            return stays, None, ("one of the two readers typed what the reader of the loop read, but the two did not look at the same ink: "
+                                 "to be asked again with the place given") if same else "the two readers did not look at the same ink: to be asked again with the place given"
         return stays, None, "one of the two readers typed what the reader of the loop read" if same else "neither reader typed what the reader of the loop read"
     if nothing:
         return "taken out", "", "both readers found nothing of the row's own at the mark"
@@ -372,6 +448,8 @@ def decide2(answers, loop, now, near, counting):
         if len(run) >= 4 and any(within(run, seq) for seq in near):
             return stays, None, "both readers typed a formula that the edition already has in this row or in the row above or below"
         return "printed as doubtful", f"[{answers[sorted(counting)[0]].strip()}?]", "both readers typed it; no reader who had the argument has read this mark"
+    if same_ink is False:
+        return stays, None, "the two readers did not look at the same ink: to be asked again with the place given"
     return stays, None, "the two readers did not answer the same"
 
 

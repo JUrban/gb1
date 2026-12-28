@@ -19749,3 +19749,94 @@ second-pass row as we typed it, that is a doubt against our row, listed and not 
 closing brackets above all).  The three page numbers called so by both.  The left edges of right leaves at
 the fold called the facing page's.
 About 80,000 tokens a reader, 0.16 million in all.
+
+## H89 result: the readers read the cut ends; on 1929/30 the cut had cost our rows nothing; three places found against the transcription (28 Dec 2026, 01:36 UTC)
+
+*Run.*  Opus, then Sonnet, each alone, one after the other: 98,513 and 103,708 tokens, 202,221 in all
+(stated: 160,000), 63 tool calls each, tool logs clean (`outside paths: none`).  Both answered all 55 rows.
+Tables without pictures: `annotations/edges/h89/` (`items.tsv`, `rows.md`, the two `answers.tsv`,
+`overrules.tsv`, `score.json`, `PROVENANCE.json`).
+
+*Departures.*  (1) The overview pictures were reduced from 1500 to 1000 pixels after registration and before
+any reader opened the packet; the items were checked to be those of the registered build.  (2) **The judge
+was repaired after I had seen the first reader's answers** (before the second reader's came in): brackets
+and numerals typed outside a formula are now compared (a row that ends `in (9)):`), and the braces that
+only group what a bar covers are not; after both had answered, the edition's brackets of doubt `[ … ?]` were
+taken out of the comparison too.  The judge as registered (kept from commit `22e90904`) and the repaired
+one are both reported below.  (3) Three of the 18 controls were built wrongly (below).  (4) After the round
+the builder got a guard (no control on a row that has another row on its line) and labels rows of the first
+reading as such; the packet as built is stored, a new build with seed 89 would differ.
+
+*Controls.*  By the program as registered: each reader 8 of 12 marks before the end and 5 of 6 after it.
+**By the program alone the rule (9 and 5) is not met.**  The repaired program gives 9 of 12 and 5 of 6.  The
+five answers the registered program calls wrong are the same five for both readers, with the same answers.
+I read all 18 and looked at the pictures of those five:
+
+| control | what the readers typed | my reading |
+|---|---|---|
+| e20, page 56 row 19 | the closing bracket and the colon | right: the row ends `in (9)):`; the registered judge saw no brackets outside a formula |
+| e08, page 29 row 4 | the Roman numeral IV with a bar, and the full stop | right: that is the ink; the judge compared the letters of a word with the signs of a formula |
+| e46, page 120 row 16 | a closing bracket | control built wrongly: the transcriber's row runs over two lines of ink, the mark stands before the end of the first, which ends in that bracket |
+| e53, page 125 row 4 | a closing bracket and a colon | control built wrongly: the line of ink goes on after the transcriber's last word (two outlines and a formula); the mark stands in that formula |
+| e24, page 69 row 18 (mark after the end) | `shorthand` | control built wrongly: rows 18 and 19 stand on one line, and beyond the mark stands row 19 |
+
+Two judgements overruled (e20, e08), both in the readers' favour and both faults of the judge that I had
+noticed while the first reader was still at work, though they are not in the registration.  With the three
+wrongly built controls counted against the readers: **10 of 12 and 5 of 6 for each; both count.**  Of the 15
+sound controls each reader has 15.  The decision rests on my two overrules; the pictures of both are plain.
+
+*Against the expectations.*
+
+| expected | found |
+|---|---|
+| each reader 6 or 7 of the 7 formula ends | 5 of 7 (the two others are the wrongly built ones) |
+| 4 or 5 of the 5 word ends | 5 of 5 by my reading (3 by the registered program, 4 by the repaired) |
+| 5 or 6 of 6 `nothing` | 5 of 6 |
+| edges on transcribed rows: the row's end in 8 to 10 of 12 | **5 (Opus) and 4 (Sonnet) of 12: not met.**  5 of the 12 are left edges, where the ink is not the row's; of the 7 right edges both typed the transcriber's end at 4 |
+| second-pass rows: both alike at 15 to 20 of 25 | **10 of 25: not met** (8 of the 25 are left edges) |
+| 3 to 8 of those not the end we typed | **0: not met.**  At all 12 right edges of second-pass rows where both typed a sign, both typed an end of our row (9 with the same signs, 3 with one sign more or less) |
+| the three page numbers called so by both | 2 of 3; the third both called another sheet's |
+| left edges at the fold called the facing page's | 8 of 8 by both |
+
+*The edges.*  Right edges, where a row's own end meets the cut (24): both typed a sign at 19, and at 16 of
+them an end of the row as it is typed (4 transcribed rows, 12 of the second pass).  **No doubt against a row
+of ours.**  The second pass had the ends right although its pictures were cut: what the cut hid was mostly
+the last stroke of a closing bracket, and the rest of the row told which.  Three places speak against the
+transcription, none against our rows:
+
+* Page 120 row 17: both typed a closing square bracket after the row's last sign (85 and 80).  The bracket
+  that row 16 opens after its quantifier is not closed anywhere in the transcription.
+* Page 89 row 13: both typed a closing round bracket at the edge (80 and 55).  The alignment had already
+  noted a remark in brackets at the right of this row that the transcription does not have.
+* Page 125 row 4, found by the control that failed: after the transcriber's last word the line has two more
+  outlines and a formula; the transcription has its mark for formulas left out there, and our rows 5 to 7
+  hold the formulas of the lines below, not this one.  **A piece nobody has typed**; it goes to the unread
+  places.
+
+At page 100 row 15 the readers differ (a bracket struck through, 65; a brace, 30): the next row ends in a
+closing bracket, so a bracket first set here and struck when the sentence went on is likely; nothing listed.
+Left edges (13): the ink is the facing page's at all 8 edges at the fold, by both.  Opus typed it at 6, and
+at 5 of the 6 that is the end of a typed row of the facing page at the same height (4 rows of the second
+pass, 1 transcribed), read without any text of that page.  At 2 outer left edges both said "facing page"
+where there is none: a sheet lying behind; the brief's classes did not make that plain.
+
+*By-product: the typed row and the line of ink.*  Three of 18 controls, taken at random among transcribed
+rows that end inside the page, sat on rows whose frame is not the row: a row over two lines, two rows on one
+line, a line longer than its row.  Every stage that shows a reader "the row" by its frame has this fault at
+some rate (stage 8g among them).  Three of 18 is a small sample; a count over all rows needs no reader and
+is owed.
+
+*Decision.*  By the rule the pass is a stage.  Its yield on the side edges of 1929/30 was small, and I
+change the next round accordingly: (1) only edges where the page's own writing is cut (right ends of rows,
+top and bottom lines); the left edge at the fold shows the facing page's row end, which is asked on its own
+page; (2) the host looks at every control picture before the readers do, on pages it may look at; (3) the
+second reader only where the first does not type the row's end as it stands, with fresh controls mixed in,
+which on these numbers saves most of the second reader.  The better mend is upstream and costs no reader:
+page pictures built with the margin, so that every later reading sees whole lines.
+
+*Stage 8g mended meanwhile (no reader).*  (a) `loop_marks.page_rows` now gives a reader the rows of the
+first reading too: 224 of 595 such rows on 61 pages were missing from the neighbours, among them page 106
+row 16 (the other worker's note 85).  (b) Two answers are two readings of one sign only if the readers'
+places fall on the same ink (`place_of`, `same_place`, `page_ink`; notes 86 and 96).  Run on the stored
+answers of H84: the places agree at 17 of 18 rows and differ at the one known (page 67 row 1); the rule
+changes the reason given there and no decision.  Tests: 385 of 385 pass.

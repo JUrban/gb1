@@ -185,3 +185,27 @@ def test_the_translation_follows_a_mark_taken_out_and_a_sign_read_otherwise():
     assert M.second_pass_english(rows[30], "¤ with the help of i 4).", "¤ mit Hilfe von i 4).") == "$y$ with the help of I 4)."
     assert M.second_pass_english(dict(kind="U", text="in $x$", at_marks=["$x$"], signs_changed=[("i", "I")]), "in ¤ it is in i", "in ¤") == "in $x$ it is in I"
     assert M.second_pass_english(dict(kind="U", text="i $x$", at_marks=["$x$"], signs_changed=[("i", "I")]), "i and i ¤", "i ¤") == "i and i $x$"      # twice: which one is not known
+
+
+def test_two_answers_are_two_readings_of_one_sign_only_at_the_same_ink():
+    import numpy as np
+    assert LM.place_of("(1495, 230): large letter") == (1495, 230, 1495, 230)
+    assert LM.place_of("(400-950, 750-880): only shorthand") == (400, 750, 950, 880)
+    assert LM.place_of("after the word, no place") is None
+    assert LM.same_place((720, 1795, 720, 1795), (730, 1795, 730, 1795)) is True
+    assert LM.same_place((1495, 230, 1495, 230), (1620, 240, 1620, 240)) is False        # page 67 row 1 in H84
+    assert LM.same_place(None, (1, 1, 1, 1)) is None
+    lab = np.zeros((300, 400), np.int32); lab[100:110, 50:250] = 1; lab[100:110, 300:340] = 2
+    assert LM.same_place((60, 105, 60, 105), (240, 105, 240, 105), (lab, None)) is True     # far apart, one stroke
+    assert LM.same_place((60, 105, 60, 105), (320, 105, 320, 105), (lab, None)) is False    # two strokes
+    two = dict(opus="$\\mathfrak{A}$", sonnet="$a$")
+    assert "same ink" in LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"], same_ink=False)[2]
+    assert "same ink" not in LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"], same_ink=True)[2]
+    assert LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"], same_ink=False)[:2] == LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"])[:2]
+
+
+def test_the_rows_a_reader_is_given_include_the_first_reading():
+    rows = LM.page_rows(106, {})
+    assert 16 in rows and "Durchschnitt" in rows[16]                 # the words that name the operation (note 85)
+    assert 16 not in LM.page_rows(106, {}, first=False)
+    assert LM.page_rows(25, {}) == LM.page_rows(25, {}, first=False)   # a reserved page gets nothing from it

@@ -33,11 +33,14 @@ def load_rows():
 
 
 def typed_rows(page, rows_by_page):
-    """{row: (text, 'expert' | 'second pass')} of a page of 1929/30."""
+    """{row: (text, 'expert' | 'second pass' | 'first reading')} of a page of 1929/30."""
     import alignfmt, loop_marks as LM
     text = LM.page_rows(page, rows_by_page)
+    base = LM.page_rows(page, rows_by_page, first=False)
     al = alignfmt.load(page) or {}
-    return {r: (t, "expert" if r in al and isinstance(al[r]["spec"], list) and f"{r:02d}" not in rows_by_page.get(page, {}) else "second pass") for r, t in text.items()}
+    src = lambda r: ("first reading" if r not in base else
+                     "expert" if r in al and isinstance(al[r]["spec"], list) and f"{r:02d}" not in rows_by_page.get(page, {}) else "second pass")
+    return {r: (t, src(r)) for r, t in text.items()}
 
 
 def frames(page):
@@ -70,16 +73,19 @@ def held(text, side, share=0.6):
 
 
 def signs(text):
-    """A typed row or an answer as one run of signs: formulas by their signs, words by their letters."""
+    """A typed row or an answer as one run of signs: formulas by their signs, words by their letters.  The braces
+    that only group what a bar covers are not ink and are left out; brackets and numerals typed outside a formula
+    (`in (9)):`) are signs like those inside one; full stops, commas and colons are not compared."""
     import loop_marks as LM
     out = []
+    text = re.sub(r"^\[\s*(.*?)\s*\?\]$", r"\1", text.strip())      # a row the edition prints as doubtful, `[ … ?]`: the brackets are not ink
     for p in pieces(text):
         if p.startswith("$"):
             n = LM.norm(p)
-            out += list(n) if isinstance(n, tuple) else []
+            out += [x for x in n if x not in ("{", "}")] if isinstance(n, tuple) else []
         else:
-            w = re.sub(r"[^\wäöüßÄÖÜ]", "", p.replace("(?)", "")).lower()
-            out += [w] if w else []
+            for run in re.findall(r"[^\W\d_]+|\d+|[()\[\]{}]", p.replace("(?)", "")):
+                out.append(run.lower())
     return out
 
 
@@ -135,7 +141,7 @@ def picture(ext, pw, frame, at, side, pad=45, zoom=2.0, inside=330):
     mx = (M + at) - xa
     for im, x in ((band, mx),):
         im[:14, max(0, x - 1):x + 1] = (220, 0, 0); im[-14:, max(0, x - 1):x + 1] = (220, 0, 0)
-    f = min(1.0, 1500 / band.shape[1])
+    f = min(1.0, 1000 / band.shape[1])
     over = cv2.resize(band, (max(1, round(band.shape[1] * f)), max(1, round(band.shape[0] * f))), interpolation=cv2.INTER_AREA)
     za, zb = (max(0, mx - inside), band.shape[1]) if side == "right" else (0, min(band.shape[1], mx + inside))
     z = cv2.resize(band[:, za:zb], None, fx=zoom, fy=zoom, interpolation=cv2.INTER_CUBIC)
@@ -144,6 +150,16 @@ def picture(ext, pw, frame, at, side, pad=45, zoom=2.0, inside=330):
     canvas[:over.shape[0], :over.shape[1]] = over
     canvas[over.shape[0] + 18:, :z.shape[1]] = z
     return canvas
+
+
+def beside(fr, r):
+    """Is another row of the page written on the same line, to the right of row r?  (Page 69 rows 18 and 19 in
+    H89: a mark set after the end of row 18 had row 19 beyond it.)"""
+    x0, y0, x1, y1 = fr[r]
+    for q, (a0, b0, a1, b1) in fr.items():
+        if q != r and a0 > x0 and min(y1, b1) - max(y0, b0) > 0.5 * min(y1 - y0, b1 - b0):
+            return True
+    return False
 
 
 def controls(rows_by_page, pages, n_cut, n_nothing, rng, taken):
@@ -156,7 +172,7 @@ def controls(rows_by_page, pages, n_cut, n_nothing, rng, taken):
             if src != "expert" or (p, r) in taken or r not in fr or "¤" in text or "~~" in text or len(pieces(text)) < 4:
                 continue
             x0, y0, x1, y1 = fr[r]
-            if y1 - y0 > 190 or x1 > pw - 2 * M - 40 or x1 - x0 < 500:
+            if y1 - y0 > 190 or x1 > pw - 2 * M - 40 or x1 - x0 < 500 or beside(fr, r):
                 continue
             end = ink_end(ext, fr[r])
             if end is None or end > pw - 2 * M - 20:
@@ -267,10 +283,24 @@ def judge(x, ans):
     return "the row's end as typed" if ends_with(x["text"], ans["answer"], x["side"]) else "not the row's end as typed"
 
 
+def read_overrules(path):
+    """{item: (verdict, reason)} from the host's table of controls judged by eye: `right` (the program's judgement
+    is overruled for every reader who gave the answer named), `built wrongly` (the typed row and the ink line the
+    mark stands on do not agree: the control measures nothing and is counted apart)."""
+    out = {}
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            f = line.rstrip("\n").split("\t")
+            if len(f) >= 4 and f[0] != "item":
+                out[f[0]] = (f[1], f[2], f[3])
+    return out
+
+
 def cmd_score(a):
     from collections import Counter
     host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8"))
     items = [x for x in host["items"] if "name" in x]
+    over = read_overrules(f"{a.dest}/overrules.tsv")
     readers = sorted(d for d in os.listdir(a.dest) if os.path.isdir(f"{a.dest}/{d}") and os.path.exists(f"{a.dest}/{d}/answers.tsv"))
     A = {n: read_answers(f"{a.dest}/{n}/answers.tsv") for n in readers}
     res = dict(readers={}, edges={})
@@ -286,6 +316,13 @@ def cmd_score(a):
                                  edges_by_source={s: dict(Counter(str(got[x["name"]]) for x in items if x["kind"] == "edge" and x["source"] == s and x["name"] in got))
                                                   for s in ("expert", "second pass")},
                                  belongs=dict(Counter(A[n][x["name"]]["belongs"] for x in items if x["kind"] == "edge" and x["name"] in A[n])))
+        if over:
+            ok = lambda x: got.get(x["name"]) is True or (over.get(x["name"], ("",))[0] == "right" and A[n][x["name"]]["answer"].strip() == over[x["name"]][1])
+            sound = lambda xs: [x for x in xs if over.get(x["name"], ("",))[0] != "built wrongly"]
+            res["readers"][n]["by_eye"] = dict(cut_right=sum(ok(x) for x in cut), cut=len(cut), nothing_right=sum(ok(x) for x in no), nothing=len(no),
+                                               sound_cut_right=sum(ok(x) for x in sound(cut)), sound_cut=len(sound(cut)),
+                                               sound_nothing_right=sum(ok(x) for x in sound(no)), sound_nothing=len(sound(no)),
+                                               built_wrongly_same_answer_as_named=sum(A[n][x["name"]]["answer"].strip() == over[x["name"]][1] for x in cut + no if over.get(x["name"], ("",))[0] == "built wrongly"))
         print(n, json.dumps(res["readers"][n], ensure_ascii=False))
     if len(readers) >= 2:
         r1, r2 = readers[:2]
@@ -294,6 +331,19 @@ def cmd_score(a):
                           (cls(A[r1][x["name"]]["answer"]) != "typed" or signs(A[r1][x["name"]]["answer"]) == signs(A[r2][x["name"]]["answer"])))
         agree = [x for x in both if same(x)]
         kinds = Counter(str(judge(x, A[r1][x["name"]])) for x in agree)
+        ja = {x["name"]: (str(judge(x, A[r1][x["name"]])), str(judge(x, A[r2][x["name"]]))) for x in both}
+        end = "the row's end as typed"
+        side = {}
+        for sd in ("right", "left"):
+            xs = [x for x in both if x["side"] == sd]
+            typed2 = [x for x in xs if cls(A[r1][x["name"]]["answer"]) == "typed" and cls(A[r2][x["name"]]["answer"]) == "typed"]
+            side[sd] = dict(asked=len(xs), both_typed=len(typed2), both_the_rows_end_as_typed=sum(ja[x["name"]] == (end, end) for x in typed2),
+                            of_them_by_source={s: sum(ja[x["name"]] == (end, end) and x["source"] == s for x in typed2) for s in ("expert", "second pass")},
+                            both_typed_the_same_and_not_the_rows_end=sorted(f"p{x['page']:03d} l{x['row']:02d}" for x in typed2 if same(x) and ja[x["name"]][0] != end),
+                            whose_alike=sum(A[r1][x["name"]]["belongs"] == A[r2][x["name"]]["belongs"] for x in xs),
+                            whose={k: sum(A[r1][x["name"]]["belongs"] == k and A[r2][x["name"]]["belongs"] == k for x in xs) for k in ("row", "other row", "facing page", "number", "other sheet")})
+        res["edges_by_side"] = side
+        print("by side", json.dumps(side, ensure_ascii=False))
         res["edges"] = dict(asked=len(both), both_alike=len(agree), alike_by_outcome=dict(kinds),
                             alike_by_eye={k: sum(1 for x in agree if x.get("by_eye") == k) for k in sorted({x.get("by_eye") or "-" for x in both})},
                             by_eye_number_called_so={n: sum(1 for x in both if x.get("by_eye") == "number" and "number" in A[n][x["name"]]["belongs"]) for n in (r1, r2)},
@@ -306,6 +356,29 @@ def cmd_score(a):
                   "|", " || ".join(f"{n}: {A[n][x['name']]['answer']} [{A[n][x['name']]['belongs']}, {A[n][x['name']]['certainty']}] -> {judge(x, A[n][x['name']])}" for n in readers if x["name"] in A[n]))
 
 
+def cmd_publish(a):
+    """The round without its pictures: what was asked, the answers, the host's readings of the controls, the score."""
+    import shutil
+    os.makedirs(a.out, exist_ok=True)
+    host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8"))
+    with open(f"{a.out}/items.tsv", "w", encoding="utf-8") as f:
+        f.write("item\tpage\trow\tside\tkind\tsource\tedge\tby_eye\tmark_x\ttyped_row\n")
+        for x in host["items"]:
+            f.write("\t".join(str(v) for v in (x.get("name", "-"), x["page"], x["row"], x["side"], x["kind"], x.get("source", "-"), x.get("edge_kind", "-"),
+                                               x.get("by_eye") or "-", x.get("at", "-"), x.get("text") or x.get("skipped", "-"))) + "\n")
+    n = 0
+    for d in sorted(os.listdir(a.dest)):
+        if os.path.exists(f"{a.dest}/{d}/answers.tsv"):
+            os.makedirs(f"{a.out}/{d}", exist_ok=True)
+            shutil.copy(f"{a.dest}/{d}/answers.tsv", f"{a.out}/{d}/answers.tsv"); n += 1
+            if n == 1:
+                shutil.copy(f"{a.dest}/{d}/rows.md", f"{a.out}/rows.md")
+    for name in ("score.json", "overrules.tsv"):
+        if os.path.exists(f"{a.dest}/{name}"):
+            shutil.copy(f"{a.dest}/{name}", f"{a.out}/{name}")
+    print(f"{a.out}: {len(host['items'])} items, answers of {n} readers; no pictures")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -313,6 +386,7 @@ def main():
     p.add_argument("--cuts", type=int, default=12); p.add_argument("--nothing", type=int, default=6); p.add_argument("--seed", type=int, default=89)
     p.add_argument("--readers", default="opus,sonnet"); p.add_argument("--at-end", action="store_true"); p.set_defaults(f=cmd_packet)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_score)
+    p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args()
     a.f(a)
 
