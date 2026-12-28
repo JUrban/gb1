@@ -1,0 +1,118 @@
+"""Synthetic display changes and aggregate checks. No question-level outputs."""
+
+import json
+from fractions import Fraction
+from pathlib import Path
+
+import pytest
+
+import letter111 as l
+import predict111 as p
+import score111 as s
+import script_score111 as f
+
+HERE = Path(__file__).resolve().parent
+TEXT = """# The pages
+
+## Page 4
+
+(the end of page 3, for the context)
+
+    l11: [$R$ ?]
+    +l02: ⟦1⟧ $P$ ⟦2⟧
+    l03: ~~$Q$~~ $◌$
+
+Candidates on page 4:
+
+    ⟦1⟧  A: $R$   B: $Q$
+    ⟦2⟧  A: $Z$   B: $P$
+"""
+
+
+def encode(z):
+    return (json.dumps(z, sort_keys=True, separators=(",", ":")) + "\n").encode()
+
+
+def test_visibility_and_order():
+    (page,) = p.parse(TEXT)
+    assert page.gaps == {1: 1, 2: 2}
+    assert page.context == (("R",), ("P",), ("Q",))
+    near = p.Section(6, (("P",),), {}, {})
+    far = p.Section(9, (("Q",),), {}, {})
+    a, b = list(p.predict(1, [page, near, far]))
+    assert a["earlier"] == ("A", "A") and a["later"] == ("B", "B")
+    assert a["both"] == ("-", "-") and a["distant"] == [("B", "B")]
+    assert b["earlier"] == ("B", "B") and b["later"] == ("-", "-")
+    (changed,) = p.parse(TEXT.replace("A: $Z$", "A: $R$"))
+    assert a == next(p.predict(1, [changed, near, far]))
+
+
+def test_display_checks():
+    for bad in [
+        TEXT.replace("⟦1⟧ $P$", "$P$"),
+        TEXT.replace("$R$ ?", "$R ?"),
+        TEXT + TEXT,
+    ]:
+        with pytest.raises(ValueError):
+            p.parse(bad)
+
+
+def test_whole_matches_and_rational_ties():
+    assert p.cost("abc", "abcd") == Fraction(1, 4)
+    assert p.decide(("ab", "abc"), ["abcd"]) == ("-", "B")
+    assert p.decide(("a", "ab"), ["ac", "abcd"]) == ("-", "-")
+    assert p.decide(("a", "b"), []) == ("-", "-")
+    for xs in (["a"], ["abc"], ["a", "b"], ["bb", "a"]):
+        direct = p.decide(("a", "b"), xs)
+        swapped = p.decide(("b", "a"), xs)
+        assert swapped == tuple({"A": "B", "B": "A", "-": "-"}[k] for k in direct)
+
+
+def test_negative_context_equal_weights_and_movements():
+    x = dict(key="A", distant=[["A"]], earlier=["-"], both=["A"])
+    y = dict(key="B", distant=[["A"], ["B"], ["-"]], earlier=["B"], both=["A"])
+    assert s.triple([x, y], "key", 0, "distant") == [1.333, 0.333, 0.333]
+    assert s.movement([x, y], "key", 0) == [[0, 1, 0], [0, 0, 0], [1, 0, 0]]
+    assert s.outcome("-", "neither") == 2
+    assert s.outcome("B", "neither") == 1
+
+
+def test_letters_case_and_scope():
+    pair = (("FRa",), ("a",))
+    assert l.vote(pair, [("FRa", "X", "Z")]) == ("A", "A", "B")
+    assert l.vote(pair, [("FRA",)]) == ("-", "-", "A")
+    assert l.vote(pair, [("a", "a", "FRa")]) == ("B", "-", "B")
+    assert f.fraktur(pair) == "A" and f.fraktur(pair[::-1]) == "B"
+    assert f.fraktur((("FRa", "b"), ("a", "FRb"))) == "-"
+    assert not l.alignment((("FRa",), ("A",)))
+    assert not l.alignment((("FRa",), ("a", "a")))
+    page = p.Section(4, (("a",), ("FRa", "X")), {1: 1}, {1: pair})
+    (got,) = l.predict([page])
+    assert got["both"][0] == "-" and got["excluded"][0] == "A"
+
+
+def test_second_tokenizer_on_raw_sources():
+    # Verify a paired difference on the raw readings, including their original TeX.
+    direct = set()
+    for item in json.loads((p.H92 / "outcome.json").read_text())["places"]:
+        a, b = (s.arbiter.signs(item[k]) for k in ("first", "second"))
+        if len(a) != len(b):
+            continue
+        changes = [(x, y) for x, y in zip(a, b, strict=True) if x != y]
+        if changes and all(
+            x == r"\mathfrak " + y and len(y) == 1 and y.isalpha() for x, y in changes
+        ):
+            direct.add(item["id"])
+    real = {t["number"] for t in s.join(encode(p.audit())) if "collator" in t}
+    assert direct == {t["number"] for t in l.audit()} & real
+    assert len(direct) == 30
+
+
+def test_outputs_and_seals():
+    pred, script = encode(p.audit()), encode(l.audit())
+    assert s.audit(pred) == json.loads((HERE / "counts.json").read_text())
+    assert f.audit(pred, script) == json.loads((HERE / "scripts.json").read_text())
+    with pytest.raises(ValueError):
+        s.audit(pred + b" ")
+    with pytest.raises(ValueError):
+        f.audit(pred, script + b" ")
