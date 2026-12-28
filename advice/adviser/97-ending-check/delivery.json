@@ -1,0 +1,45 @@
+{
+  "answers": {
+    "ink": {
+      "invalid": 17,
+      "literal": {
+        "A": 6,
+        "B": 1,
+        "open": 139
+      },
+      "visible": {
+        "no image": 17,
+        "unclear": 129
+      }
+    },
+    "text": {
+      "invalid": 0,
+      "literal": {
+        "A": 40,
+        "B": 40,
+        "open": 66
+      },
+      "visible": {
+        "no image": 146
+      }
+    }
+  },
+  "cases": 73,
+  "extra_prompt_tokens": {
+    "high": 131,
+    "low": 14,
+    "median": 86.0
+  },
+  "height": {
+    "high": 96,
+    "low": 96,
+    "median": 96
+  },
+  "replay": "c8f05b3e1181fcddbf9357e2fc04c5e0338190699d39e7f43c8a3176217301c4",
+  "usage_checked": 292,
+  "width": {
+    "high": 1370,
+    "low": 67,
+    "median": 886
+  }
+}

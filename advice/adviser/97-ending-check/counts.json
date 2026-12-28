@@ -1,0 +1,626 @@
+{
+  "baseline": {
+    "a1": 905,
+    "final": 466,
+    "rows": 519,
+    "words": 3082
+  },
+  "groups": {
+    "familiar": {
+      "n": 4,
+      "paired": {
+        "ink": {
+          "grammar": {
+            "final": 4
+          },
+          "grammar_resolved_literal_open": 4,
+          "literal": {
+            "open": 4
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "unclear": 4
+          }
+        },
+        "text": {
+          "grammar": {
+            "final": 4
+          },
+          "grammar_resolved_literal_open": 0,
+          "literal": {
+            "final": 2,
+            "order_differs": 2
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "no image": 4
+          }
+        }
+      },
+      "rules": {
+        "always": {
+          "edited_rows": 4,
+          "errors": 462,
+          "fix": 4,
+          "fold_net": [
+            2,
+            2,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 4,
+          "switches": 4,
+          "tie": 0
+        },
+        "both": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink_only": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "keep": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "text": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "text_only": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "visible": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        }
+      }
+    },
+    "n_cue": {
+      "n": 8,
+      "paired": {
+        "ink": {
+          "grammar": {
+            "final": 5,
+            "invalid": 3
+          },
+          "grammar_resolved_literal_open": 5,
+          "literal": {
+            "invalid": 3,
+            "open": 5
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "invalid": 3,
+            "unclear": 5
+          }
+        },
+        "text": {
+          "grammar": {
+            "final": 7,
+            "order_differs": 1
+          },
+          "grammar_resolved_literal_open": 0,
+          "literal": {
+            "final": 1,
+            "open": 1,
+            "order_differs": 6
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "no image": 8
+          }
+        }
+      },
+      "rules": {
+        "always": {
+          "edited_rows": 8,
+          "errors": 465,
+          "fix": 4,
+          "fold_net": [
+            3,
+            -3,
+            1
+          ],
+          "harm": 3,
+          "net_saved": 1,
+          "switches": 8,
+          "tie": 1
+        },
+        "both": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink_only": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "keep": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "text": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "text_only": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "visible": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        }
+      }
+    },
+    "n_other": {
+      "n": 15,
+      "paired": {
+        "ink": {
+          "grammar": {
+            "a1": 1,
+            "final": 8,
+            "invalid": 4,
+            "open": 1,
+            "order_differs": 1
+          },
+          "grammar_resolved_literal_open": 8,
+          "literal": {
+            "invalid": 4,
+            "open": 10,
+            "order_differs": 1
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "invalid": 4,
+            "unclear": 11
+          }
+        },
+        "text": {
+          "grammar": {
+            "a1": 1,
+            "final": 12,
+            "open": 1,
+            "order_differs": 1
+          },
+          "grammar_resolved_literal_open": 4,
+          "literal": {
+            "a1": 1,
+            "final": 6,
+            "open": 6,
+            "order_differs": 2
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "no image": 15
+          }
+        }
+      },
+      "rules": {
+        "always": {
+          "edited_rows": 13,
+          "errors": 477,
+          "fix": 2,
+          "fold_net": [
+            -2,
+            -6,
+            -3
+          ],
+          "harm": 13,
+          "net_saved": -11,
+          "switches": 15,
+          "tie": 0
+        },
+        "both": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink_only": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "keep": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "text": {
+          "edited_rows": 1,
+          "errors": 467,
+          "fix": 0,
+          "fold_net": [
+            0,
+            -1,
+            0
+          ],
+          "harm": 1,
+          "net_saved": -1,
+          "switches": 1,
+          "tie": 0
+        },
+        "text_only": {
+          "edited_rows": 1,
+          "errors": 467,
+          "fix": 0,
+          "fold_net": [
+            0,
+            -1,
+            0
+          ],
+          "harm": 1,
+          "net_saved": -1,
+          "switches": 1,
+          "tie": 0
+        },
+        "visible": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        }
+      }
+    },
+    "primary": {
+      "n": 69,
+      "paired": {
+        "ink": {
+          "grammar": {
+            "a1": 2,
+            "final": 35,
+            "invalid": 15,
+            "open": 8,
+            "order_differs": 9
+          },
+          "grammar_resolved_literal_open": 33,
+          "literal": {
+            "invalid": 15,
+            "open": 50,
+            "order_differs": 4
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "invalid": 15,
+            "unclear": 54
+          }
+        },
+        "text": {
+          "grammar": {
+            "a1": 2,
+            "final": 50,
+            "open": 7,
+            "order_differs": 10
+          },
+          "grammar_resolved_literal_open": 9,
+          "literal": {
+            "a1": 1,
+            "final": 27,
+            "open": 23,
+            "order_differs": 18
+          },
+          "opposite_grammar_literal": 0,
+          "visible": {
+            "no image": 69
+          }
+        }
+      },
+      "rules": {
+        "always": {
+          "edited_rows": 59,
+          "errors": 512,
+          "fix": 10,
+          "fold_net": [
+            -17,
+            -21,
+            -8
+          ],
+          "harm": 56,
+          "net_saved": -46,
+          "switches": 69,
+          "tie": 3
+        },
+        "both": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "ink_only": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "keep": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        },
+        "text": {
+          "edited_rows": 1,
+          "errors": 467,
+          "fix": 0,
+          "fold_net": [
+            0,
+            -1,
+            0
+          ],
+          "harm": 1,
+          "net_saved": -1,
+          "switches": 1,
+          "tie": 0
+        },
+        "text_only": {
+          "edited_rows": 1,
+          "errors": 467,
+          "fix": 0,
+          "fold_net": [
+            0,
+            -1,
+            0
+          ],
+          "harm": 1,
+          "net_saved": -1,
+          "switches": 1,
+          "tie": 0
+        },
+        "visible": {
+          "edited_rows": 0,
+          "errors": 466,
+          "fix": 0,
+          "fold_net": [
+            0,
+            0,
+            0
+          ],
+          "harm": 0,
+          "net_saved": 0,
+          "switches": 0,
+          "tie": 0
+        }
+      }
+    }
+  },
+  "invalid_replies": 17,
+  "plan": "cb8b3636d9ca70a339b3c078d6656db7ee2980bf983e5b0e7cdb6bace180a306",
+  "replay": "c8f05b3e1181fcddbf9357e2fc04c5e0338190699d39e7f43c8a3176217301c4"
+}

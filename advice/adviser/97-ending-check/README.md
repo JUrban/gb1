@@ -128,3 +128,55 @@ exploratory comparison. Both galleries could still support the same
 wrong word at a likely parenthesis. Study 97 keeps the image identical
 between orders. Agreement about a visible ending still calls for
 inspection of the indicated stroke before changing a reading.
+
+## Result on 28 December
+
+**Keep the existing readings.** Text alone made one consistent switch,
+which cost one edit. The image condition never settled on either
+spelling in both orders. It avoided the bad change by declining to
+choose. There are ten possible fixes in the main panel. Neither
+condition found one.
+
+| Literal answer across both orders, main 69 | Text | With photograph |
+|---|---:|---:|
+| A1 | 1 | 0 |
+| Current reading | 27 | 0 |
+| Open in both | 23 | 50 |
+| Orders disagree | 18 | 4 |
+| At least one invalid reply | 0 | 15 |
+
+Across 519 rows (3,082 words) the final archive has 466 word edits.
+Text would give 467, with net savings by fold of 0, −1 and 0.
+The image, visible-support and joint rules all keep 466. Always
+switching the 69 would give 512 (10 fixes, 56 harms and three ties).
+All four familiar examples would benefit from a switch. None got one.
+
+I expected at least one firm conflict between grammar and transcription
+among the eight cue examples. There were none anywhere. With the
+image, five of the eight had a consistent grammatical choice and an
+open literal reading. The other three pairs were invalid. Across the
+main panel that grammar/open pattern occurred 33 times with the image
+and nine times without it. The lone harmful text change came from
+the other 15 additions of n.
+
+### Did the photograph arrive?
+
+All 292 requests stopped normally. Of 146 **image** replies, 129
+reported unclear ink and 17 reported no image. The latter fail the
+registered rule even though they are well formed JSON. No retries.
+The [delivery check](diagnose97.py) decodes every supplied image,
+replays the exact requests, and verifies all 292 server prompt lengths
+against the preflight. Each image added tokens over its matched text
+request (14 to 131, median 86). The lines are only 96 pixels high.
+The request reached the server with an image. This check cannot show
+that Qwen made use of it. Test visible signs at fixed locations with
+explicit positive and negative controls before trusting stroke claims.
+
+The offline log matched the live log. Three evaluations matched byte
+for byte. [Scores](counts.json) · [Delivery counts](delivery.json)
+
+```bash
+set -eo pipefail
+python -B score97.py "$ROOT" "$RUN" | cmp - counts.json
+python -B diagnose97.py "$ROOT" "$RUN" | cmp - delivery.json
+```
