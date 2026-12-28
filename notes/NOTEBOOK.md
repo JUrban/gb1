@@ -19961,3 +19961,58 @@ pass 56 of 1,030, first reading 29 of 224), on 82 pages; among the rows a contro
 of 747.  A row over two lines of ink and a line longer than its row cannot be counted without reading.
 The control builder now leaves such rows out.
 Tests: 392 of 392 pass.
+
+## H91 registered: what must stand at the 28 marks, from the argument alone (28 Dec 2026, 02:12 UTC)
+
+*Why.*  H90 left eleven formulas that two readers typed alike from the ink and that nothing confirms: the
+readers are of one family, and the transcription can judge almost nothing on those pages.  The loop's
+rule is that the mathematics may choose among readings the ink allows.  H90's readers had the ink and
+no argument.  This round asks the other half separately: a reader gets the pages as typed, **no picture
+and none of H90's answers**, and says what the sentence and the argument fix at each place, or that they
+fix nothing.  Where a channel that saw only ink and a channel that saw only the argument name the same
+formula, each with its own hidden controls, the formula has two independent supports.  It also measures
+something we have not measured: how often the argument alone fixes a formula of this writer.
+*Packet* (`scripts/ms1927/marks_argument.py packet`, seed 91; dry build signature `5dcc376700f2cc79`).
+The 20 pages with a mark, row by row as the edition prints them (doubtful words and formulas in `[…?]`,
+struck text in `~~…~~`), with six rows of the neighbouring page before and after for the context: 7,212
+words.  64 numbered places: the 28 marks (16 on pages of held-back blocks, 12 on other pages), 28
+formulas taken out (the collator's formula, certainty 80 or more, typed alike by the second formula
+reader, 1 to 6 signs: eleven of one sign, two of two, four of three, seven of four, three of five, one of
+six; at most two a page, none in a row with a mark; 14 on pages of held-back blocks, 14 on others; 12 of
+the 28 stand typed once more on their page) and 8 places set between two plain words (4 and 4).  The
+brief (414 words) asks for the formula, `not determined` or `nothing`, and says that a wrong formula
+costs far more than `not determined`.
+*What I have seen.*  Declared: while checking how a row is rendered I printed our own text of rows 0 to
+14 of page 17, the first page of the lists and a page of a held-back block.  It is the edition's text and
+holds no word of the transcription, but it breaks my rule of seeing pages outside 1 to 10 by counts, and
+one of the 28 marks stands in those rows.  My view of that place is used nowhere: the reader works alone
+and the program compares.  The lists hold no development page (they begin at page 17), so I check this
+packet by counts and by tests on made-up rows, not by eye.  One exception, declared as in H90: I read the
+keys and answers of the 18 controls on pages outside the held-back blocks (formula and answer, not the
+rows).  The 18 controls on pages of held-back blocks are judged by the program alone.
+*Rules.*  The reader counts if (a) it names a formula at 10 or more of the 28 formulas taken out, (b) 80
+per cent or more of the formulas it names there are the formula that stood there, sign for sign
+(`loop_marks.norm`, a line under a formula left out), and (c) it names no formula at 6 or more of the 8
+places between words.  At a mark: **printed as a doubtful formula only where both blind readers of H90
+typed the same at the same place and this reader names that formula**; taken out only where both blind
+readers answered `nothing` and this reader answers `nothing`; otherwise the mark stays.  Where one of
+two differing blind readers typed what this reader names, the mark stays and the place is listed as a
+candidate.  The outcome goes into the edition if the reader counts and, in the sums over the held-back
+blocks, "exact" does not fall.  The rule of H90 is reported beside it.
+*This gate is narrower than H90's, and I chose it knowing H90's sums.*  Of H90's seven changes on
+held-back pages one raised "read otherwise" and one "read where the transcription has none", and H90's
+rule counted both as harm.  Before that round the same pages stood at 14 exact, 36 read otherwise and 33
+formulas where the transcription has none: a formula we have no reason to doubt is most often in one of
+the last two classes there, so neither can show harm; only "exact" rising or falling says something.
+The evidence for a printed formula in this round is therefore the agreement of two channels that did not
+see each other, each with its controls, and not the transcription.  Whoever distrusts that can take the
+rule of H90, which is reported too.
+*Expectations.*  Formulas taken out: a formula named at 12 to 20 of 28, 70 to 90 per cent of them right,
+`nothing` at 0 to 3.  Places between words: no formula at 7 or 8 of 8.  Marks: a formula named at 8 to
+14 of 28; at the 11 where the blind readers agree, the same formula at 3 to 7; at the 2 where both found
+nothing, `nothing` at 1 or 2; candidates at 1 to 4 of the 15 where they differ.  If the reader names
+formulas freely and is right at under 60 per cent of the controls, the argument alone is not a channel
+at such places, and the marks need the loop's reader with the ink in front of them, not a second
+separate channel.
+*Cost.*  One Opus reader, text only: **about 100,000 tokens**.  One agent, started after this entry is in
+the repository.
