@@ -117,6 +117,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d65a3127](https://github.com/JUrban/gb1/commit/d65a3127).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[What the next page proves on 94.26](118-arguments/README.md) · The substitution supports c, the stroke is as tall as b, and both readings can regenerate the next line. Two later arguments predict 45/46 masked letters. All five additional bare-letter wins come from one photo.
+
 [The 29 sign disputes](117-signs/README.md) · A grouped Fraktur command creates two spurious signs. Six disputes become style only in a local replay. Nearest search chose the shorter of 26 unequal pairs 21 times. Compare the ink before accepting a parallel passage.
 
 [H95 question selection](116-selection/README.md) · All ten split matches pass. Reconstructing old verdicts from current disputes drops all ten H94 confirmations of the first reader. Includes a two-formula reproduction and a separate check for the draft host.
