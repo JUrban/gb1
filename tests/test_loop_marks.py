@@ -194,14 +194,23 @@ def test_two_answers_are_two_readings_of_one_sign_only_at_the_same_ink():
     assert LM.place_of("after the word, no place") is None
     assert LM.same_place((720, 1795, 720, 1795), (730, 1795, 730, 1795)) is True
     assert LM.same_place((1495, 230, 1495, 230), (1620, 240, 1620, 240)) is False        # page 67 row 1 in H84
+    assert LM.same_place((1000, 500, 1000, 500), (1063, 500, 1063, 500)) is False         # the next letter of a formula (page 123 row 10, note 99)
+    assert LM.same_place((1000, 500, 1000, 500), (1020, 540, 1020, 540)) is False         # within reach across, too far down
     assert LM.same_place(None, (1, 1, 1, 1)) is None
     lab = np.zeros((300, 400), np.int32); lab[100:110, 50:250] = 1; lab[100:110, 300:340] = 2
-    assert LM.same_place((60, 105, 60, 105), (240, 105, 240, 105), (lab, None)) is True     # far apart, one stroke
-    assert LM.same_place((60, 105, 60, 105), (320, 105, 320, 105), (lab, None)) is False    # two strokes
-    two = dict(opus="$\\mathfrak{A}$", sonnet="$a$")
-    assert "same ink" in LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"], same_ink=False)[2]
-    assert "same ink" not in LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"], same_ink=True)[2]
-    assert LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"], same_ink=False)[:2] == LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], ["opus", "sonnet"])[:2]
+    assert LM.same_place((60, 105, 60, 105), (240, 105, 240, 105), (lab, None)) is False    # two single places far apart: one stroke does not join them
+    assert LM.same_place((55, 100, 70, 110), (240, 105, 240, 105), (lab, None)) is True     # a range and a place on one stroke
+    assert LM.same_place((55, 100, 70, 110), (320, 105, 320, 105), (lab, None)) is False    # on two strokes
+    two = dict(opus="$\\mathfrak{A}$", sonnet="$a$"); both = ["opus", "sonnet"]
+    assert "same ink" in LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], both, same_ink=False)[2]
+    assert "same ink" not in LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], both, same_ink=True)[2]
+    assert LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], both, same_ink=False)[:2] == LM.decide2(two, "$\\mathfrak{A}$", "$a$", [], both)[:2]
+    alike = dict(opus="$\\mathfrak{A}$", sonnet="$\\mathfrak{A}$"); none = dict(opus="nothing", sonnet="nothing")
+    assert LM.decide2(alike, "$\\mathfrak{A}$", "$a$", [], both)[0] == "printed"             # no place given: the old path
+    for answers, loop, now in ((alike, "$\\mathfrak{A}$", "$a$"), (alike, None, None), (none, "-", "$a$"), (none, None, None)):
+        d = LM.decide2(answers, loop, now, [], both, same_ink=False)                         # alike answers at two places: nothing is done (note 99)
+        assert d[1] is None and "same ink" in d[2] and d[0] in ("the mark stays", "the row stays as it is")
+        assert LM.decide2(answers, loop, now, [], both, same_ink=True)[0] in ("printed", "printed as doubtful", "taken out")
 
 
 def test_the_rows_a_reader_is_given_include_the_first_reading():

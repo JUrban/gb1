@@ -157,7 +157,7 @@ def beside(fr, r):
     H89: a mark set after the end of row 18 had row 19 beyond it.)"""
     x0, y0, x1, y1 = fr[r]
     for q, (a0, b0, a1, b1) in fr.items():
-        if q != r and a0 > x0 and min(y1, b1) - max(y0, b0) > 0.5 * min(y1 - y0, b1 - b0):
+        if q != r and a0 > x1 - 100 and min(y1, b1) - max(y0, b0) > 0.5 * min(y1 - y0, b1 - b0):     # it begins where r ends, or further right
             return True
     return False
 

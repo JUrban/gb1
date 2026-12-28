@@ -19840,3 +19840,58 @@ row 16 (the other worker's note 85).  (b) Two answers are two readings of one si
 places fall on the same ink (`place_of`, `same_place`, `page_ink`; notes 86 and 96).  Run on the stored
 answers of H84: the places agree at 17 of 18 rows and differ at the one known (page 67 row 1); the rule
 changes the reason given there and no decision.  Tests: 385 of 385 pass.
+
+## H90 registered: the formula marks the collation of the 1927 notebook left unread, before two blind readers (28 Dec 2026, 01:52 UTC)
+
+*Why.*  Stage 8g had run on 1929/30 only (H83, H84).  The 1927 edition says "28 formula marks left unread".
+The user's "ok" of 28 December I read as a yes to this round; I had named 0.56 million tokens.  With one
+picture a place instead of five it is less than half of that (below).
+*What.*  `scripts/ms1927/marks.py` (`packet`, `score`, `outcome`), tests `tests/test_marks1927.py`; brief
+`config/unread_mark.md` with the paragraph on neighbouring rows of H84 and a paragraph for this notebook.
+The token lists are those of the published edition (`rebuild_edition.sh` into a scratch folder: 0 files
+differ from `edition/ms1927`).  Dry build, seed 90: **42 places: 28 asked marks on 20 pages, 16 of them on
+pages inside a held-back block; 14 hidden controls** on pages outside those blocks, 8 with a formula taken
+out (one that the collator and the second formula reader typed alike, one to six signs) and 6 with a mark
+set between two plain words.  A reader gets the row with the mark, two typed rows above and below, and one
+picture: the row's band over the whole page, reduced, and the part around the mark enlarged twice with
+rulers.  **The pictures are cut from the page built 130 pixels wider** (H88), so no row is cut at an edge.
+The place of a mark along its row comes from the recogniser that set it (the frames of its token; where the
+row was changed since, the nearest aligned words): by frames at 21 of the 28, between aligned words or
+neighbours at 5, by the share of the letters at 2; the enlarged part is 660 pixels of the page wide, 900
+where the place is known only roughly (4).
+*What I look at.*  My rule for this notebook is to see pages other than the writer's 1 to 10 by counts.  The
+run that holds the marks has none of those ten pages, and H89 showed what unseen controls cost (3 of 18
+built wrongly).  **Exception, declared here: I read the typed rows of the 14 controls and look at their
+pictures**; they lie on pages outside the held-back blocks, for which there is no transcription.  Done on
+the dry build: all 14 rows read, 4 pictures looked at (3 with a formula taken out, 1 with a mark between
+words); the place found by the program was the right one in all four, and the three keys are what the ink
+shows.  I do not see an
+asked row, its picture or an answer to it; the outcome reaches the edition by program.
+*Rules.*  A reader counts with 6 or more of the 8 formulas typed as they stood and 5 or more of the 6 marks
+between words answered `nothing`.  The program judges; I read every control answer and name each judgement
+I overrule.  At an asked mark the rule of H84 (`loop_marks.decide2`): printed as doubtful if both counting
+readers type the same and it is not a formula of the row or its neighbours; taken out if both answer
+`nothing`; otherwise the mark stays.  **Before any of that: where the two readers name places that are not
+the same, nothing is done at the mark, whatever they typed** (next paragraph).
+*Pulled before this entry was pushed (01:54 UTC): the other worker's note 99, a review of the same-ink rule I
+wrote this morning.*  Two faults, both real, both mended here with my own edits (their patch read, not
+run): (1) `publish` did not hand the scorer's result to the decision; (2) in `decide2` two alike answers
+were printed before the places were compared, so the rule could not stop what it was written to stop.
+Now the comparison comes first and also holds a `taken out`.  Their measurement against hand-set centres
+on pages 122 and 123: my test (40 pixels of padding, or one piece of ink) accepts the next letter of a
+formula in 9 of 32 cases, and a cancelling stroke joins four lines into one piece of ink.  Taken: **two
+single places are the same only within 25 pixels across and 35 down** (their figure: 39 of 39 right
+places accepted, none of 32 next letters); places given as ranges keep the old test, which is not tested
+on its own.  On the stored answers of H84: 6 pairs of single places, 5 the same, 1 not (page 67 row 1,
+as before); 12 pairs with a range, all the same.  The brief of this round asks for one point at a single
+sign and for the first and last x of a longer formula or of an empty place.  Tests: 390 of 390 pass.
+*The check against the transcription, in sums only.*  16 of the 28 marks lie on pages of held-back blocks.
+The block score of the formulas (`collate.formulas`: exact, wrong, unread, read where the draft has none)
+is summed over those blocks before and after the outcome is put into the lists; only the sums are printed.
+**The outcome goes into the edition if both readers count and, in those sums, "exact" does not fall and
+"wrong" plus "read where the draft has none" rise by no more than "exact" rises.**  If not, it stays out
+and the sums are reported.
+*Expectation.*  Each reader 6 to 8 of 8 and 5 or 6 of 6.  Of the 28 marks: both alike at 8 to 14, both
+`nothing` at 2 to 6, places not on the same ink at 0 to 3.  In the sums: unread down by 4 to 9, exact up by
+3 to 7, wrong and extra together up by 0 to 3.
+About 115,000 tokens a reader (48 megapixels of pictures), **0.23 million in all**, one reader at a time.

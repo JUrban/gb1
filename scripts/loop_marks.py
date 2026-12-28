@@ -357,13 +357,22 @@ def ink_at(mask_stats, box, reach=30):
     return int(win[ys[k], xs[k]])
 
 
+POINT_DX, POINT_DY = 25, 35
+
+
 def same_place(a, b, mask_stats=None, pad=40):
-    """Do two readers' places name the same ink?  True if the places, each widened by `pad`, meet, or (with the
-    page's ink) both lie on one piece of ink; False if neither; None if a place is not given.  Two answers are two
-    readings of one sign only if this holds: at page 67 row 1 the readers of H84 typed two letters at two signs 125
-    pixels apart, and the second was the next word (the other worker's note 86)."""
+    """Do two readers' places name the same ink?  None if a place is not given.  Two single places (x, y): True if
+    they lie within 25 pixels across and 35 down, and nothing else counts, since neighbouring letters of a formula
+    lie some 60 pixels apart and a cancelling stroke can join four lines into one piece of ink (the other worker's
+    note 99, measured against hand-set centres on pages 122 and 123).  A place given as a range: True if the two,
+    each widened by `pad`, meet, or (with the page's ink) both lie on one piece of ink; not tested on its own yet.
+    Two answers are two readings of one sign only if this holds: at page 67 row 1 the readers of H84 typed two
+    letters at two signs 125 pixels apart, and the second was the next word (note 86)."""
     if a is None or b is None:
         return None
+    point = lambda q: q[0] == q[2] and q[1] == q[3]
+    if point(a) and point(b):                                 # two single places: the tolerance of the letter locator, whatever the ink
+        return abs(a[0] - b[0]) <= POINT_DX and abs(a[1] - b[1]) <= POINT_DY
     if a[0] - pad <= b[2] + pad and b[0] - pad <= a[2] + pad and a[1] - pad <= b[3] + pad and b[1] - pad <= a[3] + pad:
         return True
     if mask_stats is not None:
@@ -425,6 +434,8 @@ def decide2(answers, loop, now, near, counting, same_ink=None):
     nothing = two and all(v == "nothing" for v in vals.values())
     alike = two and len(typed) == len(counting) and len(set(typed.values())) == 1
     stays = "the row stays as it is" if now is not None else "the mark stays"
+    if same_ink is False:                                     # before any action: two alike answers at two places are not two readings of one sign
+        return stays, None, "the two readers did not look at the same ink: to be asked again with the place given"
     if loop == "-":
         return ("taken out", "", "both readers found nothing of the row's own at the place, as the reader of the loop had") if nothing else \
                (stays, None, "the readers did not both find nothing of the row's own there")
@@ -437,9 +448,6 @@ def decide2(answers, loop, now, near, counting, same_ink=None):
             return "printed as doubtful", f"[{text}?]", "one of the two readers typed what the reader of the loop read"
         if now is not None and alike and next(iter(typed.values())) == norm(now):
             return stays, None, "both readers typed what the row has"
-        if same_ink is False:
-            return stays, None, ("one of the two readers typed what the reader of the loop read, but the two did not look at the same ink: "
-                                 "to be asked again with the place given") if same else "the two readers did not look at the same ink: to be asked again with the place given"
         return stays, None, "one of the two readers typed what the reader of the loop read" if same else "neither reader typed what the reader of the loop read"
     if nothing:
         return "taken out", "", "both readers found nothing of the row's own at the mark"
@@ -448,8 +456,6 @@ def decide2(answers, loop, now, near, counting, same_ink=None):
         if len(run) >= 4 and any(within(run, seq) for seq in near):
             return stays, None, "both readers typed a formula that the edition already has in this row or in the row above or below"
         return "printed as doubtful", f"[{answers[sorted(counting)[0]].strip()}?]", "both readers typed it; no reader who had the argument has read this mark"
-    if same_ink is False:
-        return stays, None, "the two readers did not look at the same ink: to be asked again with the place given"
     return stays, None, "the two readers did not answer the same"
 
 
@@ -478,7 +484,9 @@ def cmd_publish(a):
         near = [sum((norm(f) for f in re.findall(r"\$[^$]*\$", rows[k]["text"])), ()) for k in (f"{x['row'] + d:02d}" for d in (-1, 0, 1)) if k in rows]
         lp = dict(reading=x["loop"], certainty=None, ledger=None) if x.get("loop") else loop.get((x["page"], x["row"]))
         if h84:
-            decision, printed, why = decide2({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, x.get("old"), near, counting)
+            located = {q["name"]: q.get("same_place") for q in score.get("asked", [])}       # as `score` found it: score again if a note changes
+            decision, printed, why = decide2({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, x.get("old"), near, counting,
+                                             same_ink=located.get(x["name"]) if len(counting) == 2 else None)
         else:
             decision, printed, why = decide({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, near, counting)
         tally[decision] = tally.get(decision, 0) + 1
