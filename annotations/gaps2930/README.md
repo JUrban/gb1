@@ -28,9 +28,10 @@ Report: `reports/gaps2930.md`.  How it was made, by which models, at what cost: 
   done in print (`scripts/scholar.py edition-score`, rule in `verdict_and_act`; notebook H26b, H26c).  A page's
   `scholar` list in `pNNN.json` is the table of its block G.
 * `answers/recheck/`: the second reader (`o01`, another model) of 128 transcribed rows: the 64 on which the first
-  reader's formula was not the transcription's (`answers/third/differing.json`) and 64 others; `rows.json` the
-  rows given, `looked_at.json` what a look at each of the 45 agreed places showed.
-* `transcription_formulas.json`: those 45 places, read by the edition builder for block G of their pages
+  reader's formula was not the transcription's (`answers/third/differing.json`; 61 rows since the repair of 28 Dec 2026) and 64 others; `rows.json` the
+  rows given, `looked_at.json` what a look at each of the 45 agreed places showed (42 since 28 Dec 2026: three were one name typed
+  two ways, which the comparison now takes as the same; notebook H98).
+* `transcription_formulas.json`: those 42 places, read by the edition builder for block G of their pages
   (`src/edition/machine.py`, `transcription_formulas`).  It is about the transcription's formulas, not about the
   rows without transcription.
 

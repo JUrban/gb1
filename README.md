@@ -41,9 +41,10 @@ Working notes with every experiment, dead end and decision are in
   proposals carry the mark.  No word is changed by it.  Five ways of adding a reader's vote, counted on stored
   readings, find at most one in eight of the remaining differences, and at six in ten of them an independent
   reader of the ink has the chain's word, not the transcription's.
-  The same readers, given 241 rows the expert *has* transcribed, list 45 formulas that two readers of two models
-  typed alike and not as the transcription: 27 are slips of the transcription (15 seen in the photograph, 12
-  unbalanced or garbled as typed), 12 another way of typing, 6 undecided; about one formula in nine of four or
+  The same readers, given 241 rows the expert *has* transcribed, list 42 formulas that two readers of two models
+  typed alike and not as the transcription (45 until 28 Dec, when three turned out to be one name typed two ways
+  and a defect of the comparison): 27 are slips of the transcription (15 seen in the photograph, 12
+  unbalanced or garbled as typed), 9 another way of typing, 6 undecided; about one formula in nine of four or
   more symbols has a slip (`notes/transcription_doubts.md`, block G of 29 pages).
   5.97 million reader tokens and 0.10 million for a third look at letters, 1.15 million for the third reading,
   0.04 million for the English and 0.12 million for the second reader of the transcribed rows; no GPU.
@@ -346,6 +347,16 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026, later: a defect of the formula comparison, found by the other worker, repaired** (H98,
+  `src/formulas.py`; their note `advice/adviser/117-signs`).  A name in German letters typed as one group
+  (`\mathfrak{Eind}`) was taken apart into invented signs, so it never matched the same name typed letter by
+  letter or in Latin letters.  No reader was asked; with the old forms both chains give every stored file byte
+  for byte.  Effects: of the 29 long formulas of the 1927 notebook counted as differing in a sign, 6 differ
+  only in the alphabet of one name (23 sign places are left; no doubt mark moves, and those six keep their
+  mark until the name is read in the ink, because one name repeated on six rows is one decision, not six);
+  the sums against the notebook's draft are unchanged in all 435 cells; on 1929/30 three "formulas two
+  readers typed otherwise than the transcription" on page 123 were the same formula and are off the list
+  (42 places, not 45); the untranscribed rows are unchanged.
 - **28 Dec 2026: the lecture's machine-read rows, the comparison of two typings and the English** (H96, H97;
   `reports/gaps2930.md`, last two sections).  *Without a reader:* whether two readers "typed a formula alike" is
   decided by a program, and it had counted four ways of typing the same ink as two readings (a formula and its

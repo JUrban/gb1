@@ -21151,3 +21151,62 @@ style differences through a group name keep their mark (the guard) until the nam
 the next reader round.  (c) The records of H92 to H95 are not rewritten: they report what was compared
 then; the pages' sentence on what two readings differ in is rebuilt.  (d) If a stored score against a
 transcription changes, both numbers are reported.
+
+## H98 result: six "sign" disputes of the 1927 notebook are one name in two alphabets; three false formula doubts off page 123 of 1929/30; no doubt mark moves (28 Dec 2026, 22:13 UTC)
+
+Registered at `33024d5e` (remote = local checked before the count).  No reader, zero tokens.  The pull before
+the push brought notes 123 and 124 of the other worker (their local model on H91's places with one answer
+field, and on the sixteen word disputes of 122 with a length control): plans for runs on their host, nothing
+asked of me.
+
+*The 1927 notebook* (`rebuild_edition.sh`, then `S/h95/open_places.py`, `S/h95/check_text.py`, `keyed.py`):
+long formulas the two readers typed differently 116, settled 59, open 57 as before; **open by kind: ends 26,
+signs 23 (was 29), style 6 (was 0), ends and style 2.**  The style rule marks 21 formulas as before: the six
+are held by the guard.  Doubt marks on formulas in `text.md` 172 to 172; `text.md` and `pages.json` byte for
+byte the same; one page file differs (`p093.md`, a page inside a held-back block: eight lines of its section
+on the second reading, six table rows now say "the same signs; only the style of letters differs").  The
+second reader's counts by length shift by two formulas between the classes of 4 to 10 and 11 or more signs
+(a name is three signs now, not six), no count of same or another changes.  Keyed sums against the draft:
+0 of 435 cells changed, so the draft has no formula paired with any of the six.
+*Against the expectation:* signs 23, style 6, ends 26, ends and style 2: as expected, and as the other
+worker's replay.  Marks 172 (168 to 172).  New marks 0.  Keyed cells changed 0 (a handful at most).
+All six stand on one page; whether a German name of several letters is "German letters" or a word in
+ordinary German script written into a formula is a question about one name, to be put to a reader once.
+
+*The untranscribed rows of 1929/30* (`S/g30r/chain96.sh`): 0 of 96 records differ, third readings the same
+file; 59 doubtful formulas (expected 55 to 59).  The 41 groups in those files are typed alike by both readers.
+*What I had not expected: the check of the transcription's own formulas.*  `third-score` on the 223
+transcribed rows: formulas of 11 or more signs as the transcription 90 (was 87), rows on which the first
+reader differs 61 (was 64).  `third-doubts`, run again with the old forms first (the published list byte
+for byte) and then repaired: **places where two readers agree against the transcription 42, not 45**; gone
+are page 123 rows 15, 16 and 17, the names *Eind.* and *Umkeind.* typed as one group by both readers and
+letter by letter in the transcription; the other 42 places are unchanged entry for entry; none is new.
+On 26 Dec I had sorted these three by eye as "another way of typing" and written that the comparison
+should learn it before it is run again; it had not, until the other worker found the cause.
+`formula_recount.py`: first count 181 of 243 as the transcription (178), corrected count 192 (189), still
+differing 51 (54), of those the second reader has the first reader's formula at 43 (46).  Both numbers are
+in `reports/gaps2930.md` (rule d).
+
+*Applied (rule a):* no new mark, no row text changed.  Published: `edition/ms1927/p093.md`;
+`annotations/gaps2930/transcription_formulas.json` (42 places) and `answers/third/differing.json` (61 rows);
+`edition/pages/p123.md` (block G three rows fewer; all 125 pages built, one differs); the three rows of
+`notes/transcription_doubts.md` marked "off the list"; `reports/gaps2930.md` (new section), both
+`PROVENANCE.json`, both READMEs.  In `data/gaps2930` the run folders G3 and G4 hold the new `differing.json`,
+`agreeing.json` and `doubts.json`, the previous kept beside them as `*_before_h98.json`.
+*(b)* the six keep their mark.  *(c)* the records of H92 to H95 are as they were; their "29 long places
+that differ in a sign" is 23 by today's comparison.
+Tests 438 of 438; supplied files 299 unchanged.
+
+*Not checked.*  The private 1934 reading and the stored results of the scholar loop also compared formulas
+with the old forms; they are not built or scored again here (the count file of H34 is kept as agreed).
+Every later comparison uses the repaired forms.  A quirk left alone: the normal form writes a German letter
+as `FR` and the letter, so three plain letters F, R, x typed without a space would read as a German x; no
+such formula is known to me.
+*A gotcha for repeating `third-doubts`:* the run folder must be named `G4`; under another name the reader's
+index matches no row and the command reports "rows not read 128" and an empty list.
+
+*Next, one reader (to be registered with its cost before it runs):* the 23 long sign places, typed blind by
+a reader of the collator's make, with the other worker's advice of note 117 (the place of the difference
+found by program and not shown as a winner; at a gap, first whether a stroke stands there; controls: an
+identical pair, a true gap, a decoy from the same page), and in the same packet the one name of the six
+style places with Latin and German controls.

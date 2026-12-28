@@ -231,8 +231,12 @@ second reader's at none, and the first reader's letter at 34 of 35 letters typed
 ([`annotations/ms1927/keyed_h95`](../../annotations/ms1927/keyed_h95/README.md)).  By a rule fixed
 beforehand, a second reading that differs only in the alphabet of letters no longer marks a formula.
 **68 of the 652 long formulas are now printed as doubtful after two readings** (57 where the two differ:
-26 in where the formula ends, 29 in a sign, 2 in both ends and alphabet; 11 where the second reader typed
-none).  The sentence above, that a marked formula is more likely wrong than right, was measured on the
+26 in where the formula ends, 23 in a sign, 6 in the alphabet of one name, 2 in both ends and alphabet; 11
+where the second reader typed none).  (Until 28 Dec 2026 the six counted as sign differences: one reader types
+the name as a group of German letters, the other in Latin letters, and the comparison took the group apart
+wrongly; found by the other worker, `advice/adviser/117-signs`.  The six stand on six rows of one page and
+keep their mark until the name has been read in the ink: one name repeated is one decision, and the rule
+on alphabets was measured on single letters.)  The sentence above, that a marked formula is more likely wrong than right, was measured on the
 1929/30 manuscript; on the keyed blocks of this notebook the draft has the marked long formula at 9 of 12
 and the unmarked one at 37 of 48, so until today the mark told little apart here.  For the places that
 differ in a sign there is no key.

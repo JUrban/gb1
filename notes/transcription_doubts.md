@@ -511,6 +511,8 @@ figure, in question.
 
 **12 places that are another way of typing the same ink, and no doubt about the transcription.**  Two of them I
 looked at (page 22 row 11, page 44 row 26); the others are sorted from the typed formulas.
+(28 Dec 2026: three of the twelve, page 123 rows 15 to 17, were no difference at all but a defect of the comparison;
+with it repaired the list has 42 places, 9 of this kind.)
 
 | page | row | transcription | both readers, independently | the difference |
 |---|---|---|---|---|
@@ -523,9 +525,9 @@ looked at (page 22 row 11, page 44 row 26); the others are sorted from the typed
 | 32 | 25 | `\underline{ a\,b \rightarrow c}` | `ab \to c` | the transcription underlines a premise; the readers do not type the line |
 | 44 | 26 | `\overline{\overline{B} \rightarrow \overline{A}}` | `\overline{B} \to \overline{A}` | bars over B and over A; the long line above is the stroke of the inference, which the transcription types as a bar over the whole (as on row 31 of the page) |
 | 63 | 5 | `\underline{ \mathfrak A \rightarrow \mathfrak B }` | `\frac{\mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}` | the readers type premise and conclusion as a fraction; the transcription underlines the premise |
-| 123 | 15 | `\mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)` | `\mathfrak{Eind}._{x y} A(x,y)` | a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same |
-| 123 | 16 | `\mathfrak U \mathfrak m \mathfrak k \mathfrak e \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y) \sim \mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)\,\&\, \mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(y,x)` | `\mathfrak{Umkeind}._{x,y} A(x,y) \sim \mathfrak{Eind}._{x,y} A(x,y) \& \mathfrak{Eind}_{x,y} A(y,x)` | a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same |
-| 123 | 17 | `\mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)` | `\mathfrak{Eind}_{x,y} A(x,y) \& (x)(Ey)A(x,y)` | a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same |
+| 123 | 15 | `\mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)` | `\mathfrak{Eind}._{x y} A(x,y)` | a word in German letters, typed letter by letter or as one group.  Since 28 Dec 2026 the comparison takes the two as the same (notebook H98): **off the list**, the page no longer shows it |
+| 123 | 16 | `\mathfrak U \mathfrak m \mathfrak k \mathfrak e \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y) \sim \mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)\,\&\, \mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(y,x)` | `\mathfrak{Umkeind}._{x,y} A(x,y) \sim \mathfrak{Eind}._{x,y} A(x,y) \& \mathfrak{Eind}_{x,y} A(y,x)` | a word in German letters, typed letter by letter or as one group.  Since 28 Dec 2026 the comparison takes the two as the same (notebook H98): **off the list**, the page no longer shows it |
+| 123 | 17 | `\mathfrak E \mathfrak i \mathfrak n \mathfrak d _{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)` | `\mathfrak{Eind}_{x,y} A(x,y) \& (x)(Ey)A(x,y)` | a word in German letters, typed letter by letter or as one group.  Since 28 Dec 2026 the comparison takes the two as the same (notebook H98): **off the list**, the page no longer shows it |
 
 **6 places I looked at and could not decide.**
 

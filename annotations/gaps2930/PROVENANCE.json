@@ -1363,5 +1363,63 @@
   },
   "checked_by_program": "no row's text differs otherwise than by doubt marks on formulas; no new mark; no record of a test page changes",
   "notebook": "H96 (registered at b442956d before the count)"
+ },
+ "normaliser_repaired_28_Dec_2026": {
+  "registered_and_reported": "H98 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "33024d5e",
+  "what": "src/formulas.py: one letter command over a group of two or more letters is those letters (\\mathfrak{Eind} had been taken apart into \\mathfr, the letter a, a k and the group in braces); a group with anything but letters in it stays as typed; switch GB_STYLE_GROUPS=0 for the forms as they were",
+  "found_by": "the other worker, advice/adviser/117-signs (their code was read, not run)",
+  "readers": "none; no model was asked",
+  "tokens_in_all": 0,
+  "baseline": "with GB_STYLE_GROUPS=0 the chain gives the 96 records, the third readings, differing.json and transcription_formulas.json byte for byte",
+  "untranscribed_rows": {
+   "records_changed": 0,
+   "third_readings_changed": false,
+   "doubtful_formulas_by_the_rows_count": [
+    59,
+    59
+   ]
+  },
+  "transcribed_rows_check": {
+   "formulas_of_four_or_more_symbols": 243,
+   "first_reader_as_the_transcription_first_count": [
+    178,
+    181
+   ],
+   "corrected_count_formula_recount": [
+    189,
+    192
+   ],
+   "rows_on_which_the_first_reader_differs": [
+    64,
+    61
+   ],
+   "places_where_two_readers_agree_against_the_transcription": [
+    45,
+    42
+   ],
+   "gone": "page 123 rows 15, 16, 17: one name in German letters typed as a group by both readers and letter by letter in the transcription",
+   "another_way_of_typing": [
+    12,
+    9
+   ],
+   "slips_of_the_transcription": [
+    27,
+    27
+   ],
+   "undecided": [
+    6,
+    6
+   ],
+   "new_places": 0
+  },
+  "pages_changed": [
+   "edition/pages/p123.md (block G: three rows fewer)"
+  ],
+  "files": {
+   "transcription_formulas.json": "12e9221aa8a677499e9fad7b1d0b2edb2ddb3fad7dd969b2f6238a72945d20d5",
+   "answers/third/differing.json": "b35f58fa4838eec3e8cfa60aa3c3d5d365ba141d2575d07296fca3d027fba974"
+  },
+  "tests": "438 of 438"
  }
 }

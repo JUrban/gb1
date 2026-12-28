@@ -787,45 +787,6 @@
  {
   "page": 123,
   "name": "p123",
-  "row": 15,
-  "given": "¤",
-  "formulas": [
-   {
-    "mark": 1,
-    "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)",
-    "third": "$\\mathfrak{Eind}._{x,y} A(x,y):$"
-   }
-  ]
- },
- {
-  "page": 123,
-  "name": "p123",
-  "row": 16,
-  "given": "¤",
-  "formulas": [
-   {
-    "mark": 1,
-    "transcription": " \\mathfrak U  \\mathfrak m  \\mathfrak k  \\mathfrak e  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y) \\sim  \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\, \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(y,x)",
-    "third": "$\\mathfrak{Umkeind}._{x,y} A(x,y) \\sim \\mathfrak{Eind}._{x,y} A(x,y) \\& \\mathfrak{Eind}_{x,y} A(y,x)$"
-   }
-  ]
- },
- {
-  "page": 123,
-  "name": "p123",
-  "row": 17,
-  "given": "¤",
-  "formulas": [
-   {
-    "mark": 1,
-    "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\,(x)(Ey)A(x,y)",
-    "third": "$\\mathfrak{Eind}_{x,y} A(x,y) \\& (x)(Ey) A(x,y)$"
-   }
-  ]
- },
- {
-  "page": 123,
-  "name": "p123",
   "row": 18,
   "given": "¤",
   "formulas": [

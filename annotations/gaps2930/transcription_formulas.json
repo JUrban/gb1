@@ -424,36 +424,6 @@
    "kind": "photograph: the readers' formula",
    "seen": "B(x,y) ∼ A(x); the transcription's (ABx,y) is garbled",
    "looked_at": true
-  },
-  {
-   "page": 123,
-   "row": 15,
-   "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)",
-   "first": "$\\mathfrak{Eind}._{x,y} A(x,y):$",
-   "second": "$\\mathfrak{Eind}._{x y} A(x,y)$",
-   "kind": "another way of typing the same ink",
-   "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
-   "looked_at": false
-  },
-  {
-   "page": 123,
-   "row": 16,
-   "transcription": " \\mathfrak U  \\mathfrak m  \\mathfrak k  \\mathfrak e  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y) \\sim  \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\, \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(y,x)",
-   "first": "$\\mathfrak{Umkeind}._{x,y} A(x,y) \\sim \\mathfrak{Eind}._{x,y} A(x,y) \\& \\mathfrak{Eind}_{x,y} A(y,x)$",
-   "second": "$\\mathfrak{Umkeind}._{x,y} A(x,y) \\sim \\mathfrak{Eind}._{x,y} A(x,y) \\& \\mathfrak{Eind}_{x,y} A(y,x)$",
-   "kind": "another way of typing the same ink",
-   "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
-   "looked_at": false
-  },
-  {
-   "page": 123,
-   "row": 17,
-   "transcription": " \\mathfrak E  \\mathfrak i  \\mathfrak n  \\mathfrak d _{x,y}A(x,y)\\,\\&\\,(x)(Ey)A(x,y)",
-   "first": "$\\mathfrak{Eind}_{x,y} A(x,y) \\& (x)(Ey) A(x,y)$",
-   "second": "$\\mathfrak{Eind}_{x,y} A(x,y) \\& (x)(Ey)A(x,y)$",
-   "kind": "another way of typing the same ink",
-   "seen": "a word in German letters, typed letter by letter or as one group; the comparison does not take the two as the same",
-   "looked_at": false
   }
  ]
 }
