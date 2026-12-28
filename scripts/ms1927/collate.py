@@ -873,9 +873,10 @@ def first_reading(t):
 def settled(t):
     """A third look at single letters (scripts/ms1927/letters.py) left no difference between the two readings, or a
     third reader who saw neither typed the first reading sign for sign (scripts/ms1927/third.py), or the second
-    reading has the same signs in another style of letters and the rule of scripts/ms1927/style_rule.py holds."""
+    reading has the same signs in another style of letters and the rule of scripts/ms1927/style_rule.py holds, or a
+    reader who had both typings, the argument and the photograph found the first reading in the ink (arbiter.py, H99)."""
     return (bool((t.get("third") or {}).get("settles")) or bool((t.get("third_typing") or {}).get("clears"))
-            or bool((t.get("second") or {}).get("style_only")))
+            or bool((t.get("second") or {}).get("style_only")) or bool((t.get("seen") or {}).get("settles")))
 
 
 def kind_note(first, second):
@@ -904,15 +905,18 @@ def second_reading_section(A):
     typed3 = [t for t in other if (t.get("third_typing") or {}).get("clears") and t not in done]       # scripts/ms1927/third.py
     done = [t for t in done if (t.get("third") or {}).get("settles")]
     styled = [t for t in other if t["second"].get("style_only") and t not in done and t not in typed3]   # scripts/ms1927/style_rule.py
+    seen = [t for t in other if (t.get("seen") or {}).get("settles") and t not in done and t not in typed3 and t not in styled]   # scripts/ms1927/arbiter.py --ink
+    in_ink = (f"{len(seen)} a reader who had both typings, the argument and the photograph found in the ink as the first reader typed {'them' if len(seen) != 1 else 'it'}, and "
+              f"{'they are' if len(seen) != 1 else 'it is'} printed plain (section on the reader with the argument and the photograph, below), ") if seen else ""
     sr_ = A.get("style_rule") or {}
     letters = (f"{len(styled)} differ{'s' if len(styled) == 1 else ''} from the second reading only in the style of letters (German or Latin) and "
                f"{'is' if len(styled) == 1 else 'are'} printed plain (where this notebook's draft transcription could be asked, on other pages, it had the first "
                f"reader's letter at {sr_.get('first', '?')} of {sr_.get('letters', '?')} such letters; `scripts/ms1927/style_rule.py`), ") if styled else ""
     again = (f"{len(typed3)} a third reader who saw neither typing typed as the first, sign for sign, and {'they are' if len(typed3) != 1 else 'it is'} printed plain "
              f"(section on the third typing, below), ") if typed3 else ""
-    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked and not typed3 and not styled else
-            f"; of the other {len(other)}, " + (f"{len(done)} differ only in a letter that a third look settled (below) and are printed plain, " if looked else "") + again + letters +
-            f"{len(other) - len(done) - len(typed3) - len(styled)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
+    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked and not typed3 and not styled and not seen else
+            f"; of the other {len(other)}, " + (f"{len(done)} differ only in a letter that a third look settled (below) and are printed plain, " if looked else "") + again + letters + in_ink +
+            f"{len(other) - len(done) - len(typed3) - len(styled) - len(seen)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
     out = [f"**The formulas, read a second time** ({sr['by']}; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed "
            f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
            f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
@@ -927,7 +931,8 @@ def second_reading_section(A):
         out[0] += (f"  {len(turned)} formulas the two readers typed alike, sign for sign, but in another order within their row "
                    f"(formulas side by side or one above the other); these count as the same reading.")
     first = first_reading
-    chosen = lambda t: (" (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else "") + kind_note(first(t), t["second"]["text"])
+    chosen = lambda t: ((" (printed: the reader with the argument and the photograph found it in the ink, see below)" if "photograph" in (t["arbiter"].get("by") or "") else
+                         " (printed: the reader of the argument requires it, see below)") if t.get("arbiter") else "") + kind_note(first(t), t["second"]["text"])
     kinds = [differ_in(first(t), t["second"]["text"])[0] for t in other if t["second"]["text"]]
     if other and not looked:
         out += ["| row | first reading (printed" + (", unless the second is marked so" if any(t.get("arbiter") for t in other) else "") + ") | second reading |", "|---|---|---|"]
@@ -1070,6 +1075,10 @@ def cmd_edition(args):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import arbiter as AR
             sec += AR.arbiter_section(A)
+        if A.get("arbiter_ink"):                                # the same before a reader who had the photographs too (H99)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import arbiter as AR
+            sec += AR.arbiter_section(A, ink=True)
         if A.get("third_typing"):                               # scripts/ms1927/third.py: such formulas typed a third time by a reader who saw neither typing
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import third as TH
@@ -1105,7 +1114,9 @@ def cmd_edition(args):
             e["formulas_second"] = dict(by=A["second_formula_reading"]["by"], compared=len(lf), same=sum(lf), doubtful=len(lf) - sum(lf) - st)
             sty = sum(1 for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("style_only") and not (t.get("third") or {}).get("settles") and not (t.get("third_typing") or {}).get("clears"))
             dvd = sum(1 for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("divided") and t.get("k") is not None)
-            e["formulas_second"].update(**(dict(plain_by_the_rule_on_letter_style=sty) if sty else {}), **(dict(same_signs_divided_differently=dvd) if dvd else {}))
+            ink = sum(1 for t in A["tokens"] if not t["struck"] and (t.get("seen") or {}).get("settles") and not (t.get("second") or {}).get("same", True))
+            e["formulas_second"].update(**(dict(plain_by_the_rule_on_letter_style=sty) if sty else {}), **(dict(same_signs_divided_differently=dvd) if dvd else {}),
+                                        **(dict(first_reading_found_in_the_ink=ink) if ink else {}))
             if A.get("third_look"):
                 e["formulas_second"]["settled_by_third_look"] = st; e["formulas_third"] = dict(by=A["third_look"].get("by"), questions=len(A["third_look"].get("questions") or []))
         # Keep the original denominator even when upgrading an already collated

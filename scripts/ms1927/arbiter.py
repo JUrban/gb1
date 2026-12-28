@@ -2,6 +2,7 @@
 """Two typed formulas at one place, and the argument as arbiter (stage 8h of the scholar loop, on the 1927 notebook).
 
     arbiter.py packet LISTS DEST [--seed 92 --near 12 --ends 8 --other 8 --neither 6 --third 6 --readers opus --sittings 2]
+                                  [--ink 1.5 --kinds signs,style --style 4]   with photographs of every place (H99)
     arbiter.py score DEST [--controls]          counts; --controls prints the hidden controls outside held-back blocks
     arbiter.py check DEST                       evaluator: the formula score of the held-back blocks before and after, sums only
     arbiter.py apply OUTCOME.json LISTS [...]   the outcome into collated token lists (rebuild_edition.sh, after marks.py)
@@ -20,6 +21,11 @@ beside a wrong one.  The wrong one is made from what the two readers really did 
 of one to three signs taken from a real pair of readings; a run of signs at one end more or less; another formula
 of the same page), so that a control pair looks like a real pair.  At some controls both candidates are wrong
 (`neither`).  Formulas whose letters a third look at the ink settled are natural pairs and are counted apart.
+
+With `--ink` (notebook H99) the reader also gets photographs of every place and is asked which of the two the ink
+has: the argument says what to look for, the ink decides.  `--kinds` asks only the long places whose two typings
+differ in that way (`formulas.differ_in`); `--style N` adds controls whose wrong candidate has one letter in the
+other alphabet.  Only then a first reading that the reader finds in the ink loses its doubt mark.
 """
 import argparse, collections, glob, json, os, random, re, shutil, sys
 
@@ -29,6 +35,8 @@ import marks as MK  # noqa: E402
 
 PLACE = "⟦{}⟧"
 BY = "a reader of the argument (H92)"
+BY_INK = "a reader who had both typings, the argument and the photograph (H99)"
+FIRST_SEEN = "first reading found in the ink, mark off"
 ANSWERS = ("A", "B", "either", "neither")
 PAIR = {"(": ")", "[": "]", "{": "}"}
 
@@ -152,7 +160,7 @@ def pools(pairs):
     for a, b in pairs:
         for x, y in ((a, b), (b, a)):
             for ctx, src, dst in differences(x, y):
-                if len(src) <= 3 and len(dst) <= 3 and all(depth(r)["{"] == (0, False) for r in (src, dst)):
+                if len(src) <= 3 and len(dst) <= 3 and all(depth(r)["{"] == (0, False) and "\\\\" not in r for r in (src, dst)):   # (a line break is typing, not ink)
                     near.append((ctx, src, dst))
             if 2 <= len(y) - len(x) <= 6 and len(x) >= 1:
                 if y[:len(x)] == x:
@@ -195,6 +203,18 @@ def ends_decoy(truth, ends, rng, tries=200):
     return None
 
 
+def style_decoy(truth, rng, german=None):
+    """The true formula with one letter in the other alphabet, wherever it stands in the formula: a German letter in
+    Latin script (german=False), a Latin capital in German script (german=True), or whichever is there."""
+    ger = sorted({s for s in truth if re.fullmatch(r"\\mathfrak [A-Za-z]", s)}); lat = sorted({s for s in truth if re.fullmatch(r"[A-Z]", s)})
+    ways = ([("to latin", x) for x in ger] if german is not True else []) + ([("to german", x) for x in lat] if german is not False else [])
+    if not ways:
+        return None
+    way, x = rng.choice(ways); y = x[-1] if way == "to latin" else f"\\mathfrak {x}"
+    d = [y if s == x else s for s in truth]
+    return d if sound(d, truth) else None
+
+
 def other_decoy(truth, others, rng):
     """Another formula of the same page, of a like length."""
     n = len(norm(show(truth))); fit = [o for o in others if sound(o, truth) and 0.5 * n <= len(norm(show(o))) <= 2 * n + 1]
@@ -221,13 +241,16 @@ def ordinal(tokens, pname, i):
     return sum(1 for t in tokens[:i + 1] if formula_token(t) and key(t) == key(tokens[i]))
 
 
-def asked_places(lists):
+def asked_places(lists, kinds=None):
+    """The places where two typings differ and nothing settled it.  kinds: only formulas of four or more signs whose
+    typings differ in one of these ways (`formulas.differ_in`: signs, style, ends, ends and style)."""
     import collate as C
+    from formulas import differ_in
     out = []
     for n, L in sorted(lists.items(), key=lambda kv: kv[1]["page"]):
         per = collections.Counter()
         for i, t in enumerate(L["tokens"]):
-            if differs(t):
+            if differs(t) and (not kinds or (len(norm(t["text"])) >= C.SECOND_FROM and differ_in(C.first_reading(t), t["second"]["text"])[0] in kinds)):
                 per[t["row"]] += 1
                 out.append(dict(page=L["page"], pname=n, pg=t.get("pg") or n, row=t["row"], i=i, ord=ordinal(L["tokens"], n, i), kind="asked",
                                 sub="long" if len(norm(t["text"])) >= C.SECOND_FROM else "short", first=t["text"], second=t["second"]["text"].strip(),
@@ -235,14 +258,14 @@ def asked_places(lists):
     return out
 
 
-def control_places(lists, pages, asked, quota, rng, per_page=2):
+def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
     """Hidden controls on the pages of the packet.  quota: {kind: how many}.  A control stands at a formula that the
     collator typed with certainty 80 or more and the second reader typed alike, in a row without a place asked,
     a mark, struck text or an unread outline, and not next to another control's row."""
     import collate as C
     pairs = [(signs(x["first"]), signs(x["second"])) for x in asked]
     for n, L in lists.items():                                   # the pairs a third look settled are real pairs too
-        pairs += [(signs((t["third"].get("was") or t["text"])), signs(t["second"]["text"])) for t in L["tokens"]
+        pairs += [(signs(C.first_reading(t)), signs(t["second"]["text"])) for t in L["tokens"]      # (settled since H94 also without a third look)
                   if formula_token(t) and C.settled(t) and (t.get("second") or {}).get("text")]
     near, ends = pools(pairs)
     taken = {(x["pname"], x["pg"], x["row"]) for x in asked}; cand, third = [], []
@@ -258,11 +281,13 @@ def control_places(lists, pages, asked, quota, rng, per_page=2):
                 if not formula_token(t) or not norm(t["text"]):
                     continue
                 if C.settled(t) and (t.get("second") or {}).get("text") and norm(t["second"]["text"]):
-                    third.append((n, pg, r, i))
+                    if t.get("third"):                           # a pair that a third look at single letters settled
+                        third.append((n, pg, r, i))
                 elif t["cert"] >= 80 and (t.get("second") or {}).get("same") is True:
                     cand.append((n, pg, r, i))
     rng.shuffle(cand); rng.shuffle(third)
-    kinds = [k for k in ("near", "ends", "other", "neither") for _ in range(quota.get(k, 0))]; rng.shuffle(kinds)
+    kinds = [k for k in ("near", "ends", "other", "neither", "style") for _ in range(quota.get(k, 0))]; rng.shuffle(kinds)
+    to_german = drawn(quota.get("style", 0), rng)                # as many controls whose true letter is Latin as German
     # as large a share of short formulas (one to three signs) among the controls as among the places asked; only a
     # change of signs can be put into a short formula
     n_short = round(sum(x["sub"] == "short" for x in asked) / max(1, len(asked)) * (len(kinds) + quota.get("third", 0)))
@@ -287,13 +312,17 @@ def control_places(lists, pages, asked, quota, rng, per_page=2):
             return ends_decoy(truth, ends, rng)
         if kind == "other":
             return other_decoy(truth, page_formulas(n, i), rng)
+        if kind == "style":
+            return style_decoy(truth, rng, german=to_german[-1] if to_german else None)
         return None
 
     for kth, kind in enumerate(kinds):
         want_short = kth in short_at; done = False
         for c in cand:
             n, pg, r, i = c; t = lists[n]["tokens"][i]; truth = signs(t["text"]); ln = len(norm(t["text"]))
-            if not free(n, pg, r) or (ln < C.SECOND_FROM) != want_short or (kind in ("ends", "other") and ln < C.SECOND_FROM):
+            if not free(n, pg, r) or (ln < C.SECOND_FROM) != want_short or (kind in ("ends", "other", "style") and ln < C.SECOND_FROM):
+                continue
+            if only and c not in only:                           # with photographs: only formulas whose row the page picture places
                 continue
             if kind == "neither":
                 a = near_decoy(truth, near, rng); b = other_decoy(truth, page_formulas(n, i), rng) or ends_decoy(truth, ends, rng) or near_decoy(truth, near, rng)
@@ -304,6 +333,8 @@ def control_places(lists, pages, asked, quota, rng, per_page=2):
                 d = make(kind, truth, n, i)
                 if d is None:
                     continue
+                if kind == "style":
+                    to_german.pop()
                 pair, key = [truth, d], None
             flip = flips.pop()
             if flip:
@@ -415,18 +446,120 @@ Last, `done.txt` with one line: how many `A`, `B`, `either`, `neither`.
 """
 
 
+BRIEF_INK = """# Which of the two formulas stands in the manuscript?
+
+You get pages of lecture notes of a logician, written in the 1920s in shorthand, as a program and several readers
+have typed them: German words in lower case, formulas in `$…$` (LaTeX; `\\mathfrak{A}` is a German capital,
+`\\overline{A}` a bar for negation, `(Ex)` "there is an x", `(x)` "for all x", `\\to`, `\\&`, `\\vee`).  The typing
+has mistakes: a word can be wrong or missing; `⟨…⟩` is an outline nobody read, `[…?]` a doubtful reading, `~~…~~`
+text the writer struck out, `◌` a formula nobody typed.
+
+At the numbered places `⟦1⟧`, `⟦2⟧`, … a formula stands in the manuscript, and two readers of the handwriting
+have typed it differently.  Under each page the two typings are listed as `A` and `B`, in an order drawn at
+random.  A program has typed all candidates out in one uniform way (`\\overline A` for a bar over A,
+`\\mathfrak A`, no spaces); how a candidate is typed can differ from the typing of the same formula in the text and
+says nothing.  For every place you have photographs of the manuscript.  **Say which of the two the ink has.**
+
+## How to work (the order matters)
+
+1. **Read the page as text first** and follow what it does: what is defined, claimed, derived; which letters
+   stand for what; which formula a later row takes up again.
+2. **For each place, find where exactly `A` and `B` differ**: a letter, a sign, a bar, an index, a bracket, a
+   piece that one has and the other lacks, a name in German or in Latin script.  Work out what each version says
+   and which one the sentence or the step needs, if it needs one.  Write down for yourself what stroke of ink
+   would tell the two apart.
+3. **Then look at the photograph at that spot.**  Where one typing has a sign that the other lacks, settle first
+   whether there is ink at the spot at all, and whose: the row's own, the tail of a letter of the row above or
+   below, an addition written above or below the line and led in by a mark, something written over or struck
+   out.  Compare the stroke with the same letter or sign where both typings agree, in this row or the rows
+   next to it in the picture.
+4. **Go back and forth.**  If the ink does not show what the argument needs, think about the argument again; if
+   the argument needs something that neither typing has, look in the ink for exactly that.
+
+The rule: the mathematics tells you what to look for and may choose between readings that the ink allows.  It
+may not put on the page what the ink does not show.  An answer `A` or `B` means: I saw it.
+
+## How to answer
+
+* `A` or `B`: the ink has this one where the two differ.  Say which stroke decides it.
+* `either`: the photograph does not decide (the stroke can be read both ways, the spot is not in the pictures,
+  or the two differ only in the way of typing).  Say in the last column what the argument would prefer, if
+  anything.  **This is a full answer, and a wrong choice costs far more than an `either`.**
+* `neither`: the ink has another formula than both.  Then type, in the fourth column, the formula you see.
+
+Some of the places are known to us and some are not; you cannot tell which.  Do not guess which reader is the
+better one.  The two typings of a place can both be wrong, and one of them can be much longer than the other
+(one reader may have taken in a neighbouring formula, or left the end off).  The text between the places is
+not certain either.
+
+## In your folder
+
+* `pages.md`: the pages in order, row by row (`l07:` is row 7 of the page; `+l07:` is a row that was written on
+  another page and belongs here by the writer's mark).  Before and after some pages a few rows of the neighbouring
+  page are given for the context; they hold no places.  The candidates stand under each page, and with each place
+  the names of its pictures.
+* `placeNNN_1.png`, …: the pictures of place NNN.  First the band of the row over the whole width of the page,
+  reduced (black arrowheads at both ends mark the row; red ticks at the top mark the stretch enlarged below);
+  then that stretch enlarged in tiles with rulers in the page's own pixels.  The formula asked for lies in that
+  stretch, between the words typed next to it.  The pictures show a little of the rows above and below.
+* `notation.md` with `notation_1.png`, `notation_2.png`: rows of the same writer from another manuscript and how
+  an editor typed their formulas (his plain and German capitals, bars, arrows, brackets).
+
+Open nothing outside your folder and write nothing outside it: no temporary or scratch folder either; a helper
+file or an enlarged cutting you make goes into your own folder.  No network, no programs other than what you need
+to look at the files, no helpers of your own (no sub-agents).  Never leave a command waiting for input; never end
+a command with a bare `cat` or an unclosed here-document.
+
+## Hand-in
+
+`answers.tsv`, tab-separated, no header, one line for every place:
+
+    number<TAB>A, B, either or neither<TAB>certainty 0 to 100<TAB>for neither: the formula you see, else -<TAB>where the two differ; what the ink shows there (with the ruler's x); what the argument says
+
+Last, `done.txt` with one line: how many `A`, `B`, `either`, `neither`.
+"""
+
+
+def place_pictures(lists, x, zoom):
+    """The pictures of one place (third.pictures: the row's band, then the stretch between the neighbouring typed
+    words enlarged in tiles) -> (images, megapixels, the stretch) or None where the page picture does not place the row."""
+    import third as TH
+    st = TH.stretch(lists, x["pname"], x["i"])
+    if st is None:
+        return None
+    s0, s1, fr, how, run, pg = st
+    img, _ = MK.wide_page(pg)
+    pics, boxes, (s, e), (y0, y1) = TH.pictures(img, fr, s0, s1, zoom=zoom)
+    return pics, sum(im.width * im.height for im in pics) / 1e6, dict(stretch=[s, e], row_y=[y0, y1], tiles=len(boxes), how=how)
+
+
 def cmd_packet(a):
     rng = random.Random(a.seed); lists = MK.load_lists(a.lists)
-    asked = asked_places(lists); pages = sorted({x["pname"] for x in asked}, key=lambda n: lists[n]["page"])
+    kinds = [k.strip() for k in (a.kinds or "").split(",") if k.strip()]
+    asked = asked_places(lists, kinds); pages = sorted({x["pname"] for x in asked}, key=lambda n: lists[n]["page"])
+    only = None
+    if a.ink:                                                    # a place needs its row in the page picture
+        import third as TH
+        framed = lambda n, i: TH.stretch(lists, n, i) is not None
+        left_out = [x for x in asked if not framed(x["pname"], x["i"])]; asked = [x for x in asked if x not in left_out]
+        only = {(n, t.get("pg") or n, t["row"], i) for n in pages for i, t in enumerate(lists[n]["tokens"]) if formula_token(t) and framed(n, i)}
+        print(f"places asked that the page picture does not place, left out: {len(left_out)}")
     for x, flip in zip(asked, drawn(len(asked), rng)):           # the order of the two is drawn; both are typed out in one way
         pair = [show(signs(x["first"])), show(signs(x["second"]))]
         assert norm(pair[0]) == norm(x["first"]) and norm(pair[1]) == norm(x["second"]), "typing a candidate out changed its signs"
         x["A"], x["B"] = pair[::-1] if flip else pair; x["first_is"] = "B" if flip else "A"
-    quota = dict(near=a.near, ends=a.ends, other=a.other, neither=a.neither, third=a.third)
-    ctl, unmet, pool = control_places(lists, pages, asked, quota, rng)
+    quota = dict(near=a.near, ends=a.ends, other=a.other, neither=a.neither, third=a.third, style=a.style)
+    ctl, unmet, pool = control_places(lists, pages, asked, quota, rng, only=only)
     places = sorted(asked + ctl, key=lambda x: (x["page"], x["i"]))
     for k, x in enumerate(places, 1):
         x["id"] = k
+    pics, mp = {}, collections.Counter()
+    if a.ink:
+        for x in places:
+            got = place_pictures(lists, x, a.ink)
+            assert got is not None, f"place {x['id']} has no row frame"
+            pics[x["id"]], m, x["ink"] = got; x["files"] = [f"place{x['id']:03d}_{j}.png" for j in range(1, len(got[0]) + 1)]
+            mp[x["kind"]] += m; mp["all"] += m
     order = sorted(lists, key=lambda n: lists[n]["page"]); md = {}
     for n in pages:
         md[n] = []; page_md(md[n], n, lists, order, pages, places)
@@ -440,14 +573,25 @@ def cmd_packet(a):
         for k, group in enumerate(sit, 1):
             fo = name if a.sittings == 1 else f"{name}_{k}"; os.makedirs(f"{a.dest}/{fo}"); folders[fo] = dict(reader=name, pages=group, places=[x["id"] for x in places if x["pname"] in group])
             open(f"{a.dest}/{fo}/pages.md", "w", encoding="utf-8").write("# The pages\n\n" + "\n".join(l for n in group for l in md[n]) + "\n")
-            open(f"{a.dest}/{fo}/TASK.md", "w", encoding="utf-8").write(BRIEF)
-    json.dump(dict(seed=a.seed, lists=os.path.abspath(a.lists), quota=quota, folders=folders, places=places), open(f"{a.dest}/host-only.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+            open(f"{a.dest}/{fo}/TASK.md", "w", encoding="utf-8").write(BRIEF_INK if a.ink else BRIEF)
+            if a.ink:
+                for x in places:
+                    if x["pname"] in group:
+                        for fn, im in zip(x["files"], pics[x["id"]]):
+                            im.save(f"{a.dest}/{fo}/{fn}")
+                for fn in ("notation.md", "notation_1.png", "notation_2.png"):
+                    shutil.copy(f"{HERE}/config/notation/{fn}", f"{a.dest}/{fo}/{fn}")
+    json.dump(dict(seed=a.seed, lists=os.path.abspath(a.lists), quota=quota, ink=a.ink or 0, kinds=kinds, folders=folders, places=places), open(f"{a.dest}/host-only.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     text = "\n".join(l for n in pages for l in md[n]); C = [x for x in places if x["kind"] == "control"]
     assert all(text.count(PLACE.format(x["id"])) == 2 for x in places), "a place must stand once in the text and once in the candidates"
     assert all(x["A"] != x["B"] for x in places), "two candidates typed alike"
     sub = collections.Counter(x["sub"] for x in places)
     print(f"places: {len(places)}: asked {len(asked)} ({sub['long']} of four or more signs, {sub['short']} shorter) on {len(pages)} pages; hidden controls {len(C)}: "
-          + ", ".join(f"{k} {sub[k]}" for k in ("near", "ends", "other", "neither", "third")) + f"; not found: {unmet}; on pages inside held-back blocks: {sum(x['page'] in MK.HELD for x in C)}")
+          + ", ".join(f"{k} {sub[k]}" for k in ("near", "ends", "other", "neither", "third", "style")) + f"; not found: {unmet}; on pages inside held-back blocks: {sum(x['page'] in MK.HELD for x in C)}")
+    if a.ink:
+        tl = collections.Counter((x["kind"], x["ink"]["tiles"]) for x in places)
+        print(f"pictures: {sum(len(x['files']) for x in places)}; megapixels: asked {mp['asked']:.1f}, controls {mp['control']:.1f}, all {mp['all']:.1f}; tiles a place: "
+              + ", ".join(f"{k[0]} {k[1]}: {v}" for k, v in sorted(tl.items())) + f"; asked places on pages inside held-back blocks: {sum(x['page'] in MK.HELD for x in asked)}")
     print(f"real changes to draw from: {pool['near']} of up to three signs, {pool['ends']} runs at an end; words in the pages: {len(text.split())}; first reading shown as A at {sum(x['first_is'] == 'A' for x in asked)} of {len(asked)}; "
           f"true formula shown as A at {sum(x['truth'] == 'A' for x in C)} of {sum(x['truth'] in ('A', 'B') for x in C)} controls that have one")
     for fo, v in folders.items():
@@ -468,7 +612,13 @@ def page_md(md, n, lists, order, pages, places):
     md += [f"    {lab}: {row_text(T, idx, at)}" for lab, idx in rows_in_order(T, n)] + [""]
     if nxt:
         md += [f"(the beginning of page {lists[nxt]['page']}, for the context)", ""] + [f"    {lab}: {row_text(lists[nxt]['tokens'], idx)}" for lab, idx in rows_in_order(lists[nxt]["tokens"], nxt)[:6]] + [""]
-    md += [f"Candidates on page {lists[n]['page']}:", ""] + [f"    {PLACE.format(x['id'])}  A: {x['A']}   B: {x['B']}" for x in places if x["pname"] == n] + [""]
+    md += [f"Candidates on page {lists[n]['page']}:", ""]
+    for x in places:
+        if x["pname"] == n:
+            md.append(f"    {PLACE.format(x['id'])}  A: {x['A']}   B: {x['B']}")
+            if x.get("files"):
+                md.append(f"          row l{x['row']:02d}; pictures: " + ", ".join(x["files"]) + f" (stretch enlarged: x {x['ink']['stretch'][0]} to {x['ink']['stretch'][1]}; the row's own ink about y {x['ink']['row_y'][0]} to {x['ink']['row_y'][1]})")
+    md.append("")
 
 
 def look(places):
@@ -516,7 +666,7 @@ def judge(dest):
     readers = sorted(ans); score = dict(readers={}, asked=[])
     get = lambda n, x: ans[n].get(x["id"], dict(answer="no answer", certainty="", formula="", reason=""))
     for n in readers:
-        syn = [x for x in places if x["kind"] == "control" and x["sub"] in ("near", "ends", "other")]
+        syn = [x for x in places if x["kind"] == "control" and x["sub"] in ("near", "ends", "other", "style")]
         nei = [x for x in places if x["kind"] == "control" and x["sub"] == "neither"]; thi = [x for x in places if x["kind"] == "control" and x["sub"] == "third"]
         v = dict(answers=len(ans[n]), of=len(places), sittings=sat[n])
         for tag, sel in (("made", syn), ("third", thi)):
@@ -536,7 +686,7 @@ def judge(dest):
                                        argument={n: get(n, x) for n in readers}))
     for n in readers:                                            # each sitting by itself, for the record (the rule is on the reader)
         for fo, w in sat[n].items():
-            mine = set(folders[fo].get("places") or []); syn = [x for x in places if x["id"] in mine and x["kind"] == "control" and x["sub"] in ("near", "ends", "other")]
+            mine = set(folders[fo].get("places") or []); syn = [x for x in places if x["id"] in mine and x["kind"] == "control" and x["sub"] in ("near", "ends", "other", "style")]
             dec = [x for x in syn if get(n, x)["answer"] in ("A", "B")]
             w.update(made_controls=len(syn), made_decided=len(dec), made_right=sum(get(n, x)["answer"] == x["truth"] for x in dec))
     return places, ans, readers, score
@@ -548,11 +698,27 @@ def counts(v, a):
     return v["made_decided"] >= a.min_decided and v["made_right"] >= a.share * v["made_decided"] and v["neither_chose_one"] <= a.max_forced
 
 
-def decide(row, counting):
+def decide(row, counting, ink=False, min_cert=80):
     """What the edition does at a place.  The argument ranks two readings that each have a reader of the ink; it
-    lifts no doubt.  Only where every counting reader requires the second reading is that one printed, as doubtful."""
+    lifts no doubt.  Only where every counting reader requires the second reading is that one printed, as doubtful.
+    With the ink (H99): a reader who had both typings, the argument and the photograph has looked at the spot where
+    they differ; where every counting reader finds the first reading there with certainty min_cert or more, the
+    doubt mark comes off; the second reading found so is printed, as doubtful."""
     if not counting:
-        return "as it was", "no reader of the argument counts"
+        return "as it was", "no reader counts" if ink else "no reader of the argument counts"
+    cert = lambda n: int(str(row["argument"][n].get("certainty", "")).strip()) if str(row["argument"][n].get("certainty", "")).strip().isdigit() else 0
+    if ink:
+        got = {("first" if row["argument"][n]["answer"] == row["first_is"] else "second") if row["argument"][n]["answer"] in ("A", "B") else row["argument"][n]["answer"] for n in counting}
+        sure = all(cert(n) >= min_cert for n in counting)
+        if got == {"first"}:
+            return (FIRST_SEEN, "the reader found the first reading in the ink") if sure else ("as it was", f"the reader found the first reading in the ink, with certainty under {min_cert}")
+        if got == {"second"}:
+            return ("second reading printed, as doubtful", "the reader found the second reading in the ink") if sure else ("as it was", f"the reader found the second reading in the ink, with certainty under {min_cert}")
+        if got == {"neither"}:
+            return "as it was", "the reader found another formula in the ink than both"
+        if got == {"either"}:
+            return "as it was", "the photograph does not decide"
+        return "as it was", "no answer" if got == {"no answer"} else "the readers differ"
     got = {("first" if row["argument"][n]["answer"] == row["first_is"] else "second") if row["argument"][n]["answer"] in ("A", "B") else row["argument"][n]["answer"] for n in counting}
     if got == {"second"}:
         return "second reading printed, as doubtful", "the argument requires the second reading and rules out the first"
@@ -576,13 +742,22 @@ def cmd_score(a):
         for fo, w in v["sittings"].items():
             print(f"    {fo}: answers {w['answers']} of {w['of']}; made controls: chose at {w['made_decided']} of {w['made_controls']}, the true formula at {w['made_right']}")
     counting = [n for n in readers if counts(score["readers"][n], a)]
-    print("counting readers of the argument:", ", ".join(counting) or "none")
+    ink = bool(json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")).get("ink"))
+    for n in readers if ink else []:                             # the alphabet controls, by the true letter's alphabet
+        st = [x for x in places if x["kind"] == "control" and x["sub"] == "style"]; g = lambda x: ans[n].get(x["id"], {}).get("answer")
+        fr = lambda x, side: (x["A"] if (x["truth"] == "A") == side else x["B"]).count("\\mathfrak")      # German letters of the true (side) or the wrong candidate
+        true_german = lambda x: fr(x, True) > fr(x, False)
+        v = score["readers"][n]; v["style"] = [len(st), sum(g(x) in ("A", "B") for x in st), sum(g(x) == x["truth"] for x in st)]
+        v["style_true_german"] = [sum(true_german(x) for x in st), sum(g(x) == x["truth"] for x in st if true_german(x))]
+        v["style_true_latin"] = [sum(not true_german(x) for x in st), sum(g(x) == x["truth"] for x in st if not true_german(x))]
+        print(f"    {n}: alphabet controls: chose at {v['style'][1]} of {v['style'][0]}, the true one at {v['style'][2]} (true letter German: {v['style_true_german'][1]} of {v['style_true_german'][0]}; Latin: {v['style_true_latin'][1]} of {v['style_true_latin'][0]})")
+    print("counting readers" + ("" if ink else " of the argument") + ":", ", ".join(counting) or "none")
     tally = collections.Counter()
     for row in score["asked"]:
-        row["decision"], row["why"] = decide(row, counting)
+        row["decision"], row["why"] = decide(row, counting, ink=ink, min_cert=a.min_cert)
         held = "pages of held-back blocks" if row["page"] in MK.HELD else "other pages"
         tally[(row["sub"], row["why"].split(";")[0])] += 1; tally[(held, row["decision"])] += 1
-    score["counting"] = counting
+    score["counting"] = counting; score["ink"] = ink
     json.dump(score, open(f"{a.dest}/score.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     for k, v in sorted(tally.items()):
         print("  " + " | ".join(k) + f": {v}")
@@ -601,13 +776,18 @@ def apply_outcome(tokens, pname, places, by=BY):
     like the long ones.  A place is found by its row and its number among the row's typed formulas, and only if
     the first reading still stands there.  -> (tokens, names of the places changed)."""
     out = [dict(t) for t in tokens]; done = []
+    for t in out:
+        t.pop("seen", None)                                      # a second run marks the same
     for x in places:
-        if x["pname"] != pname or x["decision"] != "second reading printed, as doubtful":
+        if x["pname"] != pname or x["decision"] not in ("second reading printed, as doubtful", FIRST_SEEN):
             continue
         cand = [i for i, t in enumerate(tokens) if formula_token(t) and (t.get("pg") or pname) == x["pg"] and t["row"] == x["row"] and ordinal(tokens, pname, i) == x["ord"]]
         if len(cand) != 1 or norm(tokens[cand[0]]["text"]) != norm(x["first"]):
             continue
-        t = out[cand[0]]; t["arbiter"] = dict(was=t["text"], name=x["name"], by=by); t["text"] = x["second"]
+        t = out[cand[0]]
+        if x["decision"] == FIRST_SEEN:                          # collate.settled: the formula is printed plain
+            t["seen"] = dict(settles=True, name=x["name"], by=by); done.append(x["name"]); continue
+        t["arbiter"] = dict(was=t["text"], name=x["name"], by=by); t["text"] = x["second"]
         if x["sub"] == "short":
             t["cert"] = min(t["cert"], 70)
         done.append(x["name"])
@@ -623,15 +803,17 @@ def cmd_apply(a):
             if not mine or "tokens" not in A:
                 continue
             A["tokens"], done = apply_outcome(A["tokens"], pname, mine, by=a.by)
-            A["arbiter"] = dict(by=a.by, readers=out["readers"], counting=out["counting"],
+            A["arbiter_ink" if out.get("ink") else "arbiter"] = dict(by=a.by, readers=out["readers"], counting=out["counting"], ink=bool(out.get("ink")),
                                 places=[{k: x.get(k) for k in ("name", "row", "pg", "ord", "sub", "first", "second", "first_is", "argument", "decision", "why")} | dict(found=x["name"] in done) for x in mine])
             json.dump(A, open(f, "w", encoding="utf-8"), ensure_ascii=False); n += len(done)
-    print(f"{n} formulas changed in the lists ({sum(x['decision'] == 'second reading printed, as doubtful' for x in out['places'])} to change)")
+    print(f"{n} formulas changed or settled in the lists ({sum(x['decision'] == 'second reading printed, as doubtful' for x in out['places'])} to change, "
+          f"{sum(x['decision'] == FIRST_SEEN for x in out['places'])} first readings found in the ink)")
 
 
-def arbiter_section(A):
-    """The section of a page file on its formulas that two readers typed differently (cmd_edition of collate.py)."""
-    R = A.get("arbiter")
+def arbiter_section(A, ink=False):
+    """The section of a page file on its formulas that two readers typed differently (cmd_edition of collate.py);
+    ink: the section of the round in which the reader had the photographs too (H99)."""
+    R = A.get("arbiter_ink" if ink else "arbiter")
     if not R:
         return []
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
@@ -642,13 +824,22 @@ def arbiter_section(A):
         w = ("first" if a == x["first_is"] else "second") if a in ("A", "B") else a
         return f"{w} ({v.get('certainty', '')})" + (f": {cell(v['formula'])}" if a == "neither" and v.get("formula", "-") not in ("", "-") else "")
 
-    rows = ["| row | first reading | second reading | " + " | ".join(f"{M(n)}, from the argument" for n in names) + " | printed | |", "|---|---|---|" + "---|" * len(names) + "---|---|"]
+    rows = ["| row | first reading | second reading | " + " | ".join(f"{M(n)}, {'argument and photograph' if ink else 'from the argument'}" for n in names) + " | printed | |", "|---|---|---|" + "---|" * len(names) + "---|---|"]
     for x in R["places"]:
-        printed = "second" if x["decision"].startswith("second") and x["found"] else "first"
+        printed = "second" if x["decision"].startswith("second") and x["found"] else "first, plain" if x["decision"] == FIRST_SEEN and x["found"] else "first"
         rows.append(f"| l{x['row']:02d} | {cell(x['first'])} | {cell(x['second'])} | " + " | ".join(said(x, n) for n in names) + f" | {printed} | {cell(x['why'])} |")
     c = collections.Counter(("second" if x["decision"].startswith("second") and x["found"] else "first") for x in R["places"])
     ctl = "; ".join(f"{M(n)} chose at {rd[n]['made_decided']} of {rd[n]['made_controls']} pairs of a true and a made-up formula, the true one at {rd[n]['made_right']}, "
                     f"and took one of two made-up formulas at {rd[n]['neither_chose_one']} of {rd[n]['neither_controls']}" for n in names)
+    if ink:
+        plain = sum(x["decision"] == FIRST_SEEN and x["found"] for x in R["places"])
+        return ["## Formulas that two readers typed differently, before a reader with the argument and the photograph", "",
+                f"Where the collator and the second formula reader typed different formulas at a place of this page, a reader ({', '.join(M(n) for n in names)}) who had the typed pages "
+                "and enlarged photographs of the place was shown the two, in an order drawn at random and without whose they are.  The reader works out from the text where the two "
+                "differ and what the argument needs there, then looks at that spot in the ink, and answers with the one the ink has, `either` (the photograph does not decide) or "
+                "`neither` (the ink has another formula) (`scripts/ms1927/arbiter.py`, notebook H99).  **Where the reader finds the first reading in the ink with certainty 80 or "
+                "more, the formula is printed plain; where it finds the second, the second is printed, as doubtful; everything else stays as it was.**  "
+                f"On this page: {len(R['places'])} places, the first reading printed plain at {plain}, the second reading printed at {c['second']}.  Hidden controls of the round: " + ctl + ".", ""] + rows + [""]
     return ["## Formulas that two readers typed differently, before a reader of the argument", "",
             f"Where the collator and the second formula reader typed different formulas at a place of this page, a reader ({', '.join(M(n) for n in names)}) who had the typed pages "
             "and no photograph was shown the two, in an order drawn at random and without whose they are, and asked which one the sentence and the argument require: one of them, "
@@ -699,7 +890,7 @@ def cmd_publish(a):
         for name in ("answers.tsv", "pages.md"):
             shutil.copy(f"{a.dest}/{fo}/{name}", f"{a.out}/{fo}/{name}")
     shutil.copy(f"{a.dest}/{folders[0]}/TASK.md", f"{a.out}/TASK.md")
-    out = dict(applied_to_the_edition=bool(a.applied), readers={n: dict({"model": MK.MODELS.get(n, n)}, **score["readers"][n]) for n in readers}, counting=score["counting"],
+    out = dict(applied_to_the_edition=bool(a.applied), ink=bool(score.get("ink")), readers={n: dict({"model": MK.MODELS.get(n, n)}, **score["readers"][n]) for n in readers}, counting=score["counting"],
                places=[{k: x.get(k) for k in ("name", "id", "page", "pname", "pg", "row", "ord", "sub", "first", "second", "first_is", "argument", "decision", "why")} for x in score["asked"]])
     json.dump(out, open(f"{a.out}/outcome.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     if os.path.exists(f"{a.dest}/check.json"):
@@ -711,11 +902,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("packet"); p.add_argument("lists"); p.add_argument("dest"); p.add_argument("--seed", type=int, default=92); p.add_argument("--readers", default="opus")
     p.add_argument("--sittings", type=int, default=2)
-    for k, v in (("near", 12), ("ends", 8), ("other", 8), ("neither", 6), ("third", 6)):
+    for k, v in (("near", 12), ("ends", 8), ("other", 8), ("neither", 6), ("third", 6), ("style", 0)):
         p.add_argument(f"--{k}", type=int, default=v)
+    p.add_argument("--ink", type=float, default=0, help="with photographs of every place, enlarged so many times (1.5)")
+    p.add_argument("--kinds", help="ask only long places whose typings differ in these ways, comma-separated: signs, style, ends, ends and style")
     p.set_defaults(f=cmd_packet)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--controls", action="store_true"); p.add_argument("--min-decided", type=int, default=15)
-    p.add_argument("--share", type=float, default=0.9); p.add_argument("--max-forced", type=int, default=2); p.set_defaults(f=cmd_score)
+    p.add_argument("--share", type=float, default=0.9); p.add_argument("--max-forced", type=int, default=2)
+    p.add_argument("--min-cert", type=int, default=80, help="with the ink: the certainty from which an answer A or B is acted on"); p.set_defaults(f=cmd_score)
     p = sub.add_parser("check"); p.add_argument("dest"); p.set_defaults(f=cmd_check)
     p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY); p.set_defaults(f=cmd_apply)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.set_defaults(f=cmd_publish)

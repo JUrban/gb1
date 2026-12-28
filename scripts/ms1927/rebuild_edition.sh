@@ -35,6 +35,10 @@ ST=annotations/ms1927/keyed_h95/outcome.json                  # a second reading
 if [ -f $ST ] && [ "$2" != old ]; then
   $P scripts/ms1927/style_rule.py apply $ST $O/v79 $O/v20 > $O/style.log 2>&1 || { echo "style rule failed"; tail -3 $O/style.log; exit 1; }
 fi
+AI=annotations/ms1927/arbiter_ink_h99/outcome.json            # the two typings before a reader who had the argument and the photograph (H99)
+if [ -f $AI ] && [ "$2" != old ] && grep -q '"applied_to_the_edition": true' $AI; then
+  $P scripts/ms1927/arbiter.py apply $AI $O/v79 $O/v20 --by "a reader who had both typings, the argument and the photograph (H99)" > $O/arbiter_ink.log 2>&1 || { echo "arbiter with the ink failed"; tail -3 $O/arbiter_ink.log; exit 1; }
+fi
 cp -r edition/ms1927 $O/edition
 V1=$(cat $D/n79_v1_names.txt)
 $P scripts/ms1927/collate.py edition data/ms1927/N79 $O/edition --applied $O/v79 --note edition/ms1927/note_collated.txt --skip $V1 > $O/edition79.log 2>&1 || { echo "edition 79 failed"; tail -3 $O/edition79.log; exit 1; }

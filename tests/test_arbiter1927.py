@@ -155,3 +155,51 @@ def test_the_table_of_the_second_reading_says_which_is_printed():
     assert "| l02 | $P(x) \\to Q(x)$ | $P(y) \\to Q(x)$ |" in before and any("first reading (printed)" in ln for ln in before)
     four = C.second_reading_section(dict(tokens=AR.apply_outcome(page(), "P", asked)[0], second_formula_reading=dict(by="a second reader")))
     assert any(ln.startswith("| l02 | $P(x) \\to Q(x)$ | $P(y) \\to Q(x)$ (printed: the reader of the argument requires it, see below) |") for ln in four)   # with a third look on the page too
+
+
+def test_with_the_ink_only_some_kinds_are_asked_and_a_control_changes_one_alphabet():
+    T = page() + [F("$\\mathfrak{A}(x) \\to B(x)$", 9, 3, second="$A(x) \\to B(x)$")]                     # one more place: the alphabet of a letter alone
+    lists = dict(P=dict(page=40, run="N79", tokens=T))
+    names = lambda kinds: [x["name"] for x in AR.asked_places(lists, kinds)]
+    assert names(None) == ["p040_l02_f1", "p040_l03_f1", "p040_l09_f2"]                                   # as before: every open place, the short one too
+    assert names(["signs"]) == ["p040_l02_f1"] and names(["style"]) == ["p040_l09_f2"] and names(["signs", "style"]) == ["p040_l02_f1", "p040_l09_f2"]
+    rng = random.Random(5); truth = AR.signs("$\\mathfrak{A}(x) \\to B(x)$")
+    assert AR.show(AR.style_decoy(truth, rng, german=False)) == "$A(x)\\to B(x)$"                         # the German letter in Latin script
+    assert AR.show(AR.style_decoy(truth, rng, german=True)) == "$\\mathfrak A(x)\\to\\mathfrak B(x)$"     # the Latin capital in German script
+    assert AR.style_decoy(AR.signs("$a + b = c$"), rng) is None                                           # no capital, no German letter: no such control
+    twice = AR.style_decoy(AR.signs("$A \\to (A \\& B)$"), random.Random(1), german=True)
+    assert AR.show(twice) in ("$\\mathfrak A\\to(\\mathfrak A\\&B)$", "$A\\to(A\\&\\mathfrak B)$")        # a letter changes wherever it stands
+
+
+def test_with_the_ink_the_first_reading_found_loses_its_mark():
+    import collate as C
+    arg = lambda a, c="85": dict(opus=dict(answer=a, certainty=c, formula="-", reason=""))
+    row = dict(sub="long", first_is="B", argument=arg("B"))
+    assert AR.decide(row, ["opus"], ink=True) == (AR.FIRST_SEEN, "the reader found the first reading in the ink")
+    assert AR.decide(dict(row, argument=arg("B", "70")), ["opus"], ink=True) == ("as it was", "the reader found the first reading in the ink, with certainty under 80")
+    assert AR.decide(dict(row, argument=arg("A")), ["opus"], ink=True)[0] == "second reading printed, as doubtful"
+    assert AR.decide(dict(row, argument=arg("A", "")), ["opus"], ink=True)[0] == "as it was"              # no certainty given: not acted on
+    assert AR.decide(dict(row, argument=arg("either")), ["opus"], ink=True) == ("as it was", "the photograph does not decide")
+    assert AR.decide(dict(row, argument=arg("neither")), ["opus"], ink=True)[0] == "as it was" and AR.decide(row, [], ink=True) == ("as it was", "no reader counts")
+    assert AR.decide(row, ["opus"])[0] == "as it was"                                                     # without the ink the argument lifts no doubt (H92)
+    T = [t for t in page() if not t.get("third")]
+    lists = dict(P=dict(page=40, run="N79", tokens=T)); asked = AR.asked_places(lists, ["signs"])
+    asked[0]["decision"] = AR.FIRST_SEEN
+    out, done = AR.apply_outcome(T, "P", asked, by=AR.BY_INK)
+    t = [t for t in out if t["row"] == 2][-1]
+    assert done == ["p040_l02_f1"] and t["text"] == "$P(x) \\to Q(x)$" and t["seen"]["settles"] and C.settled(t) and not C.settled([t for t in T if t["row"] == 2][-1])
+    assert AR.apply_outcome(out, "P", asked, by=AR.BY_INK)[0] == out                                      # a second run marks the same
+    asked[0]["decision"] = "as it was"
+    assert not any(t.get("seen") for t in AR.apply_outcome(out, "P", asked)[0])                           # and an outcome without it takes the mark's lifting back
+    import marks_argument as MA
+    assert MA.piece(t) == "$P(x) \\to Q(x)$" and MA.piece([t for t in T if t["row"] == 2][-1]) == "[$P(x) \\to Q(x)$ ?]"
+    sec = C.second_reading_section(dict(tokens=out, second_formula_reading=dict(by="a second reader")))
+    assert "1 a reader who had both typings, the argument and the photograph found in the ink as the first reader typed it, and it is printed plain" in sec[0]
+    assert "0 are printed as doubtful" in sec[0]
+    rd = dict(opus=dict(made_decided=16, made_controls=17, made_right=16, neither_chose_one=0, neither_controls=3))
+    A = dict(arbiter_ink=dict(by=AR.BY_INK, ink=True, readers=rd, counting=["opus"], places=[
+        dict(name="p040_l02_f1", row=2, pg="P", ord=1, sub="long", first="$P(x)$", second="$P(y)$", first_is="B", found=True, decision=AR.FIRST_SEEN, why="w1",
+             argument=dict(opus=dict(answer="B", certainty="90", formula="-")))]))
+    S = AR.arbiter_section(A, ink=True)
+    assert S[0] == "## Formulas that two readers typed differently, before a reader with the argument and the photograph" and AR.arbiter_section(A) == []
+    assert "1 places, the first reading printed plain at 1, the second reading printed at 0" in S[2] and "| l02 | $P(x)$ | $P(y)$ | first (90) | first, plain | w1 |" in S

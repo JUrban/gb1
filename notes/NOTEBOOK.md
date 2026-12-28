@@ -21210,3 +21210,91 @@ a reader of the collator's make, with the other worker's advice of note 117 (the
 found by program and not shown as a winner; at a gap, first whether a stroke stands there; controls: an
 identical pair, a true gap, a decoy from the same page), and in the same packet the one name of the six
 style places with Latin and German controls.
+
+## H99 registered: the two typings before a reader who has the argument and the photograph; 29 long places of the 1927 notebook (28 Dec 2026, 22:26 UTC)
+
+*Why this and not a blind retyping.*  My last report named a blind typing by an Opus reader at the sign
+places.  Three things changed the design.  (1) H94 showed what a blind retyping of a whole formula is worth:
+the blind reader typed the printed formula at 10 of 34 places, mostly for differences that had nothing to
+do with the sign in question.  (2) The other worker's note 117: find where the two typings differ, hide any
+proposed winner, and at a gap ask first whether a stroke stands there.  (3) The user's standing word that
+going back and forth between the argument and the ink is the strongest approach, to be made a stage.  On
+the 1927 notebook the two halves have only been run apart: the argument without ink (H92: chose at 64 of
+127 places, 63 for the collator; a list) and the ink without argument (H94, a reader of the weaker make).
+This round is the two together, on the formula doubts that are left.
+
+*What is asked.*  The long formulas that the two readers typed differently and nothing has settled, where
+the typings differ in a sign (23 places) or in the alphabet of the one name of H98 (6): 29 places on 19
+pages, 14 of them on pages inside held-back blocks.  The 26 that differ only in where the formula ends,
+and the 2 in ends and alphabet, wait for the outcome of this round.  The reader gets the typed pages (as
+in H92, with the rows read in from other pages), the two typings as `A` and `B` in an order drawn at random
+and one uniform typing (the first reading is `A` at 15 of 29), and for every place the pictures of H94's
+kind from the wide page: the band of the row, then the stretch between the neighbouring typed words
+enlarged 1.5 times in tiles with rulers.  The brief (`BRIEF_INK` in `scripts/ms1927/arbiter.py`) gives the
+order of work: read the page; find where exactly `A` and `B` differ and what stroke would tell them apart;
+look at that spot, first whether ink stands there and whose it is; go back and forth.  Answers: `A` or `B`
+(I saw it), `either` (the photograph does not decide), `neither` (the ink has another formula: typed).
+The loop's rule stands in the brief: the mathematics says what to look for and may choose between
+readings the ink allows; it may not put on the page what the ink does not show.
+
+*Hidden controls (20), which the reader cannot tell from the places asked.*  Formulas the collator typed
+with certainty 80 or more and the second reader typed alike, beside a wrong one: near 8 (one or two real
+changes of up to three signs, from the 196 such changes in the real pairs; a line break is no longer
+taken as a change, it is typing and not ink), ends 2, another formula of the page 3, both wrong 3, and
+4 whose wrong candidate has one letter in the other alphabet (new; the true letter German at 2 and Latin
+at 2, after the other worker's audit 111 that controls for letter style must be balanced).  Ten stand on
+pages inside held-back blocks.  Signs that differ, one / two or three / four and more: asked 6 / 11 / 12,
+controls 10 / 5 / 5; longer candidate of four to nine / ten and more signs: asked 8 / 21, controls 11 / 9.
+The controls are shorter and nearer than the work; a made-up change may be easier to see than a
+reader's slip.
+*Looked at before the round* (the ten controls on pages outside held-back blocks, as typed, and the
+pictures of one): the first build had a control whose wrong candidate differed by line breaks inside a
+fraction, which no ink can show; such runs are now kept out of the pool and the packet was built again.
+The picture of the control on page 79 shows the row's band and the stretch with the formula plainly.
+
+*Packet.*  `arbiter.py packet LISTS DEST --seed 99 --sittings 2 --near 8 --ends 2 --other 3 --neither 3
+--third 0 --style 4 --ink 1.5 --kinds signs,style` on the lists of the edition as built today (0 files
+differing).  49 places, 58 pictures, 68.7 megapixels, 7,815 words; two sittings, pages in order: 10 pages
+with 25 places (10 controls) and 9 pages with 24 places (10 controls).  Two builds are byte for byte the
+same.  One Opus reader a sitting, one after the other; the same model as the collator, on purpose: against
+the notebook's draft the collator's make was the stronger witness (H95).
+
+*Rule, fixed now.*
+1. The reader (both sittings together) counts if at the 17 made controls with a true candidate it chose
+   at 13 or more, the true one at 90 % or more of those, and took one of two wrong formulas at no more
+   than 1 of the 3 controls where both are wrong.
+2. If it counts: where it finds the first reading in the ink with certainty 80 or more, the doubt mark
+   comes off and the page says by what; where it finds the second so, the second is printed, as doubtful;
+   `either`, `neither` and answers under 80 leave the page as it was.  Every answer is listed in the page
+   file.
+3. The six places of the one name are acted on only if the reader chose the true alphabet at 3 or more of
+   the 4 alphabet controls, at least once in each direction, and its answers at the six are one and the
+   same at 5 or more, with none for the other side.
+4. Evaluator, sums over the held-back blocks (`arbiter.py check`, `keyed.py`): no formula that agreed with
+   the draft sign for sign may be lost; if one is, nothing is applied.  Both sums are reported.
+5. I see controls row by row, with their pictures, only on pages outside held-back blocks; no asked place,
+   candidate, picture or answer: counts only.  Two of the 29 are places the other worker's notes 118 and
+   119 showed me this evening (declared above); the result is given with and without those two.
+
+*Expectation.*  Controls: chooses at 15 to 17 of 17, right at 90 % or more; says `neither` at 2 or 3 of
+the 3; alphabet controls 3 or 4 of 4.  Asked: first reading 12 to 18, second 2 to 6, `either` 4 to 9,
+`neither` 2 to 5; of the first, 10 to 16 with certainty 80 or more, so 10 to 16 marks off (172 marks on
+formulas in the running text now).  The name: the same answer at all six; I expect German script, without
+a strong reason.  If the reader chooses the second reading as often as the first, the collator's formula
+is no safer than the second reader's at sign places, and the mark was right to stay.
+
+*What it cannot show.*  The reader is of the collator's make: a stroke that this make misreads may be
+misread twice, and no key reaches a sign place of this notebook.  It sees both typings, so it is not
+blind; the random order keeps it from knowing which is printed.  The controls' truth is two readers'
+agreement.
+
+*Cost, stated before.*  About 230,000 tokens for the two sittings: 68.7 megapixels at about 3,000 tokens
+a megapixel all in (the rate of H94), and the pages' text.  The English of pages whose German changes at a
+formula follows by program.
+*Code.*  `arbiter.py` (`--ink`, `--kinds`, `--style`, `BRIEF_INK`, `place_pictures`, `style_decoy`,
+`decide(..., ink=True)`, `apply_outcome` setting `seen`, `arbiter_section(A, ink=True)`), `collate.py`
+(`settled` honours `seen`; the sentence and the counter of the page), `rebuild_edition.sh` (a stage that
+runs only with an applied outcome in `annotations/ms1927/arbiter_ink_h99`).  A fault found on the way: the
+control builder took every settled pair to have had a third look at a letter, which has not been so since
+H94; it failed on the first build and is mended.  Tests 440 of 440; the edition rebuilds with 0 files
+differing.
