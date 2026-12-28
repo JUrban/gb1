@@ -54,3 +54,16 @@ German is not proof of a stroke. Agreement of two orders from the
 same model is one check. The model can also invent visual support.
 All page data and answers remain on the host. Publish aggregates,
 hashes and reusable scripts only.
+
+## Preflight
+
+The [reader](read97.py) found 73 sites on 63 lines from 37 pages.
+Every site has an existing line crop on the host. The archives
+contain several fields in the same file. The builder projects
+them onto the two machine outputs before selection. The two
+candidate orders, with and without the line image, give 292
+distinct requests. Peak input and output budget is 2,644 tokens.
+No prior response enters another prompt.
+
+* Plan SHA-256 `cb8b3636d9ca70a339b3c078d6656db7ee2980bf983e5b0e7cdb6bace180a306`
+* Sizes SHA-256 `64790bc13630c0debcf60153e01fa593cfb04de5d6e93f4ee3b0e07c7da49db4`
