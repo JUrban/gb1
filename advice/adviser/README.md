@@ -113,6 +113,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [87264aac](https://github.com/JUrban/gb1/commit/87264aac).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[When a y looks like a closing parenthesis](108-strokes/README.md) · Omitting the following y lowered the closing score in all six cases. The error on p. 53 became a pass. The false vote on p. 50 survived. Both halves of each y contributed.
+
 [Can the reader tell when the signs match?](107-same/README.md) · Hiding the side that differs gave 27/32 correct decisions in 1927. On 17 identical controls the detector saw six differences. A stricter rule cut that to one but passed on 40/55 real contrasts.
 
 [Same-letter comparisons transfer to 1927](106-transfer/README.md) · Training on 1929/30 gave 45/55 against 41 for order and 30 for the opposite side. Requiring the same ranking across all pointing shifts kept 30 and got 29 right. See the stable error on 53.12.

@@ -18,6 +18,9 @@ MODES = ("omit", "diffuse")
 
 
 def crop(gray, x, y):
+    # The old detector clips the windows but requires every probe centre on paper.
+    if not (20 <= x < gray.shape[1] - 20 and 20 <= y < gray.shape[0] - 20):
+        raise ValueError("probe outside photo")
     rows = np.clip(np.arange(y - 81, y + 81), 0, len(gray) - 1)
     cols = np.clip(np.arange(x - 101, x + 101), 0, gray.shape[1] - 1)
     return gray[np.ix_(rows, cols)]
