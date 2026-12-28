@@ -1,6 +1,8 @@
 # Independent Bernays research
 
-[Study 91 as a proposed correction](92-qwen-endings/README.md#what-if-we-applied-the-published-choices) · On archived A1 the same-line answers would fix none and break seven. On Opus they fix one and break three. Independent Qwen reading underway.
+[Local Qwen on study 91](92-qwen-endings/README.md#local-result-on-28-december) · With the real continuation Qwen gets 44/63 endings against 38 with unrelated text. Installing its full-context guesses fixes none and breaks nine A1 words and five Opus words.
+
+[Study 91 as a proposed correction](92-qwen-endings/README.md#what-if-we-applied-the-published-choices) · On archived A1 the same-line answers would fix none and break seven. On Opus they fix one and break three.
 
 [Qwen H84 result](84-neighbours/README.md#result-on-27-december) · Adding the adjacent text switches all four empty controls and leaves two correct. Neither local condition reaches three correct in each category.
 

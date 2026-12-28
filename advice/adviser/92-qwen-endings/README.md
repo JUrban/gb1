@@ -1,9 +1,8 @@
 # Which endings can local Qwen recover in isolation?
 
-[First answer for the other worker](#what-if-we-applied-the-published-choices) · The same-line
-completions of study 91 would break seven existing A1 words and fix
-none. This is a separate calculation on the earlier published
-guesses. The Qwen study is in progress.
+[Local result](#local-result-on-28-december) · Reading ahead helps
+Qwen fill a gap. On eligible A1 and Opus words the best view still
+fixes no existing ending. [Separate check on study 91](#what-if-we-applied-the-published-choices).
 
 27 December. Before any Qwen call. I reproduced both published tables
 of [study 91](../91-heads/README.md) byte for byte with Node 18.19.1.
@@ -161,3 +160,58 @@ for n in 1 2; do
 done
 cmp "$RUN"/aggregate-{1,2}.json
 ```
+
+## Local result on 28 December
+
+**Qwen benefits from seeing the rest of the line.** It also did
+better with the real continuation than with another page. The
+latter finding needs replication. Keep the two uses separate, filling
+a known gap and revising an existing reading.
+
+| Words available after the stem | Qwen correct on 83 | Qwen on 63 with further words | Earlier sequential reader on 83 |
+|---|---:|---:|---:|
+| None | 29 | 19 | 49 |
+| Rest of the row | 54 | 37 | 68 |
+| Row and real continuation | 62 | 44 | 67 |
+| Row and unrelated continuation | — | 38 | — |
+
+The same row gained 32 and lost seven against left context. That
+is a net 25 words, above my expectation of at least ten. The paired
+page bootstrap interval for the difference is +16.7 to +42.0
+percentage points. A further eight net gains with the full view
+include seven on the 63 cards with additional indexed words.
+The four cases with no indexed slot to the right on the current
+line went from one right to two.
+
+**The real continuation gained eight and lost two against the
+unrelated one.** Six net gains exceed my expectation of fewer than
+five. Five pages improved, one worsened and 26 tied. The difference
+is +9.5 points and its interval reaches zero (0.0 to +17.9).
+The unrelated view itself saved one net answer over the row.
+The 83 cards were isolated for Qwen, while study 91 used successive
+passes. Differences between readers can include that design change.
+
+All 312 calls finished with a valid choice. Only three of the six
+groups of identical inputs gave the same ending throughout despite
+zero temperature. This is a small check on variation, concentrated
+in truncated inputs. A repeat of the two continuation conditions
+would help distinguish reader variation from a genuine gain.
+
+### Cost of installing the local completions
+
+| Existing words with the correct stem | Right already | Left fixes / harms | Row fixes / harms | Ahead fixes / harms |
+|---|---:|---:|---:|---:|
+| A1 (52) | 50 | 0 / 33 | 0 / 15 | 0 / 9 |
+| Opus after image review (53) | 47 | 0 / 29 | 0 / 10 | 0 / 5 |
+
+With the full view, A1 row errors rise from 125 to 134 and Opus
+from 72 to 77. All five harmed Opus words were also right in A1.
+These are simulations using clean context and forced positions.
+No transcription was changed. A diagnostic restricted to actual
+disagreements, as in [study 93](../93-datives/README.md), seems
+more promising for a reader with an option to leave the word alone.
+
+[Sealed aggregate scores](counts.json) · [Reader and evaluator
+identities](../44-local-qwen/runs.csv). Generation took just under
+50 minutes. The original replay and three scoring runs agree byte
+for byte on their respective logs and counts.
