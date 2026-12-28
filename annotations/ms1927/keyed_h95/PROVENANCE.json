@@ -1,0 +1,36 @@
+{
+ "registered_and_reported": "H95",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "60537481",
+ "readers": {},
+ "tokens_in_all": 0,
+ "stated_before_the_run": 0,
+ "pipeline": "collated token lists of the 1927 notebook (rebuild_edition.sh; for the six early blocks the lists with the second reading of 26 Dec) + the notebook's draft transcription on the fifteen held-back blocks -> keyed.py (evaluator, sums only) -> style_rule.py outcome -> style_rule.py apply as a stage of rebuild_edition.sh; formula_check.py joins a formula typed in pieces before it compares",
+ "evaluator_opens": "the 1927 part of PB-MathLog27-30.tex (answer key); sums only, no formula printed or stored",
+ "applied_to_the_edition": true,
+ "doubt_marks": {
+  "same_signs_divided_differently": {
+   "places": 10,
+   "gone_from_the_running_text": 7
+  },
+  "letter_style_alone": {
+   "marked_in_the_lists": 21,
+   "plain_already": 15,
+   "gone_from_the_running_text": 4
+  }
+ },
+ "after_the_other_worker": [
+  "advice/adviser/112-boundaries (formulas typed in pieces: their replay and this code agree in every count)",
+  "advice/adviser/113-styles (score each disputed letter by itself)",
+  "advice/adviser/111-arbiter (the German letter is always the collator's)"
+ ],
+ "departures": [
+  "the eighteen earlier pages are not built again: their stored plan no longer reproduces them with today's collation code",
+  "english.py: a later translation of a page may follow the German by program too, and like formulas close together follow when all of them change alike (one page, 84, needed it)",
+  "two page counters added to pages.json after the first build"
+ ],
+ "files": {
+  "sums.json": "9ccae7cd90eddd87d36164d9d8b27784ef83d92389e537b9fd51b26a791fc8ad",
+  "outcome.json": "9d60bdb85a4450a8958310fa4b95a1704e1025c8519428fed8057cb772a99b2d"
+ }
+}

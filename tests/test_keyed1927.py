@@ -47,3 +47,25 @@ def test_sums_hold_numbers_only():
     assert s["all"]["differ in: any"]["places"] == 2
     flat = lambda d: [x for v in d.values() for x in (flat(v) if isinstance(v, dict) else [v])]
     assert all(isinstance(x, int) for x in flat(s))
+
+
+def test_the_style_rule_is_decided_from_sums_and_marks_only_long_formulas_that_differ_in_style_alone():
+    import style_rule as SR, collate as C
+    d = SR.decide({"places": 26, "letter: first": 34, "letter: not there": 1})
+    assert d["met"] and d["share_first"] == 1.0 and d["letters_the_draft_has"] == 34 and not d["collator_unsafe"]
+    assert not SR.decide({"places": 19, "letter: first": 34})["met"]                                     # too few places
+    assert not SR.decide({"places": 30, "letter: first": 16, "letter: second": 4})["met"]               # 80 %, and the second's at 20 %
+    assert SR.decide({"places": 30, "letter: first": 12, "letter: second": 8})["collator_unsafe"] and not SR.decide({})["met"]
+    tok = lambda text, second, same=False, **kw: dict(dict(text=text, row=1, k=1, struck=False, cert=90, second=dict(text=second, same=same)), **kw)
+    T = [tok(r"$\mathfrak{a} + b = c$", "$a + b = c$"), tok(r"$\mathfrak{a} + b$", "$a + b$"),            # long and style only; short
+         tok(r"$\mathfrak{a} + b = c$", "$a + b = d$"), tok(r"$\mathfrak{a} + b = c \to d$", "$a + b = c$"),   # a sign; where it ends, and style
+         tok("$a + b = c$", "$a + b = c$", same=True), tok("$a + b = c$", None), tok(r"$\mathfrak{a} + b = c$", "$a + b = c$", struck=True)]
+    assert [SR.style_only(t) for t in T] == [True, False, False, False, False, False, False]
+    assert C.collated_text([T[0]], lambda _: None) == r"[$\mathfrak{a} + b = c$?]"
+    assert SR.apply_rule(T) == (1, 0) and T[0]["second"]["style_only"] and "style_only" not in T[2]["second"]
+    assert C.settled(T[0]) and not C.settled(T[2]) and C.collated_text([T[0]], lambda _: None) == r"$\mathfrak{a} + b = c$"
+    assert C.collated_text([T[2]], lambda _: None) == r"[$\mathfrak{a} + b = c$?]"
+    sec = "\n".join(C.second_reading_section(dict(tokens=T, second_formula_reading=dict(by="a second reader"), style_rule=dict(first=34, letters=34))))
+    assert "1 differs from the second reading only in the style of letters (German or Latin) and is printed plain" in sec and "34 of 34 such letters" in sec
+    assert "of the other 4, 1 differs" in sec and "3 are printed as doubtful" in sec
+    assert SR.apply_rule(T) == (1, 0)                                                                    # a second run marks the same

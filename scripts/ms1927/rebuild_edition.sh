@@ -1,6 +1,6 @@
 #!/bin/bash
 # The published 1927 pages from the collators' lists: apply -> second reading of the formulas -> third look at
-# single letters -> formula marks left, settled where two readers of the ink and a reader of the argument agree -> of two typed formulas the one the argument requires -> such formulas typed a third time, blind -> pages -> continuous text.  Builds into a new folder (a copy of edition/ms1927 with the pages
+# single letters -> formula marks left, settled where two readers of the ink and a reader of the argument agree -> of two typed formulas the one the argument requires -> such formulas typed a third time, blind -> a difference in the style of letters alone is no doubt -> pages -> continuous text.  Builds into a new folder (a copy of edition/ms1927 with the pages
 # written again); compare it with edition/ms1927 and copy what changed (rsync -ac OUT/edition/ edition/ms1927/).
 #   scripts/ms1927/rebuild_edition.sh OUT          as the pages are built now
 #   scripts/ms1927/rebuild_edition.sh OUT old      as they were built until 26 Dec 2026 (moved words, formulas
@@ -11,7 +11,7 @@ O=$1
 [ -e "$O" ] && { echo "$O exists"; exit 1; }
 mkdir -p "$O"
 export GB_NO_1927=1 HF_HOME=$PWD/.cache/hf HF_HUB_OFFLINE=1 OPENCV_FOR_THREADS_NUM=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 HIP_VISIBLE_DEVICES= CUDA_VISIBLE_DEVICES=
-NB="--neighbours"; [ "$2" = old ] && { export GB_COLLATE_MOVES=none GB_KEEP_BELOW_CUTOFF=0 GB_COLLATE_RULINGS=none GB_SAME_AS_PRINTED=0; NB=""; }
+NB="--neighbours"; [ "$2" = old ] && { export GB_COLLATE_MOVES=none GB_KEEP_BELOW_CUTOFF=0 GB_COLLATE_RULINGS=none GB_SAME_AS_PRINTED=0 GB_SAME_DIVIDED=0; NB=""; }
 P="rocm-venv/bin/python -W ignore -B"; D=annotations/ms1927/collation; F=annotations/ms1927/formulas_second
 for n in 79 20; do
   $P scripts/ms1927/collate.py apply data/ms1927/N$n $(paste -sd, $D/n${n}_dirs.txt) --out $O/a$n --map $D/edition_map.json > $O/apply$n.log 2>&1 || { echo "apply $n failed"; tail -3 $O/apply$n.log; exit 1; }
@@ -30,6 +30,10 @@ fi
 TH=annotations/ms1927/third_h94/outcome.json                  # such formulas typed a third time by a reader who saw neither typing (H94): the doubt mark off where it is the printed formula
 if [ -f $TH ] && [ "$2" != old ]; then
   $P scripts/ms1927/third.py apply $TH $O/v79 $O/v20 > $O/third.log 2>&1 || { echo "third failed"; tail -3 $O/third.log; exit 1; }
+fi
+ST=annotations/ms1927/keyed_h95/outcome.json                  # a second reading that differs only in the style of letters is no doubt (H95: the draft, letter by letter)
+if [ -f $ST ] && [ "$2" != old ]; then
+  $P scripts/ms1927/style_rule.py apply $ST $O/v79 $O/v20 > $O/style.log 2>&1 || { echo "style rule failed"; tail -3 $O/style.log; exit 1; }
 fi
 cp -r edition/ms1927 $O/edition
 V1=$(cat $D/n79_v1_names.txt)

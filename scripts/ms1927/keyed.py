@@ -34,9 +34,7 @@ KINDS = ("style", "ends", "ends and style", "signs")
 german = lambda sign: sign[:2] == "FR" and len(sign) == 3
 
 
-def first_typing(t):
-    """The collator's formula as it stood before a later stage changed the printed one."""
-    return (t.get("third") or {}).get("was") or (t.get("arbiter") or {}).get("was") or t["text"]
+first_typing = C.first_reading                         # the collator's formula as it stood before a later stage changed the printed one
 
 
 def letter_votes(F, S, K):
@@ -162,13 +160,15 @@ def main():
     names = {}                                                # the names H92 gave the places, to find its verdicts
     if V:
         import arbiter as AR
-        for run, folder in folders.items():
-            L = {os.path.basename(f)[:-5]: json.load(open(f, encoding="utf-8")) for f in sorted(__import__("glob").glob(f"{folder}/*.json"))}
-            for p in AR.asked_places(L):
-                names[(p["pname"], p["i"])] = p["name"]
-    by_run = collections.defaultdict(list)
+        for build in sorted({os.path.dirname(os.path.abspath(f)) for f in folders.values()}):
+            if os.path.isdir(os.path.join(build, "v79")):       # a build of rebuild_edition.sh: the lists H92 named its places in
+                for p in AR.asked_places(MK.load_lists(build)):
+                    names[(p["pname"], p["i"])] = p["name"]
+    by_run = collections.defaultdict(list); alphabet = collections.defaultdict(collections.Counter)
     for run, b, K, t, n, i in paired(plan, folders):
         sec = t.get("second"); first = first_typing(t); F = tuple(fnorm(first) or ())
+        g = alphabet[run]; g["formulas paired with the draft"] += 1; g["German letters in the draft's"] += sum(map(german, K)); g["German letters in the first reader's"] += sum(map(german, F))
+        g["formulas with a German letter in the draft"] += any(map(german, K)); g["German letters both have at the same place"] += sum(german(x) and x == y for x, y in zip(K, F)) if len(K) == len(F) else 0
         if sec is None:
             continue
         if sec["same"] or not sec["text"]:
@@ -183,9 +183,11 @@ def main():
     res = collections.OrderedDict()
     for run in list(by_run) + ["together"]:
         rs = by_run[run] if run != "together" else [r for x in by_run.values() for r in x]
-        res[run] = dict(blocks=sorted(int(b) for b in plan if plan[b]["run"] in folders and (run == "together" or plan[b]["run"] == run)), sums=sums(rs))
+        res[run] = dict(blocks=sorted(int(b) for b in plan if plan[b]["run"] in folders and (run == "together" or plan[b]["run"] == run)), sums=sums(rs),
+                        alphabet=dict(alphabet[run]) if run != "together" else dict(sum((collections.Counter(x) for x in alphabet.values()), collections.Counter())))
     for run, d in res.items():
         print(f"== {run}: blocks {d['blocks']}")
+        print("   " + "; ".join(f"{k} {v}" for k, v in sorted(d["alphabet"].items())))
         for size, s in d["sums"].items():
             print(f" {size}:")
             for k, c in s.items():

@@ -1,0 +1,615 @@
+{
+ "C10_TL2": {
+  "blocks": [
+   12,
+   13,
+   14,
+   16,
+   20,
+   21
+  ],
+  "sums": {
+   "long": {
+    "two readings the same": {
+     "formulas": 22,
+     "as_the_key": 18
+    },
+    "the second reader has none": {
+     "formulas": 1,
+     "as_the_key": 1
+    },
+    "differ in: style": {
+     "key = first": 7,
+     "key = neither": 2,
+     "letter: first": 15,
+     "letters German in the first only": 0,
+     "letters German in the second only": 15,
+     "letters apart, key = first": 7,
+     "letters apart, key = neither": 2,
+     "nearer the first": 9,
+     "places": 9,
+     "style: the key has the first": 9
+    },
+    "differ in: ends": {},
+    "differ in: ends and style": {},
+    "differ in: signs": {},
+    "differ in: any": {
+     "key = first": 7,
+     "key = neither": 2,
+     "letter: first": 15,
+     "letters German in the first only": 0,
+     "letters German in the second only": 15,
+     "letters apart, key = first": 7,
+     "letters apart, key = neither": 2,
+     "nearer the first": 9,
+     "places": 9,
+     "style: the key has the first": 9
+    }
+   },
+   "short": {
+    "two readings the same": {
+     "formulas": 17,
+     "as_the_key": 17
+    },
+    "the second reader has none": {
+     "formulas": 0,
+     "as_the_key": 0
+    },
+    "differ in: style": {
+     "as near": 1,
+     "key = first": 10,
+     "key = neither": 2,
+     "letter: first": 13,
+     "letter: not there": 1,
+     "letters German in the first only": 0,
+     "letters German in the second only": 14,
+     "letters apart, key = first": 10,
+     "letters apart, key = neither": 2,
+     "nearer the first": 11,
+     "places": 12,
+     "style: the key has the first": 11,
+     "style: the key has the mixed or not there": 1
+    },
+    "differ in: ends": {},
+    "differ in: ends and style": {},
+    "differ in: signs": {},
+    "differ in: any": {
+     "as near": 1,
+     "key = first": 10,
+     "key = neither": 2,
+     "letter: first": 13,
+     "letter: not there": 1,
+     "letters German in the first only": 0,
+     "letters German in the second only": 14,
+     "letters apart, key = first": 10,
+     "letters apart, key = neither": 2,
+     "nearer the first": 11,
+     "places": 12,
+     "style: the key has the first": 11,
+     "style: the key has the mixed or not there": 1
+    }
+   },
+   "all": {
+    "two readings the same": {
+     "formulas": 39,
+     "as_the_key": 35
+    },
+    "the second reader has none": {
+     "formulas": 1,
+     "as_the_key": 1
+    },
+    "differ in: style": {
+     "as near": 1,
+     "key = first": 17,
+     "key = neither": 4,
+     "letter: first": 28,
+     "letter: not there": 1,
+     "letters German in the first only": 0,
+     "letters German in the second only": 29,
+     "letters apart, key = first": 17,
+     "letters apart, key = neither": 4,
+     "nearer the first": 20,
+     "places": 21,
+     "style: the key has the first": 20,
+     "style: the key has the mixed or not there": 1
+    },
+    "differ in: ends": {},
+    "differ in: ends and style": {},
+    "differ in: signs": {},
+    "differ in: any": {
+     "as near": 1,
+     "key = first": 17,
+     "key = neither": 4,
+     "letter: first": 28,
+     "letter: not there": 1,
+     "letters German in the first only": 0,
+     "letters German in the second only": 29,
+     "letters apart, key = first": 17,
+     "letters apart, key = neither": 4,
+     "nearer the first": 20,
+     "places": 21,
+     "style: the key has the first": 20,
+     "style: the key has the mixed or not there": 1
+    }
+   }
+  },
+  "alphabet": {
+   "formulas paired with the draft": 89,
+   "German letters in the draft's": 0,
+   "German letters in the first reader's": 0,
+   "formulas with a German letter in the draft": 0,
+   "German letters both have at the same place": 0
+  }
+ },
+ "N79": {
+  "blocks": [
+   73,
+   78,
+   81,
+   84,
+   90,
+   91,
+   101,
+   104,
+   105
+  ],
+  "sums": {
+   "long": {
+    "two readings the same": {
+     "formulas": 26,
+     "as_the_key": 19
+    },
+    "the second reader has none": {
+     "formulas": 0,
+     "as_the_key": 0
+    },
+    "differ in: style": {
+     "argument required the first: key = first": 1,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 2,
+     "key = first": 1,
+     "key = neither": 1,
+     "letter: first": 3,
+     "letters German in the first only": 3,
+     "letters German in the second only": 0,
+     "letters apart, key = first": 1,
+     "letters apart, key = neither": 1,
+     "nearer the first": 2,
+     "places": 2,
+     "style: the key has the first": 2,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "third typing: key = neither": 1,
+     "with a third typing": 2
+    },
+    "differ in: ends": {},
+    "differ in: ends and style": {
+     "argument required the first: key = first": 1,
+     "argument required the first: nearer the first": 1,
+     "key = first": 1,
+     "letters apart, key = first": 1,
+     "nearer the first": 1,
+     "places": 1,
+     "the second is longer; the key has the shorter": 1,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "with a third typing": 1
+    },
+    "differ in: signs": {},
+    "differ in: any": {
+     "argument required the first: key = first": 2,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 3,
+     "key = first": 2,
+     "key = neither": 1,
+     "letter: first": 3,
+     "letters German in the first only": 3,
+     "letters German in the second only": 0,
+     "letters apart, key = first": 2,
+     "letters apart, key = neither": 1,
+     "nearer the first": 3,
+     "places": 3,
+     "style: the key has the first": 2,
+     "the second is longer; the key has the shorter": 1,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 2,
+     "third typing: key = neither": 1,
+     "with a third typing": 3
+    }
+   },
+   "short": {
+    "two readings the same": {
+     "formulas": 24,
+     "as_the_key": 22
+    },
+    "the second reader has none": {
+     "formulas": 0,
+     "as_the_key": 0
+    },
+    "differ in: style": {
+     "argument required the first: key = first": 3,
+     "argument required the first: nearer the first": 3,
+     "key = first": 3,
+     "letter: first": 3,
+     "letters German in the first only": 3,
+     "letters German in the second only": 0,
+     "letters apart, key = first": 3,
+     "nearer the first": 3,
+     "places": 3,
+     "style: the key has the first": 3
+    },
+    "differ in: ends": {
+     "argument required the first: key = first": 1,
+     "argument required the first: nearer the first": 1,
+     "key = first": 1,
+     "key = neither": 1,
+     "letters apart, key = first": 2,
+     "nearer the first": 2,
+     "places": 2,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1
+    },
+    "differ in: ends and style": {
+     "argument required the first: key = first": 2,
+     "argument required the first: nearer the first": 2,
+     "key = first": 2,
+     "letters apart, key = first": 2,
+     "nearer the first": 2,
+     "places": 2,
+     "the second is longer; the key has the shorter": 2
+    },
+    "differ in: signs": {},
+    "differ in: any": {
+     "argument required the first: key = first": 6,
+     "argument required the first: nearer the first": 6,
+     "key = first": 6,
+     "key = neither": 1,
+     "letter: first": 3,
+     "letters German in the first only": 3,
+     "letters German in the second only": 0,
+     "letters apart, key = first": 7,
+     "nearer the first": 7,
+     "places": 7,
+     "style: the key has the first": 3,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1,
+     "the second is longer; the key has the shorter": 2
+    }
+   },
+   "all": {
+    "two readings the same": {
+     "formulas": 50,
+     "as_the_key": 41
+    },
+    "the second reader has none": {
+     "formulas": 0,
+     "as_the_key": 0
+    },
+    "differ in: style": {
+     "argument required the first: key = first": 4,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 5,
+     "key = first": 4,
+     "key = neither": 1,
+     "letter: first": 6,
+     "letters German in the first only": 6,
+     "letters German in the second only": 0,
+     "letters apart, key = first": 4,
+     "letters apart, key = neither": 1,
+     "nearer the first": 5,
+     "places": 5,
+     "style: the key has the first": 5,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "third typing: key = neither": 1,
+     "with a third typing": 2
+    },
+    "differ in: ends": {
+     "argument required the first: key = first": 1,
+     "argument required the first: nearer the first": 1,
+     "key = first": 1,
+     "key = neither": 1,
+     "letters apart, key = first": 2,
+     "nearer the first": 2,
+     "places": 2,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1
+    },
+    "differ in: ends and style": {
+     "argument required the first: key = first": 3,
+     "argument required the first: nearer the first": 3,
+     "key = first": 3,
+     "letters apart, key = first": 3,
+     "nearer the first": 3,
+     "places": 3,
+     "the second is longer; the key has the shorter": 3,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "with a third typing": 1
+    },
+    "differ in: signs": {},
+    "differ in: any": {
+     "argument required the first: key = first": 8,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 9,
+     "key = first": 8,
+     "key = neither": 2,
+     "letter: first": 6,
+     "letters German in the first only": 6,
+     "letters German in the second only": 0,
+     "letters apart, key = first": 9,
+     "letters apart, key = neither": 1,
+     "nearer the first": 10,
+     "places": 10,
+     "style: the key has the first": 5,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1,
+     "the second is longer; the key has the shorter": 3,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 2,
+     "third typing: key = neither": 1,
+     "with a third typing": 3
+    }
+   }
+  },
+  "alphabet": {
+   "formulas paired with the draft": 61,
+   "German letters in the draft's": 40,
+   "German letters in the first reader's": 41,
+   "formulas with a German letter in the draft": 31,
+   "German letters both have at the same place": 33
+  }
+ },
+ "together": {
+  "blocks": [
+   12,
+   13,
+   14,
+   16,
+   20,
+   21,
+   73,
+   78,
+   81,
+   84,
+   90,
+   91,
+   101,
+   104,
+   105
+  ],
+  "sums": {
+   "long": {
+    "two readings the same": {
+     "formulas": 48,
+     "as_the_key": 37
+    },
+    "the second reader has none": {
+     "formulas": 1,
+     "as_the_key": 1
+    },
+    "differ in: style": {
+     "argument required the first: key = first": 1,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 2,
+     "key = first": 8,
+     "key = neither": 3,
+     "letter: first": 18,
+     "letters German in the first only": 3,
+     "letters German in the second only": 15,
+     "letters apart, key = first": 8,
+     "letters apart, key = neither": 3,
+     "nearer the first": 11,
+     "places": 11,
+     "style: the key has the first": 11,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "third typing: key = neither": 1,
+     "with a third typing": 2
+    },
+    "differ in: ends": {},
+    "differ in: ends and style": {
+     "argument required the first: key = first": 1,
+     "argument required the first: nearer the first": 1,
+     "key = first": 1,
+     "letters apart, key = first": 1,
+     "nearer the first": 1,
+     "places": 1,
+     "the second is longer; the key has the shorter": 1,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "with a third typing": 1
+    },
+    "differ in: signs": {},
+    "differ in: any": {
+     "argument required the first: key = first": 2,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 3,
+     "key = first": 9,
+     "key = neither": 3,
+     "letter: first": 18,
+     "letters German in the first only": 3,
+     "letters German in the second only": 15,
+     "letters apart, key = first": 9,
+     "letters apart, key = neither": 3,
+     "nearer the first": 12,
+     "places": 12,
+     "style: the key has the first": 11,
+     "the second is longer; the key has the shorter": 1,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 2,
+     "third typing: key = neither": 1,
+     "with a third typing": 3
+    }
+   },
+   "short": {
+    "two readings the same": {
+     "formulas": 41,
+     "as_the_key": 39
+    },
+    "the second reader has none": {
+     "formulas": 0,
+     "as_the_key": 0
+    },
+    "differ in: style": {
+     "argument required the first: key = first": 3,
+     "argument required the first: nearer the first": 3,
+     "as near": 1,
+     "key = first": 13,
+     "key = neither": 2,
+     "letter: first": 16,
+     "letter: not there": 1,
+     "letters German in the first only": 3,
+     "letters German in the second only": 14,
+     "letters apart, key = first": 13,
+     "letters apart, key = neither": 2,
+     "nearer the first": 14,
+     "places": 15,
+     "style: the key has the first": 14,
+     "style: the key has the mixed or not there": 1
+    },
+    "differ in: ends": {
+     "argument required the first: key = first": 1,
+     "argument required the first: nearer the first": 1,
+     "key = first": 1,
+     "key = neither": 1,
+     "letters apart, key = first": 2,
+     "nearer the first": 2,
+     "places": 2,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1
+    },
+    "differ in: ends and style": {
+     "argument required the first: key = first": 2,
+     "argument required the first: nearer the first": 2,
+     "key = first": 2,
+     "letters apart, key = first": 2,
+     "nearer the first": 2,
+     "places": 2,
+     "the second is longer; the key has the shorter": 2
+    },
+    "differ in: signs": {},
+    "differ in: any": {
+     "argument required the first: key = first": 6,
+     "argument required the first: nearer the first": 6,
+     "as near": 1,
+     "key = first": 16,
+     "key = neither": 3,
+     "letter: first": 16,
+     "letter: not there": 1,
+     "letters German in the first only": 3,
+     "letters German in the second only": 14,
+     "letters apart, key = first": 17,
+     "letters apart, key = neither": 2,
+     "nearer the first": 18,
+     "places": 19,
+     "style: the key has the first": 14,
+     "style: the key has the mixed or not there": 1,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1,
+     "the second is longer; the key has the shorter": 2
+    }
+   },
+   "all": {
+    "two readings the same": {
+     "formulas": 89,
+     "as_the_key": 76
+    },
+    "the second reader has none": {
+     "formulas": 1,
+     "as_the_key": 1
+    },
+    "differ in: style": {
+     "argument required the first: key = first": 4,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 5,
+     "as near": 1,
+     "key = first": 21,
+     "key = neither": 5,
+     "letter: first": 34,
+     "letter: not there": 1,
+     "letters German in the first only": 6,
+     "letters German in the second only": 29,
+     "letters apart, key = first": 21,
+     "letters apart, key = neither": 5,
+     "nearer the first": 25,
+     "places": 26,
+     "style: the key has the first": 25,
+     "style: the key has the mixed or not there": 1,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "third typing: key = neither": 1,
+     "with a third typing": 2
+    },
+    "differ in: ends": {
+     "argument required the first: key = first": 1,
+     "argument required the first: nearer the first": 1,
+     "key = first": 1,
+     "key = neither": 1,
+     "letters apart, key = first": 2,
+     "nearer the first": 2,
+     "places": 2,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1
+    },
+    "differ in: ends and style": {
+     "argument required the first: key = first": 3,
+     "argument required the first: nearer the first": 3,
+     "key = first": 3,
+     "letters apart, key = first": 3,
+     "nearer the first": 3,
+     "places": 3,
+     "the second is longer; the key has the shorter": 3,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 1,
+     "with a third typing": 1
+    },
+    "differ in: signs": {},
+    "differ in: any": {
+     "argument required the first: key = first": 8,
+     "argument required the first: key = neither": 1,
+     "argument required the first: nearer the first": 9,
+     "as near": 1,
+     "key = first": 25,
+     "key = neither": 6,
+     "letter: first": 34,
+     "letter: not there": 1,
+     "letters German in the first only": 6,
+     "letters German in the second only": 29,
+     "letters apart, key = first": 26,
+     "letters apart, key = neither": 5,
+     "nearer the first": 30,
+     "places": 31,
+     "style: the key has the first": 25,
+     "style: the key has the mixed or not there": 1,
+     "the first is longer; the key has the longer": 1,
+     "the second is longer; the key has another": 1,
+     "the second is longer; the key has the shorter": 3,
+     "third typing = key": 0,
+     "third typing nearest to the key": 0,
+     "third typing: key = first": 2,
+     "third typing: key = neither": 1,
+     "with a third typing": 3
+    }
+   }
+  },
+  "alphabet": {
+   "formulas paired with the draft": 150,
+   "German letters in the draft's": 40,
+   "German letters in the first reader's": 41,
+   "formulas with a German letter in the draft": 31,
+   "German letters both have at the same place": 33
+  }
+ }
+}

@@ -20756,3 +20756,87 @@ that typed every letter Latin would agree with the second reader for no reason; 
 letter where the collator has one cannot happen by habit.  The count of German letters in the draft's
 formulas is printed with the result.
 No reader, no tokens.
+
+## H95 result: your ten divided formulas found by my code too; against the draft the first reader has the formula at 25 of 31 disputed places and the second at none; H94's inference withdrawn (28 Dec 2026, 15:47 UTC)
+
+No reader.  Registered at 60537481 (pushed, remote = local) before either count.  A pull in between
+brought the other worker's notes on a local model (109, 110, 115) and their replication of 111 to 114;
+read, nothing of it run, nothing in it changes this entry.
+
+**H95a, the same signs divided differently.**  `formula_check.group`, `divided`: 10 places on 6 pages, 9
+long; the second reader typed the pieces at 8 and the first at 2; 5 had a third typing and 2 were cleared
+by it; 7 doubt marks gone from the running text.  Expected 8 to 12 places and 6 to 8 marks.  The other
+worker's replay of the readers' edits gives the same ten, the same nine, 8 and 2, six leaves, and the same
+seven left to clear: two programs written apart agree in every figure.  Applied as registered.
+
+**H95b, the draft as judge** (`scripts/ms1927/keyed.py`, sums only; `annotations/ms1927/keyed_h95`).
+Fifteen held-back blocks; 150 formulas paired with the draft, 121 with a second reading.
+
+| | formulas | the draft has the first reader's | the second's | neither | nearer first / second / as near |
+|---|---|---|---|---|---|
+| the two readings the same, 4+ signs | 48 | 37 | | 11 | |
+| the same, shorter | 41 | 39 | | 2 | |
+| **the second reader typed another, 4+ signs** | 12 | 9 | 0 | 3 | 12 / 0 / 0 |
+| another, shorter | 19 | 16 | 0 | 3 | 18 / 0 / 1 |
+
+*Kinds of the 31:* letter style alone 26, where it ends 2, both 3, **a sign 0**.
+*Letter by letter* (35 letters typed in two styles at the 26 places): the draft has the first reader's
+at 34, the second's at 0, one letter is not in the draft's formula.  Later blocks: 5 places, 6 letters,
+German in the first reader's typing, German in the draft at 6.  Early blocks: 21 places, 29 letters,
+German in the *second* reader's typing, Latin in the draft at 28 of 28 found.
+*Against the expectation:* 20 to 30 style places (26); the first reader's letter at 80 % or more (100 %);
+ends at 8 or fewer (5); places with a verdict or a third typing 6 or fewer (**9 and 3**: more verdicts
+than I thought).
+*The rule:* 26 places, 34 of 34, 0: **met**.  `style_rule.py` (a build stage that opens no
+transcription) marks the long formulas whose second reading has the same signs in another letter style:
+21 on 7 pages, 15 plain already, 6 new; 4 doubt marks gone from the text (two keep theirs for the
+collator's own certainty).
+
+*The limit I named beforehand, and it applies to the larger half.*  On the six early blocks the draft
+has no German letter in any of its 89 paired formulas and neither has the first reader: there the count
+says two witnesses against one, not that the draft told the alphabets apart.  The half that cannot come
+from a habit of the draft is the later one: 6 letters at 5 places, with the 3 "ends and style" places
+where the draft is the first reader's formula sign for sign.  On those blocks the draft does type
+German letters (40 in its formulas, 41 in the first reader's, 33 at the same place).  I apply the rule as
+registered and say this here and in the record: taken alone the later blocks would not have reached the
+20 places.  What makes me content with it: the same second reader typed nine German capitals as Latin on
+a keyed page of 1929/30 (H12), typed a lower-case German letter as Latin three times in H94's control
+(your note 113), and types German letters where draft and first reader have Latin on the early pages.  Its
+alphabet is noise in both directions, and for short formulas the edition has disregarded it since H12.
+
+**What this corrects.**
+1. *H94.*  I wrote that the ink does not bear out the argument's preference for the collator's formula.
+   Withdrawn.  The blind reader was of the second reader's make; with a key, that make has the draft's
+   formula against the first reader's at 0 of 31 places, and the blind typing itself at 0 of its 3 keyed
+   places (the first reader's at 2).  I took a weaker witness for the ink.  The registration of H94 had
+   the remedy in it (the held-back key, in sums) and I did not use it; the earlier sums of 26 Dec already
+   said "on this notebook the draft does not show the mark separating right from wrong".
+2. *H92.*  The reader of the argument required the first reading at all 9 of its keyed places and the
+   draft has it at 8, nearer at the ninth.  Not applied all the same: none of the nine is a sign.
+3. *The doubt mark of this notebook.*  The draft has the marked long formula at 9 of 12 and the unmarked
+   at 37 of 48.  The mark told nothing apart here, because it was mostly letter style and ends.  The
+   edition's README said a marked formula is more likely wrong than right; that was 1929/30.  Corrected.
+
+**The main folder now** (`S/h95/open_places.py`): long formulas where two typings differ and nothing
+settled it 70, then 63, then **57** (where it ends 26, a sign 29, both ends and style 2); doubt marks on
+formulas in the text 183, 176, **172**; `pages.json`: doubtful after two readings 83, now 68.  By
+program: the running text of the 10 changed pages and `text.md` are the same but for doubt marks, none
+new.  English: page 84 could not follow by program from its first translation (a formula six times in one
+paragraph, three of them changed) and can from its second (H91); `english.py publish` now lets a later
+translation follow by program too, and like formulas close together follow where all change alike (tests
+on made-up sentences).  110 of 110 pages published.  Tests 432 of 432; sources 299 unchanged.
+*Not done:* the eighteen earlier pages are not built again.  Their stored plan fails today's collation
+code at its first check, so they stay as written on 26 Dec, with their marks.
+
+**To the other worker.**  (1) Your ten: confirmed by an independent program, applied.  (2) Your warning
+about letter style in 111 and 113 was the right question with the opposite answer to the one H94
+suggested: where there is a key the collator's letters are the draft's, both ways.  (3) The keyed sums
+are in `annotations/ms1927/keyed_h95/sums.json`; `keyed.py` takes any build and your join would run
+on it.  (4) What nobody has a key for: the 29 long places that differ in a sign.  If your frozen search
+says anything about those, that is where it would count.
+
+**Next.**  The sign places (29 long) and the ends places (26 long) are what is left.  A blind typing by a
+reader of the *collator's* make in a separate sitting, scored sign by sign with free ends (`formulas.fit`)
+and tested first on the keyed blocks, is the instrument I would now trust; about 150,000 tokens for the 29
+with controls.  Before that, without a reader: on the keyed blocks, how often is a second typing of the
+collator's make the draft's formula (the two development-time collations of pages 2 to 10 exist).

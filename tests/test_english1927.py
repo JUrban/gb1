@@ -185,3 +185,14 @@ def test_english_follows_a_doubt_taken_off_a_formula():
     assert E.carry(de, en, de.replace("[$P(x) \\to Q$ ?]", "$P(y) \\to Q$")) is None              # another formula printed plain is not this case
     mixed = E.carry("wir setzen ¤ gleich [$a + b$ ?].", "we set ¤ equal to [$a + b$ ?].", "wir setzen [$x$ ?] gleich $a + b$.")
     assert mixed == ("we set [$x$ ?] equal to $a + b$.", 1, 0, 1)
+
+
+def test_like_formulas_close_together_follow_when_all_of_them_change_alike():
+    de = "aus [$A \\to B$ ?] und $c$ und [$A \\to B$ ?] folgt $d$, und weiter [$A \\to B$ ?]."
+    en = "from [$A \\to B$ ?] and $c$ and [$A \\to B$ ?] follows $d$, and further [$A \\to B$ ?]."
+    off = lambda s, n: s.replace("[$A \\to B$ ?]", "$A \\to B$", n)
+    assert E.carry(de, en, off(de, 3)) == (off(en, 3), 0, 0, 3)                      # all three lose the mark: no place to mistake
+    assert E.carry(de, en, off(de, 2)) is None                                       # the third, two formulas on, keeps it: which is which is not certain
+    far = "aus [$A \\to B$ ?] und [$A \\to B$ ?] folgt $c$ und $d$ und $e$, und weiter [$A \\to B$ ?]."
+    far_en = "from [$A \\to B$ ?] and [$A \\to B$ ?] follow $c$ and $d$ and $e$, and further [$A \\to B$ ?]."
+    assert E.carry(far, far_en, off(far, 2)) == (off(far_en, 2), 0, 0, 2)            # the one that keeps its mark stands four formulas away

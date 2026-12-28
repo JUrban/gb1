@@ -345,6 +345,20 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026: the formula disputes of the 1927 notebook against its draft, and the bullet below corrected**
+  (H95, no reader; `annotations/ms1927/keyed_h95/`, `scripts/ms1927/keyed.py`, `style_rule.py`).  Fifteen
+  blocks of the notebook have a draft transcription that is held back from all development.  At the 31 places
+  there where the second reader typed another formula than the first, the draft has the first reader's
+  formula sign for sign at **25**, the second reader's at **none**, and is nearer the first at 30.  Of 35
+  letters the two typed in different alphabets the draft has the first reader's at 34.  None of the 31 differs
+  in a sign: 26 differ in letter style alone, 5 in where the formula ends.  So the blind third typing of the
+  next bullet, made by a reader of the second reader's make, was the weaker witness, and its conclusion
+  against the collator's formulas is withdrawn.  Two rules follow, both registered before the count: a second
+  reading with the same signs in another alphabet no longer marks a long formula as doubtful, and two
+  typings with the same signs in the same order, divided into formulas differently, are one reading (ten
+  places, found by the other worker's replay of the readers' edits and by this repository's code apart from
+  it, with the same figures).  Long formulas still open: 57 of 652 (26 where the formula ends, 29 in a sign,
+  2 both); for the sign places there is no key.
 - **28 Dec 2026: the ink read a third time, blind, at the 35 long formulas of the 1927 notebook where the argument
   had required one of two typings** (H94, `scripts/ms1927/third.py`, record `annotations/ms1927/third_h94/`).
   The reader had the row's words with every formula taken out and enlarged pictures; 9 of 12 hidden controls

@@ -865,10 +865,17 @@ WHAT = dict(insert="added", delete="taken out", replace="read differently", stru
 SECOND_FROM = 4          # symbols: from this length a formula that a second reader typed differently is printed as doubtful
 
 
+def first_reading(t):
+    """The first reader's formula as it stood before a later stage changed the printed one."""
+    return (t.get("third") or {}).get("was") or (t.get("arbiter") or {}).get("was") or t["text"]
+
+
 def settled(t):
     """A third look at single letters (scripts/ms1927/letters.py) left no difference between the two readings, or a
-    third reader who saw neither typed the first reading sign for sign (scripts/ms1927/third.py)."""
-    return bool((t.get("third") or {}).get("settles")) or bool((t.get("third_typing") or {}).get("clears"))
+    third reader who saw neither typed the first reading sign for sign (scripts/ms1927/third.py), or the second
+    reading has the same signs in another style of letters and the rule of scripts/ms1927/style_rule.py holds."""
+    return (bool((t.get("third") or {}).get("settles")) or bool((t.get("third_typing") or {}).get("clears"))
+            or bool((t.get("second") or {}).get("style_only")))
 
 
 def kind_note(first, second):
@@ -895,11 +902,17 @@ def second_reading_section(A):
     other = [t for t in long_ if not t["second"]["same"]]; extra = sr.get("formulas_only_the_second_reader_has") or []
     looked = [t for t in other if t.get("third")]; done = [t for t in looked if settled(t)]
     typed3 = [t for t in other if (t.get("third_typing") or {}).get("clears") and t not in done]       # scripts/ms1927/third.py
+    done = [t for t in done if (t.get("third") or {}).get("settles")]
+    styled = [t for t in other if t["second"].get("style_only") and t not in done and t not in typed3]   # scripts/ms1927/style_rule.py
+    sr_ = A.get("style_rule") or {}
+    letters = (f"{len(styled)} differ{'s' if len(styled) == 1 else ''} from the second reading only in the style of letters (German or Latin) and "
+               f"{'is' if len(styled) == 1 else 'are'} printed plain (where this notebook's draft transcription could be asked, on other pages, it had the first "
+               f"reader's letter at {sr_.get('first', '?')} of {sr_.get('letters', '?')} such letters; `scripts/ms1927/style_rule.py`), ") if styled else ""
     again = (f"{len(typed3)} a third reader who saw neither typing typed as the first, sign for sign, and {'they are' if len(typed3) != 1 else 'it is'} printed plain "
              f"(section on the third typing, below), ") if typed3 else ""
-    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked and not typed3 else
-            f"; of the other {len(other)}, " + (f"{len(done)} differ only in a letter that a third look settled (below) and are printed plain, " if looked else "") + again +
-            f"{len(other) - len(done) - len(typed3)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
+    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked and not typed3 and not styled else
+            f"; of the other {len(other)}, " + (f"{len(done)} differ only in a letter that a third look settled (below) and are printed plain, " if looked else "") + again + letters +
+            f"{len(other) - len(done) - len(typed3) - len(styled)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
     out = [f"**The formulas, read a second time** ({sr['by']}; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed "
            f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
            f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
@@ -909,7 +922,7 @@ def second_reading_section(A):
         n = sum(1 for t in parts if t.get("k") is not None) or 1
         out[0] += (f"  At {n} place{'s' if n != 1 else ''} the two readers typed the same signs in the same order and divided them differently (one as a single "
                    f"formula, the other in pieces); such a place counts as the same reading.")
-    first = lambda t: (t.get("third") or {}).get("was") or (t.get("arbiter") or {}).get("was") or t["text"]
+    first = first_reading
     chosen = lambda t: (" (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else "") + kind_note(first(t), t["second"]["text"])
     kinds = [differ_in(first(t), t["second"]["text"])[0] for t in other if t["second"]["text"]]
     if other and not looked:
@@ -1086,6 +1099,9 @@ def cmd_edition(args):
             lf = [t["second"]["same"] for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(fnorm(t["text"]) or ()) >= SECOND_FROM]
             st = sum(1 for t in A["tokens"] if not t["struck"] and t.get("second") is not None and not t["second"]["same"] and len(fnorm(t["text"]) or ()) >= SECOND_FROM and settled(t))
             e["formulas_second"] = dict(by=A["second_formula_reading"]["by"], compared=len(lf), same=sum(lf), doubtful=len(lf) - sum(lf) - st)
+            sty = sum(1 for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("style_only") and not (t.get("third") or {}).get("settles") and not (t.get("third_typing") or {}).get("clears"))
+            dvd = sum(1 for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("divided") and t.get("k") is not None)
+            e["formulas_second"].update(**(dict(plain_by_the_rule_on_letter_style=sty) if sty else {}), **(dict(same_signs_divided_differently=dvd) if dvd else {}))
             if A.get("third_look"):
                 e["formulas_second"]["settled_by_third_look"] = st; e["formulas_third"] = dict(by=A["third_look"].get("by"), questions=len(A["third_look"].get("questions") or []))
         # Keep the original denominator even when upgrading an already collated

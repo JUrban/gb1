@@ -170,7 +170,10 @@
    "file": "p045.md",
    "batch": "b03",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "649fd4cf285123b8bae19cdb24157d6bba12b9fc051879e6a852ed84df1e15ce"
+   "german_sha256": "9415d8c91bb7061cde51dc129a17d384dad3c63e200185e37051ab39e4503506",
+   "translated_german_sha256": "649fd4cf285123b8bae19cdb24157d6bba12b9fc051879e6a852ed84df1e15ce",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p046": {
    "file": "p046.md",
@@ -399,10 +402,10 @@
    "file": "p078.md",
    "batch": "b04",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "5dc4c93952bc2195fc4e8f75a2cb7ee14b40881ebb3af9f3a8cb9eba95b62824",
+   "german_sha256": "ab7f03627407b9a1362ef7a05be4f2ef4eb688c11b0e28f5916fe91e90300aa0",
    "translated_german_sha256": "2a4e0d533b73d156727588394a2b52d358235a5ec87838417a0ab7c692ac6692",
    "formula_marks_settled_since_by_program": 0,
-   "formula_doubts_taken_off_since_by_program": 1
+   "formula_doubts_taken_off_since_by_program": 2
   },
   "p079": {
    "file": "p079.md",
@@ -420,10 +423,10 @@
    "file": "p080.md",
    "batch": "b04",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "951ad9e64bf807edc110b596fcaf9c6167d21779550a5c6813e878421be49e88",
+   "german_sha256": "1d22dc2553009a98a8e642d7b23c4c47949f16295d72231a9d6f3ece2c5511bb",
    "translated_german_sha256": "9b87159e15bbc92405c2993dd97b1f5dd10dcea908006624d74b3eb87d5950d6",
    "formula_marks_settled_since_by_program": 0,
-   "formula_doubts_taken_off_since_by_program": 4
+   "formula_doubts_taken_off_since_by_program": 6
   },
   "p081": {
    "file": "p081.md",
@@ -537,10 +540,10 @@
    "file": "p116.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "65684b9f4a79db9776110a91218c43eb7d868a9496f556785a30d65e24d43cc9",
+   "german_sha256": "1e23d07a3a6ec896e14509f7c455af8647d561edca2d88a3745875a4d626d419",
    "translated_german_sha256": "9cec3c9c9bc3da77348afc64ab066c7ba327fb4b201a20993f8b7022fa87bb4c",
    "formula_marks_settled_since_by_program": 0,
-   "formula_doubts_taken_off_since_by_program": 1
+   "formula_doubts_taken_off_since_by_program": 2
   },
   "p097": {
    "file": "p097.md",
@@ -552,16 +555,19 @@
    "file": "p098.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "c8296a98f21bead01903e66794a0508005b99ab28918b00a3beb316ad95bed25",
+   "german_sha256": "e9d9faf85d68a7656d9f5e5029929a9ab8519788195459e68f7381cea1145954",
    "translated_german_sha256": "28ece8aa4ca76afd3459df0a1bca1b66182488363f3f2d39b42330520f57911f",
    "formula_marks_settled_since_by_program": 0,
-   "formula_doubts_taken_off_since_by_program": 1
+   "formula_doubts_taken_off_since_by_program": 2
   },
   "p099": {
    "file": "p099.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "a00a192003f34080c2ea74bfeae56c7c6dc9033f96d17a591d46858338e7384f"
+   "german_sha256": "d49ed18751124c3a0ed9133f891e2a693a1d10024faff393a484706d559daffa",
+   "translated_german_sha256": "a00a192003f34080c2ea74bfeae56c7c6dc9033f96d17a591d46858338e7384f",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 3
   },
   "p117": {
    "file": "p117.md",
@@ -585,13 +591,19 @@
    "file": "p102.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "bcbeac75cddb4fb41629bdce71f7bb428de8e9c84163ed9d38e469c799050e1c"
+   "german_sha256": "d0c96d6e80fb30b6a4d9512de53551d4f23544295f0883ebf8c9829a716e092a",
+   "translated_german_sha256": "bcbeac75cddb4fb41629bdce71f7bb428de8e9c84163ed9d38e469c799050e1c",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p084": {
    "file": "p084.md",
    "batch": "h91/b01",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "a5683534ffb5bf8edc8c4d3c1d082f17ba8c7eca48268673d730ac9733bb3013"
+   "german_sha256": "426f76f11b6fc0f3ae1cc33633b14ec844d724b8ac6e503def58355931ab3325",
+   "translated_german_sha256": "a5683534ffb5bf8edc8c4d3c1d082f17ba8c7eca48268673d730ac9733bb3013",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   }
  },
  "runs": {

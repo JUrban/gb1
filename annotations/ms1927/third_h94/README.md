@@ -77,3 +77,25 @@ reader, one model.
 | `summary.json`, `PROVENANCE.json` | sums; models, cost, hashes |
 
 Cost: 220,677 tokens (111,326 + 109,351; 39 tool calls each), against about 175,000 stated.
+
+## Added 28 Dec 2026, later the same day: the inference above was wrong (notebook H95)
+
+Two things found after this record was written.
+
+1. *From the other worker's audit* (`advice/adviser/113-styles`): one of the twelve controls has a lower-case
+   German letter, three times, and the blind reader typed it in Latin all three times.  My scorer tests the
+   style of letters only where the rest of a formula matches, so this was counted as a miss and not as a
+   fault of style.  The registered outcome stands (one such fault was allowed), but "the blind reader went
+   with the Latin typing at 5 of 8" says nothing about the ink while the reader types that letter in Latin
+   where both earlier readers have it in German.
+2. *Against the notebook's draft* (`annotations/ms1927/keyed_h95`, sums only): at the 31 places of the
+   held-back blocks where the second reader typed another formula than the first, the draft has the first
+   reader's formula sign for sign at 25 and the second reader's at none; of 35 letters typed in two styles it
+   has the first reader's at 34.  Three places of this round have a key: the blind third typing is the
+   draft's formula at none of them, the first reader's is at two.
+
+So the sentence "the ink does not bear out the argument's preference for the collator's formula" is
+withdrawn.  What the round measured is that a blind reader of the second reader's make reproduces the first
+reader's formula at 10 of 34 places; where there is a key, that make is the weaker witness.  The 10 formulas
+cleared here stay cleared.  Two of them, and seven more, have since turned out to be the same signs divided
+differently by the two readers (H95a).

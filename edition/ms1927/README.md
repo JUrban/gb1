@@ -217,6 +217,26 @@ pages it does not cover, and at the other two its formula score is the same befo
 `scripts/ms1927/marks_argument.py`.  The English of three of the four pages was changed at the mark by program
 and that of page 84 translated anew.
 
+**What the marked formulas differ in (28 December 2026).**  Sorting the places where the two readings of a
+formula differ showed that most are not about a sign: the two readers type the same signs and one of them
+more at an end, or the same signs in another alphabet (`formulas.differ_in`; each page's table now says
+which).  Three things were done with that.  (1) At ten places the two had typed the same signs in the same
+order and only divided them into formulas differently; these count as one reading
+(`formula_check.py`; found first by the second worker, `advice/adviser/112-boundaries`).  (2) A reader
+who saw neither typing typed 35 long formulas a third time; the ten it typed as the first reader had, sign
+for sign, are printed plain ([`annotations/ms1927/third_h94`](../../annotations/ms1927/third_h94/README.md)).
+(3) On the fifteen blocks of this notebook that have a draft transcription, held back from all development,
+the draft has the first reader's formula at 25 of the 31 places where the second reader typed another, the
+second reader's at none, and the first reader's letter at 34 of 35 letters typed in two alphabets
+([`annotations/ms1927/keyed_h95`](../../annotations/ms1927/keyed_h95/README.md)).  By a rule fixed
+beforehand, a second reading that differs only in the alphabet of letters no longer marks a formula.
+**68 of the 652 long formulas are now printed as doubtful after two readings** (57 where the two differ:
+26 in where the formula ends, 29 in a sign, 2 in both ends and alphabet; 11 where the second reader typed
+none).  The sentence above, that a marked formula is more likely wrong than right, was measured on the
+1929/30 manuscript; on the keyed blocks of this notebook the draft has the marked long formula at 9 of 12
+and the unmarked one at 37 of 48, so until today the mark told little apart here.  For the places that
+differ in a sign there is no key.
+
 **Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v3: v2, which read the pages, and one stage added, the third look at letters), the
 commit of the code, every stage with its model, the number of readers and their tokens for each of the
 two runs, and for each page the stages it went through.  Every page file names the chain in its

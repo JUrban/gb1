@@ -328,7 +328,7 @@ def carry(old_de, old_en, new_de):
     the English is not certain.  A formula or mark of the English is taken for the German one only if it stands once
     in the paragraph, or the formulas and marks stand in the same order in both languages and the same formula or
     mark does not stand again within two of them (two marks on either side of one formula could have changed
-    places with their clauses).  Nothing is translated here."""
+    places with their clauses) unless every such neighbour changes in the same way.  Nothing is translated here."""
     pd, pe, pn = C.paragraphs(old_de), C.paragraphs(old_en), C.paragraphs(new_de)
     if not len(pd) == len(pe) == len(pn):
         return None
@@ -347,8 +347,8 @@ def carry(old_de, old_en, new_de):
             x = Ad[k]
             if Ad.count(x) == 1:
                 j = Ae.index(x)
-            elif Ad == Ae and not any(i != k and Ad[i] == x and abs(i - k) <= 2 for i in range(len(Ad))):
-                j = k
+            elif Ad == Ae and not any(i != k and Ad[i] == x and abs(i - k) <= 2 and m.group(i + 1) != m.group(k + 1) for i in range(len(Ad))):
+                j = k                                                       # every like formula that near changes in the same way: no place to mistake
             else:
                 return None
             now[j] = m.group(k + 1); off = x != "¤" and now[j] == plain(x)
@@ -390,15 +390,19 @@ def cmd_publish(a):
             for n, h in host["sections"].items():
                 if h["kind"] != "page":
                     continue
-                if tag and (res[n] or h["key"] not in cur or cur[h["key"]]["sha"] != h["sha"]):
-                    continue                                     # a later translation counts only if it passes and is of the German as it stands
+                if tag and (res[n] or h["key"] not in cur):
+                    continue                                     # a later translation counts only if it passes
                 if res[n]:
                     failed.append(h["key"]); continue
                 got = None
                 if h["key"] in cur and cur[h["key"]]["sha"] != h["sha"]:
                     got = carry(G[n], E[n], cur[h["key"]]["text"])         # only formula marks settled or formulas read otherwise since?
                 if h["key"] not in cur or (cur[h["key"]]["sha"] != h["sha"] and got is None):
-                    stale.append(h["key"]); continue
+                    if not tag:
+                        stale.append(h["key"])
+                    continue                                     # a later translation of a German that has changed otherwise since: not used
+                if tag and got and h["key"] in done and not done[h["key"]].get("translated_sha"):
+                    continue                                     # the first translation is of the German as it stands: it stays
                 done[h["key"]] = dict(english=got[0] if got else E[n], batch=tag + b, model=(runs.get(tag + b) or {}).get("model", a.model), **cur[h["key"]])
                 if got:
                     done[h["key"]].update(carried=got[1], swapped=got[2], cleared=got[3], translated_sha=h["sha"])

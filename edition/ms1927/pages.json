@@ -787,8 +787,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 7,
-   "same": 4,
-   "doubtful": 3
+   "same": 5,
+   "doubtful": 2,
+   "same_signs_divided_differently": 1
   }
  },
  {
@@ -1927,8 +1928,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 19,
-   "same": 16,
-   "doubtful": 2
+   "same": 18,
+   "doubtful": 1,
+   "same_signs_divided_differently": 2
   }
  },
  {
@@ -2029,8 +2031,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 27,
-   "same": 19,
-   "doubtful": 8
+   "same": 21,
+   "doubtful": 6,
+   "same_signs_divided_differently": 1
   }
  },
  {
@@ -2199,8 +2202,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 14,
-   "same": 10,
-   "doubtful": 4
+   "same": 11,
+   "doubtful": 3,
+   "same_signs_divided_differently": 1
   }
  },
  {
@@ -2238,8 +2242,9 @@
    "by": "claude-sonnet-5-6",
    "compared": 18,
    "same": 7,
-   "doubtful": 4,
-   "settled_by_third_look": 7
+   "doubtful": 3,
+   "plain_by_the_rule_on_letter_style": 1,
+   "settled_by_third_look": 8
   }
  },
  {
@@ -2643,8 +2648,9 @@
    "by": "claude-sonnet-5-6",
    "compared": 28,
    "same": 21,
-   "doubtful": 2,
-   "settled_by_third_look": 5
+   "doubtful": 1,
+   "plain_by_the_rule_on_letter_style": 1,
+   "settled_by_third_look": 6
   }
  },
  {
@@ -2677,8 +2683,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 20,
-   "same": 13,
-   "doubtful": 6
+   "same": 14,
+   "doubtful": 5,
+   "same_signs_divided_differently": 1
   }
  },
  {
@@ -2750,8 +2757,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 28,
-   "same": 21,
-   "doubtful": 6
+   "same": 25,
+   "doubtful": 3,
+   "same_signs_divided_differently": 4
   }
  },
  {
@@ -2789,8 +2797,9 @@
    "by": "claude-sonnet-5-6",
    "compared": 12,
    "same": 6,
-   "doubtful": 4,
-   "settled_by_third_look": 2
+   "doubtful": 1,
+   "plain_by_the_rule_on_letter_style": 3,
+   "settled_by_third_look": 5
   }
  },
  {
@@ -2935,8 +2944,9 @@
    "by": "claude-sonnet-5-6",
    "compared": 20,
    "same": 11,
-   "doubtful": 1,
-   "settled_by_third_look": 8
+   "doubtful": 0,
+   "plain_by_the_rule_on_letter_style": 1,
+   "settled_by_third_look": 9
   }
  }
 ]

@@ -86,3 +86,10 @@ two readers' agreement.  Whether the reader says `neither` when both readings ar
 One reader, one model.
 
 Cost: 135,529 tokens (75,100 and 60,429; 10 tool calls), against about 130,000 stated.
+
+**Added 28 Dec 2026, from the keyed check H95** (`annotations/ms1927/keyed_h95`, sums only).  Nine places of
+this round lie in blocks that have the notebook's draft transcription.  The reader of the argument required
+the first reading at all nine; the draft has it sign for sign at eight and is nearer to it at the ninth.  All
+nine differ in the style of letters or in where the formula ends; none differs in a sign, so the list is
+still not applied.  The later blind typing (H94), which seemed to speak against this list, was of the second
+reader's make, and at keyed places that make never has the draft's formula against the first reader's.

@@ -239,6 +239,7 @@ def main():
     print(f"   formulas only the second reader has: {tot['only the second reader']}")
     print(f"   of the same: typed by the second reader in the row above or below: {tot['same, one row apart']}")
     print(f"   of the same: typed with braces that print nothing by one of the two: {tot['same, but for braces that print nothing']}")
+    print(f"   of the same: the same signs in the same order, divided into formulas differently by the two: {tot['same signs, divided differently']} places")
     print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 
 

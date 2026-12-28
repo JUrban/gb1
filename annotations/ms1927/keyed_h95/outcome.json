@@ -1,0 +1,107 @@
+{
+ "places": 26,
+ "letters": {
+  "first": 34,
+  "second": 0,
+  "another": 0,
+  "not there": 1
+ },
+ "letters_the_draft_has": 34,
+ "share_first": 1.0,
+ "share_second": 0.0,
+ "german_in_the_first_only": 6,
+ "german_in_the_second_only": 29,
+ "rule": {
+  "min_places": 20,
+  "min_share_first": 0.85,
+  "max_share_second": 0.1
+ },
+ "met": true,
+ "collator_unsafe": false,
+ "by": "the notebook's draft on the held-back blocks, letter by letter (H95)",
+ "blocks": [
+  12,
+  13,
+  14,
+  16,
+  20,
+  21,
+  73,
+  78,
+  81,
+  84,
+  90,
+  91,
+  101,
+  104,
+  105
+ ],
+ "alphabet": {
+  "C10_TL2": {
+   "formulas paired with the draft": 89,
+   "German letters in the draft's": 0,
+   "German letters in the first reader's": 0,
+   "formulas with a German letter in the draft": 0,
+   "German letters both have at the same place": 0
+  },
+  "N79": {
+   "formulas paired with the draft": 61,
+   "German letters in the draft's": 40,
+   "German letters in the first reader's": 41,
+   "formulas with a German letter in the draft": 31,
+   "German letters both have at the same place": 33
+  },
+  "together": {
+   "formulas paired with the draft": 150,
+   "German letters in the draft's": 40,
+   "German letters in the first reader's": 41,
+   "formulas with a German letter in the draft": 31,
+   "German letters both have at the same place": 33
+  }
+ },
+ "applied_to_the_edition": true,
+ "by_blocks": {
+  "C10_TL2": {
+   "places": 21,
+   "letters": {
+    "first": 28,
+    "second": 0,
+    "another": 0,
+    "not there": 1
+   },
+   "letters_the_draft_has": 28,
+   "share_first": 1.0,
+   "share_second": 0.0,
+   "german_in_the_first_only": 0,
+   "german_in_the_second_only": 29,
+   "rule": {
+    "min_places": 20,
+    "min_share_first": 0.85,
+    "max_share_second": 0.1
+   },
+   "met": true,
+   "collator_unsafe": false
+  },
+  "N79": {
+   "places": 5,
+   "letters": {
+    "first": 6,
+    "second": 0,
+    "another": 0,
+    "not there": 0
+   },
+   "letters_the_draft_has": 6,
+   "share_first": 1.0,
+   "share_second": 0.0,
+   "german_in_the_first_only": 6,
+   "german_in_the_second_only": 0,
+   "rule": {
+    "min_places": 20,
+    "min_share_first": 0.85,
+    "max_share_second": 0.1
+   },
+   "met": false,
+   "collator_unsafe": false
+  }
+ }
+}
