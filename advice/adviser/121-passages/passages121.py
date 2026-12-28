@@ -174,10 +174,12 @@ class Index:
         return self.weights[p]
 
     def search(self, key, span):
-        p = key[0]
+        return self.lookup(key[0], self.book.context(key, span))
+
+    def lookup(self, p, query):
         weights = self.idf(p)
         scores = defaultdict(list)
-        for w in sorted(self.book.context(key, span)):
+        for w in sorted(query):
             if weights.get(w, 0) > 0:
                 for k in self.postings[w]:
                     if distant(p, k[0]):

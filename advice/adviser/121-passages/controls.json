@@ -1,0 +1,279 @@
+{
+  "27": {
+    "length_all": {
+      "before5-before1@160": {
+        "both": 37,
+        "left_only": 53,
+        "right_only": 37,
+        "words": 214806
+      },
+      "before5-before1@shorter": {
+        "both": 88,
+        "left_only": 92,
+        "right_only": 69,
+        "words": 496634
+      },
+      "wide5-after1@160": {
+        "both": 39,
+        "left_only": 80,
+        "right_only": 44,
+        "words": 217181
+      },
+      "wide5-after1@shorter": {
+        "both": 81,
+        "left_only": 124,
+        "right_only": 95,
+        "words": 503188
+      },
+      "wide5-before5@160": {
+        "both": 54,
+        "left_only": 63,
+        "right_only": 36,
+        "words": 214880
+      },
+      "wide5-before5@shorter": {
+        "both": 118,
+        "left_only": 95,
+        "right_only": 75,
+        "words": 534956
+      },
+      "wide5-wide1@160": {
+        "both": 39,
+        "left_only": 87,
+        "right_only": 53,
+        "words": 230933
+      },
+      "wide5-wide1@shorter": {
+        "both": 104,
+        "left_only": 116,
+        "right_only": 86,
+        "words": 543476
+      }
+    }
+  },
+  "29": {
+    "contrast": {
+      "both_within_five": [
+        [
+          100,
+          7
+        ],
+        [
+          100,
+          8
+        ]
+      ],
+      "rank_page_start_word": {
+        "23_before1": [
+          [
+            4,
+            99,
+            14,
+            "erfüllbar"
+          ]
+        ],
+        "23_before5": [
+          [
+            2,
+            106,
+            8,
+            "erfüllt"
+          ]
+        ],
+        "23_wide1": [
+          [
+            6,
+            99,
+            14,
+            "erfüllbar"
+          ]
+        ],
+        "23_wide5": [
+          [
+            4,
+            106,
+            8,
+            "erfüllt"
+          ]
+        ],
+        "27_before1": [
+          [
+            6,
+            71,
+            19,
+            "folgen"
+          ]
+        ],
+        "27_before5": [
+          [
+            6,
+            71,
+            17,
+            "folgen"
+          ]
+        ],
+        "27_wide1": [],
+        "27_wide5": []
+      }
+    },
+    "final": {
+      "counts": {
+        "available_neighbours": 274,
+        "inside": 18,
+        "other": 35,
+        "some_changed_stem": 38
+      },
+      "hits": {
+        "after1": {
+          "gained": 0,
+          "lost": 2,
+          "machine": 10,
+          "machine_other": 6,
+          "original": 12,
+          "original_other": 7
+        },
+        "before1": {
+          "gained": 0,
+          "lost": 1,
+          "machine": 4,
+          "machine_other": 3,
+          "original": 5,
+          "original_other": 4
+        },
+        "before5": {
+          "gained": 0,
+          "lost": 1,
+          "machine": 2,
+          "machine_other": 1,
+          "original": 3,
+          "original_other": 2
+        },
+        "short1": {
+          "gained": 0,
+          "lost": 0,
+          "machine": 9,
+          "machine_other": 4,
+          "original": 9,
+          "original_other": 4
+        },
+        "wide1": {
+          "gained": 0,
+          "lost": 2,
+          "machine": 9,
+          "machine_other": 6,
+          "original": 11,
+          "original_other": 7
+        },
+        "wide5": {
+          "gained": 0,
+          "lost": 0,
+          "machine": 5,
+          "machine_other": 2,
+          "original": 5,
+          "original_other": 2
+        }
+      },
+      "queries": 53
+    },
+    "length_all": {
+      "before5-before1@160": {
+        "both": 55,
+        "left_only": 51,
+        "right_only": 31,
+        "words": 168342
+      },
+      "before5-before1@shorter": {
+        "both": 68,
+        "left_only": 56,
+        "right_only": 46,
+        "words": 216000
+      },
+      "wide5-after1@160": {
+        "both": 64,
+        "left_only": 78,
+        "right_only": 60,
+        "words": 173870
+      },
+      "wide5-after1@shorter": {
+        "both": 82,
+        "left_only": 93,
+        "right_only": 60,
+        "words": 222106
+      },
+      "wide5-before5@160": {
+        "both": 79,
+        "left_only": 70,
+        "right_only": 27,
+        "words": 169290
+      },
+      "wide5-before5@shorter": {
+        "both": 98,
+        "left_only": 86,
+        "right_only": 27,
+        "words": 224563
+      },
+      "wide5-wide1@160": {
+        "both": 84,
+        "left_only": 79,
+        "right_only": 50,
+        "words": 195013
+      },
+      "wide5-wide1@shorter": {
+        "both": 102,
+        "left_only": 101,
+        "right_only": 56,
+        "words": 257079
+      }
+    },
+    "length_final": {
+      "before5-before1@160": {
+        "both": 1,
+        "left_only": 1,
+        "right_only": 2,
+        "words": 6946
+      },
+      "before5-before1@shorter": {
+        "both": 2,
+        "left_only": 1,
+        "right_only": 3,
+        "words": 8687
+      },
+      "wide5-after1@160": {
+        "both": 4,
+        "left_only": 0,
+        "right_only": 7,
+        "words": 7814
+      },
+      "wide5-after1@shorter": {
+        "both": 4,
+        "left_only": 1,
+        "right_only": 8,
+        "words": 9817
+      },
+      "wide5-before5@160": {
+        "both": 2,
+        "left_only": 1,
+        "right_only": 0,
+        "words": 6973
+      },
+      "wide5-before5@shorter": {
+        "both": 2,
+        "left_only": 2,
+        "right_only": 1,
+        "words": 8791
+      },
+      "wide5-wide1@160": {
+        "both": 4,
+        "left_only": 0,
+        "right_only": 4,
+        "words": 8456
+      },
+      "wide5-wide1@shorter": {
+        "both": 4,
+        "left_only": 1,
+        "right_only": 7,
+        "words": 11136
+      }
+    }
+  }
+}
