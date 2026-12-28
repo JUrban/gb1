@@ -17,7 +17,7 @@ import argparse, glob, json, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
 import collate as C                                      # noqa: E402
-from formulas import fnorm, differ_in                    # noqa: E402
+from formulas import fnorm, differ_in, from_group                    # noqa: E402
 
 BY = "the notebook's draft on the held-back blocks, letter by letter (H95)"
 MIN_PLACES, MIN_FIRST, MAX_SECOND = 20, 0.85, 0.10
@@ -41,7 +41,16 @@ def style_only(t):
     if t.get("struck") or sec.get("same") is not False or not sec.get("text"):
         return False
     first = C.first_reading(t)
-    return len(fnorm(first) or ()) >= C.SECOND_FROM and differ_in(first, sec["text"])[0] == "style"
+    return len(fnorm(first) or ()) >= C.SECOND_FROM and differ_in(first, sec["text"])[0] == "style" and not group_name(first, sec["text"])
+
+
+def group_name(first, second):
+    """Do the two typings differ in the style of a name that one of them typed as a single command over two or more
+    letters (`\\mathfrak{Abc}` against `Abc`)?  The rule was decided letter by letter on single letters; a name of
+    several letters repeated down a page is one decision about one name, so such a formula keeps its mark until a
+    reader has looked at the name in the ink (notebook entry H98; the other worker's note 117)."""
+    a, b = fnorm(first) or [], fnorm(second) or []
+    return len(a) == len(b) and any(x != y and (p or q) for x, y, p, q in zip(a, b, from_group(first), from_group(second)))
 
 
 def apply_rule(tokens, by=BY):

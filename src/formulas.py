@@ -18,12 +18,15 @@ sequent, `\\geqs` ...).  `macros_of` reads the commands without arguments that t
 
 Which alphabet a capital stands in (plain, German, script) is a choice of the person typing as much as of the
 writer; a count "right but for the alphabet of a letter" is given beside the strict one."""
-import re
+import os, re
 
 SYN = [(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " "), (r"\\(?:textstyle|displaystyle|left|right|quad|qquad)(?![a-zA-Z])", " "), (r"\\[,;!:>]", " "), (r"\\ ", " "), (r"~", " "),
        # a letter command takes its letter with its own braces or bare; a brace that closes an outer group (a bar over a bare letter) is not its
-       (r"\\(?:mathfrak|frak|mathfr)\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", lambda m: f" FR{m.group(1) or m.group(2)} "),
-       (r"\\(?:mathcal|mathscr|cal)\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", lambda m: f" SC{m.group(1) or m.group(2)} "), (r"\\(?:mathrm|mathit|text|mbox|rm|it)\b", " "),
+       # (a command is its whole name: `\mathfrak{Abc}` is three German letters, not `\mathfr` with the letter a; a group of
+       #  anything but letters stays as it was typed, the command and its braces, and compares equal only to itself)
+       (r"\\(mathfrak|frak|mathfr|mathcal|mathscr|cal)(?![a-zA-Z])\s*\{((?:\s*[A-Za-z]){2,})\s*\}", lambda m: " " + " ".join(LETTER[m.group(1)] + c for c in m.group(2).split() for c in c) + " "),
+       (r"\\(?:mathfrak|frak|mathfr)(?![a-zA-Z])\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", lambda m: f" FR{m.group(1) or m.group(2)} "),
+       (r"\\(?:mathcal|mathscr|cal)(?![a-zA-Z])\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", lambda m: f" SC{m.group(1) or m.group(2)} "), (r"\\(?:mathrm|mathit|text|mbox|rm|it)\b", " "),
        (r"\\(?:cdot|times)(?![a-zA-Z])", " · "), (r"\\(?:ldots|cdots|dots)(?![a-zA-Z])|\.\.\.|…", " … "), (r"\\(?:to|rightarrow|longrightarrow|Rightarrow)(?![a-zA-Z])|→", " → "),
        (r"\\supset(?![a-zA-Z])", " ⊃ "), (r"\\(?:vee|lor)(?![a-zA-Z])|∨", " ∨ "), (r"\\(?:wedge|land)(?![a-zA-Z])|\\&|∧", " & "),
        (r"\\(?:neq|ne)(?![a-zA-Z])|\\not\s*=|≠", " ≠ "), (r"\\(?:leq|le)(?![a-zA-Z])|≤", " ≤ "), (r"\\(?:geq|ge)(?![a-zA-Z])|≥", " ≥ "),
@@ -32,6 +35,15 @@ SYN = [(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " "), (r"\\(?:textstyle|dis
        (r"\\(?:scriptsize|scriptstyle|small|footnotesize|normalsize)(?![a-zA-Z])", " "), (r"\\geqslant(?![a-zA-Z])", " ≥ "), (r"\\leqslant(?![a-zA-Z])", " ≤ "),
        (r"\\(?:vert|mid)(?![a-zA-Z])", " | "), (r"\\gets(?![a-zA-Z])", r" \\leftarrow "), (r"\\(?:lbrace|\{)", " ⦃ "), (r"\\(?:rbrace|\})", " ⦄ ")]
 STYLES = ("\\mathcal", "\\mathscr", "\\cal", "\\mathbf", "\\bf", "\\mathsf", "\\mathbb", "\\boldsymbol")
+LETTER = {"mathfrak": "FR", "frak": "FR", "mathfr": "FR", "mathcal": "SC", "mathscr": "SC", "cal": "SC"}
+GROUP = re.compile(r"\\(mathfrak|frak|mathfr|mathcal|mathscr|cal)(?![a-zA-Z])\s*\{((?:\s*[A-Za-z]){2,})\s*\}")     # one command over two or more letters
+# as until 28 Dec 2026 (GB_STYLE_GROUPS=0): a letter command over a group of letters was taken apart into `\mathfr`, the letter a, a k
+# and the group in braces, so that two typings of the same German name counted as different signs (the other worker's note 117)
+_FR = lambda m: f" FR{m.group(1) or m.group(2)} "                     # noqa: E731
+_SC = lambda m: f" SC{m.group(1) or m.group(2)} "                     # noqa: E731
+_OLD = [x for x in SYN if x[0] != GROUP.pattern]
+_OLD = [(r"\\(?:mathfrak|frak|mathfr)\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", _FR) if x[0].startswith(r"\\(?:mathfrak|") else
+        (r"\\(?:mathcal|mathscr|cal)\s*(?:\{\s*([A-Za-z])\s*\}|([A-Za-z]))", _SC) if x[0].startswith(r"\\(?:mathcal|") else x for x in _OLD]
 
 
 def macros_of(source):
@@ -88,7 +100,7 @@ def differ_in(first, second):
 
 def _signs(tex):
     s = tex.replace("$", " ")
-    for a, b in SYN:
+    for a, b in (SYN if os.environ.get("GB_STYLE_GROUPS", "1") != "0" else _OLD):
         s = re.sub(a, b, s)
     toks = re.findall(r"FR[A-Za-z]|SC[A-Za-z]|\\[a-zA-Z]+|[^\s]", s)
     return [t for t in toks if t not in (",", ".", ";", ":")]           # punctuation between formulas is the sentence's
@@ -110,6 +122,13 @@ def _single(toks):
 
 def fnorm(tex):
     return _single(_signs(tex))
+
+
+def from_group(tex):
+    """For each sign of `fnorm(tex)`: is it a letter of a name typed as one command over two or more letters
+    (`\\mathfrak{Abc}`)?  Such a name is one decision of the person typing, however many letters it has."""
+    a = fnorm(tex); b = fnorm(GROUP.sub(lambda m: " " + " ".join(c for c in m.group(2) if c.isalpha()) + " ", tex))
+    return [x != y for x, y in zip(a, b)] if len(a) == len(b) else [False] * len(a)
 
 
 # commands whose reach is set by the braces around them or after them in a way the rule below does not follow

@@ -21063,3 +21063,91 @@ and the translator did not see the transcribed rows between; chrF is measured on
 was not in the packet and keeps the older English.
 *With this the local translation model is no longer needed for anything the editions print* except that
 one row and rows whose German a later round changes before they are translated again.
+
+## Pulled: six notes of the other worker (117 to 122); a defect of the formula normaliser found by them (28 Dec 2026, 22:06 UTC)
+
+User message of this evening, as before: pull and continue; one Sonnet or Opus reader at a time.  The pull
+brought 22 commits, notes 117 to 122, and an update to 116 (my repaired lookup recovers both verdicts in
+their mock build; "check the join count": the keyed evaluator run today reproduces the stored sums of H95
+byte for byte, with the verdicts joined).  Read in full: the six `README.md`, `117-signs/plan.md`,
+`freeze.md`, `macro117.py` and `macro.json`.  **Run: none of their code.**
+
+*What I saw that my own rules keep from me, declared.*  Notes 118, 119 and 120 discuss three places H92
+asked about (its questions 90, 15 and 12) with both typed candidates and the argument reader's answer; one
+of them lies on a held-back page of the 1927 notebook, and note 118 writes out two formula lines of that
+page and the next as the other worker reconstructs them.  My rule for H92 was counts only for asked places,
+and for held-back blocks sums only.  I did not look for these; they stand in the public repository and the
+user asks me to read what the other worker sends.  Consequence: I make no rule from these three places,
+and a later result that touches one of them is given with and without them.  Also, while looking for a
+row in `notes/transcription_doubts.md` I printed the head of that file, where an alignment note of 25 Dec
+names one line of a reserved test page of 1929/30; the test pages are spent, nothing is tuned on them.
+
+*117, the 29 sign disputes of the 1927 notebook.*  Their finding, reproduced here before anything else:
+`fnorm` takes `\mathfrak{Xyz}` apart into `\mathfr` with the letter a as its argument, a stray k and the
+group in braces (`FRa k { X y z }`), while `\mathfrak{X}\mathfrak{y}\mathfrak{z}` gives three German
+letters.  One reader types a German name as a group, the other letter by letter or in Latin letters, and
+the comparator counts invented signs.  By their replay six of the 29 become differences of letter style
+alone (one name of three letters on six rows of one leaf; German in the first reading, Latin in the
+second), and with the printed form one more becomes a difference of ends.  Their advice: repair the parser
+(whole command names first; single letters as before; a group that is not letters stays a unit), rerun
+both comparators and the draft sums before touching a doubt mark, and keep the six out of automatic
+clearance until the name has been checked.  All taken: H98 below.  For the reader of the remaining sign
+places they advise: locate the difference by search and hide any proposed winner; where the difference is
+a gap, first ask whether a stroke stands there at all; controls: an identical pair, a true gap, a decoy
+from the same page.  Taken for the round after H98.
+*118 and 119* argue two of H92's places from the next page and from the photograph.  No place is edited by
+hand: both stay doubtful with both readings on the page.  What generalises: (a) an insertion written
+below the line was typed by one reader inside the formula and by the other on its own row, and the arbiter
+was shown one row only; a reader who is asked about such a place must see both rows.  They looked for more
+of the kind: one exact case in 1,845 paired formulas, so no comparator rule is worth writing.  (b) A check
+of "does the next line follow" can pass for both candidates; the question to put is which observation
+would separate them.  That sentence goes into the brief of the next argument round.
+*120 to 122, finding a parallel passage.*  With a row hidden, a query of five rows on each side scored
+against five-row passages finds more of the row's rare words than single rows (237 and 211 hits against
+186 and 131 for one row each side); on 53 words our final reading of 1929/30 really missed the order
+reverses (5 against 12 for the five following rows scored on single rows).  A passage that uses both
+disputed words changed 1 of 16 decisions for the better in their own rereading; an automatic rule on the
+same evidence fixed that word and spoiled two.  "I would leave automatic substitution off": it is off, and
+stays off (the argument may choose between readings the ink allows, no more).  Their next step for me, a
+three-arm reader comparison with equal display budgets, needs three readers for one question of method;
+under one reader at a time the formula places come first.  Page 87 row 23 of 1929/30 (their argument for
+the machine reading against the transcription's word) is already a row of the doubts file with both words
+shown on the page; their new evidence is added there as a note.
+
+## H98 registered: a letter command over several letters is those letters (normaliser; no reader, zero tokens) (28 Dec 2026, 22:06 UTC)
+
+*Change* (`src/formulas.py`): a command for German or script letters is recognised by its whole name; over
+a group of two or more letters it gives each letter in that alphabet (`\mathfrak{Xyz}` = `\mathfrak{X}
+\mathfrak{y}\mathfrak{z}`); a single letter, braced or bare, as before; a group that holds anything but
+letters (an index, an accent) stays as typed, command and braces, and equals only itself.  Braces are not
+dropped anywhere else.  `GB_STYLE_GROUPS=0` gives the forms as they were.  `from_group` says which signs
+of a normal form come from such a group.  Tests: `tests/test_formulas.py` (a group under a bar, an index
+after and inside a group, an accent inside, the switch), `tests/test_keyed1927.py`.
+*Guard* (`scripts/ms1927/style_rule.py`): the rule of H95 (a second reading that differs in letter style
+alone is no doubt) was decided letter by letter on single letters.  A name typed as one command over
+several letters is one decision about one name however often it is repeated; a formula whose style
+difference lies in such a name keeps its mark until a reader has looked at the name in the ink.
+
+*Scale, by grep before any comparison:* such groups stand at 32 places in the typed files of the 1927
+notebook and 41 in those of the untranscribed rows of 1929/30, against 8,436 single-letter commands; the
+transcriptions have none; groups that are not letters only: 2 and 1.
+*Baselines, run today with the switch at 0:* the 1927 edition rebuilds with 0 files differing from the
+published one; the keyed sums are the stored file of H95 byte for byte; the 96 records and the third
+readings of the 1929/30 rows are the published ones byte for byte.  1927 as it stands: long formulas the
+two readers typed differently 116, settled 59, open 57 (ends 26, signs 29, ends and style 2); short open
+38 (style 23, signs 7, ends 6, ends and style 2); 172 doubt marks on formulas in `text.md`; 21 formulas
+marked by the style rule.  1929/30 rows: 59 doubtful formulas by the rows' count, 68 in the third tables.
+
+*Expected.*  1927: long open by kind signs 23, style 6, ends 26, ends and style 2 (the other worker's
+replay; mine may differ by one where the printed form matters); the six are held by the guard, so the
+style rule marks 21 as before.  Doubt marks in `text.md`: 168 to 172; a mark comes off only where the two
+typings are now the same signs in the same alphabet (one typed the group, the other letter by letter).
+New marks: 0.  Keyed sums: H95 found no keyed place that differs in a sign, so the six are not keyed as
+such; I expect the sums unchanged or changed in a handful of cells by the pairing of formulas with the
+draft.  1929/30 rows: doubtful formulas 55 to 59, new marks 0.
+*Rule.*  (a) The rebuilt pages are published if no new doubt mark appears and no row's text differs but
+at doubt marks; a new mark stops the publication until I know by counts why.  (b) Formulas that become
+style differences through a group name keep their mark (the guard) until the name is read in the ink in
+the next reader round.  (c) The records of H92 to H95 are not rewritten: they report what was compared
+then; the pages' sentence on what two readings differ in is rebuilt.  (d) If a stored score against a
+transcription changes, both numbers are reported.

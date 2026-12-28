@@ -69,6 +69,11 @@ def test_the_style_rule_is_decided_from_sums_and_marks_only_long_formulas_that_d
     assert "1 differs from the second reading only in the style of letters (German or Latin) and is printed plain" in sec and "34 of 34 such letters" in sec
     assert "of the other 4, 1 differs" in sec and "3 are printed as doubtful" in sec
     assert SR.apply_rule(T) == (1, 0)                                                                    # a second run marks the same
+    # a name typed as one command over several letters is one decision about one name: its formula keeps the mark (H98)
+    G = [tok(r"$\mathfrak{Abc}(x) \to y$", r"$Abc(x) \to y$"), tok(r"$\mathfrak{A}\mathfrak{b}\mathfrak{c}(x) \to y$", r"$Abc(x) \to y$"),
+         tok(r"$\mathfrak{Abc}(\mathfrak{x}) \to y$", r"$\mathfrak{Abc}(x) \to y$")]
+    assert [SR.style_only(t) for t in G] == [False, True, True] and SR.group_name(G[0]["text"], G[0]["second"]["text"])
+    assert SR.apply_rule(G) == (2, 0) and not C.settled(G[0]) and C.collated_text([G[0]], lambda _: None) == r"[$\mathfrak{Abc}(x) \to y$?]"
 
 
 def test_a_verdict_is_found_also_where_a_later_stage_settled_the_place():

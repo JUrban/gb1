@@ -77,3 +77,28 @@ def test_what_two_typings_differ_in():
     assert differ_in("$\\mathfrak{A} \\to B$", "$A \\to B$") == ("style", 0)
     assert differ_in("$\\mathfrak{A} \\to B \\lor C$", "$A \\to B$")[0] == "ends and style"
     assert differ_in("$A \\to B$", "$A \\to C$") == ("signs", 0) and differ_in("$A \\to B \\lor C \\lor D$", "$A \\& C$")[0] == "signs"
+
+
+def test_a_letter_command_over_several_letters_is_those_letters():
+    # the other worker's note 117: `\mathfrak{Xyz}` was taken apart into `\mathfr`, the letter a, a k and a group in braces
+    from formulas import differ_in, from_group, fprinted
+    assert fnorm(r"\mathfrak{Xyz}") == fnorm(r"\mathfrak{X}\mathfrak{y}\mathfrak{z}") == ["FRX", "FRy", "FRz"]
+    assert fnorm(r"\frak{ A b }(x)") == fnorm(r"\mathfrak A \mathfrak b (x)") and fnorm(r"\mathcal{Xy}") == ["SCX", "SCy"]
+    assert fprinted(r"\mathfrak{Xyz}") == ["FRX", "FRy", "FRz"] and "k" not in fnorm(r"\mathfrak{Xyz} \to a")
+    # single letters as before, braced or bare; the brace of an outer bar is not the letter's
+    assert fnorm(r"\mathfrak{X}") == fnorm(r"\mathfrak X") == ["FRX"] and fnorm(r"\overline{\mathfrak A \vee B}") == ["‾", "{", "FRA", "∨", "B", "}"]
+    # a group under a bar keeps the bar's braces; an index or an exponent after the group stays where it is
+    assert fnorm(r"\overline{\mathfrak{Xy}}") == ["‾", "{", "FRX", "FRy", "}"] != fnorm(r"\overline{\mathfrak{X}}\mathfrak{y}")
+    assert fnorm(r"\mathfrak{Xy}_1") == ["FRX", "FRy", "_", "1"] and fnorm(r"\mathfrak{X}_1") == ["FRX", "_", "1"]
+    # a group of anything but letters (an index, an accent inside) stays a unit as typed and equals only itself
+    assert fnorm(r"\mathfrak{X_1}") == ["\\mathfrak", "{", "X", "_", "1", "}"] != fnorm(r"\mathfrak{X}_1")
+    assert fnorm(r"\mathfrak{\bar A b}") == ["\\mathfrak", "{", "‾", "A", "b", "}"] and "FRa" not in fnorm(r"\mathfrak{\bar A b}")
+    # against the same name in Latin letters the difference is one of style, not of signs
+    assert differ_in(r"\mathfrak{Xyz}(a) \to b", r"Xyz(a) \to b") == ("style", 0)
+    assert from_group(r"\mathfrak{Xy}(\mathfrak{a})") == [True, True, False, False, False] and from_group(r"\mathfrak{X}\mathfrak{y}") == [False, False]
+    os.environ["GB_STYLE_GROUPS"] = "0"                             # as until 28 Dec 2026
+    try:
+        assert fnorm(r"\mathfrak{Xyz}") == ["FRa", "k", "{", "X", "y", "z", "}"] and fnorm(r"\mathfrak{X}") == ["FRX"]
+        assert differ_in(r"\mathfrak{Xyz}(a) \to b", r"Xyz(a) \to b")[0] == "signs"
+    finally:
+        os.environ.pop("GB_STYLE_GROUPS")

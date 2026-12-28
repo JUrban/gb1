@@ -842,3 +842,11 @@ indexed *Dingen* of page 123 row 4, the two after A go with the *Dinge* of row 1
 not explain it.  Our first reading had *Dinge … Dingen* in row 13 and the second pass levelled it.  *Dinge …
 Dingen* stands as a live alternative in both rows; whether the stroke is the ending is open, and nothing is
 changed (no endings stage: H21, H22).
+
+## Places argued by the other worker in notes 117 to 122 (28 Dec 2026)
+
+Not read anew in the ink; listed so that an editor finds the argument.  Not built into the pages (the place is shown there already).
+
+| page | row | what stands | what the note argues | note |
+|---|---|---|---|---|
+| 87 | 23 | transcription: erfüllbar; all machine stages: erfüllt (row of the table above, both words shown on the page) | favours erfüllt: page 100 rows 7 to 12 are the one distant passage that uses both words, erfüllt for given functions on the numbers and erfüllbar for the existence of a model, and the step on 87 fixes the relation on the numbers; the word was not read again from the photograph | `advice/adviser/121-passages/README.md` |
