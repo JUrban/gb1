@@ -31,3 +31,37 @@ pairs, the original 28 controls, consistency on the 20 repeated requests,
 and only answer types on unresolved places. Compare with the registered
 110 results and label the discarded-expression comparison separately.
 These are the same development examples. No edition changes.
+
+## Reproduce
+
+The [reader](read123.py) changes the answer instructions in 110's
+request builder. The [evaluator](score123.py) translates a single
+answer into 110's hand-in format and runs the same study 101 checks.
+The [tests](test123.py) exercise the entire plan with simulated replies.
+From this directory with the local server running, use Bash.
+
+```bash
+set -eo pipefail
+umask 077
+RUN=$(mktemp -d)
+mkdir "$RUN/original"
+cp ../../../annotations/ms1927/unread_marks_h91/{pages,TASK}.md "$RUN/original/"
+python -B ../101-controls/packet101.py "$RUN/revised"
+python -B -m unittest -q test123
+python -B read123.py "$RUN" plan
+python -B read123.py "$RUN" read > "$RUN/read.log"
+python -B read123.py "$RUN" replay > "$RUN/replay.log"
+cmp "$RUN/read.log" "$RUN/replay.log"
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score123.py "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```
+
+Preflight found 108 distinct requests. Maximum including generation
+was 5,106 tokens. Pinned SHA-256 digests follow.
+
+```
+f8fac986d79862684694ed2f464333936b90291f7c0f6cf35572095fdbb4dadc  plan.json
+1f8c9d6c2a6e7e583e17f6c3bc4a44c160c8a45fda53fb2d14b6fe2ba802d574  sizes.json
+```

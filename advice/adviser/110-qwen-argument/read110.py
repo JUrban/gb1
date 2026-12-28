@@ -56,7 +56,7 @@ def request(packet, number):
                 max_tokens=ANSWER, tag="q4-argument110")
 
 
-def run(dest, mode):
+def run(dest, mode, *, builder=request):
     check(not dest.is_relative_to(ROOT))
     server = (VerifyCache if mode == "replay" else Server)(
         PORT, ALIAS, timeout=1800, reasoning_budget=BUDGET)
@@ -65,7 +65,7 @@ def run(dest, mode):
     order = [(name, i) for name in PAGES for i in range(1, 65)]
     random.Random(110641).shuffle(order)
     def get(job):
-        return request(packets[job[0]], job[1])
+        return builder(packets[job[0]], job[1])
     plan = [dict(arm=name, number=i, pin=digest(client.body(**get((name, i)))))
             for name, i in order]
     seal = lock(dest / "plan.json", dict(model=ALIAS, records=plan), mode == "plan")

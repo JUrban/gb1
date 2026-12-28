@@ -53,13 +53,13 @@ def handin(rows):
                    for n, (choice, certainty, reason, _) in sorted(rows.items())).encode()
 
 
-def evaluate(plan, replies, folders):
+def evaluate(plan, replies, folders, *, parse_reply=parse):
     answers = {name: {} for name in PAGES}
     pins = {name: {} for name in PAGES}
     for job, r in zip(plan, replies, strict=True):
         arm, n = job["arm"], job["number"]
         check(n not in answers[arm] and job["pin"] not in pins[arm])
-        answers[arm][n] = parse(r)
+        answers[arm][n] = parse_reply(r)
         pins[arm][job["pin"]] = n
     for name in PAGES:
         target = folders[name] / "answers.tsv"
