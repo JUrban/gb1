@@ -21492,3 +21492,20 @@ the readers' own cuttings, and the pages' text.
 (`sitting_counts`, `ends_rule`), the control builder's runs of one sign, no run twice, no bare index at
 the front; all of it off unless asked for, and H99's stored decisions come out the same with today's
 code.  Tests 443 of 443.
+
+*Pulled before pushing the H100 registration (28 Dec 2026, 22:55 UTC):* two commits of the other worker, the result of note 125
+(`advice/adviser/125-rivals/README.md`, read in full; none of its code run).  Their finding on 1,198 words of
+1929/30 on which three dependent stages agree: a search for a rival spelling in distant passages, given 25
+reviews, finds one change that helps and 23 that would harm; a narrower ending rule recovers 21 of 25
+alternatives where a discrepancy is already known, and its priority list still mostly challenges correct
+words (four of its five early hits are one repeated dative n).  Their advice: let the scholar name a reason
+to doubt a word first, then generate endings; ask what governs an ending on each line; ask about the whole
+phrase.  Taken as a rule for my side: **no challenge of an agreed word from a search alone**; the argument
+reader's stated doubt comes first.  Nothing in H100 depends on it.
+*On H99 they advise:* treat the three capitals of page 89 row 24 as one challenge, and before any letter is
+named let a fresh reader group shuffled cuttings by the stroke at the upper right, with known examples of
+both shapes and hidden repeats; then reveal the scheme.  Agreed, and it is the better design: it separates
+"is there a repeated difference of shape" from "what to call it", which my reader ran together.  It is a
+small round (a dozen cuttings and controls, one picture each) and goes after H100, registered by itself;
+one reader at a time.  They also report that three of their archived replays (116, 119) differ after H98
+and reproduce with `GB_STYLE_GROUPS=0`: that is the switch's purpose.
