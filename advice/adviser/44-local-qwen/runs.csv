@@ -296,3 +296,7 @@ q4-ending92-row,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc984
 q4-ending92-ahead,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc9848608807fa8ee16,1929-30,isolated masked word plus the line and continuation,1024,,../92-qwen-endings/README.md
 q4-ending92-other,qwen4-q5,../92-qwen-endings/read92.py,b12fe86039d4725cc258bbc9848608807fa8ee16,1929-30,isolated masked word and line with an unrelated continuation,1024,,../92-qwen-endings/README.md
 q4-ending92-counts,opus-method-counts,../92-qwen-endings/score92.py,fe2351078c12535496f05a90495f12a078576b2e,1929-30,isolated ending choices and transfer to the archived readings,,q4-ending92-left q4-ending92-row q4-ending92-ahead q4-ending92-other,../92-qwen-endings/README.md
+q4-ending97-text-short,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line text with shorter candidate first,1536,,../97-ending-check/README.md
+q4-ending97-text-long,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line text with longer candidate first,1536,,../97-ending-check/README.md
+q4-ending97-ink-short,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line ink and text with shorter candidate first,1536,,../97-ending-check/README.md
+q4-ending97-ink-long,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line ink and text with longer candidate first,1536,,../97-ending-check/README.md

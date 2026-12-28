@@ -67,3 +67,44 @@ No prior response enters another prompt.
 
 * Plan SHA-256 `cb8b3636d9ca70a339b3c078d6656db7ee2980bf983e5b0e7cdb6bace180a306`
 * Sizes SHA-256 `64790bc13630c0debcf60153e01fa593cfb04de5d6e93f4ee3b0e07c7da49db4`
+
+## Reproduction on the local model host
+
+[Scorer](score97.py) · [Synthetic checks](test97.py) ·
+[Run identities](../44-local-qwen/runs.csv). Generation uses
+[0a86a620](https://github.com/JUrban/gb1/commit/0a86a620).
+Use the project root containing the original line images, a fresh
+private destination outside the checkout and the local loopback
+server for plan and read. The tests can run without inference.
+Set the two variables shown to include the full fake-reply replay.
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd advice/adviser/97-ending-check
+python -B read97.py "$ROOT" "$RUN" plan
+ENDINGS97_HOST="$RUN" ENDINGS97_ROOT="$ROOT" python -B -m unittest -q test97
+for stage in read replay; do
+    python -B read97.py "$ROOT" "$RUN" "$stage"
+done
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score97.py "$ROOT" "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```
+
+The evaluator checks the plan, sizes, images, request identities and
+sealed responses before opening the reference table. Only two
+valid replies agreeing on the A1 spelling can replace a final
+reading. A direct grammatical split counts only when the two orders
+agree on one candidate for grammar and on the other for the literal
+reading. An unresolved literal choice with a firm grammatical
+preference has its own count. The visible rule is stricter than
+the literal rule. It still measures what Qwen says it saw.
+
+On simulated A1 choices in both orders the evaluator reproduces
+10 fixes, 56 harms and three ties across the primary 69. Picking the
+first option in both orders or always abstaining gives no changes.
+The host test reconstructed every request with fabricated replies,
+then verified that a one-byte alteration prevents scoring.
