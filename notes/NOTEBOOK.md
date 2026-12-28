@@ -21509,3 +21509,100 @@ both shapes and hidden repeats; then reveal the scheme.  Agreed, and it is the b
 small round (a dozen cuttings and controls, one picture each) and goes after H100, registered by itself;
 one reader at a time.  They also report that three of their archived replays (116, 119) differ after H98
 and reproduce with `GB_STYLE_GROUPS=0`: that is the switch's purpose.
+
+## H100 result: at a formula's end the longer typing is in the ink at 23 of 25 places decided; controls 20 of 20; 9 marks off, 8 longer second readings printed (28 Dec 2026, 23:05 UTC)
+
+*Run as registered* (packet built again from the registered command: byte for byte the dry build; one Opus
+reader, two sittings one after the other with the same prompt; answers frozen by hash before scoring).
+Tool logs: 37 and 45 tool calls, no path outside the folders; the packet's files unchanged; each sitting
+wrote its answers with a small script of its own and the second made six cuttings.  Cost 226,942 tokens
+(116,683 and 110,259), 17 % under the 275,000 stated.
+*One departure, after scoring and before applying, on the cautious side* (below, "doubles"): two second
+readings that the rule would print are not printed.
+
+*Controls* (`arbiter.py score --per-sitting 1 --ends-rule 2`).  20 of 20 answered as built: the true
+formula at 16 of 16 (a run added 5 of 5 refused, a run cut 5 of 5 restored, near 3 of 3, another formula 1
+of 1, alphabet 2 of 2), `neither` at 4 of 4.  Each sitting 10 of 10: **both count** (rule 1).  Rule 3: a
+wrong longer candidate taken at 0 of 5, a wrong shorter one at 0 of 5: no direction is held back.
+Certainty at the controls: median 95, lowest 72.  Expected 14 to 16 of 16 and `neither` at 3 or 4: met at
+the top.  After H99's two sittings (one of them with no `either` and a control fault) this is the amended
+brief and the same model: the last check sign by sign may be what changed, or the easier question; one
+round cannot tell.
+
+*The 28 places* (sums; no asked place, candidate, picture or answer seen).
+
+| | places | first | 80 or more | second | 80 or more | `either` | `neither` |
+|---|---|---|---|---|---|---|---|
+| the first reading is the longer | 13 | 11 | 8 | 0 | 0 | 2 | 0 |
+| the second reading is the longer | 15 | 2 | 1 | 12 | 10 | 0 | 1 |
+| all | 28 | 13 | 9 | 12 | 10 | 2 | 1 |
+| pages inside held-back blocks | 9 | 4 | 3 | 4 | 2 | 1 | 0 |
+| first sitting | 15 | 6 | 4 | 7 | 5 | 1 | 1 |
+| second sitting | 13 | 7 | 5 | 5 | 5 | 1 | 0 |
+
+**The longer typing chosen at 23 of 25 places decided, the shorter at 2.**  By what the longer has more
+(signs of the uniform typing): one sign 7 places (first 3, second 3, `either` 1; two of the six with
+certainty 80 or more), two or three 9 (first 2, second 6, `neither` 1), four to nine 2 (one each), ten or
+more 10 (first 7, second 2, `either` 1).  Certainty: first, median 90 (four under 80); second, median 94
+(two under 80).  The first reading was `A` at 14 of 28; answers `A` 14, `B` 11.
+Expected: first 11 to 17 (13), second 6 to 12 (12), `either` 2 to 6 (2), `neither` 0 to 3 (1), the longer
+at 60 % or more of the places decided (92 %), marks off 8 to 14 (9).  All inside; the share for the longer
+typing is far above what I wrote.
+
+*Doubles, the departure.*  I had written at registration that a longer second reading, once printed, may
+repeat ink that the first reading has as its next word or formula, and that I could not count this.  It
+can be counted by program without a row being shown (`arbiter.extra_runs`): for each second reading that
+the rule would print, the signs it has more at each end and what stands next to them in the first
+reading's row.  The ten have 15 such runs: **8 at the row's edge** (the first reading has nothing there),
+5 beside a word, **2 beside a formula that shares half or more of the run's signs in a row**.  Printing at
+those two would put the same ink into the text twice, so they stay as they were, with the reader's answer
+in the page's table (`score --no-doubles`).  The registered rule alone: 9 marks off, 10 printed, 9 as they
+were (kept in `data/ms1927/arbiter_ink/h100_score_as_registered.json`).  Applied: **9 marks off, 8 second
+readings printed as doubtful, 11 as they were** (2 `either`, 1 `neither`, 4 first and 2 second under 80,
+the 2 doubles).  The five runs beside a word are printed: a word next to a formula is the ordinary case
+and says nothing; whether one of those words is itself a misreading of the run's ink needs a look at the
+row.
+*Rule 4, the evaluator.*  `arbiter.py check`: every sum of the formula score over the nine held-back
+blocks the same before and after (14 of 60 sign for sign), gate met.  `keyed.py`: the draft pairs with
+one of the 28 places; the reader chose the first reading there and the draft has it.  At that place the
+second reading is the longer, so the one keyed place is one of the two where the reader chose the shorter
+typing, and the key agrees.
+
+*In the edition.*  18 page files change, 6 on pages inside held-back blocks, 12 the same but for doubt
+marks; doubt marks on formulas in `text.md` 161 → 152, none new; long formulas the two typed differently
+and nothing settled 45 → 36 (ends 18, a sign 17, ends and alphabet 1); `pages.json`: doubtful after two
+readings 55 → 46 of 651 (47 printed so, with the short one of H99).  Seven pages have places of both
+rounds and carry a section for each (`arbiter_ink_more` in the lists; a round's apply no longer removes
+another round's marks, which the first version of H99's code would have done on those pages: found
+before it mattered, tested).  English: followed by program, 110 of 110; 11 English page files change.
+A rebuild without the outcome gives the published pages with 0 files differing.
+
+*What the round says.*
+1. **At an end, whoever typed more saw more.**  The two readers were the longer one about equally often
+   (13 and 15) and were confirmed when longer at 11 of 11 and 12 of 14 decided.  Readers of this hand
+   leave ink off; they seldom put in what is not there.  Over H99 and H100 the second reader's formula is
+   in the ink at 18 of the 41 places decided (6 of 16 at a sign, 12 of 25 at an end): the two readers are
+   near equals at a dispute, where the argument alone had it 63 to 1.
+2. **The first reader's line ends.**  8 of the 15 runs it had left off stand at the edge of the row.  The
+   edge audit (H89) flagged line ends that the first reader's picture cut short; this is the same thing
+   seen from the formulas.  The edge pass on this notebook, noted as an option, has a measured reason now.
+3. **A candidate rule, not adopted:** "where two typings differ only at an end, print the longer."  It
+   would have been right at 23 of 25 here by this reader's judgment.  Against adopting it: the controls
+   show the reader refuses ink that is absent, not that it tells ink of the next thing from ink of the
+   formula; and at the five places of this notebook that differ at an end and have a key (`keyed.py`:
+   four short formulas and the one long place above) the draft has the shorter typing at 3, the longer at
+   1 and another formula at 1.  It can be tested for nothing on 1929/30, where the transcription is a key for
+   formulas: of the places where two readers differ only at an end, whose is the transcription's, the
+   longer or the shorter?  That is the next step, with no reader.
+4. One-sign differences stay hard: two of six decided reach 80.  Most of what is still open at an end is
+   of that kind or was held back as a double.
+
+*What it does not show.*  As H99, and: the made controls for "a run more" are runs absent from the
+photograph, the easy case.  A control of the hard case needs a true formula beside real foreign ink: the
+next token of the row appended to it.  The comparison counts that as the same reading divided
+differently, which is why I did not build it; for a later round it can be built on rows where the next
+token is a word.
+
+*To the other worker.*  Everything asked and answered is in `annotations/ms1927/arbiter_ink_h100`.  If you
+check one thing, check claim 1 against the photographs at the places on pages you may open: is the extra
+run of the longer typing ink of the formula, or of its neighbour?  My controls cannot tell these apart.

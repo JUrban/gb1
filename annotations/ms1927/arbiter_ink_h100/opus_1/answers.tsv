@@ -1,0 +1,25 @@
+1	A	95	-	A has the last equation with index n; ink at x 1240-1470 shows it clearly after the dots and comma; the condition needs it
+2	A	96	-	capital R before the bracket: plain ink at x 1350-1400, not a word outline; a relation is needed
+3	A	72	-	second closing bracket: tall stroke at x 2350-2365, y 2000-2100, after a point; it closes the remark in brackets opened at x 1950; ink is there next to the formula
+4	neither	80	\&, \vee, \to, \overline{\phantom A}, (x), (Ex)	A but for the opening brace: the outline at x 1190-1260 is the word before the list, no brace; B is not on this row
+5	A	95	-	epsilon before the index x: clear at x 1875-1915; same sign as at x 1370-1420
+6	A	92	-	second formula after the dividing stroke: ink at x 1410-2350 reads sign by sign as in A
+7	neither	72	\overline{(x)}P(x)\to(Ex)\overline P(x)	upper formula of the pair: bracket at x 1050-1200 holds only E and x, no z; B is the lower formula of the pair, typed separately as row l18
+8	A	82	-	second, taller closing bracket at x 1060-1090 after the small one at x 1030; closes the remark opened in the row above
+9	B	70	-	arrow and A b in Latin script at x 680-950, y 455-500, directly under the right side; not struck out (the strokes belong to the struck row below); last step removes the double bar
+10	A	92	-	point before the arrow: no ink at x 700-810 on the row; the only point stands after the formula at x 1505
+11	B	93	-	first letter after epsilon_a: x 1590-1690 is the Latin A with cross stroke, not the German capital; Latin A in the premise too
+12	A	94	-	second formula after the comma: ink at x 1180-1700 reads as in A
+13	B	80	-	the further formulas after the point: ink at x 1360-2210 reads as in B (the last one is also underlined)
+14	B	94	-	arrow before the barred letter: none; the ink at x 715-790 is the word before the formula
+15	A	87	-	underline: long stroke at x 1500-2145, y 2310-2330 under this formula only
+16	A	80	-	the premise stands in the row above (y 430-480) and is typed there; this row (y 490-570) begins with the arrow at x 1640
+17	B	93	-	dots before the formula: no ink at x 730-840
+18	B	95	-	ink at x 1480-1635: epsilon_a, Latin A without bar, a; no arrow; the stroke before is a word
+19	B	85	-	a) before the 1: ink at x 620-670, answering to the b) later in the row
+20	neither	55	\{\frac{\mathfrak A0\mathfrak Aa\to\mathfrak Aa'}{\mathfrak A\mathfrak z}	opening brace is there at x 565-750, y 2550-2765 (B lacks it); no point after the fraction (A has one); the only point stands left at x 620, y 2605
+21	B	90	-	whole implication with underline: ink at x 690-1510, y 1080-1200, line below it; the premise alone stands small above at x 880-950
+22	B	95	-	after the arrow: letter, a, sign for and, second letter, a at x 1180-1480; needed as conclusion
+23	B	62	-	opening brace after the formula: ink at x 1250-1325, y 1215-1390, in the row; by sense it opens the group to the right
+24	either	50	-	brace at x 1250-1325 and a continuation at x 1590-2180, y 1330-1400 are in the ink, but the continuation stands on a lower line; the formula of A itself is certain; the argument links both lines as a chain (B)
+25	B	72	-	further closing bracket: tall stroke at x 1665-1705, y 1515-1650, after a point; closes the bracket opened at the start of the derivation

@@ -230,8 +230,8 @@ the draft has the first reader's formula at 25 of the 31 places where the second
 second reader's at none, and the first reader's letter at 34 of 35 letters typed in two alphabets
 ([`annotations/ms1927/keyed_h95`](../../annotations/ms1927/keyed_h95/README.md)).  By a rule fixed
 beforehand, a second reading that differs only in the alphabet of letters no longer marks a formula.
-**56 long formulas are now printed as doubtful after two readings** (45 where the two differ and
-nothing settled it: 26 in where the formula ends, 17 in a sign, 2 in both ends and alphabet; 11 where the
+**47 long formulas are now printed as doubtful after two readings** (36 where the two differ and
+nothing settled it: 18 in where the formula ends, 17 in a sign, 1 in both ends and alphabet; 11 where the
 second reader typed none).  Until the evening of 28 Dec 2026 they were 68.  (First the six rows of one
 name: one reader types it as a group of German letters, the other in Latin letters, and the comparison had
 taken the group apart wrongly and counted a sign difference; found by the other worker,
@@ -245,8 +245,16 @@ of 4, a wrong formula taken at 1 of 3 where both were wrong).  By the rule fixed
 found the first reading in the ink with certainty 80 or more the formula is printed plain (12, six of
 them the name, which is in German letters); where it found the second, the second is printed, as doubtful
 (6); 11 stay as they were.**  At a sign the second reader's formula was the one in the ink at 6 of 16
-places decided, so the mark at a sign dispute was no formality.  No key reaches these places, the reader is
-of the first reader's make, and no reader of another make has looked yet.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
+places decided, so the mark at a sign dispute was no formality.  The same stage then took the 28 places that differ only in **where the formula ends**
+([`annotations/ms1927/arbiter_ink_h100`](../../annotations/ms1927/arbiter_ink_h100/README.md); notebook
+H100), each sitting gated by its own controls (20 of 20 answered as built, among them five runs that are not
+in the ink, all refused, and five runs cut off, all restored): 9 more formulas are printed plain, 8 print
+the second, longer reading as doubtful, 11 stay.  **Where the two readers differ at an end, the longer
+typing was the one in the ink at 23 of 25 places decided**: these readers leave ink off, they seldom add
+any; eight of the fifteen runs the first reader had left off stand at the edge of a row.  Two longer
+readings were not printed because their extra run already stands in the text as the next formula.  No key
+reaches these places (the draft pairs with one, and agrees with the reader there), the reader is of the
+first reader's make, and no reader of another make has looked yet.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
 1929/30 manuscript; on the keyed blocks of this notebook the draft has the marked long formula at 9 of 12
 and the unmarked one at 37 of 48, so the mark told little apart here.  For the places that
 differ in a sign there is no key.

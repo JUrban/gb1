@@ -2195,5 +2195,38 @@
   "page_files_changed": 19,
   "english": "followed by program on every changed page; 110 of 110 pages published",
   "limits": "no key reaches these places; the reader is of the first reader's make; no reader of another make has looked"
+ },
+ "where_the_formula_ends_28_Dec_2026": {
+  "registered_and_reported": "H100 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "ebec57d8",
+  "what": "the 28 long formulas whose two typings differ only in where the formula ends (26) or in that and the alphabet (2), before one reader with both typings in random order, the typed pages and enlarged photographs of each place; 20 hidden controls, each sitting gated by itself",
+  "stage": "scripts/ms1927/arbiter.py --ink (as H99; score --per-sitting 1 --ends-rule 2 --no-doubles); applied inside scripts/ms1927/rebuild_edition.sh after H99's outcome",
+  "reader": "claude-opus-5-6, two sittings one after the other",
+  "tokens_in_all": 226942,
+  "record": "annotations/ms1927/arbiter_ink_h100",
+  "outcome": {
+   "first reading found in the ink, printed plain": 9,
+   "second reading printed, as doubtful": 8,
+   "as it was": 11
+  },
+  "long_formulas_the_two_readers_typed_differently_and_nothing_settled": {
+   "before": {
+    "ends": 26,
+    "signs": 17,
+    "ends and style": 2
+   },
+   "after": {
+    "ends": 18,
+    "signs": 17,
+    "ends and style": 1
+   }
+  },
+  "doubt_marks_on_formulas_in_text.md": {
+   "before": 161,
+   "after": 152
+  },
+  "page_files_changed": 18,
+  "english": "followed by program on every changed page; 110 of 110 pages published",
+  "limits": "the controls test ink that is absent, not ink that belongs to something else; the draft pairs with one of the places; the reader is of the first reader's make; no reader of another make has looked"
  }
 }

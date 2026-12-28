@@ -190,7 +190,8 @@ def test_with_the_ink_the_first_reading_found_loses_its_mark():
     assert done == ["p040_l02_f1"] and t["text"] == "$P(x) \\to Q(x)$" and t["seen"]["settles"] and C.settled(t) and not C.settled([t for t in T if t["row"] == 2][-1])
     assert AR.apply_outcome(out, "P", asked, by=AR.BY_INK)[0] == out                                      # a second run marks the same
     asked[0]["decision"] = "as it was"
-    assert not any(t.get("seen") for t in AR.apply_outcome(out, "P", asked)[0])                           # and an outcome without it takes the mark's lifting back
+    assert not any(t.get("seen") for t in AR.apply_outcome(out, "P", asked, by=AR.BY_INK)[0])             # and an outcome of the round without it takes the mark's lifting back
+    assert any(t.get("seen") for t in AR.apply_outcome(out, "P", asked, by="another round (H100)")[0])    # another round leaves this round's marks alone
     import marks_argument as MA
     assert MA.piece(t) == "$P(x) \\to Q(x)$" and MA.piece([t for t in T if t["row"] == 2][-1]) == "[$P(x) \\to Q(x)$ ?]"
     sec = C.second_reading_section(dict(tokens=out, second_formula_reading=dict(by="a second reader")))
@@ -244,3 +245,13 @@ def test_the_two_directions_of_an_end_are_measured_apart():
     assert [(r["id"], d) for r, d in held] == [(4, "longer")]                                             # its choice of a longer typing is not acted on; of a shorter one it is
     st, held = AR.ends_rule(rows, places, {1: "A", 2: "A", 3: "B", 4: "B", 5: "B", 6: "A"})
     assert st["longer"] == 1 and st["shorter"] == 1 and held == []                                        # once each way: under the limit
+
+
+def test_what_stands_next_to_an_extra_run():
+    T = [W("also", 5, 1), F("$P(x)$", 5, 2, second="$P(x) \\to Q(a)$"), F("$\\to Q(a) \\vee R$", 5, 3), W("und", 5, 4),
+         F("$S(y)$", 6, 1, second="$a = b \\& S(y) \\to T$"), W("gilt", 6, 2)]
+    runs = AR.extra_runs(T, "P", 1, "$P(x)$", "$P(x) \\to Q(a)$")
+    assert [(s, k) for s, _, k in runs] == [("right", "same formula")]                                    # the run stands in the text as the next formula
+    runs = AR.extra_runs(T, "P", 4, "$S(y)$", "$a = b \\& S(y) \\to T$")
+    assert [(s, k) for s, _, k in runs] == [("left", "edge"), ("right", "word")]                          # the row begins there; a word follows
+    assert AR.extra_runs(T, "P", 1, "$P(x) \\to Q(a)$", "$P(x)$") == []                                   # the first is the longer: nothing to print twice

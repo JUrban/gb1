@@ -761,6 +761,38 @@ def ends_rule(rows, places, answers, limit=2):
     return st, held
 
 
+def extra_runs(tokens, pname, i, first, second):
+    """Where the second reading has more at an end than the first: [(side, the run's signs, what stands next to it in
+    the first reading's row: 'edge', 'word', 'unread', 'formula', or 'same formula' where the neighbouring formula
+    shares half or more of the run's signs in a row)].  Printing the second reading at a 'same formula' run would put
+    ink into the text twice (H100)."""
+    import difflib
+    from formulas import fnorm
+    a, b = fnorm(first) or [], fnorm(second) or []
+    if len(b) <= len(a):
+        return []
+    blocks = [m for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks() if m.size]
+    left = blocks[0].b if blocks else 0; right = len(b) - (blocks[-1].b + blocks[-1].size) if blocks else 0
+    t = tokens[i]; out = []
+    for side, run, step in (("left", b[:left], -1), ("right", b[len(b) - right:] if right else [], 1)):
+        if not run:
+            continue
+        j = i + step
+        while 0 <= j < len(tokens) and tokens[j].get("struck"):
+            j += step
+        nb = tokens[j] if 0 <= j < len(tokens) and (tokens[j].get("pg") or pname) == (t.get("pg") or pname) and tokens[j]["row"] == t["row"] else None
+        if nb is None:
+            kind = "edge"
+        elif formula_token(nb):
+            ns = fnorm(nb["text"]) or []
+            ov = difflib.SequenceMatcher(None, run, ns, autojunk=False).find_longest_match(0, len(run), 0, len(ns)).size
+            kind = "same formula" if ov >= 1 and 2 * ov >= len(run) else "formula"
+        else:
+            kind = "unread" if "⟨" in nb["text"] or MK.MARK in nb["text"] else "word"
+        out.append((side, run, kind))
+    return out
+
+
 def sitting_counts(w, a):
     """A sitting counts by itself (H100, after H99: one sitting of a reader was cautious and one was not): it chose at
     half or more of its controls with a true candidate, and of all its controls it answered at most `per_sitting`
@@ -872,6 +904,16 @@ def cmd_score(a):
             for row, d in held:
                 if row["decision"] != "as it was":
                     row["decision"], row["why"] = "as it was", f"the reader chose the {d} typing, and at the controls it chose a wrong {d} one too often"
+    if a.no_doubles:                                             # a longer second reading whose extra run already stands in the text as the next formula is not printed
+        lists = MK.load_lists(json.load(open(f"{a.dest}/host-only.json", encoding="utf-8"))["lists"]); by_id = {x["id"]: x for x in places}; nb = collections.Counter(); held = 0
+        for row in score["asked"]:
+            x = by_id[row["id"]]; runs = extra_runs(lists[x["pname"]]["tokens"], x["pname"], x["i"], row["first"], row["second"])
+            if row["decision"].startswith("second"):
+                nb.update(k for _, _, k in runs)
+                if any(k == "same formula" for _, _, k in runs):
+                    row["decision"], row["why"] = "as it was", "the reader found the second reading in the ink; not printed, because its extra run stands in the text as the next formula"; held += 1
+        print("    second readings to print: what stands next to their extra runs in the first reading: " + (", ".join(f"{k} {v}" for k, v in sorted(nb.items())) or "no run")
+              + f"; not printed for a run that stands in the text already: {held}")
     if ink:
         name, met, why_not = name_rule(score["asked"], score["readers"], counting)
         score["name_rule"] = dict(places=len(name), met=met, why_not=why_not)
@@ -902,7 +944,8 @@ def apply_outcome(tokens, pname, places, by=BY):
     the first reading still stands there.  -> (tokens, names of the places changed)."""
     out = [dict(t) for t in tokens]; done = []
     for t in out:
-        t.pop("seen", None)                                      # a second run marks the same
+        if (t.get("seen") or {}).get("by") == by:                # a second run of the same round marks the same; another round's marks stay
+            t.pop("seen")
     for x in places:
         if x["pname"] != pname or x["decision"] not in ("second reading printed, as doubtful", FIRST_SEEN):
             continue
@@ -928,19 +971,24 @@ def cmd_apply(a):
             if not mine or "tokens" not in A:
                 continue
             A["tokens"], done = apply_outcome(A["tokens"], pname, mine, by=a.by)
-            A["arbiter_ink" if out.get("ink") else "arbiter"] = dict(by=a.by, readers=out["readers"], counting=out["counting"], ink=bool(out.get("ink")),
-                                places=[{k: x.get(k) for k in ("name", "row", "pg", "ord", "sub", "first", "second", "first_is", "argument", "decision", "why")} | dict(found=x["name"] in done) for x in mine])
+            rec = dict(by=a.by, readers=out["readers"], counting=out["counting"], ink=bool(out.get("ink")),
+                       places=[{k: x.get(k) for k in ("name", "row", "pg", "ord", "sub", "first", "second", "first_is", "argument", "decision", "why")} | dict(found=x["name"] in done) for x in mine])
+            if out.get("ink") and (A.get("arbiter_ink") or rec)["by"] != a.by:      # a page with places of two rounds: one section a round
+                A["arbiter_ink_more"] = [r for r in A.get("arbiter_ink_more") or [] if r["by"] != a.by] + [rec]
+            else:
+                A["arbiter_ink" if out.get("ink") else "arbiter"] = rec
             json.dump(A, open(f, "w", encoding="utf-8"), ensure_ascii=False); n += len(done)
     print(f"{n} formulas changed or settled in the lists ({sum(x['decision'] == 'second reading printed, as doubtful' for x in out['places'])} to change, "
           f"{sum(x['decision'] == FIRST_SEEN for x in out['places'])} first readings found in the ink)")
 
 
-def arbiter_section(A, ink=False):
+def arbiter_section(A, ink=False, rec=None):
     """The section of a page file on its formulas that two readers typed differently (cmd_edition of collate.py);
     ink: the section of the round in which the reader had the photographs too (H99)."""
-    R = A.get("arbiter_ink" if ink else "arbiter")
+    R = rec or A.get("arbiter_ink" if ink else "arbiter")
     if not R:
         return []
+    rnd = (re.search(r"\((H\d+)\)", R.get("by") or "") or [None, "H99"])[1]
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
     rd = R["readers"]; names = sorted(rd); M = lambda n: MK.MODELS.get(n, n)
 
@@ -958,11 +1006,11 @@ def arbiter_section(A, ink=False):
                     f"and took one of two made-up formulas at {rd[n]['neither_chose_one']} of {rd[n]['neither_controls']}" for n in names)
     if ink:
         plain = sum(x["decision"] == FIRST_SEEN and x["found"] for x in R["places"])
-        return ["## Formulas that two readers typed differently, before a reader with the argument and the photograph", "",
+        return ["## Formulas that two readers typed differently, before a reader with the argument and the photograph" + (f", a further round ({rnd})" if rec else ""), "",
                 f"Where the collator and the second formula reader typed different formulas at a place of this page, a reader ({', '.join(M(n) for n in names)}) who had the typed pages "
                 "and enlarged photographs of the place was shown the two, in an order drawn at random and without whose they are.  The reader works out from the text where the two "
                 "differ and what the argument needs there, then looks at that spot in the ink, and answers with the one the ink has, `either` (the photograph does not decide) or "
-                "`neither` (the ink has another formula) (`scripts/ms1927/arbiter.py`, notebook H99).  **Where the reader finds the first reading in the ink with certainty 80 or "
+                f"`neither` (the ink has another formula) (`scripts/ms1927/arbiter.py`, notebook {rnd}).  **Where the reader finds the first reading in the ink with certainty 80 or "
                 "more, the formula is printed plain; where it finds the second, the second is printed, as doubtful; everything else stays as it was.**  "
                 f"On this page: {len(R['places'])} places, the first reading printed plain at {plain}, the second reading printed at {c['second']}.  Hidden controls of the round: " + ctl + ".", ""] + rows + [""]
     return ["## Formulas that two readers typed differently, before a reader of the argument", "",
@@ -1039,6 +1087,7 @@ def main():
     p.add_argument("--min-cert", type=int, default=80, help="with the ink: the certainty from which an answer A or B is acted on")
     p.add_argument("--per-sitting", type=int, default=None, help="gate each sitting by itself: how many of its controls it may answer wrongly (H100)")
     p.add_argument("--ends-rule", type=int, default=None, help="from so many wrong choices of a longer (shorter) candidate at the end controls, no choice of a longer (shorter) typing is acted on (H100)")
+    p.add_argument("--no-doubles", action="store_true", help="do not print a longer second reading whose extra run stands in the text as the next formula (H100)")
     p.set_defaults(f=cmd_score)
     p = sub.add_parser("check"); p.add_argument("dest"); p.set_defaults(f=cmd_check)
     p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY); p.set_defaults(f=cmd_apply)

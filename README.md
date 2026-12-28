@@ -347,6 +347,18 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026, night: where does a formula end?** (H100,
+  [`annotations/ms1927/arbiter_ink_h100`](annotations/ms1927/arbiter_ink_h100/README.md)).  The stage of H99
+  on the 28 long formulas of the 1927 notebook whose two typings differ only at an end, with what H99 taught:
+  each sitting gated by its own controls, controls in both directions (a run that is not in the ink, a run
+  cut off), a last check of the chosen candidate sign by sign.  Controls 20 of 20.  **9 formulas printed
+  plain, 8 print the second, longer reading as doubtful, 11 stay.  The longer typing was the one in the ink
+  at 23 of 25 places decided**, whichever reader typed it: these readers leave ink off, they seldom add any,
+  and 8 of the 15 runs the first reader had left off stand at the edge of a row.  Two longer readings were
+  not printed because their extra run already stands in the text as the next formula (a check by program,
+  added after scoring, on the cautious side).  Open long formula disputes 45 → 36; doubt marks on formulas
+  in the text 161 → 152.  Limits: the controls test ink that is absent, not ink that belongs to something
+  else; one keyed place (it agrees); one make of reader.  226,942 tokens.
 - **28 Dec 2026, evening: the argument and the ink together, on the formula disputes of the 1927 notebook**
   (H99, [`annotations/ms1927/arbiter_ink_h99`](annotations/ms1927/arbiter_ink_h99/README.md)).  The 29 long
   formulas whose two typings differ in a sign (23) or in the alphabet of one name (6 rows) went before one

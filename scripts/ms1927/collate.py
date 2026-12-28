@@ -1079,6 +1079,8 @@ def cmd_edition(args):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import arbiter as AR
             sec += AR.arbiter_section(A, ink=True)
+            for rec in A.get("arbiter_ink_more") or []:         # the page has places of a further round too (H100)
+                sec += AR.arbiter_section(A, ink=True, rec=rec)
         if A.get("third_typing"):                               # scripts/ms1927/third.py: such formulas typed a third time by a reader who saw neither typing
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import third as TH

@@ -1,0 +1,126 @@
+{
+ "registered_and_reported": "H100",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "ebec57d8",
+ "harness": "Claude Code sub-agent, one folder, typed pages and pictures, no network; two sittings of one model and brief, one after the other, the same prompt",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "sittings": {
+    "opus_1": {
+     "tokens": 116683,
+     "tool_calls": 37,
+     "pages": 11,
+     "places": 25,
+     "asked": 15,
+     "controls": 10
+    },
+    "opus_2": {
+     "tokens": 110259,
+     "tool_calls": 45,
+     "pages": 7,
+     "places": 23,
+     "asked": 13,
+     "controls": 10
+    }
+   }
+  }
+ },
+ "tokens_in_all": 226942,
+ "tokens_stated_before_the_round": "about 275,000",
+ "pictures": {
+  "files": 57,
+  "megapixels": 73.1,
+  "enlarged": 1.5,
+  "kept": "on the host only (data/ms1927/arbiter_ink/h100); no picture is in Git"
+ },
+ "pipeline": "collated token lists of the edition as published after H99 -> scripts/ms1927/arbiter.py packet --seed 100 --sittings 2 --near 3 --ends 10 --other 1 --neither 4 --third 0 --style 2 --balance-ends --even-controls --ink 1.5 --kinds 'ends,ends and style' (18 pages; 48 numbered places: the 28 long formulas whose two typings differ in where the formula ends and that nothing had settled, 20 hidden controls dealt evenly to the sittings, ten of them with a run added or cut at an end, five each way) -> one reader with the typed pages and the pictures -> arbiter.py score --per-sitting 1 --ends-rule 2 --no-doubles, check, publish --applied -> arbiter.py apply inside scripts/ms1927/rebuild_edition.sh",
+ "brief": "TASK.md in this folder (H99's with a fifth step, the last check of the chosen candidate sign by sign, and a paragraph on ends)",
+ "outcome": {
+  "as it was": 11,
+  "first reading found in the ink, mark off": 9,
+  "second reading printed, as doubtful": 8
+ },
+ "outcome_by_the_rule_as_registered": {
+  "second reading printed, as doubtful": 10,
+  "as it was": 9,
+  "first reading found in the ink, mark off": 9
+ },
+ "sittings_count_by_the_registered_rule": {
+  "opus_1": true,
+  "opus_2": true
+ },
+ "applied_to_the_edition": true,
+ "controls": {
+  "all": 20,
+  "answered_as_built": 20,
+  "with_a_true_candidate": 16,
+  "the_true_one": 16,
+  "both_wrong": 4,
+  "both_wrong_said_neither": 4,
+  "changed_end": {
+   "run_added_wrongly_taken": [
+    0,
+    5
+   ],
+   "run_cut_wrongly_taken": [
+    0,
+    5
+   ]
+  },
+  "alphabet": [
+   2,
+   2
+  ]
+ },
+ "asked": {
+  "places": 28,
+  "first": 13,
+  "first_with_certainty_80_or_more": 9,
+  "second": 12,
+  "second_with_certainty_80_or_more": 10,
+  "either": 2,
+  "neither": 1,
+  "chose_the_longer_typing": 23,
+  "chose_the_shorter": 2
+ },
+ "evaluator": {
+  "check.json": "formula score over the nine held-back blocks with pages of the edition, before and after, in sums: the same in every sum; gate met",
+  "keyed.py": "the notebook's draft transcription pairs with one of the 28 places: the reader found the first reading there, and the draft has the first reading (the shorter of the two)"
+ },
+ "edition": {
+  "page_files_changed": 18,
+  "of_them_the_same_but_for_doubt_marks": 12,
+  "doubt_marks_on_formulas_in_text.md": [
+   161,
+   152
+  ],
+  "long_formulas_two_readers_typed_differently_and_nothing_settled": {
+   "before": {
+    "ends": 26,
+    "signs": 17,
+    "ends and style": 2
+   },
+   "after": {
+    "ends": 18,
+    "signs": 17,
+    "ends and style": 1
+   }
+  },
+  "english": "110 of 110 pages; the English followed by program at every changed place (english.py publish)"
+ },
+ "departures": [
+  "after scoring, before applying: a check by program of what stands next to the extra run of each second reading that was to be printed (arbiter.py score --no-doubles, extra_runs). At 2 of the 10 places the run shares half or more of its signs with the formula that follows in the first reading, so printing the longer formula would have put ink into the text twice; these two stay as they were, with the reader's answer in the page's table. The registered rule alone gives 9 marks off, 10 second readings printed, 9 as they were; the round's decisions are otherwise as registered",
+  "tokens 17 per cent under the figure stated beforehand"
+ ],
+ "files": {
+  "places.tsv": "55e6376e7b65ff108a3f487ae4c7af4fbb5e3355f83126adb5382d1457a3df1a",
+  "TASK.md": "92cb4c63a983bb545470b19832f1a424fadb8f2ffce47b8f8db49057efd88c1b",
+  "outcome.json": "87f6d0992ac0811ef787ae6cf38331b103f86a3a1bd7d287cc7fdff6f0f870e5",
+  "check.json": "ae547e5448e738706f6d9560b9843be63f2c45562e8fabaf1aea8b01bc33fcb8",
+  "opus_1/pages.md": "f60206a32aabcbc0affe87d50b2b28dc1ca60062dd11f2f78d625e17dcf922a8",
+  "opus_1/answers.tsv": "72cfbab59b3088f3feaa520c4455629952724cf70c7aa12f9875cbc64def97e5",
+  "opus_2/pages.md": "4e71cc072d18f43268d62c99d91b20db75149dfcbf2664a2dd19d96574de5f1b",
+  "opus_2/answers.tsv": "d3e84977c61fb3a3d0112369e53a14a101152d59834aff32c3c299a4a60b976e"
+ }
+}
