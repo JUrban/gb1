@@ -563,7 +563,11 @@ def place_pictures(lists, x, zoom):
 def cmd_packet(a):
     rng = random.Random(a.seed); lists = MK.load_lists(a.lists)
     kinds = [k.strip() for k in (a.kinds or "").split(",") if k.strip()]
-    asked = asked_places(lists, kinds); pages = sorted({x["pname"] for x in asked}, key=lambda n: lists[n]["page"])
+    asked = asked_places(lists, kinds)
+    if a.only:                                                   # H103: only the places named in a file (those an earlier round decided)
+        names = set(json.load(open(a.only, encoding="utf-8"))); asked = [x for x in asked if x["name"] in names]
+        print(f"places named in {os.path.basename(a.only)}: {len(names)}; found among the open places of the lists: {len(asked)}")
+    pages = sorted({x["pname"] for x in asked}, key=lambda n: lists[n]["page"])
     only = None
     if a.ink:                                                    # a place needs its row in the page picture
         import third as TH
@@ -935,6 +939,61 @@ def cmd_score(a):
                       " | ".join(f"{n}: {ans[n].get(x['id'], {}).get('answer', '-')} ({ans[n].get(x['id'], {}).get('certainty', '-')})" for n in readers))
 
 
+def confirm(rows, outcomes, name_rows=()):
+    """A second round by a reader of another make over the places earlier rounds decided.  rows: the asked rows of
+    this round's score (answer, certainty, and the why of a sitting that failed); outcomes: {path: outcome}.
+    A decision stands where the reader chose the same typing ("confirmed") or said `either`; it is taken back where
+    the reader chose the other typing or `neither`.  A place of a sitting that failed its controls, or one that was
+    not asked again, is "not checked" and stands.  One name on several rows (H99) is one decision: taken back on
+    every row if it is taken back on one.  -> [dict(name, outcome, earlier, now, certainty, status, why)]"""
+    by = {r["name"]: r for r in rows}; out = []
+    for path, o in outcomes.items():
+        for x in o["places"]:
+            if x["decision"] not in ("second reading printed, as doubtful", FIRST_SEEN):
+                continue
+            earlier = "first" if x["decision"] == FIRST_SEEN else "second"; r = by.get(x["name"])
+            if r is None:
+                out.append(dict(name=x["name"], outcome=path, earlier=earlier, now="not asked", certainty=None, status="not checked", why="not asked again")); continue
+            n = next(iter(r["argument"])); v = r["argument"][n]; a = v.get("answer", "no answer")
+            now = ("first" if a == r["first_is"] else "second") if a in ("A", "B") else a
+            cert = int(str(v.get("certainty", "")).strip()) if str(v.get("certainty", "")).strip().isdigit() else None
+            if r.get("why") == "the sitting that had this place did not pass its controls" or now == "no answer":
+                st, why = "not checked", "the second reader's sitting did not pass its controls" if now != "no answer" else "no answer of the second reader"
+            elif "at the controls it chose a wrong" in (r.get("why") or ""):       # the ends rule of H100: this reader's choices of that direction are not used
+                st, why = "not checked", "the second reader took a wrong candidate of that length too often at its controls"
+            elif now == earlier:
+                st, why = "confirmed", "a reader of another make chose the same typing"
+            elif now == "either":
+                st, why = "stands", "for a reader of another make the photograph does not decide"
+            else:
+                st, why = "taken back", "a reader of another make " + ("found another formula than both" if now == "neither" else f"chose the {now} reading")
+            out.append(dict(name=x["name"], outcome=path, earlier=earlier, now=now, certainty=cert, status=st, why=why))
+    names = {r["name"] for r in name_rows}
+    if any(c["status"] == "taken back" for c in out if c["name"] in names):
+        for c in out:
+            if c["name"] in names and c["status"] != "taken back":
+                c["status"], c["why"] = "taken back", "one name on several rows, and a reader of another make chose otherwise on one of them"
+    return out
+
+
+def cmd_confirm(a):
+    score = json.load(open(f"{a.dest}/score.json", encoding="utf-8")); readers = sorted(score["readers"])
+    assert len(readers) == 1, "one reader a round"
+    outcomes = {os.path.relpath(os.path.abspath(p), HERE): json.load(open(p, encoding="utf-8")) for p in a.rounds}
+    name, _, _ = name_rule(score["asked"], score["readers"], score["counting"]) if score.get("ink") else ([], True, "")
+    C = confirm(score["asked"], outcomes, name_rows=name); T = collections.Counter()
+    for c in C:
+        rnd = (re.search(r"arbiter_ink_(h\d+)", c["outcome"]) or [None, "?"])[1].upper(); held = "pages of held-back blocks" if int(c["name"][1:4]) in MK.HELD else "other pages"
+        for k in (("all", c["status"]), (rnd, c["status"]), ("earlier " + c["earlier"], c["status"]), ("earlier " + c["earlier"], "now " + c["now"]), (held, c["status"]),
+                  ("certainty of the second reader", c["status"], "80 or more" if (c["certainty"] or 0) >= 80 else "under 80")):
+            T[k] += 1
+    for k, v in sorted(T.items()):
+        print("  " + " | ".join(k) + f": {v}")
+    json.dump(dict(round=a.round, model=MK.MODELS.get(readers[0], readers[0]), reader=readers[0], counting=score["counting"], places=C),
+              open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(f"{a.out}: {len(C)} decided places; taken back {sum(c['status'] == 'taken back' for c in C)}")
+
+
 # ------------------------------------------------------------------------------------------- into the edition
 
 def apply_outcome(tokens, pname, places, by=BY):
@@ -962,8 +1021,31 @@ def apply_outcome(tokens, pname, places, by=BY):
     return out, done
 
 
+def taken_back(out, check, rel):
+    """The outcome of a round (rel: its file, from the repository's root) after a reader of another make has looked
+    at its decided places (`confirm`): a place where that reader chose otherwise is as it was before the round, and
+    the table says so.  -> (outcome, note)."""
+    if not check:
+        return out, None
+    by = {x["name"]: x for x in check["places"] if x["outcome"] == rel}
+    if not by:
+        return out, None
+    places = []
+    for x in out["places"]:
+        c = by.get(x["name"])
+        if c is None:
+            places.append(x)
+        elif c["status"] == "taken back":
+            places.append(dict(x, decision="as it was", why=x["why"] + f"; taken back: {c['why']} ({check['round']})"))
+        else:
+            places.append(dict(x, why=x["why"] + f"; {c['why']} ({check['round']})"))
+    n = collections.Counter(c["status"] for c in by.values())
+    return dict(out, places=places), dict(round=check["round"], model=check["model"], looked_at=len(by), confirmed=n["confirmed"], taken_back=n["taken back"], other=len(by) - n["confirmed"] - n["taken back"])
+
+
 def cmd_apply(a):
     out = json.load(open(a.outcome, encoding="utf-8")); n = 0
+    out, note = taken_back(out, json.load(open(a.without, encoding="utf-8")) if a.without and os.path.exists(a.without) else None, a.as_round or os.path.relpath(os.path.abspath(a.outcome), HERE))
     for d in a.lists:
         for f in sorted(glob.glob(f"{d}/*.json")):
             A = json.load(open(f, encoding="utf-8")); pname = os.path.basename(f)[:-5]
@@ -971,7 +1053,7 @@ def cmd_apply(a):
             if not mine or "tokens" not in A:
                 continue
             A["tokens"], done = apply_outcome(A["tokens"], pname, mine, by=a.by)
-            rec = dict(by=a.by, readers=out["readers"], counting=out["counting"], ink=bool(out.get("ink")),
+            rec = dict(by=a.by, readers=out["readers"], counting=out["counting"], ink=bool(out.get("ink")), **(dict(checked=note) if note else {}),
                        places=[{k: x.get(k) for k in ("name", "row", "pg", "ord", "sub", "first", "second", "first_is", "argument", "decision", "why")} | dict(found=x["name"] in done) for x in mine])
             if out.get("ink") and (A.get("arbiter_ink") or rec)["by"] != a.by:      # a page with places of two rounds: one section a round
                 A["arbiter_ink_more"] = [r for r in A.get("arbiter_ink_more") or [] if r["by"] != a.by] + [rec]
@@ -1012,7 +1094,10 @@ def arbiter_section(A, ink=False, rec=None):
                 "differ and what the argument needs there, then looks at that spot in the ink, and answers with the one the ink has, `either` (the photograph does not decide) or "
                 f"`neither` (the ink has another formula) (`scripts/ms1927/arbiter.py`, notebook {rnd}).  **Where the reader finds the first reading in the ink with certainty 80 or "
                 "more, the formula is printed plain; where it finds the second, the second is printed, as doubtful; everything else stays as it was.**  "
-                f"On this page: {len(R['places'])} places, the first reading printed plain at {plain}, the second reading printed at {c['second']}.  Hidden controls of the round: " + ctl + ".", ""] + rows + [""]
+                f"On this page: {len(R['places'])} places, the first reading printed plain at {plain}, the second reading printed at {c['second']}.  Hidden controls of the round: " + ctl + "."
+                + (f"  **A reader of another make ({R['checked']['model']}) then looked at the places this round had decided, in the same way and with controls of its own "
+                   f"(notebook {R['checked']['round']}): a decision stands where that reader chose the same typing or said `either`, and is taken back where it chose the other "
+                   "typing or `neither`** (last column)." if R.get("checked") else ""), ""] + rows + [""]
     return ["## Formulas that two readers typed differently, before a reader of the argument", "",
             f"Where the collator and the second formula reader typed different formulas at a place of this page, a reader ({', '.join(M(n) for n in names)}) who had the typed pages "
             "and no photograph was shown the two, in an order drawn at random and without whose they are, and asked which one the sentence and the argument require: one of them, "
@@ -1081,6 +1166,7 @@ def main():
     p.add_argument("--kinds", help="ask only long places whose typings differ in these ways, comma-separated: signs, style, ends, ends and style")
     p.add_argument("--balance-ends", action="store_true", help="of the controls with a changed end, as many with a run more as with a run less (H100)")
     p.add_argument("--even-controls", action="store_true", help="divide the pages between the sittings by the places asked and deal the controls out to the sittings in turn (H100)")
+    p.add_argument("--only", help="a JSON list of place names: ask only these (the places an earlier round decided, H103)")
     p.set_defaults(f=cmd_packet)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--controls", action="store_true"); p.add_argument("--min-decided", type=int, default=15)
     p.add_argument("--share", type=float, default=0.9); p.add_argument("--max-forced", type=int, default=2)
@@ -1090,7 +1176,11 @@ def main():
     p.add_argument("--no-doubles", action="store_true", help="do not print a longer second reading whose extra run stands in the text as the next formula (H100)")
     p.set_defaults(f=cmd_score)
     p = sub.add_parser("check"); p.add_argument("dest"); p.set_defaults(f=cmd_check)
-    p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY); p.set_defaults(f=cmd_apply)
+    p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY)
+    p.add_argument("--without", help="the file of `confirm`: decisions a reader of another make did not confirm are taken back (H103)")
+    p.add_argument("--as-round", help="the outcome's path as the file of `confirm` names it, if the outcome is read from elsewhere"); p.set_defaults(f=cmd_apply)
+    p = sub.add_parser("confirm"); p.add_argument("dest"); p.add_argument("--rounds", nargs="+", required=True, help="the outcome files of the rounds whose decisions were asked again")
+    p.add_argument("--out", required=True); p.add_argument("--round", default="H103"); p.set_defaults(f=cmd_confirm)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
 

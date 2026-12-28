@@ -255,3 +255,31 @@ def test_what_stands_next_to_an_extra_run():
     runs = AR.extra_runs(T, "P", 4, "$S(y)$", "$a = b \\& S(y) \\to T$")
     assert [(s, k) for s, _, k in runs] == [("left", "edge"), ("right", "word")]                          # the row begins there; a word follows
     assert AR.extra_runs(T, "P", 1, "$P(x) \\to Q(a)$", "$P(x)$") == []                                   # the first is the longer: nothing to print twice
+
+
+def test_a_reader_of_another_make_confirms_or_the_decision_is_taken_back():
+    row = lambda name, ans, cert, first_is="A", why="": dict(name=name, first_is=first_is, argument=dict(sonnet=dict(answer=ans, certainty=str(cert))), why=why)
+    place = lambda name, dec: dict(name=name, decision=dec, why="the reader found it", pname="P", pg="P", row=1, ord=1, sub="long", first="$a$", second="$b$")
+    o1 = dict(places=[place("p001_l01_f1", AR.FIRST_SEEN), place("p001_l02_f1", AR.FIRST_SEEN), place("p001_l03_f1", "second reading printed, as doubtful"),
+                      place("p001_l04_f1", "as it was"), place("p001_l05_f1", AR.FIRST_SEEN), place("p001_l06_f1", "second reading printed, as doubtful"),
+                      place("p001_l07_f1", AR.FIRST_SEEN), place("p001_l08_f1", AR.FIRST_SEEN)])
+    rows = [row("p001_l01_f1", "A", 90), row("p001_l02_f1", "B", 60), row("p001_l03_f1", "A", 85, first_is="B"), row("p001_l04_f1", "B", 99),
+            row("p001_l05_f1", "either", 50), row("p001_l06_f1", "neither", 70), row("p001_l07_f1", "B", 95, why="the sitting that had this place did not pass its controls")]
+    C = {c["name"][6:8]: c for c in AR.confirm(rows, {"annotations/x/outcome.json": o1})}
+    assert sorted(C) == ["01", "02", "03", "05", "06", "07", "08"]                                         # the place the round left as it was is not looked at
+    assert C["01"]["status"] == "confirmed" and C["03"]["status"] == "confirmed" and C["03"]["now"] == "second"
+    assert C["02"]["status"] == "taken back" and C["02"]["now"] == "second"                               # the other typing, whatever the certainty
+    assert C["05"]["status"] == "stands" and C["06"]["status"] == "taken back"                           # either leaves it; neither takes it back
+    assert C["07"]["status"] == "not checked" and C["08"]["status"] == "not checked" and C["08"]["now"] == "not asked"
+    held = AR.confirm([row("p001_l02_f1", "B", 90, why="the reader chose the longer typing, and at the controls it chose a wrong longer one too often")], {"o": o1})
+    assert [c["status"] for c in held if c["name"] == "p001_l02_f1"] == ["not checked"]                  # the ends rule: such a choice takes nothing back
+    named = AR.confirm(rows, {"annotations/x/outcome.json": o1}, name_rows=[rows[0], rows[1]])           # one name on two rows: taken back on both
+    assert [c["status"] for c in named[:2]] == ["taken back", "taken back"]
+    check = dict(round="H103", model="claude-sonnet-5-6", places=list(C.values()))
+    out, note = AR.taken_back(o1, check, "annotations/x/outcome.json")
+    D = {x["name"][6:8]: x for x in out["places"]}
+    assert D["02"]["decision"] == "as it was" and "taken back" in D["02"]["why"] and D["06"]["decision"] == "as it was"
+    assert D["01"]["decision"] == AR.FIRST_SEEN and "chose the same typing (H103)" in D["01"]["why"] and D["04"]["why"] == "the reader found it"
+    assert note == dict(round="H103", model="claude-sonnet-5-6", looked_at=7, confirmed=2, taken_back=2, other=3)
+    assert AR.taken_back(o1, check, "annotations/y/outcome.json") == (o1, None) and AR.taken_back(o1, None, "x") == (o1, None)
+

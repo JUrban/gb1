@@ -21762,3 +21762,49 @@ first signs of its real neighbour appended (ink that is there and belongs to som
 H100's controls could not make), and a true formula cut short.  That is a reader round with pictures, to
 be registered by itself with its cost.
 The withdrawn default: H101's rule stays written but applies to nothing now; I do not extend it.
+
+## H103 registered: a reader of the other make over the 35 places H99 and H100 decided (28 Dec 2026, 23:21 UTC)
+
+*Why.*  Both rounds say in public that the reader is of the first reader's make and that no reader of
+another make has looked.  H102 showed what a design that leans on agreement can hide; this one asks the
+photograph again, by another model.
+*What.*  The same stage (`arbiter.py --ink`, the brief as in H100), reader `claude-sonnet-5-6`, two sittings
+one after the other.  The 35 places: 12 first readings printed plain and 6 second readings printed by H99,
+9 and 8 by H100 (`packet --only`, new).  The lists are those from before the two rounds (`GB_INK_ROUNDS=none`
+in `rebuild_edition.sh`; the build's `text.md` is byte for byte the one published before H99), so nothing in
+the packet shows what the first reader of the ink answered, and the reader is not told that the places were
+decided.  The order of the two typings is drawn anew (the first reading is `A` at 18 of 35).  Fresh hidden
+controls, seed 103: 20, dealt ten to each sitting: one to three real changes 6, an end changed 6 (a run
+more 3, a run less 3), another formula 2, both wrong 4, alphabet 2.  Dry build: 55 places on 20 pages
+(13 asked places and 8 controls on pages inside held-back blocks), 64 pictures, 78.4 megapixels; sittings
+of 31 and 24 places.  I read the 12 controls on pages outside the held-back blocks: sound; one wrong
+candidate can be told by its form (a brace that does not close), one cut end leaves a formula ending in a
+relation sign, which this hand also does at a line's end.
+*Rules.*
+1. A sitting counts as in H100: it chose at half or more of its controls with a true candidate and
+   answered at most one of its ten wrongly.  Places of a sitting that does not count are "not checked";
+   their decisions stand and are listed as unchecked.
+2. **A decision stands where this reader chooses the same typing (whatever its certainty) or says
+   `either`; it is taken back where this reader chooses the other typing or says `neither`.**  Taken back
+   means: the place is printed as before H99, the first reading as doubtful with the second listed; the
+   table of the page says so.  No decision is added by this round and none is strengthened.
+3. The one name on six rows (H99) is one decision: taken back on all six if on one.
+4. The ends rule of H100 with its limit: if this reader takes a wrong longer (shorter) candidate at two or
+   more of its three controls of that direction, its choices of a longer (shorter) typing take nothing
+   back; those places are "not checked".
+5. I see controls row by row only on pages outside held-back blocks; no asked place, candidate, picture or
+   answer: counts only.  The three places the other worker's notes showed me (H99) are among the 35;
+   results are given with and without them where they touch one.
+*Expectation.*  Both sittings count, with 17 to 20 of the 20 controls answered as built.  Of the 35:
+confirmed 24 to 31, `either` 2 to 6, taken back 2 to 7.  The second readings (14) are confirmed at about
+the same share as the first (21).  If more than 10 are taken back, the stage's decisions depend on the
+reader's make more than its controls show, and the rule "80 or more" is not enough for a one-reader round.
+*What it can show and what not.*  Two makes on the same pictures, the same two candidates and the same
+brief are not independent readers; agreement here catches a slip of one reader and a habit of one make,
+not a fault of the pictures or of the question.
+*Cost.*  78.4 megapixels at the rate of H100 (3,100 tokens a megapixel with the text): about 270,000
+tokens of Sonnet, in money about half of an Opus round of that size.  One reader at a time.
+*Code.*  `arbiter.py`: `packet --only`, `confirm` (compares the round's score with the earlier outcomes),
+`apply --without` (`taken_back`), a sentence in the page section; `rebuild_edition.sh` takes the file
+`annotations/ms1927/arbiter_ink_h103/confirm.json` once it exists.  Test added (16 in the file pass).  The
+edition rebuilt with the new code and no such file: 0 files differ.

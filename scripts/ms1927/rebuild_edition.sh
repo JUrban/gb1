@@ -36,12 +36,16 @@ if [ -f $ST ] && [ "$2" != old ]; then
   $P scripts/ms1927/style_rule.py apply $ST $O/v79 $O/v20 > $O/style.log 2>&1 || { echo "style rule failed"; tail -3 $O/style.log; exit 1; }
 fi
 # the two typings before a reader who had the argument and the photograph: H99 (a sign, the alphabet of a name), H100 (where the formula ends)
-for R in h99 h100; do
+# GB_INK_ROUNDS: the rounds to apply (default: all; "none" gives the lists as they were before the first of them, H103).
+# The decisions of these rounds that a reader of another make did not confirm are taken back (H103).
+CONF=${GB_INK_CONFIRM:-annotations/ms1927/arbiter_ink_h103/confirm.json}
+for R in ${GB_INK_ROUNDS:-h99 h100}; do
+  [ $R = none ] && continue
   AI=annotations/ms1927/arbiter_ink_$R/outcome.json
   [ $R = h99 ] && [ -n "$GB_ARBITER_INK" ] && AI=$GB_ARBITER_INK
   if [ -f $AI ] && [ "$2" != old ] && grep -q '"applied_to_the_edition": true' $AI; then
     RN=$(echo $R | tr h H)
-    $P scripts/ms1927/arbiter.py apply $AI $O/v79 $O/v20 --by "a reader who had both typings, the argument and the photograph ($RN)" > $O/arbiter_ink_$R.log 2>&1 || { echo "arbiter with the ink failed ($R)"; tail -3 $O/arbiter_ink_$R.log; exit 1; }
+    $P scripts/ms1927/arbiter.py apply $AI $O/v79 $O/v20 --by "a reader who had both typings, the argument and the photograph ($RN)" --without $CONF --as-round annotations/ms1927/arbiter_ink_$R/outcome.json > $O/arbiter_ink_$R.log 2>&1 || { echo "arbiter with the ink failed ($R)"; tail -3 $O/arbiter_ink_$R.log; exit 1; }
   fi
 done
 cp -r edition/ms1927 $O/edition
