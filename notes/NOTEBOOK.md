@@ -21719,3 +21719,46 @@ stay as they are.  Nothing is printed plain by this rule and no reserved page is
 a habit of the make.  The second look of Opus (2), where it exists, says whether the other make types the
 same; I report it and, if it has the shorter at a place the rule would change, that place stays.
 Cost: none.
+
+## H102 result: the third blind typing has the shorter formula at 21 of 30; expectation failed, nothing changes; and why a third typing is no witness at an end (28 Dec 2026, 23:14 UTC)
+
+No reader.  Scripts and sums: `annotations/gaps2930/ends_h102/`.
+
+| | places | third typing has the longer | the shorter | neither |
+|---|---|---|---|---|
+| the second reader typed the longer | 26 | 8 | 17 | 1 |
+| the collator typed the longer | 8 | 1 | 4 | 3 |
+| all | 34 | 9 | 21 | 4 |
+
+Expected: the longer at 70 % or more of the places where the third has one of the two.  **It is 9 of 30.
+The expectation failed and by the rule nothing changes.**  The second reader is the longer more often than
+the collator (26 to 8), as expected.  Count 2 is empty: the second look of 26 Dec went to transcribed rows
+only.  Of the four "neither", three are longer than the shorter typing and nearer the longer.  By size:
+one sign more, the third has the shorter at 2 of 3; two or three, 8 of 13; four to nine, 7 of 10; ten or
+more, 4 of 4.
+
+*After the count, to understand it* (not registered; `gapdoubles.py`, sums): what stands next to the
+second reader's extra run in the collator's row.  The row's edge at 11 places (third: longer 5, shorter
+6), a word at 14 (longer 3, shorter 10, neither 1), another formula at 1 (shorter); a run that the
+neighbouring formula repeats: none.
+
+*Reading.*  I registered the third typing as "two blind readers of three" and that was the mistake in the
+design, visible only now:
+1. The third reader typed at a mark inside the collator's row.  The collator's words stood around the
+   mark, so ink that the collator had taken as a word was already accounted for in front of the reader:
+   beside a word the third has the shorter at 10 of 13.  At an end the third typing is not blind to the
+   collator's division.
+2. Faults at an end go one way.  Against the key (H101) these readers stopped short 13 and 10 times and
+   ran past the ink 0 times.  If nobody adds, one reader who typed more is evidence for the ink, and two
+   who typed less are one fault made twice, the more so where all saw the same cut of the line.  The
+   third reader is also the make that stopped short more often.
+3. So the count neither supports the default "print the longer" for these rows (it failed its own test)
+   nor speaks for the shorter.  **Majority among typings is the wrong instrument for ends; the photograph
+   at the end in question is the right one** (H100), with the doubles check after it.
+
+*What follows.*  The 34 places stay as printed.  They are the next candidates for stage 8i, together with
+controls built on transcribed rows, where the key says where a formula ends: a true formula with the
+first signs of its real neighbour appended (ink that is there and belongs to something else, the case
+H100's controls could not make), and a true formula cut short.  That is a reader round with pictures, to
+be registered by itself with its cost.
+The withdrawn default: H101's rule stays written but applies to nothing now; I do not extend it.

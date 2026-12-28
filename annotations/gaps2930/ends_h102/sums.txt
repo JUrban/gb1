@@ -1,0 +1,37 @@
+end disputes 34
+the longer is the collator's; the third typing has | neither 3
+the longer is the collator's; the third typing has | the longer 1
+the longer is the collator's; the third typing has | the shorter 4
+the longer is the second reader's; the third typing has | neither 1
+the longer is the second reader's; the third typing has | the longer 8
+the longer is the second reader's; the third typing has | the shorter 17
+signs more | 1 | neither 1
+signs more | 1 | the longer 1
+signs more | 1 | the shorter 2
+signs more | 10+ | the shorter 4
+signs more | 2-3 | neither 1
+signs more | 2-3 | the longer 5
+signs more | 2-3 | the shorter 8
+signs more | 4-9 | neither 2
+signs more | 4-9 | the longer 3
+signs more | 4-9 | the shorter 7
+the longer is typed by | the collator 8
+the longer is typed by | the second reader 26
+the third has neither | nearer the longer | and is longer than the shorter 3
+the third has neither | nearer the shorter | and is no longer than the shorter 1
+the third typing has | neither 4
+the third typing has | the longer 9
+the third typing has | the shorter 21
+places where the collator's is the shorter and the third typing is the second reader's: 8 | on pages: 6
+the second reader typed the longer; next to its extra run in the collator's row | edge | third has the longer 5
+the second reader typed the longer; next to its extra run in the collator's row | edge | third has the shorter 6
+the second reader typed the longer; next to its extra run in the collator's row | formula | third has the shorter 1
+the second reader typed the longer; next to its extra run in the collator's row | word | third has neither 1
+the second reader typed the longer; next to its extra run in the collator's row | word | third has the longer 3
+the second reader typed the longer; next to its extra run in the collator's row | word | third has the shorter 10
+the collator typed the longer; third has | neither 3
+the collator typed the longer; third has | the longer 1
+the collator typed the longer; third has | the shorter 4
+the second reader typed the longer; next to its extra run | edge 11
+the second reader typed the longer; next to its extra run | formula 1
+the second reader typed the longer; next to its extra run | word 14
