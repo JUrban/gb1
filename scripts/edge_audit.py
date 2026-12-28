@@ -14,8 +14,9 @@ finder, the recogniser and every reader work from the rectangle.  (Found by the 
 sides, puts the stored page into its middle (so the old page is in it pixel for pixel; the two warps differ
 by rounding, which the table records), and measures the ink on the far side of each old
 edge: `crossing` is the area, beyond the edge, of strokes that run across it (at least 5 px on both sides);
-`beyond` is the area of strokes that lie wholly beyond it, on paper.  An edge is flagged when a stroke
-crosses it.  The measure orders a review; it reads nothing.  A line that lies wholly beyond the edge has no
+`beyond` is the area of strokes that lie wholly beyond it, on paper; `at_end` is the area of strokes across
+the edge that lie along the end of the paper (the paper's own edge, a shadow, or writing that reaches it).
+An edge is flagged when a stroke crosses it with paper around it.  The measure orders a review; it reads nothing.  A line that lies wholly beyond the edge has no
 crossing stroke, so `beyond` and `paper` (how far the paper goes on) are in the table too.
 
 Photographs are only read.  Strips are pictures and stay outside Git.
@@ -31,6 +32,7 @@ from src.ink import darkness                                    # noqa: E402
 from src.pages import PAGE_H, load_rgb                          # noqa: E402
 
 EDGES = ("top", "bottom", "left", "right")
+RING = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))
 RESERVED = {25, 45, 64, 85, 91, 113}                            # test pages of 1929/30: not opened, not measured
 _alnum = lambda t: re.sub(r"[^A-Za-z0-9]", "", t)
 
@@ -63,7 +65,7 @@ def records(ms, root=None):
         return [dict(name=f"p{r['page']:03d}", photo=os.path.join(d, r["photo"]), quad=r["quad"], side=r["side"], rotate180=r["rotate180"],
                      image=os.path.join(root, r["image"]), crop=tuple(r["crop_x"])) for r in man if r["page"] not in RESERVED]
     if ms == "1927":
-        return _notebook("data/ms1927/C", "PB-Vorl1927", root)
+        return _notebook("data/ms1927/N79", "PB-Vorl1927", root)   # the run that holds every page of the edition
     if ms == "1934":
         return _notebook("data/ms1934/run", "PB-Lect34LogKalk", root)
     raise SystemExit(f"unknown manuscript {ms}")
@@ -110,21 +112,30 @@ def threshold(d):
     return t / 255.0
 
 
-def off_paper(ext, ok, m, lo=0.72, area=4000):
-    """Where the extension is not paper: outside the camera frame, or a large region clearly darker than the page."""
+def _level(inner, m, close=True):
+    """A smooth map of the page's own level of a channel, carried outwards over the extension."""
+    q = cv2.resize(inner, None, fx=0.25, fy=0.25, interpolation=cv2.INTER_AREA)
+    if close:
+        q = cv2.morphologyEx(q, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41)))
+    else:
+        q = cv2.medianBlur(q.astype(np.uint8), 41).astype(np.float32)
+    q = cv2.resize(cv2.GaussianBlur(q, (0, 0), 8), (inner.shape[1], inner.shape[0]), interpolation=cv2.INTER_LINEAR)
+    return cv2.copyMakeBorder(q, m, m, m, m, cv2.BORDER_REPLICATE)
+
+
+def off_paper(ext, ok, m, ink=None, lo=0.72, hi=1.15, db=7, area=4000):
+    """Where the extension is not the page's paper: outside the camera frame, or a large region clearly darker,
+    clearly lighter or clearly less yellow than the page (a grey table, a white one, a shadow at the fold)."""
     r = cv2.medianBlur(ext[..., 0], 9).astype(np.float32)
-    inner = r[m:-m, m:-m]
-    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41))
-    bg = cv2.morphologyEx(cv2.resize(inner, None, fx=0.25, fy=0.25, interpolation=cv2.INTER_AREA), cv2.MORPH_CLOSE, k)
-    bg = cv2.resize(cv2.GaussianBlur(bg, (0, 0), 8), (inner.shape[1], inner.shape[0]), interpolation=cv2.INTER_LINEAR)
-    level = cv2.copyMakeBorder(bg, m, m, m, m, cv2.BORDER_REPLICATE)          # the page's paper level, carried outwards
-    dark = ((r < lo * level) | (ok == 0)).astype(np.uint8)
-    n, lab, st, _ = cv2.connectedComponentsWithStats(dark, connectivity=8)
+    yb = cv2.medianBlur(cv2.cvtColor(ext, cv2.COLOR_RGB2LAB)[..., 2], 9).astype(np.float32)
+    lr, lb = _level(r[m:-m, m:-m], m), _level(yb[m:-m, m:-m], m, close=False)
+    other = ((r < lo * lr) | (r > hi * lr) | (yb < lb - db) | (ok == 0)).astype(np.uint8)
+    if ink is not None:                                          # a stroke that reaches the end of the paper is not table
+        other[(cv2.dilate(ink, np.ones((5, 5), np.uint8)) > 0) & (ok > 0)] = 0
+    n, lab, st, _ = cv2.connectedComponentsWithStats(other, connectivity=8)
     keep = np.zeros(n, bool)
     keep[1:] = st[1:, cv2.CC_STAT_AREA] >= area
-    off = keep[lab]
-    off |= ok == 0
-    return off
+    return keep[lab] | (ok == 0)
 
 
 def measure(ext, ok, pw, m, out_h=PAGE_H, lo_frac=0.55):
@@ -133,11 +144,11 @@ def measure(ext, ok, pw, m, out_h=PAGE_H, lo_frac=0.55):
     hi = threshold(d[m:m + out_h, m:m + pw])
     weak = (d > hi * lo_frac).astype(np.uint8)
     n, lab, st, _ = cv2.connectedComponentsWithStats(weak, connectivity=8)
-    off = off_paper(ext, ok, m)
+    off = off_paper(ext, ok, m, weak)
     H, W = weak.shape
     peak = np.zeros(n, np.float32)
     np.maximum.at(peak, lab.ravel(), d.ravel())
-    res = {e: dict(crossing=0, beyond=0, pieces=0, whole=0, box="-") for e in EDGES}
+    res = {e: dict(crossing=0, beyond=0, pieces=0, whole=0, at_end=0, box="-") for e in EDGES}
     lim = dict(top=m, bottom=m + out_h, left=m, right=m + pw)
     for e in EDGES:                                              # how far the paper goes on, in pixels (median over the edge)
         if e in ("top", "bottom"):
@@ -175,7 +186,14 @@ def measure(ext, ok, pw, m, out_h=PAGE_H, lo_frac=0.55):
                 continue
             part = lab[sub] == i
             area = int(part.sum())
-            if area < 40 or (off[sub] & part).sum() > 0.2 * area:
+            if area < 40:
+                continue
+            ys, xs = slice(max(sub[0].start - 6, 0), sub[0].stop + 6), slice(max(sub[1].start - 6, 0), sub[1].stop + 6)
+            around = cv2.dilate((lab[ys, xs] == i).astype(np.uint8), RING) > 0
+            around &= weak[ys, xs] == 0                          # the paper next to the stroke, not the stroke
+            if around.sum() and off[ys, xs][around].mean() > 0.15:
+                if inn >= 5:                                     # along the end of the paper: the edge itself, a shadow,
+                    res[e]["at_end"] += area                     # or a stroke that reaches it; a second queue, no flag
                 continue
             if inn >= 5:
                 res[e]["crossing"] += area; res[e]["pieces"] += 1
@@ -242,14 +260,14 @@ def _photo_job(args):
         for e in EDGES:
             r = res[e]
             rows.append(dict(name=rec["name"], edge=e, kind=kind(rec["side"], e), same=("-" if same is None else f"{same:.4f}"), diff=("-" if diff is None else diff), frame=r["frame"], paper=r["paper"],
-                             pieces=r["pieces"], crossing=r["crossing"], whole=r["whole"], beyond=r["beyond"], box=r["box"]))
-            if strips and r["crossing"] > 0:
+                             pieces=r["pieces"], crossing=r["crossing"], whole=r["whole"], beyond=r["beyond"], at_end=r["at_end"], box=r["box"]))
+            if strips and (r["crossing"] > 0 or r["at_end"] > 0):
                 os.makedirs(strips, exist_ok=True)
                 cv2.imwrite(os.path.join(strips, f"{rec['name']}_{e}.png"), cv2.cvtColor(strip(ext, pw, m, e), cv2.COLOR_RGB2BGR))
     return rows
 
 
-COLS = ["name", "edge", "kind", "same", "diff", "frame", "paper", "pieces", "crossing", "whole", "beyond", "box"]
+COLS = ["name", "edge", "kind", "same", "diff", "frame", "paper", "pieces", "crossing", "whole", "beyond", "at_end", "box"]
 
 
 def cmd_scan(a):
@@ -277,8 +295,9 @@ def summary(rows):
     for k in ("top", "bottom", "outer", "gutter"):
         rs = [r for r in rows if r["kind"] == k]
         fl = [r for r in rs if int(r["crossing"]) > 0]
-        print(f"  {k}: {len(rs)} edges, {len(fl)} with a stroke across the edge, {sum(int(r['whole']) > 0 for r in rs)} with a stroke wholly beyond it on paper; "
-              f"pages {len({r['name'] for r in fl})}")
+        print(f"  {k}: {len(rs)} edges, {len(fl)} with a stroke across the edge (pages {len({r['name'] for r in fl})}); "
+              f"{sum(int(r['crossing']) == 0 and int(r['at_end']) > 0 for r in rs)} more with one along the end of the paper; "
+              f"{sum(int(r['whole']) > 0 for r in rs)} with a stroke wholly beyond the edge on paper")
 
 
 def load(path):

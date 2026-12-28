@@ -1,0 +1,41 @@
+name	edge	kind	label	note
+p014	right	gutter	writing	writing of the left leaf runs across the fold
+p015	left	gutter	writing	writing of the left leaf runs across the fold
+p015	right	outer	writing	the last stroke of a word
+p021	right	outer	number	the page number and its arc
+p022	right	gutter	writing	writing of the left leaf runs across the fold
+p023	left	gutter	writing	writing of the left leaf runs across the fold
+p028	left	outer	writing	a word in the margin
+p029	right	outer	number	the page number and its arc
+p035	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p047	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p048	right	gutter	writing	writing of the left leaf runs across the fold
+p049	left	gutter	writing	writing of the left leaf runs across the fold
+p051	right	outer	number	the page number and its arc
+p054	left	outer	number	the page number and its arc
+p055	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p056	left	outer	number	the page number and its arc
+p061	left	gutter	writing	writing of the left leaf runs across the fold
+p061	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p069	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p072	right	gutter	writing	writing of the left leaf runs across the fold
+p073	left	gutter	writing	writing of the left leaf runs across the fold
+p075	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p080	left	outer	writing	a large bracket
+p083	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p089	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p096	right	gutter	writing	writing of the left leaf runs across the fold
+p097	left	gutter	writing	writing of the left leaf runs across the fold
+p097	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p100	right	gutter	writing	writing of the left leaf runs across the fold
+p101	left	gutter	writing	writing of the left leaf runs across the fold
+p101	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p105	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p117	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p120	left	outer	number	the page number and its arc
+p120	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p121	left	outer	writing	a sign in the margin
+p121	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p123	right	outer	writing	the end of a formula (closing brackets, an index, a letter)
+p124	right	gutter	writing	writing of the left leaf runs across the fold
+p125	left	gutter	writing	writing of the left leaf runs across the fold

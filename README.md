@@ -290,6 +290,14 @@ Working notes with every experiment, dead end and decision are in
   The same stage then ran on the 1934 manuscript, whose text is kept out of this repository: 61 of 61 pages
   accepted, none of 20 planted terms supplied, chrF 0.91 to 0.95 on the four control pages; the English is
   on the machine that made it (`data/ms1934/english/en/`), not here.
+- **28 Dec 2026: the straightened page cuts through writing.**  The other worker found that the page picture
+  of page 28 of 1929/30 ends inside the last line while the photograph has the rest.  An audit of all four
+  edges of every page (`scripts/edge_audit.py`, tables in `annotations/edges/`) finds all 14 edges they had
+  marked by eye, and more at the sides, which nobody had looked at: ends of formulas cut at the right edge,
+  and lines of a left leaf that run across the fold.  Flagged: 70 edges on 54 of 119 pages of 1929/30, 29
+  edges on 27 of 117 page pictures of the 1927 notebook, 59 edges on 45 of 63 of 1934.  Every reading here
+  was made from the cut pages; for the two notebooks, where there is no transcription, the ends of those
+  lines are simply missing.  A pass over the flagged edges is the next step.
 
 ## Ground rules of the edition
 

@@ -19671,3 +19671,49 @@ outer edges of 1929/30 myself and count how many show writing.
 so the same order, 5 to 10 in a hundred bottom edges; fewer at the top, where writing starts lower.
 Gutter: more, since a word that runs across the fold is cut by design, and the other leaf has it.
 *Next, if it holds.*  H89: the strips before a reader, for the four places of 1929/30 the ledgers wait on.
+
+## H88 result: the page stage cuts writing on a third to two thirds of the pages; the audit finds all 14 known edges (28 Dec 2026, 01:11 UTC)
+
+No reader; `scripts/edge_audit.py`, tables `annotations/edges/` (1929/30 and 1927; 1934 local), tests
+`tests/test_edge_audit.py` (6; all 375 pass).
+*1929/30 against their labels* (`compare`, printed).  Flagged: 30 of the 238 top and bottom edges.  Of their
+14 edges with writing: 14 flagged, at places 1 to 20 of the queue by area.  Unsure 1 of 2, tips of strokes 9
+of 18, marks of a sheet behind 2 of 10, edges they did not mark 4 of 194.  **The rule is met** (12 or more
+of 14; no more than 40 flagged).
+*The sides, which nobody had looked at.*  Outer side: 25 of 128 flagged.  I looked at all 25 (a contact
+sheet, local; labels in `ms2930_sides_by_eye.tsv`): 19 show writing cut by the page's edge, 15 of them the
+end of a formula at the right edge (closing brackets, an index, a last letter), one the last stroke of a
+word, three at the left (a bracket, a word and a sign in the margin); 6 are the page number with its arc.
+Gutter: 15 of 110 flagged, all 15 writing of the left leaf that runs across the fold, so that the left page
+lacks the end of a line and the right page has stray ink at its left edge.  In all 70 flagged edges on 54
+of 119 pages.
+*The notebook of 1927* (117 page images, 110 of them published): 29 flagged edges on 27 pages (top 4,
+bottom 8, outer 12, gutter 5), 24 of them on published pages, and 13 more with a stroke along the end of
+the paper.  On the ten development pages: 2 flagged, both writing (a sign after the last word of a line; the
+first stroke of a word), and one in the second queue, which is the paper's own edge.  The other pages I
+have by counts.
+*The manuscript of 1934* (63 pages): 59 flagged edges on 45 pages (top 1, bottom 5, outer 24 of 66, gutter
+29 of 60).  By my eye, on two contact sheets that stay local: outer, 11 line ends cut at the right edge, 10
+times an archive's tab on a sheet behind, 3 numbers of sheets behind; gutter, 15 times the leaf's own
+writing cut by the split and 4 times its page number, 10 times edges and numbers of sheets behind.  Here
+the split is the larger fault: these are loose leaves lying on a stack, and the fold finder puts the cut
+through words and page numbers.
+*Against the expectation.*  1929/30: 14 of 14 and 30 flagged, as expected.  The notebooks, bottom edges: 8
+of 117 and 5 of 63, the 5 to 10 in a hundred expected.  Not expected: that the outer side is cut as often
+as the bottom, and in 1934 far more often; I had only expected the gutter.
+*Departures, declared.*  (1) The first scan of 1927 flagged the bottom of development page 3, where the
+paper ends at the crop and the table is white: my test for "not paper" knew only a table darker than the
+page.  Changed twice before any count was written down: not-paper is now also clearly lighter or clearly
+less yellow than the page, ink is kept out of that mask, and a stroke across the edge with not-paper next
+to it goes to a second queue (`at_end`) instead of the flag.  1929/30 was run again after each change: 14
+of 14 and 30 flagged both times (one page number and two edges without a label moved to the second queue).
+(2) The registered run folder of 1927 had 107 of the page images; the scan uses the run that has all 117.
+*What it means.*  (a) Every reading we have was made from the cut pages.  For 1929/30 the transcription is
+the base text and has the words; what the cut costs there is the last sign of some 34 line pictures the
+recogniser was trained on, and the four places where a ledger asked for a photograph we had.  For the two
+notebooks the machine reading is all there is: the ends of lines at some 24 edges of published pages of
+1927 and at 30 or more of 1934 are not in the page pictures the readers saw.  (b) It is a fault of the
+method, not of this hand: any sheet whose corners are fitted a little inside the paper, any spread split
+by one vertical line.  (c) The audit costs seconds a page and no reader.
+*Not done here.*  The page stage itself is unchanged, so the row frames and every stored reading stay
+valid; the remedy is a pass over the flagged edges (H89), and wide pages for manuscripts read from now on.
