@@ -107,6 +107,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [c0596ba9](https://github.com/JUrban/gb1/commit/c0596ba9).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[When a parenthesis confirms a word](96-marks/README.md) · On 6.08 both sets confirm *zwei* on one mark and *wie* on another. Among 176 short words, unrestricted search fixes 17 and breaks 30. An exploratory size check with agreement fixes eight and breaks two.
+
 [What else can repeat on two lines?](95-position/README.md) · Of 91 same-word controls, 12 had a longer tail later and 11 a shorter one. At 89.18 a likely comma reproduces a convincing contrast that disappears when the upper mark is used.
 
 [The A and B outlines on 108.13–14](94-dinge/README.md) · The two B endings grouped with the lone indexed *Dingen* before the addresses were shown. Both A endings are shorter. Keep the contrast for review. The broader right-edge test barely beats the left.

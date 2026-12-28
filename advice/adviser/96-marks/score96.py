@@ -65,7 +65,7 @@ def blind(x, y):
     return dict(largest=large, free=free, agreed=agreed, a=first, b=second), both
 
 
-def challenge(propose, judge, templates, truth):
+def challenge(propose, judge, templates, truth, fixed=None):
     # Pick the foil entirely from the proposal gallery.
     similarity = (templates @ templates[truth]).round(12)
     similarity[truth] = -np.inf
@@ -73,7 +73,7 @@ def challenge(propose, judge, templates, truth):
     p, j = propose.round(12), judge.round(12)
     out = {}
     for label, idea in [("true", truth), ("foil", rival)]:
-        component = int(p[:, idea].argmax())
+        component = int(p[:, idea].argmax()) if fixed is None else fixed
         out[label] = dict(
             component=component,
             before=int(j[0].argmax()) == idea,
