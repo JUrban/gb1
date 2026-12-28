@@ -21690,3 +21690,32 @@ refused.  The one caution that the key supports is the boundary: where readers p
 the longer typing can be the next thing taken in (two doubles of fifteen runs in H100; the three keyed
 places of 1927 where the draft has the shorter).  So the stage's order stays: argument, ink at the end in
 question, the doubles check, and the mark stays on what is printed second.
+
+## H102 registered: the end disputes of the 1929/30 gap rows against the third blind typing; no reader (28 Dec 2026, 23:11 UTC)
+
+*Baseline, printed before this entry* (`data/gaps2930/G3/third_readings.json`, reserved test pages left
+out): 135 doubtful formulas of the untranscribed rows went before the third blind formula reader; 18 had
+no second typing to compare; of the rest the collator and the second reader differ only at an end at 34
+(33 long, 1 short), in a sign at 29, in the form of typing alone at 54.  Today the chain prints the
+collator's formula plain where the third typing is the collator's symbol for symbol, and otherwise the
+collator's as doubtful, also where the third has the second reader's.
+
+*Count* (sums; these are untranscribed rows with no key, so the third typing is a third opinion, of the
+second reader's make, typed at a given mark):
+1. at the 34 end disputes: who typed the longer, the collator or the second reader; the third typing has
+   the longer, the shorter, neither (nearer which) or none;
+2. the same for the second look of 26 Dec (Opus, at marks) where it reached the row;
+3. of the places where the third typing is the longer one and the collator's is the shorter: how many are
+   printed as doubtful today, and does the longer one's extra run stand in the text already (`extra_runs`).
+*Expectation.*  The third typing has the longer at 70 % or more of the places where it has one of the two
+(H101: 11 of 11 against a key).  The second reader is the longer more often than the collator.
+*Rule.*  A place where (a) the two typings differ only at an end, (b) the collator's is the shorter, (c)
+the third blind typing is the second reader's symbol for symbol, and (d) the extra run does not stand in
+the text already, has two blind readers of three for the longer typing and H101's keyed tendency behind
+it: **the longer is printed, as doubtful**, both stay listed.  This is applied only if the count in 1 comes
+out at 70 % or more; otherwise nothing changes.  Places where the third has the shorter, neither or none
+stay as they are.  Nothing is printed plain by this rule and no reserved page is touched or looked at.
+*Limits known beforehand.*  The third reader is of the second reader's make: agreement of the two may be
+a habit of the make.  The second look of Opus (2), where it exists, says whether the other make types the
+same; I report it and, if it has the shorter at a place the rule would change, that place stays.
+Cost: none.
