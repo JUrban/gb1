@@ -1,0 +1,73 @@
+{
+  "h94": {
+    "all": [
+      2,
+      0,
+      3
+    ],
+    "first": [
+      1,
+      0,
+      1
+    ],
+    "n": 5,
+    "pages": 2,
+    "second": [
+      1,
+      0,
+      2
+    ],
+    "tie": [
+      0,
+      0,
+      0
+    ]
+  },
+  "h94_cleared": 2,
+  "h94_contains_first": {
+    "all": [
+      2,
+      0,
+      1
+    ],
+    "first": [
+      1,
+      0,
+      0
+    ],
+    "n": 3,
+    "pages": 2,
+    "second": [
+      1,
+      0,
+      1
+    ],
+    "tie": [
+      0,
+      0,
+      0
+    ]
+  },
+  "in_h92": 10,
+  "kinds": {
+    "ends": 10
+  },
+  "long": 9,
+  "longer_first": 8,
+  "replay": {
+    "at_least_one_insert": 9,
+    "both_replayable": 340,
+    "different_at_mark": 10,
+    "extra_second": 8,
+    "first_long_at_mark": 9,
+    "leaves": 54,
+    "leaves_with_match": 6,
+    "one_against_many": 15,
+    "one_standalone_mark": 536,
+    "reverse_equal": 0,
+    "rows": 1366,
+    "same_prompt_row": 1366,
+    "same_stream": 10,
+    "unpaired_first": 2
+  }
+}

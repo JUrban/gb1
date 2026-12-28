@@ -1,0 +1,123 @@
+{
+  "all": {
+    "all_60": 14,
+    "anchored": 12,
+    "available": 45,
+    "forward": 14,
+    "forward_and_whole_row": 13,
+    "missing_either": 1,
+    "missing_long": 0,
+    "missing_short": 1,
+    "multiple": 0,
+    "n": 46,
+    "physical_rows": 45,
+    "repeated_candidate": 0,
+    "reverse": 1,
+    "reverse_row_equal": 0,
+    "row_equal": 15,
+    "same_edit": 2,
+    "unique": 14
+  },
+  "confirmed": {
+    "all_60": 5,
+    "anchored": 5,
+    "available": 14,
+    "forward": 5,
+    "forward_and_whole_row": 5,
+    "missing_either": 1,
+    "missing_long": 0,
+    "missing_short": 1,
+    "multiple": 0,
+    "n": 15,
+    "physical_rows": 15,
+    "repeated_candidate": 0,
+    "reverse": 1,
+    "reverse_row_equal": 0,
+    "row_equal": 6,
+    "same_edit": 0,
+    "unique": 5
+  },
+  "first_longer": {
+    "all_60": 9,
+    "anchored": 9,
+    "available": 24,
+    "forward": 9,
+    "forward_and_whole_row": 8,
+    "missing_either": 1,
+    "missing_long": 0,
+    "missing_short": 1,
+    "multiple": 0,
+    "n": 25,
+    "physical_rows": 25,
+    "repeated_candidate": 0,
+    "reverse": 1,
+    "reverse_row_equal": 0,
+    "row_equal": 9,
+    "same_edit": 0,
+    "unique": 9
+  },
+  "second_longer": {
+    "all_60": 5,
+    "anchored": 3,
+    "available": 21,
+    "forward": 5,
+    "forward_and_whole_row": 5,
+    "multiple": 0,
+    "n": 21,
+    "physical_rows": 21,
+    "repeated_candidate": 0,
+    "reverse": 0,
+    "reverse_row_equal": 0,
+    "row_equal": 6,
+    "same_edit": 2,
+    "unique": 5
+  },
+  "split": {
+    "all": [
+      2,
+      0,
+      3
+    ],
+    "first": [
+      1,
+      0,
+      1
+    ],
+    "n": 5,
+    "pages": 2,
+    "second": [
+      1,
+      0,
+      2
+    ],
+    "tie": [
+      0,
+      0,
+      0
+    ]
+  },
+  "split_contains_first": {
+    "all": [
+      2,
+      0,
+      1
+    ],
+    "first": [
+      1,
+      0,
+      0
+    ],
+    "n": 3,
+    "pages": 2,
+    "second": [
+      1,
+      0,
+      1
+    ],
+    "tie": [
+      0,
+      0,
+      0
+    ]
+  }
+}
