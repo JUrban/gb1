@@ -1,0 +1,16 @@
+n	longer	extra_ink	role	one_formula	reason
+2	A	yes	part	long	The capital starts the predicate with the indicated arguments.
+3	A	yes	prose	short	Tall outer close after dot has its mate to the left of intervening shorthand. Keep it outside the underlined predicate.
+5	A	yes	part	long	The small low x has epsilon immediately before it as in the parallel group.
+6	A	yes	another	short	Second epsilon expression after the divider is clear. Keep both expressions separately, especially the final brace. Divider could be a frame stroke.
+8	A	yes	unclear	short	I see a second much taller close. Weak lean to an outer delimiter after the predicate. Cannot see its opener in this band.
+12	A	yes	another	short	Two distinct implications separated by comma. Retain both once. Repeated middle term on either side of comma is real.
+13	B	yes	another	short	Dot and space then another implication and separate underlined conclusion. Retain all once.
+14	A	no	absent	short	The mark on the left is cursive, lacks the clear shaft and head of the arrows on the right.
+16	B	yes	above_linked	long	One two-line implication. Brace, aligned starts, parallel terms, leading arrow on lower line and final point tie rows together. Do not repeat the top.
+17	A	no	absent	short	Open space where leading dots would be.
+19	B	yes	label	short	The a) is a list marker after colon, with a second item farther right. Preserve it as a label.
+20	A	mixed	unclear	unresolved	Large fork like brace at left. No convincing final dot after the stack. I cannot assign the fork to this stack alone.
+31	B	yes	part	long	Solid multiplication point before second factor aligned like the one before the last factor.
+32	A	uncertain	unclear	unresolved	First small speck present roughly under the solid dot above. Cannot tell a separate multiplication sign from the first point of the dashed continuation itself.
+37	B	yes	unclear	unresolved	Arrow tucked under cancelled antecedent in the right column. It could lead to the group, but lexical status after cancellation unclear. Neither option refers to the highlighted left region.
