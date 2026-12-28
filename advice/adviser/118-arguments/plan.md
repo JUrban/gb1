@@ -41,3 +41,18 @@ not a blind reading.
   **at any position** in the same material. These are tests of
   conditional predictability at supplied positions. No automatic
   correction and no claim that agreeing readers are a transcription.
+
+## Before counting or viewing the photograph
+
+The [predictor](predict118.py) ran with output SHA-256
+`305c3784ae285329b28e799e00bd1bd3f73be12e71d0874c8b2cddb86aeaf788`
+including final newline. Mask position is supplied, as is the knowledge
+that it is a Latin lowercase letter. Only the first mask per formula
+is in the main analysis. Other masks use the remaining slots on both
+sides as a stress test. Compare unanimous and plurality votes on
+all lowercase letters to the right. For mode on other photos use
+the first argument of all slot-bearing formulas, allowing a pass on
+a tie. Separately rotate the retained unanimous predictions over all
+other-photo retained cases, giving each recipient equal weight. Group
+facing pages for 1929/30 by integer division by two. All outputs with
+individual guesses stay local.
