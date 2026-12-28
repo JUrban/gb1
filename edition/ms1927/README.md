@@ -230,9 +230,9 @@ the draft has the first reader's formula at 25 of the 31 places where the second
 second reader's at none, and the first reader's letter at 34 of 35 letters typed in two alphabets
 ([`annotations/ms1927/keyed_h95`](../../annotations/ms1927/keyed_h95/README.md)).  By a rule fixed
 beforehand, a second reading that differs only in the alphabet of letters no longer marks a formula.
-**47 long formulas are now printed as doubtful after two readings** (36 where the two differ and
-nothing settled it: 18 in where the formula ends, 17 in a sign, 1 in both ends and alphabet; 11 where the
-second reader typed none).  Until the evening of 28 Dec 2026 they were 68.  (First the six rows of one
+**54 long formulas are now printed as doubtful after two readings** (43 where the two differ and
+nothing settled it: 19 in where the formula ends, 17 in a sign, 6 in the alphabet of one name, 1 in both
+ends and alphabet; 11 where the second reader typed none).  Until the evening of 28 Dec 2026 they were 68.  (First the six rows of one
 name: one reader types it as a group of German letters, the other in Latin letters, and the comparison had
 taken the group apart wrongly and counted a sign difference; found by the other worker,
 `advice/adviser/117-signs`.)  Then the 23 places that differ in a sign and those six rows went before **a
@@ -254,7 +254,13 @@ typing was the one in the ink at 23 of 25 places decided**: these readers leave 
 any; eight of the fifteen runs the first reader had left off stand at the edge of a row.  Two longer
 readings were not printed because their extra run already stands in the text as the next formula.  No key
 reaches these places (the draft pairs with one, and agrees with the reader there), the reader is of the
-first reader's make, and no reader of another make has looked yet.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
+first reader's make.  **A reader of the other make (`claude-sonnet-5-6`) then looked at the 35 places
+the two rounds had decided**, in the same way, with controls of its own and without any trace of the first
+answers ([`annotations/ms1927/arbiter_ink_h103`](../../annotations/ms1927/arbiter_ink_h103/README.md);
+notebook H103): it confirmed 26, left 2 undecided and chose the other typing at 7, and those seven are
+doubtful again.  At a sign and at an end the two makes agree at 26 of the 27 places both decided.  At the
+alphabet of the one name on six rows they differ on every row, each seeing the letter its own make had
+typed: that letter is open, and the pages say so.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
 1929/30 manuscript; on the keyed blocks of this notebook the draft has the marked long formula at 9 of 12
 and the unmarked one at 37 of 48, so the mark told little apart here.  For the places that
 differ in a sign there is no key.

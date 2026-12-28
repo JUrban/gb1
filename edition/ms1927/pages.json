@@ -2247,10 +2247,10 @@
    "by": "claude-sonnet-5-6",
    "compared": 18,
    "same": 7,
-   "doubtful": 1,
+   "doubtful": 2,
    "plain_by_the_rule_on_letter_style": 1,
-   "first_reading_found_in_the_ink": 2,
-   "settled_by_third_look": 10
+   "first_reading_found_in_the_ink": 1,
+   "settled_by_third_look": 9
   }
  },
  {
@@ -2544,8 +2544,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 20,
    "same": 14,
-   "doubtful": 0,
-   "first_reading_found_in_the_ink": 6
+   "doubtful": 6
   }
  },
  {

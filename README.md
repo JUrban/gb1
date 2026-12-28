@@ -347,6 +347,16 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026, late: the other make checks the decisions** (H103,
+  [`annotations/ms1927/arbiter_ink_h103`](annotations/ms1927/arbiter_ink_h103/README.md)).  A Sonnet reader
+  got the 35 places that the Opus reader of H99 and H100 had decided, in the same way, with fresh controls
+  (19 of 20, the one miss a control built wrongly) and no trace of the first answers.  **26 confirmed, 2
+  undecided, 7 contradicted and taken back.**  At a sign and at an end the two makes agree at 26 of 27.
+  At the alphabet of one name on six rows they differ on every row, each seeing the letter its own make had
+  typed; H99 had printed those rows plain, and they are doubtful again.  Two keyless counts stand beside it
+  (H101, H102): against the 1929/30 transcription blind readers stop short at a formula's end and never
+  type past the ink (0 in 381 formulas), and a majority among typings is no evidence at an end.  Open long
+  formula disputes 36 → 43; doubt marks on formulas 152 → 159.  260,550 tokens of Sonnet.
 - **28 Dec 2026, night: where does a formula end?** (H100,
   [`annotations/ms1927/arbiter_ink_h100`](annotations/ms1927/arbiter_ink_h100/README.md)).  The stage of H99
   on the 28 long formulas of the 1927 notebook whose two typings differ only at an end, with what H99 taught:
@@ -358,7 +368,7 @@ Working notes with every experiment, dead end and decision are in
   not printed because their extra run already stands in the text as the next formula (a check by program,
   added after scoring, on the cautious side).  Open long formula disputes 45 → 36; doubt marks on formulas
   in the text 161 → 152.  Limits: the controls test ink that is absent, not ink that belongs to something
-  else; one keyed place (it agrees); one make of reader.  226,942 tokens.
+  else; one keyed place (it agrees).  Checked by the other make in H103 (above): 16 of 17 decisions confirmed.  226,942 tokens.
 - **28 Dec 2026, evening: the argument and the ink together, on the formula disputes of the 1927 notebook**
   (H99, [`annotations/ms1927/arbiter_ink_h99`](annotations/ms1927/arbiter_ink_h99/README.md)).  The 29 long
   formulas whose two typings differ in a sign (23) or in the alphabet of one name (6 rows) went before one
@@ -373,7 +383,7 @@ Working notes with every experiment, dead end and decision are in
   the argument's part is to say where to look.  Open long formula disputes 57 → 45 (26 of them only about
   where the formula ends, not asked yet); doubt marks on formulas in the text 172 → 161.  Limits: no key
   reaches these places, the reader is of the first reader's make, the second sitting never answered
-  `either` and made the one real control fault, and no reader of another make has looked.  257,777 tokens.
+  `either` and made the one real control fault.  Checked by the other make in H103 (above): 10 of the 12 sign decisions confirmed, 2 undecided; the six rows of the one name taken back.  257,777 tokens.
 - **28 Dec 2026, later: a defect of the formula comparison, found by the other worker, repaired** (H98,
   `src/formulas.py`; their note `advice/adviser/117-signs`).  A name in German letters typed as one group
   (`\mathfrak{Eind}`) was taken apart into invented signs, so it never matched the same name typed letter by

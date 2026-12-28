@@ -1,0 +1,325 @@
+{
+ "round": "H103",
+ "model": "claude-sonnet-5-6",
+ "reader": "sonnet",
+ "counting": [
+  "sonnet"
+ ],
+ "places": [
+  {
+   "name": "p045_l05_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 95,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p045_l06_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 90,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p047_l21_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 80,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p050_l20_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 97,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p054_l22_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 88,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p078_l24_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 85,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p079_l03_f2",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 75,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p085_l22_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 93,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p089_l04_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "either",
+   "certainty": 40,
+   "status": "stands",
+   "why": "for a reader of another make the photograph does not decide"
+  },
+  {
+   "name": "p093_l02_f2",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 75,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p093_l08_f2",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 75,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p093_l12_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 72,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p093_l14_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 75,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p093_l15_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 72,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p093_l16_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 85,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p095_l11_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 93,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p096_l04_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "first",
+   "now": "either",
+   "certainty": 40,
+   "status": "stands",
+   "why": "for a reader of another make the photograph does not decide"
+  },
+  {
+   "name": "p112_l04_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h99/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 72,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p053_l25_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 92,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p063_l25_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 85,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p080_l15_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 96,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p081_l23_f2",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 92,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p085_l03_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "second",
+   "certainty": 82,
+   "status": "taken back",
+   "why": "a reader of another make chose the second reading"
+  },
+  {
+   "name": "p089_l11_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 65,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p094_l09_f2",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 95,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p101_l17_f3",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 93,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p101_l27_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 92,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p112_l21_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 95,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p116_l06_f2",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 92,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p116_l10_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 90,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p116_l13_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 91,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p116_l14_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 96,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p116_l24_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 91,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p117_l20_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "first",
+   "now": "first",
+   "certainty": 95,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  },
+  {
+   "name": "p117_l24_f1",
+   "outcome": "annotations/ms1927/arbiter_ink_h100/outcome.json",
+   "earlier": "second",
+   "now": "second",
+   "certainty": 90,
+   "status": "confirmed",
+   "why": "a reader of another make chose the same typing"
+  }
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "applied_to_the_edition": false,
+ "ink": true,
+ "readers": {
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "answers": 55,
+   "of": 55,
+   "sittings": {
+    "sonnet_1": {
+     "answers": 31,
+     "of": 31,
+     "made_controls": 7,
+     "made_decided": 7,
+     "made_right": 7,
+     "neither_controls": 3,
+     "neither_chose_one": 1,
+     "places": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "counts": true
+    },
+    "sonnet_2": {
+     "answers": 24,
+     "of": 24,
+     "made_controls": 9,
+     "made_decided": 9,
+     "made_right": 9,
+     "neither_controls": 1,
+     "neither_chose_one": 0,
+     "places": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ],
+     "counts": true
+    }
+   },
+   "made_controls": 16,
+   "made_decided": 16,
+   "made_right": 16,
+   "made_either": 0,
+   "made_neither": 0,
+   "third_controls": 0,
+   "third_decided": 0,
+   "third_right": 0,
+   "third_either": 0,
+   "third_neither": 0,
+   "near": [
+    6,
+    6,
+    6
+   ],
+   "ends": [
+    6,
+    6,
+    6
+   ],
+   "other": [
+    2,
+    2,
+    2
+   ],
+   "neither_controls": 4,
+   "neither_chose_one": 1,
+   "neither_said_neither": 3,
+   "wrong_controls": [],
+   "style": [
+    2,
+    2,
+    2
+   ],
+   "style_true_german": [
+    1,
+    1
+   ],
+   "style_true_latin": [
+    1,
+    1
+   ],
+   "ends_rule": {
+    "longer": 0,
+    "shorter": 0,
+    "longer_controls": 3,
+    "shorter_controls": 3
+   }
+  }
+ },
+ "counting": [
+  "sonnet"
+ ],
+ "places": [
+  {
+   "name": "p045_l05_f1",
+   "id": 1,
+   "page": 45,
+   "pname": "IMG_1112_R",
+   "pg": "IMG_1112_R",
+   "row": 5,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{A} \\quad \\mathfrak{A} \\to \\mathfrak{B}}{\\mathfrak{B}}$",
+   "second": "$\\frac{\\begin{matrix} \\mathfrak{A} \\\\ \\mathfrak{A} \\to \\mathfrak{B} \\end{matrix}}{\\mathfrak{B}}$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "95",
+     "formula": "-",
+     "reason": "two stacked premises above the rule: a separate first letter at y~800-850 x1780-1870, then the implication at y~850"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p045_l06_f1",
+   "id": 2,
+   "page": 45,
+   "pname": "IMG_1112_R",
+   "pg": "IMG_1112_R",
+   "row": 6,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{B} \\to \\mathfrak{C}}{\\mathfrak{C}}$",
+   "second": "$\\frac{\\begin{matrix} \\mathfrak{B} \\\\ \\mathfrak{B} \\to \\mathfrak{C} \\end{matrix}}{\\mathfrak{C}}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "only the implication stands over this rule (y~980); the letter above it at y~920 is the conclusion under the rule of the fraction above"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p047_l21_f1",
+   "id": 3,
+   "page": 47,
+   "pname": "IMG_1113_R",
+   "pg": "IMG_1115_R",
+   "row": 21,
+   "ord": 1,
+   "sub": "long",
+   "first": "$P(1) \\& (x)(y)(P(x) \\& Seq(x,y) \\to P(y)) \\to (x)P(x)$",
+   "second": "$P(1) \\& (x)(y)(P(x) \\& {\\it Seq}(x,y) \\to P(y)) \\to (x) P(x$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "closing bracket of the last argument is there at x~2220; the Seq style is only typing"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p050_l20_f1",
+   "id": 4,
+   "page": 50,
+   "pname": "IMG_1115_L",
+   "pg": "IMG_1115_L",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$V(x,y): (ER)(P(R) \\& S(R) \\& R(x,y))$",
+   "second": "$V(x,y): (ER)(P(R) \\& R(x,y))$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "97",
+     "formula": "-",
+     "reason": "extra conjunct written below the row (y~2640, x1200-1450) and led in by a caret after the first conjunct"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p053_l25_f1",
+   "id": 5,
+   "page": 53,
+   "pname": "IMG_1116_R",
+   "pg": "IMG_1116_R",
+   "row": 25,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\varepsilon_x((y)\\overline{El}(y,x)) \\mid \\varepsilon_y(z)\\{El(z,y) \\rightleftarrows (u)(El(u,z) \\to El(u,x))\\}$",
+   "second": "$\\varepsilon_x ((y) \\overline{El} (y,x))$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "92",
+     "formula": "-",
+     "reason": "after the first term a slash at x~1330 and the whole second term up to the closing brace at x~2350"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p054_l22_f1",
+   "id": 7,
+   "page": 54,
+   "pname": "IMG_1117_L",
+   "pg": "IMG_1117_L",
+   "row": 22,
+   "ord": 1,
+   "sub": "long",
+   "first": "$a_1 \\dots a_m \\quad b_1 \\dots b_n \\quad \\vdots \\quad k_1 \\dots k_s$",
+   "second": "$\\begin{matrix} a_1 \\dots a_m \\\\ b_1 \\dots b_n \\\\ \\vdots \\\\ k_1 \\dots k_s \\end{matrix}$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "stacked rows with vertical dots, x1850-2130 y2500-2660"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p063_l25_f1",
+   "id": 9,
+   "page": 63,
+   "pname": "IMG_1123_L",
+   "pg": "IMG_1123_L",
+   "row": 25,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{B}(a, b))$",
+   "second": "$\\mathfrak{B}(a,b)$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "85",
+     "formula": "-",
+     "reason": "a second large closing bracket stands at x~885-930 after the first one"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p078_l24_f1",
+   "id": 12,
+   "page": 78,
+   "pname": "IMG_1131_R",
+   "pg": "IMG_1131_R",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\overline{(a)} Aa \\to (Ea)\\overline{Aa}$",
+   "second": "$\\overline{(a)} Aa \\to (Ea) \\overline{A} a$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "85",
+     "formula": "-",
+     "reason": "bar (x1083-1180) is centred on the top of the A ascender, as the writer usually sets a bar over A"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p079_l03_f2",
+   "id": 13,
+   "page": 79,
+   "pname": "IMG_1132_S",
+   "pg": "IMG_1132_S",
+   "row": 3,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\overline{(Ea)} \\overline{A} a \\to (a) A a$",
+   "second": "$\\to Ab$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "75",
+     "formula": "-",
+     "reason": "small arrow and Ab written below the row (x800-950, y~450-500); the right side that A types is only in the struck line"
+    }
+   },
+   "decision": "as it was",
+   "why": "the reader found the second reading in the ink, with certainty under 80"
+  },
+  {
+   "name": "p080_l15_f1",
+   "id": 17,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 15,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{A} \\to \\mathfrak{B} 0$",
+   "second": "$\\mathfrak{A} \\to \\mathfrak{B} 0, \\mathfrak{B} 0 \\to (Ea) \\mathfrak{B} a$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "96",
+     "formula": "-",
+     "reason": "both implications stand on the row, x450-1650"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p081_l23_f2",
+   "id": 19,
+   "page": 81,
+   "pname": "IMG_1133_R",
+   "pg": "IMG_1133_R",
+   "row": 23,
+   "ord": 2,
+   "sub": "long",
+   "first": "$A b \\to A \\varepsilon_a A a$",
+   "second": "$\\underline{Ab \\to A \\varepsilon_a Aa}$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "92",
+     "formula": "-",
+     "reason": "a horizontal rule under the formula at y~2315, x1500-2150"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p085_l03_f1",
+   "id": 20,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 3,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to (Ab \\to Ab')$",
+   "second": "$(a) (A a \\to A a') \\to (A b \\to A b')$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "the premise line with the quantifier stands inside the brace directly above the arrow line (y~450-500)"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p085_l22_f1",
+   "id": 22,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 22,
+   "ord": 1,
+   "sub": "long",
+   "first": "$a \\neq 0 \\to a = (\\delta a)'$",
+   "second": "$\\varepsilon_a A a = b' \\to \\overline{A} b$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "93",
+     "formula": "-",
+     "reason": "row l22 has the inequality implication (x1400-1950); the epsilon formula belongs to the row above"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p089_l04_f1",
+   "id": 23,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(\\mathfrak{a}')$",
+   "second": "$\\delta(n')$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "letter has two peaks and no closed bowl, which favours n over German a; Latin or German n cannot be settled"
+    }
+   },
+   "decision": "as it was",
+   "why": "the photograph does not decide"
+  },
+  {
+   "name": "p089_l11_f1",
+   "id": 24,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 11,
+   "ord": 1,
+   "sub": "long",
+   "first": "$1 = 0', 2 = 0''$",
+   "second": "$a) 1 = 0', 2 = 0''$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "65",
+     "formula": "-",
+     "reason": "a) stands in the ink before 1=0' (x~590-680); it is the list label, which the text also has"
+    }
+   },
+   "decision": "as it was",
+   "why": "the reader found the second reading in the ink, with certainty under 80"
+  },
+  {
+   "name": "p093_l02_f2",
+   "id": 26,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 2,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol} \\mathfrak{A}$",
+   "second": "$Sol \\mathfrak{A}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "75",
+     "formula": "-",
+     "reason": "Latin script S, unlike his German S; the blotted word is rewritten above"
+    }
+   },
+   "decision": "as it was",
+   "why": "one name on several rows: the reader did not choose the true alphabet at enough of the alphabet controls"
+  },
+  {
+   "name": "p093_l08_f2",
+   "id": 27,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 8,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol} \\mathfrak{B}$",
+   "second": "$Sol \\mathfrak{B}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "75",
+     "formula": "-",
+     "reason": "S is Latin script (overwritten), not the German S shape of notation N2 and N9"
+    }
+   },
+   "decision": "as it was",
+   "why": "one name on several rows: the reader did not choose the true alphabet at enough of the alphabet controls"
+  },
+  {
+   "name": "p093_l12_f1",
+   "id": 28,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 12,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol} \\mathfrak{A}$",
+   "second": "$Sol \\mathfrak{A}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "72",
+     "formula": "-",
+     "reason": "Latin script S with a hooked head, not the German S shape"
+    }
+   },
+   "decision": "as it was",
+   "why": "one name on several rows: the reader did not choose the true alphabet at enough of the alphabet controls"
+  },
+  {
+   "name": "p093_l14_f1",
+   "id": 29,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 14,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol}_b \\mathfrak{B} a,b$",
+   "second": "$Sol_b \\mathfrak{B} a, b$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "75",
+     "formula": "-",
+     "reason": "Latin script S, not the German S shape"
+    }
+   },
+   "decision": "as it was",
+   "why": "one name on several rows: the reader did not choose the true alphabet at enough of the alphabet controls"
+  },
+  {
+   "name": "p093_l15_f1",
+   "id": 30,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 15,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol}_a \\mathfrak{A} a, \\varepsilon_b (\\mathfrak{B} a,b)$",
+   "second": "$Sol_a \\mathfrak{A} a, \\varepsilon_b (\\mathfrak{B} a, b)$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "72",
+     "formula": "-",
+     "reason": "Latin script S (overwritten head), not the German S shape"
+    }
+   },
+   "decision": "as it was",
+   "why": "one name on several rows: the reader did not choose the true alphabet at enough of the alphabet controls"
+  },
+  {
+   "name": "p093_l16_f1",
+   "id": 31,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 16,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol}_a \\mathfrak{A} (a,c)$",
+   "second": "$Sol_a \\mathfrak{A}(a, c)$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "85",
+     "formula": "-",
+     "reason": "plain looped Latin script S (x~780-850)"
+    }
+   },
+   "decision": "as it was",
+   "why": "one name on several rows: the reader did not choose the true alphabet at enough of the alphabet controls"
+  },
+  {
+   "name": "p094_l09_f2",
+   "id": 32,
+   "page": 94,
+   "pname": "IMG_1141_L",
+   "pg": "IMG_1141_L",
+   "row": 9,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\underline{\\mathfrak{B}a \\to (\\mathfrak{A}a \\to \\mathfrak{A}a \\& \\mathfrak{B}a)}$",
+   "second": "$\\mathfrak{B} a$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "95",
+     "formula": "-",
+     "reason": "the ink on the row (x 560-1480) is the whole underlined implication with its outer bracket, not only the short first term; line under it at y 1170-1210"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p095_l11_f1",
+   "id": 36,
+   "page": 95,
+   "pname": "IMG_1141_R",
+   "pg": "IMG_1141_R",
+   "row": 11,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(Eb)(\\mathfrak{A}b \\& (\\mathfrak{K}b, a \\to \\mathfrak{K}b, a'))$",
+   "second": "$(Eb)(\\mathfrak{A}b \\& \\underbrace{(\\mathfrak{K}b,a \\to \\mathfrak{K}b,a')})$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "93",
+     "formula": "-",
+     "reason": "horizontal curly brace under the inner bracket at x 1690-2085, y 1385-1420"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p096_l04_f1",
+   "id": 37,
+   "page": 96,
+   "pname": "IMG_1142_S",
+   "pg": "IMG_1142_S",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(Ea)(Eb)(\\mathfrak{A} (a,u) \\& \\mathfrak{A} (b,v) \\& (u=v \\to (Aa \\to Ab)))$",
+   "second": "$(Ea)(Eb)(\\mathfrak{A}(a,u) \\& \\mathfrak{A}b,v) \\& (u=v \\to (Aa \\to Ab)))$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "bracket before the second b (x 1320-1420): the b stem is heavy and may hold an overwritten bracket, but no separate bracket as before (a; closing bracket after v is there; argument prefers B"
+    }
+   },
+   "decision": "as it was",
+   "why": "the photograph does not decide"
+  },
+  {
+   "name": "p101_l17_f3",
+   "id": 40,
+   "page": 101,
+   "pname": "IMG_1145_R",
+   "pg": "IMG_1145_R",
+   "row": 17,
+   "ord": 3,
+   "sub": "long",
+   "first": "$\\underbrace{\\varphi(a, 0, \\mathfrak{a}, 0)}_{\\mathfrak{g}_0(a)}$",
+   "second": "$\\varphi(a, 0, \\mathfrak{a}, 0)$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "93",
+     "formula": "-",
+     "reason": "brace under the function term and the label written below it (x 1450-1900, y 1760-1840)"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p101_l27_f1",
+   "id": 41,
+   "page": 101,
+   "pname": "IMG_1145_R",
+   "pg": "IMG_1145_R",
+   "row": 27,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{g}_{f,n}(0) = f(0) \\quad \\mathfrak{g}_{f,n}(n') = \\mathfrak{b}(f(n), n) = \\mathfrak{b}(\\mathfrak{g}_{f,n}(n), n)$",
+   "second": "$g_{f, n}(0) = f(0)$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "92",
+     "formula": "-",
+     "reason": "the row continues with the second equation chain across x 960-2200, all present and as typed"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p112_l04_f1",
+   "id": 42,
+   "page": 112,
+   "pname": "IMG_1130_L",
+   "pg": "IMG_1130_L",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{S} \\quad \\mathfrak{S} \\to \\mathfrak{T}}{\\mathfrak{T}}$",
+   "second": "$\\frac{\\begin{array}{c} \\mathfrak{S} \\\\ \\mathfrak{S} \\to \\mathfrak{T} \\end{array}}{\\mathfrak{T}}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "72",
+     "formula": "-",
+     "reason": "ink stacks the first premise (x 1590-1660, y 420-490) above the implication, two-line numerator"
+    }
+   },
+   "decision": "as it was",
+   "why": "the reader found the second reading in the ink, with certainty under 80"
+  },
+  {
+   "name": "p112_l21_f1",
+   "id": 44,
+   "page": 112,
+   "pname": "IMG_1130_L",
+   "pg": "IMG_1130_L",
+   "row": 21,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to (B \\to A)$",
+   "second": "$A \\to (B \\to A)$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "95",
+     "formula": "-",
+     "reason": "first letter before the arrow is present (x 310-400, y 2440-2490), overwritten but there"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p116_l06_f2",
+   "id": 47,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 6,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\delta(a,0)=a, \\delta(a,b')=\\delta\\delta(a,b)$",
+   "second": "$\\delta(a,b') = \\delta \\delta(a,b)$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "92",
+     "formula": "-",
+     "reason": "the second equation delta(a,0)=a is on the row (x 1740-2100), joined by a transposition loop that puts it first"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p116_l10_f1",
+   "id": 48,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 10,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a,b)\\neq 0\\to a=b+\\delta(a,b)$",
+   "second": "$\\underline{\\delta(a,b) \\neq 0 \\to a = b + \\delta(a,b)}$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "line drawn under the whole formula at y 1290-1300"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p116_l13_f1",
+   "id": 49,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 13,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a+c,b+c)=\\delta(a,b)$",
+   "second": "$\\underline{\\delta(a+c,b+c) = \\delta(a,b)}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "91",
+     "formula": "-",
+     "reason": "line drawn under the formula at y 1535-1550"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p116_l14_f1",
+   "id": 50,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 14,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a+b,b)=a, \\delta(a,a)=0 \\quad (a<b\\to a\\neq b)$",
+   "second": "$\\delta(a+b,b) = a$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "96",
+     "formula": "-",
+     "reason": "the further equation and bracketed implication are on the row (x 1090-2200)"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p116_l24_f1",
+   "id": 52,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a<b \\vee b<a \\vee a=b)$",
+   "second": "$\\underline{(a < b \\vee b < a \\vee a = b)}$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "A",
+     "certainty": "91",
+     "formula": "-",
+     "reason": "line under the formula at y 2640-2660"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  },
+  {
+   "name": "p117_l20_f1",
+   "id": 54,
+   "page": 117,
+   "pname": "IMG_1144_R",
+   "pg": "IMG_1144_R",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a)(Eb) \\mathfrak{A}a,b \\to (a) \\mathfrak{A}a,\\varepsilon_b (\\mathfrak{A}a,b)$",
+   "second": "$\\to (a) \\mathfrak{A} a, \\varepsilon_b (\\mathfrak{A} a,b)$",
+   "first_is": "B",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "95",
+     "formula": "-",
+     "reason": "the row begins with (a)(Eb)...ab before the arrow (x 240-890)"
+    }
+   },
+   "decision": "first reading found in the ink, mark off",
+   "why": "the reader found the first reading in the ink"
+  },
+  {
+   "name": "p117_l24_f1",
+   "id": 55,
+   "page": 117,
+   "pname": "IMG_1144_R",
+   "pg": "IMG_1144_R",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a) \\mathfrak{A}a \\varepsilon_b (\\mathfrak{A}a,b) \\to (Ef)(a) \\mathfrak{A}a,f(a)$",
+   "second": "$\\underline{(a) \\mathfrak{A} a \\varepsilon_b (\\mathfrak{A} a,b) \\to (Ef)(a) \\mathfrak{A} a,f(a)}$",
+   "first_is": "A",
+   "argument": {
+    "sonnet": {
+     "answer": "B",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "line drawn under the whole formula at y 2620-2690"
+    }
+   },
+   "decision": "second reading printed, as doubtful",
+   "why": "the reader found the second reading in the ink"
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # Where does the formula end?  Two typings of the 1927 notebook before a reader with the argument and the photograph (H100)
 
+> **Checked on 28 Dec 2026 by a reader of the other make** (`claude-sonnet-5-6`, [H103](../arbiter_ink_h103/README.md)): of the 17 places this round decided, 16 confirmed, **1 taken back**.  The numbers below are the round's own; what the edition prints today is the round's outcome without the places taken back.
+
 **Applied.  Both sittings passed all their hidden controls.  9 long formulas are now printed plain (the
 reader found the first reading in the ink with certainty 80 or more), 8 print the second reading, as
 doubtful, and 11 stay as they were.**

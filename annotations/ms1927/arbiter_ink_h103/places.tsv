@@ -1,0 +1,56 @@
+number	page	photo side	row	kind	A	B	true (controls)	first reading shown as (asked)
+1	45	IMG_1112_R	5	asked: p045_l05_f1	$\frac{\begin{matrix}\mathfrak A\\ \mathfrak A\to\mathfrak B\end{matrix}}{\mathfrak B}$	$\frac{\mathfrak A\mathfrak A\to\mathfrak B}{\mathfrak B}$	-	B
+2	45	IMG_1112_R	6	asked: p045_l06_f1	$\frac{\mathfrak B\to\mathfrak C}{\mathfrak C}$	$\frac{\begin{matrix}\mathfrak B\\ \mathfrak B\to\mathfrak C\end{matrix}}{\mathfrak C}$	-	A
+3	47	IMG_1113_R	21	asked: p047_l21_f1	$P(1)\&(x)(y)(P(x)\&Seq(x, y)\to P(y))\to(x)P(x)$	$P(1)\&(x)(y)(P(x)\&{\it Seq}(x, y)\to P(y))\to(x)P(x$	-	A
+4	50	IMG_1115_L	20	asked: p050_l20_f1	$V(x, y):(ER)(P(R)\&S(R)\&R(x, y))$	$V(x, y):(ER)(P(R)\&R(x, y))$	-	A
+5	53	IMG_1116_R	25	asked: p053_l25_f1	$\epsilon_x((y)\overline{El}(y, x))|\epsilon_y(z)\{El(z, y)\rightleftarrows(u)(El(u, z)\to El(u, x))\}$	$\epsilon_x((y)\overline{El}(y, x))$	-	A
+6	54	IMG_1117_L	19	control, neither	$\mathfrak T(\mathfrak V(\mathfrak M))$	$111\mathfrak V(\mathfrak M)$	neither	-
+7	54	IMG_1117_L	22	asked: p054_l22_f1	$\begin{matrix}a_1\ldots a_m\\ b_1\ldots b_n\\ \vdots\\ k_1\ldots k_s\end{matrix}$	$a_1\ldots a_mb_1\ldots b_n\vdots k_1\ldots k_s$	-	B
+8	63	IMG_1123_L	6	control, ends	$a<2a$	$a<$	A	-
+9	63	IMG_1123_L	25	asked: p063_l25_f1	$\mathfrak B(a, b))$	$\mathfrak B(a, b)$	-	A
+10	78	IMG_1131_R	5	control, ends	$(a)(A(a\&Ba)\to(a)Ba$	$(a)(A(a\&Ba)\to(a)Ba)$	A	-
+11	78	IMG_1131_R	23	control, style	$(a)(Ba\to\mathfrak A)\rightleftarrows(Ea)(Ba\to\mathfrak A)$	$(a)(\mathfrak Ba\to\mathfrak A)\rightleftarrows(Ea)(\mathfrak Ba\to\mathfrak A)$	B	-
+12	78	IMG_1131_R	24	asked: p078_l24_f1	$\overline{(a)}Aa\to(Ea)\overline Aa$	$\overline{(a)}Aa\to(Ea)\overline{Aa}$	-	B
+13	79	IMG_1132_S	3	asked: p079_l03_f2	$\overline{(Ea)}\overline Aa\to(a)Aa$	$\to Ab$	-	A
+14	79	IMG_1132_S	18	control, near	$\to(c)(a)A(a, c)$	$A\to(c)(a)A(a, c)$	A	-
+15	79	IMG_1132_S	20	control, near	$(Ea)(Eb)A(a, b)\to(Eb)(Ea)A(a, b)$	$(Ea)(Eb)A(\mathfrak a, b)\to(Eb)(Ea)A(a, b)$	A	-
+16	80	IMG_1133_L	14	control, neither	$\to Sol(B)$	$\{\mathfrak B(a)$	neither	-
+17	80	IMG_1133_L	15	asked: p080_l15_f1	$\mathfrak A\to\mathfrak B0$	$\mathfrak A\to\mathfrak B0, \mathfrak B0\to(Ea)\mathfrak Ba$	-	A
+18	81	IMG_1133_R	3	control, other	$Ab\to A\epsilon_aAa$	$\beta(\mathfrak Aa)$	B	-
+19	81	IMG_1133_R	23	asked: p081_l23_f2	$\underline{Ab\to A\epsilon_aAa}$	$Ab\to A\epsilon_aAa$	-	B
+20	85	IMG_1136_L	3	asked: p085_l03_f1	$\to(Ab\to Ab')$	$(a)(Aa\to Aa')\to(Ab\to Ab')$	-	A
+21	85	IMG_1136_L	9	control, near	$\overline\{a\neq 0\to a=(\delta a)'$	$a\neq 0\to a=(\delta a)'$	B	-
+22	85	IMG_1136_L	22	asked: p085_l22_f1	$a\neq 0\to a=(\delta a)'$	$\epsilon_aAa=b'\to\overline Ab$	-	A
+23	89	IMG_1138_S	4	asked: p089_l04_f1	$\delta(n')$	$\delta(\mathfrak a')$	-	B
+24	89	IMG_1138_S	11	asked: p089_l11_f1	$a)1=0', 2=0''$	$1=0', 2=0''$	-	B
+25	89	IMG_1138_S	24	control, neither	$\frac{\mathfrak A0\mathfrak Aa\to\mathfrak Aa'}{\mathfrak A\mathfrak z}$	$\frac{\mathfrak A0\to\mathfrak A0'}{\mathfrak K1}$	neither	-
+26	93	IMG_1140_R	2	asked: p093_l02_f2	$\mathfrak{Sol}\mathfrak A$	$Sol\mathfrak A$	-	A
+27	93	IMG_1140_R	8	asked: p093_l08_f2	$\mathfrak{Sol}\mathfrak B$	$Sol\mathfrak B$	-	A
+28	93	IMG_1140_R	12	asked: p093_l12_f1	$\mathfrak{Sol}\mathfrak A$	$Sol\mathfrak A$	-	A
+29	93	IMG_1140_R	14	asked: p093_l14_f1	$Sol_b\mathfrak Ba, b$	$\mathfrak{Sol}_b\mathfrak Ba, b$	-	B
+30	93	IMG_1140_R	15	asked: p093_l15_f1	$Sol_a\mathfrak Aa, \epsilon_b(\mathfrak Ba, b)$	$\mathfrak{Sol}_a\mathfrak Aa, \epsilon_b(\mathfrak Ba, b)$	-	B
+31	93	IMG_1140_R	16	asked: p093_l16_f1	$\mathfrak{Sol}_a\mathfrak A(a, c)$	$Sol_a\mathfrak A(a, c)$	-	A
+32	94	IMG_1141_L	9	asked: p094_l09_f2	$\underline{\mathfrak Ba\to(\mathfrak Aa\to\mathfrak Aa\&\mathfrak Ba)}$	$\mathfrak Ba$	-	A
+33	94	IMG_1141_L	16	control, near	$(Ea)(\mathfrak Aa\&\mathfrak Sa)$	$\{(Ea)(\mathfrak Aa\&\mathfrak Sa)$	A	-
+34	94	IMG_1141_L	24	control, ends	$(\mathfrak Ac\&Bc\to\mathfrak Ac\&Ac\&Bc)$	$\to(\mathfrak Ac\&Bc\to\mathfrak Ac\&Ac\&Bc)$	B	-
+35	95	IMG_1141_R	2	control, neither	$\mathfrak B\epsilon\to(a)\mathfrak C(\epsilon, a)$	$\to Ac\&\mathfrak Tc$	neither	-
+36	95	IMG_1141_R	11	asked: p095_l11_f1	$(Eb)(\mathfrak Ab\&(\mathfrak Kb, a\to\mathfrak Kb, a'))$	$(Eb)(\mathfrak Ab\&\underbrace{(\mathfrak Kb, a\to\mathfrak Kb, a')})$	-	A
+37	96	IMG_1142_S	4	asked: p096_l04_f1	$(Ea)(Eb)(\mathfrak A(a, u)\&\mathfrak Ab, v)\&(u=v\to(Aa\to Ab)))$	$(Ea)(Eb)(\mathfrak A(a, u)\&\mathfrak A(b, v)\&(u=v\to(Aa\to Ab)))$	-	B
+38	96	IMG_1142_S	12	control, near	$(Ea)(\mathfrak A(a, u)\&\mathfrak Ba)$	$(Ea)(\mathfrak K(z, a, u)\&\mathfrak Ba)$	A	-
+39	96	IMG_1142_S	24	control, ends	$\mathfrak Ac, u\&\mathfrak Kc, u\to(Eb)(\mathfrak Kb, u'\&\mathfrak Ab, u')$	$\ldots\mathfrak Ac, u\&\mathfrak Kc, u\to(Eb)(\mathfrak Kb, u'\&\mathfrak Ab, u')$	A	-
+40	101	IMG_1145_R	17	asked: p101_l17_f3	$\phi(a, 0, \mathfrak a, 0)$	$\underbrace{\phi(a, 0, \mathfrak a, 0)}_{\mathfrak g_0(a)}$	-	B
+41	101	IMG_1145_R	27	asked: p101_l27_f1	$g_{f, n}(0)=f(0)$	$\mathfrak g_{f, n}(0)=f(0)\mathfrak g_{f, n}(n')=\mathfrak b(f(n), n)=\mathfrak b(\mathfrak g_{f, n}(n), n)$	-	B
+42	112	IMG_1130_L	4	asked: p112_l04_f1	$\frac{\mathfrak S\mathfrak S\to\mathfrak T}{\mathfrak T}$	$\frac{\begin{array}c\mathfrak S\\ \mathfrak S\to\mathfrak T\end{array}}{\mathfrak T}$	-	A
+43	112	IMG_1130_L	9	control, other	$\frac{\mathfrak S\mathfrak S\to\mathfrak T}{\mathfrak T}$	$A\to(B\to S)$	B	-
+44	112	IMG_1130_L	21	asked: p112_l21_f1	$A\to(B\to A)$	$\to(B\to A)$	-	B
+45	112	IMG_1130_L	24	control, ends	$(\overline A\to A)\to A$	$A(\overline A\to A)\to A$	A	-
+46	116	IMG_1142_R	5	control, ends	$\epsilon_a\mathfrak Aa$	$a\mathfrak Aa$	A	-
+47	116	IMG_1142_R	6	asked: p116_l06_f2	$\delta(a, b')=\delta\delta(a, b)$	$\delta(a, 0)=a, \delta(a, b')=\delta\delta(a, b)$	-	B
+48	116	IMG_1142_R	10	asked: p116_l10_f1	$\underline{\delta(a, b)\neq 0\to a=b+\delta(a, b)}$	$\delta(a, b)\neq 0\to a=b+\delta(a, b)$	-	B
+49	116	IMG_1142_R	13	asked: p116_l13_f1	$\delta(a+c, b+c)=\delta(a, b)$	$\underline{\delta(a+c, b+c)=\delta(a, b)}$	-	A
+50	116	IMG_1142_R	14	asked: p116_l14_f1	$\delta(a+b, b)=a$	$\delta(a+b, b)=a, \delta(a, a)=0(a<b\to a\neq b)$	-	B
+51	116	IMG_1142_R	23	control, near	$\delta(a, b)=0\&\delta(b, a)=0\to(a)a=b$	$\delta(a, b)=0\&\delta(b, a)=0\to a=b$	B	-
+52	116	IMG_1142_R	24	asked: p116_l24_f1	$\underline{(a<b\vee b<a\vee a=b)}$	$(a<b\vee b<a\vee a=b)$	-	B
+53	117	IMG_1144_R	16	control, style	$(a)(Eb)\mathfrak Aa, b\to(Ef)(a)\mathfrak Aa, f(a)$	$(a)(\mathfrak Eb)\mathfrak Aa, b\to(\mathfrak Ef)(a)\mathfrak Aa, f(a)$	A	-
+54	117	IMG_1144_R	20	asked: p117_l20_f1	$\to(a)\mathfrak Aa, \epsilon_b(\mathfrak Aa, b)$	$(a)(Eb)\mathfrak Aa, b\to(a)\mathfrak Aa, \epsilon_b(\mathfrak Aa, b)$	-	B
+55	117	IMG_1144_R	24	asked: p117_l24_f1	$(a)\mathfrak Aa\epsilon_b(\mathfrak Aa, b)\to(Ef)(a)\mathfrak Aa, f(a)$	$\underline{(a)\mathfrak Aa\epsilon_b(\mathfrak Aa, b)\to(Ef)(a)\mathfrak Aa, f(a)}$	-	A

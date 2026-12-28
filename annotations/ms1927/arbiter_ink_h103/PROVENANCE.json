@@ -1,0 +1,114 @@
+{
+ "registered_and_reported": "H103",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "08668963",
+ "harness": "Claude Code sub-agent, one folder, typed pages and pictures, no network; two sittings of one model and brief, one after the other, the same prompt as H100",
+ "readers": {
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "sittings": {
+    "sonnet_1": {
+     "tokens": 145765,
+     "tool_calls": 54,
+     "pages": 13,
+     "places": 31,
+     "asked": 21,
+     "controls": 10
+    },
+    "sonnet_2": {
+     "tokens": 114785,
+     "tool_calls": 46,
+     "pages": 7,
+     "places": 24,
+     "asked": 14,
+     "controls": 10
+    }
+   }
+  }
+ },
+ "tokens_in_all": 260550,
+ "tokens_stated_before_the_round": "about 270,000",
+ "earlier_rounds_checked": {
+  "annotations/ms1927/arbiter_ink_h99/outcome.json": "claude-opus-5-6, 18 decided places",
+  "annotations/ms1927/arbiter_ink_h100/outcome.json": "claude-opus-5-6, 17 decided places"
+ },
+ "pictures": {
+  "files": 64,
+  "megapixels": 78.4,
+  "enlarged": 1.5,
+  "kept": "on the host only (data/ms1927/arbiter_ink/h103); no picture is in Git"
+ },
+ "pipeline": "token lists of the edition as they were before H99 (scripts/ms1927/rebuild_edition.sh with GB_INK_ROUNDS=none; its text.md is byte for byte the one published before H99) -> scripts/ms1927/arbiter.py packet --seed 103 --readers sonnet --sittings 2 --near 6 --ends 6 --other 2 --neither 4 --third 0 --style 2 --balance-ends --even-controls --ink 1.5 --only NAMES.json (the 35 places H99 and H100 decided; 20 hidden controls, ten a sitting) -> one reader -> arbiter.py score --per-sitting 1 --ends-rule 2 -> arbiter.py confirm --rounds the two outcomes -> confirm.json -> arbiter.py apply --without confirm.json inside rebuild_edition.sh",
+ "brief": "TASK.md in this folder (as H100)",
+ "rule": "a decision stands where this reader chooses the same typing or says either; it is taken back where it chooses the other typing or says neither; places of a sitting that fails its controls are not checked; the one name on six rows is one decision",
+ "result": {
+  "places": 35,
+  "confirmed": 26,
+  "stands": 2,
+  "taken back": 7
+ },
+ "controls": {
+  "all": 20,
+  "answered_as_built_by_the_program": 19,
+  "with_a_true_candidate": 16,
+  "the_true_one": 16,
+  "both_wrong": 4,
+  "both_wrong_said_neither": 3,
+  "the_one_counted_wrong": "a control built wrongly by chance: the made-up candidate is the row's formula with a brace before it, and the ink has a drawn brace above the row (looked at by the host; a page outside the held-back blocks)",
+  "changed_end": {
+   "run_added_wrongly_taken": [
+    0,
+    3
+   ],
+   "run_cut_wrongly_taken": [
+    0,
+    3
+   ]
+  },
+  "alphabet": [
+   2,
+   2
+  ]
+ },
+ "sittings_count_by_the_registered_rule": {
+  "sonnet_1": true,
+  "sonnet_2": true
+ },
+ "edition": {
+  "decisions_taken_back": 7,
+  "doubt_marks_on_formulas_in_text.md": [
+   152,
+   159
+  ],
+  "long_formulas_two_readers_typed_differently_and_nothing_settled": {
+   "before": {
+    "ends": 18,
+    "signs": 17,
+    "ends and style": 1
+   },
+   "after": {
+    "ends": 19,
+    "signs": 17,
+    "style": 6,
+    "ends and style": 1
+   }
+  },
+  "page_files_changed": 30,
+  "english": "110 of 110 pages; followed by program"
+ },
+ "departures": [
+  "none from the registered rules",
+  "tokens 4 per cent under the figure stated beforehand"
+ ],
+ "evaluator": "the notebook's draft transcription pairs with none of the 35 places (keyed.py, sums)",
+ "files": {
+  "TASK.md": "92cb4c63a983bb545470b19832f1a424fadb8f2ffce47b8f8db49057efd88c1b",
+  "confirm.json": "8a8f028462e3f6864f8282d23abbfeca052abf8913bbd4c6127550b912bf8322",
+  "outcome.json": "9c38cc984e1140dd1f63e343bcf3d9c9989bcd3189fe8bd05de6056367bd618b",
+  "places.tsv": "ec4f02038709c2665c16be65cdb7689b008d8a256d130ff92a6a90e9495f5804",
+  "sonnet_1/answers.tsv": "97f8772264871ee63d906f2c993891a990aafca70ffdfce54d8323b890aedd90",
+  "sonnet_1/pages.md": "400a66fbb64b8981042db10f40f00200fdf8f22930f3eb32ffe48555e1c386c5",
+  "sonnet_2/answers.tsv": "832b6da6bbaacc1676ea1783d0b010ee7f03fefe3826b86ee0c3779e664c821d",
+  "sonnet_2/pages.md": "c5111d970709a1e032bc89bfe9a02b95984dd6efdbea0c82e8117a430fb64d1a"
+ }
+}

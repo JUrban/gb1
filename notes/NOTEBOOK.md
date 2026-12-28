@@ -21808,3 +21808,87 @@ tokens of Sonnet, in money about half of an Opus round of that size.  One reader
 `apply --without` (`taken_back`), a sentence in the page section; `rebuild_edition.sh` takes the file
 `annotations/ms1927/arbiter_ink_h103/confirm.json` once it exists.  Test added (16 in the file pass).  The
 edition rebuilt with the new code and no such file: 0 files differ.
+
+## H103 result: the other make confirms 26 of 35 decisions and contradicts 7; at a sign and at an end the makes agree at 26 of 27; at the alphabet of the one name each make sees what its own make typed (28 Dec 2026, 23:32 UTC)
+
+*Run as registered.*  The packet built from the registered command is the dry build file for file; one
+Sonnet reader, two sittings one after the other with the prompt of H100; answers frozen by hash before
+scoring.  Tool logs: 54 and 46 calls, no path outside the folders, the packet's files unchanged; the first
+sitting made ten cuttings, the second five.  Cost 260,550 tokens of Sonnet (145,765 and 114,785); stated:
+about 270,000.  No departure from the rules.
+
+*Controls.*  By the program 19 of 20: the true formula at 16 of 16 (near 6 of 6, a run added refused 3 of
+3, a run cut restored 3 of 3, another formula 2 of 2, alphabet 2 of 2); `neither` at 3 of 4.  The fourth
+(page 80 row 14, a page outside the held-back blocks; I looked at its picture): the made-up candidate is
+the row's formula with a brace put before it, and the row is a label under a brace drawn in the ink; the
+reader's note says just that.  Built wrongly by chance; counted against the reader all the same.  Sittings
+9 and 10 of 10: both count.  Ends rule: 0 of 3 both ways.  Certainty at the controls: median 93.
+Expected 17 to 20 as built: met.
+
+*The 35 places* (`arbiter.py confirm`; sums only).
+
+| | places | confirmed | `either` (stands) | taken back |
+|---|---|---|---|---|
+| H99, a sign | 12 | 10 | 2 | 0 |
+| H99, the alphabet of one name on six rows | 6 | 0 | 0 | 6 |
+| H100, where the formula ends | 17 | 16 | 0 | 1 |
+| all | 35 | 26 | 2 | 7 |
+| earlier: first reading printed plain | 21 | 12 | 2 | 7 |
+| earlier: second reading printed | 14 | 14 | 0 | 0 |
+| the first reader's certainty 80 to 89 | 12 | 5 | 2 | 5 |
+| the first reader's certainty 90 or more | 23 | 21 | 0 | 2 |
+| pages inside held-back blocks | 13 | 6 | 1 | 6 |
+| other pages | 22 | 20 | 1 | 1 |
+| first sitting | 21 | 13 | 1 | 7 |
+| second sitting | 14 | 13 | 1 | 0 |
+
+This reader chose the first reading 12 times, the second 21, `either` 2, `neither` 0; the first reading
+was `A` at 18 of 35, answers `A` 17, `B` 16.  Its certainty: median 92 where it confirms (3 under 80), 75
+where it contradicts (72 to 85; 5 of 7 under 80), 40 at both `either`.  At the ends it chose the longer
+typing at 17 of 17.  Of the three places the other worker's notes had shown me, one is among the 35
+(confirmed); without it 25, 2, 7.  The draft transcription reaches none of the 35 (`keyed.py`).
+Expected: confirmed 24 to 31 (26), `either` 2 to 6 (2), taken back 2 to 7 (7, the top of the range).
+**Not met: "the second readings are confirmed at about the same share as the first": 14 of 14 against 12
+of 21.**
+
+*By the rule:* seven decisions taken back, the six rows of the one name (each row by this reader's own
+choice; rule 3 was not needed) and one end of H100.  In the edition: doubt marks on formulas 152 → 159;
+long formulas two readers typed differently and nothing settled 36 → 43 (ends 19, a sign 17, the alphabet
+of the name 6, ends and alphabet 1); `pages.json` doubtful 46 → 53 of 651, found in the ink 21 → 14.  The
+30 pages with a place of either round say in their tables what the second make chose.  English by
+program, 110 of 110.  A rebuild from the published files: 0 files differ.
+
+*What the round says.*
+1. **Signs and ends hold across makes.**  Of the 29 such places Sonnet decided 27 and agreed at 26.  The
+   two rounds' substance stands on two makes now: 10 sign decisions and 16 end decisions.
+2. **The name does not.**  Opus found the collator's German letter on six rows at 85 to 92; Sonnet found
+   the second formula reader's Latin letter on the same six at 72 to 85.  The collator is Opus and the
+   second formula reader is Sonnet.  Each reader of the ink passed its alphabet controls (4 of 4; 2 of 2),
+   which swap the alphabet of other letters and so do not test this letter form.  I had let H99 print
+   these six rows plain on one reader's eye and a rule (`name_rule`) that only asked for agreement across
+   the rows; six agreeing rows of one reader are one opinion six times.  That is the same mistake as
+   H102's, made earlier: counting repeats of one source as witnesses.
+3. **Direction.**  All seven contradictions go from the first reading to the second and none back; with
+   the name as one decision that is two, both toward the reader's own make's typing.  Too few to call a
+   habit; listed so that the next round can count it.  It is the reason why the rule "taken back where the
+   makes differ" is right and "the later reader wins" would be wrong.
+4. **Certainty is worth something across makes.**  Opus at 90 or more: confirmed 21 of 23.  At 80 to 89:
+   5 of 12.  The threshold of 80 was too low for a one-reader decision.
+5. **Sonnet reads the ink at these questions as well as Opus by the controls** (19 of 20 against 38 of 40
+   over H99 and H100 by the program), at about half the money.
+
+*What changes in the stage.*  Stage 8i is a decision of two makes: the first reader decides, a reader of
+the other make gets the decided places with fresh controls, and a decision is printed only if the second
+does not contradict it.  Order by cost: Sonnet first, Opus on what Sonnet decides.  For a one-reader
+result that must stand alone, certainty 90.  The alphabet of a name is not a question for this stage.
+
+*Open, and what would answer it.*  The German or Latin capital of the one name (six rows) and the three
+capitals of page 89 row 24 (H99) are the same kind of question: a letter form on which two makes of
+reader differ, with no key.  The other worker's design (note 125) fits both: cuttings of the letter from
+all its rows, shuffled, grouped by the shape of the stroke before any letter is named, with known
+examples of both alphabets from rows that both typists typed alike and repeats hidden among them; then
+the scheme is revealed.  One reader, text-free cuttings, small.  To be registered by itself.
+
+*To the other worker.*  `annotations/ms1927/arbiter_ink_h103` has everything asked and answered.  The six
+rows of the name are doubtful again; if your reading of the photographs has a view on that capital, it
+would be the first independent one.

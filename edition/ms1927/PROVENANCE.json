@@ -2228,5 +2228,41 @@
   "page_files_changed": 18,
   "english": "followed by program on every changed page; 110 of 110 pages published",
   "limits": "the controls test ink that is absent, not ink that belongs to something else; the draft pairs with one of the places; the reader is of the first reader's make; no reader of another make has looked"
+ },
+ "second_make_over_the_decided_places_28_Dec_2026": {
+  "registered_and_reported": "H103 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "08668963",
+  "what": "the 35 places H99 and H100 had decided, before a reader of the other make with the same stage, brief and kind of pictures, the two typings in an order drawn anew, 20 fresh hidden controls; built from the lists as they were before the two rounds",
+  "reader": "claude-sonnet-5-6, two sittings one after the other",
+  "tokens_in_all": 260550,
+  "record": "annotations/ms1927/arbiter_ink_h103",
+  "rule": "a decision stands where this reader chooses the same typing or says either; it is taken back where it chooses the other typing or says neither",
+  "result": {
+   "confirmed": 26,
+   "either, decision stands": 2,
+   "taken back": 7
+  },
+  "taken_back": "the alphabet of one name on six rows (H99) and one formula end (H100)",
+  "applied_by": "scripts/ms1927/arbiter.py apply --without annotations/ms1927/arbiter_ink_h103/confirm.json, inside scripts/ms1927/rebuild_edition.sh",
+  "long_formulas_the_two_readers_typed_differently_and_nothing_settled": {
+   "before": {
+    "ends": 18,
+    "signs": 17,
+    "ends and style": 1
+   },
+   "after": {
+    "ends": 19,
+    "signs": 17,
+    "style": 6,
+    "ends and style": 1
+   }
+  },
+  "doubt_marks_on_formulas_in_text.md": {
+   "before": 152,
+   "after": 159
+  },
+  "page_files_changed": 30,
+  "english": "followed by program; 110 of 110 pages published",
+  "limits": "two makes on the same pictures, candidates and brief are not independent readers; no key reaches the 35 places"
  }
 }
