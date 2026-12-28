@@ -1,0 +1,25 @@
+{
+  "exact_shared": 5,
+  "rejected": {
+    "original": {
+      "asked_with_expression": 1,
+      "formula_alongside_abstention": 13,
+      "hidden_correct": 8,
+      "hidden_wrong_formula": 4,
+      "invalid": 16,
+      "other_rejection": 3,
+      "requests": 64
+    },
+    "revised": {
+      "asked_with_expression": 1,
+      "empty_with_expression": 1,
+      "formula_alongside_abstention": 12,
+      "hidden_correct": 8,
+      "hidden_wrong_formula": 2,
+      "invalid": 13,
+      "other_rejection": 1,
+      "requests": 64
+    }
+  },
+  "replay": "7afc92134f59a67575602cfe723e8db9ff44fe95b6af2688b0d30d21084c47a6"
+}

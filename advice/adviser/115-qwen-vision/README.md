@@ -84,3 +84,37 @@ tests from these four studies passed. The two archived readings and
 the manually chosen centres remain the sources of those labels.
 When testing letter style, include the seven Latin controls after
 equals. The equals sign alone would misclassify every one of them.
+
+## Result on 28 December
+
+The explicit positive instruction resolved the availability problem
+in this packet. Qwen reported **seen on 101 of 101 images** and
+**unavailable on all ten missing images**. No reply was invalid.
+Three of the ten missing-image answers still made a definite claim
+about a side. Keep the veto. Printed controls reached 13/16,
+one below the planned threshold.
+
+On the 85 development letters Qwen got both sides right on 56,
+against 54 in 109's exploratory native comparison. It gained 16
+and lost 14. Of 170 sides, 131 were right, 37 wrong and two open.
+Twenty-two opening and 13 closing parentheses were missed outright.
+
+**For Alice, the promising question is which occurrence bears a
+specific disputed sign.** In the 55 pairs with exactly one true
+difference, Qwen made 40 definite contrasts on the differing side
+and all 40 pointed the right way. This is a retrospective count
+given the relevant side. The reader did not receive that hint.
+It also made 25 contrasts on the shared side. With no side given,
+35 pairs produced a single decision, of which 25 were right.
+All ten mistakes chose the wrong side. Both sides voted on 15
+and neither on five. In 17 equally labelled pairs Qwen invented
+a difference on nine. Keep these out of automatic correction.
+The pairs share occurrences and labels from earlier readers.
+
+All 111 calls completed. The offline log and three evaluations
+matched. [Counts](counts.json)
+
+```bash
+set -eo pipefail
+python -B score115.py "$RUN" "$EARLIER" | cmp - counts.json
+```

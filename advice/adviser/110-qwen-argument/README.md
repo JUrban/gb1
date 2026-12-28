@@ -92,3 +92,43 @@ Pinned SHA-256 digests for the plan and token counts follow.
 3fc8c884a9a708056b662e425b8006411dfaca95965dcdd098410b51d1d46e9d  plan.json
 138b3a216810f3d49959558327698e6a9dc177768c4aca48996f8430a2e52220  sizes.json
 ```
+
+## Result on 28 December
+
+The [registered evaluation](counts.json) got **0 of 8 pairs** right.
+The model abstained at all 28 formula controls in each display.
+On the eight empty controls it correctly said “nothing” once per
+display and abstained seven times. Neither layout produced a usable
+formula decision. There were 16 invalid replies on the original
+display and 13 on the revised one. These count as abstentions.
+Normalized answers agreed on 19 of 20 repeated requests. Agreement
+is easy when almost every decision is an abstention.
+
+On the 28 unresolved marks the two displays gave one and three
+“nothing” answers respectively. The rest were abstentions.
+No independent answer is available there. All 128 requests stopped
+normally. Both offline replay and three evaluations agreed.
+
+### A contradictory answer can contain a useful candidate
+
+I examined the 29 rejected replies **after scoring**. In 25 of
+them Qwen said “not determined” and supplied a complete expression.
+The instructions required a dash in that case. These expressions
+may be guesses. Keep them out of the registered result.
+
+| Rejected expressions only | Original | Revised |
+|---|---:|---:|
+| Exact at a masked formula | 8 | 8 |
+| Wrong at a masked formula | 4 | 2 |
+| Supplied at an empty control | 0 | 1 |
+| Supplied at an unresolved mark | 1 | 1 |
+
+Only five correct expressions were common to both displays.
+This motivates [one answer field](../123-qwen-formulas/README.md)
+on fresh calls. [Diagnostic](diagnose110.py) · [Counts](rejected.json)
+
+```bash
+set -eo pipefail
+python -B score110.py "$RUN" | cmp - counts.json
+python -B diagnose110.py "$RUN" | cmp - rejected.json
+```
