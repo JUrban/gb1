@@ -1,0 +1,830 @@
+{
+  "1927": {
+    "rank": {
+      "all_pairs": {
+        "centres": 85,
+        "n": 83,
+        "photos": 11,
+        "rows": 24
+      },
+      "identical": {
+        "both": 2,
+        "centres": 25,
+        "n": 17,
+        "one": 4,
+        "photos": 5,
+        "rows": 8
+      },
+      "matched": {
+        "all": {
+          "both": 2,
+          "centres": 85,
+          "exclusive": {
+            "centres": 54,
+            "n": 32,
+            "photos": 9,
+            "reversed": 1,
+            "rows": 17,
+            "wins": 27,
+            "wrong_side": 4
+          },
+          "false_on_shared": {
+            "centres": 11,
+            "n": 6,
+            "photos": 3,
+            "rows": 4
+          },
+          "given_side": {
+            "centres": 54,
+            "n": 30,
+            "photos": 10,
+            "rows": 18,
+            "wins": 29
+          },
+          "n": 55,
+          "neither": 21,
+          "photos": 11,
+          "rows": 24
+        },
+        "left": {
+          "both": 0,
+          "centres": 60,
+          "exclusive": {
+            "centres": 39,
+            "n": 24,
+            "photos": 8,
+            "reversed": 0,
+            "rows": 14,
+            "wins": 21,
+            "wrong_side": 3
+          },
+          "false_on_shared": {
+            "centres": 5,
+            "n": 3,
+            "photos": 2,
+            "rows": 2
+          },
+          "given_side": {
+            "centres": 36,
+            "n": 21,
+            "photos": 8,
+            "rows": 14,
+            "wins": 21
+          },
+          "n": 37,
+          "neither": 13,
+          "photos": 10,
+          "rows": 21
+        },
+        "right": {
+          "both": 2,
+          "centres": 33,
+          "exclusive": {
+            "centres": 16,
+            "n": 8,
+            "photos": 5,
+            "reversed": 1,
+            "rows": 6,
+            "wins": 6,
+            "wrong_side": 1
+          },
+          "false_on_shared": {
+            "centres": 6,
+            "n": 3,
+            "photos": 3,
+            "rows": 3
+          },
+          "given_side": {
+            "centres": 18,
+            "n": 9,
+            "photos": 6,
+            "rows": 8,
+            "wins": 8
+          },
+          "n": 18,
+          "neither": 8,
+          "photos": 6,
+          "rows": 12
+        }
+      },
+      "matched_by_photo": [
+        [
+          13,
+          6,
+          2,
+          8,
+          6
+        ],
+        [
+          7,
+          3,
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          6,
+          5,
+          0,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          7,
+          3,
+          8,
+          6
+        ]
+      ],
+      "sides": {
+        "all": {
+          "absent": {
+            "n": 7,
+            "votes": 4
+          },
+          "different": {
+            "n": 77,
+            "votes": 40,
+            "wins": 37
+          },
+          "present": {
+            "n": 82,
+            "votes": 10
+          }
+        },
+        "left": {
+          "absent": {
+            "n": 5,
+            "votes": 2
+          },
+          "different": {
+            "n": 48,
+            "votes": 28,
+            "wins": 27
+          },
+          "present": {
+            "n": 30,
+            "votes": 4
+          }
+        },
+        "right": {
+          "absent": {
+            "n": 2,
+            "votes": 2
+          },
+          "different": {
+            "n": 29,
+            "votes": 12,
+            "wins": 10
+          },
+          "present": {
+            "n": 52,
+            "votes": 6
+          }
+        }
+      }
+    },
+    "straddle": {
+      "all_pairs": {
+        "centres": 85,
+        "n": 83,
+        "photos": 11,
+        "rows": 24
+      },
+      "identical": {
+        "both": 0,
+        "centres": 25,
+        "n": 17,
+        "one": 1,
+        "photos": 5,
+        "rows": 8
+      },
+      "matched": {
+        "all": {
+          "both": 0,
+          "centres": 85,
+          "exclusive": {
+            "centres": 29,
+            "n": 15,
+            "photos": 6,
+            "reversed": 0,
+            "rows": 11,
+            "wins": 14,
+            "wrong_side": 1
+          },
+          "false_on_shared": {
+            "centres": 2,
+            "n": 1,
+            "photos": 1,
+            "rows": 1
+          },
+          "given_side": {
+            "centres": 27,
+            "n": 14,
+            "photos": 6,
+            "rows": 11,
+            "wins": 14
+          },
+          "n": 55,
+          "neither": 40,
+          "photos": 11,
+          "rows": 24
+        },
+        "left": {
+          "both": 0,
+          "centres": 60,
+          "exclusive": {
+            "centres": 23,
+            "n": 12,
+            "photos": 6,
+            "reversed": 0,
+            "rows": 10,
+            "wins": 12,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 23,
+            "n": 12,
+            "photos": 6,
+            "rows": 10,
+            "wins": 12
+          },
+          "n": 37,
+          "neither": 25,
+          "photos": 10,
+          "rows": 21
+        },
+        "right": {
+          "both": 0,
+          "centres": 33,
+          "exclusive": {
+            "centres": 6,
+            "n": 3,
+            "photos": 2,
+            "reversed": 0,
+            "rows": 2,
+            "wins": 2,
+            "wrong_side": 1
+          },
+          "false_on_shared": {
+            "centres": 2,
+            "n": 1,
+            "photos": 1,
+            "rows": 1
+          },
+          "given_side": {
+            "centres": 4,
+            "n": 2,
+            "photos": 2,
+            "rows": 2,
+            "wins": 2
+          },
+          "n": 18,
+          "neither": 15,
+          "photos": 6,
+          "rows": 12
+        }
+      },
+      "matched_by_photo": [
+        [
+          13,
+          5,
+          1,
+          6,
+          5
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sides": {
+        "all": {
+          "absent": {
+            "n": 7,
+            "votes": 1
+          },
+          "different": {
+            "n": 77,
+            "votes": 17,
+            "wins": 17
+          },
+          "present": {
+            "n": 82,
+            "votes": 1
+          }
+        },
+        "left": {
+          "absent": {
+            "n": 5,
+            "votes": 0
+          },
+          "different": {
+            "n": 48,
+            "votes": 14,
+            "wins": 14
+          },
+          "present": {
+            "n": 30,
+            "votes": 1
+          }
+        },
+        "right": {
+          "absent": {
+            "n": 2,
+            "votes": 1
+          },
+          "different": {
+            "n": 29,
+            "votes": 3,
+            "wins": 3
+          },
+          "present": {
+            "n": 52,
+            "votes": 0
+          }
+        }
+      }
+    }
+  },
+  "1929/30": {
+    "rank": {
+      "all_pairs": {
+        "centres": 189,
+        "n": 180,
+        "photos": 16,
+        "rows": 43
+      },
+      "identical": {
+        "both": 3,
+        "centres": 115,
+        "n": 89,
+        "one": 30,
+        "photos": 15,
+        "rows": 33
+      },
+      "matched": {
+        "all": {
+          "both": 2,
+          "centres": 46,
+          "exclusive": {
+            "centres": 32,
+            "n": 22,
+            "photos": 3,
+            "reversed": 1,
+            "rows": 8,
+            "wins": 16,
+            "wrong_side": 5
+          },
+          "false_on_shared": {
+            "centres": 11,
+            "n": 7,
+            "photos": 1,
+            "rows": 3
+          },
+          "given_side": {
+            "centres": 28,
+            "n": 19,
+            "photos": 3,
+            "rows": 8,
+            "wins": 17
+          },
+          "n": 40,
+          "neither": 16,
+          "photos": 3,
+          "rows": 9
+        },
+        "left": {
+          "both": 1,
+          "centres": 37,
+          "exclusive": {
+            "centres": 24,
+            "n": 16,
+            "photos": 3,
+            "reversed": 0,
+            "rows": 7,
+            "wins": 12,
+            "wrong_side": 4
+          },
+          "false_on_shared": {
+            "centres": 7,
+            "n": 5,
+            "photos": 1,
+            "rows": 2
+          },
+          "given_side": {
+            "centres": 20,
+            "n": 13,
+            "photos": 3,
+            "rows": 6,
+            "wins": 13
+          },
+          "n": 30,
+          "neither": 13,
+          "photos": 3,
+          "rows": 9
+        },
+        "right": {
+          "both": 1,
+          "centres": 16,
+          "exclusive": {
+            "centres": 10,
+            "n": 6,
+            "photos": 2,
+            "reversed": 1,
+            "rows": 4,
+            "wins": 4,
+            "wrong_side": 1
+          },
+          "false_on_shared": {
+            "centres": 4,
+            "n": 2,
+            "photos": 1,
+            "rows": 2
+          },
+          "given_side": {
+            "centres": 11,
+            "n": 6,
+            "photos": 2,
+            "rows": 5,
+            "wins": 4
+          },
+          "n": 10,
+          "neither": 3,
+          "photos": 2,
+          "rows": 6
+        }
+      },
+      "matched_by_photo": [
+        [
+          6,
+          5,
+          0,
+          5,
+          5
+        ],
+        [
+          6,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          28,
+          12,
+          7,
+          15,
+          9
+        ]
+      ],
+      "sides": {
+        "all": {
+          "absent": {
+            "n": 127,
+            "votes": 30
+          },
+          "different": {
+            "n": 111,
+            "votes": 69,
+            "wins": 65
+          },
+          "present": {
+            "n": 122,
+            "votes": 24
+          }
+        },
+        "left": {
+          "absent": {
+            "n": 71,
+            "votes": 17
+          },
+          "different": {
+            "n": 61,
+            "votes": 33,
+            "wins": 33
+          },
+          "present": {
+            "n": 48,
+            "votes": 7
+          }
+        },
+        "right": {
+          "absent": {
+            "n": 56,
+            "votes": 13
+          },
+          "different": {
+            "n": 50,
+            "votes": 36,
+            "wins": 32
+          },
+          "present": {
+            "n": 74,
+            "votes": 17
+          }
+        }
+      }
+    },
+    "straddle": {
+      "all_pairs": {
+        "centres": 189,
+        "n": 180,
+        "photos": 16,
+        "rows": 43
+      },
+      "identical": {
+        "both": 0,
+        "centres": 115,
+        "n": 89,
+        "one": 6,
+        "photos": 15,
+        "rows": 33
+      },
+      "matched": {
+        "all": {
+          "both": 0,
+          "centres": 46,
+          "exclusive": {
+            "centres": 13,
+            "n": 8,
+            "photos": 2,
+            "reversed": 0,
+            "rows": 4,
+            "wins": 8,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 13,
+            "n": 8,
+            "photos": 2,
+            "rows": 4,
+            "wins": 8
+          },
+          "n": 40,
+          "neither": 32,
+          "photos": 3,
+          "rows": 9
+        },
+        "left": {
+          "both": 0,
+          "centres": 37,
+          "exclusive": {
+            "centres": 8,
+            "n": 5,
+            "photos": 1,
+            "reversed": 0,
+            "rows": 2,
+            "wins": 5,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 8,
+            "n": 5,
+            "photos": 1,
+            "rows": 2,
+            "wins": 5
+          },
+          "n": 30,
+          "neither": 25,
+          "photos": 3,
+          "rows": 9
+        },
+        "right": {
+          "both": 0,
+          "centres": 16,
+          "exclusive": {
+            "centres": 5,
+            "n": 3,
+            "photos": 1,
+            "reversed": 0,
+            "rows": 2,
+            "wins": 3,
+            "wrong_side": 0
+          },
+          "false_on_shared": {
+            "centres": 0,
+            "n": 0,
+            "photos": 0,
+            "rows": 0
+          },
+          "given_side": {
+            "centres": 5,
+            "n": 3,
+            "photos": 1,
+            "rows": 2,
+            "wins": 3
+          },
+          "n": 10,
+          "neither": 7,
+          "photos": 2,
+          "rows": 6
+        }
+      },
+      "matched_by_photo": [
+        [
+          6,
+          3,
+          0,
+          3,
+          3
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          28,
+          5,
+          0,
+          5,
+          5
+        ]
+      ],
+      "sides": {
+        "all": {
+          "absent": {
+            "n": 127,
+            "votes": 2
+          },
+          "different": {
+            "n": 111,
+            "votes": 31,
+            "wins": 31
+          },
+          "present": {
+            "n": 122,
+            "votes": 5
+          }
+        },
+        "left": {
+          "absent": {
+            "n": 71,
+            "votes": 2
+          },
+          "different": {
+            "n": 61,
+            "votes": 16,
+            "wins": 16
+          },
+          "present": {
+            "n": 48,
+            "votes": 2
+          }
+        },
+        "right": {
+          "absent": {
+            "n": 56,
+            "votes": 0
+          },
+          "different": {
+            "n": 50,
+            "votes": 15,
+            "wins": 15
+          },
+          "present": {
+            "n": 74,
+            "votes": 3
+          }
+        }
+      }
+    }
+  }
+}
