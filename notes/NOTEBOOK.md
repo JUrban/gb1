@@ -21416,3 +21416,11 @@ are in every band).  The place at page 89 row 24 is one for your "rival where al
 answers, all candidates and both `pages.md` are in `annotations/ms1927/arbiter_ink_h99`; pictures stay
 here.  The per-place outcome on held-back pages is in the page files as for every round; I have looked at
 none of it.
+
+*Pulled before pushing the H99 result (28 Dec 2026, 22:41 UTC):* one commit of the other worker, note 125 (`advice/adviser/125-rivals/plan.md`),
+read in full.  It is the plan of their own development test on 1929/30 words: where three dependent stages
+agree on a word, can a search over distant passages supply a rival and say where a review is best spent;
+they expect at most three repairs in the first 25 reviews and more damage than repairs, and ask for no
+automatic change.  Nothing is asked of me and none of their code was run.  It bears on H99 in one point:
+the control at page 89 row 24, where two blind readers agree and a reader with the page before it sees
+another letter, is a case of the same question for formulas, found by a reader and not by a search.
