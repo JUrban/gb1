@@ -1,0 +1,85 @@
+1	either	50	-	the expansion follows in the next row anyway; only where the place ends differs
+2	either	50	-	the last equation follows in the text; only where the place ends differs
+3	B	87	-	a numeral built by appending 1 is meant; dots alone are no numeral
+4	B	78	-	a second arrangement of the same kind as the first, which is written with dots
+5	either	50	-	same inference, only the layout of the premises differs
+6	either	40	-	longer chain: the minor premise may be the conclusion of the figure before or be written again
+7	B	88	-	the variable is the x of the formula just before
+8	either	50	-	one or two examples of relations; both do
+9	A	97	-	the sign for "or" is explained: at least one of A, B holds of x
+10	either	40	-	only the closing bracket at the end differs
+11	either	50	-	same list of signs, only the typing of the negation bar differs
+12	A	72	-	second requirement parallel to (Ex)(Ey)R: the quantifiers must be repeated (dots); the bare negation would contradict the first
+13	either	50	-	only a bracket, which may close the one opened in the text
+14	B	93	-	what is "satisfied" is the defining relation V, not the pair
+15	either	40	-	condition P alone suffices, but S(R) was introduced and could be added
+16	A	93	-	a proper name for the y determined by R(x,y) is introduced, parallel to the epsilon term after it
+17	A	80	-	two examples are announced, null set and set of all subsets; only A gives both
+18	either	50	-	same array, only layout
+19	A	82	-	the two numerals were introduced as a, b and are used so in the next formula
+20	B	97	-	reduces the commutation of b+c with b to that of c with b
+21	A	90	-	division with remainder: a = bq+r < bq+q; the sign "=<" makes no sense
+22	either	50	-	only a bracket
+23	either	50	-	only the type face
+24	either	50	-	only the type face
+25	either	50	-	only the type face
+26	either	50	-	only the type face
+27	B	97	-	negation of A is true when A is false
+28	A	98	-	De Morgan for the negated disjunction
+29	A	97	-	A&A replaceable by A, parallel to A v A
+30	B	97	-	distributive law needs both members
+31	either	45	-	the "or" sign follows in the text; only where the place ends differs
+32	B	97	-	the rule for "or" in the premise needs A->C too; the other formula is not valid
+33	A	93	-	an exercise to prove must be a valid formula
+34	B	87	-	dual counterpart after the rule for (Ea); the other formula was already obtained above
+35	B	90	-	second half beside (Aa & Bb) -> Aa
+36	either	45	-	both contain the needed formula; the rest belongs to the layout with the next row
+37	B	75	-	the result with the conjunction is needed, since the converse is then mentioned
+38	either	50	-	only the length of the bar
+39	A	90	-	starting formula for the contraposition that gives the goal; the other stands right after it
+40	either	45	-	same chain, the last member may belong to the next place
+41	B	73	-	the derivation must end with the formula announced as sufficient
+42	B	94	-	sufficient for the converse and obtained from (a)Aa -> Ab by contraposition
+43	A	85	-	the bound variable c of the formula is renamed to b
+44	either	50	-	only the type face
+45	either	50	-	only the type face
+46	either	50	-	only type face and a bracket
+47	either	50	-	only the type face
+48	either	45	-	the second formula follows in the text; only where the place ends differs
+49	either	45	-	the second formula follows in the text; only where the place ends differs
+50	either	45	-	the further formulas follow in the text; only where the place ends differs
+51	either	50	-	only the type face
+52	either	50	-	only an underline
+53	either	40	-	name of the abbreviation is a free choice; the hat elsewhere is doubtful
+54	B	74	-	the abbreviated formula just introduced is applied to kappa_a Ba; Re is not introduced
+55	either	50	-	only the typing of the ditto mark
+56	either	45	-	the remaining parts of the schema follow in the text
+57	A	97	-	the induction axiom, whose instances for 0 and b -> b' are proved next
+58	either	40	-	only the type face of the abbreviation
+59	either	40	-	only the type face of the abbreviation
+60	either	45	-	the antecedent stands in the text just before; only where the place begins differs
+61	A	82	-	same letter as in the induction step that follows
+62	B	82	-	same letter as in the premises and the derivation below
+63	A	95	-	replacing A by its negation gives the next formula
+64	B	82	-	the proof needs also that the predecessor of the epsilon value lacks A
+65	A	80	-	the further formula needed is the predecessor formula mentioned just before
+66	either	45	-	same inference schema, layout and repetition only
+67	either	45	-	free letter for a numeral
+68	either	45	-	free letter for a numeral
+69	either	50	-	free letter for a numeral
+70	either	50	-	free letter for a numeral
+71	either	50	-	free letter for a numeral
+72	either	50	-	free letter for a numeral
+73	either	45	-	only the item label, which already stands in the text
+74	either	50	-	only a brace
+75	either	50	-	same formula
+76	A	80	-	the letter of the instances just written; the other letter is the premise in the rule above
+77	A	82	-	functionals named with the German letter with indices right after; b is a variable
+78	B	83	-	the functionals just named, German letter
+79	B	83	-	the instances with a functional put in, as written above, not the form with a free variable
+80	either	50	-	only the type face
+81	either	50	-	only the type face
+82	either	50	-	only the type face
+83	either	50	-	only the type face
+84	either	50	-	only the type face
+85	either	50	-	only the type face

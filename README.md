@@ -323,6 +323,17 @@ Working notes with every experiment, dead end and decision are in
   stay with the candidates listed in the page files.  The held-back transcription cannot check any of the
   five places.  The English followed: three pages changed at the mark by program, one translated anew
   (38,105 tokens).
+- **28 Dec 2026: two typed formulas at one place, and the argument as arbiter** (H92,
+  `scripts/ms1927/arbiter.py`, record `annotations/ms1927/arbiter_h92/`).  At 127 places of the 1927 notebook
+  the collator and the second formula reader typed different formulas.  One reader with the typed pages and
+  no photograph was shown both, in random order and in one uniform typing, with 40 hidden controls cut from
+  the two readers' real differences.  Where it decided, it sided with the collator 63 times and with the
+  second reader once; at 63 places the argument does not decide (17 of them differ only in brackets, commas
+  or dots).  On sound controls it took the true formula 24 times of 24.  **Nothing changed in the edition:**
+  one condition of the rule fixed beforehand failed, and it failed because five of six controls of that kind
+  were broken by the builder (a letter command without its letter), which is corrected.  What the round
+  shows: a reader of the argument after a collator who had the argument ranks and hardly corrects; a second
+  opinion that can correct has to come from the ink.  135,529 tokens.
 
 ## Ground rules of the edition
 

@@ -46,7 +46,10 @@ SAME = {"\\rightarrow": "\\to", "\\longrightarrow": "\\to", "\\Rightarrow": "\\t
 def signs(text):
     """The signs of a typed formula in order, in one typing for every reader: a command, an escaped sign or one
     character; commands that only space the formula are left out, commands that the scorer takes for one sign are
-    written as one, and braces around a single sign are dropped.  Commas and dots stay."""
+    written as one, and braces around a single sign are dropped.  Commas and dots stay.  A German or script
+    letter (`\\mathfrak A`) is one sign, as it is for the scorer: a change between two readings then turns a letter
+    into its German form or back, and never leaves the command without its letter (the fault of the controls of
+    H92, where a bare `\\mathfrak` was put into formulas)."""
     s = re.sub(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " ", (text or "").replace("$", " "))
     sg = [SAME.get(x, x) for x in re.findall(r"\\[a-zA-Z]+|\\.|[^\s]", s) if x not in SPACING]
     while True:
@@ -56,7 +59,18 @@ def signs(text):
             if t == "{" and i + 2 < len(sg) and sg[i + 2] == "}" and sg[i + 1] not in "{}":
                 del sg[i + 2]; del sg[i]; break
         else:
-            return sg
+            break
+    out = []
+    for t in sg:                                                 # \mathfrak + letter -> one sign
+        if out and out[-1] in LETTER_COMMANDS and re.fullmatch(r"[A-Za-z]", t):
+            out[-1] = f"{out[-1]} {t}"
+        else:
+            out.append(t)
+    return out
+
+
+LETTER_COMMANDS = ("\\mathfrak", "\\mathcal")
+NEEDS = LETTER_COMMANDS + ("\\overline", "^", "_", "\\neg")            # signs that cannot end a formula
 
 
 def show(sg):
@@ -89,6 +103,9 @@ def sound(decoy, truth):
     """A wrong candidate must be a formula, differ from the true one as the scorer counts, keep the braces of the
     typing closed and be no worse in its round and square brackets than the true one is."""
     if not decoy or not norm(show(decoy)) or norm(show(decoy)) == norm(show(truth)):
+        return False
+    bare = lambda sg: sum(x in LETTER_COMMANDS for x in sg)       # a letter command whose letter is not a single letter (\mathfrak{ab}) or is missing
+    if bare(decoy) > bare(truth) or (decoy[-1] in NEEDS and truth[-1] not in NEEDS):
         return False
     d, t = depth(decoy), depth(truth)
     return d["{"] == (0, False) and all(d[o] == t[o] or d[o] == (0, False) for o in "([")
@@ -458,8 +475,10 @@ def look(places):
     from formulas import dist
     band = lambda d: "1" if d == 1 else "2-3" if d <= 3 else "4+"
     size = lambda n: "1-3" if n <= 3 else "4-9" if n <= 9 else "10+"
+    broken = lambda f: any(x in LETTER_COMMANDS and (i + 1 >= len(sg) or sg[i + 1] != "{") for sg in [signs(f)] for i, x in enumerate(sg)) or signs(f)[-1] in NEEDS
     for name, sel in (("asked", [x for x in places if x["kind"] == "asked"]), ("controls", [x for x in places if x["kind"] == "control"])):
         D = collections.Counter(); L = collections.Counter()
+        print(f"  {name}: candidates with a command that lacks its letter or ends the formula: {sum(broken(x[k]) for x in sel for k in 'AB')}")
         for x in sel:
             a, b = norm(x["A"]), norm(x["B"]); D[band(dist(list(a), list(b)))] += 1; L[size(max(len(a), len(b)))] += 1
         print(f"  {name:8s} {len(sel):3d} | signs that differ: " + ", ".join(f"{k}: {D[k]}" for k in ("1", "2-3", "4+")) + " | longer candidate, signs: " + ", ".join(f"{k}: {L[k]}" for k in ("1-3", "4-9", "10+")))

@@ -886,15 +886,16 @@ def second_reading_section(A):
            f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
            f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
            + (f"  {len(extra)} formulas only the second reader has are listed below the table." if extra else ""), ""]
-    first = lambda t: (t.get("third") or {}).get("was") or t["text"]
+    first = lambda t: (t.get("third") or {}).get("was") or (t.get("arbiter") or {}).get("was") or t["text"]
+    chosen = lambda t: " (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else ""
     if other and not looked:
-        out += ["| row | first reading (printed) | second reading |", "|---|---|---|"]
-        out += [f"| l{t['row']:02d} | {cell(t['text'])} | {cell(t['second']['text']) if t['second']['text'] else 'no formula typed at this place'} |" for t in other] + [""]
+        out += ["| row | first reading (printed" + (", unless the second is marked so" if any(t.get("arbiter") for t in other) else "") + ") | second reading |", "|---|---|---|"]
+        out += [f"| l{t['row']:02d} | {cell(first(t))} | {(cell(t['second']['text']) + chosen(t)) if t['second']['text'] else 'no formula typed at this place'} |" for t in other] + [""]
     elif other:
         note = lambda t: "; ".join(f"`{k['collator']}` or `{k['second']}`: " + (f"`{k[k['judged']]}`" + ("" if k["judged"] == "collator" else ", printed so") if k.get("judged") else "not settled")
                                    for k in t["third"]["looks"]) + ("; no other difference" if settled(t) else "") if t.get("third") else ""
         out += ["| row | first reading | second reading | third look at one letter |", "|---|---|---|---|"]
-        out += [f"| l{t['row']:02d} | {cell(first(t))} | {cell(t['second']['text']) if t['second']['text'] else 'no formula typed at this place'} | {cell(note(t))} |" for t in other] + [""]
+        out += [f"| l{t['row']:02d} | {cell(first(t))} | {(cell(t['second']['text']) + chosen(t)) if t['second']['text'] else 'no formula typed at this place'} | {cell(note(t))} |" for t in other] + [""]
         tl = A.get("third_look") or {}
         for q in tl.get("questions") or []:
             if not q.get("rows"):                            # a question no row of which could be put to the judge
@@ -1018,6 +1019,10 @@ def cmd_edition(args):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import marks as MK
             sec += MK.marks_section(A)
+        if A.get("arbiter"):                                    # scripts/ms1927/arbiter.py: two typed formulas at one place before a reader of the argument
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import arbiter as AR
+            sec += AR.arbiter_section(A)
         path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
         heading = HEADING.search(doc)
         if not heading:

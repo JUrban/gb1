@@ -1,0 +1,82 @@
+86	either	40	-	the sentence does not say clearly what may still be substituted; the wording is doubtful
+87	B	88	-	inference figure: the minor premise comes first, then the implication above the line, then the conclusion of the next row
+88	B	88	-	second premise of the figure (implication over the line); its consequent is exactly the next row
+89	A	93	-	existential replacement of the first premise, parallel to the next row; the extra letter in B has no role
+90	B	96	-	B is applied to c in the formula into which one substitutes
+91	B	92	-	the German letter of the premise, opposed to the German letter of the conclusion
+92	either	85	-	differ only by an underbrace
+93	A	88	-	general scheme of the all-rule with the letter C used in all following rows; B has the wrong letter
+94	B	94	-	the consequent is C in the rows before and after
+95	B	94	-	the consequent is C, as in the row before and in the conclusion
+96	either	70	-	differ only in the writing of brackets
+97	A	93	-	the premise for c must be the defining formula; with B the consequent would be a triviality and the later use fails
+98	A	93	-	the same formula; B carries a stray sign from elsewhere
+99	A	94	-	the all-rule has the consequent C of the line before
+100	B	94	-	existence formula proved by the alternative and abbreviated in the next row; A repeats the row before
+101	B	88	-	the property is asserted of the predicate K_A just introduced
+102	B	76	-	the value 0 in the negative case is needed for the conclusion and stands nowhere else
+103	A	70	-	the second chain (to the negation for B) is needed for the value 0 of the second term
+104	A	76	-	the value 0 of the second term is needed for the equality concluded below
+105	either	80	-	differ only by a brace
+106	A	82	-	this case must end in the equality; symmetric to the following row
+107	B	82	-	the negative case with the equality is needed to complete the case distinction
+108	either	78	-	differ only by a closing bracket
+109	A	97	-	premises of the induction scheme, used in the two cases
+110	B	86	-	further instances of the German term letter in the initial formulas
+111	B	86	-	further instances of the German term letter in the initial formulas
+112	A	90	-	trial replacement by 0: next the formula for 0 is false after reduction
+113	B	80	-	numeral as metavariable: German letter, as on the later page with the same argument
+114	B	80	-	same German numeral
+115	A	80	-	same German numeral
+116	A	80	-	German numeral
+117	B	80	-	German numeral
+118	B	80	-	German numeral
+119	A	80	-	German numeral
+120	A	92	-	the term a of the third kind of initial formula
+121	A	80	-	German numeral
+122	A	80	-	German numeral
+123	A	80	-	German numeral
+124	B	80	-	German numeral
+125	A	80	-	German numeral
+126	A	80	-	German numeral with strokes
+127	B	80	-	German numeral
+128	B	80	-	German numerals in the third formula
+129	A	97	-	value 0 when a or b is not in the set; the other value is defined next
+130	B	86	-	the value 3 already stands at the end of the row before; only the condition is missing
+131	A	95	-	the function itself represents the well-ordering
+132	B	68	-	the name g_0(a) is used in the next rows and is introduced nowhere else
+133	B	88	-	the determined function has the German letter in the rows around; the Latin g is a variable
+134	B	88	-	German letter of the function just introduced
+135	A	90	-	German letter, and the value at n' is needed for the following step
+136	B	93	-	a is the bound number variable, not the given initial value
+137	A	90	-	the German function is substituted for the variable g
+138	A	93	-	the condition becomes a<a' with the variable a
+139	either	90	-	differ only by a multiplication dot
+140	either	75	-	differ only by the inference line
+141	either	88	-	the same scheme, only arranged differently
+142	neither	80	A\to A\vee B	second of the five axioms for or and negation; neither candidate belongs to that list
+143	B	95	-	complete first axiom of the positive logic; A lacks the antecedent
+144	B	92	-	contraction belongs to the positive formulas; A has negation and stands in the other group
+145	either	92	-	the same sign
+146	B	88	-	numerals after the replacement: German letters
+147	B	87	-	German numeral
+148	A	87	-	German numeral
+149	A	88	-	axioms for the predicate Z just introduced and used below
+150	either	60	-	with or without a premise carried over from the row above; both are correct under the new definition
+151	B	82	-	definition of correct for numeral equations: German letters
+152	A	82	-	German letter for the sign to be tested
+153	A	82	-	German letter for the sign to be tested
+154	A	82	-	German letter for the sign to be tested
+155	A	82	-	German letter for the sign to be tested
+156	either	92	-	the same sign
+157	A	84	-	the recursive introduction needs the initial value too
+158	either	90	-	differ only by an underline
+159	either	90	-	differ only by an underline
+160	either	55	-	both correct; the further consequences in A are not demanded by the text
+161	either	58	-	differ by a gloss in brackets that is correct but not demanded
+162	A	90	-	complete formula; the extra sign in B has no role
+163	A	90	-	the case distinction must name the cases
+164	either	90	-	differ only by an underline
+165	A	92	-	the reduction result for a numeral z: the formula applied to z
+166	A	84	-	the implication needs its antecedent, the premise of the selection theorem
+167	either	90	-	differ only by an underline

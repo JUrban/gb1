@@ -1,0 +1,2979 @@
+{
+ "applied_to_the_edition": false,
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "answers": 167,
+   "of": 167,
+   "sittings": {
+    "opus_1": {
+     "answers": 85,
+     "of": 85,
+     "made_controls": 15,
+     "made_decided": 14,
+     "made_right": 14
+    },
+    "opus_2": {
+     "answers": 82,
+     "of": 82,
+     "made_controls": 13,
+     "made_decided": 11,
+     "made_right": 11
+    }
+   },
+   "made_controls": 28,
+   "made_decided": 25,
+   "made_right": 25,
+   "made_either": 3,
+   "made_neither": 0,
+   "third_controls": 6,
+   "third_decided": 6,
+   "third_right": 6,
+   "third_either": 0,
+   "third_neither": 0,
+   "near": [
+    12,
+    9,
+    9
+   ],
+   "ends": [
+    8,
+    8,
+    8
+   ],
+   "other": [
+    8,
+    8,
+    8
+   ],
+   "neither_controls": 6,
+   "neither_chose_one": 4,
+   "neither_said_neither": 1,
+   "wrong_controls": []
+  }
+ },
+ "counting": [],
+ "places": [
+  {
+   "name": "p018_l13_f1",
+   "id": 1,
+   "page": 18,
+   "pname": "IMG_1099_L",
+   "pg": "IMG_1099_L",
+   "row": 13,
+   "ord": 1,
+   "sub": "short",
+   "first": "$A =$",
+   "second": "$A = a_0, a_1 a_2 a_3 \\dots$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "the expansion follows in the next row anyway; only where the place ends differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p018_l20_f1",
+   "id": 2,
+   "page": 18,
+   "pname": "IMG_1099_L",
+   "pg": "IMG_1099_L",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$a_0 = b_0, a_1 = b_1, \\dots,$",
+   "second": "$a_0 = b_0, a_1 = b_1, \\dots, a_n = b_n$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "the last equation follows in the text; only where the place ends differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p031_l05_f1",
+   "id": 3,
+   "page": 31,
+   "pname": "IMG_1105_R",
+   "pg": "IMG_1105_R",
+   "row": 5,
+   "ord": 1,
+   "sub": "long",
+   "first": "$111\\dots1$",
+   "second": "$\\dots$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "87",
+     "formula": "-",
+     "reason": "a numeral built by appending 1 is meant; dots alone are no numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p031_l22_f2",
+   "id": 4,
+   "page": 31,
+   "pname": "IMG_1105_R",
+   "pg": "IMG_1105_R",
+   "row": 22,
+   "ord": 2,
+   "sub": "long",
+   "first": "$b_1 \\ b_{11} \\dots b_m$",
+   "second": "$b_1 b_{11} b_{m}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "78",
+     "formula": "-",
+     "reason": "a second arrangement of the same kind as the first, which is written with dots"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p045_l05_f1",
+   "id": 5,
+   "page": 45,
+   "pname": "IMG_1112_R",
+   "pg": "IMG_1112_R",
+   "row": 5,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{A} \\quad \\mathfrak{A} \\to \\mathfrak{B}}{\\mathfrak{B}}$",
+   "second": "$\\frac{\\begin{matrix} \\mathfrak{A} \\\\ \\mathfrak{A} \\to \\mathfrak{B} \\end{matrix}}{\\mathfrak{B}}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "same inference, only the layout of the premises differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p045_l06_f1",
+   "id": 6,
+   "page": 45,
+   "pname": "IMG_1112_R",
+   "pg": "IMG_1112_R",
+   "row": 6,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{B} \\to \\mathfrak{C}}{\\mathfrak{C}}$",
+   "second": "$\\frac{\\begin{matrix} \\mathfrak{B} \\\\ \\mathfrak{B} \\to \\mathfrak{C} \\end{matrix}}{\\mathfrak{C}}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "longer chain: the minor premise may be the conclusion of the figure before or be written again"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p045_l17_f1",
+   "id": 8,
+   "page": 45,
+   "pname": "IMG_1112_R",
+   "pg": "IMG_1112_R",
+   "row": 17,
+   "ord": 1,
+   "sub": "long",
+   "first": "$<(x,y) \\quad Zw(x,y,z)$",
+   "second": "$<(x,y)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "one or two examples of relations; both do"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p047_l21_f1",
+   "id": 10,
+   "page": 47,
+   "pname": "IMG_1113_R",
+   "pg": "IMG_1115_R",
+   "row": 21,
+   "ord": 1,
+   "sub": "long",
+   "first": "$P(1) \\& (x)(y)(P(x) \\& Seq(x,y) \\to P(y)) \\to (x)P(x)$",
+   "second": "$P(1) \\& (x)(y)(P(x) \\& {\\it Seq}(x,y) \\to P(y)) \\to (x) P(x$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "only the closing bracket at the end differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p050_l29_f3",
+   "id": 11,
+   "page": 50,
+   "pname": "IMG_1115_L",
+   "pg": "IMG_1117_R",
+   "row": 29,
+   "ord": 3,
+   "sub": "long",
+   "first": "$\\&, \\vee, \\to, \\overline{\\phantom{A}}, (x), (Ex)$",
+   "second": "$\\&, \\vee, \\to, \\overline{\\ }, (x), (Ex)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "same list of signs, only the typing of the negation bar differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p050_l10_f1",
+   "id": 12,
+   "page": 50,
+   "pname": "IMG_1115_L",
+   "pg": "IMG_1115_L",
+   "row": 10,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\dots \\overline{R(x,y)}$",
+   "second": "$\\overline{R(x,y)}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "72",
+     "formula": "-",
+     "reason": "second requirement parallel to (Ex)(Ey)R: the quantifiers must be repeated (dots); the bare negation would contradict the first"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p050_l17_f1",
+   "id": 13,
+   "page": 50,
+   "pname": "IMG_1115_L",
+   "pg": "IMG_1115_L",
+   "row": 17,
+   "ord": 1,
+   "sub": "long",
+   "first": "$V(x,y))$",
+   "second": "$V(x,y)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only a bracket, which may close the one opened in the text"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p050_l20_f1",
+   "id": 15,
+   "page": 50,
+   "pname": "IMG_1115_L",
+   "pg": "IMG_1115_L",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$V(x,y): (ER)(P(R) \\& S(R) \\& R(x,y))$",
+   "second": "$V(x,y): (ER)(P(R) \\& R(x,y))$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "condition P alone suffices, but S(R) was introduced and could be added"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p053_l25_f1",
+   "id": 17,
+   "page": 53,
+   "pname": "IMG_1116_R",
+   "pg": "IMG_1116_R",
+   "row": 25,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\varepsilon_x((y)\\overline{El}(y,x)) \\mid \\varepsilon_y(z)\\{El(z,y) \\rightleftarrows (u)(El(u,z) \\to El(u,x))\\}$",
+   "second": "$\\varepsilon_x ((y) \\overline{El} (y,x))$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "two examples are announced, null set and set of all subsets; only A gives both"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p054_l22_f1",
+   "id": 18,
+   "page": 54,
+   "pname": "IMG_1117_L",
+   "pg": "IMG_1117_L",
+   "row": 22,
+   "ord": 1,
+   "sub": "long",
+   "first": "$a_1 \\dots a_m \\quad b_1 \\dots b_n \\quad \\vdots \\quad k_1 \\dots k_s$",
+   "second": "$\\begin{matrix} a_1 \\dots a_m \\\\ b_1 \\dots b_n \\\\ \\vdots \\\\ k_1 \\dots k_s \\end{matrix}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "same array, only layout"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p059_l22_f1",
+   "id": 21,
+   "page": 59,
+   "pname": "IMG_1120_S",
+   "pg": "IMG_1120_S",
+   "row": 22,
+   "ord": 1,
+   "sub": "long",
+   "first": "$a = b\\cdot q + r < b\\cdot q + q, r < q$",
+   "second": "$a = b \\cdot q + r = < b \\cdot q + q, r < q$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "division with remainder: a = bq+r < bq+q; the sign \"=<\" makes no sense"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p063_l25_f1",
+   "id": 22,
+   "page": 63,
+   "pname": "IMG_1123_L",
+   "pg": "IMG_1123_L",
+   "row": 25,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{B}(a, b))$",
+   "second": "$\\mathfrak{B}(a,b)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only a bracket"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p070_l01_f1",
+   "id": 23,
+   "page": 70,
+   "pname": "IMG_1126_R",
+   "pg": "IMG_1126_R",
+   "row": 1,
+   "ord": 1,
+   "sub": "short",
+   "first": "$Seq$",
+   "second": "${\\it Seq}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p070_l03_f1",
+   "id": 24,
+   "page": 70,
+   "pname": "IMG_1126_R",
+   "pg": "IMG_1126_R",
+   "row": 3,
+   "ord": 1,
+   "sub": "long",
+   "first": "$A(Seq)$",
+   "second": "$A({\\it Seq})$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p070_l07_f1",
+   "id": 25,
+   "page": 70,
+   "pname": "IMG_1126_R",
+   "pg": "IMG_1126_R",
+   "row": 7,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(Ind)(R)\\overline{A}(R)$",
+   "second": "$({\\it Ind})(R) \\overline{A}(R)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p070_l09_f1",
+   "id": 26,
+   "page": 70,
+   "pname": "IMG_1126_R",
+   "pg": "IMG_1126_R",
+   "row": 9,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(E\\,Ind)(E\\,R)A(R)$",
+   "second": "$(E {\\it Ind})(E R) A(R)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p075_l20_f2",
+   "id": 28,
+   "page": 75,
+   "pname": "IMG_1129_R",
+   "pg": "IMG_1129_R",
+   "row": 20,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\overline{A} \\& \\overline{B}$",
+   "second": "$A \\& A$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "98",
+     "formula": "-",
+     "reason": "De Morgan for the negated disjunction"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p075_l20_f3",
+   "id": 29,
+   "page": 75,
+   "pname": "IMG_1129_R",
+   "pg": "IMG_1129_R",
+   "row": 20,
+   "ord": 3,
+   "sub": "short",
+   "first": "$A \\& A$",
+   "second": "$\\overline{A} \\& \\overline{B}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "97",
+     "formula": "-",
+     "reason": "A&A replaceable by A, parallel to A v A"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p076_l00_f1",
+   "id": 31,
+   "page": 76,
+   "pname": "IMG_1130_S",
+   "pg": "IMG_1130_S",
+   "row": 0,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\&$",
+   "second": "$\\&, \\vee$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "the \"or\" sign follows in the text; only where the place ends differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p078_l17_f1",
+   "id": 36,
+   "page": 78,
+   "pname": "IMG_1131_R",
+   "pg": "IMG_1131_R",
+   "row": 17,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a)(Aa \\& Bb) \\to (a)Aa \\} (a)(Aa \\& Bb)$",
+   "second": "$(a) (Aa \\& Bb) \\to (a) Aa$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "both contain the needed formula; the rest belongs to the layout with the next row"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p078_l18_f1",
+   "id": 37,
+   "page": 78,
+   "pname": "IMG_1131_R",
+   "pg": "IMG_1131_R",
+   "row": 18,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to Bb \\quad \\to ((a)Aa \\& Bb)$",
+   "second": "$\\to Bb$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "75",
+     "formula": "-",
+     "reason": "the result with the conjunction is needed, since the converse is then mentioned"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p078_l24_f1",
+   "id": 38,
+   "page": 78,
+   "pname": "IMG_1131_R",
+   "pg": "IMG_1131_R",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\overline{(a)} Aa \\to (Ea)\\overline{Aa}$",
+   "second": "$\\overline{(a)} Aa \\to (Ea) \\overline{A} a$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the length of the bar"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p079_l03_f1",
+   "id": 40,
+   "page": 79,
+   "pname": "IMG_1132_S",
+   "pg": "IMG_1132_S",
+   "row": 3,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\overline{(Ea)} \\overline{A} a \\to \\overline{\\overline{A}} b \\to A b$",
+   "second": "$\\overline{(Ea)} \\overline{A} a \\to \\overline{\\overline{A}} b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "same chain, the last member may belong to the next place"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p079_l03_f2",
+   "id": 41,
+   "page": 79,
+   "pname": "IMG_1132_S",
+   "pg": "IMG_1132_S",
+   "row": 3,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\overline{(Ea)} \\overline{A} a \\to (a) A a$",
+   "second": "$\\to Ab$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "73",
+     "formula": "-",
+     "reason": "the derivation must end with the formula announced as sufficient"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p079_l08_f1",
+   "id": 42,
+   "page": 79,
+   "pname": "IMG_1132_S",
+   "pg": "IMG_1132_S",
+   "row": 8,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\overline{A} b \\to \\overline{(a)} A a$",
+   "second": "$\\overline{(Ea)} \\overline{A} a \\to (a) Aa$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "94",
+     "formula": "-",
+     "reason": "sufficient for the converse and obtained from (a)Aa -> Ab by contraposition"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l02_f1",
+   "id": 44,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 2,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a) (A(a) \\rightleftarrows B(a)) \\& Sol(A)$",
+   "second": "$(a)(A(a) \\rightleftarrows B(a)) \\& {\\it Sol}(A)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l03_f1",
+   "id": 45,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 3,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to Sol(B)$",
+   "second": "$\\to {\\it Sol}(B)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l04_f1",
+   "id": 46,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$Sol(A) \\& (a) (A a \\rightleftarrows B a)$",
+   "second": "${\\it Sol}(A) \\& (a)(A(a) \\rightleftarrows Ba)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only type face and a bracket"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l12_f1",
+   "id": 47,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 12,
+   "ord": 1,
+   "sub": "long",
+   "first": "$Sol_a ((\\mathfrak{A} \\to a = 0) \\& (\\overline{\\mathfrak{A}} \\to a = 1))$",
+   "second": "${\\it Sol}_a ((\\mathfrak{A} \\to a = 0) \\& (\\overline{\\mathfrak{A}} \\to a = 1))$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l15_f1",
+   "id": 48,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 15,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{A} \\to \\mathfrak{B} 0$",
+   "second": "$\\mathfrak{A} \\to \\mathfrak{B} 0, \\mathfrak{B} 0 \\to (Ea) \\mathfrak{B} a$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "the second formula follows in the text; only where the place ends differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l16_f1",
+   "id": 49,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 16,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{A} \\to (Ea) \\mathfrak{B} a$",
+   "second": "$\\mathfrak{A} \\to (Ea) \\mathfrak{B} a, \\overline{\\mathfrak{A}} \\to \\mathfrak{B} 1$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "the second formula follows in the text; only where the place ends differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l17_f1",
+   "id": 50,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 17,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\overline{\\mathfrak{A}} \\to (Ea) \\mathfrak{B} a$",
+   "second": "$\\overline{\\mathfrak{A}} \\to (Ea) \\mathfrak{B} a . \\mathfrak{A} \\lor \\overline{\\mathfrak{A}} \\to (Ea) \\mathfrak{B} a, (Ea) \\mathfrak{B} a$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "the further formulas follow in the text; only where the place ends differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p080_l23_f2",
+   "id": 51,
+   "page": 80,
+   "pname": "IMG_1133_L",
+   "pg": "IMG_1133_L",
+   "row": 23,
+   "ord": 2,
+   "sub": "long",
+   "first": "$Sol \\mathfrak{B}$",
+   "second": "${\\it Sol} \\mathfrak{B}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p081_l23_f2",
+   "id": 52,
+   "page": 81,
+   "pname": "IMG_1133_R",
+   "pg": "IMG_1133_R",
+   "row": 23,
+   "ord": 2,
+   "sub": "long",
+   "first": "$A b \\to A \\varepsilon_a A a$",
+   "second": "$\\underline{Ab \\to A \\varepsilon_a Aa}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only an underline"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p084_l10_f1",
+   "id": 53,
+   "page": 84,
+   "pname": "IMG_1135_R",
+   "pg": "IMG_1135_R",
+   "row": 10,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(Sol \\hat{\\mathfrak{A}}_A)$",
+   "second": "$(Sol \\, \\mathfrak{A}_A)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "name of the abbreviation is a free choice; the hat elsewhere is doubtful"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p084_l15_f1",
+   "id": 54,
+   "page": 84,
+   "pname": "IMG_1135_R",
+   "pg": "IMG_1135_R",
+   "row": 15,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a)(A a \\rightleftarrows B a) \\to \\hat{\\mathfrak{A}}_A(\\kappa_a B a)$",
+   "second": "$(a) (A a \\rightleftarrows B a) \\to Re_A (\\kappa_a B a),$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "74",
+     "formula": "-",
+     "reason": "the abbreviated formula just introduced is applied to kappa_a Ba; Re is not introduced"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p084_l17_f1",
+   "id": 55,
+   "page": 84,
+   "pname": "IMG_1135_R",
+   "pg": "IMG_1135_R",
+   "row": 17,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\" \\to (\\kappa_a A a = \\kappa_a B a)$",
+   "second": "$'' \\to (\\kappa_a A a = \\kappa_a B a)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the typing of the ditto mark"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p084_l22_f1",
+   "id": 56,
+   "page": 84,
+   "pname": "IMG_1135_R",
+   "pg": "IMG_1135_R",
+   "row": 22,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{A} 0$",
+   "second": "$\\mathfrak{A} 0 \\quad \\underline{\\mathfrak{A} a \\to \\mathfrak{A} a'} \\quad \\mathfrak{A} a$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "the remaining parts of the schema follow in the text"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p085_l01_f1",
+   "id": 58,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 1,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{F}0$",
+   "second": "$F 0$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "only the type face of the abbreviation"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p085_l02_f1",
+   "id": 59,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 2,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{F}b \\to \\mathfrak{F}b'$",
+   "second": "$F b \\to F b'$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "40",
+     "formula": "-",
+     "reason": "only the type face of the abbreviation"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p085_l03_f1",
+   "id": 60,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 3,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to (Ab \\to Ab')$",
+   "second": "$(a) (A a \\to A a') \\to (A b \\to A b')$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "the antecedent stands in the text just before; only where the place begins differs"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p085_l05_f1",
+   "id": 61,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 5,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{K}1$",
+   "second": "$\\mathfrak{L} 1$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "same letter as in the induction step that follows"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p085_l21_f1",
+   "id": 64,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 21,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\{ Ab \\to A \\varepsilon_a Aa, \\varepsilon_a Aa = b' \\to \\overline{A}b \\}$",
+   "second": "$A b \\to A \\varepsilon_a A a$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "the proof needs also that the predecessor of the epsilon value lacks A"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p085_l22_f1",
+   "id": 65,
+   "page": 85,
+   "pname": "IMG_1136_L",
+   "pg": "IMG_1136_L",
+   "row": 22,
+   "ord": 1,
+   "sub": "long",
+   "first": "$a \\neq 0 \\to a = (\\delta a)'$",
+   "second": "$\\varepsilon_a A a = b' \\to \\overline{A} b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "the further formula needed is the predecessor formula mentioned just before"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p088_l05_f1",
+   "id": 66,
+   "page": 88,
+   "pname": "IMG_1137_R",
+   "pg": "IMG_1137_R",
+   "row": 5,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{S}, \\mathfrak{S}\\to\\mathfrak{T} / \\mathfrak{T}; \\mathfrak{S}, \\mathfrak{S}\\to\\mathfrak{T} / \\mathfrak{T}$",
+   "second": "$\\begin{array}{c} \\mathfrak{S} \\quad \\mathfrak{S} \\to \\mathfrak{T} \\\\ \\diagdown \\diagup \\\\ \\mathfrak{T} \\end{array}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "same inference schema, layout and repetition only"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p088_l13_f2",
+   "id": 67,
+   "page": 88,
+   "pname": "IMG_1137_R",
+   "pg": "IMG_1137_R",
+   "row": 13,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\delta \\mathfrak{k}'$",
+   "second": "$\\delta k'$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "free letter for a numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p088_l13_f3",
+   "id": 68,
+   "page": 88,
+   "pname": "IMG_1137_R",
+   "pg": "IMG_1137_R",
+   "row": 13,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{k}$",
+   "second": "$k$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "free letter for a numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p089_l04_f1",
+   "id": 69,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(\\mathfrak{a}')$",
+   "second": "$\\delta(n')$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "free letter for a numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p089_l05_f1",
+   "id": 70,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 5,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{a}$",
+   "second": "$n$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "free letter for a numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p089_l05_f2",
+   "id": 71,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 5,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\delta\\mathfrak{a}'$",
+   "second": "$\\delta n'$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "free letter for a numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p089_l05_f3",
+   "id": 72,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 5,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{a}$",
+   "second": "$n$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "free letter for a numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p089_l11_f1",
+   "id": 73,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 11,
+   "ord": 1,
+   "sub": "long",
+   "first": "$1 = 0', 2 = 0''$",
+   "second": "$a) 1 = 0', 2 = 0''$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "45",
+     "formula": "-",
+     "reason": "only the item label, which already stands in the text"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p089_l24_f1",
+   "id": 74,
+   "page": 89,
+   "pname": "IMG_1138_S",
+   "pg": "IMG_1138_S",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{A}0 \\quad \\mathfrak{A}a \\to \\mathfrak{A}a'}{\\mathfrak{A}\\mathfrak{z}}$",
+   "second": "$\\left\\{ \\frac{\\mathfrak{A} 0 \\quad \\mathfrak{A} a \\to \\mathfrak{A} a'}{\\mathfrak{A} \\mathfrak{z}} \\right.$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only a brace"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p091_l23_f1",
+   "id": 76,
+   "page": 91,
+   "pname": "IMG_1139_R",
+   "pg": "IMG_1139_R",
+   "row": 23,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{K}$",
+   "second": "$\\mathfrak{A}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "the letter of the instances just written; the other letter is the premise in the rule above"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p091_l23_f2",
+   "id": 77,
+   "page": 91,
+   "pname": "IMG_1139_R",
+   "pg": "IMG_1139_R",
+   "row": 23,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{b}$",
+   "second": "$b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "functionals named with the German letter with indices right after; b is a variable"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p091_l25_f3",
+   "id": 78,
+   "page": 91,
+   "pname": "IMG_1139_R",
+   "pg": "IMG_1139_R",
+   "row": 25,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{b}_\\nu$",
+   "second": "$b_{\\nu}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "83",
+     "formula": "-",
+     "reason": "the functionals just named, German letter"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p093_l02_f2",
+   "id": 80,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 2,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol} \\mathfrak{A}$",
+   "second": "$Sol \\mathfrak{A}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p093_l08_f2",
+   "id": 81,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 8,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol} \\mathfrak{B}$",
+   "second": "$Sol \\mathfrak{B}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p093_l12_f1",
+   "id": 82,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 12,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol} \\mathfrak{A}$",
+   "second": "$Sol \\mathfrak{A}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p093_l14_f1",
+   "id": 83,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 14,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol}_b \\mathfrak{B} a,b$",
+   "second": "$Sol_b \\mathfrak{B} a, b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p093_l15_f1",
+   "id": 84,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 15,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol}_a \\mathfrak{A} a, \\varepsilon_b (\\mathfrak{B} a,b)$",
+   "second": "$Sol_a \\mathfrak{A} a, \\varepsilon_b (\\mathfrak{B} a, b)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p093_l16_f1",
+   "id": 85,
+   "page": 93,
+   "pname": "IMG_1140_R",
+   "pg": "IMG_1140_R",
+   "row": 16,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Sol}_a \\mathfrak{A} (a,c)$",
+   "second": "$Sol_a \\mathfrak{A}(a, c)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "50",
+     "formula": "-",
+     "reason": "only the type face"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p094_l09_f1",
+   "id": 87,
+   "page": 94,
+   "pname": "IMG_1141_L",
+   "pg": "IMG_1141_L",
+   "row": 9,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{B}a$",
+   "second": "$\\underline{\\mathfrak{B} a \\to (\\mathfrak{A} a \\to \\mathfrak{A} a \\& \\mathfrak{B} a)}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "inference figure: the minor premise comes first, then the implication above the line, then the conclusion of the next row"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p094_l09_f2",
+   "id": 88,
+   "page": 94,
+   "pname": "IMG_1141_L",
+   "pg": "IMG_1141_L",
+   "row": 9,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\underline{\\mathfrak{B}a \\to (\\mathfrak{A}a \\to \\mathfrak{A}a \\& \\mathfrak{B}a)}$",
+   "second": "$\\mathfrak{B} a$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "second premise of the figure (implication over the line); its consequent is exactly the next row"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p094_l26_f3",
+   "id": 90,
+   "page": 94,
+   "pname": "IMG_1141_L",
+   "pg": "IMG_1141_L",
+   "row": 26,
+   "ord": 3,
+   "sub": "long",
+   "first": "$Bc : \\mathfrak{S}c \\to \\mathfrak{T}c$",
+   "second": "$B b : \\mathfrak{S} c \\to \\mathfrak{T} c$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "96",
+     "formula": "-",
+     "reason": "B is applied to c in the formula into which one substitutes"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p095_l11_f1",
+   "id": 92,
+   "page": 95,
+   "pname": "IMG_1141_R",
+   "pg": "IMG_1141_R",
+   "row": 11,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(Eb)(\\mathfrak{A}b \\& (\\mathfrak{K}b, a \\to \\mathfrak{K}b, a'))$",
+   "second": "$(Eb)(\\mathfrak{A}b \\& \\underbrace{(\\mathfrak{K}b,a \\to \\mathfrak{K}b,a')})$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "85",
+     "formula": "-",
+     "reason": "differ only by an underbrace"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p095_l20_f1",
+   "id": 93,
+   "page": 95,
+   "pname": "IMG_1141_R",
+   "pg": "IMG_1141_R",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{B} \\to \\mathfrak{C}a$",
+   "second": "$\\mathfrak{B} \\to \\mathfrak{L}a, \\mathfrak{B}\\varepsilon \\to \\mathfrak{L}\\varepsilon,a$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "general scheme of the all-rule with the letter C used in all following rows; B has the wrong letter"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p095_l25_f1",
+   "id": 95,
+   "page": 95,
+   "pname": "IMG_1141_R",
+   "pg": "IMG_1141_R",
+   "row": 25,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{A}c \\to (\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+   "second": "$\\mathfrak{A}c \\to (\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a) \\mathfrak{L}c,a))$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "94",
+     "formula": "-",
+     "reason": "the consequent is C, as in the row before and in the conclusion"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p096_l04_f1",
+   "id": 96,
+   "page": 96,
+   "pname": "IMG_1142_S",
+   "pg": "IMG_1142_S",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(Ea)(Eb)(\\mathfrak{A} (a,u) \\& \\mathfrak{A} (b,v) \\& (u=v \\to (Aa \\to Ab)))$",
+   "second": "$(Ea)(Eb)(\\mathfrak{A}(a,u) \\& \\mathfrak{A}b,v) \\& (u=v \\to (Aa \\to Ab)))$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "70",
+     "formula": "-",
+     "reason": "differ only in the writing of brackets"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p096_l18_f1",
+   "id": 97,
+   "page": 96,
+   "pname": "IMG_1142_S",
+   "pg": "IMG_1142_S",
+   "row": 18,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{A} (a,u) \\& A(a,u) \\to (\\mathfrak{A} c,u \\to A(c,u))$",
+   "second": "$\\mathfrak{A}(a,u) \\& A(a,u) \\to (Ac,u \\to A(c,u))$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "93",
+     "formula": "-",
+     "reason": "the premise for c must be the defining formula; with B the consequent would be a triviality and the later use fails"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p097_l13_f1",
+   "id": 101,
+   "page": 97,
+   "pname": "IMG_1143_L",
+   "pg": "IMG_1143_L",
+   "row": 13,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{Vol} \\mathfrak{K} _A$",
+   "second": "${\\it Vol} R_{A}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "the property is asserted of the predicate K_A just introduced"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l09_f1",
+   "id": 102,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 9,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(\\overline{A} \\varepsilon_a Aa \\to \\overline{A}b \\quad \\overline{A} \\varepsilon_a Aa \\to \\varepsilon_a Aa = 0$",
+   "second": "$( \\overline{A} \\varepsilon_a Aa \\to \\overline{A} b$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "76",
+     "formula": "-",
+     "reason": "the value 0 in the negative case is needed for the conclusion and stands nowhere else"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l10_f1",
+   "id": 103,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 10,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to \\overline{B}b \\quad \\overline{A} \\varepsilon_a Aa \\to \\overline{B} \\varepsilon_a (Ba)$",
+   "second": "$\\to \\overline{B} b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "70",
+     "formula": "-",
+     "reason": "the second chain (to the negation for B) is needed for the value 0 of the second term"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l11_f1",
+   "id": 104,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 11,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to \\overline{B} \\varepsilon_a (Ba) \\quad \\to \\varepsilon_a Ba = 0$",
+   "second": "$\\to \\overline{B} \\varepsilon_a (Ba)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "76",
+     "formula": "-",
+     "reason": "the value 0 of the second term is needed for the equality concluded below"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l15_f1",
+   "id": 105,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 15,
+   "ord": 1,
+   "sub": "long",
+   "first": "$A \\varepsilon_a (Ba) \\to \\varepsilon_a (Aa) \\leq \\varepsilon_a (Ba)$",
+   "second": "$A \\varepsilon_a (Ba) \\to \\varepsilon_a (Aa) \\leq \\varepsilon_a (Ba) \\{$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "differ only by a brace"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l14_f1",
+   "id": 106,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 14,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\{ \\overline{A} \\varepsilon_a (Ba) \\to \\overline{B} \\varepsilon_a (Ba) \\to \\varepsilon_a Aa = \\varepsilon_a Ba$",
+   "second": "$\\overline{A} \\varepsilon_a (Ba) \\to \\overline{B} \\varepsilon_a (Ba)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "this case must end in the equality; symmetric to the following row"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l16_f1",
+   "id": 107,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 16,
+   "ord": 1,
+   "sub": "long",
+   "first": "$B \\varepsilon_a (Aa) \\to \\varepsilon_a (Ba) \\leq \\varepsilon_a (Aa) \\quad \\overline{B} \\varepsilon_a (Aa) \\to \\varepsilon_a Aa = \\varepsilon_a Ba$",
+   "second": "$B \\varepsilon_a (Aa) \\to \\varepsilon_a (Ba) \\leq \\varepsilon_a (Aa)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "the negative case with the equality is needed to complete the case distinction"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p098_l17_f1",
+   "id": 108,
+   "page": 98,
+   "pname": "IMG_1143_R",
+   "pg": "IMG_1143_R",
+   "row": 17,
+   "ord": 1,
+   "sub": "long",
+   "first": "$A \\varepsilon_a (Ba) \\& B(\\varepsilon_a Aa) \\to \\varepsilon_a (Aa) = \\varepsilon_a (Ba)$",
+   "second": "$A \\varepsilon_a (Ba) \\,\\&\\, B (\\varepsilon_a Aa) \\to \\varepsilon_a (Aa) = \\varepsilon_a (Ba) )$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "78",
+     "formula": "-",
+     "reason": "differ only by a closing bracket"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l08_f2",
+   "id": 110,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 8,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{b}$",
+   "second": "$b$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "86",
+     "formula": "-",
+     "reason": "further instances of the German term letter in the initial formulas"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l08_f3",
+   "id": 111,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 8,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{c}, \\dots, \\mathfrak{k}$",
+   "second": "$c, \\dots, k$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "86",
+     "formula": "-",
+     "reason": "further instances of the German term letter in the initial formulas"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l15_f1",
+   "id": 113,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 15,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{z}$",
+   "second": "$z$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "numeral as metavariable: German letter, as on the later page with the same argument"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l15_f2",
+   "id": 114,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 15,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{A}\\mathfrak{z}$",
+   "second": "$\\mathfrak{A} z$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "same German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l16_f2",
+   "id": 115,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 16,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{z}$",
+   "second": "$z$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "same German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l17_f1",
+   "id": 116,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 17,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_0$",
+   "second": "$z_0$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l17_f2",
+   "id": 117,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 17,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\mathfrak{A}\\mathfrak{z}_0$",
+   "second": "$\\mathfrak{A} z_0$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l17_f3",
+   "id": 118,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 17,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_0$",
+   "second": "$z_0$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l18_f2",
+   "id": 119,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 18,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_0$",
+   "second": "$z_0$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l20_f1",
+   "id": 120,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 20,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{a}$",
+   "second": "$\\mathfrak{n}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "92",
+     "formula": "-",
+     "reason": "the term a of the third kind of initial formula"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l20_f2",
+   "id": 121,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 20,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_1$",
+   "second": "$z_1^{*}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l20_f3",
+   "id": 122,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 20,
+   "ord": 3,
+   "sub": "long",
+   "first": "$\\mathfrak{A}\\mathfrak{z}_1$",
+   "second": "$\\mathfrak{A} z_1^{*}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l21_f1",
+   "id": 123,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 21,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_1$",
+   "second": "$z_1^{*}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l21_f2",
+   "id": 124,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 21,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_0$",
+   "second": "$z_0$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l21_f3",
+   "id": 125,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 21,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_1$",
+   "second": "$z_1$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l22_f1",
+   "id": 126,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 22,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{z}_0''''$",
+   "second": "$z_0''''$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral with strokes"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l22_f2",
+   "id": 127,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 22,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{z}_0$",
+   "second": "$z_0$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p099_l22_f3",
+   "id": 128,
+   "page": 99,
+   "pname": "IMG_1144_S",
+   "pg": "IMG_1144_S",
+   "row": 22,
+   "ord": 3,
+   "sub": "long",
+   "first": "$\\delta(\\mathfrak{z}_0 \\mathfrak{z}_1) = 0$",
+   "second": "$\\delta (z_0 z_1) = 0$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "80",
+     "formula": "-",
+     "reason": "German numerals in the third formula"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p100_l10_f1",
+   "id": 130,
+   "page": 100,
+   "pname": "IMG_1145_L",
+   "pg": "IMG_1145_L",
+   "row": 10,
+   "ord": 1,
+   "sub": "short",
+   "first": "$a \\succ b$",
+   "second": "$= 3 \\text{ „ } a \\succ b$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "86",
+     "formula": "-",
+     "reason": "the value 3 already stands at the end of the row before; only the condition is missing"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p101_l17_f3",
+   "id": 132,
+   "page": 101,
+   "pname": "IMG_1145_R",
+   "pg": "IMG_1145_R",
+   "row": 17,
+   "ord": 3,
+   "sub": "long",
+   "first": "$\\underbrace{\\varphi(a, 0, \\mathfrak{a}, 0)}_{\\mathfrak{g}_0(a)}$",
+   "second": "$\\varphi(a, 0, \\mathfrak{a}, 0)$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "68",
+     "formula": "-",
+     "reason": "the name g_0(a) is used in the next rows and is introduced nowhere else"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p101_l27_f1",
+   "id": 135,
+   "page": 101,
+   "pname": "IMG_1145_R",
+   "pg": "IMG_1145_R",
+   "row": 27,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{g}_{f,n}(0) = f(0) \\quad \\mathfrak{g}_{f,n}(n') = \\mathfrak{b}(f(n), n) = \\mathfrak{b}(\\mathfrak{g}_{f,n}(n), n)$",
+   "second": "$g_{f, n}(0) = f(0)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "German letter, and the value at n' is needed for the following step"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p102_l14_f3",
+   "id": 137,
+   "page": 102,
+   "pname": "IMG_1146_S",
+   "pg": "IMG_1146_S",
+   "row": 14,
+   "ord": 3,
+   "sub": "long",
+   "first": "$\\mathfrak{g}_{f,n}(a)$",
+   "second": "$g_{f, n}(a)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "the German function is substituted for the variable g"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p109_l29_f1",
+   "id": 139,
+   "page": 109,
+   "pname": "IMG_1120_R",
+   "pg": "IMG_1120_R",
+   "row": 29,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\cdot \\dots \\cdot (1 + \\frac{1}{p_k} + \\dots + \\frac{1}{p_k^{n_k}})$",
+   "second": "$\\dots \\cdot (1+\\frac{1}{p_k}+\\dots+\\frac{1}{p_k^{n_k}})$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "differ only by a multiplication dot"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p111_l13_f1",
+   "id": 140,
+   "page": 111,
+   "pname": "IMG_1128_R",
+   "pg": "IMG_1128_R",
+   "row": 13,
+   "ord": 1,
+   "sub": "short",
+   "first": "$B \\to C$",
+   "second": "$\\underline{B \\to C}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "75",
+     "formula": "-",
+     "reason": "differ only by the inference line"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p112_l04_f1",
+   "id": 141,
+   "page": 112,
+   "pname": "IMG_1130_L",
+   "pg": "IMG_1130_L",
+   "row": 4,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\frac{\\mathfrak{S} \\quad \\mathfrak{S} \\to \\mathfrak{T}}{\\mathfrak{T}}$",
+   "second": "$\\frac{\\begin{array}{c} \\mathfrak{S} \\\\ \\mathfrak{S} \\to \\mathfrak{T} \\end{array}}{\\mathfrak{T}}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "the same scheme, only arranged differently"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p112_l21_f1",
+   "id": 143,
+   "page": 112,
+   "pname": "IMG_1130_L",
+   "pg": "IMG_1130_L",
+   "row": 21,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to (B \\to A)$",
+   "second": "$A \\to (B \\to A)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "95",
+     "formula": "-",
+     "reason": "complete first axiom of the positive logic; A lacks the antecedent"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l11_f1",
+   "id": 146,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 11,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\mathfrak{a} = \\mathfrak{b} \\to \\mathfrak{A}$",
+   "second": "$a = b \\to \\mathfrak{A}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "88",
+     "formula": "-",
+     "reason": "numerals after the replacement: German letters"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l11_f2",
+   "id": 147,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 11,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{a}$",
+   "second": "$a$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "87",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l11_f3",
+   "id": 148,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 11,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{b}$",
+   "second": "$b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "87",
+     "formula": "-",
+     "reason": "German numeral"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l20_f1",
+   "id": 150,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\to (a = b \\to (Aa \\to Ab))$",
+   "second": "$(a = b \\to (A a \\to A b))$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "60",
+     "formula": "-",
+     "reason": "with or without a premise carried over from the row above; both are correct under the new definition"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l22_f2",
+   "id": 151,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 22,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{a} = \\mathfrak{b}$",
+   "second": "$a = b$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "B",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "definition of correct for numeral equations: German letters"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l22_f3",
+   "id": 152,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 22,
+   "ord": 3,
+   "sub": "short",
+   "first": "$\\mathfrak{a}$",
+   "second": "$a$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "German letter for the sign to be tested"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l22_f4",
+   "id": 153,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 22,
+   "ord": 4,
+   "sub": "short",
+   "first": "$\\mathfrak{b}$",
+   "second": "$b$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "German letter for the sign to be tested"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l23_f1",
+   "id": 154,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 23,
+   "ord": 1,
+   "sub": "short",
+   "first": "$Z\\mathfrak{a}$",
+   "second": "$Z a$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "German letter for the sign to be tested"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p115_l23_f2",
+   "id": 155,
+   "page": 115,
+   "pname": "IMG_1138_L",
+   "pg": "IMG_1138_L",
+   "row": 23,
+   "ord": 2,
+   "sub": "short",
+   "first": "$\\mathfrak{a}$",
+   "second": "$a$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "82",
+     "formula": "-",
+     "reason": "German letter for the sign to be tested"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l06_f2",
+   "id": 157,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 6,
+   "ord": 2,
+   "sub": "long",
+   "first": "$\\delta(a,0)=a, \\delta(a,b')=\\delta\\delta(a,b)$",
+   "second": "$\\delta(a,b') = \\delta \\delta(a,b)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "84",
+     "formula": "-",
+     "reason": "the recursive introduction needs the initial value too"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l10_f1",
+   "id": 158,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 10,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a,b)\\neq 0\\to a=b+\\delta(a,b)$",
+   "second": "$\\underline{\\delta(a,b) \\neq 0 \\to a = b + \\delta(a,b)}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "differ only by an underline"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l13_f1",
+   "id": 159,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 13,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a+c,b+c)=\\delta(a,b)$",
+   "second": "$\\underline{\\delta(a+c,b+c) = \\delta(a,b)}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "differ only by an underline"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l14_f1",
+   "id": 160,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 14,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a+b,b)=a, \\delta(a,a)=0 \\quad (a<b\\to a\\neq b)$",
+   "second": "$\\delta(a+b,b) = a$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "55",
+     "formula": "-",
+     "reason": "both correct; the further consequences in A are not demanded by the text"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l16_f1",
+   "id": 161,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 16,
+   "ord": 1,
+   "sub": "long",
+   "first": "$\\delta(a,b)\\neq 0\\to\\delta(a',b)\\neq 0 \\quad (b<a\\to b<a')$",
+   "second": "$\\delta(a,b) \\neq 0 \\to \\delta(a',b) \\neq 0$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "58",
+     "formula": "-",
+     "reason": "differ by a gloss in brackets that is correct but not demanded"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l19_f1",
+   "id": 163,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 19,
+   "ord": 1,
+   "sub": "long",
+   "first": "$1. \\delta(a,b)\\neq 0, 2. \\delta(a,b+c)\\neq 0, 3. \\delta(a,b)=\\delta(a,b+c)=0)$",
+   "second": "$1. $",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "the case distinction must name the cases"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p116_l24_f1",
+   "id": 164,
+   "page": 116,
+   "pname": "IMG_1142_R",
+   "pg": "IMG_1142_R",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a<b \\vee b<a \\vee a=b)$",
+   "second": "$\\underline{(a < b \\vee b < a \\vee a = b)}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "differ only by an underline"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p117_l01_f1",
+   "id": 165,
+   "page": 117,
+   "pname": "IMG_1144_R",
+   "pg": "IMG_1144_R",
+   "row": 1,
+   "ord": 1,
+   "sub": "short",
+   "first": "$\\mathfrak{A}\\mathfrak{z}$",
+   "second": "$\\mathfrak{A}$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "92",
+     "formula": "-",
+     "reason": "the reduction result for a numeral z: the formula applied to z"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p117_l20_f1",
+   "id": 166,
+   "page": 117,
+   "pname": "IMG_1144_R",
+   "pg": "IMG_1144_R",
+   "row": 20,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a)(Eb) \\mathfrak{A}a,b \\to (a) \\mathfrak{A}a,\\varepsilon_b (\\mathfrak{A}a,b)$",
+   "second": "$\\to (a) \\mathfrak{A} a, \\varepsilon_b (\\mathfrak{A} a,b)$",
+   "first_is": "A",
+   "argument": {
+    "opus": {
+     "answer": "A",
+     "certainty": "84",
+     "formula": "-",
+     "reason": "the implication needs its antecedent, the premise of the selection theorem"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  },
+  {
+   "name": "p117_l24_f1",
+   "id": 167,
+   "page": 117,
+   "pname": "IMG_1144_R",
+   "pg": "IMG_1144_R",
+   "row": 24,
+   "ord": 1,
+   "sub": "long",
+   "first": "$(a) \\mathfrak{A}a \\varepsilon_b (\\mathfrak{A}a,b) \\to (Ef)(a) \\mathfrak{A}a,f(a)$",
+   "second": "$\\underline{(a) \\mathfrak{A} a \\varepsilon_b (\\mathfrak{A} a,b) \\to (Ef)(a) \\mathfrak{A} a,f(a)}$",
+   "first_is": "B",
+   "argument": {
+    "opus": {
+     "answer": "either",
+     "certainty": "90",
+     "formula": "-",
+     "reason": "differ only by an underline"
+    }
+   },
+   "decision": "as it was",
+   "why": "no reader of the argument counts"
+  }
+ ]
+}

@@ -20190,3 +20190,111 @@ than a reader's real slip, even when it is cut from real slips.  One reader, one
 by program where the formula can be placed without doubt (`english.py`), otherwise the page is translated
 anew, about 15,000 to 40,000 tokens a page; I expect that for a few pages at most and will say what it
 came to.
+
+## H92 result: the argument sides with the collator at 63 of 64 places it decides; the round is a list, and one of its gates was broken by my own controls (28 Dec 2026, 11:11 UTC)
+
+*Run.*  Two sittings of one Opus reader, one after the other, each alone in its folder with `TASK.md` and
+`pages.md`: 75,100 tokens and 6 tool calls, 60,429 and 4; both logs "outside paths: none".  135,529 tokens
+against about 130,000 stated.  167 answers of 167.  The packet is the dry build of the registered code, byte
+for byte.
+
+*Controls, as registered* (`arbiter.py score`).  Made controls: chose at 25 of 28, the true formula at 25
+(near 9 of 9 decided of 12, ends 8 of 8, other 8 of 8; `either` 3).  Pairs a third look settled: 6 of 6 as
+the third look.  Both candidates wrong: took one at 4 of 6 (`neither` 1, `either` 1).  By sitting: 14 of 14
+decided of 15, 11 of 11 of 13.
+**Rule 1 is not met** (4 is more than 2): the reader does not count, the round is a list, the edition does
+not change.  Evaluator: all sums unchanged, nothing applied.
+
+*What I found when I looked at the controls on pages outside held-back blocks, after scoring.*  Several
+wrong candidates are no formulas: `\mathfrak` without its letter, or twice.  The builder took the command
+and its letter for two signs, so the commonest real difference between the two readers (a German letter
+against a Latin one) became "put a `\mathfrak` after this sign".  Counted over all controls by program
+(scratch scripts; sums only for the held-back pages): 5 of the 6 both-wrong controls and 4
+of the 28 others hold such a candidate.  At all 4 both-wrong controls where the reader "took a wrong
+formula" it took the candidate with the stray command, and that candidate without the stray command is the
+true formula; the fifth it answered `either`; the one sound control of the kind it answered `neither`.
+Of the 4 faulty ones among the others: `either` 3, right 1; **on the 24 sound ones 24 right**.
+**So the gate that failed measured my builder, not the reader.**  I do not rewrite the rule after the fact:
+nothing is applied.  What cannot be said from this round is how often the reader says `neither` when both
+readings are wrong (one sound control).  The builder is corrected (a German letter is one sign; a command
+without its letter is refused; `look` prints how many such candidates a packet has: 0 in a new dry build),
+with tests.  Lesson for the memory file: **look at a sample of built controls on development material before
+the round, not only at their counts**; the 1927 lists hold no development page, which is why I checked this
+packet by counts alone, and counts did not show a formula that is no formula.
+
+*The places asked* (sums; I have seen no asked place, candidate or answer).
+
+| the two readings differ in | places | first | second | either |
+|---|---|---|---|---|
+| only the script of letters (German or Latin, underlined) | 30 | 26 | 0 | 4 |
+| a run that one has more at an end | 34 | 16 | 1 | 17 |
+| one sign replaced | 9 | 5 | 0 | 4 |
+| only brackets, commas, dots | 17 | 0 | 0 | 17 |
+| otherwise | 37 | 16 | 0 | 21 |
+| all | 127 | 63 | 1 | 63 |
+
+No `neither`.  Long formulas: 34 / 1 / 52; short: 29 / 0 / 11.  Pages of held-back blocks: 40 / 0 / 19;
+other pages: 23 / 1 / 44.  Where one reading is the other with a run more at an end: the longer one is the
+first reading at 19 (chosen 12, `either` 7), the second at 15 (first chosen 4, second 1, `either` 10).
+Certainty: first, median 82 (68 to 98); either, median 50.  The two sittings differ much (first 17 and
+either 49; first 46, second 1, either 14), and most of that is what their pages hold: 24 of the 30
+script-only pairs lie in the second sitting's pages and all 24 went to the first reading.
+
+*Against the expectation.*  Held: right at 90 % or more of the decided controls; as the third look at 4 or
+more of 6 (6); the first reading more often than the second.  Not held: chooses at 16 to 22 made controls
+(25); `either` mostly at the ends kind (none there; the three were faulty script controls); a wrong formula
+at 1 or 2 of 6 (4, see above); first at 35 to 50 (63); **second at 15 to 30 (1)**; either at 35 to 55 (63);
+neither at 8 to 20 (0).
+
+*What it means.*
+1. **Where the argument decides, it sides with the collator: 63 to 1.**  The collator typed its formulas
+   with the text of the page before it; the second reader typed blind from the row pictures.  A reader of
+   the argument finds that the formula of the one who used the argument fits the argument.  That is
+   agreement with the collator's understanding and no second witness of the ink.  It agrees with what the
+   ink said where it was asked (stage 10: nine letter questions for the collator, one for the second
+   reader), so it is probably mostly right; but this stage cannot tell "fits because he wrote it" from
+   "fits because the collator made it fit".
+2. **So the stage ranks and hardly corrects.**  Had the reader counted, one formula of 127 would have
+   changed.  A text-only arbiter after a collator who had the text is nearly idle.  To correct the collator
+   the second opinion must come from the ink.
+3. The useful part for the edition is the other half: at 63 places the argument cannot decide, and 17 of
+   them are pairs that differ only in brackets, commas or dots.  Those 17 doubt marks stand for a
+   difference of typing more than of reading; the comparison of the two readers (`fnorm`) could be taught
+   to see through some of them.  Not done here; it needs the pairs looked at, which I may do only on
+   development pages.
+4. The 30 script-only pairs: both readers typed the same formula up to German or Latin letters, and the
+   argument fixes the script at 26.  Six of those are long formulas that carry a doubt mark only for the
+   script.  A rule to take such a mark off (the two readers agree sign for sign apart from script, and the
+   page's own agreed formulas fix the script) would be a new rule and needs its own registration; stage 10
+   asks the ink the same question where a page has three or more such places.
+
+*What it is worth as a stage.*  `scripts/ms1927/arbiter.py`: packet (uniform typing of candidates, rows read
+in from other pages, controls cut from the readers' real differences, a table of how like the work the
+controls are, and now a count of broken candidates), score, check, apply, publish; `collate.py` prints the
+answers in the page file and marks a second reading that is printed; `english.py carry` now also follows a
+formula read otherwise (tested on made-up sentences; not used, since nothing changed).  On another
+manuscript the stage should run only where the first reader did not have the argument, or with an ink
+reader beside it.
+
+*Record.*  `annotations/ms1927/arbiter_h92/` (README, places, the two sittings' pages and answers, outcome,
+check, PROVENANCE).  `edition/ms1927` rebuilds with 0 files differing; the English publishes with no file
+changed.
+
+*Answer to the other worker (notes 100 to 110).*  Your point that a control must look like the work was the
+right one and I still got it half wrong: my pairs matched the work in size and in how many signs differ,
+and a share of them were not formulas.  Your note 104 (the argument reader's errors sit at the right end,
+three times shorter) shows here from the other side: where the second reading is the longer one, the reader
+kept the collator's shorter one at 4 and took the longer at 1.  The eleven marks of H91 are untouched by
+this round.
+
+*Next, not started; each is a spending decision and none is registered.*
+(a) The 34 long formulas where the argument requires the collator's reading: one blind reader of the ink
+types what stands there, without either candidate (the packet builder of H90 with the formula taken out);
+where the typing is the collator's, sign for sign, the mark goes, as in the third, blind reading of the
+doubtful formulas of 1929/30 (two of three readers of the ink, and here the argument too).  About 140,000 tokens for 34 places and 12 controls.
+(b) The eleven marks of H91, as the other worker's notes 102 to 108 advise (who owns the ink; both ends of
+a stroke before any candidate).
+(c) Without an agent: see through bracket, comma and dot differences in the comparison of two formula
+readings, on development pages of 1929/30.
+
+Tests: 409 of 409.  Supplied files: 299 unchanged.

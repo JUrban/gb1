@@ -1,0 +1,48 @@
+{
+ "registered_and_reported": "H92",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "69ba610c",
+ "harness": "Claude Code sub-agent, one folder, text only, no network, no programs; two sittings of one model and brief, one after the other",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "sittings": {
+    "opus_1": {
+     "tokens": 75100,
+     "tool_calls": 6,
+     "pages": 22,
+     "places": 85
+    },
+    "opus_2": {
+     "tokens": 60429,
+     "tool_calls": 4,
+     "pages": 15,
+     "places": 82
+    }
+   }
+  }
+ },
+ "tokens_in_all": 135529,
+ "pipeline": "collated token lists of the edition -> scripts/ms1927/arbiter.py packet (37 pages as the edition prints them, rows read in from other pages included; 167 numbered places: 127 where the collator and the second formula reader typed different formulas, 40 hidden controls; both candidates typed out in one uniform typing, order drawn at random) -> one reader without pictures -> arbiter.py score, check (sums over the held-back blocks), publish; arbiter.py apply stands in scripts/ms1927/rebuild_edition.sh and runs only for an outcome marked as applied",
+ "brief": "TASK.md in this folder",
+ "outcome": {
+  "as it was": 127
+ },
+ "reader_counts_by_the_registered_rule": false,
+ "applied_to_the_edition": false,
+ "departures": [
+  "none in the round",
+  "found after scoring: 5 of the 6 controls with two wrong candidates and 4 of the 28 other made controls hold a candidate with a command that lacks its letter (a fault of the control builder); the registered rule is kept as it was and nothing is applied",
+  "the control builder was corrected after the round (commit after 69ba610c): this folder's packet is the one built at 69ba610c"
+ ],
+ "files": {
+  "places.tsv": "35886425a9e325bb8b320bee33c5f31347ae343cf01177bf6e81fcd9e231db65",
+  "TASK.md": "eb4ca88278b2cba4e087f2a36c6034694a3294ba90abc1b741b0093a6bb012d1",
+  "opus_1/pages.md": "a3f918bd49a5d6f1ebb290a164d6fa99949877bcba9c0cae20be4dc9d4c2ed35",
+  "opus_2/pages.md": "c0fea34ce558a856fc3c74e71e115efadd62db6f264cf0f1e0e3a6e160640a21",
+  "opus_1/answers.tsv": "d08ebad370cb1b6740dcf08e82fb8a387fde61459d285c86bd7921eb9eaee4bf",
+  "opus_2/answers.tsv": "0b1d6efdbb3a3e41e6cee84e0d830d0b3094dfb17a004931f01e5291b336a70a",
+  "outcome.json": "619f846d81334e5662adb760e6d5d3057dc0037a4a1497648faea70cfa0347a6",
+  "check.json": "5242a3b067bcfca2a1c055d69d31bda6c9237e58316c8583dd88f8beddedf092"
+ }
+}

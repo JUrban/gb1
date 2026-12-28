@@ -141,7 +141,7 @@ def test_english_follows_a_settled_formula_mark():
     de = "wir setzen ¤ gleich $a$ und $b$ und $c$, und die zahl ¤ ist gerade.\n\ndann gilt $b$."
     en = "we set ¤ equal to $a$ and $b$ and $c$, and the number ¤ is even.\n\nthen $b$ holds."
     got = E.carry(de, en, "wir setzen [$x$?] gleich $a$ und $b$ und $c$, und die zahl ist gerade.\n\ndann gilt $b$.")
-    assert got == ("we set [$x$?] equal to $a$ and $b$ and $c$, and the number is even.\n\nthen $b$ holds.", 2)
+    assert got == ("we set [$x$?] equal to $a$ and $b$ and $c$, and the number is even.\n\nthen $b$ holds.", 2, 0)
     assert E.carry(de, en, de.replace("setzen ¤", "setzen [$x$ ?]"))[0].startswith("we set [$x$ ?] equal")        # with a blank before the question mark too
     assert E.carry(de, en, de) is None                                            # nothing settled: not this function's case
     assert E.carry(de, en, de.replace("gerade", "ungerade").replace("zahl ¤", "zahl")) is None      # a word changed too: stale
@@ -149,7 +149,26 @@ def test_english_follows_a_settled_formula_mark():
     near = "wir setzen ¤ gleich $a$, und die zahl ¤ ist gerade."                 # two marks on either side of one formula: not certain
     assert E.carry(near, "we set ¤ equal to $a$, and the number ¤ is even.", near.replace("setzen ¤", "setzen [$x$?]")) is None
     one = E.carry("es sei ¤ die menge $M$", "let the set $M$ be ¤", "es sei [$N$?] die menge $M$")
-    assert one == ("let the set $M$ be [$N$?]", 1)                                # a single mark is the same mark wherever it stands
+    assert one == ("let the set $M$ be [$N$?]", 1, 0)                             # a single mark is the same mark wherever it stands
     gone = E.carry("die zahl ¤, die $a$ teilt", "the number ¤, which divides $a$", "die zahl, die $a$ teilt")
-    assert gone == ("the number, which divides $a$", 1)
+    assert gone == ("the number, which divides $a$", 1, 0)
     assert E.carry("a ¤ b", "x ¤ y", "a ¤ b\n\nc") is None                        # another number of paragraphs
+
+
+def test_english_follows_a_formula_read_otherwise():
+    de = "es gilt [$P(x) \\to Q$ ?] und $x$ ist frei, also $x$ nicht in $Q$.\n\ndann gilt $b$."
+    en = "since $x$ is free, [$P(x) \\to Q$ ?] holds, so $x$ is not in $Q$.\n\nthen $b$ holds."
+    got = E.carry(de, en, de.replace("[$P(x) \\to Q$ ?]", "[$P(y) \\to Q$ ?]"))
+    assert got == (en.replace("[$P(x) \\to Q$ ?]", "[$P(y) \\to Q$ ?]"), 0, 1)                     # it stands once: found wherever the translator put it
+    assert E.carry(de, en, de.replace("$x$ ist", "[$y$ ?] ist")) is None                              # the same formula twice, in another order than the German: not certain
+    same = "$x$ is free and [$P(x) \\to Q$ ?] holds and $a$, so $x$ is not in $Q$.\n\nthen $b$ holds."
+    de2 = "$x$ ist frei und es gilt [$P(x) \\to Q$ ?] und $a$, also $x$ nicht in $Q$.\n\ndann gilt $b$."
+    got = E.carry(de2, same, de2.replace("$x$ ist", "[$y$ ?] ist"))
+    assert got == (same.replace("$x$ is free", "[$y$ ?] is free"), 0, 1)                              # same order, the other $x$ three formulas away
+    near = "aus $x$ folgt $a$ und $x$."
+    assert E.carry(near, "from $x$ follow $a$ and $x$.", near.replace("aus $x$", "aus [$y$ ?]")) is None    # the same formula again within two: not certain
+    assert E.carry(de, en, de.replace("frei", "gebunden").replace("[$P(x) \\to Q$ ?]", "[$P(y) \\to Q$ ?]")) is None   # a word changed too
+    assert E.carry(de, en, de.replace("[$P(x) \\to Q$ ?]", "$P(y) \\to Q$")) is None               # a formula may only change into one printed as doubtful
+    both = E.carry("wir setzen ¤ gleich $a$.", "we set ¤ equal to $a$.", "wir setzen [$x$ ?] gleich [$b$ ?].")
+    assert both == ("we set [$x$ ?] equal to [$b$ ?].", 1, 1)                                         # a mark settled and a formula read otherwise on one page
+

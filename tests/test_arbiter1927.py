@@ -10,7 +10,8 @@ F = lambda text, row, k, second=None, cert=90, **kw: W(text, row, k, cert=cert, 
 
 
 def test_one_typing_for_every_candidate():
-    assert AR.signs("$ (x)\\, F( x ) \\rightarrow\\mathfrak{A} $") == ["(", "x", ")", "F", "(", "x", ")", "\\to", "\\mathfrak", "A"]
+    assert AR.signs("$ (x)\\, F( x ) \\rightarrow\\mathfrak{A} $") == ["(", "x", ")", "F", "(", "x", ")", "\\to", "\\mathfrak A"]        # a German letter is one sign
+    assert AR.show(AR.signs("$\\mathfrak{A}b \\to \\mathfrak{ab}$")) == "$\\mathfrak Ab\\to\\mathfrak{ab}$"
     assert AR.show(AR.signs("$\\bar{A} \\lor  B$")) == "$\\overline A\\vee B$" == AR.show(AR.signs("$\\overline A\\vee B$"))
     assert AR.show(AR.signs("$R(x,y)$")) == "$R(x, y)$" and AR.show(AR.signs("$\\overline{A \\& B}$")) == "$\\overline{A\\&B}$"
     for f in ("$(x) (Ey) R(x, y)$", "$\\overline{\\mathfrak{A}} \\& \\mathfrak B$", "$a_{n+1} = a_n + 1$", "$P(x)\\, \\to\\ Q$", "$a = b \\\\ b = c$",
@@ -39,6 +40,14 @@ def test_a_wrong_formula_made_from_a_real_change():
     assert AR.near_decoy(AR.signs("$a + b$"), near, rng) is None            # no real change fits: no decoy is invented
     assert not AR.sound(AR.signs("$P(x$"), AR.signs("$P(x)$")) and not AR.sound(AR.signs("$P(x)$"), AR.signs("$P( x )$"))
     assert not AR.sound(AR.signs("$\\overline{A$"), AR.signs("$\\overline{A}$")) and AR.sound(AR.signs("$P(y)$"), AR.signs("$P(x)$"))
+    # the fault of the controls of H92: a command without its letter is no formula
+    A = AR.signs("$\\overline{A}$")
+    assert not AR.sound(A + ["\\mathfrak"], A) and not AR.sound(["\\mathfrak"] + AR.signs("$\\delta$"), AR.signs("$\\delta$")) and not AR.sound(A + ["\\overline"], A)
+    script, _ = AR.pools([(AR.signs("$\\mathfrak{A} \\to B$"), AR.signs("$A \\to B$"))])
+    assert set(script) == {(None, ("\\mathfrak A",), ("A",)), (None, ("A",), ("\\mathfrak A",))}
+    for _ in range(20):
+        d = AR.near_decoy(AR.signs("$A \\vee \\overline{A}0$"), script, rng)
+        assert d is not None and "\\mathfrak" not in d and "\\mathfrak A" in d                         # the letter changes its script as a whole
     o = AR.other_decoy(AR.signs("$P(x)$"), [AR.signs("$P(x)$"), AR.signs("$Q(y)$"), AR.signs("$(x)(Ey)(z)R(x,y,z) \\to S(x,y,z)$")], rng)
     assert o == AR.signs("$Q(y)$")
 
@@ -130,3 +139,19 @@ def test_the_section_of_a_page():
     assert S[0].startswith("## Formulas that two readers typed differently") and "2 places, the second reading printed at 1" in S[2] and "the true one at 19" in S[2]
     assert "| l02 | $P(x)$ | $P(y)$ | second (85) | second | w1 |" in S and "| l03 | $x$ | $y$ | neither (60): $z$ | first | w2 |" in S
     assert AR.arbiter_section({}) == []
+
+
+def test_the_table_of_the_second_reading_says_which_is_printed():
+    import collate as C
+    T = [t for t in page() if not t.get("third")]                                                         # a page without a third look: the table has three columns
+    lists = dict(P=dict(page=40, run="N79", tokens=T)); asked = AR.asked_places(lists)
+    asked[0]["decision"] = "second reading printed, as doubtful"; asked[1]["decision"] = "as it was"
+    out, done = AR.apply_outcome(T, "P", asked)
+    sec = C.second_reading_section(dict(tokens=out, second_formula_reading=dict(by="a second reader")))
+    row = next(ln for ln in sec if ln.startswith("| l02 |"))
+    assert row == "| l02 | $P(x) \\to Q(x)$ | $P(y) \\to Q(x)$ (printed: the reader of the argument requires it, see below) |"
+    assert any("first reading (printed, unless the second is marked so)" in ln for ln in sec)
+    before = C.second_reading_section(dict(tokens=T, second_formula_reading=dict(by="a second reader")))
+    assert "| l02 | $P(x) \\to Q(x)$ | $P(y) \\to Q(x)$ |" in before and any("first reading (printed)" in ln for ln in before)
+    four = C.second_reading_section(dict(tokens=AR.apply_outcome(page(), "P", asked)[0], second_formula_reading=dict(by="a second reader")))
+    assert any(ln.startswith("| l02 | $P(x) \\to Q(x)$ | $P(y) \\to Q(x)$ (printed: the reader of the argument requires it, see below) |") for ln in four)   # with a third look on the page too
