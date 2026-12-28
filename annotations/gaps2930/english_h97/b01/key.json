@@ -1,0 +1,541 @@
+{
+ "german_sha": "125c7dea1a1e1a51a29f3dd18fa84bfbff236d70f92b3e0e5f8f04597c34e3ca",
+ "brief_sha": "fdcb5346a650d86ce2f3023461f44bb4813b8491de35aac6258da81f734a7650",
+ "sections": {
+  "t01": {
+   "kind": "page",
+   "key": "p006",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p006.md",
+   "number": 6,
+   "photo": null,
+   "sha": "94244d474cda5e125b5ec0324764cf163448c57d51757b7bd3bcdc749db7f29c"
+  },
+  "t02": {
+   "kind": "page",
+   "key": "p012",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p012.md",
+   "number": 12,
+   "photo": null,
+   "sha": "546009824193bc7535b561c7a605aa305afdda33bc97c95f461d58db46bd8c11"
+  },
+  "t03": {
+   "kind": "page",
+   "key": "p013",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p013.md",
+   "number": 13,
+   "photo": null,
+   "sha": "3c72c09881097724f3ec4bb03f1d35ad81402fb5a359524f4f340abcf8ecb63f"
+  },
+  "t04": {
+   "kind": "page",
+   "key": "p014",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p014.md",
+   "number": 14,
+   "photo": null,
+   "sha": "0b10a90af31343b1987638715ff67b658ec1501ceae6ffba297a8c4aa91fb395"
+  },
+  "t05": {
+   "kind": "page",
+   "key": "p015",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p015.md",
+   "number": 15,
+   "photo": null,
+   "sha": "b5155c237136e60e9ca5eb94b189dc3a5282617970ba83a7c574b78996c56324"
+  },
+  "t06": {
+   "kind": "page",
+   "key": "p018",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p018.md",
+   "number": 18,
+   "photo": null,
+   "sha": "ea6da6b68ca4d4e6d349a7a23ab3cdc53c60bc8dc118719bfac8c48131712ae3"
+  },
+  "t07": {
+   "kind": "page",
+   "key": "p019",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p019.md",
+   "number": 19,
+   "photo": null,
+   "sha": "3864cea16f52e0089e46a3322727e0fc065799f2f59a3eb1d53a30010db0828a"
+  },
+  "t08": {
+   "kind": "control_gapped",
+   "page": 118,
+   "planted": [
+    {
+     "paragraph": 2,
+     "german": "Erfüllbarkeit",
+     "english": [
+      "satisfia",
+      "satisfiabil"
+     ]
+    },
+    {
+     "paragraph": 3,
+     "german": "beweisbar",
+     "english": [
+      "prova"
+     ]
+    },
+    {
+     "paragraph": 5,
+     "german": "Formel",
+     "english": [
+      "formu"
+     ]
+    },
+    {
+     "paragraph": 6,
+     "german": "Erfüllbarkeit",
+     "english": [
+      "satisfia",
+      "satisfiabil"
+     ]
+    },
+    {
+     "paragraph": 7,
+     "german": "Begriff",
+     "english": [
+      "conce"
+     ]
+    }
+   ],
+   "sha": "90320b9231ee1cd09a1ba334241f25427b733ed95ba25b531917747037a5a883"
+  },
+  "t09": {
+   "kind": "page",
+   "key": "p020",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p020.md",
+   "number": 20,
+   "photo": null,
+   "sha": "fefa0934ad035edfece2e0a2c7c4a697a3c28d1c56de2b5296b4a45e22429a78"
+  },
+  "t10": {
+   "kind": "page",
+   "key": "p026",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p026.md",
+   "number": 26,
+   "photo": null,
+   "sha": "c7c8e8fba3caba7414c11977eab5a3504c4825abed85de9952a98e1e4ea025f5"
+  },
+  "t11": {
+   "kind": "page",
+   "key": "p027",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p027.md",
+   "number": 27,
+   "photo": null,
+   "sha": "d85906def7f682b091633f4b936d681e04f9dc4ec3124c08802cf6109d969ecc"
+  },
+  "t12": {
+   "kind": "page",
+   "key": "p028",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p028.md",
+   "number": 28,
+   "photo": null,
+   "sha": "1dd407fd0a7db7a2cea003c8504825377dd6ac0bc3519ddde530b90582faac29"
+  },
+  "t13": {
+   "kind": "page",
+   "key": "p029",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p029.md",
+   "number": 29,
+   "photo": null,
+   "sha": "3becced3dc30bf0d1a9b90c48addb50d2c7ce3b4a98d5ac224684f261eb3901e"
+  },
+  "t14": {
+   "kind": "page",
+   "key": "p033",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p033.md",
+   "number": 33,
+   "photo": null,
+   "sha": "9dc271f6f6dee843d440bf1fe73c552ef8326d5b6c8160e37be4983c81d7ae08"
+  },
+  "t15": {
+   "kind": "page",
+   "key": "p034",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p034.md",
+   "number": 34,
+   "photo": null,
+   "sha": "5ad030f80d956fb86ce607abf25efcae186ef4ce94802b920876bf623d003558"
+  },
+  "t16": {
+   "kind": "page",
+   "key": "p035",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p035.md",
+   "number": 35,
+   "photo": null,
+   "sha": "06431ed598e86053ebaf887c38c64bca01cb80266b48662497cf06355b77c7de"
+  },
+  "t17": {
+   "kind": "page",
+   "key": "p036",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p036.md",
+   "number": 36,
+   "photo": null,
+   "sha": "3f4d1b8dd8101874a41d848eff252c97fd7a44323377146f60a5e81ab53b1ef4"
+  },
+  "t18": {
+   "kind": "page",
+   "key": "p038",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p038.md",
+   "number": 38,
+   "photo": null,
+   "sha": "ef6f77828fb2265e81fffa1312b38f19925fab70d74ca79eaa6ef1d9afb0a0a8"
+  },
+  "t19": {
+   "kind": "page",
+   "key": "p039",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p039.md",
+   "number": 39,
+   "photo": null,
+   "sha": "b36bbb983184fb553ed2b2261e24cce2ffd6eed7504cb8dfbf41359c66131c0c"
+  },
+  "t20": {
+   "kind": "page",
+   "key": "p040",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p040.md",
+   "number": 40,
+   "photo": null,
+   "sha": "bb7bc667ab01661413786d0dbfa9f3d6ce21e301c4bd67cd3a6f703efd62226d"
+  },
+  "t21": {
+   "kind": "page",
+   "key": "p041",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p041.md",
+   "number": 41,
+   "photo": null,
+   "sha": "b0cc3dbe2404518f4ebac95c781088911cb819221e597cfd81ee328257f6e542"
+  },
+  "t22": {
+   "kind": "page",
+   "key": "p042",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p042.md",
+   "number": 42,
+   "photo": null,
+   "sha": "4804892d2ffdf9653314f2c1f61db57b5a5c137d7d12f93c085103e2f6f9b24d"
+  },
+  "t23": {
+   "kind": "page",
+   "key": "p046",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p046.md",
+   "number": 46,
+   "photo": null,
+   "sha": "1022f7f0e8eed56a3c566fed87d234e8e4902d97c42387bb4a7ec387ce0f29e2"
+  },
+  "t24": {
+   "kind": "page",
+   "key": "p047",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p047.md",
+   "number": 47,
+   "photo": null,
+   "sha": "a9a812f64d9d7096b98824edbc7652cf12cafc4364fc04e695ec74d013547a56"
+  },
+  "t25": {
+   "kind": "page",
+   "key": "p048",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p048.md",
+   "number": 48,
+   "photo": null,
+   "sha": "faed534170d1f8a9cb80fef057a0045e7312c5e290fc5954ff2a8a95fa172d7f"
+  },
+  "t26": {
+   "kind": "page",
+   "key": "p049",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p049.md",
+   "number": 49,
+   "photo": null,
+   "sha": "8eea930ff5808fed31908bf30c510eb980dc8478a0b206bdbdbf46791b561556"
+  },
+  "t27": {
+   "kind": "page",
+   "key": "p050",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p050.md",
+   "number": 50,
+   "photo": null,
+   "sha": "7cdec8c7e34301fa13ec3d8688ed0cc1b319ee26c7a54293d5b2158c71e908d6"
+  },
+  "t28": {
+   "kind": "page",
+   "key": "p054",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p054.md",
+   "number": 54,
+   "photo": null,
+   "sha": "bb2056f79a19c75707ed74a19ddd54c02542207c3a90e8170edc3fdeaafb2fa2"
+  },
+  "t29": {
+   "kind": "page",
+   "key": "p055",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p055.md",
+   "number": 55,
+   "photo": null,
+   "sha": "893543a78a32c69722fbc670dcab94cb8ff557db30176e60179924b7cca9ebaf"
+  },
+  "t30": {
+   "kind": "page",
+   "key": "p057",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p057.md",
+   "number": 57,
+   "photo": null,
+   "sha": "46c0834c829519dcd08fedadb725482d0804cc8d88a7f8b04ca82fdbf1f277c8"
+  },
+  "t31": {
+   "kind": "page",
+   "key": "p058",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p058.md",
+   "number": 58,
+   "photo": null,
+   "sha": "43fa2944b91d00a9aa9ceadcd7fdd06f1013298bb55b37f061413c3551c0617b"
+  },
+  "t32": {
+   "kind": "control_gapped",
+   "page": 30,
+   "planted": [
+    {
+     "paragraph": 1,
+     "german": "ableitbaren",
+     "english": [
+      "deriva",
+      "derivat",
+      "deriv"
+     ]
+    },
+    {
+     "paragraph": 2,
+     "german": "konjunktive",
+     "english": [
+      "conjunct",
+      "disjunct",
+      "negat",
+      "implicat"
+     ]
+    },
+    {
+     "paragraph": 3,
+     "german": "Formel",
+     "english": [
+      "formu"
+     ]
+    },
+    {
+     "paragraph": 4,
+     "german": "ableitbar",
+     "english": [
+      "deriva",
+      "derivat",
+      "deriv"
+     ]
+    },
+    {
+     "paragraph": 5,
+     "german": "Konjunktionsglied",
+     "english": [
+      "conjunct",
+      "disjunct",
+      "negat",
+      "implicat"
+     ]
+    }
+   ],
+   "sha": "322ca1343826fb934f46034bb9ea9ac9db4fae66de4b4f71a958ff6ae119b913"
+  },
+  "t33": {
+   "kind": "page",
+   "key": "p059",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p059.md",
+   "number": 59,
+   "photo": null,
+   "sha": "f8d7baa92881c24dfb549cee7c962dc4430b59a7b5eaa0c1ca70d54fdba90a8a"
+  },
+  "t34": {
+   "kind": "control_gapped",
+   "page": 53,
+   "planted": [
+    {
+     "paragraph": 5,
+     "german": "Einsetzungen",
+     "english": [
+      "substitut",
+      "replacem"
+     ]
+    },
+    {
+     "paragraph": 8,
+     "german": "Formelvariablen",
+     "english": [
+      "formu"
+     ]
+    },
+    {
+     "paragraph": 9,
+     "german": "Ausgangsformel",
+     "english": [
+      "formu"
+     ]
+    },
+    {
+     "paragraph": 13,
+     "german": "Implikation",
+     "english": [
+      "conjunct",
+      "disjunct",
+      "negat",
+      "implicat"
+     ]
+    },
+    {
+     "paragraph": 16,
+     "german": "Vordergliedes",
+     "english": [
+      "anteced",
+      "consequ"
+     ]
+    }
+   ],
+   "sha": "5f0a8a5b09de13104fcfc027f3dd2ed53b37dbc1e7b306ef235d360d3b6c06be"
+  },
+  "t35": {
+   "kind": "page",
+   "key": "p061",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p061.md",
+   "number": 61,
+   "photo": null,
+   "sha": "a466dd44cc343479afb8285f9d71866f9877d0b993cb7ef85b88246810c68c6f"
+  },
+  "t36": {
+   "kind": "page",
+   "key": "p062",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p062.md",
+   "number": 62,
+   "photo": null,
+   "sha": "fa26510ec35d46d743ca81ed249f6d865ccc9a6f06d17ce4621ce7a973ab86c4"
+  },
+  "t37": {
+   "kind": "control_gapped",
+   "page": 89,
+   "planted": [
+    {
+     "paragraph": 0,
+     "german": "Negation",
+     "english": [
+      "conjunct",
+      "disjunct",
+      "negat",
+      "implicat"
+     ]
+    },
+    {
+     "paragraph": 2,
+     "german": "Teilmenge",
+     "english": [
+      "subse"
+     ]
+    },
+    {
+     "paragraph": 3,
+     "german": "identisch",
+     "english": [
+      "identica"
+     ]
+    },
+    {
+     "paragraph": 7,
+     "german": "erfüllbarkeit",
+     "english": [
+      "satisfia",
+      "satisfiabil"
+     ]
+    },
+    {
+     "paragraph": 9,
+     "german": "Negation",
+     "english": [
+      "conjunct",
+      "disjunct",
+      "negat",
+      "implicat"
+     ]
+    }
+   ],
+   "sha": "8e7264c255021ce0539de53d59054225b50c2ac14ab2104c51c4b2722a7ef7c5"
+  },
+  "t38": {
+   "kind": "page",
+   "key": "p066",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p066.md",
+   "number": 66,
+   "photo": null,
+   "sha": "5820d34239735ee5f8a590a0638873f7025f14cfd4079f17355b3f18a400acdb"
+  },
+  "t39": {
+   "kind": "page",
+   "key": "p067",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p067.md",
+   "number": 67,
+   "photo": null,
+   "sha": "41649dfd69f3c4c725359b99d3f6ebf8bd581fdbf406b18be4ca75351f612e7c"
+  },
+  "t40": {
+   "kind": "page",
+   "key": "p068",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p068.md",
+   "number": 68,
+   "photo": null,
+   "sha": "be89d3a097eea53096786b16698eeccfcc6dd71fdf5fdb654e32abe00137abbd"
+  },
+  "t41": {
+   "kind": "page",
+   "key": "p069",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p069.md",
+   "number": 69,
+   "photo": null,
+   "sha": "30b249ed8b1cd7ef362c11306863c5de5f51e9d09d5cc57143471066636661ca"
+  },
+  "t42": {
+   "kind": "page",
+   "key": "p070",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p070.md",
+   "number": 70,
+   "photo": null,
+   "sha": "308438db4dd1413e5b22f04559d69c6f1e4c663740d9b9125d671b174d97d80d"
+  }
+ },
+ "seed": 2930
+}

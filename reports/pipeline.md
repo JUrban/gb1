@@ -220,6 +220,8 @@ kept local, the 1934 manuscript):
 python scripts/ms1927/english.py packet DEST --dirs FOLDER              # the running text in batches, each a folder for one translator; hidden control pages among them
 python scripts/ms1927/english.py check DEST                             # which pages a program accepts (formulas, marks), what the controls say
 python scripts/ms1927/english.py publish DEST [--out FOLDER]            # one English file a page, an index, the whole text, PROVENANCE.json
+python scripts/english2930.py sources OUT                              # 1929/30: the machine-read rows as printed, one row a paragraph, for `english.py packet --dirs OUT`
+python scripts/english2930.py publish OUT DEST                         # the accepted pages row by row into transcription/machine_rows_english.tsv (printed while the row's German is unchanged)
 python scripts/ms1927/english.py review-packet DEST OUT                 # accepted pages with planted faults, for a second reader who compares English and German
 python scripts/ms1927/english.py review-score OUT                       # planted faults found, the reader's own findings
 ```

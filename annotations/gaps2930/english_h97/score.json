@@ -1,0 +1,123 @@
+{
+ "batches": {
+  "b01": {
+   "done": true,
+   "pages": 38,
+   "accepted": 38,
+   "failures": {},
+   "formula_order_low": 0,
+   "translators_notes": 0,
+   "english_words": 1480,
+   "full_stops_german": 96,
+   "full_stops_english": 96,
+   "pages_with_more_stops": 0,
+   "failed": []
+  },
+  "b02": {
+   "done": true,
+   "pages": 39,
+   "accepted": 39,
+   "failures": {},
+   "formula_order_low": 0,
+   "translators_notes": 0,
+   "english_words": 1849,
+   "full_stops_german": 152,
+   "full_stops_english": 152,
+   "pages_with_more_stops": 1,
+   "failed": []
+  }
+ },
+ "controls": [
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.964,
+   "local_model": 0.88
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.947,
+   "local_model": 0.83
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.906,
+   "local_model": 0.82
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.918,
+   "local_model": 0.83
+  }
+ ],
+ "total": {
+  "pages": 77,
+  "accepted": 77,
+  "notes": 0,
+  "order": 0,
+  "words": 3329,
+  "stops_german": 248,
+  "stops_english": 248,
+  "pages_with_more_stops": 1,
+  "failures": {}
+ }
+}

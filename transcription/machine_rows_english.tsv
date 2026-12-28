@@ -1,0 +1,563 @@
+id	page	line	german_sha	english	by
+Hs973-212_p006_l04	6	4	94244d474cda5e12	11 feet“	claude-sonnet-5-6
+Hs973-212_p012_l05	12	5	0d30caf3e198addb	must in any case have the value true, and indeed quite independently of which propositions	claude-sonnet-5-6
+Hs973-212_p012_l06	12	6	4a2c43695e3694c9	are taken, hence	claude-sonnet-5-6
+Hs973-212_p012_l08	12	8	06974640e1619d36	must be identically true.	claude-sonnet-5-6
+Hs973-212_p012_l10	12	10	04c26bddf2529424	conversely let this be the case: if then the falsity of	claude-sonnet-5-6
+Hs973-212_p012_l11	12	11	bb4c5f6cb60176d4	$\mathfrak{S}_1$ with the known relations $\mathfrak{A}(\dots), \dots, \mathfrak{K}(\dots)$	claude-sonnet-5-6
+Hs973-212_p012_l12	12	12	0644dca5c6509290	were compatible, then there would have to be a combination of truth values	claude-sonnet-5-6
+Hs973-212_p012_l14	12	14	ac4780f72560718e	which to $\mathfrak{A}, \mathfrak{B}, \dots, \mathfrak{K}$ the value	claude-sonnet-5-6
+Hs973-212_p012_l15	12	15	caf262c03a11b021	[$\mathfrak{S}_n = \dots$?] true [has.?] but that stands in contradiction with our assumption	claude-sonnet-5-6
+Hs973-212_p012_l16	12	16	119ae5f3b7a6e579	that the above formula is identically true.	claude-sonnet-5-6
+Hs973-212_p013_l21	13	21	de4bb0a28cd7ee8a	$\mathfrak{S}_1: \Delta$ is acute-angled $\mathfrak{S}_1 \to \mathfrak{T}$	claude-sonnet-5-6
+Hs973-212_p013_l22	13	22	a5f4badd238bca2b	$\mathfrak{S}_2: \Delta$ is obtuse-angled $\mathfrak{S}_2 \to \mathfrak{T}$	claude-sonnet-5-6
+Hs973-212_p013_l23	13	23	9ada06a9efc052ee	$\mathfrak{S}_3: \Delta$ is right-angled $\mathfrak{S}_3 \to \mathfrak{T}$	claude-sonnet-5-6
+Hs973-212_p013_l24	13	24	2914d1b2a1209db4	$\mathfrak{T}:$ the altitudes of the triangle $\Delta$ intersect in one point $\frac{\mathfrak{S}_1 \vee \mathfrak{S}_2 \vee \mathfrak{S}_3}{\mathfrak{T}}$	claude-sonnet-5-6
+Hs973-212_p014_l01	14	1	8eb98e3d7da720df	the identical formula here reads:	claude-sonnet-5-6
+Hs973-212_p014_l09	14	9	eb05e69a1869b9ed	is indeed identically true.	claude-sonnet-5-6
+Hs973-212_p014_l10	14	10	bd04af9432e5eff2	importat. exportat.	claude-sonnet-5-6
+Hs973-212_p014_l12	14	12	9688e081f0b0b8aa	both the same as $\overline{A} \vee \overline{B} \vee C$.	claude-sonnet-5-6
+Hs973-212_p014_l13	14	13	cdf1b482b9e204cb	thus instead of $(A \to B) \& \overline{B} \to \overline{A}$	claude-sonnet-5-6
+Hs973-212_p014_l14	14	14	06581595f8e52f26	also $(A \to B) \to (\overline{B} \to \overline{A})$	claude-sonnet-5-6
+Hs973-212_p014_l15	14	15	dd90692144b86325	instead of $(A \to D) \& (B \to D) \& (C \to D) \& (A \vee B \vee C) \to D$	claude-sonnet-5-6
+Hs973-212_p014_l16	14	16	1f501317aebd5ce5	also $(A \to D) \& (B \to D) \& (C \to D) \to (A \vee B \vee C \to D)$	claude-sonnet-5-6
+Hs973-212_p014_l17	14	17	a0a8b1cfae2f3011	both times the [equivalence?] is also identically true.	claude-sonnet-5-6
+Hs973-212_p015_l05	15	5	5cf3a9c25b8915c8	$\varphi(f, w, f) = \beta$ coefficient determination. there remain in the	claude-sonnet-5-6
+Hs973-212_p015_l06	15	6	e62059adbca86f53	$\vdots$ [$\varphi(w, w, w) = \zeta$?] conjunctive normal form only the terms with the coefficients	claude-sonnet-5-6
+Hs973-212_p015_l07	15	7	7f2ad9e6b72dd2a2	„$f$“ standing.	claude-sonnet-5-6
+Hs973-212_p018_l08	18	8	b9879c2435171cec	and the formula $A \to (B \to A)$ we further obtain	claude-sonnet-5-6
+Hs973-212_p018_l10	18	10	3cef0164ae3a2ad5	by substituting for $A$ $A \to (B \to A)$ and for $B$ [substitute?] $C$,	claude-sonnet-5-6
+Hs973-212_p018_l11	18	11	733850c82714c9a8	there results $(A \to (B \to A)) \to \{C \to (A \to (B \to A))\}$	claude-sonnet-5-6
+Hs973-212_p018_l12	18	12	4328b6d46242ff0a	and now only the inference schema still needs to be applied.	claude-sonnet-5-6
+Hs973-212_p018_l13	18	13	9cfa6b4d6e676e60	if we now in [the?] formula $C \to (A \to (B \to A))$	claude-sonnet-5-6
+Hs973-212_p018_l14	18	14	987ec08bd8015b4d	substitute for $C$ and $B$: $\mathfrak{A}$, and substitute for $A$: $\mathfrak{B}$, then there results	claude-sonnet-5-6
+Hs973-212_p018_l16	18	16	b444dfa828da84c0	on the other hand the substitution of $\mathfrak{A} \to \mathfrak{B}$ for $\mathfrak{U}$ in $\mathfrak{F}$ gives the formula	claude-sonnet-5-6
+Hs973-212_p018_l18	18	18	df4663c1964e1ec1	the inference schema yields $\mathfrak{A} \to \mathfrak{B}$, and since $\mathfrak{A}$ is already derived, also $\mathfrak{B}$.	claude-sonnet-5-6
+Hs973-212_p019_l01	19	1	7edc94f65708b7b9	thus the	claude-sonnet-5-6
+Hs973-212_p019_l02	19	2	ea8432f1a24e638e	task of finding a formula which permits $\mathfrak{A}$ and $\mathfrak{B}$ to be derived	claude-sonnet-5-6
+Hs973-212_p019_l03	19	3	2c1174518cbe4b0c	is reduced to that of finding a formula which permits $\mathfrak{F}$ and $A \to (B \to A)$	claude-sonnet-5-6
+Hs973-212_p019_l04	19	4	002936bb6d36333b	to be derived.	claude-sonnet-5-6
+Hs973-212_p019_l05	19	5	7ec92d4b73754f73	let [$C, D, \mathfrak{U}, \mathfrak{V}$?] be variables which do not occur in $\mathfrak{F}$.	claude-sonnet-5-6
+Hs973-212_p019_l06	19	6	f5def62187add36f	we form: $\{(C \to (D \to C)) \to (\mathfrak{F} \to \mathfrak{V})\} \to (\mathfrak{U} \to \mathfrak{V})$: „$\mathfrak{G}$“	claude-sonnet-5-6
+Hs973-212_p019_l08	19	8	ffc887644419a958	substitution $\mathfrak{F}$ for [$D$?], [$C$?] for $\mathfrak{V}$ [yields:?]	claude-sonnet-5-6
+Hs973-212_p019_l10	19	10	0195d1c49e727add	further substitution of $\mathfrak{C}$ for $C$: $\mathfrak{C}$ as abbreviation for $C \to (D \to C)$, yields	claude-sonnet-5-6
+Hs973-212_p019_l12	19	12	24bb1865e0251592	itself [from?] [$\mathfrak{G}$?] [by?]	claude-sonnet-5-6
+Hs973-212_p019_l13	19	13	f63e1aa94e5f0208	on the other hand $\mathfrak{G}$ yields the substitution of $\mathfrak{C}$ for $\mathfrak{V}$ and of $\mathfrak{F}$ for $\mathfrak{U}$ the formula	claude-sonnet-5-6
+Hs973-212_p019_l15	19	15	33447a6d7382e079	we therefore obtain by the inference schema: $\mathfrak{U} \to \mathfrak{C}$.	claude-sonnet-5-6
+Hs973-212_p019_l16	19	16	92ff026e400cdee9	here now $\mathfrak{G}$ can be substituted for $\mathfrak{U}$, and so we get $\mathfrak{C}$, i.e.	claude-sonnet-5-6
+Hs973-212_p019_l17	19	17	bd6c7babffb76277	$C \to (D \to C)$ and thereby $A \to (B \to A)$	claude-sonnet-5-6
+Hs973-212_p019_l18	19	18	be347682f962775e	moreover [also:?] $\mathfrak{U} \to (A \to (B \to A))$	claude-sonnet-5-6
+Hs973-212_p019_l19	19	19	6bf6b9fafdee6b84	from this by substitution: $(C \to (D \to C)) \to (\mathfrak{F} \to (\mathfrak{V} \to \mathfrak{F}))$	claude-sonnet-5-6
+Hs973-212_p019_l20	19	20	aa023cc093cdb0c6	in $\mathfrak{G}$ let $(\mathfrak{V} \to \mathfrak{F})$ be substituted for $\mathfrak{V}$, then we get:	claude-sonnet-5-6
+Hs973-212_p020_l01	20	1	e10355c5188746cd	the inference schema now yields: $\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{F})$	claude-sonnet-5-6
+Hs973-212_p020_l02	20	2	879a71153278d706	from this we get by substitution	claude-sonnet-5-6
+Hs973-212_p020_l03	20	3	0e0398ef08560d61	[$\mathfrak{C} \to (\mathfrak{C} \to \mathfrak{F})$?] and by twofold application of the inference schema:	claude-sonnet-5-6
+Hs973-212_p020_l04	20	4	cd57d88b33504124	the formula $\mathfrak{F}$.	claude-sonnet-5-6
+Hs973-212_p020_l05	20	5	72a5c1e0e0eb9d5c	the formula $\mathfrak{G}$ thus permits the derivation of $\mathfrak{F}$ and $A \to (B \to A)$	claude-sonnet-5-6
+Hs973-212_p020_l06	20	6	849b3d8e723315ae	and thereby the derivation of $\mathfrak{A}$ and of $\mathfrak{B}$.	claude-sonnet-5-6
+Hs973-212_p020_l17	20	17	5a38fb1bd8379329	likewise for $\vee$, and for $\to$	claude-sonnet-5-6
+Hs973-212_p026_l16	26	16	87ab389e7bf41ace	from $\underline{(\overline{A} \to \overline{B}) \to (B \to A)}$	claude-sonnet-5-6
+Hs973-212_p026_l17	26	17	8bec8cb1424bf201	one first derives: $\overline{B} \to (B \to A)$,	claude-sonnet-5-6
+Hs973-212_p026_l19	26	19	b9d299e1e3f9f962	from this by substitution: $\overline{\overline{A}} \to (\overline{A} \to \overline{\overline{\overline{A}}})$	claude-sonnet-5-6
+Hs973-212_p026_l26	26	26	bc5417561a721338	by substitution from this $\overline{\overline{\overline{A}}} \to \overline{A}$.	claude-sonnet-5-6
+Hs973-212_p026_l30	26	30	7b2a64b097b09c8c	$(A \to B) \to (\overline{\overline{A}} \to \overline{\overline{B}})$ with the help of I 4).	claude-sonnet-5-6
+Hs973-212_p027_l15	27	15	8a0975d1614d57c6	application of i 3) and inference schema yields:	claude-sonnet-5-6
+Hs973-212_p027_l20	27	20	3bcfb3c9b9337cd0	for $B$ substitute $(A \to \overline{\overline{A}})$.	claude-sonnet-5-6
+Hs973-212_p028_l05	28	5	6153c8c16513e211	moreover the dual relation to III would be lost.	claude-sonnet-5-6
+Hs973-212_p028_l06	28	6	3e85cecec7e11746	relation of III to the system considered before [S I?].	claude-sonnet-5-6
+Hs973-212_p028_l07	28	7	500314f39a741619	if we replace $\overline{A} \lor B$ by $A \to B$, then we get from III.	claude-sonnet-5-6
+Hs973-212_p028_l14	28	14	c65c531decb15a3f	$A \to A \circ B$ in addition the corresponding	claude-sonnet-5-6
+Hs973-212_p028_l16	28	16	808cb7bac540448a	$(A \to C) \to (B \to C) \to (A \circ B \to C)$ three formulas for $\lor$.	claude-sonnet-5-6
+Hs973-212_p028_l17	28	17	41e0a8e20cf153e0	¤ or connectives,	claude-sonnet-5-6
+Hs973-212_p028_l18	28	18	351bc884bb8d5f74	there results $A \lor B \to A \circ B$	claude-sonnet-5-6
+Hs973-212_p028_l19	28	19	ce8c2ee998bfbbdd	$A \circ B \to A \lor B$ in [one?] calculus!	claude-sonnet-5-6
+Hs973-212_p028_l20	28	20	355fdc2492dc4604	if one has $A \circ (A \to B)$, then one gets $A \lor (A \to B)$	claude-sonnet-5-6
+Hs973-212_p028_l21	28	21	9d02e2b6201af1e4	if two “or” connectives satisfy our formulas, then these are [in?]	claude-sonnet-5-6
+Hs973-212_p028_l22	28	22	9cfc73af1e3a7732	it unite	claude-sonnet-5-6
+Hs973-212_p029_l07	29	7	4b18023224b46193	¤ from 0 to 1 including the limits.	claude-sonnet-5-6
+Hs973-212_p029_l19	29	19	0142c651a8401089	on the other hand [set?] $A = \frac{1}{2}, B = 1$, then there results:	claude-sonnet-5-6
+Hs973-212_p029_l23	29	23	28dfb282b9b985d7	either $(B \to C) \to (A \to C)$ has	claude-sonnet-5-6
+Hs973-212_p029_l24	29	24	dd2995ba88d822dc	the value $(C - A) - (C - B) = B - A$	claude-sonnet-5-6
+Hs973-212_p029_l25	29	25	bd58a790ced28260	or the value 0, or it is $B \geq C \geq A$, and the expression has the value	claude-sonnet-5-6
+Hs973-212_p029_l26	29	26	b9a5dd22486ccb40	$C - A$. but then the whole expression yields 0, since $B - A \geq C - A$.)	claude-sonnet-5-6
+Hs973-212_p033_l21	33	21	779c106f3481bb8c	is obtained by the inference $a b c \to a$	claude-sonnet-5-6
+Hs973-212_p034_l06	34	6	bb442c83f4ff88ce	instead of this:	claude-sonnet-5-6
+Hs973-212_p034_l29	34	29	f31e92d4674c9d71	likewise there results $a b c d \to s$	claude-sonnet-5-6
+Hs973-212_p035_l17	35	17	b6c24c4273537a5d	from $\mathfrak{P}_1, \dots, \mathfrak{P}_{11}$ $V$ is	claude-sonnet-5-6
+Hs973-212_p035_l18	35	18	281e53a46aa9744b	derivable without substitution solely by application of the	claude-sonnet-5-6
+Hs973-212_p035_l19	35	19	3a42ccdc9ec2eb82	inference schema. namely one first obtains $T$ from $\mathfrak{P}_1, \mathfrak{P}_5, \mathfrak{P}_6, \mathfrak{P}_9, \mathfrak{P}_{10}$	claude-sonnet-5-6
+Hs973-212_p035_l20	35	20	070b17ba5525f6ba	then $S$ from $\mathfrak{P}_2, \mathfrak{P}_7, \mathfrak{P}_8, \mathfrak{P}_9$	claude-sonnet-5-6
+Hs973-212_p035_l21	35	21	6997af42b66d9a84	then $R$ from $\mathfrak{P}_3, \mathfrak{P}_5, \mathfrak{P}_6$	claude-sonnet-5-6
+Hs973-212_p035_l22	35	22	d1ba44065647ba00	and finally $V$ from $\mathfrak{P}_4, R, S, T, \mathfrak{P}_{11}$	claude-sonnet-5-6
+Hs973-212_p035_l23	35	23	210b23ed8e7178ec	thus $\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_{11} \to V))$ is	claude-sonnet-5-6
+Hs973-212_p035_l24	35	24	4be3d8e00040a35b	i.e. the [formula?] $\mathfrak{P}_1 \to (\mathfrak{P}_2 \to (\mathfrak{P}_3 \to (\mathfrak{P}_4 \to \mathfrak{K})))$ a [proper?]	claude-sonnet-5-6
+Hs973-212_p036_l13	36	13	6006a6101eb910ba	whose $a b \to r$	claude-sonnet-5-6
+Hs973-212_p036_l15	36	15	b29929ca03ac66a4	instead of	claude-sonnet-5-6
+Hs973-212_p038_l03	38	3	fab4f652064524f4	both for $k = 1, 2, 3, \dots$	claude-sonnet-5-6
+Hs973-212_p038_l22	38	22	c6740b25849adcb9	$a_0 \dots a_{k-1} \to a_k$ etc. $k = 1, 2, \dots$	claude-sonnet-5-6
+Hs973-212_p039_l10	39	10	eadb22b9aeb90331	[relevant?] $a_k$ belong to the [thing?] and which for $k \geq 6$ are also satisfied, because	claude-sonnet-5-6
+Hs973-212_p040_l02	40	2	bb7bc667ab016614	$a_0 \to a_1$ [(denominator?] 1)	claude-sonnet-5-6
+Hs973-212_p041_l18	41	18	9a0da9db5a5674ec	for $x \neq y, \ x \neq f$, $x \to y = y$ is.	claude-sonnet-5-6
+Hs973-212_p041_l19	41	19	6aad01f11ff5a2b0	(in particular always $x \to w = w , \ w \to x = x$	claude-sonnet-5-6
+Hs973-212_p041_l21	41	21	3977bfa5604ce2a9	$f \& x = f , \ w \vee x = w$ commutative.	claude-sonnet-5-6
+Hs973-212_p041_l22	41	22	1a12ff2421b71e84	for $x, y = a, b, c$ $x \neq y$, $x \& y = f$ $x \vee y = w$ is.	claude-sonnet-5-6
+Hs973-212_p042_l12	42	12	0cd2f63c298e8f4b	[$A = w, \ B = a$?], then we get: $(w \to a) \to ((w \to b) \to (w \to a \& b))$	claude-sonnet-5-6
+Hs973-212_p042_l15	42	15	ccfbec9b8869025c	one should note that the formula $(B \to A) \to ((C \to A) \to (B \vee C \to A))$	claude-sonnet-5-6
+Hs973-212_p042_l16	42	16	e993190f998a6299	under the corresponding substitution $A = f, \ B = a, \ C = b$	claude-sonnet-5-6
+Hs973-212_p042_l17	42	17	7d2a8614057c13e3	yields: $(a \to f) \to ((b \to f) \to (a \vee b \to f))$	claude-sonnet-5-6
+Hs973-212_p046_l05	46	5	c7bae0c8e9489f44	for inferring we now need a rule.	claude-sonnet-5-6
+Hs973-212_p046_l06	46	6	2c8a54047a27b341	$A \to B$ Example: all humans are mortal	claude-sonnet-5-6
+Hs973-212_p046_l08	46	8	16d2f5d12f988eb3	$+(B)$ there are humans	claude-sonnet-5-6
+Hs973-212_p046_l09	46	9	6be2cae17fd48a5b	there are mortals	claude-sonnet-5-6
+Hs973-212_p046_l10	46	10	e0846a477e0605a2	we want to develop the calculus only so far as is required for obtaining the	claude-sonnet-5-6
+Hs973-212_p046_l11	46	11	0dc70018896bbd4b	in this form affirmative negative	claude-sonnet-5-6
+Hs973-212_p046_l12	46	12	7691c7aec7378675	[$a \mid e$?] universal	claude-sonnet-5-6
+Hs973-212_p046_l13	46	13	798c941609d29e64	Aristotelian	claude-sonnet-5-6
+Hs973-212_p046_l14	46	14	b82dd76a25728b8a	inferences. particular	claude-sonnet-5-6
+Hs973-212_p046_l18	46	18	3c1defebb62eb72a	barb. cel. dar. ferio	claude-sonnet-5-6
+Hs973-212_p046_l19	46	19	cc984dd5650f2e1a	ces. camest. fest. Bar.	claude-sonnet-5-6
+Hs973-212_p046_l20	46	20	cc5a6f90f48b944f	darap. disa datisi fel. boc. feriso (darapti, felapton	claude-sonnet-5-6
+Hs973-212_p046_l21	46	21	1eec510e335cefc3	bamal. camenes dim. fesap. fresison bamalip fesapo)	claude-sonnet-5-6
+Hs973-212_p047_l04	47	4	ef9441e730a851f5	it turns out that 15 cases, and under a certain modification of the	claude-sonnet-5-6
+Hs973-212_p047_l05	47	5	cb0ecda3b98b5dbf	interpretation, as it lies in the sense of Aristotle, 19 cases remain.	claude-sonnet-5-6
+Hs973-212_p047_l07	47	7	c93ee1c52763ee76	Survey: $S$ and [$P$?] we do not want to distinguish for the moment.	claude-sonnet-5-6
+Hs973-212_p047_l08	47	8	159a45bcfcf84438	first the point shall now be from two propositions, (better instead with “$\to$”!)	claude-sonnet-5-6
+Hs973-212_p047_l12	47	12	29be677ef3bc36cb	of which the first has one of the forms $A \vee M$	claude-sonnet-5-6
+Hs973-212_p047_l13	47	13	ae090f430f4553c2	[Example:?] $+(A \& M) , \ +(A \& \overline{M}) , \ +(\overline{A} \& M) , \ +(\overline{A} \& \overline{M})$	claude-sonnet-5-6
+Hs973-212_p047_l14	47	14	9b20c6893390f2be	and the second likewise such a one, to obtain a corresponding relation between $A$ and $B$.	claude-sonnet-5-6
+Hs973-212_p047_l15	47	15	6f448f4526de7e98	here we can first again treat $A$ the same as $\overline{A}$, likewise $B$ as $\overline{B}$.	claude-sonnet-5-6
+Hs973-212_p047_l18	47	18	1c701df3394bfbf7	thus we have only 16 combinations to consider.	claude-sonnet-5-6
+Hs973-212_p047_l19	47	19	7e5dc200eb354e8f	[everywhere?] replacement $A \vee M \ B \vee M$	claude-sonnet-5-6
+Hs973-212_p047_l20	47	20	72900ec9f0a6852d	is satisfied if $M$ is always satisfied [$A \vee M \ +(B \& M)$?] [$+(A \& M) \ +(B \& M)$?] $M$ $\overline{M}$	claude-sonnet-5-6
+Hs973-212_p047_l23	47	23	fc8aa6abaf34fa2e	$+(B \& \overline{M})$ do yield results, but not of the desired formula.	claude-sonnet-5-6
+Hs973-212_p048_l04	48	4	d5cddef906751c0d	and three which arise from these by interchanging $A$ with $B$.	claude-sonnet-5-6
+Hs973-212_p048_l05	48	5	30e2c3162e609be4	the second and third case differ only by interchanging $M$ [with?] $\overline{M}$. thus	claude-sonnet-5-6
+Hs973-212_p048_l06	48	6	320baac0fb1ddf76	there remain alone as essential combinations,	claude-sonnet-5-6
+Hs973-212_p048_l10	48	10	d4e2921c20e07619	if in the first we set $P$ for $B$, $S$ for $\overline{A}$, then we get	claude-sonnet-5-6
+Hs973-212_p048_l11	48	11	bb2e2e99816a9153	$M \to P$ if in the second we set $P$ for $A$ and $S$ for $B$, then	claude-sonnet-5-6
+Hs973-212_p048_l12	48	12	4b2c8f994301b6bd	$S \to M$ there results:	claude-sonnet-5-6
+Hs973-212_p048_l14	48	14	f8f2b69a92ce2d19	$M \to P$ formalization: $M \to P$	claude-sonnet-5-6
+Hs973-212_p048_l22	48	22	3e0b32bc53d1b974	$M$ $\overline{M}$ $P$ $\overline{P}$ $S$ $\overline{S}$ be replaced; further we had after all an arbitrary assignment of $A$ and $B$ to $S$ $P$	claude-sonnet-5-6
+Hs973-212_p048_l23	48	23	284766f0eaba95f2	thus $P$ and $S$ can also still interchange their roles. further in each [premise?] interchange of the terms.	claude-sonnet-5-6
+Hs973-212_p048_l24	48	24	ee1c317c2ea1f18a	restricting conditions: the premises and the conclusion [must?] one of the four	claude-sonnet-5-6
+Hs973-212_p049_l01	49	1	732bc9066659401d	forms $a, e, i, o$ has.	claude-sonnet-5-6
+Hs973-212_p049_l03	49	3	437a0262110bffe5	$\overline{M} \to P$ is e.g. not admissible.	claude-sonnet-5-6
+Hs973-212_p049_l04	49	4	36217d345937f8f0	i. for $P$ $\overline{P}$ can be taken. $a, a, a$	claude-sonnet-5-6
+Hs973-212_p049_l05	49	5	fac0be6ed4dad6b8	first mode of inference	claude-sonnet-5-6
+Hs973-212_p049_l07	49	7	1342004265c55c36	in the second mode of inference also only $P$ can be changed into $\overline{P}$. $a i i$	claude-sonnet-5-6
+Hs973-212_p049_l09	49	9	ce4c065459c3af12	II. application of contraposition	claude-sonnet-5-6
+Hs973-212_p049_l14	49	14	c9f1c3db4f27cb63	we thus get $P \to M$ $P \to M$	claude-sonnet-5-6
+Hs973-212_p049_l19	49	19	9c60d1baa5e6a205	here only $M$ can be interchanged with $\overline{M}$. we thus get $e i o$	claude-sonnet-5-6
+Hs973-212_p049_l20	49	20	76f52f0b3887f124	[$III$?] the interchange of $S$ with $P$ is not feasible, because otherwise no proposition of the	claude-sonnet-5-6
+Hs973-212_p049_l21	49	21	d0f1fac3715cab19	forms considered comes out. $(\overline{P} \to S)$	claude-sonnet-5-6
+Hs973-212_p049_l24	49	24	43a33bff603b8522	[$\overline{M} \to \overline{S}$?] this one, also under interchange of $M$ with $\overline{M}$, gives no [admissible?] figures.	claude-sonnet-5-6
+Hs973-212_p049_l27	49	27	0666d90a54895b23	$+(M \& S)$ here firstly $P$ can be replaced by $\overline{P}$:	claude-sonnet-5-6
+Hs973-212_p049_l28	49	28	baa3990d7288042a	$M \to \overline{P}$ further $S$ can be interchanged with $P$:	claude-sonnet-5-6
+Hs973-212_p050_l06	50	6	f48df8f409a8a85b	first mode of inference: [$\overline{M} \to \overline{S}$?] [$\overline{S \to P}$?] this gives: [$M \to \overline{S}$?]	claude-sonnet-5-6
+Hs973-212_p050_l08	50	8	1cfa2a73862e949b	here nothing more can [be!?] interchanged we have: $a e e$	claude-sonnet-5-6
+Hs973-212_p050_l09	50	9	b1882d1fb25feddb	second mode of inference $P \to \overline{M}$	claude-sonnet-5-6
+Hs973-212_p050_l12	50	12	1b180d4be4a8d787	or by interchanging $S$ and $P$: $+(P \& M)$	claude-sonnet-5-6
+Hs973-212_p050_l15	50	15	380d06c3800063df	( $P, M, S$ [may?] here not be replaced by their negation, because each stands in front once.)	claude-sonnet-5-6
+Hs973-212_p050_l16	50	16	ec2d71991d900a24	we get in this way also the two possibilities $e i o$.	claude-sonnet-5-6
+Hs973-212_p050_l22	50	22	8f3fc579a58865e2	$M \to S$ first yields $P \to S$, from this there results $+(P \& S)$ and	claude-sonnet-5-6
+Hs973-212_p050_l23	50	23	bbe875fd66dcf0cc	thereby also $+(S \& P)$, so one gets $P \to M$ $M \to S$	claude-sonnet-5-6
+Hs973-212_p050_l24	50	24	8619d006e293b639	$\overline{+(S \& P)}$ „bamalip“.	claude-sonnet-5-6
+Hs973-212_p050_l25	50	25	717561c48cee9c9d	Brentano:	claude-sonnet-5-6
+Hs973-212_p050_l26	50	26	513104d8c81d15ae	method of: universal propositions as negative existence propositions $A \to B$ $-(A \& \overline{B})$	claude-sonnet-5-6
+Hs973-212_p050_l27	50	27	c40e01ee5ef37daa	Barbara is derived thus [$-(M \& \overline{P}), -(M \& S \& \overline{P})$?]	claude-sonnet-5-6
+Hs973-212_p054_l14	54	14	08cf655cc98d8e9f	for the representation	claude-sonnet-5-6
+Hs973-212_p054_l15	54	15	7ec20a943bd6c0e5	it is better to leave the away, thereby there arises	claude-sonnet-5-6
+Hs973-212_p054_l16	54	16	269b7dd9a7ffb27f	first formula variables	claude-sonnet-5-6
+Hs973-212_p054_l17	54	17	789a12a8a80d7f3d	a [new?] domain which suffices for various elementary theories,	claude-sonnet-5-6
+Hs973-212_p054_l18	54	18	75cc3aced24c60b5	e.g. for the theory of the betweenness relation of	claude-sonnet-5-6
+Hs973-212_p054_l19	54	19	0332a4e48904fdf8	Huntington, in which the existence	claude-sonnet-5-6
+Hs973-212_p054_l20	54	20	14e5e3216f651491	propositions are eliminated.	claude-sonnet-5-6
+Hs973-212_p055_l12	55	12	be49c32795a82601	in addition: axioms of equality $a = a$	claude-sonnet-5-6
+Hs973-212_p057_l05	57	5	dd1e485260a817ee	(by the syllogism).	claude-sonnet-5-6
+Hs973-212_p058_l05	58	5	a66be9c9a0104d04	$a$ does not occur in $\mathfrak{B}$, corresponds to the proposition:	claude-sonnet-5-6
+Hs973-212_p058_l06	58	6	304f079158231dbc	if for any $a$ [$\mathfrak{A}(a)$?], then $\mathfrak{B}$ is.	claude-sonnet-5-6
+Hs973-212_p058_l07	58	7	959712266fd45472	$\mathfrak{A}(a) \to \mathfrak{B}(a)$ corresponds to the proposition,	claude-sonnet-5-6
+Hs973-212_p058_l08	58	8	f2aeb3f209c63190	if for [an?] $a$ $\mathfrak{A}a$, then $a$ is also $\mathfrak{B}(a)$.	claude-sonnet-5-6
+Hs973-212_p058_l09	58	9	a52d8ba0a19e0323	for the same	claude-sonnet-5-6
+Hs973-212_p058_l10	58	10	f2fb15a6526164a7	$\overline{\mathfrak{A}(a)}$ represents: for no $a$ is $\mathfrak{A}(a)$.	claude-sonnet-5-6
+Hs973-212_p058_l11	58	11	9e4b77ffc6747aa1	permits	claude-sonnet-5-6
+Hs973-212_p058_l12	58	12	6db7d4699eaae1f9	we need a variable which no	claude-sonnet-5-6
+Hs973-212_p058_l13	58	13	058b2fd66b16b058	substitution. bound variables.	claude-sonnet-5-6
+Hs973-212_p058_l14	58	14	fefb35a3399c5827	(extension of the $(x)\mathfrak{A}(x)$. substitution: rule $\mathfrak{A}(a)$ can, if	claude-sonnet-5-6
+Hs973-212_p058_l15	58	15	7af4fd0cc62b9d86	concept	claude-sonnet-5-6
+Hs973-212_p058_l16	58	16	6a26b24dbe9931cb	formula	claude-sonnet-5-6
+Hs973-212_p058_l17	58	17	3933bc49ffa3bf5c	$(x)\mathfrak{A}(x)$ be replaced and conversely.	claude-sonnet-5-6
+Hs973-212_p058_l18	58	18	ce77a3dd368ac055	[avoidance?] of it stands by itself, by	claude-sonnet-5-6
+Hs973-212_p058_l19	58	19	69d4510030313c1f	[collisions!?]	claude-sonnet-5-6
+Hs973-212_p058_l21	58	21	a00aa6e047bf1267	[from this?] derive $(x)\mathfrak{A}(x) \to (x)\mathfrak{B}(x)$	claude-sonnet-5-6
+Hs973-212_p058_l22	58	22	529a8b31c53c7fbf	analogy to conjunction: $A \& B \to A$	claude-sonnet-5-6
+Hs973-212_p059_l02	59	2	4d0272eac0f51278	the transition from $\mathfrak{A}(a)$ to $(x)\mathfrak{A}(x)$ by prefixing $A \vee \overline{A}$,	claude-sonnet-5-6
+Hs973-212_p059_l03	59	3	19a49b59e201041b	which afterwards can be left out again.	claude-sonnet-5-6
+Hs973-212_p059_l06	59	6	fe4e738558b620e4	[analogy?] $\sum_{n=1}^{k} \varphi(n,1) + \dots + \sum_{n=1}^{k} \varphi(n,100)$	claude-sonnet-5-6
+Hs973-212_p059_l10	59	10	9c9fc8915f9c5f67	$\sum_{n} \sum_{n} \varphi(n,n)$ would be senseless.	claude-sonnet-5-6
+Hs973-212_p059_l11	59	11	547e885d6d52d361	ambiguities:	claude-sonnet-5-6
+Hs973-212_p059_l13	59	13	cd3e56a76e2965fe	can on the one hand	claude-sonnet-5-6
+Hs973-212_p059_l14	59	14	7539eb6efdb829c6	mean $\sum_{n} \sum_{m} (n+2m)^n$	claude-sonnet-5-6
+Hs973-212_p059_l15	59	15	31084f1774a29160	or $\sum_{n} \sum_{m} (n+2m)^m$	claude-sonnet-5-6
+Hs973-212_p059_l16	59	16	a7d734db56a43854	likewise with the universal quantifier (Allzeichen)	claude-sonnet-5-6
+Hs973-212_p059_l18	59	18	f247616b4836497c	[could?]	claude-sonnet-5-6
+Hs973-212_p059_l19	59	19	72cf152a71c2597d	[stand?] for $(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(x,y))$	claude-sonnet-5-6
+Hs973-212_p059_l20	59	20	6f8fd0f22d996905	or for $(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(y,x))$	claude-sonnet-5-6
+Hs973-212_p059_l21	59	21	e66b2d072173b98c	or for $(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(y,y))$	claude-sonnet-5-6
+Hs973-212_p059_l22	59	22	ae49ecc506746c84	remark: $\mathfrak{A}(x)$ by itself is	claude-sonnet-5-6
+Hs973-212_p059_l23	59	23	045c5a1e34476a5f	only an “expression”, not a formula.	claude-sonnet-5-6
+Hs973-212_p059_l24	59	24	55178c0f34ffcf94	[dependent?] constituent. $(x)\mathfrak{A}(x)$ actually only a proposition about $\mathfrak{A}$	claude-sonnet-5-6
+Hs973-212_p059_l25	59	25	a69916e261b386b1	. $\Pi(\mathfrak{A})$ this symbol would however permit no substitution in the case of	claude-sonnet-5-6
+Hs973-212_p059_l26	59	26	e8272dcf692d85ff	[predicates?] which are not represented by a symbol	claude-sonnet-5-6
+Hs973-212_p059_l27	59	27	dd81bf8964491981	. further would perhaps be [ambiguous.?]	claude-sonnet-5-6
+Hs973-212_p061_l05	61	5	1452ae9f4f68de89	[since?] we derive $\mathfrak{A}(a) \to \mathfrak{B}(a)$	claude-sonnet-5-6
+Hs973-212_p061_l07	61	7	1aaa1908c5f75516	[since?] by [the?] chain inference	claude-sonnet-5-6
+Hs973-212_p061_l09	61	9	2daa2281b399a36d	and further $(x)(\mathfrak{A}(x) \to \mathfrak{C}(x))$	claude-sonnet-5-6
+Hs973-212_p061_l12	61	12	d9ba4acb68a407c8	we derive from the first formula	claude-sonnet-5-6
+Hs973-212_p061_l15	61	15	dc499df3a1054b0c	the chain inference yields: $\mathfrak{A}(a) \& \mathfrak{C}(a) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x))$	claude-sonnet-5-6
+Hs973-212_p061_l17	61	17	d5a2f7bde345ff66	and now obtain by inference schema $(Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x)).$	claude-sonnet-5-6
+Hs973-212_p062_l10	62	10	86fffdd50f0999ff	now first renaming of $x$ into $z$ then of $y$ into $x$, then of $z$ into $y$.	claude-sonnet-5-6
+Hs973-212_p062_l11	62	11	4e80a9bc63fb02c3	we obtain	claude-sonnet-5-6
+Hs973-212_p066_l11	66	11	c2745886aeef7751	by substitution we get from	claude-sonnet-5-6
+Hs973-212_p066_l16	66	16	f0361b8fc22b06c2	before. we then substitute for $a$, insofar as it [appears,?]	claude-sonnet-5-6
+Hs973-212_p066_l17	66	17	09cb57bf23ab71e5	$y$ does not occur in $\mathfrak{B}(b)$	claude-sonnet-5-6
+Hs973-212_p066_l18	66	18	69e6ae8252aa9918	a variable not otherwise occurring, say $c$, and then	claude-sonnet-5-6
+Hs973-212_p066_l19	66	19	8fa3e650886861bf	we substitute $a$ for $b$. so we get.	claude-sonnet-5-6
+Hs973-212_p066_l21	66	21	a542e0d5265c5645	$a$ occurs only at the argument place.	claude-sonnet-5-6
+Hs973-212_p066_l23	66	23	4b26041eb231b623	now we interchange by	claude-sonnet-5-6
+Hs973-212_p066_l24	66	24	c51ae4517295d7e9	within $\mathfrak{B}^*(a)$ renaming $x$ [for?] $y$. then $x$ comes in $\mathfrak{B}^*$	claude-sonnet-5-6
+Hs973-212_p066_l25	66	25	5e1aa331bc9e8060	$\mathfrak{A}^* \to (x)\mathfrak{B}^{**}(x)$ following p. 62.	claude-sonnet-5-6
+Hs973-212_p067_l01	67	1	7d4dcc9f2cdfc8fd	with the schema universal quantifier (Allzeichen) there is added the [remark?] that [instead of?] $a$ also several ante-	claude-sonnet-5-6
+Hs973-212_p067_l02	67	2	09cf785ab2b084a9	for the	claude-sonnet-5-6
+Hs973-212_p067_l03	67	3	1ee1a94efef11d5f	cedents can stand, and on the other hand, that no antecedent at all needs to stand:	claude-sonnet-5-6
+Hs973-212_p067_l04	67	4	fc0322b01ae69a8f	we can	claude-sonnet-5-6
+Hs973-212_p067_l05	67	5	b89e4297a2e17f4e	pass from $\mathfrak{B}(a)$ to $(x)\mathfrak{B}(x)$, in case $a$	claude-sonnet-5-6
+Hs973-212_p067_l06	67	6	3cfa14d955e0241d	only at the argument place and $x$ does not occur in $\mathfrak{B}(a)$.	claude-sonnet-5-6
+Hs973-212_p067_l07	67	7	ef002dd8281536eb	(likewise with $b, y$!)	claude-sonnet-5-6
+Hs973-212_p067_l08	67	8	6dbf02f71849bf4b	leaving out of universal quantifiers (Allzeichen) and transition to the free variable without special condition	claude-sonnet-5-6
+Hs973-212_p067_l09	67	9	fe28e1862f587df1	that is, transition from $(x)\mathfrak{A}(x)$, resp. $(y)\mathfrak{A}(y)$ to $\mathfrak{A}(a)$.	claude-sonnet-5-6
+Hs973-212_p067_l10	67	10	fa655f70e82a710d	namely substitution in $(x)A(x) \to A(a)$ and application of the inference schema.	claude-sonnet-5-6
+Hs973-212_p067_l11	67	11	cdaf1fd070cf11d0	transition from $\mathfrak{A}(a)$ to $(Ex)\mathfrak{A}(x)$, in case $x$ not in $\mathfrak{A}(a)$	claude-sonnet-5-6
+Hs973-212_p067_l12	67	12	e63cda075f72380e	occurs, (no presupposition about the appearance of $a$!)	claude-sonnet-5-6
+Hs973-212_p067_l20	67	20	0dd752a2c5965fe9	but not: $(Ex)\mathfrak{A}(x) \to \mathfrak{A}(a)$ $\mathfrak{A}(a) \to (x)\mathfrak{A}(x)$	claude-sonnet-5-6
+Hs973-212_p068_l23	68	23	be89d3a097eea530	[in?] [formulas?]	claude-sonnet-5-6
+Hs973-212_p069_l05	69	5	60859f33493c064d	$A(a,b) \vee \overline{A(a,b)}$ (substitution in $A \vee \overline{A}$)	claude-sonnet-5-6
+Hs973-212_p069_l08	69	8	16f43ee86b1cd713	likewise $(x)(y)(A(x,y) \to (B(x) \to A(x,y)))$	claude-sonnet-5-6
+Hs973-212_p069_l10	69	10	6806b4f795f4dc48	interchange: $(x)(y)(z)A(x,y,z) \to (y)(z)A(a,y,z)$	claude-sonnet-5-6
+Hs973-212_p069_l26	69	26	205192137cfc1dc7	presupposition $a$ occurs in the initial formula only at the argument places, and $x$ does not occur in it.	claude-sonnet-5-6
+Hs973-212_p070_l02	70	2	2de71a96e35ab510	let the three variables appear only in the argument places, let $x, y, z$ not	claude-sonnet-5-6
+Hs973-212_p070_l03	70	3	19179636e390dd02	occur. we can first pass to	claude-sonnet-5-6
+Hs973-212_p070_l06	70	6	f063cb663ad45dac	from there e.g. to	claude-sonnet-5-6
+Hs973-212_p070_l08	70	8	8c6c56831bf56fc6	from there to: $(x)(Ey)(z)\mathfrak{A}(x,y,z) \to (x)(Ey)(z)\mathfrak{B}(x,y,z)$	claude-sonnet-5-6
+Hs973-212_p070_l11	70	11	c67383953868e5a2	consequence: let one have $\mathfrak{A}(a,b,c) \sim \mathfrak{B}(a,b,c)$	claude-sonnet-5-6
+Hs973-212_p070_l12	70	12	d08afd64c52178eb	on the basis of the propositional calculus (by substitution into an identical formula)	claude-sonnet-5-6
+Hs973-212_p070_l13	70	13	11d20a4a15490aa9	then there results	claude-sonnet-5-6
+Hs973-212_p070_l15	70	15	2d5db82c7e135d4b	[identical?]	claude-sonnet-5-6
+Hs973-212_p070_l16	70	16	ff84b5cb37a1a512	that is: we can carry out transformations also behind the universal and existential quantifiers (all und Seinszeichen).	claude-sonnet-5-6
+Hs973-212_p070_l17	70	17	382b91a29940570c	but how is the concept of transformation in the predicate calculus to be made precise?	claude-sonnet-5-6
+Hs973-212_p070_l18	70	18	de13128e7114d91d	in the propositional calculus we have replaceability, that is, agreement of the truth functions.	claude-sonnet-5-6
+Hs973-212_p070_l19	70	19	6c148c63098884f0	this coincides in substance with the provability of the equivalence. this concept can	claude-sonnet-5-6
+Hs973-212_p070_l20	70	20	3aa23c28fbd730ad	here be generalized. “convertibility”	claude-sonnet-5-6
+Hs973-212_p071_l05	71	5	8bf18934c5c29a6e	as a constituent in the	claude-sonnet-5-6
+Hs973-212_p071_l06	71	6	56272e95822c33a4	occurs $\mathfrak{A}$ at a sense of the propositional calculus	claude-sonnet-5-6
+Hs973-212_p071_l07	71	7	b35bf78bfb4ff66e	or several places in $\mathfrak{S}$, and if	claude-sonnet-5-6
+Hs973-212_p071_l08	71	8	7a686b1c7f4a5eef	$\mathfrak{T}$ arises from $\mathfrak{S}$ by $\mathfrak{A}$ being replaced everywhere by $\mathfrak{B}$, then $\mathfrak{S}$ is convertible into $\mathfrak{T}$.	claude-sonnet-5-6
+Hs973-212_p071_l09	71	9	ebd866d12b1e516b	namely $\mathfrak{A} \& \mathfrak{C}$ is convertible into $\mathfrak{B} \& \mathfrak{C}$	claude-sonnet-5-6
+Hs973-212_p071_l12	71	12	53e3c7ca8d83ba56	[into?]	claude-sonnet-5-6
+Hs973-212_p071_l13	71	13	44079cb119e664f5	$\mathfrak{A}(a)$ convertible into $\mathfrak{B}(a)$, then also	claude-sonnet-5-6
+Hs973-212_p071_l14	71	14	c1580219e72300e1	$(x)\mathfrak{A}(x)$ into $(x)\mathfrak{B}(x)$.	claude-sonnet-5-6
+Hs973-212_p071_l15	71	15	0f934a2a988c23bf	if $\mathfrak{A}$ is convertible into $\mathfrak{B}$, then from $\mathfrak{A}$ can be derived $\mathfrak{B}$ from $\mathfrak{B}$	claude-sonnet-5-6
+Hs973-212_p071_l16	71	16	657e63fa789dbc8c	also $\mathfrak{A}$. but from this we cannot	claude-sonnet-5-6
+Hs973-212_p071_l17	71	17	1d25061214fc077b	infer back to the convertibility. e.g.	claude-sonnet-5-6
+Hs973-212_p071_l18	71	18	9740872a40475661	from $A(a)$	claude-sonnet-5-6
+Hs973-212_p071_l19	71	19	1e8569a778007ca4	we can to $(x)A(x)$ and from there [get back.?]	claude-sonnet-5-6
+Hs973-212_p071_l20	71	20	cbee9a9ae3da2c10	but $(x)A(x) \sim A(a)$	claude-sonnet-5-6
+Hs973-212_p071_l21	71	21	65f4743d4643e8f7	not derivable. for then would Consequences	claude-sonnet-5-6
+Hs973-212_p071_l23	71	23	a016c54a23b4ed89	derivable	claude-sonnet-5-6
+Hs973-212_p071_l25	71	25	2eb15829f202e46e	already difference in the propositional calculus. from $A$ derivable $\overline{A}$ (substitution),	claude-sonnet-5-6
+Hs973-212_p071_l26	71	26	0528aea08672f9da	from $\overline{A}$ from $A$. but $A \sim \overline{A}$ not derivable.	claude-sonnet-5-6
+Hs973-212_p072_l16	72	16	3395731ad8375ea3	the transitions all go	claude-sonnet-5-6
+Hs973-212_p072_l18	72	18	07f57605b72f4828	also for $(Ex)$	claude-sonnet-5-6
+Hs973-212_p072_l28	72	28	883af95f12df7403	one has $(x)(A(x) \& B) \sim (x) A(x) \& B$	claude-sonnet-5-6
+Hs973-212_p073_l10	73	10	0eae714f65e10ab8	for $(Ex)$ one first proves	claude-sonnet-5-6
+Hs973-212_p073_l11	73	11	af2bdf0bec047304	$(Ex)(B \vee A(x)) \sim (B \vee (Ex) A(x))$ exercise!	claude-sonnet-5-6
+Hs973-212_p073_l12	73	12	af7e73bc7157ffcd	from this conversely.	claude-sonnet-5-6
+Hs973-212_p073_l14	73	14	ce58fe760d53e631	application through substitution. instead of $x$ also other bound variable!	claude-sonnet-5-6
+Hs973-212_p074_l05	74	5	e7a861f9a4ebc903	the same rule for conjunction and disjunction : first formulas.	claude-sonnet-5-6
+Hs973-212_p074_l08	74	8	49ff0f2e0dcb9ce8	this is dually transformable.	claude-sonnet-5-6
+Hs973-212_p074_l10	74	10	745844e2bd448c58	likewise $(x)(A(x) \& B(x)) \to (x) B(x)$	claude-sonnet-5-6
+Hs973-212_p074_l11	74	11	51962414de8691b8	$(x)(A(x) \& B(x)) \to (x) A(x) \& (x) B(x)$ (thus [subderivation?]	claude-sonnet-5-6
+Hs973-212_p074_l12	74	12	ec4a0adb39f6a59e	not expl. necessary.)	claude-sonnet-5-6
+Hs973-212_p074_l13	74	13	0bb805c9b0c81fb4	$A(a) \to (B(a) \to (A(a) \& B(a)))$ simpler:	claude-sonnet-5-6
+Hs973-212_p074_l23	74	23	aecdb0be68247a66	$\to (x) A(x) \to (x)(A(x) \& B(x))$ this is [derivable.?]	claude-sonnet-5-6
+Hs973-212_p074_l31	74	31	49be8713a39d8dea	Significance as associative and commutative law. [simple?] contentual	claude-sonnet-5-6
+Hs973-212_p074_l32	74	32	41394265899b1088	examples!	claude-sonnet-5-6
+Hs973-212_p074_l33	74	33	71be68d25ad4b5a3	Extension of the	claude-sonnet-5-6
+Hs973-212_p075_l17	75	17	fde0d95f28bc3981	contraposition $(x) A(x) \to \overline{(Ex)} \overline{A(x)}$ $\overline{(x)} A(x) \sim (Ex) \overline{A(x)}$	claude-sonnet-5-6
+Hs973-212_p075_l20	75	20	37ee0632cc82abc9	(namely $A(a) \sim \overline{\overline{A}}(a)$	claude-sonnet-5-6
+Hs973-212_p076_l08	76	8	f4e0ee32af3ce2c4	to $(Ex)(y) \mathfrak{A}(x,y) \to (Ex)(y) \mathfrak{B}(x,y)$	claude-sonnet-5-6
+Hs973-212_p076_l10	76	10	149e08f78df4f0fa	likewise equivalence. Example:	claude-sonnet-5-6
+Hs973-212_p076_l11	76	11	e84b3365df2aa2c6	for the	claude-sonnet-5-6
+Hs973-212_p076_l16	76	16	dfb0250d312ea1e7	$(x)(y) \mathfrak{A}(x,y)$ convertible into $(y)(x) \mathfrak{A}(x,y)$	claude-sonnet-5-6
+Hs973-212_p076_l17	76	17	1325974ebee79ce5	likewise existential quantifier (Seinszeichen).	claude-sonnet-5-6
+Hs973-212_p076_l18	76	18	09cf785ab2b084a9	for the	claude-sonnet-5-6
+Hs973-212_p076_l19	76	19	fc55238c59b4ea8a	$(x)(\mathfrak{A} \to \mathfrak{B}(x))$ convertible into $\mathfrak{A} \to (x) \mathfrak{B}(x)$	claude-sonnet-5-6
+Hs973-212_p076_l20	76	20	07d1394e1f5979b0	pay attention to collision of the	claude-sonnet-5-6
+Hs973-212_p076_l21	76	21	44332aa9307f7707	variables.	claude-sonnet-5-6
+Hs973-212_p076_l23	76	23	1ad9eb1481cd8922	both also [existence?]	claude-sonnet-5-6
+Hs973-212_p076_l24	76	24	d6e95de7283ec672	for the sign.	claude-sonnet-5-6
+Hs973-212_p076_l25	76	25	3de476bd3fdbeb67	correspondingly for the conjunction.	claude-sonnet-5-6
+Hs973-212_p076_l26	76	26	a74859a915451e21	further: $(x)(\mathfrak{A}(x) \& \mathfrak{B}(x))$ convertible into $(x) \mathfrak{A}(x) \& (x) \mathfrak{B}(x)$	claude-sonnet-5-6
+Hs973-212_p076_l28	76	28	57ae90212ef209c1	$\overline{(x)} \mathfrak{A}(x)$ convertible into $(Ex) \overline{\mathfrak{A}(x)}$	claude-sonnet-5-6
+Hs973-212_p077_l08	77	8	ec0f33d0b02fa2f3	great arbitrariness in the order of the signs standing in front. it is only necessary that	claude-sonnet-5-6
+Hs973-212_p077_l09	77	9	0ad9fb63e60a9842	$(Ex)$ stands before $(y)$ and that $(Eu)$ stands before $(z)$.	claude-sonnet-5-6
+Hs973-212_p077_l10	77	10	e5d688b011e8faf0	another kind of combining	claude-sonnet-5-6
+Hs973-212_p077_l12	77	12	46f8432fc501ec40	$(Ex)(y)(z)(\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(x,z))$ here possibly also again the	claude-sonnet-5-6
+Hs973-212_p077_l13	77	13	eb4eda32b36d7ddf	implication can be introduced.	claude-sonnet-5-6
+Hs973-212_p077_l14	77	14	c5acb8600f7e6784	still some important formulas.	claude-sonnet-5-6
+Hs973-212_p077_l16	77	16	94d9bc7c68274ba5	it suffices to prove:	claude-sonnet-5-6
+Hs973-212_p078_l04	78	4	210bdd14fc677814	$\to A(a,a)$ (substitution)	claude-sonnet-5-6
+Hs973-212_p078_l15	78	15	507da1ecfe29fd9c	interchange of the antecedents. - correspondingly for the existential quantifier (Seinszeichen).	claude-sonnet-5-6
+Hs973-212_p078_l16	78	16	f9a6e9b9588ae4f2	formulas for the inference figures:	claude-sonnet-5-6
+Hs973-212_p078_l24	78	24	80d93e5a49ac3c22	comparison [of both?] through production of the normal form on both sides of the equivalence.	claude-sonnet-5-6
+Hs973-212_p079_l05	79	5	1ad86be2158b4d2f	the process can be reversed, if only	claude-sonnet-5-6
+Hs973-212_p079_l06	79	6	08db76c36fa34c2c	universal quantifiers (Allzeichen) are prefixed; thus transition from	claude-sonnet-5-6
+Hs973-212_p079_l08	79	8	dee73dd8fa126850	to $\mathfrak{A}(a,b)$	claude-sonnet-5-6
+Hs973-212_p079_l10	79	10	affd216b5ce16f61	implication or an equivalence.	claude-sonnet-5-6
+Hs973-212_p079_l11	79	11	c1e178365631de51	consequence: convertibility of transformations behind universal and existential quantifiers.	claude-sonnet-5-6
+Hs973-212_p079_l15	79	15	11f09e025f26935c	(“convertibility”) “ of existential quantifier onto members of disjunction	claude-sonnet-5-6
+Hs973-212_p080_l04	80	4	b8e5e159bcec1a9a	“$a<c$” through $(Ex)\alpha(a,x,c)$	claude-sonnet-5-6
+Hs973-212_p080_l05	80	5	cc3093c1a2b36865	defined	claude-sonnet-5-6
+Hs973-212_p080_l07	80	7	6f29f98891313bc4	$\to \alpha(a,s,r)$ associative [law?]	claude-sonnet-5-6
+Hs973-212_p080_l08	80	8	b027db8f81c88505	$\alpha(a,b,c) \to \alpha(b,a,c)$ commutative law	claude-sonnet-5-6
+Hs973-212_p080_l17	80	17	b297c6fe2df7776d	on both sides bind $d$ by $(Ez)$	claude-sonnet-5-6
+Hs973-212_p080_l18	80	18	2539ad72c3678bb5	$(Ez)\alpha(r,s,z)$ is obtained from $(x)(y)(Ez)\alpha(x,y,z)$.	claude-sonnet-5-6
+Hs973-212_p080_l19	80	19	a3eb4235bfe7f075	thus follows through the inference schema:	claude-sonnet-5-6
+Hs973-212_p081_l02	81	2	da71d1853ff22030	and through transformation	claude-sonnet-5-6
+Hs973-212_p081_l04	81	4	0f99f3e6de5cd0d0	through twofold application of the schema for the existential quantifier (Seinszeichen) in connection with	claude-sonnet-5-6
+Hs973-212_p081_l05	81	5	d6af6061c22d1009	exportation and importation there now results	claude-sonnet-5-6
+Hs973-212_p081_l07	81	7	b5b8d4e2e6573c1a	(the commutative law is not used.)	claude-sonnet-5-6
+Hs973-212_p082_l01	82	1	970e1f73a7edc172	$(x)A(x) \to A(a)$ goes over into $A \to A$.	claude-sonnet-5-6
+Hs973-212_p082_l02	82	2	abd7395c66b41cec	$\mathfrak{A} \to \mathfrak{B}(a)$ no change at all. one thus obtains only	claude-sonnet-5-6
+Hs973-212_p082_l04	82	4	e5370563ee8b0099	identical formulas. admittedly this proof does not have great scope. )	claude-sonnet-5-6
+Hs973-212_p082_l09	82	9	352306185e058e95	one-numerically but not two-numerically identical.	claude-sonnet-5-6
+Hs973-212_p082_l11	82	11	3de0bffbbf0fa6a3	is two-numerically, but not three-numerically identical.	claude-sonnet-5-6
+Hs973-212_p083_l10	83	10	1c8098d9efe69e34	this is indeed an identical formula.	claude-sonnet-5-6
+Hs973-212_p083_l14	83	14	88733057de7cfffe	$(A \vee B_1) \& (A \vee B_2) \sim A \vee (B_1 \& B_2)$ etc.	claude-sonnet-5-6
+Hs973-212_p086_l06	86	6	028aff8884ace061	is identically true.	claude-sonnet-5-6
+Hs973-212_p086_l14	86	14	469795ec8945c312	otherwise we would have a value distribution where the consequent would be false, the antecedent true.	claude-sonnet-5-6
+Hs973-212_p086_l15	86	15	8c9f4eb2f2b82549	$A_{1 n_1}$ true, ~~[$A_{2 n_2}, \dots, A_{k n_k}$?]~~	claude-sonnet-5-6
+Hs973-212_p086_l20	86	20	6749fd0f8b0e65c8	without restriction of generality I could assume $n_1 = 2$	claude-sonnet-5-6
+Hs973-212_p086_l22	86	22	1272081add41ce41	$A_{12}$ true $A_{21}$ false	claude-sonnet-5-6
+Hs973-212_p086_l23	86	23	49c61782429d55a9	$A_{2 n_2}$ [true;?] $n_2 \neq 1, 2$ without restriction of generality $= 3$	claude-sonnet-5-6
+Hs973-212_p086_l24	86	24	c140301925e8640a	$A_{23}$ true. $A_{3 n_3}$ true. $n_3 \neq 3, 2, 1$ etc.	claude-sonnet-5-6
+Hs973-212_p087_l02	87	2	a6b9c90968205041	likewise let it already be recognized	claude-sonnet-5-6
+Hs973-212_p087_l03	87	3	6c81ca2beff46a6a	$A_{r1}, A_{r2}, \dots A_{r,r}$ false. $r < k$	claude-sonnet-5-6
+Hs973-212_p087_l04	87	4	b1db7617936491fe	[$A_{rs}$?] true. without restriction of generality let [$s = r+1$?]	claude-sonnet-5-6
+Hs973-212_p087_l05	87	5	d53072eb8b2bfae8	$A_{r\,r+1}$ true. now there results	claude-sonnet-5-6
+Hs973-212_p087_l06	87	6	c8aa0beef4d83af2	$A_{r+1,r}$ false	claude-sonnet-5-6
+Hs973-212_p087_l07	87	7	c617cbbd82027733	$A_{r+1,r-1}$ false; for otherwise we would have, since	claude-sonnet-5-6
+Hs973-212_p087_l10	87	10	0f57a5133311738c	is to be true	claude-sonnet-5-6
+Hs973-212_p087_l11	87	11	4e5ecd903fc49ee2	, the consequence that $A_{r+1,r}$ would be true.	claude-sonnet-5-6
+Hs973-212_p087_l12	87	12	05a1d7d762be5c76	likewise is	claude-sonnet-5-6
+Hs973-212_p087_l13	87	13	46c5d9b3729a57bc	$A_{r+1,r-2}$ false, because otherwise $A_{r+1,r-1}$ would have to be true etc.	claude-sonnet-5-6
+Hs973-212_p087_l14	87	14	05c01fdb220a48db	we thus find [$A_{r+1,1}, A_{r+1,2}, \dots$?], [$A_{r+1,r+1}$?] false.	claude-sonnet-5-6
+Hs973-212_p087_l15	87	15	350afcf468878a62	finally there results: $A_{k,1}, \dots, A_{kk}$ false, contrary to our assumption.	claude-sonnet-5-6
+Hs973-212_p092_l18	92	18	5eca93069c1b10a7	then derivability of [$\tilde{\mathfrak{A}}_1 \& \dots \& \tilde{\mathfrak{A}}_k \to \mathfrak{S}$?].	claude-sonnet-5-6
+Hs973-212_p093_l05	93	5	e358bec3aeb5ce53	$A_{12} \& B_1 \to A_{12}$ identically true.	claude-sonnet-5-6
+Hs973-212_p093_l06	93	6	9ef16b1375788bb4	$A(a,b) \& B(a) \to A(a,b)$ etc.	claude-sonnet-5-6
+Hs973-212_p093_l07	93	7	b6a5e614052ff49d	on the other hand	claude-sonnet-5-6
+Hs973-212_p093_l11	93	11	3619ee64e9b4b6b3	$\overline{A_1} \vee A_2$ is not identically true.	claude-sonnet-5-6
+Hs973-212_p093_l12	93	12	68572da2c12b5e22	$\Phi(1)$ true, $\Phi(2)$ false.	claude-sonnet-5-6
+Hs973-212_p093_l14	93	14	cc535557958ae103	functions which for all argument systems the same value	claude-sonnet-5-6
+Hs973-212_p093_l15	93	15	5bd92cb40593de7a	yield:	claude-sonnet-5-6
+Hs973-212_p093_l16	93	16	889f3f5ef2f5898c	$\mathfrak{A}(1,1)$ must be identically true.	claude-sonnet-5-6
+Hs973-212_p093_l17	93	17	f7fa8efe1929c05e	then true is also $(x) \mathfrak{A}(x,x)$ identically true, thus also	claude-sonnet-5-6
+Hs973-212_p093_l18	93	18	b9e3afcdf9859f7b	$(Ex) \mathfrak{A}(x,x)$ and all the more $(Ex)(Ey) \mathfrak{A}(x,y)$.	claude-sonnet-5-6
+Hs973-212_p093_l19	93	19	0b7fb349b2a33196	Example: $(Ex)(Ey)(\overline{A(x)} \vee A(y))$	claude-sonnet-5-6
+Hs973-212_p093_l20	93	20	ff406899165bf509	which is convertible into $(Ex) \overline{A(x)} \vee (Ey) A(y)$,	claude-sonnet-5-6
+Hs973-212_p093_l21	93	21	40645ccfa77de3f2	into $\overline{(x)} A(x) \vee (Ex) A(x)$	claude-sonnet-5-6
+Hs973-212_p093_l22	93	22	10b383222241c03f	resp.	claude-sonnet-5-6
+Hs973-212_p094_l03	94	3	5abc379aa939743d	application to two-numerical domain of individuals or to functions whose values do not change,	claude-sonnet-5-6
+Hs973-212_p094_l04	94	4	52da5da788053a0f	when the things [$a$?] are put.	claude-sonnet-5-6
+Hs973-212_p094_l05	94	5	fcf9ef863f0c4239	for one another	claude-sonnet-5-6
+Hs973-212_p094_l07	94	7	be8a254efa5960ec	for one	claude-sonnet-5-6
+Hs973-212_p094_l14	94	14	45ec746cbbef7dd8	8 such formulas. with use of a disjunctive schema one gets	claude-sonnet-5-6
+Hs973-212_p094_l16	94	16	b0dba23c7220055b	now binding of the variables $a, b$ by universal quantifiers (Allzeichen).	claude-sonnet-5-6
+Hs973-212_p094_l17	94	17	df3bbe958d76682c	thus the condition is necessary	claude-sonnet-5-6
+Hs973-212_p094_l18	94	18	1def50acf30bca13	and sufficient.	claude-sonnet-5-6
+Hs973-212_p094_l19	94	19	c45f5848e4584ef4	Example:	claude-sonnet-5-6
+Hs973-212_p094_l21	94	21	1a789ffc30ad83a1	on the right renaming of $x$ into $z$.	claude-sonnet-5-6
+Hs973-212_p094_l22	94	22	7ec79e62adc4e999	transformation:	claude-sonnet-5-6
+Hs973-212_p094_l24	94	24	9038a095110fdf3c	$\overline{A(1,1)} \vee A(1,1)$ the formula is therefore universally valid.	claude-sonnet-5-6
+Hs973-212_p095_l10	95	10	aa1ce9bb8246c8c3	deductively equal to $(x) \mathfrak{A}(x)$.	claude-sonnet-5-6
+Hs973-212_p095_l12	95	12	037c3bf406ce58c8	namely $(x)(\mathfrak{A}(x) \to A(x)) \to ((x) \mathfrak{A}(x) \to (x) A(x))$	claude-sonnet-5-6
+Hs973-212_p095_l14	95	14	70fd67e7ce3dd74f	derivable. here the antecedents can be interchanged. thereby we obtain from	claude-sonnet-5-6
+Hs973-212_p095_l15	95	15	af852100a0f13415	$(x) \mathfrak{A}(x)$ the desired formula. on the other hand we obtain from this $(x) \mathfrak{A}(x)$,	claude-sonnet-5-6
+Hs973-212_p095_l16	95	16	013fd69eb6e68009	by, in the formula	claude-sonnet-5-6
+Hs973-212_p095_l18	95	18	462b723da1f496bc	for $A(c)$ substituting $\mathfrak{A}(c)$, because $(x)(\mathfrak{A}(x) \to \mathfrak{A}(x))$ is derivable.	claude-sonnet-5-6
+Hs973-212_p095_l22	95	22	35b81851e1be74c8	is deductively equal to	claude-sonnet-5-6
+Hs973-212_p095_l25	95	25	0eb0fe0578702146	provided that the formula variable $A$ [with?] three arguments does not occur in $\mathfrak{A}(x,u,v)$.	claude-sonnet-5-6
+Hs973-212_p096_l02	96	2	239a8e5fafbe0cd5	application	claude-sonnet-5-6
+Hs973-212_p096_l04	96	4	7b07ebfec0b7f19d	is deductively equal to	claude-sonnet-5-6
+Hs973-212_p096_l07	96	7	fe5ceb5cc85bd7f6	transformation:	claude-sonnet-5-6
+Hs973-212_p096_l11	96	11	05a1d7d762be5c76	likewise is	claude-sonnet-5-6
+Hs973-212_p096_l13	96	13	51312c76cce01327	deductively equal to	claude-sonnet-5-6
+Hs973-212_p098_l03	98	3	759f4b7bfdaf0dea	transformation: $(Ex)(M(x) \& \overline{P(x)}) \vee (x)(\overline{S(x)} \vee \overline{M(x)}) \vee (Ex)(S(x) \& P(x))$	claude-sonnet-5-6
+Hs973-212_p098_l07	98	7	814141eb770d7498	identical formula.	claude-sonnet-5-6
+Hs973-212_p098_l10	98	10	41ccc61b0fbe8f45	let be satisfiable, . infinite domain of individuals, definite logical functions.	claude-sonnet-5-6
+Hs973-212_p098_l12	98	12	fad64587ba60fcb7	but not in a finite domain	claude-sonnet-5-6
+Hs973-212_p098_l13	98	13	5611220d05847500	satisfiable	claude-sonnet-5-6
+Hs973-212_p098_l14	98	14	62c5941b1179e72d	so that $\mathfrak{A}(x,y,z,u,v)$	claude-sonnet-5-6
+Hs973-212_p098_l15	98	15	3499889f3f98a32d	of one	claude-sonnet-5-6
+Hs973-212_p098_l16	98	16	e37ac5e55d646096	of the individuals [be?] taken as “1”. receives the value “true”.	claude-sonnet-5-6
+Hs973-212_p098_l17	98	17	57a369f42c210a50	further let to every triple of things $x,y,z$ an	claude-sonnet-5-6
+Hs973-212_p098_l18	98	18	340fcb024f70a4f9	ordered pair $u,v$ be assigned. definite choice.	claude-sonnet-5-6
+Hs973-212_p098_l19	98	19	d6f837e69e4222bc	number triples. enumeration first according to the highest occurring number, otherwise so that that	claude-sonnet-5-6
+Hs973-212_p098_l20	98	20	db1d8152a54d066f	triple precedes where the first of the non-agreeing numbers is smaller.	claude-sonnet-5-6
+Hs973-212_p098_l21	98	21	67b2bb22b560cef1	thus 1, 1, 4 after 1, 3, 1, but 1, 2, 3 before 1, 3, 1.	claude-sonnet-5-6
+Hs973-212_p099_l03	99	3	269c0a0b93916760	to the triple 1 1 1 belongs an ordered pair	claude-sonnet-5-6
+Hs973-212_p099_l05	99	5	5729f3e0cae4936f	if these two things agree with 1, then the formula would already be	claude-sonnet-5-6
+Hs973-212_p099_l07	99	7	05a0bd897687e8c5	satisfiable for the one-numerical domain, against the assumption.	claude-sonnet-5-6
+Hs973-212_p099_l08	99	8	8266d2954fca32f9	if $u_{111} \neq 1$, then we denote it by $2$	claude-sonnet-5-6
+Hs973-212_p099_l09	99	9	04e839e40ae12da4	if $v_{111} \neq 1$ and $\neq u_{111}$, then we denote it by the smallest	claude-sonnet-5-6
+Hs973-212_p099_l12	99	12	ed00829f1a239d26	then we consider the assigned pairs which belong to the triples from	claude-sonnet-5-6
+Hs973-212_p099_l13	99	13	176d5fbab022a010	1 1 2 to 3 3 3.	claude-sonnet-5-6
+Hs973-212_p099_l14	99	14	7946a11db139b6f2	every newly appearing thing we number with the smallest in each case	claude-sonnet-5-6
+Hs973-212_p099_l15	99	15	20d1d5d3975d40f1	not yet used	claude-sonnet-5-6
+Hs973-212_p099_l16	99	16	a94d8aec0355480c	number. at least 4 must be used, because otherwise	claude-sonnet-5-6
+Hs973-212_p099_l17	99	17	57e9ab17d955155b	the formula would be three-numerically satisfiable. let the numbers $4$ to $k$	claude-sonnet-5-6
+Hs973-212_p099_l18	99	18	6ca3016b57d54444	be used. now we consider the triples from 11 4 to $k k k$.	claude-sonnet-5-6
+Hs973-212_p099_l19	99	19	a3e8b9afb396e745	and procedure again in the same way. again at least one further number for	claude-sonnet-5-6
+Hs973-212_p099_l21	99	21	8294ba5cb96a9b14	naming must be used, because otherwise the formula would be $k$ - numerically identical.	claude-sonnet-5-6
+Hs973-212_p099_l22	99	22	26663cf0ea4af4ff	thus little by little every integer is used for naming a thing.	claude-sonnet-5-6
+Hs973-212_p100_l01	100	1	a5f1cafb177e5124	let	claude-sonnet-5-6
+Hs973-212_p100_l02	100	2	77813739c8b706b2	now say $\Phi(a,b,c), \Psi(a,b), X(a)$	claude-sonnet-5-6
+Hs973-212_p100_l03	100	3	20a0fbc73bd2e944	be the satisfying logical functions. we define in the domain of numbers three	claude-sonnet-5-6
+Hs973-212_p100_l04	100	4	7813b2fe44504beb	functions $\Phi_1(k,l,m), \Psi_1(k,l), X_1(k)$, so that	claude-sonnet-5-6
+Hs973-212_p100_l05	100	5	68471d9ac61c1373	their values for a number resp. a number pair, a number triple with the value of the	claude-sonnet-5-6
+Hs973-212_p100_l06	100	6	0981fd7d00d4e9cc	original functions for the things named by the numbers (things pairs, things triples)	claude-sonnet-5-6
+Hs973-212_p100_l07	100	7	80230036bb2fd85c	agree. then we recognize that through the logical functions so defined	claude-sonnet-5-6
+Hs973-212_p100_l08	100	8	58d50fd2882f3bcf	$\Phi_1, \Psi_1, X_1$ our formula is satisfied for the domain of numbers.	claude-sonnet-5-6
+Hs973-212_p101_l12	101	12	223456528817316e	is three-numerically identical.	claude-sonnet-5-6
+Hs973-212_p101_l15	101	15	196bf6f515d2e899	at least two-numerical and also at most two numerical domain of individuals identical.	claude-sonnet-5-6
+Hs973-212_p101_l16	101	16	87e56ebd31575180	for the	claude-sonnet-5-6
+Hs973-212_p102_l02	102	2	47ad10613d83f101	$\mathfrak{A}(A, B, =)$ satisfiable. then also	claude-sonnet-5-6
+Hs973-212_p102_l03	102	3	c366ff84617bf701	satisfiable $\mathfrak{A}(A, B, I)$	claude-sonnet-5-6
+Hs973-212_p102_l08	102	8	d1d5990b7b1d2882	conversely, if this is satisfiable, then we can undertake a division into classes, so that	claude-sonnet-5-6
+Hs973-212_p102_l09	102	9	8a7e799e1f951bd9	two individuals $a,b$ belong to the same class	claude-sonnet-5-6
+Hs973-212_p102_l10	102	10	4a62df522172b013	if and only if $I(a,b)$ has the value true.	claude-sonnet-5-6
+Hs973-212_p102_l11	102	11	936f2b06cbb12cdb	question: why does it not work, simply the formula $(x) I(x,x)$	claude-sonnet-5-6
+Hs973-212_p102_l15	102	15	c7cddf623afb6aa3	several axioms can through conjunction into one formula	claude-sonnet-5-6
+Hs973-212_p102_l16	102	16	1a8e846aa8305c73	be combined. consistency = satisfiability.	claude-sonnet-5-6
+Hs973-212_p103_l04	103	4	711ea06f06ae1fa9	either $\mathfrak{A} \to \mathfrak{F}$ or $\mathfrak{A} \to \overline{\mathfrak{F}}$ is universally valid.	claude-sonnet-5-6
+Hs973-212_p103_l05	103	5	25a2d46e677dbd46	there then still remains the question whether every	claude-sonnet-5-6
+Hs973-212_p103_l06	103	6	d45e3c5ba422a6cb	universally valid formula in the predicate calculus is derivable.	claude-sonnet-5-6
+Hs973-212_p103_l09	103	9	cb67f220e5954a79	element relation $a \varepsilon b, a = b$.	claude-sonnet-5-6
+Hs973-212_p103_l11	103	11	05fb762075e2ece6	predicates, e.g. $a \neq a$.	claude-sonnet-5-6
+Hs973-212_p103_l14	103	14	cefce92b3b4805ac	0-set, addition of an element to a set.	claude-sonnet-5-6
+Hs973-212_p103_l15	103	15	20b4a390f19c4b69	set $(a)$ “[$M+(a)$?]”.	claude-sonnet-5-6
+Hs973-212_p103_l16	103	16	f409bbbe8c3ecbe3	higher processes: set of all subsets	claude-sonnet-5-6
+Hs973-212_p103_l17	103	17	c6fd1d7fa8a571a7	union set.	claude-sonnet-5-6
+Hs973-212_p103_l18	103	18	7f197581d2cd4f3e	axiom of separation.	claude-sonnet-5-6
+Hs973-212_p103_l21	103	21	e3c6ec5256a9ead4	of the “intersection”	claude-sonnet-5-6
+Hs973-212_p103_l23	103	23	5da37a4d50d9cb6b	generalization:	claude-sonnet-5-6
+Hs973-212_p104_l03	104	3	3f6e218946a6d6c1	$(u)(A(u) \to y \varepsilon u)$ so that one obtains:	claude-sonnet-5-6
+Hs973-212_p104_l04	104	4	341e74fff27b6530	and the formula [use:?] [$(Ex)(y)[y \varepsilon x \sim y \varepsilon a \& (u)(A(u)$?]	claude-sonnet-5-6
+Hs973-212_p104_l14	104	14	b34f29a09c216d6a	$(0), \dots$ intersection of all sets of this [property.?]	claude-sonnet-5-6
+Hs973-212_p104_l15	104	15	6e0644ee669588b0	a set is called “finite number” if it belongs to this intersection. $\mathfrak{D}$.	claude-sonnet-5-6
+Hs973-212_p105_l01	105	1	acd80219d3120943	first consequences:	claude-sonnet-5-6
+Hs973-212_p105_l03	105	3	bf41d34887b7e62d	every number is different from the “next following” one.	claude-sonnet-5-6
+Hs973-212_p105_l06	105	6	d7e2d3a697c90d56	concept of function. pair. $\Phi(a, b, c)$	claude-sonnet-5-6
+Hs973-212_p105_l08	105	8	cc02c7dd531b5748	$a$ and $b$ form in this order the pair $c$.	claude-sonnet-5-6
+Hs973-212_p105_l15	105	15	01e625cfd713e051	that has: “there is the set of the pairs formed from the elements of $a$.”	claude-sonnet-5-6
+Hs973-212_p106_l04	106	4	ec4f22de1344cae5	what does “the value of $b$ for $x$ is $y$” mean	claude-sonnet-5-6
+Hs973-212_p106_l05	106	5	ab6746f5ce8d1d7b	(notation $b(x) = y$ $(Ez)(z \varepsilon b \& \Phi(x, y, z))$	claude-sonnet-5-6
+Hs973-212_p106_l06	106	6	0204badda2b12d93	or also $(u)(z)(z \varepsilon b \& \Phi(x, u, z) \to u = y)$	claude-sonnet-5-6
+Hs973-212_p106_l08	106	8	c1a981d0d778fa4b	which are numbers, is satisfied for one and only one number $z$ and if $a$	claude-sonnet-5-6
+Hs973-212_p106_l09	106	9	9a6f49a187c1ba75	$n$ is a number, then there is a function which is defined in the domain of numbers up to $n$,	claude-sonnet-5-6
+Hs973-212_p106_l11	106	11	0f2a23b0238c71e5	domain of definition belongs, fulfils the condition that for the to $y$ and $(y)$ the	claude-sonnet-5-6
+Hs973-212_p106_l12	106	12	f8f31d2a31010584	associated function values $f(y), f((y))$ [stand:?] in the relation $\mathfrak{A}(y, f(y), f((y)))$.	claude-sonnet-5-6
+Hs973-212_p106_l16	106	16	299a64bc9f585bf2	the intersection of those sets which	claude-sonnet-5-6
+Hs973-212_p106_l17	106	17	ecfe40c698af42fb	contain $x$ and at the same time with $y$ every element of $y$”	claude-sonnet-5-6
+Hs973-212_p107_l04	107	4	75adc6b380324e6c	then $a + n$ is that thing which as second element together with $n$	claude-sonnet-5-6
+Hs973-212_p107_l05	107	5	d98e7278a9f59572	in a pair $(n, f(n))$ (for this $a$ and $\mathfrak{A}$ occurs.	claude-sonnet-5-6
+Hs973-212_p107_l07	107	7	da61fe5c3164dde1	if we now choose for $\mathfrak{A}(x, y, z) : z = y + b$	claude-sonnet-5-6
+Hs973-212_p107_l08	107	8	d3c28c94be8c670a	and for $a$ the number $0$, then we get the function $b \cdot n$	claude-sonnet-5-6
+Hs973-212_p107_l09	107	9	8eab4c6d69384c10	etc.	claude-sonnet-5-6
+Hs973-212_p107_l11	107	11	4db1fef5e66cc976	relation “smaller” for numbers:	claude-sonnet-5-6
+Hs973-212_p107_l12	107	12	8c72d32fc92fb299	$a \leq b$. abbreviation for $a$ occurs among the numbers from	claude-sonnet-5-6
+Hs973-212_p107_l13	107	13	162687846363c59a	$0$ to $b$. $a < b \sim (a \leq b \& a \neq b)$	claude-sonnet-5-6
+Hs973-212_p107_l14	107	14	b9d8c09f28584496	[property.?]	claude-sonnet-5-6
+Hs973-212_p107_l16	107	16	f7be1bcff076371b	relation smaller for fractions. $(m, n) < (p, q)$	claude-sonnet-5-6
+Hs973-212_p107_l17	107	17	da6e326218f4fe17	abbreviation for $q \cdot m < p \cdot n$	claude-sonnet-5-6
+Hs973-212_p107_l18	107	18	9c55940f71e67cf8	equivalence of fractions: $q \cdot m = p \cdot n$ etc.	claude-sonnet-5-6
+Hs973-212_p107_l19	107	19	ae90213f88ce909a	now Dedekind cut. set of fractions with four properties.	claude-sonnet-5-6
+Hs973-212_p107_l21	107	21	4bc056878a63189b	(reference to the soon appearing book by Landau.)	claude-sonnet-5-6
+Hs973-212_p108_l15	108	15	cb6fe7f9ecc796e5	of the sets are to under	claude-sonnet-5-6
+Hs973-212_p109_l02	109	2	327dc8e127d77e15	3) $Pt(a)$ 4) $Vg(a)$ (set of the subsets, union set	claude-sonnet-5-6
+Hs973-212_p109_l03	109	3	fa5840452376eb19	as set things.) (consequence from 2): existence of $(a) = 0 + (a)$.)	claude-sonnet-5-6
+Hs973-212_p109_l06	109	6	4df9e487fefc2c94	“axiom of infinity”.	claude-sonnet-5-6
+Hs973-212_p109_l29	109	29	63ff807eedf671f4	1) to every $A$ - thing there is a set which contains this thing as sole	claude-sonnet-5-6
+Hs973-212_p109_l30	109	30	4810a646db64b174	element.	claude-sonnet-5-6
+Hs973-212_p110_l01	110	1	e861b8d47ad0f76d	for $\Gamma$ - things in what follows always “ set” for $B$ - things “pair” is said.	claude-sonnet-5-6
+Hs973-212_p110_l03	110	3	f40b194a775ec11c	2) to two sets there is a union set and an intersection,	claude-sonnet-5-6
+Hs973-212_p110_l04	110	4	6ee84478a6e18753	to a subset of a set belongs a remainder set.	claude-sonnet-5-6
+Hs973-212_p110_l05	110	5	4c4ba9d46cb9067a	3) there is the set of all pairs $(x,x)$, where $x$ the	claude-sonnet-5-6
+Hs973-212_p110_l06	110	6	38547191da1a459f	$A$ and the $B$ - things runs through.	claude-sonnet-5-6
+Hs973-212_p110_l07	110	7	fdd8c94487c37008	4) there is the set of all pairs $(x,y)$, where $x \varepsilon y$.	claude-sonnet-5-6
+Hs973-212_p110_l08	110	8	d397d065126c2a33	5) to every set of pairs there is the “domain (vorbereich)”	claude-sonnet-5-6
+Hs973-212_p110_l09	110	9	8fe8a34a93a54ce8	and the “converse” set. (set of the first elements,	claude-sonnet-5-6
+Hs973-212_p110_l10	110	10	ae20127b4ae94417	, set of the interchanged pairs.) 6) if $m$ and $n$ are sets, then there is the set	claude-sonnet-5-6
+Hs973-212_p110_l12	110	12	9748033f69736075	7) to every set of pairs $((x,y),z)$ there is the set of the pairs $(x,z)$	claude-sonnet-5-6
+Hs973-212_p110_l13	110	13	93e322d7eb80b705	as well as that of the pairs $(y,z)$.	claude-sonnet-5-6
+Hs973-212_p110_l14	110	14	3d3f8176e6a8f4a9	[8)?] to every set of pairs $((x,y),z)$ and [any?] set $m$ of pairs	claude-sonnet-5-6
+Hs973-212_p110_l15	110	15	ff959ab34cbbae3b	there is the set of those $((x,y),z)$ where $(x,z)$ is element of $m$	claude-sonnet-5-6
+Hs973-212_p110_l16	110	16	ae9645f22601de86	as well as the set of those “, where $(y,z)$ is element of [$m$?].	claude-sonnet-5-6
+Hs973-212_p110_l19	110	19	1494cc672f4c1b07	9) occur, and indeed each only once, and where for every pair $(x,y)$ the relation $y \varepsilon x$ holds. [(choice!)?]	claude-sonnet-5-6
+Hs973-212_p111_l00	111	0	1d1bc73b16c16c4e	relation of the “belonging together” of an $A$ thing with a $\Gamma$ - thing.	claude-sonnet-5-6
+Hs973-212_p111_l02	111	2	e22c92ebc04c82d6	(not a basic relation .)	claude-sonnet-5-6
+Hs973-212_p111_l03	111	3	317a89ef2f46a726	1) if all elements of a set $m$ (of a $\Gamma$ - thing) to one and the same $A$ thing	claude-sonnet-5-6
+Hs973-212_p111_l04	111	4	4bb7713f568c16a7	has the $\varepsilon$ - relation, then to $m$ belongs an $A$ - thing $a$, such that	claude-sonnet-5-6
+Hs973-212_p111_l06	111	6	9d38eecb7c3576a7	(axiom of separation.)	claude-sonnet-5-6
+Hs973-212_p111_l07	111	7	94b5e8020dfeba85	formula:	claude-sonnet-5-6
+Hs973-212_p111_l11	111	11	6a40ea0d2bcd2f40	2) if the domain (vorbereich) of a set of pairs is formed by those things which	claude-sonnet-5-6
+Hs973-212_p111_l13	111	13	d4dbbe16ebdd016d	only in one pair as first element up, then to the range (nachbereich) belongs	claude-sonnet-5-6
+Hs973-212_p111_l15	111	15	6400bd8043fc607a	which stand to $b$ in the $\varepsilon$ - relation.	claude-sonnet-5-6
+Hs973-212_p111_l16	111	16	cd6390eedac4d2a1	(axiom of replacement.)	claude-sonnet-5-6
+Hs973-212_p111_l18	111	18	0a8328dae0254ae7	addenda. 1) elimination of the $B$ - things. “the pair” $(x,y)$ is explained	claude-sonnet-5-6
+Hs973-212_p111_l20	111	20	a95ad64ed626a477	as the set $((x),(0,(y)))$	claude-sonnet-5-6
+Hs973-212_p111_l21	111	21	cdef8bb7543bd7f6	2) identity can be defined by:	claude-sonnet-5-6
+Hs973-212_p112_l06	112	6	c06e19ad448bc53f	3) a) in the formation of proper sets one can the union set of	claude-sonnet-5-6
+Hs973-212_p112_l08	112	8	ddc5fcafdc6ac507	b) the existence of the range (nachbereich) need not be required.	claude-sonnet-5-6
+Hs973-212_p112_l09	112	9	3ceb49572c69a7e5	C) instead of the requirements 7) and 8) one needs only:	claude-sonnet-5-6
+Hs973-212_p112_l10	112	10	1c65c424dbd5d829	there is to a set $((x,y),z)$ always the set of the $(x,(y,z))$.	claude-sonnet-5-6
+Hs973-212_p114_l08	114	8	6dc5bf7567761293	and if $A$ occurs only at the argument place, then we can the formula	claude-sonnet-5-6
+Hs973-212_p114_l10	114	10	67850aa8147e7c43	set up. converse: from $\mathfrak{A} \to (X) \mathfrak{B}(X)$ we can $\mathfrak{A} \to \mathfrak{B}(A)$	claude-sonnet-5-6
+Hs973-212_p114_l11	114	11	79163d89b934f44a	take. corresponding rule for the existential quantifier (Seinszeichen) .	claude-sonnet-5-6
+Hs973-212_p114_l12	114	12	897646b169635ad7	next application: if $\mathfrak{A}(A)$ is a formula, then we have	claude-sonnet-5-6
+Hs973-212_p114_l14	114	14	211750f2e83ad47f	from this we take: $(X) \mathfrak{A}(X) \to \mathfrak{A}(A)$	claude-sonnet-5-6
+Hs973-212_p114_l15	114	15	333b1067068b17a0	likewise we take from $(EX) \mathfrak{A}(X) \to (EX) \mathfrak{A}(X)$	claude-sonnet-5-6
+Hs973-212_p115_l01	115	1	1f430da4524a7a5a	there result quite the same rules as for the calculus with individual variables.	claude-sonnet-5-6
+Hs973-212_p115_l02	115	2	40a00e3475c89e15	(binding of free variables by prefixed universal quantifiers, or by prefixed existential quantifiers.	claude-sonnet-5-6
+Hs973-212_p115_l03	115	3	ebb105af20322838	conversely: omitting the universal quantifiers. prefixing of universal and existential quantifiers on both	claude-sonnet-5-6
+Hs973-212_p115_l04	115	4	1a2ae770755c348b	sides of an implication or equivalence	claude-sonnet-5-6
+Hs973-212_p115_l05	115	5	3c20e18ff02b0ab4	distribution of the universal and existential quantifiers onto members of conjunction and onto members of disjunction.	claude-sonnet-5-6
+Hs973-212_p115_l08	115	8	05eb4ae613895b1b	normal form. interchangeability of successive universal quantifiers and existential quantifiers	claude-sonnet-5-6
+Hs973-212_p115_l09	115	9	3c9888d324ab6fb6	new through the appearance of the arguments: Example: let one have	claude-sonnet-5-6
+Hs973-212_p115_l10	115	10	3b19baae34d541db	$(X) \mathfrak{A}(X)$ from this one obtains $\mathfrak{A}(A)$ from this through substitution	claude-sonnet-5-6
+Hs973-212_p115_l11	115	11	3d2289c7124578da	$\mathfrak{A}(A(a))$ from this $(x) \mathfrak{A}(A(x))$ and from this	claude-sonnet-5-6
+Hs973-212_p115_l13	115	13	ab81bfcf087acb60	e.g. from $A \to A$ one obtains thus $(X)(x)(X(x) \to X(x))$	claude-sonnet-5-6
+Hs973-212_p115_l14	115	14	b53169b77312ab08	but one can from $\mathfrak{A} A(a)$ also first $(X) \mathfrak{A}(X(a))$	claude-sonnet-5-6
+Hs973-212_p115_l15	115	15	68e4feacdcdc7517	and from this derive $(x)(X) \mathfrak{A}(X(x))$. the interchangeability of successive	claude-sonnet-5-6
+Hs973-212_p115_l16	115	16	9ee48ab0740c8aba	universal quantifiers holds also between individual variables and formula variables.	claude-sonnet-5-6
+Hs973-212_p115_l17	115	17	0e2135a0e8b96dc8	now our earlier lemma also holds again.	claude-sonnet-5-6
+Hs973-212_p116_l01	116	1	239a8e5fafbe0cd5	application	claude-sonnet-5-6
+Hs973-212_p116_l07	116	7	215b32522978307e	for $A(c)$ substituting $\overline{A(c)}$.	claude-sonnet-5-6
+Hs973-212_p116_l15	116	15	a1c91b8bf2210d93	thereby: $a = b \sim (X) (X(a) \to X(b))$	claude-sonnet-5-6
+Hs973-212_p116_l16	116	16	c7513b936bf7d529	we can take this formula as definition, then the formulas	claude-sonnet-5-6
+Hs973-212_p116_l17	116	17	81120d5dfdb9a6f0	$a = a, \quad a = b \& a = c \to b = c$ derivable.	claude-sonnet-5-6
+Hs973-212_p116_l18	116	18	e0de1589dfd68867	(the essential thing here is that we the consequent of the formula $a = b \to (A(a) \to A(b))$	claude-sonnet-5-6
+Hs973-212_p116_l19	116	19	eb34ebc577f26947	after the binding of the variables $A$ can take as premise.)	claude-sonnet-5-6
+Hs973-212_p116_l20	116	20	409a0a90e665412e	contentually unsatisfying of such definitions. set-theoretic standpoint; totality of the logical functions	claude-sonnet-5-6
+Hs973-212_p124_l17	124	17	fca7f0c675b376b7	only $(x)(y)(u)(v)(Y(x,u) \& Y(y,u) \& Y(v,x) \to Y(v,y))$	claude-sonnet-5-6

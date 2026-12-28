@@ -21021,3 +21021,45 @@ sign of added words), and the rows that are the same in both.  I read a sample o
 *Limits known beforehand.*  A row is a fragment and stays one; the translator sees the machine-read rows
 of a page in order, not the transcribed rows between them.  chrF is measured on transcribed pages, not on
 fragments.  No reviewer round is registered.
+
+## H97 result: the machine-read rows of 1929/30 in the notebooks' translator's English; 77 of 77 pages accepted (28 Dec 2026, 16:18 UTC)
+
+Registered at `f62ef181`, remote = local checked before the first translator started.  Two Sonnet
+translators, one after the other: **118,921 tokens** (57,938 and 60,983; 7 and 14 tool calls; stated
+beforehand: about 165,000).  Both tool logs: no path outside the translator's folder.  `german.md` and
+`TASK.md` of both folders are the files that were built.  The first needed one round of the check, the
+second two.
+
+*By the check* (printed): 77 of 77 pages pass (38 and 39); 3,329 English words; no translator's note; no
+paragraph with its formulas in another order; full stops 248 in the German, 248 in the English (one page
+with more).
+*Controls.*  Words taken out (all four such pages fell to the first translator): 0 of 20 supplied, 20 of
+20 holes kept.  Pages as transcribed (all four to the second): chrF 0.964 (page 118; local model 0.88),
+0.947 (30; 0.83), 0.906 (89; 0.82), 0.918 (53; 0.83).
+*Against the expectation:* pages 77 (73 or more), chrF 0.91 to 0.96 (0.90 to 0.95: one page above),
+planted words 0 (0), tokens 0.12 million (0.165).  *Rule:* (a) 0 of 20, (b) every control 0.08 to 0.12
+above the local model, (c) 77 pages: met, published.
+
+*Against the older English of the same rows* (`S/h97/ratio.py`): English words per German word in rows of
+three words or more: median 1.00 and mean 1.09 for both; no row over 2.0 in either; the letters are the
+same in 363 of 562 rows.  The older English passed the acceptance check on 45 of 77 pages, the new on 77.
+*The sample of 20 rows* (seed 97): 8 the same; 4 differ in spacing or quotation marks only; in 4 the new
+English carries the doubtful formula or the brackets of a doubtful word where the older printed `¤` or
+dropped the brackets; 3 differ in wording (word order twice, one more literal); 1 adds the German term
+the glossary prescribes after "universal quantifiers".  I saw no word added and no fragment completed.
+Shortened Latin terms on two rows were left as they stand, without a note.
+
+*Into the pages.*  `english2930.py publish`: 562 rows in `transcription/machine_rows_english.tsv`.  All 125
+pages built: 77 differ, in block F only (269 row lines and the sentence that says how many rows carry the
+new English); every changed row is a row of the table and all 562 are printed; the six test pages are
+unchanged.  Record: `annotations/gaps2930/english_h97/` (both packets, both English files, key, rows with
+hashes, score, `PROVENANCE.json`).
+
+*Departures and limits.*  (1) The prompt carried one remark beyond the brief: each short paragraph is a
+row and stays a paragraph of its own.  (2) By the plan of two batches each translator met one kind of
+control only: the first is not measured by chrF, the second not by planted words.  (3) A row is a fragment
+and the translator did not see the transcribed rows between; chrF is measured on transcribed pages.
+(4) No reviewer round; no person has read the English.  (5) One machine-read row stands on a test page; it
+was not in the packet and keeps the older English.
+*With this the local translation model is no longer needed for anything the editions print* except that
+one row and rows whose German a later round changes before they are translated again.

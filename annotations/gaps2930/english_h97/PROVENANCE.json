@@ -1,0 +1,164 @@
+{
+ "what": "English of the 562 rows of Mathematische Logik 1929/30 that have no transcription, carry a machine reading and at least one word (77 pages; not the six test pages; not the 37 rows whose English the second pass made itself)",
+ "written": "28 Dec 2026",
+ "written_by": "Alice (claude-fable-5-2, host session); translators claude-sonnet-5-6",
+ "registered_at_commit": "f62ef181f13024d90b24d984d68dd029e9475b52",
+ "notebook": "H97",
+ "chain": [
+  "src/edition/build.py --readings=readings_a1c (the rows as block E prints them)",
+  "scripts/english2930.py sources",
+  "scripts/ms1927/english.py packet --chars 20000 --seed 2930 --controls 30,53,89,118 --gaps 5",
+  "two translators, one after the other, brief config/translate_reading.md as it stands",
+  "scripts/ms1927/english.py check",
+  "scripts/english2930.py publish -> transcription/machine_rows_english.tsv",
+  "src/edition/build.py (machine.row_english)"
+ ],
+ "models": {
+  "translator": "claude-sonnet-5-6",
+  "replaces": "the local translation model (src/mt.py) on these rows"
+ },
+ "sessions": [
+  {
+   "name": "h97_sonnet_1",
+   "batch": "b01",
+   "tokens": 57938,
+   "tool_calls": 7,
+   "paths_outside_its_folder": "none"
+  },
+  {
+   "name": "h97_sonnet_2",
+   "batch": "b02",
+   "tokens": 60983,
+   "tool_calls": 14,
+   "paths_outside_its_folder": "none"
+  }
+ ],
+ "tokens": 118921,
+ "tokens_stated_beforehand": 165000,
+ "prompt_beyond_the_brief": "one remark on form: each short paragraph is a row of a page and stays a paragraph of its own",
+ "inputs": {
+  "b01": {
+   "german_sha256": "125c7dea1a1e1a51a29f3dd18fa84bfbff236d70f92b3e0e5f8f04597c34e3ca",
+   "brief_sha256": "fdcb5346a650d86ce2f3023461f44bb4813b8491de35aac6258da81f734a7650"
+  },
+  "b02": {
+   "german_sha256": "b4a9145ad3bdd21168a751aa55aab044a1414a4927d0a329395417fc58067e41",
+   "brief_sha256": "fdcb5346a650d86ce2f3023461f44bb4813b8491de35aac6258da81f734a7650"
+  }
+ },
+ "outputs": {
+  "b01": {
+   "english_sha256": "1a454ebe1b72783b52f015ba37126efeb8466f1c8390e478db36af72c21f0ae4"
+  },
+  "b02": {
+   "english_sha256": "8eb7a849ed9b059b531f711c6616c38306aa7e2e9ecd9dd6373bcae128e8185c"
+  }
+ },
+ "result": {
+  "pages": 77,
+  "accepted": 77,
+  "notes": 0,
+  "order": 0,
+  "words": 3329,
+  "stops_german": 248,
+  "stops_english": 248,
+  "pages_with_more_stops": 1,
+  "failures": {}
+ },
+ "controls": [
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b01",
+   "kind": "control_gapped",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "planted": 5,
+   "supplied": 0,
+   "gaps_german": 5,
+   "gaps_english": 5
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 118,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.964,
+   "local_model": 0.88
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 30,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.947,
+   "local_model": 0.83
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 89,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.906,
+   "local_model": 0.82
+  },
+  {
+   "batch": "b02",
+   "kind": "control_plain",
+   "page": 53,
+   "passes": true,
+   "failures": [],
+   "chrf": 0.918,
+   "local_model": 0.83
+  }
+ ],
+ "baseline": "the English these rows printed before (local model, formulas put in by program) passes the same check on 45 of 77 pages",
+ "rule": "published if at most 1 of 20 planted words is supplied, every plain control is 0.03 or more above the local model on its page, and 70 or more of 77 pages are accepted: met",
+ "limits": [
+  "a row is a fragment; the translator saw the machine-read rows of a page in order, not the transcribed rows between them",
+  "chrF is measured on transcribed pages, not on fragments",
+  "by the plan of two batches the first translator had the four controls with words taken out and the second the four plain ones",
+  "no reviewer round",
+  "no person has checked the reading or the English"
+ ],
+ "files": {
+  "b01, b02": "german.md (the packet), english.md (the translator's file), done.txt, key.json (which section is which page or control; the planted words)",
+  "rows.json": "the rows as printed with their hashes",
+  "score.json": "the check's output"
+ }
+}

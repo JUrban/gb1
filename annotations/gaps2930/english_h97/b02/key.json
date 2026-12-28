@@ -1,0 +1,378 @@
+{
+ "german_sha": "b4a9145ad3bdd21168a751aa55aab044a1414a4927d0a329395417fc58067e41",
+ "brief_sha": "fdcb5346a650d86ce2f3023461f44bb4813b8491de35aac6258da81f734a7650",
+ "sections": {
+  "t01": {
+   "kind": "page",
+   "key": "p071",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p071.md",
+   "number": 71,
+   "photo": null,
+   "sha": "cca89b629b1f6cc00f39068c5b0e77eca4ff02f4a96a368f8c8f8f81ae3726aa"
+  },
+  "t02": {
+   "kind": "page",
+   "key": "p072",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p072.md",
+   "number": 72,
+   "photo": null,
+   "sha": "081598027d981dc56dd6ae45e14502ce5d2f1b8620b7bb8d8e98dfdef9322e99"
+  },
+  "t03": {
+   "kind": "page",
+   "key": "p073",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p073.md",
+   "number": 73,
+   "photo": null,
+   "sha": "810737f7da6d22cab6bd4eeeb907162f40ff8abe45eff15536e768f8f3682bb6"
+  },
+  "t04": {
+   "kind": "control_plain",
+   "page": 118,
+   "sha": "549ec76321b5148bcfc961a33b83a26d874823a5125255b567bbb9c196329d30"
+  },
+  "t05": {
+   "kind": "page",
+   "key": "p074",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p074.md",
+   "number": 74,
+   "photo": null,
+   "sha": "2fa8efd337d3a6eb42ec5a42a075ad3423d41308ef753bc2da035dab1ea6191f"
+  },
+  "t06": {
+   "kind": "page",
+   "key": "p075",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p075.md",
+   "number": 75,
+   "photo": null,
+   "sha": "14337248e5e03f9fe6769171e0edae22e384422f1b42d909c9e5a85e2a029477"
+  },
+  "t07": {
+   "kind": "page",
+   "key": "p076",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p076.md",
+   "number": 76,
+   "photo": null,
+   "sha": "dad7e648fb2ea8321ec387d75c56a3af78fcef5c2cc3b5963ca065fe2f90306b"
+  },
+  "t08": {
+   "kind": "page",
+   "key": "p077",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p077.md",
+   "number": 77,
+   "photo": null,
+   "sha": "3dcbb6807b93d701db7f9bf696a4a2519cc75607a38ab40499647b74c796095c"
+  },
+  "t09": {
+   "kind": "page",
+   "key": "p078",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p078.md",
+   "number": 78,
+   "photo": null,
+   "sha": "d14e19d74fc2a94f1cf49ce955cdcba7d94107c42cb917b450f75f3af2e9d120"
+  },
+  "t10": {
+   "kind": "page",
+   "key": "p079",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p079.md",
+   "number": 79,
+   "photo": null,
+   "sha": "dab9ae3ba5c3f536e693f5435f3ec40a721b7207e485c4ece33c6e1d54a7cff1"
+  },
+  "t11": {
+   "kind": "page",
+   "key": "p080",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p080.md",
+   "number": 80,
+   "photo": null,
+   "sha": "f68e2124a2ba70debeb6130805299acb807802c4323ab82aefd262b9fc6e9d05"
+  },
+  "t12": {
+   "kind": "page",
+   "key": "p081",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p081.md",
+   "number": 81,
+   "photo": null,
+   "sha": "3f6f01ebf09cf85bff4c17f94841170b97a54508bcb4b341d65ccbad74a6e70d"
+  },
+  "t13": {
+   "kind": "page",
+   "key": "p082",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p082.md",
+   "number": 82,
+   "photo": null,
+   "sha": "7ee73c32e84567bd2f144bfc886a3faf5a77782beec0718d6e7b3ef6e8d303c8"
+  },
+  "t14": {
+   "kind": "page",
+   "key": "p083",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p083.md",
+   "number": 83,
+   "photo": null,
+   "sha": "18cee98e177fc2c527fed1eacecfe746f4cfd6ed2ee23f0c434cd86b0fca1072"
+  },
+  "t15": {
+   "kind": "page",
+   "key": "p086",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p086.md",
+   "number": 86,
+   "photo": null,
+   "sha": "0b3a0d8a97dbb40eae89de6d42d1594b98b034547718a62f1e67c5e0cd447866"
+  },
+  "t16": {
+   "kind": "page",
+   "key": "p087",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p087.md",
+   "number": 87,
+   "photo": null,
+   "sha": "1d6b62111f76a3f05d02c4270380f348b3a156e95dcab97aad46c40126f0563d"
+  },
+  "t17": {
+   "kind": "page",
+   "key": "p092",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p092.md",
+   "number": 92,
+   "photo": null,
+   "sha": "478ee35ac9f489fee15f09e7d44f072e3a55be4069aeaf8db9542549c4b486b1"
+  },
+  "t18": {
+   "kind": "page",
+   "key": "p093",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p093.md",
+   "number": 93,
+   "photo": null,
+   "sha": "18092da29ddcdde46a9e3e3ff671404c9652f78e51edca9b426fc33dd21baa18"
+  },
+  "t19": {
+   "kind": "page",
+   "key": "p094",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p094.md",
+   "number": 94,
+   "photo": null,
+   "sha": "2ee607a739d6d1dcad27dc7d36417e6569f4033510683266c7d7ccdb9a84ea4a"
+  },
+  "t20": {
+   "kind": "page",
+   "key": "p095",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p095.md",
+   "number": 95,
+   "photo": null,
+   "sha": "f91d457bbcfc48f277fb4042a78ed8884b929b7aded19c3172361deedc53b80e"
+  },
+  "t21": {
+   "kind": "page",
+   "key": "p096",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p096.md",
+   "number": 96,
+   "photo": null,
+   "sha": "8096ea9d37ab38080e23d16e00bfb467306c7e5b5018d3c7119a45d2efd6b446"
+  },
+  "t22": {
+   "kind": "page",
+   "key": "p098",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p098.md",
+   "number": 98,
+   "photo": null,
+   "sha": "0e56db43b1454aa336394a83c575765d4be2d2d095f452119673a12053ef5fc3"
+  },
+  "t23": {
+   "kind": "page",
+   "key": "p099",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p099.md",
+   "number": 99,
+   "photo": null,
+   "sha": "50e7971fedc85b1a0e304f4fc7250a937d0bd13806951449296cc79604059efb"
+  },
+  "t24": {
+   "kind": "page",
+   "key": "p100",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p100.md",
+   "number": 100,
+   "photo": null,
+   "sha": "c597d8e8a8f4f3bb76f584fba2e63d7fa863b0399ba8a5e94e876a85eeaa660a"
+  },
+  "t25": {
+   "kind": "control_plain",
+   "page": 30,
+   "sha": "44c0483de9a9c527093bdc28cf7f80cbcbaf75811423fb450cf2e9ad38d59b26"
+  },
+  "t26": {
+   "kind": "page",
+   "key": "p101",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p101.md",
+   "number": 101,
+   "photo": null,
+   "sha": "60604a2dec9636c6800eff3d0e0e083494785143c1abc84e6e1f6e6e51667c4e"
+  },
+  "t27": {
+   "kind": "control_plain",
+   "page": 89,
+   "sha": "bd8275e91f4f32a91a577974c7faa1e565fe5e22e647fb190c9b1f6db567f910"
+  },
+  "t28": {
+   "kind": "page",
+   "key": "p102",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p102.md",
+   "number": 102,
+   "photo": null,
+   "sha": "f1a65ed1c7f754e5400f3288a293ca7adb7909e12be40835519cbcc89549da47"
+  },
+  "t29": {
+   "kind": "page",
+   "key": "p103",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p103.md",
+   "number": 103,
+   "photo": null,
+   "sha": "df72e342cf501ac007e8ec6b703dc79c74201e0de5a09561be875af0e028e2d5"
+  },
+  "t30": {
+   "kind": "page",
+   "key": "p104",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p104.md",
+   "number": 104,
+   "photo": null,
+   "sha": "0fc3fa335fa85f10c97af79a5b2cc502edba60bd1d5a6471782f76fd63823f25"
+  },
+  "t31": {
+   "kind": "control_plain",
+   "page": 53,
+   "sha": "0e7522d18312bf665f1f9994ee55e5c20b23834f7fe31bbc90290a051fc9eec4"
+  },
+  "t32": {
+   "kind": "page",
+   "key": "p105",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p105.md",
+   "number": 105,
+   "photo": null,
+   "sha": "b72ff2de8a6304e325366a64087ea568bf43c88495089c6d8b2af4fdd4d57e4c"
+  },
+  "t33": {
+   "kind": "page",
+   "key": "p106",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p106.md",
+   "number": 106,
+   "photo": null,
+   "sha": "c8482c6aaf05d23fa96a200308f5aa27b158e59713e7242bb5e786bcb828246c"
+  },
+  "t34": {
+   "kind": "page",
+   "key": "p107",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p107.md",
+   "number": 107,
+   "photo": null,
+   "sha": "21cc43bc64c0beb97ae30822c8ed5c6957b01d47f7c0b5f229691ccd523a3a6e"
+  },
+  "t35": {
+   "kind": "page",
+   "key": "p108",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p108.md",
+   "number": 108,
+   "photo": null,
+   "sha": "7f4a492f7edce6a656c9d00132dc3a7174d1865e00d8587169e4e1d7349f3a5e"
+  },
+  "t36": {
+   "kind": "page",
+   "key": "p109",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p109.md",
+   "number": 109,
+   "photo": null,
+   "sha": "10f6b4a9cd5af5d9c1a84631f63a7bbdf6bc736020bae068d47b91889a7dcf9c"
+  },
+  "t37": {
+   "kind": "page",
+   "key": "p110",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p110.md",
+   "number": 110,
+   "photo": null,
+   "sha": "761f91085508c87605f75d39a46ec4bdb2307f94b32e63df895ea05bd5325235"
+  },
+  "t38": {
+   "kind": "page",
+   "key": "p111",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p111.md",
+   "number": 111,
+   "photo": null,
+   "sha": "d5595efaf4d7ee9673aeabb39b02680fa3a30df4efc6c72e72477c09511e660d"
+  },
+  "t39": {
+   "kind": "page",
+   "key": "p112",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p112.md",
+   "number": 112,
+   "photo": null,
+   "sha": "17ce8e7b9adc326d712e74c29b41c6db6f416ecbdc0549764bf1e41eabe8a60d"
+  },
+  "t40": {
+   "kind": "page",
+   "key": "p114",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p114.md",
+   "number": 114,
+   "photo": null,
+   "sha": "9b148e9e9ac933c9ce6bbdfddca5c0b3f3122b57b82c90b9457d906f3d10a6a3"
+  },
+  "t41": {
+   "kind": "page",
+   "key": "p115",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p115.md",
+   "number": 115,
+   "photo": null,
+   "sha": "0a7d09129aadd6e294c00e7c6afff1300bab9a68668869cd08d6d1e481de6d0d"
+  },
+  "t42": {
+   "kind": "page",
+   "key": "p116",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p116.md",
+   "number": 116,
+   "photo": null,
+   "sha": "9865a55f9074fdf6da399a1dcbceefeb12dd92088d6621a82d5a9c5fc99cc5e5"
+  },
+  "t43": {
+   "kind": "page",
+   "key": "p124",
+   "dir": "/project/data/english2930/h97/src",
+   "file": "p124.md",
+   "number": 124,
+   "photo": null,
+   "sha": "4a2c5e09ef671c73255b1a8f13b0fd0a351cbfe22b66fbd5cdd6a648321841f9"
+  }
+ },
+ "seed": 2930
+}

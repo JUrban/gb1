@@ -346,6 +346,19 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026: the lecture's machine-read rows, the comparison of two typings and the English** (H96, H97;
+  `reports/gaps2930.md`, last two sections).  *Without a reader:* whether two readers "typed a formula alike" is
+  decided by a program, and it had counted four ways of typing the same ink as two readings (a formula and its
+  label as one formula or two, two formulas in the other order, two commands for one triangle, a word inside a
+  text command).  Corrected on both manuscripts: ten doubt marks off in the rows of 1929/30 that have no
+  transcription (doubtful formulas 69 to 59), none new, no row's text changed otherwise; nothing further on the
+  1927 notebook.  A build of all 125 pages showed eight published pages out of date; they are rebuilt.
+  *With two translators (`claude-sonnet-5-6`, 118,921 tokens):* the 562 machine-read rows with words, on 77
+  pages, were the last English made by the local model.  They are translated anew under the notebooks' brief
+  and controls: 77 of 77 pages accepted by the program (the older English: 45 of 77, because it lost doubt
+  marks and printed doubtful formulas as `¤`), none of 20 planted words supplied, chrF 0.91 to 0.96 on the four
+  control pages against 0.82 to 0.88.  A row's new English is printed only while its German is unchanged
+  (`annotations/gaps2930/english_h97/`).
 - **28 Dec 2026: the formula disputes of the 1927 notebook against its draft, and the bullet below corrected**
   (H95, no reader; `annotations/ms1927/keyed_h95/`, `scripts/ms1927/keyed.py`, `style_rule.py`).  Fifteen
   blocks of the notebook have a draft transcription that is held back from all development.  At the 31 places
