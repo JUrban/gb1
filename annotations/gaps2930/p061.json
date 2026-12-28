@@ -175,8 +175,10 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l13 | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$ | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ |",
+  "| l13 | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$ | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ *(no sign differs; the second reading has 19 more at an end)* |",
   "| l13 | $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ | no formula typed at this place |",
+  "",
+  "What the two readings differ in, at the 1 place with a second reading above: 1 only in where the formula ends (no sign differs; one reader typed more).",
   ""
  ],
  "third": [

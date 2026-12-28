@@ -128,9 +128,11 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l07 | $+(A)$ | $\\underline{+(A)}$ |",
+  "| l07 | $+(A)$ | $\\underline{+(A)}$ *(no sign differs; the second reading has 3 more at an end)* |",
   "| l16 | $A \\to B \\mid A \\to \\overline{B}$ | $\\underline{A \\to B} \\mid \\underline{A \\to \\overline{B}}$ |",
-  "| l24 | $II \\ III \\ M P \\ P M \\ M P \\ P M$ | $M P \\quad P M \\quad M P \\quad P M$ |",
+  "| l24 | $II \\ III \\ M P \\ P M \\ M P \\ P M$ | $M P \\quad P M \\quad M P \\quad P M$ *(no sign differs; the first reading has 5 more at an end)* |",
+  "",
+  "What the two readings differ in, at the 3 places with a second reading above: 1 in a sign, 2 only in where the formula ends (no sign differs; one reader typed more).",
   "",
   "Only in the second reading: l12 $a \\mid e \\mid i \\mid o$; l24 $II \\quad III$.",
   ""

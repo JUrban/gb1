@@ -16,7 +16,7 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [10](pages/p010.md) | transcribed | 18 | 0 | 0 | 0 |  |  |
 | [11](pages/p011.md) | transcribed with gaps | 16 | 0 | 2 | 0 |  | 3 (1 doubtful) in 2 rows |
 | [12](pages/p012.md) | transcribed with gaps | 7 | 10 | 4 | 10 | H 34 M 30 L 1 | 9 (1 doubtful) in 7 rows |
-| [13](pages/p013.md) | transcribed with gaps | 17 | 4 | 0 | 4 | H 10 M 5 | 9 (3 doubtful) in 4 rows |
+| [13](pages/p013.md) | transcribed with gaps | 17 | 4 | 0 | 4 | H 10 M 5 | 9 in 4 rows |
 | [14](pages/p014.md) | transcribed with gaps | 2 | 9 | 7 | 9 | H 13 M 15 | 12 in 12 rows |
 | [15](pages/p015.md) | transcribed with gaps | 4 | 3 | 10 | 3 | H 6 M 8 | 14 (1 doubtful) in 13 rows |
 | [16](pages/p016.md) | transcribed with gaps | 16 | 0 | 6 | 0 |  | 7 (1 doubtful) in 6 rows |
@@ -38,7 +38,7 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [32](pages/p032.md) | transcribed | 25 | 0 | 0 | 0 |  |  |
 | [33](pages/p033.md) | transcribed with gaps | 7 | 1 | 17 | 1 | H 2 M 3 | 18 in 18 rows |
 | [34](pages/p034.md) | transcribed with gaps | 2 | 3 | 22 | 2 | H 4 M 1 | 25 in 24 rows |
-| [35](pages/p035.md) | transcribed with gaps | 3 | 9 | 12 | 8 | H 18 M 11 | 41 (6 doubtful) in 18 rows |
+| [35](pages/p035.md) | transcribed with gaps | 3 | 9 | 12 | 8 | H 18 M 11 | 41 (3 doubtful) in 18 rows |
 | [36](pages/p036.md) | transcribed with gaps | 1 | 2 | 35 | 2 | M 2 | 44 (1 doubtful) in 35 rows |
 | [37](pages/p037.md) | transcribed with gaps | 15 | 0 | 7 | 0 |  | 7 in 7 rows |
 | [38](pages/p038.md) | transcribed with gaps | 12 | 2 | 5 | 2 | H 1 M 2 | 9 in 7 rows |
@@ -52,9 +52,9 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [46](pages/p046.md) | transcribed with gaps | 4 | 14 | 8 | 13 | H 8 M 59 | 10 (2 doubtful) in 10 rows |
 | [47](pages/p047.md) | transcribed with gaps | 3 | 13 | 6 | 12 | H 50 M 51 L 1 | 22 (3 doubtful) in 14 rows |
 | [48](pages/p048.md) | transcribed with gaps | 5 | 10 | 9 | 10 | H 48 M 37 L 1 | 44 in 16 rows |
-| [49](pages/p049.md) | no expert transcription | 0 | 13 | 18 | 13 | H 34 M 42 | 53 (5 doubtful) in 28 rows |
+| [49](pages/p049.md) | no expert transcription | 0 | 13 | 18 | 13 | H 34 M 42 | 53 (4 doubtful) in 28 rows |
 | [50](pages/p050.md) | transcribed with gaps | 4 | 12 | 12 | 12 | H 35 M 29 L 2 | 34 (5 doubtful) in 23 rows |
-| [51](pages/p051.md) | transcribed with gaps | 15 | 0 | 12 | 0 |  | 15 (4 doubtful) in 10 rows |
+| [51](pages/p051.md) | transcribed with gaps | 15 | 0 | 12 | 0 |  | 15 (2 doubtful) in 10 rows |
 | [52](pages/p052.md) | transcribed | 18 | 0 | 0 | 0 |  |  |
 | [53](pages/p053.md) | transcribed | 25 | 0 | 0 | 0 |  |  |
 | [54](pages/p054.md) | transcribed with gaps | 12 | 8 | 0 | 7 | H 11 M 24 L 1 |  |
@@ -124,7 +124,7 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [118](pages/p118.md) | transcribed | 20 | 0 | 0 | 0 |  |  |
 | [119](pages/p119.md) | transcribed with gaps | 21 | 1 | 0 | 0 |  |  |
 | [120](pages/p120.md) | transcribed with gaps | 16 | 0 | 1 | 0 |  | 1 in 1 row |
-| [121](pages/p121.md) | transcribed with gaps | 3 | 3 | 13 | 0 |  | 8 (3 doubtful) in 8 rows |
+| [121](pages/p121.md) | transcribed with gaps | 3 | 3 | 13 | 0 |  | 8 (2 doubtful) in 8 rows |
 | [122](pages/p122.md) | transcribed with gaps | 4 | 0 | 10 | 0 |  | 5 in 5 rows |
 | [123](pages/p123.md) | transcribed | 18 | 0 | 0 | 0 |  |  |
 | [124](pages/p124.md) | transcribed with gaps | 8 | 4 | 9 | 2 | H 1 M 5 | 13 in 11 rows |

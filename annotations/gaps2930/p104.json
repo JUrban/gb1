@@ -183,9 +183,11 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l04 | $(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$ | $(Ex) (y) [y \\varepsilon x \\sim y \\varepsilon a$ |",
-  "| l05 | $\\to y \\varepsilon u)]$ | $\\& (u) (A(u) \\to y \\varepsilon u)]$ |",
+  "| l04 | $(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$ | $(Ex) (y) [y \\varepsilon x \\sim y \\varepsilon a$ *(no sign differs; the first reading has 9 more at an end)* |",
+  "| l05 | $\\to y \\varepsilon u)]$ | $\\& (u) (A(u) \\to y \\varepsilon u)]$ *(no sign differs; the second reading has 9 more at an end)* |",
   "| l18 | $A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$ | $A(0) \\& (x) (y) A(x) \\& \\mathfrak{Z}(x) \\& (z) (z \\varepsilon y \\sim z = x) \\to A(y)$ |",
+  "",
+  "What the two readings differ in, at the 3 places with a second reading above: 1 in a sign, 2 only in where the formula ends (no sign differs; one reader typed more).",
   "",
   "Only in the second reading: l14 $\\mathfrak{F}$.",
   ""

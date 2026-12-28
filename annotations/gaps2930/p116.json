@@ -210,8 +210,10 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l03 | $a = b \\to (X) (X(a) \\to$ | $a = b \\to (X) (X(a) \\to )$ |",
-  "| l02 | $X(b))$ | $X(b)$ |",
+  "| l03 | $a = b \\to (X) (X(a) \\to$ | $a = b \\to (X) (X(a) \\to )$ *(no sign differs; the second reading has 1 more at an end)* |",
+  "| l02 | $X(b))$ | $X(b)$ *(no sign differs; the first reading has 1 more at an end)* |",
+  "",
+  "What the two readings differ in, at the 2 places with a second reading above: 2 only in where the formula ends (no sign differs; one reader typed more).",
   ""
  ],
  "third": [

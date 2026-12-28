@@ -152,8 +152,10 @@
   "|---|---|---|",
   "| l04 | $A_{rs}$ | $A_{r\\sigma}$ |",
   "| l04 | $s = r+1$ | $\\sigma = r+1$ |",
-  "| l14 | $A_{r+1,1}, A_{r+1,2}, \\dots$ | $A_{r+1,1}$ |",
-  "| l14 | $A_{r+1,r+1}$ | $A_{r+1,2}, \\dots, A_{r+1,r+1}$ |",
+  "| l14 | $A_{r+1,1}, A_{r+1,2}, \\dots$ | $A_{r+1,1}$ *(no sign differs; the first reading has 9 more at an end)* |",
+  "| l14 | $A_{r+1,r+1}$ | $A_{r+1,2}, \\dots, A_{r+1,r+1}$ *(no sign differs; the second reading has 9 more at an end)* |",
+  "",
+  "What the two readings differ in, at the 4 places with a second reading above: 2 in a sign, 2 only in where the formula ends (no sign differs; one reader typed more).",
   ""
  ],
  "third": [

@@ -1312,5 +1312,56 @@
   "no_reader_was_run": true,
   "tests": "279 of 279",
   "chain": "gb1 chain v3.1"
+ },
+ "comparator_corrected_28_Dec_2026": {
+  "what": "the chain run again from the collators' folders with the comparator of the two formula readings corrected (scripts/ms1927/formula_check.py): the same signs divided into formulas differently, the same formulas at one mark in another order, two commands for one shape (a triangle), braces that print nothing; the third readings scored again against the new lists (answers/third/third_readings.json rewritten)",
+  "baseline": "with the four switches at the old setting (GB_SAME_DIVIDED=0 GB_SAME_REORDERED=0 GB_SAME_GLYPH=0 GB_SAME_AS_PRINTED=0) the same script gives the stored third readings byte for byte and the published records but for the wording of the second-reading tables on 22 pages",
+  "readers": "none; no model was asked",
+  "formulas_whose_second_reading_now_counts_as_the_same": {
+   "divided differently": 9,
+   "another order at one mark": 6,
+   "two commands for one shape": 4,
+   "braces that print nothing": 1,
+   "of four or more signs": 14,
+   "of those printed plain": 11,
+   "of those still marked, the first reader's certainty under 80": 3
+  },
+  "doubtful_formulas": {
+   "as the third-reading tables count them": [
+    78,
+    68
+   ],
+   "as the rows count them": [
+    69,
+    59
+   ],
+   "doubt marks on formulas in the rows' texts": [
+    82,
+    72
+   ]
+  },
+  "rows_changed": {
+   "p013": [
+    21,
+    22,
+    23
+   ],
+   "p035": [
+    12,
+    13,
+    14
+   ],
+   "p049": [
+    16
+   ],
+   "p051": [
+    11
+   ],
+   "p121": [
+    20
+   ]
+  },
+  "checked_by_program": "no row's text differs otherwise than by doubt marks on formulas; no new mark; no record of a test page changes",
+  "notebook": "H96 (registered at b442956d before the count)"
  }
 }

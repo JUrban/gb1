@@ -91,8 +91,10 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l12 | $A = w, \\ B = a$ | $A = w, B = a, C = b$ |",
+  "| l12 | $A = w, \\ B = a$ | $A = w, B = a, C = b$ *(no sign differs; the second reading has 3 more at an end)* |",
   "| l13 | $a \\to (b \\to a \\& b)$ | no formula typed at this place |",
+  "",
+  "What the two readings differ in, at the 1 place with a second reading above: 1 only in where the formula ends (no sign differs; one reader typed more).",
   ""
  ],
  "third": [

@@ -20919,3 +20919,68 @@ differences, and several of them look decidable from the text around them (a sub
 three letters where one reader typed two; brackets that close or do not).  The reader of the argument was
 right at 27 of 28 keyed places of this manuscript (H93) and has not been asked about these.  About 60,000
 tokens, text only.
+
+## H96 result: ten doubt marks off in the untranscribed rows of 1929/30, none new; nothing further on the 1927 notebook (28 Dec 2026, 16:05 UTC)
+
+No reader; zero tokens.  Registered at `b442956d`, remote = local checked before the count.
+
+**1927 notebook** (rebuilt with the two new checks): no file differs from the published pages; the same
+formulas in another order: 0 places; divided differently: 10, as before.  Expected 0 to 5.
+
+**1929/30, baseline first.**  The chain run again from the collators' folders with the four switches set to
+the comparator as it was (`S/g30r/chain96.sh`: apply, second reading, single letters, third readings scored
+again in a copy of the run folder, publish): the third readings come out byte for byte the stored file, and
+the 96 page records are the published ones but for the wording of the second-reading tables on 22 pages
+(today's code writes there what two readings differ in; the 1929/30 pages had not been built since).
+
+**With the corrected comparator.**  20 formulas have a second reading that now counts as the same and did
+not before: divided differently 9 (6 of four or more signs), the same formulas at one mark in another order
+6 (4), two commands for one shape 4 (3), braces that print nothing 1 (1).  Of the 14 long ones 11 are
+printed plain and 3 keep their mark because the first reader's own certainty is under 80.
+
+| | before | after |
+|---|---|---|
+| doubtful formulas as the third-reading tables count them (the published "78") | 78 | 68 |
+| doubtful formulas as the rows count them (the report's "69 now", after stage 11) | 69 | 59 |
+| doubt marks on formulas in the rows' texts | 82 | 72 |
+
+Ten marks gone, none new, in 9 rows: page 13 rows 21 to 23 (the triangle), page 35 rows 12 to 14 (a
+formula and its label typed as one or as two), page 49 row 16 and page 51 row 11 (two formulas; the order),
+page 121 row 20 (a word typed bare by one reader and inside a text command by the other).  One of the 11
+(page 103 row 9) was plain already through the third reading.  *By program:* no row's text differs
+otherwise than by doubt marks on formulas; no record of a test page changes (doubtful formulas there: 0
+and 0).  *Third readings scored again:* places with no third reading unchanged; the tables list 135
+formulas where they listed 146, since 11 are no longer doubtful after two readings.  Expected 62 to 68 on
+the published count: 68, the upper edge.  Rule met; applied.
+
+*What the 68 are:* first reader unsure and the second the same 19; the second reader typed none 11; two
+typings that differ only in where the formula ends 16, in a sign 21, in letter style 1.
+
+**The pages.**  All 125 pages built (`src/edition/build.py --readings=readings_a1c`): 30 page files and the
+index differ from the published ones.  On the 25 whose record changed, blocks D and E differ in 9 lines
+each, by doubt marks only; the English in 6 lines by marks only and in 3 lines of page 13 where the formula
+now stands in place of the placeholder for an unsure one.  The index's doubtful counts change on five pages
+(13: 3 to 0; 35: 6 to 3; 49: 5 to 4; 51: 4 to 2; 121: 3 to 2).
+*Eight pages were out of date for other reasons, found by the baseline build before any change:* pages 18,
+19, 46 and 94 still carried a phrase the builder has not written since 27 Dec ("carries a reading from a
+later round", now "settled in a later round"); pages 40, 89, 120 and 125 lacked rows of
+`notes/transcription_doubts.md` in the table at the head of block D (entries of H64 and of stage 8e; all
+"not applied").  They are now what today's code builds.  Lesson: after a change to the builder or to the
+doubts file, build all 125 pages, not only the ones a round names.
+
+Tests 434 of 434; sources: 299 supplied files unchanged.
+
+**Declared.**  (a) The comparator's normal form does not count a comma between formulas, so "a ε b, a = b"
+typed as one formula by one reader and as two by the other is the same reading (page 103 row 9; plain
+before as well).  (b) A word inside `\text{…}` and the same word typed bare are the same signs (page 121).
+(c) `\triangle` and `\Delta`: one shape; the sentence is about a triangle.
+
+**A correction of the registration.**  I wrote there that the reader of the argument "has not been asked
+about these" places.  That is wrong: stage 11 (26 Dec) put exactly these rows, 124 and then 8 more, before
+a reader with the argument and the photograph, and its report already said what H96 now takes off by
+program: of the 31 places where two blind readers agreed against the printed formula "only 7 are about a
+sign; the other 24 are a formula split over two rows otherwise, a label or an underline typed into it, or a
+bracket lost at the cut".  So no reader round follows from H96; it would repeat stage 11.
+*Left, and not a difference of reading* (no rule now): a ruled line that one reader typed as an underline
+(page 44, three formulas), a formula running over two rows that the readers cut at different places (pages
+78, 104), a label behind a colon that one reader typed inside the formula (page 35 row 11).

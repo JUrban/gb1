@@ -58,7 +58,9 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l17 | $a_{\\frac{3}{4}} \\to a$ | $a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$ |",
+  "| l17 | $a_{\\frac{3}{4}} \\to a$ | $a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$ *(no sign differs; the second reading has 6 more at an end)* |",
+  "",
+  "What the two readings differ in, at the 1 place with a second reading above: 1 only in where the formula ends (no sign differs; one reader typed more).",
   ""
  ],
  "third": [

@@ -88,8 +88,10 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l05 | $\\mathfrak{K}_{x,y}(a,b; A(x,y))$ | $K_{x,y}(a, b; A(x,y))$ |",
-  "| l09 | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$ | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) K_{u,v}(x,y; Y(u,v)))$ |",
+  "| l05 | $\\mathfrak{K}_{x,y}(a,b; A(x,y))$ | $K_{x,y}(a, b; A(x,y))$ *(the same signs; only the style of letters differs)* |",
+  "| l09 | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$ | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) K_{u,v}(x,y; Y(u,v)))$ *(the same signs; only the style of letters differs)* |",
+  "",
+  "What the two readings differ in, at the 2 places with a second reading above: 2 only in the style of letters (German or Latin).",
   ""
  ],
  "third": [

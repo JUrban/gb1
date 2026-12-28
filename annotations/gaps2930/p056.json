@@ -131,7 +131,9 @@
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
-  "| l13 | $c = d \\& Zw(c,b,a) \\to Zw(d,b,a)$ | $\\underline{c = d \\& Zw(c,b,a) \\to Zw(d,b,a)}$ |",
+  "| l13 | $c = d \\& Zw(c,b,a) \\to Zw(d,b,a)$ | $\\underline{c = d \\& Zw(c,b,a) \\to Zw(d,b,a)}$ *(no sign differs; the second reading has 3 more at an end)* |",
+  "",
+  "What the two readings differ in, at the 1 place with a second reading above: 1 only in where the formula ends (no sign differs; one reader typed more).",
   ""
  ],
  "third": [

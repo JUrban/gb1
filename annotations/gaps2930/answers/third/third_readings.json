@@ -43,38 +43,6 @@
     }
    ]
   },
-  "p013": {
-   "21": [
-    {
-     "token_index": 0,
-     "text": "$\\mathfrak{S}_1: \\Delta$",
-     "second": "$\\mathfrak{S}_1 : \\triangle$",
-     "third": "$\\mathfrak{S}_1 : \\triangle$",
-     "same_as": "second",
-     "cert": 93
-    }
-   ],
-   "22": [
-    {
-     "token_index": 0,
-     "text": "$\\mathfrak{S}_2: \\Delta$",
-     "second": "$\\mathfrak{S}_2 : \\triangle$",
-     "third": "$\\mathfrak{S}_2 : \\triangle$",
-     "same_as": "second",
-     "cert": 93
-    }
-   ],
-   "23": [
-    {
-     "token_index": 0,
-     "text": "$\\mathfrak{S}_3: \\Delta$",
-     "second": "$\\mathfrak{S}_3 : \\triangle$",
-     "third": "$\\mathfrak{S}_3 : \\triangle$",
-     "same_as": "second",
-     "cert": 92
-    }
-   ]
-  },
   "p015": {
    "03": [
     {
@@ -224,42 +192,14 @@
      "cert": 90
     }
    ],
-   "12": [
-    {
-     "token_index": 0,
-     "text": "$B \\to (C \\to (D \\to S))$",
-     "second": "$B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$",
-     "third": "$B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$",
-     "same_as": "second",
-     "cert": 90
-    }
-   ],
    "13": [
-    {
-     "token_index": 0,
-     "text": "$A \\to (B \\to R)$",
-     "second": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$",
-     "third": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$",
-     "same_as": "second",
-     "cert": 90
-    },
     {
      "token_index": 2,
      "text": "$= \\mathfrak{K}$",
-     "second": "$= \\mathfrak{K}$",
+     "second": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$ $= \\mathfrak{K}$",
      "third": "$= \\mathfrak{K}$",
      "same_as": "collator",
      "cert": 65
-    }
-   ],
-   "14": [
-    {
-     "token_index": 0,
-     "text": "$R \\to (S \\to (T \\to (U \\to V)))$",
-     "second": "$R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$",
-     "third": "$R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$",
-     "same_as": "second",
-     "cert": 88
     }
    ],
    "15": [
@@ -550,16 +490,6 @@
      "cert": 75
     }
    ],
-   "16": [
-    {
-     "token_index": 2,
-     "text": "$\\overline{S \\to \\overline{P}}$",
-     "second": "$a e e$",
-     "third": "$\\underline{+ (S \\& \\overline{M})}$",
-     "same_as": "neither",
-     "cert": 80
-    }
-   ],
    "24": [
     {
      "token_index": 0,
@@ -582,7 +512,7 @@
     {
      "token_index": 1,
      "text": "$M \\to S$",
-     "second": "$\\overline{+(S \\& P)}$",
+     "second": "$M \\to S$",
      "third": "$+ (S \\& P)$",
      "same_as": "neither",
      "cert": 78
@@ -590,7 +520,7 @@
     {
      "token_index": 2,
      "text": "$\\overline{+(S \\& P)}$",
-     "second": "$M \\to S$",
+     "second": "$\\overline{+(S \\& P)}$",
      "third": "$\\underline{M \\to S}$",
      "same_as": "neither",
      "cert": 78
@@ -686,24 +616,6 @@
    ]
   },
   "p051": {
-   "11": [
-    {
-     "token_index": 0,
-     "text": "$-(A \\& \\overline{B})$",
-     "second": "$\\overline{+(A \\& \\overline{B})}$",
-     "third": "$\\underline{+ (A)}$",
-     "same_as": "neither",
-     "cert": 80
-    },
-    {
-     "token_index": 1,
-     "text": "$\\overline{+(A \\& \\overline{B})}$",
-     "second": "$-(A \\& \\overline{B})$",
-     "third": "$\\underline{- (A \\& \\overline{B})}$",
-     "same_as": "neither",
-     "cert": 80
-    }
-   ],
    "12": [
     {
      "token_index": 0,
@@ -874,9 +786,9 @@
     {
      "token_index": 0,
      "text": "$\\mathfrak{A} \\to \\mathfrak{B}(a) \\qquad \\mathfrak{U} \\to \\mathfrak{V} \\to \\mathfrak{B}(a)$",
-     "second": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$",
+     "second": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$ $\\mathfrak{U} \\to \\mathfrak{V} \\to \\mathfrak{B}(a)$",
      "third": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$",
-     "same_as": "second",
+     "same_as": "neither",
      "cert": 65
     }
    ],
@@ -884,9 +796,9 @@
     {
      "token_index": 0,
      "text": "$\\mathfrak{A} \\to (x)\\mathfrak{B}(x) \\qquad \\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$",
-     "second": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
+     "second": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$ $\\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$",
      "third": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
-     "same_as": "second",
+     "same_as": "neither",
      "cert": 68
     }
    ],
@@ -1237,16 +1149,6 @@
      "same_as": "collator",
      "cert": 75
     }
-   ],
-   "09": [
-    {
-     "token_index": 2,
-     "text": "$a \\varepsilon b, a = b$",
-     "second": "$a \\varepsilon b$",
-     "third": "$a \\varepsilon b, a = b$",
-     "same_as": "collator",
-     "cert": 92
-    }
    ]
   },
   "p104": {
@@ -1468,16 +1370,6 @@
      "third": "$\\& Sq(y,z) \\to Sq(u,v))]$",
      "same_as": "collator",
      "cert": 72
-    }
-   ],
-   "20": [
-    {
-     "token_index": 0,
-     "text": "$Umk. eind.(Y) \\& (x)(Ey) Y(x,y)$",
-     "second": "$\\text{Umk. eind.}(Y) \\& (x)(Ey) Y(x,y)$",
-     "third": "$(Y) \\& (x)(Ey)Y(x,y)$",
-     "same_as": "neither",
-     "cert": 90
     }
    ],
    "21": [
