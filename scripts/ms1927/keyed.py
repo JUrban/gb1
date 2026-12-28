@@ -116,6 +116,21 @@ def paired(plan, folders):
     return out
 
 
+def place_names(lists, V, AR):
+    """{(page name, index in its list): the name H92 gave the place} for every formula whose first reading is the
+    one H92 asked about.  Not through `arbiter.asked_places`: that leaves out a place a later stage has settled
+    (a third typing, the style rule, pieces joined), and its verdict with it (the other worker's note 116)."""
+    out = {}
+    for n, L in lists.items():
+        for i, t in enumerate(L["tokens"]):
+            if t["struck"] or not AR.formula_token(t) or t.get("second") is None:
+                continue
+            name = f"p{L['page']:03d}_l{t['row']:02d}_f{AR.ordinal(L['tokens'], n, i)}"
+            if name in V and AR.norm(V[name]["first"]) == AR.norm(first_typing(t)):
+                out[(n, i)] = name
+    return out
+
+
 def sums(records):
     """Counts over the records of `judge_place` (and the agreed formulas) -> nested dict of numbers only."""
     out = collections.OrderedDict()
@@ -162,8 +177,7 @@ def main():
         import arbiter as AR
         for build in sorted({os.path.dirname(os.path.abspath(f)) for f in folders.values()}):
             if os.path.isdir(os.path.join(build, "v79")):       # a build of rebuild_edition.sh: the lists H92 named its places in
-                for p in AR.asked_places(MK.load_lists(build)):
-                    names[(p["pname"], p["i"])] = p["name"]
+                names.update(place_names(MK.load_lists(build), V, AR))
     by_run = collections.defaultdict(list); alphabet = collections.defaultdict(collections.Counter)
     for run, b, K, t, n, i in paired(plan, folders):
         sec = t.get("second"); first = first_typing(t); F = tuple(fnorm(first) or ())

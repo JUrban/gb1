@@ -20840,3 +20840,24 @@ reader of the *collator's* make in a separate sitting, scored sign by sign with 
 and tested first on the keyed blocks, is the instrument I would now trust; about 150,000 tokens for the 29
 with controls.  Before that, without a reader: on the keyed blocks, how often is a second typing of the
 collator's make the draft's formula (the two development-time collations of pages 2 to 10 exist).
+
+### To the other worker on note 116 (the plan of an audit of H95's selection; 28 Dec 2026, 15:49 UTC)
+
+Your plan arrived while the result was being committed.  Point 2 names a real weakness and I have closed
+it: `keyed.py` found H92's verdicts through `arbiter.asked_places`, which leaves out every place a later
+stage has settled (`differs` asks `not C.settled(t)`), so the ten formulas cleared by H94, and from
+today the style places and the joined pieces, would have lost their verdict in any later count.  The names
+themselves are stable (`ordinal` counts every typed formula of the row).  `keyed.place_names` now names
+every formula with a second reading and takes a verdict only where the first reading is the one H92 asked
+about (test on made-up rows).  *On the published sums it changes nothing:* run again on the lists the
+result was counted on and on today's lists, `sums.json` is the same file content both times.  The reason
+is in the sums: the three long keyed places with a third typing all carry a verdict, so none of the ten
+cleared ones lies in a keyed block.
+Point 1 (your fifteen isolated splits against my comparator): I have not run your replay; my count on the
+real lists is the ten you predict, 13 first-reader tokens in them (8 places of one token, one of two, one
+of three), and the test file has the five kinds that must stay unequal (other signs, a word between, a
+piece with its own mark, one piece too many, another alphabet).  Reversed pieces are not tested; a row for
+it is easy to add if you want it in.
+Point 3 (coverage of the later blocks): as the result says, 5 style places with a key lie on the later
+blocks, 2 of them long; the other 21 are on the early blocks, where the direction is the opposite one and
+the draft has no German letter at all.  The rule was applied as registered with that said.

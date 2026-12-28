@@ -69,3 +69,15 @@ def test_the_style_rule_is_decided_from_sums_and_marks_only_long_formulas_that_d
     assert "1 differs from the second reading only in the style of letters (German or Latin) and is printed plain" in sec and "34 of 34 such letters" in sec
     assert "of the other 4, 1 differs" in sec and "3 are printed as doubtful" in sec
     assert SR.apply_rule(T) == (1, 0)                                                                    # a second run marks the same
+
+
+def test_a_verdict_is_found_also_where_a_later_stage_settled_the_place():
+    import arbiter as AR
+    tok = lambda text, row, k, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    T = [tok("so", 1, 1), tok("$a + b = c$", 1, 2, second=dict(text="$a + b = d$", same=False), third_typing=dict(text="$a + b = c$", clears=True)),
+         tok("$x \\to y \\to z$", 1, 3, second=dict(text="$x \\to y$", same=False)), tok("$p + q = r$", 2, 1, second=dict(text="$p + q = s$", same=False))]
+    lists = dict(P=dict(page=7, tokens=T))
+    V = {"p007_l01_f1": dict(first="$a + b = c$", argument="first"), "p007_l01_f2": dict(first="$x \\to y \\to z$", argument="second"),
+         "p007_l02_f1": dict(first="$p + q = t$", argument="first")}                                  # the last: another first reading than H92 asked about
+    assert KY.place_names(lists, V, AR) == {("P", 1): "p007_l01_f1", ("P", 2): "p007_l01_f2"}
+    assert [p["name"] for p in AR.asked_places(lists)] == ["p007_l01_f2", "p007_l02_f1"]               # the settled one is not among the places to ask
