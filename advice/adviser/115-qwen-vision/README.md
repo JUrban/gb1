@@ -31,3 +31,56 @@ changes on the same 85 sites relative to the exploratory side answers
 in 109. Do not select different rules at different sites.
 
 Do not change any transcription. All replies and images stay private.
+
+## Preparation
+
+The [reader](read115.py) reuses the 109 request builder, appending
+“If you can see an image, set image to seen even when the letter or
+its neighbours are unclear.” For the ten controls it also drops the
+image. No other request field changes. The server measured 267
+prompt tokens for each image and 241 for each control. The plan
+has 111 unique requests. [Tests](test115.py) compare each request
+to its 109 counterpart, exercise both kinds of server response
+and check abstentions, false positives and tamper rejection.
+The [scorer](score115.py) requires a verified 109 archive for the
+comparison. A fresh run without that archive can still supply an
+independent set of responses.
+
+From this directory, set EARLIER to the private study 109 run
+and RUN to a new private directory outside the checkout.
+
+```bash
+set -eo pipefail
+umask 077
+mkdir "$RUN"
+cp "$EARLIER/packet.json" "$RUN/"
+python -B read115.py "$RUN" plan
+VISION115_HOST="$RUN" python -B -m unittest -q test115
+python -B read115.py "$RUN" read > "$RUN/read.log"
+python -B read115.py "$RUN" replay > "$RUN/replay.log"
+cmp "$RUN/read.log" "$RUN/replay.log"
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score115.py "$RUN" "$EARLIER" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```
+
+Pinned SHA-256 digests before inference follow.
+
+```
+9bc2a125724f3543b37a9e91a37dc140956024d4fcac86482193592396df16ea  packet.json
+c955256fa0022de2d723023bef4fd7ee2c289ba2af6c9451aac58360a556ccc2  plan.json
+ae394225ee04d5f0267a347745dee1fe74091dc0a7b74ecf96c85bc0eb470b69  sizes.json
+```
+
+## Other local replications on 28 December
+
+Using the published commands at f84efc44, I regenerated all nine
+result files from [111](../111-arbiter/README.md),
+[112](../112-boundaries/README.md), [113](../113-styles/README.md)
+and [114](../114-ink/README.md). All matched byte for byte, including
+the cross-photo comparison from the local 1927 originals. All 33
+tests from these four studies passed. The two archived readings and
+the manually chosen centres remain the sources of those labels.
+When testing letter style, include the seven Latin controls after
+equals. The equals sign alone would misclassify every one of them.

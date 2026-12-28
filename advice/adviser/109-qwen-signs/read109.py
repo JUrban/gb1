@@ -52,7 +52,16 @@ def request(card, scale):
                 images=[data], schema=SCHEMA, max_tokens=ANSWER, tag="q4-sign109")
 
 
-def run(dest, mode):
+def jobs(cards):
+    order = [(i, s) for i in range(len(cards)) for s in SCALES]
+    random.Random(109470).shuffle(order)
+    def get(job):
+        i, s = job
+        return request(cards[i], s)
+    return order, get
+
+
+def run(dest, mode, *, make_jobs=jobs):
     check(not dest.is_relative_to(ROOT))
     server = (VerifyCache if mode == "replay" else Server)(
         PORT, ALIAS, timeout=1800, reasoning_budget=BUDGET)
@@ -60,13 +69,10 @@ def run(dest, mode):
     raw = (dest / "packet.json").read_bytes()
     cards = decode(raw)["cards"]
     check(len(cards) == 101)
-    order = [(i, s) for i in range(len(cards)) for s in SCALES]
-    random.Random(109470).shuffle(order)
-    def get(job):
-        i, s = job
-        return request(cards[i], s)
+    order, get = make_jobs(cards)
+    check(len(order) == len(set(order)) > 0)
     plan = [dict(case=i, scale=s, pin=digest(client.body(**get((i, s))))) for i, s in order]
-    check(len({r["pin"] for r in plan}) == 202)
+    check(len({r["pin"] for r in plan}) == len(order))
     seal = lock(dest / "plan.json", dict(model=ALIAS, packet=digest(raw), records=plan),
                 mode == "plan")
     print("Plan", seal, flush=True)
@@ -74,7 +80,9 @@ def run(dest, mode):
     if mode == "plan":
         sizes = {}
         for job, item in zip(order, plan, strict=True):
-            pin, n, m = client.image_size(**get(job))
+            args = get(job)
+            sizing = client.image_size if args["images"] else client.text_size
+            pin, n, m = sizing(**args)
             check(item["pin"] == pin and n > 0 and n + m <= 16384)
             sizes[pin] = [n, m]
         print("Peak", max(sum(v) for v in sizes.values()), flush=True)

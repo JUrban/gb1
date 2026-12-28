@@ -152,8 +152,8 @@ lost 24. Always guessing both present gets 39 complete readings but
 At native size all 17 absent closing signs were called absent,
 including the six followed by a y. But 20 of 68 true closing signs
 were missed. All 16 wrong exclusive comparisons chose a side on
-which the letters actually agreed. The seven-tenths or better
-individual side score hides frequent false differences.
+which the letters actually agreed. The native reader got 72%
+of individual sides right yet frequently invented differences.
 
 Use the [next test](../115-qwen-vision/README.md) to check availability
 on genuine missing-image inputs. Keep these votes out of the edition.
