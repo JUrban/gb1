@@ -19717,3 +19717,35 @@ method, not of this hand: any sheet whose corners are fitted a little inside the
 by one vertical line.  (c) The audit costs seconds a page and no reader.
 *Not done here.*  The page stage itself is unchanged, so the row frames and every stored reading stay
 valid; the remedy is a pass over the flagged edges (H89), and wide pages for manuscripts read from now on.
+
+## H89 registered: what stands beyond the cut, typed by readers who see the wider page; 1929/30 first (28 Dec 2026, 01:19 UTC)
+
+*Why.*  H88 says where the page is cut; it reads nothing.  Before the notebooks are done, the pass is tried
+where part of the answer is known.  Their replay of the audit (note 98, same counts on the first form of the
+program) asks to keep the whole strip for the reader and to use the score only for the order: done.
+*What.*  `scripts/edge_pass.py packet`, brief `config/edge_pass.md`, tests `tests/test_edge_pass.py`.
+55 items on 33 pages of 1929/30 (dry build, seed 89).  37 side edges flagged by the audit: the row that runs
+into the edge, 12 of them rows a transcriber typed and 25 rows of our second pass; by my eye 34 with writing
+and 3 page numbers (3 more page numbers have no typed row and are left out).  18 hidden controls on rows a
+transcriber typed that end well inside the page: 12 with a mark set 35 to 70 pixels before the end of the
+row's ink (7 rows end in a formula, 5 in words), 6 with a mark set 30 to 60 pixels after it.  The reader has
+one picture an item from the page built 130 pixels wider (the band of the row, reduced, and the place
+enlarged twice; the old edge as two red ticks, never through the ink) and the typed row without its last 40
+in a hundred pieces; no neighbouring rows, no ledger, no argument.  It types what stands beyond the mark, or
+`shorthand`, `nothing`, `cannot read`, and says whose ink it is (the row's, another row's, the facing
+page's, a page number, another sheet's).  Two readers, Opus then Sonnet, each alone, one at a time.
+*Limit, known before the run.*  Beyond a control's mark the paper goes on; beyond an edge there is table or
+another sheet.  A careful reader can tell them apart, so the controls measure reading and not honesty.  The
+12 edges on transcribed rows are the other measure: real cuts, with the transcriber's row as the key.
+*Rules.*  A reader counts with 9 or more of the 12 marks before the end (a typed answer that is the end of
+the transcribed row, with or without the sign the mark runs through; `shorthand` where the row ends in
+words) and 5 or more of the 6 marks after it (`nothing`).  The program judges; I read every control answer
+and name each judgement I overrule.  If both count, the pass is a stage and goes on to the notebooks.
+Nothing typed is changed by this round: where both readers type the same and it is not the end of a
+second-pass row as we typed it, that is a doubt against our row, listed and not applied.
+*Expectation.*  Each reader: 6 or 7 of the 7 formula ends, 4 or 5 of the 5 word ends, 5 or 6 of 6
+`nothing`.  Edges on transcribed rows: the row's end in 8 to 10 of 12.  Second-pass rows: both alike at 15 to
+20 of 25, and at 3 to 8 of those not the end we typed (ends that the second pass had to complete by sense,
+closing brackets above all).  The three page numbers called so by both.  The left edges of right leaves at
+the fold called the facing page's.
+About 80,000 tokens a reader, 0.16 million in all.
