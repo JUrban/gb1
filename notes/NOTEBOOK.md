@@ -21958,3 +21958,44 @@ other worker's grouping design (note 125).  Next, registered by itself.
 *For the stage's rules* (added to H103's list): 6. Before a round, count how each name of several letters
 is typed through the notebook; a formula that departs from the notebook's usage is flagged as such in the
 round's record, so that agreement of a reader with its own make's outlier is seen for what it is.
+
+## H105 registered: the script of the name's capital, asked with no typing in front of the reader (28 Dec 2026, 23:44 UTC)
+
+*Why.*  H103 and H104 left one letter form open: a name of three letters on six rows of one page, German
+by the collator and by the first reader of the ink, Latin by the second typist, by the second reader of
+the ink and by the notebook's usage everywhere else.  A reader who is shown two typings tends to find its
+own make's (H103).  So the reader of this round is shown none.  The design is the other worker's of note
+125: cuttings sorted by shape before any letter is named, known examples of both shapes, repeats hidden.
+*What.*  `scripts/ms1927/script_groups.py` (`pool`, `packet`, `score`, `publish`), tests
+`tests/test_script_groups.py`.  Dry build, seed 105: **25 items, each one formula marked on its row and
+enlarged as in stage 8i**: the 6 asked formulas; 6 formulas in which both typists have the name in Latin
+letters; 5 formulas both typed alike that begin with the capital as a single Latin letter; 6 that begin
+with it as a single German letter; 2 of the asked shown a second time under another number.  A file tells
+for every item where the capital stands (the first letter of a three-letter name, or of the formula) and
+nothing about the script.  The reader (`claude-opus-5-6`, the make whose typing is the outlier) first sorts
+all items by the shape of the capital, then opens four labelled examples (two Latin, two German, from
+pages 80, 88 and 115) and names the script of each item, with a certainty.  30.5 megapixels.
+The notebook has no formula in which both typists have a name of several letters in German letters, so
+the known German capitals are single letters; the single Latin capitals are there so that "a name" and
+"Latin" are not the same thing in the packet.
+*What I looked at.*  Three of the four example pictures and one known item, all on pages outside the
+held-back blocks: the two shapes of the capital are plainly different in this hand, and the examples show
+what their labels say.  In the single-letter items the marked stretch holds more than the formula
+(shorthand on both sides), so the reader has to find the letter; that may cost known items.  The six asked
+formulas lie on a page inside a held-back block: counts only.
+*Rules.*
+1. Gate: as the typists have them, 5 or more of the 6 Latin names, 4 or more of the 5 single Latin
+   capitals, 5 or more of the 6 single German capitals; both repeats answered like their first showing.
+   Gate not met: nothing follows.
+2. Gate met and 5 or 6 of the asked formulas answered `latin`, none `german` with certainty 80 or more:
+   **the second reading (Latin letters) is printed on the six rows, as doubtful**, both listed; it then has
+   the second typist, both makes at the ink (one of them shown no typing) and the notebook's usage.
+3. Gate met and 5 or 6 answered `german`, none `latin` with certainty 80 or more: the rows stay as they
+   are (the collator's letters, marked); the entry goes to the list for a human reader as a name that this
+   make sees in German script whichever way it is asked.
+4. Anything else: open, as now.
+*Expectation.*  Gate met.  Latin at 5 or 6 of 6: I give it seven in ten, on the notebook's usage.
+*What it cannot show.*  `german` here means "not the Latin shape of this capital"; no agreed German form of
+the name exists to compare with.  One reader.  "Known" items are known by two typists' agreement, not by a
+third look at the ink.
+*Cost.*  About 115,000 tokens of Opus, one sitting.
