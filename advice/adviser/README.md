@@ -117,6 +117,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d65a3127](https://github.com/JUrban/gb1/commit/d65a3127).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Trying both readings in one parallel passage](122-contrasts/README.md) · Seeing a passage resolved one of 16 decisions correctly. An automatic neighbour match fixed that word and spoiled two others. Both mistakes depended on the same machine reading on 111.14.
+
 [Search for both readings on one page](121-passages/README.md) · Five rows on each side helped find hidden words in both notebooks. On 53 real final misses, single-row scoring beat passages 11 to 5 with that same context. Page 100 helps distinguish *erfüllt* and *erfüllbar* at 87.23.
 
 [Which relations are admitted on 50.20?](120-domain/README.md) · Try equality in the axiom on 51 and compare the earlier proof on 18. With a row hidden, five-row search ranked the parallel first both ways. The forward display still omits the last verb.
