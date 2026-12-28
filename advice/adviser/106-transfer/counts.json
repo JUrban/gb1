@@ -1,0 +1,1045 @@
+{
+  "by_photo": [
+    {
+      "direct": 12.0,
+      "earlier": 10.0,
+      "ink": 6.0,
+      "n": 13,
+      "no_pair_photos": 10.0,
+      "opposite": 4.0
+    },
+    {
+      "direct": 3.0,
+      "earlier": 7.0,
+      "ink": 4.0,
+      "n": 7,
+      "no_pair_photos": 4.0,
+      "opposite": 4.0
+    },
+    {
+      "direct": 0.0,
+      "earlier": 1.0,
+      "ink": 1.0,
+      "n": 2,
+      "no_pair_photos": 1.0,
+      "opposite": 1.0
+    },
+    {
+      "direct": 1.0,
+      "earlier": 0.0,
+      "ink": 0.0,
+      "n": 1,
+      "no_pair_photos": 1.0,
+      "opposite": 0.0
+    },
+    {
+      "direct": 6.0,
+      "earlier": 2.0,
+      "ink": 5.0,
+      "n": 6,
+      "no_pair_photos": 6.0,
+      "opposite": 3.0
+    },
+    {
+      "direct": 2.0,
+      "earlier": 0.0,
+      "ink": 1.0,
+      "n": 2,
+      "no_pair_photos": 2.0,
+      "opposite": 1.0
+    },
+    {
+      "direct": 3.0,
+      "earlier": 2.0,
+      "ink": 3.0,
+      "n": 3,
+      "no_pair_photos": 3.0,
+      "opposite": 3.0
+    },
+    {
+      "direct": 2.0,
+      "earlier": 2.0,
+      "ink": 0.0,
+      "n": 2,
+      "no_pair_photos": 2.0,
+      "opposite": 1.0
+    },
+    {
+      "direct": 2.0,
+      "earlier": 3.0,
+      "ink": 2.0,
+      "n": 3,
+      "no_pair_photos": 2.0,
+      "opposite": 2.0
+    },
+    {
+      "direct": 1.0,
+      "earlier": 2.0,
+      "ink": 2.0,
+      "n": 2,
+      "no_pair_photos": 1.0,
+      "opposite": 0.0
+    },
+    {
+      "direct": 13.0,
+      "earlier": 12.0,
+      "ink": 4.0,
+      "n": 14,
+      "no_pair_photos": 12.0,
+      "opposite": 11.0
+    }
+  ],
+  "comparisons": 55,
+  "letters": 85,
+  "missed": 0,
+  "missing_centres": 0,
+  "panels": {
+    "all": {
+      "ink_overlap": {
+        "both": 22,
+        "direct": 23,
+        "ink": 6,
+        "neither": 4
+      },
+      "letters": 10,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 3,
+            "all_win": 34,
+            "changes": 18,
+            "mean": 0.80808
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 29,
+            "changes": 25,
+            "mean": 0.80696
+          },
+          "photo_mean": 0.7679,
+          "ties": 0,
+          "wins": 45.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 14,
+            "all_win": 41,
+            "changes": 0,
+            "mean": 0.74545
+          },
+          "independent": {
+            "all_loss": 14,
+            "all_win": 41,
+            "changes": 0,
+            "mean": 0.74545
+          },
+          "photo_mean": 0.64785,
+          "ties": 0,
+          "wins": 41.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 13,
+            "all_win": 20,
+            "changes": 22,
+            "mean": 0.56364
+          },
+          "independent": {
+            "all_loss": 10,
+            "all_win": 16,
+            "changes": 29,
+            "mean": 0.57374
+          },
+          "photo_mean": 0.52897,
+          "ties": 0,
+          "wins": 28.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 5,
+            "all_win": 35,
+            "changes": 15,
+            "mean": 0.77374
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 26,
+            "changes": 26,
+            "mean": 0.76162
+          },
+          "photo_mean": 0.80586,
+          "ties": 0,
+          "wins": 44.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 11,
+            "all_win": 10,
+            "changes": 34,
+            "mean": 0.54747
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 2,
+            "changes": 50,
+            "mean": 0.54029
+          },
+          "photo_mean": 0.48468,
+          "ties": 0,
+          "wins": 30.0
+        }
+      },
+      "n": 55,
+      "photos": 11,
+      "rows": 24
+    },
+    "earlier": {
+      "ink_overlap": {
+        "both": 16,
+        "direct": 16,
+        "ink": 6,
+        "neither": 3
+      },
+      "letters": 10,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 2,
+            "all_win": 21,
+            "changes": 18,
+            "mean": 0.76694
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 18,
+            "changes": 23,
+            "mean": 0.76603
+          },
+          "photo_mean": 0.71243,
+          "ties": 0,
+          "wins": 32.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 41,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 41,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "photo_mean": 1.0,
+          "ties": 0,
+          "wins": 41.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 9,
+            "all_win": 15,
+            "changes": 17,
+            "mean": 0.58537
+          },
+          "independent": {
+            "all_loss": 7,
+            "all_win": 13,
+            "changes": 21,
+            "mean": 0.60494
+          },
+          "photo_mean": 0.67646,
+          "ties": 0,
+          "wins": 22.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 4,
+            "all_win": 22,
+            "changes": 15,
+            "mean": 0.72087
+          },
+          "independent": {
+            "all_loss": 2,
+            "all_win": 15,
+            "changes": 24,
+            "mean": 0.70792
+          },
+          "photo_mean": 0.80794,
+          "ties": 0,
+          "wins": 31.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 9,
+            "all_win": 8,
+            "changes": 24,
+            "mean": 0.54201
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 2,
+            "changes": 36,
+            "mean": 0.53538
+          },
+          "photo_mean": 0.54127,
+          "ties": 0,
+          "wins": 23.0
+        }
+      },
+      "n": 41,
+      "photos": 9,
+      "rows": 18
+    },
+    "later": {
+      "ink_overlap": {
+        "both": 6,
+        "direct": 7,
+        "neither": 1
+      },
+      "letters": 4,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 1,
+            "all_win": 13,
+            "changes": 0,
+            "mean": 0.92857
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 11,
+            "changes": 2,
+            "mean": 0.92681
+          },
+          "photo_mean": 0.85714,
+          "ties": 0,
+          "wins": 13.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 14,
+            "all_win": 0,
+            "changes": 0,
+            "mean": 0.0
+          },
+          "independent": {
+            "all_loss": 14,
+            "all_win": 0,
+            "changes": 0,
+            "mean": 0.0
+          },
+          "photo_mean": 0.0,
+          "ties": 0,
+          "wins": 0.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 4,
+            "all_win": 5,
+            "changes": 5,
+            "mean": 0.5
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 3,
+            "changes": 8,
+            "mean": 0.48236
+          },
+          "photo_mean": 0.39286,
+          "ties": 0,
+          "wins": 6.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 1,
+            "all_win": 13,
+            "changes": 0,
+            "mean": 0.92857
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 11,
+            "changes": 2,
+            "mean": 0.91887
+          },
+          "photo_mean": 0.85714,
+          "ties": 0,
+          "wins": 13.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 2,
+            "all_win": 2,
+            "changes": 10,
+            "mean": 0.56349
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 0,
+            "changes": 14,
+            "mean": 0.55467
+          },
+          "photo_mean": 0.44048,
+          "ties": 0,
+          "wins": 7.0
+        }
+      },
+      "n": 14,
+      "photos": 7,
+      "rows": 11
+    },
+    "left": {
+      "ink_overlap": {
+        "both": 15,
+        "direct": 16,
+        "ink": 4,
+        "neither": 2
+      },
+      "letters": 8,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 24,
+            "changes": 13,
+            "mean": 0.85586
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 21,
+            "changes": 16,
+            "mean": 0.85752
+          },
+          "photo_mean": 0.72083,
+          "ties": 0,
+          "wins": 31.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 11,
+            "all_win": 26,
+            "changes": 0,
+            "mean": 0.7027
+          },
+          "independent": {
+            "all_loss": 11,
+            "all_win": 26,
+            "changes": 0,
+            "mean": 0.7027
+          },
+          "photo_mean": 0.75,
+          "ties": 0,
+          "wins": 26.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 7,
+            "all_win": 14,
+            "changes": 16,
+            "mean": 0.57357
+          },
+          "independent": {
+            "all_loss": 5,
+            "all_win": 10,
+            "changes": 22,
+            "mean": 0.57624
+          },
+          "photo_mean": 0.55833,
+          "ties": 0,
+          "wins": 19.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 25,
+            "changes": 12,
+            "mean": 0.84084
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 19,
+            "changes": 18,
+            "mean": 0.81815
+          },
+          "photo_mean": 0.84167,
+          "ties": 0,
+          "wins": 32.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 3,
+            "all_win": 7,
+            "changes": 27,
+            "mean": 0.64865
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 1,
+            "changes": 35,
+            "mean": 0.61795
+          },
+          "photo_mean": 0.675,
+          "ties": 0,
+          "wins": 24.0
+        }
+      },
+      "n": 37,
+      "photos": 10,
+      "rows": 21
+    },
+    "left_earlier": {
+      "ink_overlap": {
+        "both": 10,
+        "direct": 10,
+        "ink": 4,
+        "neither": 2
+      },
+      "letters": 8,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 13,
+            "changes": 13,
+            "mean": 0.79487
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 12,
+            "changes": 14,
+            "mean": 0.7982
+          },
+          "photo_mean": 0.68783,
+          "ties": 0,
+          "wins": 20.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 26,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 26,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "photo_mean": 1.0,
+          "ties": 0,
+          "wins": 26.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 5,
+            "all_win": 10,
+            "changes": 11,
+            "mean": 0.58547
+          },
+          "independent": {
+            "all_loss": 4,
+            "all_win": 8,
+            "changes": 14,
+            "mean": 0.59877
+          },
+          "photo_mean": 0.61429,
+          "ties": 0,
+          "wins": 14.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 14,
+            "changes": 12,
+            "mean": 0.7735
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 10,
+            "changes": 16,
+            "mean": 0.74644
+          },
+          "photo_mean": 0.81376,
+          "ties": 0,
+          "wins": 21.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 2,
+            "all_win": 6,
+            "changes": 18,
+            "mean": 0.66239
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 1,
+            "changes": 24,
+            "mean": 0.6358
+          },
+          "photo_mean": 0.65556,
+          "ties": 0,
+          "wins": 18.0
+        }
+      },
+      "n": 26,
+      "photos": 9,
+      "rows": 17
+    },
+    "left_later": {
+      "ink_overlap": {
+        "both": 5,
+        "direct": 6
+      },
+      "letters": 3,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 11,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 9,
+            "changes": 2,
+            "mean": 0.99776
+          },
+          "photo_mean": 1.0,
+          "ties": 0,
+          "wins": 11.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 11,
+            "all_win": 0,
+            "changes": 0,
+            "mean": 0.0
+          },
+          "independent": {
+            "all_loss": 11,
+            "all_win": 0,
+            "changes": 0,
+            "mean": 0.0
+          },
+          "photo_mean": 0.0,
+          "ties": 0,
+          "wins": 0.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 2,
+            "all_win": 4,
+            "changes": 5,
+            "mean": 0.54545
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 2,
+            "changes": 8,
+            "mean": 0.52301
+          },
+          "photo_mean": 0.45,
+          "ties": 0,
+          "wins": 5.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 11,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 9,
+            "changes": 2,
+            "mean": 0.98765
+          },
+          "photo_mean": 1.0,
+          "ties": 0,
+          "wins": 11.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 1,
+            "all_win": 1,
+            "changes": 9,
+            "mean": 0.61616
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 0,
+            "changes": 11,
+            "mean": 0.57576
+          },
+          "photo_mean": 0.51667,
+          "ties": 0,
+          "wins": 6.0
+        }
+      },
+      "n": 11,
+      "photos": 5,
+      "rows": 8
+    },
+    "right": {
+      "ink_overlap": {
+        "both": 7,
+        "direct": 7,
+        "ink": 2,
+        "neither": 2
+      },
+      "letters": 8,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 3,
+            "all_win": 10,
+            "changes": 5,
+            "mean": 0.70988
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 8,
+            "changes": 9,
+            "mean": 0.70302
+          },
+          "photo_mean": 0.71667,
+          "ties": 0,
+          "wins": 14.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 3,
+            "all_win": 15,
+            "changes": 0,
+            "mean": 0.83333
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 15,
+            "changes": 0,
+            "mean": 0.83333
+          },
+          "photo_mean": 0.63889,
+          "ties": 0,
+          "wins": 15.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 6,
+            "all_win": 6,
+            "changes": 6,
+            "mean": 0.54321
+          },
+          "independent": {
+            "all_loss": 5,
+            "all_win": 6,
+            "changes": 7,
+            "mean": 0.56859
+          },
+          "photo_mean": 0.46111,
+          "ties": 0,
+          "wins": 9.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 5,
+            "all_win": 10,
+            "changes": 3,
+            "mean": 0.6358
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 7,
+            "changes": 8,
+            "mean": 0.6454
+          },
+          "photo_mean": 0.65556,
+          "ties": 0,
+          "wins": 12.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 8,
+            "all_win": 3,
+            "changes": 7,
+            "mean": 0.33951
+          },
+          "independent": {
+            "all_loss": 2,
+            "all_win": 1,
+            "changes": 15,
+            "mean": 0.38066
+          },
+          "photo_mean": 0.18611,
+          "ties": 0,
+          "wins": 6.0
+        }
+      },
+      "n": 18,
+      "photos": 6,
+      "rows": 12
+    },
+    "right_earlier": {
+      "ink_overlap": {
+        "both": 6,
+        "direct": 6,
+        "ink": 2,
+        "neither": 1
+      },
+      "letters": 7,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 2,
+            "all_win": 8,
+            "changes": 5,
+            "mean": 0.71852
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 6,
+            "changes": 9,
+            "mean": 0.71029
+          },
+          "photo_mean": 0.825,
+          "ties": 0,
+          "wins": 12.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 0,
+            "all_win": 15,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 15,
+            "changes": 0,
+            "mean": 1.0
+          },
+          "photo_mean": 1.0,
+          "ties": 0,
+          "wins": 15.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 4,
+            "all_win": 5,
+            "changes": 6,
+            "mean": 0.58519
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 5,
+            "changes": 7,
+            "mean": 0.61564
+          },
+          "photo_mean": 0.65,
+          "ties": 0,
+          "wins": 8.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 4,
+            "all_win": 8,
+            "changes": 3,
+            "mean": 0.62963
+          },
+          "independent": {
+            "all_loss": 2,
+            "all_win": 5,
+            "changes": 8,
+            "mean": 0.64115
+          },
+          "photo_mean": 0.725,
+          "ties": 0,
+          "wins": 10.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 7,
+            "all_win": 2,
+            "changes": 6,
+            "mean": 0.33333
+          },
+          "independent": {
+            "all_loss": 2,
+            "all_win": 1,
+            "changes": 12,
+            "mean": 0.36132
+          },
+          "photo_mean": 0.2625,
+          "ties": 0,
+          "wins": 5.0
+        }
+      },
+      "n": 15,
+      "photos": 4,
+      "rows": 9
+    },
+    "right_later": {
+      "ink_overlap": {
+        "both": 1,
+        "direct": 1,
+        "neither": 1
+      },
+      "letters": 3,
+      "methods": {
+        "direct": {
+          "common": {
+            "all_loss": 1,
+            "all_win": 2,
+            "changes": 0,
+            "mean": 0.66667
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 2,
+            "changes": 0,
+            "mean": 0.66667
+          },
+          "photo_mean": 0.66667,
+          "ties": 0,
+          "wins": 2.0
+        },
+        "earlier": {
+          "common": {
+            "all_loss": 3,
+            "all_win": 0,
+            "changes": 0,
+            "mean": 0.0
+          },
+          "independent": {
+            "all_loss": 3,
+            "all_win": 0,
+            "changes": 0,
+            "mean": 0.0
+          },
+          "photo_mean": 0.0,
+          "ties": 0,
+          "wins": 0.0
+        },
+        "ink": {
+          "common": {
+            "all_loss": 2,
+            "all_win": 1,
+            "changes": 0,
+            "mean": 0.33333
+          },
+          "independent": {
+            "all_loss": 2,
+            "all_win": 1,
+            "changes": 0,
+            "mean": 0.33333
+          },
+          "photo_mean": 0.33333,
+          "ties": 0,
+          "wins": 1.0
+        },
+        "no_pair_photos": {
+          "common": {
+            "all_loss": 1,
+            "all_win": 2,
+            "changes": 0,
+            "mean": 0.66667
+          },
+          "independent": {
+            "all_loss": 1,
+            "all_win": 2,
+            "changes": 0,
+            "mean": 0.66667
+          },
+          "photo_mean": 0.66667,
+          "ties": 0,
+          "wins": 2.0
+        },
+        "opposite": {
+          "common": {
+            "all_loss": 1,
+            "all_win": 1,
+            "changes": 1,
+            "mean": 0.37037
+          },
+          "independent": {
+            "all_loss": 0,
+            "all_win": 0,
+            "changes": 3,
+            "mean": 0.47737
+          },
+          "photo_mean": 0.33333,
+          "ties": 0,
+          "wins": 1.0
+        }
+      },
+      "n": 3,
+      "photos": 3,
+      "rows": 3
+    }
+  },
+  "selective": {
+    "1927": {
+      "all": {
+        "centres": 54,
+        "earlier": 18,
+        "kept": 30,
+        "n": 55,
+        "photos": 10,
+        "rows": 18,
+        "wins": 29
+      },
+      "left": {
+        "centres": 36,
+        "earlier": 12,
+        "kept": 21,
+        "n": 37,
+        "photos": 8,
+        "rows": 14,
+        "wins": 21
+      },
+      "right": {
+        "centres": 18,
+        "earlier": 6,
+        "kept": 9,
+        "n": 18,
+        "photos": 6,
+        "rows": 8,
+        "wins": 8
+      }
+    },
+    "1929/30": {
+      "all": {
+        "centres": 28,
+        "earlier": 9,
+        "kept": 19,
+        "n": 40,
+        "photos": 3,
+        "rows": 8,
+        "wins": 17
+      },
+      "left": {
+        "centres": 20,
+        "earlier": 5,
+        "kept": 13,
+        "n": 30,
+        "photos": 3,
+        "rows": 6,
+        "wins": 13
+      },
+      "right": {
+        "centres": 11,
+        "earlier": 4,
+        "kept": 6,
+        "n": 10,
+        "photos": 2,
+        "rows": 5,
+        "wins": 4
+      }
+    }
+  }
+}
