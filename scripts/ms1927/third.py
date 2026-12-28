@@ -6,6 +6,8 @@
     third.py outcome DEST OUT.json [--min-controls 6]
     third.py apply OUT.json LISTS [LISTS ...]   the outcome into collated token lists (rebuild_edition.sh, after arbiter.py)
     third.py publish DEST OUT [--applied]       the round's tables without pictures
+    third.py kinds DEST | LISTS                 sums: what the two typings differ in (where the formula ends, the style of
+                                                letters, signs), and with DEST what the third typing says in each kind
 
 LISTS is a folder built by scripts/ms1927/rebuild_edition.sh; SCORE.json is the stored result of the reader of the
 argument (arbiter.py score).  At a place where the collator and the second formula reader typed different formulas
@@ -333,6 +335,73 @@ def sides(first, second, third):
     return "first" if all(t[k] == f[k] for k in d) else "second" if all(t[k] == s[k] for k in d) else "mixed"
 
 
+def fit(a, b):
+    """The fewest signs to change so that the shorter of two typings stands somewhere inside the longer one: 0 where
+    they differ only in where the formula begins and ends."""
+    if len(a) > len(b):
+        a, b = b, a
+    prev = [0] * (len(b) + 1)                                   # the longer one may begin earlier
+    for i, x in enumerate(a, 1):
+        cur = [i]
+        for j, y in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[-1] + 1, prev[j - 1] + (x != y)))
+        prev = cur
+    return min(prev)                                            # and end later
+
+
+def kind_of(first, second):
+    """What two typings of one formula differ in."""
+    import arbiter as AR
+    f, s = AR.norm(first), AR.norm(second)
+    if plain(first) == plain(second):
+        return "the style of letters only"
+    if fit(f, s) == 0:
+        return "only where the formula ends: the first has more" if len(f) > len(s) else "only where the formula ends: the second has more"
+    if fit(plain(first), plain(second)) == 0:
+        return "where it ends and the style of letters"
+    return "signs, the two as long within one sign" if abs(len(f) - len(s)) <= 1 else "signs, and one is longer"
+
+
+def third_says(first, second, answer, outcome):
+    """How a third typing stands to the first two."""
+    import arbiter as AR
+    if outcome in ("first", "second"):
+        return f"the {outcome}, sign for sign"
+    if outcome == "none typed":
+        return "no formula typed"
+    f, s, t = AR.norm(first), AR.norm(second), AR.norm(answer); a, b = fit(f, t), fit(s, t)
+    inside = [w for w, d in (("the first", a), ("the second", b)) if d == 0]
+    if inside:
+        return "other ends, no sign changed against " + " and ".join(inside)
+    return "signs changed against both, fewer against the first" if a < b else "signs changed against both, fewer against the second" if b < a else "signs changed against both alike"
+
+
+def cmd_kinds(a):
+    import arbiter as AR
+    import marks as MK
+    if os.path.exists(f"{a.dest}/host-only.json"):
+        P, reader, sc = judge(a.dest); tab = collections.defaultdict(collections.Counter); n = has = 0
+        for x in P:
+            if x["kind"] == "asked":
+                tab[(x["argument"], kind_of(x["first"], x["second"]))][third_says(x["first"], x["second"], x["answer"], x["outcome"])] += 1
+                f, s, t = AR.norm(x["first"]), AR.norm(x["second"]), AR.norm(x["answer"])
+                if fit(f, s) == 0 and len(f) > len(s):
+                    n += 1; has += fit(f, t) == 0 and len(t) >= len(f)
+        for (arg, k), c in sorted(tab.items()):
+            print(f"the argument required the {arg}; the two typings differ in {k}: {sum(c.values())}")
+            for t, v in sorted(c.items()):
+                print(f"      third typing: {t}: {v}")
+        print(f"the first has a run more than the second at {n} places; the third typing holds the whole first typing at {has}")
+        C = [x for x in P if x["kind"] == "control" and x["outcome"] != "none typed"]
+        d = collections.Counter(fit(AR.norm(x["key"]), AR.norm(x["answer"])) for x in C)
+        print(f"controls: the key stands in the third typing without a sign changed at {d[0]} of {len(C)}, with one changed at {d[1]}")
+    else:
+        P = AR.asked_places(MK.load_lists(a.dest)); c = collections.Counter((p["sub"], kind_of(p["first"], p["second"])) for p in P)
+        print(f"places where two typed formulas differ and nothing settled it: {len(P)}")
+        for k, v in sorted(c.items()):
+            print(f"   {k[0]}: {k[1]}: {v}")
+
+
 def judge(dest):
     """(places with `answer`, `outcome` and `at_place`; reader name; score of the controls)."""
     import formula_check as FC
@@ -517,6 +586,7 @@ def main():
     p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY); p.set_defaults(f=cmd_apply)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.add_argument("--min-controls", type=int, default=6)
     p.set_defaults(f=cmd_publish)
+    p = sub.add_parser("kinds"); p.add_argument("dest"); p.set_defaults(f=cmd_kinds)
     a = ap.parse_args()
     if not hasattr(a, "f"):
         ap.print_help(); return 1

@@ -1,0 +1,52 @@
+{
+ "round": "H94",
+ "reader": {
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "sittings": [
+    1,
+    2
+   ],
+   "answers": 47,
+   "of": 47,
+   "controls": 12,
+   "controls_right": 9,
+   "controls_at_another_place": 0,
+   "controls_missed": [
+    "p060_l10_f1",
+    "p089_l24_f3",
+    "p112_l18_f1"
+   ],
+   "styled_controls": 9,
+   "style_mistaken": 0,
+   "by_style": {
+    "german": [
+     3,
+     4
+    ],
+    "latin": [
+     4,
+     5
+    ],
+    "none": [
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "counting": true,
+ "styles_kept": true,
+ "applied_to_the_edition": true,
+ "seed": 94,
+ "asked": 35,
+ "outcomes": {
+  "first": 10,
+  "second": 6,
+  "another": 19
+ },
+ "decisions": {
+  "doubt mark off": 10,
+  "stays doubtful": 25
+ }
+}

@@ -345,6 +345,17 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026: the ink read a third time, blind, at the 35 long formulas of the 1927 notebook where the argument
+  had required one of two typings** (H94, `scripts/ms1927/third.py`, record `annotations/ms1927/third_h94/`).
+  The reader had the row's words with every formula taken out and enlarged pictures; 9 of 12 hidden controls
+  typed sign for sign, German and Latin letters kept apart.  It typed the printed formula at **10 of 34**
+  places where the argument had required it (expected 19 to 26), the second reader's at 5, another formula at
+  19.  By the rule fixed beforehand 10 formulas are cleared (9 doubt marks gone from the text); and the
+  argument's preference for the collator's formula on this notebook is **not** borne out by the ink.  The
+  reason shows in the sums: of the 119 places where two typed formulas differed, 46 differ only in where the
+  formula ends, 30 only in German or Latin letters, 4 in both, and only 39 in a sign.  Where the collator typed
+  a run more, the blind reader has the whole of it at 9 of 15; where the style differs, it goes with the Latin
+  typing at 5 of 8, against the argument's choice at all 8.  220,677 tokens.
 - **28 Dec 2026: braces that print nothing are no second reading.**  Two typings such as `{A \to B} \vee C` and
   `A \to B \vee C` counted as two readings of a formula; they print the same signs.  The comparison now sees
   that (`formulas.fprinted`): 7 doubt marks of the 1927 notebook came off by program, on two pages, and the

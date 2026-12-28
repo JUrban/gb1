@@ -384,7 +384,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 3,
    "same": 1,
-   "doubtful": 2
+   "doubtful": 1
   }
  },
  {
@@ -890,7 +890,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 15,
    "same": 11,
-   "doubtful": 4
+   "doubtful": 3
   }
  },
  {
@@ -1792,7 +1792,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 12,
    "same": 11,
-   "doubtful": 1
+   "doubtful": 0
   }
  },
  {
@@ -1928,7 +1928,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 19,
    "same": 16,
-   "doubtful": 3
+   "doubtful": 2
   }
  },
  {
@@ -2238,8 +2238,8 @@
    "by": "claude-sonnet-5-6",
    "compared": 18,
    "same": 7,
-   "doubtful": 5,
-   "settled_by_third_look": 6
+   "doubtful": 4,
+   "settled_by_third_look": 7
   }
  },
  {
@@ -2363,7 +2363,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 8,
    "same": 6,
-   "doubtful": 2
+   "doubtful": 1
   }
  },
  {
@@ -2604,8 +2604,8 @@
    "by": "claude-sonnet-5-6",
    "compared": 24,
    "same": 10,
-   "doubtful": 6,
-   "settled_by_third_look": 8
+   "doubtful": 4,
+   "settled_by_third_look": 10
   }
  },
  {
@@ -2678,7 +2678,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 20,
    "same": 13,
-   "doubtful": 7
+   "doubtful": 6
   }
  },
  {
@@ -2751,7 +2751,7 @@
    "by": "claude-sonnet-5-6",
    "compared": 28,
    "same": 21,
-   "doubtful": 7
+   "doubtful": 6
   }
  },
  {

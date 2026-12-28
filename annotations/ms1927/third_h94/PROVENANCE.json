@@ -1,0 +1,43 @@
+{
+ "registered_and_reported": "H94",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "695445ad",
+ "harness": "Claude Code sub-agent, one folder a sitting, Read and Write tools only, no network, no programs",
+ "readers": {
+  "sonnet_1": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 111326,
+   "tool_calls": 39,
+   "places": 24
+  },
+  "sonnet_2": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 109351,
+   "tool_calls": 39,
+   "places": 23
+  }
+ },
+ "tokens_in_all": 220677,
+ "stated_before_the_run": 175000,
+ "pipeline": "collated token lists of the 1927 notebook (scripts/ms1927/rebuild_edition.sh) + the stored verdicts of the reader of the argument (arbiter.py score, H92) -> third.py packet (35 long places where the argument required one of two typings, 12 hidden controls; the row's words with every formula taken out; pictures from the page built 130 px wider, the stretch between the neighbouring typed words enlarged 1.5 times) -> one reader, two sittings -> third.py score, outcome -> third.py apply in rebuild_edition.sh -> pages; english.py publish; whole_notebook.py",
+ "brief": "TASK.md in this folder",
+ "applied_to_the_edition": true,
+ "doubt_marks_off": {
+  "cleared_in_the_lists": 10,
+  "gone_from_the_running_text": 9
+ },
+ "departures": [
+  "cost 26 per cent over the statement",
+  "third.py kinds and the sums it prints were written after the first sitting's sums had been seen; they enter no rule",
+  "after the registration: publish writes its sums to summary.json; the stage was wired into the build while the first sitting read"
+ ],
+ "pictures": "not in Git (data/ms1927/third/h94, ignored)",
+ "files": {
+  "places.tsv": "adfe58a5daaaa5a200ee0b288e9a7163437f66ee1185bb3c19461eca69950f40",
+  "TASK.md": "3fc2d892909fa252b326ff397dedee0475587adc9093eec384620f4531bcbd7e",
+  "answers_1.tsv": "f57114b4dce5d251f1f2549b9fb43679a0189ddfd92cda7eb05a8f6d2e990328",
+  "answers_2.tsv": "a96c6c61275bc9a6b17ab92696014e65cbff47f666a2f1aaefaad940a019d166",
+  "outcome.json": "7f0ad11b7023fa5bba3c69f1baabe9b3d6cbba4cd73db7c4e4c261d01e97ea1a",
+  "summary.json": "4cddbca9b2a711d1492d60f0a75dfd9ac2ef3cef05edf10e3e05f879df405b53"
+ }
+}

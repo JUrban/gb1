@@ -20581,3 +20581,90 @@ of the same-place test in the published `score.json`, and that one line of `edit
 sentence on the second reading; `third.py publish` writes its sums to `summary.json`.  No scoring or
 rule changed since the registration.  A rebuild with the stage in place and no outcome: 0 files differ
 from `edition/ms1927`.  The other worker's finding on letter style is added to the record of H92.
+
+## H94 result: the blind reader types the printed formula at 10 of 34 places; the expectation failed, 10 doubt marks come off, and most of these disputes turn out not to be about a sign (28 Dec 2026, 12:15 UTC)
+
+*Run.*  Sonnet, two sittings one after the other: 111,326 and 109,351 tokens, **220,677 in all** (stated:
+about 175,000; the rate of H90 was too low for places with two or three tiles), 39 tool calls each, tool
+logs "outside paths: none".  47 answers of 47, all formulas.  The packet was the dry build byte for byte.
+After the first sitting its 6 controls were scored (5 right; the rule asked for 3) and the second was run.
+
+*Controls* (I read all 12 answers; no judgement overruled).  **9 of 12 typed sign for sign** as both
+earlier readers; by style: German 3 of 4, Latin capitals only 4 of 5, no capital 2 of 3; the right
+letters in another style: 0 of the 9 with a capital; none at another place.  The reader counts and kept
+the styles apart.  The three misses: a pair of brackets more around a power; three schemes of the row
+typed where one was asked (certainty 35); four lines under a brace typed where the third line was asked
+and that line typed as the key has it.  The 51-sign control is right.
+
+*Asked places, in sums* (no asked row, picture or answer seen).
+
+| what the argument had required | places | third = first | = second | another | none |
+|---|---|---|---|---|---|
+| the first, certainty 80 or more | 25 | 7 | 4 | 14 | 0 |
+| the first, below 80 | 9 | 3 | 1 | 5 | 0 |
+| the second | 1 | 0 | 1 | 0 | 0 |
+
+Held-back pages (21): 5 / 4 / 12; other pages (14): 5 / 2 / 7.  Every answer in the stretch asked.
+
+*Against what I registered.*  Expected the first at 19 to 26 of 34: **10**.  "13 or fewer would say it
+does not": so, by the test as I set it, **the ink does not bear out the argument's preference for the
+collator's formula.**  The second at 5 (expected 2 to 6; the alarm was 10).  Another formula at 19
+(expected 6 to 12).  Certainty of the argument made no difference (7 of 25, 3 of 9).  The 1929/30
+reference was 31 and 31 of 82: the share for the first is no higher here.
+
+*Why another formula at 19: an analysis written after the first sitting's sums* (`third.py kinds`, with
+tests; exploratory, no rule rests on it).  `fit(a, b)` is the fewest signs to change so that the shorter
+typing stands inside the longer.
+
+| the first two typings differ in | places | third = first | = second | other ends, no sign changed against one or both | signs changed against both |
+|---|---|---|---|---|---|
+| only where the formula ends, the first has more | 15 | 6 | 0 | 4 | 5 |
+| signs, and one is longer | 5 | 2 | 0 | 1 | 2 |
+| signs, as long within one sign | 6 | 1 | 1 | 1 | 3 |
+| the style of letters only | 6 | 1 | 3 | 0 | 2 |
+| where it ends and the style of letters | 2 | 0 | 1 | 1 | 0 |
+
+1. **At 15 of the 34 the two readers agree on every sign both typed; the collator typed a run more.**
+   I had asked "which of the two does the ink have" where the real question is "does the run stand
+   there".  The third typing holds the whole of the collator's typing at 9 of the 15.  So at such places
+   the second reader usually typed less than is there; this is the one kind where the ink goes with the
+   first.
+2. **Letter style: the blind reader goes with the Latin typing at 5 of 8 and with the German at 1**, and
+   the reader of the argument had required the German one at all 8.  The other worker's warning was
+   right: at these places the argument's choice follows who typed, or what the surrounding text calls
+   the letters, not the ink.  The blind reader is of the second reader's make, so a shared habit is not
+   excluded; on the controls it typed German where both had German and Latin where both had Latin.
+3. Signs (11 places): the first 3, the second 1.  No support for the first here either.
+4. Over all 119 places of the notebook where two typed formulas differed: **46 only in where the formula
+   ends, 30 only in letter style, 4 in both, 39 in signs.**  Two thirds of the "second reader typed
+   otherwise" of this notebook is not a doubt about a sign, and the edition prints all of it as one kind
+   of doubt.
+
+*What it means for the stages.*  H93 stands: with a clean text and a real sign at stake the argument
+chooses rightly.  H92's list does not carry over to the ink of the 1927 notebook: its 63 to 1 is mostly
+places where the collator typed more (the argument "requires" the longer formula, and the run is often
+there), or typed the German letter (not borne out).  **No doubt is to be lifted on H92's word; the
+argument stays a way to rank.**  The exact comparison of whole formulas is the wrong instrument for long
+formulas: it reports a doubt where two readers agree on every sign they both typed, and it makes a third
+reader fail for drawing the ends elsewhere.
+
+*Done by the rule.*  The mark comes off where the third typing is the printed formula: 10 places (rule 3
+applies to one of them and is met).  `third.py outcome`, then `rebuild_edition.sh`: 35 places entered,
+10 cleared; **9 doubt marks gone from the running text on 8 pages** (the tenth formula keeps its mark:
+the collator's own certainty is below 80, which I had not thought of; left so).  Checked by program: the
+running text of the 21 changed pages and `text.md` are the same as before but for doubt marks on
+formulas; `pages.json` counts 83 doubtful formulas after two readings where it counted 93; places where
+two typed formulas differ and nothing settled it: 119 to 109 (long 80 to 70).  English: carried over by
+program on 13 pages (16 doubts taken off since the packet, 9 of them now).  Record with every place:
+`annotations/ms1927/third_h94/` (the other worker can join their frozen predictions to `places.tsv`;
+answers sha256 f57114b4dce5d251 and a96c6c61275bc9a6).
+
+*Departures.*  Cost 26 per cent over the statement.  `third.py kinds` after the first sums.  The file
+name of `publish` and the wiring into the build, written while the first sitting read.
+
+*Next, not registered.*  (a) Without a reader: compare two typings sign by sign with free ends and with
+letter style apart, in `formula_check`, and print the three kinds of doubt as what they are (a run one
+reader has more; a letter's style; a sign).  Count first what it changes on the keyed pages of 1929/30.
+(b) The 30 style places: one blind reader of the collator's make with matched examples of both styles
+from the same page, as the other worker proposed; small.  (c) The 39 sign places are where a third
+reading and the argument are worth their cost.

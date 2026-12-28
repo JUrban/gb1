@@ -81,7 +81,10 @@
    "file": "p031.md",
    "batch": "b02",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "ec28c9ccc94eaee3ab0186055a5f5bc6aa0297e128b4882799b8c272d1a3e0f2"
+   "german_sha256": "a2c551474d4f4307d66a65e6b3431ff0b5138c0eac91445fe07b33a19148704a",
+   "translated_german_sha256": "ec28c9ccc94eaee3ab0186055a5f5bc6aa0297e128b4882799b8c272d1a3e0f2",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p032": {
    "file": "p032.md",
@@ -185,7 +188,10 @@
    "file": "p050.md",
    "batch": "b03",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "22871083d2ebd36ba69fe9c15f10a7afea76302356c08d5c1299e73a9c4aa598"
+   "german_sha256": "806e4e5d27c268eadae30796d172ebdfba2c4494607637377165ceb7c49e640f",
+   "translated_german_sha256": "22871083d2ebd36ba69fe9c15f10a7afea76302356c08d5c1299e73a9c4aa598",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p051": {
    "file": "p051.md",
@@ -366,7 +372,10 @@
    "file": "p075.md",
    "batch": "b04",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "b0260e7b933f5f7044034dab501372c22c7db7ab45af7c59cb169ce8fc882d6b"
+   "german_sha256": "540af9fae4f3fb2f7b438cc7b55647123d4fb2a7c39839c38e07a5fad2df45aa",
+   "translated_german_sha256": "b0260e7b933f5f7044034dab501372c22c7db7ab45af7c59cb169ce8fc882d6b",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p112": {
    "file": "p112.md",
@@ -390,7 +399,10 @@
    "file": "p078.md",
    "batch": "b04",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "2a4e0d533b73d156727588394a2b52d358235a5ec87838417a0ab7c692ac6692"
+   "german_sha256": "5dc4c93952bc2195fc4e8f75a2cb7ee14b40881ebb3af9f3a8cb9eba95b62824",
+   "translated_german_sha256": "2a4e0d533b73d156727588394a2b52d358235a5ec87838417a0ab7c692ac6692",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p079": {
    "file": "p079.md",
@@ -441,7 +453,10 @@
    "file": "p085.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "a4791f5644e0af3ece46e40c230439de6324ac8e6c322c70b5ce9c75635a9452"
+   "german_sha256": "f0c7745483e46b716565b381b6977979083562a304b831493aed94c2236f1695",
+   "translated_german_sha256": "a4791f5644e0af3ece46e40c230439de6324ac8e6c322c70b5ce9c75635a9452",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p086": {
    "file": "p086.md",
@@ -507,7 +522,10 @@
    "file": "p095.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "c936c64aba6184fc617ddf0c1e86ae9b648492b6480f2ecad6ff4af8c14676e0"
+   "german_sha256": "f1a08f585ce5d2a7366d3d6ac87cda09d39d96928396cfaaee4b4a559ccc8f6c",
+   "translated_german_sha256": "c936c64aba6184fc617ddf0c1e86ae9b648492b6480f2ecad6ff4af8c14676e0",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 2
   },
   "p096": {
    "file": "p096.md",
@@ -519,7 +537,10 @@
    "file": "p116.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "9cec3c9c9bc3da77348afc64ab066c7ba327fb4b201a20993f8b7022fa87bb4c"
+   "german_sha256": "65684b9f4a79db9776110a91218c43eb7d868a9496f556785a30d65e24d43cc9",
+   "translated_german_sha256": "9cec3c9c9bc3da77348afc64ab066c7ba327fb4b201a20993f8b7022fa87bb4c",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p097": {
    "file": "p097.md",
@@ -531,7 +552,10 @@
    "file": "p098.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "28ece8aa4ca76afd3459df0a1bca1b66182488363f3f2d39b42330520f57911f"
+   "german_sha256": "c8296a98f21bead01903e66794a0508005b99ab28918b00a3beb316ad95bed25",
+   "translated_german_sha256": "28ece8aa4ca76afd3459df0a1bca1b66182488363f3f2d39b42330520f57911f",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p099": {
    "file": "p099.md",

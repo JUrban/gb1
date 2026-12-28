@@ -93,3 +93,18 @@ def test_the_page_says_what_a_third_typing_did():
     assert "1 at the place" not in page and "the mark taken off at 1" in page and "| l01 |" in page and "printed plain" in page and "| doubtful |" in page and "9 of 12" in page
     before = "\n".join(C.second_reading_section(dict(tokens=toks, second_formula_reading=dict(by="a second reader"))))
     assert "the other 2 are printed as doubtful in the running text, and the second reading is given here." in before
+
+
+def test_two_typings_that_differ_only_in_where_the_formula_ends():
+    import arbiter as AR
+    n = AR.norm
+    assert T.fit(n("$A \\to B$"), n("$(x) A \\to B \\lor C$")) == 0 and T.fit(n("$A \\to B$"), n("$A \\to C$")) == 1 and T.fit(n("$A$"), n("$A$")) == 0
+    assert T.kind_of("$A \\to B \\lor C$", "$A \\to B$") == "only where the formula ends: the first has more"
+    assert T.kind_of("$A \\to B$", "$A \\to B \\lor C$") == "only where the formula ends: the second has more"
+    assert T.kind_of("$\\mathfrak{A} \\to B$", "$A \\to B$") == "the style of letters only"
+    assert T.kind_of("$\\mathfrak{A} \\to B \\lor C$", "$A \\to B$") == "where it ends and the style of letters"
+    assert T.kind_of("$A \\to B$", "$A \\to C$") == "signs, the two as long within one sign"
+    assert T.kind_of("$A \\to B \\lor C \\lor D$", "$A \\& C$") == "signs, and one is longer"
+    assert T.third_says("$A \\to B \\lor C$", "$A \\to B$", "$(x) A \\to B \\lor C$", "another") == "other ends, no sign changed against the first and the second"
+    assert T.third_says("$A \\to B$", "$A \\to C$", "$A \\to D \\to D$", "another").startswith("signs changed against both")
+    assert T.third_says("$A \\to B$", "$A \\to C$", "$A \\to B$", "first") == "the first, sign for sign"

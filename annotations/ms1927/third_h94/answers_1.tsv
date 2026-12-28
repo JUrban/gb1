@@ -1,0 +1,24 @@
+p031_l05_f1	$111 \dots 1$	92	(960-1310, 675) three strokes, dots, stroke
+p043_l10_f1	$\frac{df(x,y)}{dt} = \frac{\partial f}{\partial x} \frac{dx}{dt} + \frac{\partial f}{\partial y} \frac{dy}{dt}$	90	(470-1260, 1360) partial signs; comma after the formula left out
+p050_l10_f1	$\dots \overline{R(x,y)}$	65	(755-1175, 1290) two dashes and a dot typed as dots; long line taken as bar over the lower R(x,y), could be a line under the row above; R could be German
+p059_l22_f1	$\underline{a = b \cdot q + r} = < b \cdot q + q, \underline{r < q}$	35	(345-1355, 2560) extent doubtful: the lines above may belong; small low = before <; struck q.b< on line above not typed
+p060_l10_f1	$\leq (2^{(2^{k+1})})$	50	(1420-1700, 1240) struck first attempt left out; k+1 read as raised over the inner 2, could be 2k+1
+p078_l18_f1	$\to Bb \quad \to ((a) Aa \& Bb)$	75	(905-2250, 1940) brace between the columns (from the line above) left out; A, B Latin
+p079_l08_f1	$\overline{(Ea)} \overline{A} a \to (a) A a \quad \overline{A} b \to \overline{(a)} A a$	68	(275-2140, 840) separating slash omitted; line above with shorthand not included; bar over A b may reach b
+p079_l24_f1	$\overline{(a)} \overline{\mathfrak{A}} a$	80	(735-975, 2800) brown spot between (a) and A not typed
+p085_l19_f1	$Ab \to A0 \lor (Ea)(\overline{A}a \& Aa')$	87	(380-1420, 2460) 0 could be letter O
+p085_l21_f1	$\{ Ab \to A \varepsilon_a Aa \quad \varepsilon_a Aa = b' \to \overline{A} b \}$	72	(270-1140, 2740) two lines inside braces; dot by the second A ignored
+p094_l09_f2	$\mathfrak{B}a \quad \underline{\mathfrak{B}a \to (\mathfrak{A}a \to \mathfrak{A}a \& \mathfrak{B}a)} \quad \mathfrak{A}a \to \mathfrak{A}a \& \mathfrak{B}a$	50	(620-1500, 1150) small Ba written above taken as first premise; struck sign before conclusion omitted; hook over first Ba and brace with colon at left omitted; B could be C
+p095_l20_f1	$\mathfrak{B} \to \mathfrak{C}a$	72	(730-1000, 2420) struck start omitted; B and C forms close
+p096_l18_f1	$\mathfrak{A}(a,n) \& A(a,n) \to (Ac,n \to A(c,n))$	60	(390-1500, 1870) first A seems German, the others Latin; A after ( is blotted or overwritten
+p098_l09_f1	$(\overline{A} \varepsilon_a Aa \to \overline{A} b \quad \overline{A} \varepsilon_a Aa \to \varepsilon_a Aa = 0$	65	(465-2180, 900) large opening bracket at left, no closing one; 0 could be O
+p098_l11_f1	$(a)(Aa \rightleftarrows Ba)! \quad \to \overline{B} \varepsilon_a (Ba) \quad \to \varepsilon_a Ba = 0$	35	(390-2180, 1050) boxed note at left included (its leading abbreviation NB not typed); extent doubtful
+p098_l16_f1	$B \varepsilon_a (Aa) \to \varepsilon_a (Ba) \leqq \varepsilon_a (Aa) \quad \overline{B} \varepsilon_a (Aa) \to \varepsilon_a Aa = \varepsilon_a Ba$	72	(310-2180, 1450) order sign with double lower bar; upper right line taken as belonging to the row above
+p099_l20_f3	$\mathfrak{A} z_1^{*}$	50	(1840-1990, 2510) A without crossbar, could be Latin A or small a; shorthand around it excluded
+p099_l22_f3	$\delta(z_0 z_1) = 0$	72	(1530-2000, 2760) delta could be d; no comma seen between z_0 and z_1
+p100_l20_f1	$\& (Ea)(h(a) = 0 \& f(a,a) = 1)$	85	(850-1760, 2320) struck lines above and below omitted
+p101_l27_f1	$g_{f,n}(0) = f(0) \quad g_{f,n}(n') = b(f(n),n) = b(g_{f,n}(n),n)$	80	(230-2010, 2820) subscript comma; n could be u
+p112_l21_f1	$A \to (B \to A)$	88	(310-945, 2460) long line above taken as belonging to the row above
+p115_l04_f1	$\delta(a') = a$	65	(1110-1365, 630) delta could be d
+p116_l06_f2	$d(a,b)' = \delta d(a,b) . d(a,0) = a$	72	(1250-2030, 690) large enclosing curve and final comma omitted; dot between the equations
+p117_l20_f1	$\underline{(a)(Eb) \mathfrak{A} a,b \to (a) \mathfrak{A} a, \varepsilon_b (\mathfrak{A} a,b)}$	68	(310-1500, 2190) blotted small letter under (Eb) omitted; line above and brace at right not included
