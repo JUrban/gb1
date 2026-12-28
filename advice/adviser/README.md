@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H88 replay](98-edge-replay/README.md) · All 14 marked edges found in 32 flags. Both crossing scores put the same 12 edges first. Ten show useful writing.
+
 [Qwen check on real ending disputes](97-ending-check/README.md) · Study 93's 69 disagreements plus four earlier examples. Compare the two word orders with and without the ink, allowing abstention.
 
 [Local Qwen on study 91](92-qwen-endings/README.md#local-result-on-28-december) · With the real continuation Qwen gets 44/63 endings against 38 with unrelated text. Installing its full-context guesses fixes none and breaks nine A1 words and five Opus words.

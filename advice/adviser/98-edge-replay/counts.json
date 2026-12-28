@@ -1,0 +1,109 @@
+{
+  "all_ends": {
+    "earlier": {
+      "labels": {
+        "folio": 1,
+        "none": 4,
+        "text": 14,
+        "tip": 9,
+        "unsure": 1
+      },
+      "total": 29
+    },
+    "earlier_only": {
+      "labels": {},
+      "total": 0
+    },
+    "edges": 238,
+    "h88": {
+      "labels": {
+        "folio": 3,
+        "none": 4,
+        "text": 14,
+        "tip": 10,
+        "unsure": 1
+      },
+      "total": 32
+    },
+    "h88_only": {
+      "labels": {
+        "folio": 2,
+        "tip": 1
+      },
+      "total": 3
+    },
+    "last_text_including_ties": [
+      21,
+      21
+    ],
+    "text": 14,
+    "top12_overlap": 12,
+    "top12_text": [
+      10,
+      10
+    ],
+    "whole_only": {
+      "labels": {
+        "folio": 3,
+        "none": 19,
+        "tip": 2
+      },
+      "total": 24
+    }
+  },
+  "pages": 119,
+  "passes": true,
+  "scanned": 476,
+  "without_pilot": {
+    "earlier": {
+      "labels": {
+        "folio": 1,
+        "none": 4,
+        "text": 13,
+        "tip": 9,
+        "unsure": 1
+      },
+      "total": 28
+    },
+    "earlier_only": {
+      "labels": {},
+      "total": 0
+    },
+    "edges": 236,
+    "h88": {
+      "labels": {
+        "folio": 3,
+        "none": 4,
+        "text": 13,
+        "tip": 10,
+        "unsure": 1
+      },
+      "total": 31
+    },
+    "h88_only": {
+      "labels": {
+        "folio": 2,
+        "tip": 1
+      },
+      "total": 3
+    },
+    "last_text_including_ties": [
+      20,
+      20
+    ],
+    "text": 13,
+    "top12_overlap": 12,
+    "top12_text": [
+      10,
+      10
+    ],
+    "whole_only": {
+      "labels": {
+        "folio": 2,
+        "none": 19,
+        "tip": 2
+      },
+      "total": 23
+    }
+  }
+}
