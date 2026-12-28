@@ -1,0 +1,664 @@
+{
+  "27": {
+    "addressed_stops": [
+      0,
+      0
+    ],
+    "budgets": {
+      "after1": [
+        6365,
+        28811,
+        297712
+      ],
+      "after5": [
+        6365,
+        29745,
+        320000
+      ],
+      "before1": [
+        6342,
+        28699,
+        297361
+      ],
+      "before5": [
+        6342,
+        29664,
+        321080
+      ],
+      "both1": [
+        6614,
+        29928,
+        308857
+      ],
+      "both5": [
+        6614,
+        30897,
+        331857
+      ],
+      "near": [
+        6840,
+        26017,
+        237196
+      ],
+      "shift": [
+        6342,
+        25562,
+        236208
+      ],
+      "short1": [
+        6304,
+        28375,
+        289692
+      ],
+      "wide1": [
+        6797,
+        30754,
+        321531
+      ],
+      "wide5": [
+        6797,
+        32263,
+        356040
+      ]
+    },
+    "eligible": {
+      "all": {
+        "common": 950,
+        "nowhere": 1065,
+        "rare": 1452,
+        "total": 3467
+      },
+      "new_stem": {
+        "common": 808,
+        "nowhere": 970,
+        "rare": 1299,
+        "total": 3077
+      }
+    },
+    "input_rows": 1816,
+    "pages": 74,
+    "panels": {
+      "all": {
+        "n": 1452,
+        "pages": 74,
+        "paired8": {
+          "before5-before1": {
+            "both": 93,
+            "left_only": 105,
+            "neither": 1189,
+            "page_bootstrap_pp": [
+              1.0,
+              4.54
+            ],
+            "pages_win_tie_loss": [
+              32,
+              25,
+              17
+            ],
+            "right_only": 65
+          },
+          "before5-shift": {
+            "both": 30,
+            "left_only": 168,
+            "neither": 1165,
+            "page_bootstrap_pp": [
+              3.06,
+              7.71
+            ],
+            "pages_win_tie_loss": [
+              36,
+              26,
+              12
+            ],
+            "right_only": 89
+          },
+          "wide5-before5": {
+            "both": 126,
+            "left_only": 111,
+            "neither": 1143,
+            "page_bootstrap_pp": [
+              0.77,
+              4.52
+            ],
+            "pages_win_tie_loss": [
+              36,
+              26,
+              12
+            ],
+            "right_only": 72
+          },
+          "wide5-wide1": {
+            "both": 109,
+            "left_only": 128,
+            "neither": 1130,
+            "page_bootstrap_pp": [
+              1.14,
+              4.8
+            ],
+            "pages_win_tie_loss": [
+              34,
+              21,
+              19
+            ],
+            "right_only": 85
+          }
+        },
+        "rows": 855,
+        "types": 532,
+        "visible_at_1_3_8_page_at_8": {
+          "after1": [
+            30,
+            80,
+            178,
+            495
+          ],
+          "after5": [
+            41,
+            98,
+            195,
+            519
+          ],
+          "before1": [
+            21,
+            69,
+            158,
+            475
+          ],
+          "before5": [
+            30,
+            89,
+            198,
+            507
+          ],
+          "both1": [
+            35,
+            109,
+            207,
+            554
+          ],
+          "both5": [
+            61,
+            124,
+            229,
+            548
+          ],
+          "near": [
+            14,
+            54,
+            131,
+            439
+          ],
+          "shift": [
+            17,
+            54,
+            119,
+            507
+          ],
+          "short1": [
+            32,
+            95,
+            186,
+            483
+          ],
+          "wide1": [
+            32,
+            89,
+            194,
+            536
+          ],
+          "wide5": [
+            54,
+            128,
+            237,
+            569
+          ]
+        }
+      },
+      "new_stem": {
+        "n": 1299,
+        "pages": 74,
+        "paired8": {
+          "both": 67,
+          "left_only": 89,
+          "neither": 1082,
+          "page_bootstrap_pp": [
+            0.35,
+            3.94
+          ],
+          "pages_win_tie_loss": [
+            29,
+            26,
+            19
+          ],
+          "right_only": 61
+        },
+        "rows": 814,
+        "types": 504,
+        "visible8": {
+          "after1": 151,
+          "after5": 163,
+          "before1": 128,
+          "before5": 156,
+          "both1": 173,
+          "both5": 184,
+          "near": 122,
+          "shift": 108,
+          "short1": 155,
+          "wide1": 158,
+          "wide5": 193
+        }
+      }
+    }
+  },
+  "29": {
+    "addressed_stops": [
+      556,
+      549
+    ],
+    "budgets": {
+      "after1": [
+        5828,
+        23086,
+        152695
+      ],
+      "after5": [
+        5828,
+        23901,
+        158136
+      ],
+      "before1": [
+        5666,
+        22554,
+        150656
+      ],
+      "before5": [
+        5666,
+        23264,
+        154842
+      ],
+      "both1": [
+        6203,
+        24677,
+        164214
+      ],
+      "both5": [
+        6203,
+        25412,
+        168995
+      ],
+      "near": [
+        6624,
+        20859,
+        118239
+      ],
+      "shift": [
+        5666,
+        19257,
+        114181
+      ],
+      "short1": [
+        5339,
+        21263,
+        138908
+      ],
+      "wide1": [
+        6502,
+        25748,
+        176607
+      ],
+      "wide5": [
+        6502,
+        27362,
+        186702
+      ]
+    },
+    "eligible": {
+      "all": {
+        "common": 737,
+        "nowhere": 842,
+        "rare": 1250,
+        "total": 2829
+      },
+      "archived": {
+        "common": 228,
+        "nowhere": 306,
+        "rare": 416,
+        "total": 950
+      },
+      "final_miss": {
+        "common": 18,
+        "nowhere": 65,
+        "rare": 53,
+        "total": 136
+      },
+      "new_stem": {
+        "common": 662,
+        "nowhere": 783,
+        "rare": 1170,
+        "total": 2615
+      },
+      "optical_miss": {
+        "common": 21,
+        "nowhere": 157,
+        "rare": 116,
+        "total": 294
+      },
+      "stop": {
+        "common": 191,
+        "nowhere": 267,
+        "rare": 343,
+        "total": 801
+      }
+    },
+    "input_rows": 2497,
+    "pages": 119,
+    "panels": {
+      "all": {
+        "n": 1250,
+        "pages": 119,
+        "paired8": {
+          "before5-before1": {
+            "both": 70,
+            "left_only": 57,
+            "neither": 1076,
+            "page_bootstrap_pp": [
+              -0.61,
+              2.18
+            ],
+            "pages_win_tie_loss": [
+              30,
+              68,
+              21
+            ],
+            "right_only": 47
+          },
+          "before5-shift": {
+            "both": 10,
+            "left_only": 117,
+            "neither": 1057,
+            "page_bootstrap_pp": [
+              1.98,
+              6.3
+            ],
+            "pages_win_tie_loss": [
+              42,
+              59,
+              18
+            ],
+            "right_only": 66
+          },
+          "wide5-before5": {
+            "both": 99,
+            "left_only": 112,
+            "neither": 1011,
+            "page_bootstrap_pp": [
+              4.64,
+              8.85
+            ],
+            "pages_win_tie_loss": [
+              55,
+              53,
+              11
+            ],
+            "right_only": 28
+          },
+          "wide5-wide1": {
+            "both": 109,
+            "left_only": 102,
+            "neither": 984,
+            "page_bootstrap_pp": [
+              1.63,
+              5.83
+            ],
+            "pages_win_tie_loss": [
+              43,
+              55,
+              21
+            ],
+            "right_only": 55
+          }
+        },
+        "rows": 828,
+        "types": 430,
+        "visible_at_1_3_8_page_at_8": {
+          "after1": [
+            32,
+            71,
+            144,
+            326
+          ],
+          "after5": [
+            38,
+            90,
+            151,
+            350
+          ],
+          "before1": [
+            19,
+            53,
+            117,
+            304
+          ],
+          "before5": [
+            33,
+            63,
+            127,
+            320
+          ],
+          "both1": [
+            32,
+            61,
+            149,
+            349
+          ],
+          "both5": [
+            38,
+            81,
+            159,
+            378
+          ],
+          "near": [
+            11,
+            26,
+            84,
+            299
+          ],
+          "shift": [
+            16,
+            32,
+            76,
+            320
+          ],
+          "short1": [
+            30,
+            59,
+            131,
+            319
+          ],
+          "wide1": [
+            36,
+            74,
+            164,
+            396
+          ],
+          "wide5": [
+            54,
+            101,
+            211,
+            433
+          ]
+        }
+      },
+      "archived": {
+        "n": 416,
+        "pages": 68,
+        "paired8": {
+          "both": 21,
+          "left_only": 18,
+          "neither": 364,
+          "page_bootstrap_pp": [
+            -0.79,
+            3.08
+          ],
+          "pages_win_tie_loss": [
+            11,
+            51,
+            6
+          ],
+          "right_only": 13
+        },
+        "rows": 263,
+        "types": 283,
+        "visible8": {
+          "after1": 50,
+          "after5": 49,
+          "before1": 34,
+          "before5": 39,
+          "both1": 40,
+          "both5": 49,
+          "near": 30,
+          "shift": 21,
+          "short1": 40,
+          "wide1": 50,
+          "wide5": 64
+        }
+      },
+      "final_miss": {
+        "n": 53,
+        "pages": 32,
+        "paired8": {
+          "both": 2,
+          "left_only": 1,
+          "neither": 47,
+          "page_bootstrap_pp": [
+            -11.11,
+            3.45
+          ],
+          "pages_win_tie_loss": [
+            1,
+            28,
+            3
+          ],
+          "right_only": 3
+        },
+        "rows": 49,
+        "types": 47,
+        "visible8": {
+          "after1": 12,
+          "after5": 8,
+          "before1": 5,
+          "before5": 3,
+          "both1": 9,
+          "both5": 8,
+          "near": 3,
+          "shift": 2,
+          "short1": 9,
+          "wide1": 11,
+          "wide5": 5
+        }
+      },
+      "new_stem": {
+        "n": 1170,
+        "pages": 119,
+        "paired8": {
+          "both": 58,
+          "left_only": 46,
+          "neither": 1021,
+          "page_bootstrap_pp": [
+            -1.35,
+            1.53
+          ],
+          "pages_win_tie_loss": [
+            25,
+            69,
+            25
+          ],
+          "right_only": 45
+        },
+        "rows": 797,
+        "types": 425,
+        "visible8": {
+          "after1": 122,
+          "after5": 126,
+          "before1": 103,
+          "before5": 104,
+          "both1": 125,
+          "both5": 136,
+          "near": 78,
+          "shift": 68,
+          "short1": 110,
+          "wide1": 137,
+          "wide5": 180
+        }
+      },
+      "optical_miss": {
+        "n": 116,
+        "pages": 45,
+        "paired8": {
+          "both": 5,
+          "left_only": 2,
+          "neither": 106,
+          "page_bootstrap_pp": [
+            -4.76,
+            2.86
+          ],
+          "pages_win_tie_loss": [
+            2,
+            40,
+            3
+          ],
+          "right_only": 3
+        },
+        "rows": 100,
+        "types": 103,
+        "visible8": {
+          "after1": 16,
+          "after5": 12,
+          "before1": 8,
+          "before5": 7,
+          "both1": 10,
+          "both5": 10,
+          "near": 7,
+          "shift": 5,
+          "short1": 11,
+          "wide1": 15,
+          "wide5": 10
+        }
+      },
+      "stop": {
+        "n": 343,
+        "pages": 104,
+        "paired8": {
+          "both": 11,
+          "left_only": 18,
+          "neither": 298,
+          "page_bootstrap_pp": [
+            -2.99,
+            4.02
+          ],
+          "pages_win_tie_loss": [
+            17,
+            73,
+            14
+          ],
+          "right_only": 16
+        },
+        "rows": 220,
+        "types": 251,
+        "visible8": {
+          "after1": 42,
+          "after5": 43,
+          "before1": 27,
+          "before5": 29,
+          "both1": 37,
+          "both5": 43,
+          "near": 21,
+          "shift": 21,
+          "short1": 27,
+          "wide1": 45,
+          "wide5": 53
+        }
+      }
+    }
+  }
+}
