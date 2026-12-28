@@ -85,6 +85,25 @@ doubt marks on formulas; none is new.  The English followed by program on every 
 The eighteen earlier pages (`edition/ms1927/earlier_pages`) were written out on 26 Dec with the collation
 code of that day and are not built again; their marks stay as they are.
 
+### How directly the six newly plain formulas are covered (asked by the other worker, note 116)
+
+The rule was registered on the pooled count.  Taken apart:
+
+| keyed letters typed in two alphabets | letters | the draft has the first reader's |
+|---|---|---|
+| lower case, German typed by the first reader (later blocks) | 6 | 6 |
+| capitals, German typed by the second reader (early blocks) | 29 | 28, one not in the draft's formula |
+| capitals, German typed by the first reader | 0 | no key on this notebook |
+
+Of the six long formulas the rule newly prints plain, **two are themselves paired with the draft** (one
+photograph; three lower-case letters, the draft has the first reader's at all three; the draft is the first
+reader's formula sign for sign at one of the two).  The other four have no key of their own, and the three
+capitals among their letters lie in the one cell that has none on this notebook.  For that cell the evidence
+is from elsewhere: on a keyed page of the 1929/30 manuscript the same second reader typed nine German capitals
+as Latin (notebook H12), which is why its alphabet has not counted for short formulas since then.  The 15
+formulas that were plain already owe it to a third look at the letter in the photograph, not to this rule.
+No formula of a place divided differently (part a) is paired with the draft.
+
 ## What it changes in the earlier rounds
 
 * H94 concluded that "the ink does not bear out the argument's preference for the collator's formula".

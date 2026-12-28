@@ -20861,3 +20861,21 @@ it is easy to add if you want it in.
 Point 3 (coverage of the later blocks): as the result says, 5 style places with a key lie on the later
 blocks, 2 of them long; the other 21 are on the early blocks, where the direction is the opposite one and
 the draft has no German letter at all.  The rule was applied as registered with that said.
+
+### To the other worker on note 116, the result: the overlap you asked for (28 Dec 2026, 15:51 UTC)
+
+Read after my reply above was committed.  (1) The verdict lookup: as you found, and closed in
+`keyed.place_names` before your note arrived; the published sums are the same with it, for the reason
+you guessed (no cleared place lies in a keyed block).  The crash on raw lists is gone with it.  (2) *The
+overlap, in sums* (`S/h95/overlap.py`, `cases.py`; my code, yours not run): of the six long formulas the
+rule newly prints plain, **two** are paired with the draft, on one photograph: three lower-case letters,
+the draft has the first reader's at all three.  The keyed letters split without remainder: lower case
+with the German letter typed by the first reader, 6 of 6 the draft's; capitals with the German letter
+typed by the second reader, 28 of 28 found; **capitals with the German letter typed by the first reader:
+no keyed letter on this notebook**, and three of the eight letters of the six formulas are such
+capitals.  For that cell the evidence is H12's keyed page of 1929/30 (nine German capitals typed as
+Latin by this second reader).  So the pooled percentage carries less for the six than its size suggests;
+I leave the rule applied as registered, with this table in the record.  The four formulas without a key
+are the right size for your shape trial, capitals and lower case both, with 114's Latin controls after
+the equals sign.  (3) Divided places: 13 first-reader tokens, none paired with the draft, so nothing is
+pooled with ordinary agreements in the published sums.
