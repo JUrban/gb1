@@ -1,0 +1,132 @@
+"""Two typed formulas at one place and the argument as arbiter (scripts/ms1927/arbiter.py)."""
+import os, random, sys
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [f"{HERE}/scripts/ms1927", f"{HERE}/scripts", f"{HERE}/src", HERE]
+import arbiter as AR  # noqa: E402
+
+W = lambda text, row, k, **kw: dict(dict(text=text, struck=False, row=row, k=k, pg="P"), **kw)
+F = lambda text, row, k, second=None, cert=90, **kw: W(text, row, k, cert=cert, second=dict(text=second, same=False) if second else dict(text=text, same=True), **kw)
+
+
+def test_one_typing_for_every_candidate():
+    assert AR.signs("$ (x)\\, F( x ) \\rightarrow\\mathfrak{A} $") == ["(", "x", ")", "F", "(", "x", ")", "\\to", "\\mathfrak", "A"]
+    assert AR.show(AR.signs("$\\bar{A} \\lor  B$")) == "$\\overline A\\vee B$" == AR.show(AR.signs("$\\overline A\\vee B$"))
+    assert AR.show(AR.signs("$R(x,y)$")) == "$R(x, y)$" and AR.show(AR.signs("$\\overline{A \\& B}$")) == "$\\overline{A\\&B}$"
+    for f in ("$(x) (Ey) R(x, y)$", "$\\overline{\\mathfrak{A}} \\& \\mathfrak B$", "$a_{n+1} = a_n + 1$", "$P(x)\\, \\to\\ Q$", "$a = b \\\\ b = c$",
+              "$a \\\\ \\overline{b}$", "$\\left( a \\ne b \\right) \\Rightarrow \\varphi(1, 2)$", "$\\{a, b\\} \\le \\frak{M}$"):
+        assert AR.norm(AR.show(AR.signs(f))) == AR.norm(f)                # the scorer sees the same formula
+        assert AR.signs(AR.show(AR.signs(f))) == AR.signs(f)              # and typing it out again changes nothing
+
+
+def test_what_two_readings_did_to_each_other():
+    a, b = AR.signs("$P(x) \\to Q(y)$"), AR.signs("$P(y) \\to Q$")
+    D = AR.differences(a, b)
+    assert ("(", ("x",), ("y",)) in D and ("Q", ("(", "y", ")"), ()) in D
+    near, ends = AR.pools([(a, b), (AR.signs("$F$"), AR.signs("$F(a)$"))])
+    assert ("(", ("x",), ("y",)) in near and ("(", ("y",), ("x",)) in near and ("Q", (), ("(", "y", ")")) in near
+    assert ends == [("right", ("(", "a", ")"))]
+
+
+def test_a_wrong_formula_made_from_a_real_change():
+    rng = random.Random(3); truth = AR.signs("$(x) (P(x) \\to Q(x))$")
+    near, ends = AR.pools([(AR.signs("$R(x)$"), AR.signs("$R(y)$")), (AR.signs("$F$"), AR.signs("$F(a)$"))])
+    for _ in range(20):
+        d = AR.near_decoy(truth, near, rng)
+        assert d is not None and AR.sound(d, truth) and abs(len(d) - len(truth)) <= 3
+        e = AR.ends_decoy(truth, ends, rng)
+        assert e is not None and AR.sound(e, truth) and (e[:len(truth)] == truth or len(e) < len(truth))
+    assert AR.near_decoy(AR.signs("$a + b$"), near, rng) is None            # no real change fits: no decoy is invented
+    assert not AR.sound(AR.signs("$P(x$"), AR.signs("$P(x)$")) and not AR.sound(AR.signs("$P(x)$"), AR.signs("$P( x )$"))
+    assert not AR.sound(AR.signs("$\\overline{A$"), AR.signs("$\\overline{A}$")) and AR.sound(AR.signs("$P(y)$"), AR.signs("$P(x)$"))
+    o = AR.other_decoy(AR.signs("$P(x)$"), [AR.signs("$P(x)$"), AR.signs("$Q(y)$"), AR.signs("$(x)(Ey)(z)R(x,y,z) \\to S(x,y,z)$")], rng)
+    assert o == AR.signs("$Q(y)$")
+
+
+def page(rows=12):
+    T = []
+    for r in range(1, rows + 1):
+        T += [W(w, r, k) for k, w in enumerate("also gilt nun die formel".split(), 1)]
+        if r == 2:
+            T.append(F("$P(x) \\to Q(x)$", r, 6, second="$P(y) \\to Q(x)$"))
+        elif r == 3:
+            T.append(F("$x$", r, 6, second="$y$"))
+        elif r == 4:
+            T.append(F("$R(a)$", r, 6, second="$R(b)$", third=dict(settles=True, looks=[])))
+        else:
+            T.append(F(f"$P(x) \\to S_{r}(x)$", r, 6))
+    return T
+
+
+def test_places_and_controls():
+    lists = dict(P=dict(page=40, run="N79", tokens=page()))
+    asked = AR.asked_places(lists)
+    assert [(x["row"], x["sub"], x["ord"]) for x in asked] == [(2, "long", 1), (3, "short", 1)]         # the settled pair is not asked
+    ctl, unmet, pool = AR.control_places(lists, ["P"], asked, dict(near=1, ends=1, other=1, neither=1, third=1), random.Random(5), per_page=6)
+    assert all(c["row"] not in (2, 3) for c in ctl) and len({c["row"] for c in ctl}) == len(ctl)
+    rows = sorted(c["row"] for c in ctl)
+    assert all(b - a > 1 for a, b in zip(rows, rows[1:]))                                                 # no two controls in neighbouring rows
+    third = [c for c in ctl if c["sub"] == "third"]
+    assert len(third) == 1 and third[0]["row"] == 4 and {third[0]["A"], third[0]["B"]} == {"$R(a)$", "$R(b)$"} and third[0][third[0]["truth"]] == "$R(a)$"
+    for c in ctl:
+        if c["sub"] in ("near", "ends", "other"):
+            assert AR.norm(c[c["truth"]]) == AR.norm(c["key"]) and AR.norm(c["A"]) != AR.norm(c["B"])
+        if c["sub"] == "neither":
+            assert c["truth"] == "neither" and AR.norm(c["key"]) not in (AR.norm(c["A"]), AR.norm(c["B"]))
+
+
+def test_rows_read_in_from_another_page_are_shown():
+    T = [W("erstens", 1, 1), F("$A$", 1, 2), W("zusatz", 7, 1, pg="Q"), F("$B$", 7, 2, pg="Q"), W("zweitens", 2, 1)]
+    R = AR.rows_in_order(T, "P")
+    assert [lab for lab, idx in R] == ["l01", "+l07", "l02"] and R[1][1] == [2, 3]
+    assert AR.row_text(T, R[1][1], at={3: 9}) == "zusatz ⟦9⟧" and AR.row_text(T, R[0][1]) == "erstens $A$"
+    assert AR.ordinal(T, "P", 3) == 1 and AR.ordinal(T, "P", 1) == 1
+
+
+def test_answers_and_the_rule():
+    assert [AR.kind_of(x) for x in ("A", " b ", "`either`", "Neither.", "", "C")] == ["A", "B", "either", "neither", "no answer", "no answer"]
+    arg = lambda a: dict(opus=dict(answer=a, certainty="80", formula="-", reason=""))
+    row = dict(sub="long", first_is="B", argument=arg("A"))
+    assert AR.decide(row, ["opus"])[0] == "second reading printed, as doubtful"
+    assert AR.decide(dict(row, argument=arg("B")), ["opus"]) == ("as it was", "the argument requires the first reading; the formula stays marked as doubtful, since the two readers of the ink differ")
+    assert AR.decide(dict(row, sub="short", argument=arg("B")), ["opus"]) == ("as it was", "the argument requires the first reading")
+    assert AR.decide(dict(row, argument=arg("either")), ["opus"]) == ("as it was", "the argument does not decide")
+    assert AR.decide(dict(row, argument=arg("neither")), ["opus"]) == ("as it was", "the argument fits neither reading")
+    assert AR.decide(row, [])[0] == "as it was"                                                           # no reader counts: nothing changes
+    two = dict(sub="long", first_is="A", argument=dict(opus=dict(answer="B"), sonnet=dict(answer="A")))
+    assert AR.decide(two, ["opus", "sonnet"]) == ("as it was", "the readers of the argument differ")
+
+    class a: min_decided, share, max_forced = 15, 0.9, 2
+    v = dict(made_decided=20, made_right=18, neither_chose_one=2)
+    assert AR.counts(v, a) and not AR.counts(dict(v, made_right=17), a) and not AR.counts(dict(v, made_decided=14, made_right=14), a) and not AR.counts(dict(v, neither_chose_one=3), a)
+
+
+def test_the_outcome_in_a_token_list():
+    T = page()
+    lists = dict(P=dict(page=40, run="N79", tokens=T)); asked = AR.asked_places(lists)
+    for x, d in zip(asked, ("second reading printed, as doubtful", "second reading printed, as doubtful")):
+        x["decision"] = d
+    out, done = AR.apply_outcome(T, "P", asked)
+    assert done == ["p040_l02_f1", "p040_l03_f1"]
+    long_, short = [t for t in out if t["row"] == 2][-1], [t for t in out if t["row"] == 3][-1]
+    assert long_["text"] == "$P(y) \\to Q(x)$" and long_["arbiter"]["was"] == "$P(x) \\to Q(x)$" and long_["cert"] == 90
+    assert short["text"] == "$y$" and short["cert"] == 70 and T[11]["text"] == "$P(x) \\to Q(x)$"        # the list given is not changed
+    again, done2 = AR.apply_outcome(out, "P", asked)
+    assert done2 == [] and again == out                                                                   # the first reading no longer stands there: nothing is done twice
+    asked[0]["decision"] = "as it was"
+    assert AR.apply_outcome(T, "P", asked)[1] == ["p040_l03_f1"]
+    import marks_argument as MA
+    assert MA.piece(long_) == "[$P(y) \\to Q(x)$ ?]" and MA.piece(short) == "[$y$ ?]"                      # both are printed as doubtful
+
+
+def test_the_section_of_a_page():
+    rd = dict(opus=dict(made_decided=20, made_controls=28, made_right=19, neither_chose_one=1, neither_controls=6))
+    A = dict(arbiter=dict(by=AR.BY, readers=rd, counting=["opus"], places=[
+        dict(name="p040_l02_f1", row=2, pg="P", ord=1, sub="long", first="$P(x)$", second="$P(y)$", first_is="B", found=True, decision="second reading printed, as doubtful", why="w1",
+             argument=dict(opus=dict(answer="A", certainty="85", formula="-"))),
+        dict(name="p040_l03_f1", row=3, pg="P", ord=1, sub="short", first="$x$", second="$y$", first_is="A", found=False, decision="as it was", why="w2",
+             argument=dict(opus=dict(answer="neither", certainty="60", formula="$z$")))]))
+    S = AR.arbiter_section(A)
+    assert S[0].startswith("## Formulas that two readers typed differently") and "2 places, the second reading printed at 1" in S[2] and "the true one at 19" in S[2]
+    assert "| l02 | $P(x)$ | $P(y)$ | second (85) | second | w1 |" in S and "| l03 | $x$ | $y$ | neither (60): $z$ | first | w2 |" in S
+    assert AR.arbiter_section({}) == []

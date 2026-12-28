@@ -20090,3 +20090,103 @@ argument misses nothing: is there non-shorthand ink at the place at all.  Stage 
 *Owed from this morning.*  The published outcome files of H84 (1929/30) were not written again under the
 corrected same-place rule: no decision changes, only the reason at page 67 row 1.
 Tests: 399 of 399.  Supplied files: 299 unchanged.
+
+## H92 registered: two typed formulas at one place, and the argument as arbiter; 127 places of the 1927 notebook (28 Dec 2026, 10:59 UTC)
+
+*The user's word.*  My status report ended with the question whether to run "that arbiter round on the 87
+doubtful formulas of the 1927 notebook, with one Opus reader, text only, at about 120,000 tokens".  The
+answer was "ok, you should pull and continue working; you can use only 1 sonnet/opus subagents now".  I
+read it as a yes, with one agent at a time as before.
+
+*What the pull brought (the other worker's notes 100 to 110, read; none of their code run).*
+* 100: the reader of H91 did not copy (20 of 28 formulas restored; copying the nearest formula restores
+  2).  But my eight places "between words" could be told from the formulas taken out by a plain rule on
+  the row (96 % balanced accuracy), and only one of the reader's ten `nothing` answers at real marks
+  looks like those controls.  **So the eight `nothing` controls of H91 measured little.**  Accepted.  The
+  two marks taken out rest on three readers saying nothing, not on those controls; they stay, and the
+  eight open marks answered `nothing` stay open, as the other worker asks.
+* 101: a packet with matched empty places is ready on their side (they are running it with a local
+  model, note 110).  102, 103: at five of the eight open marks both readers of the ink typed signs at
+  compatible places; at one of the three disputes both point to a stroke that the line cutter gave to
+  the neighbouring strip.  104: two of the three disputes are a pair of brackets around a last letter;
+  all four wrong formulas of the argument reader on controls differ from the key by one run at the right
+  end (three shorter).  105 to 109: detectors for a bracket beside a letter; "keep both disputes open".
+  Kept open.  Their advice for the next look at the ink (first ask who owns the ink, mark both ends of a
+  stroke before showing candidates, record the literal reading and what the mathematics would expand it
+  to apart) is noted for the round on those eleven marks, which is not this round.
+* A flaw of my own that their notes made me look for: the pages of H91 left out the rows that the
+  writer's mark reads in from another page (540 such tokens in the notebook's lists).  The reader of H91
+  did not have them.  This round shows them (labelled `+l07`).
+
+*What is asked.*  Where the collator and the second formula reader typed different formulas at one place,
+each formula has one reader of the ink behind it, and the edition prints the collator's: marked as
+doubtful if it has four or more signs (87 places with a second formula typed, no third look), silently if
+it is shorter (40 places).  These 127 places on 37 pages go before a reader who has the typed pages and no
+picture, with the two formulas as `A` and `B` in an order drawn at random (the first reading is `A` at
+64), both typed out by a program in one uniform typing so that typing habits do not say whose a formula
+is.  Answers: `A`, `B`, `either` (the argument does not decide, or the two differ only in the way of
+writing), `neither` (it rules out both; then the formula it requires).  "The mathematics may choose
+between readings that the ink allows": this is that choice, and nothing more.  The 13 doubtful formulas
+where the second reader typed nothing are not asked.
+
+*Baseline printed before any rule (the lesson of H90).*  `collate.formulas` on the held-back blocks: the
+key of the 15 blocks has 60 formulas; the reading has 573 on their 31 pages, of which 83 lie inside
+stretches the key's words are found in.  Of the 37 long places asked on those pages, **none** has a
+formula of the transcription for a partner, whichever candidate stands.  The transcription cannot judge
+this round.  What the round can show therefore rests on hidden controls alone.
+
+*Hidden controls (40), built on the other worker's lesson that a control must look like the work.*
+Formulas the collator typed with certainty 80 or more and the second reader typed alike (at 1929/30, 79
+of 80 such formulas held), shown beside a wrong one:
+* near (12): the true formula with one real change put in, sometimes two: a run of up to three signs that
+  one reader typed for another reader's run, taken from the 332 such changes in the real pairs (the
+  places asked and the 45 a third look settled), applied where the same run stands in the true formula;
+* ends (8): a run at one end less, or a run that a real reading had more at that end;
+* other (8): another formula of the same page, of a like length;
+* neither (6): both candidates are wrong ones, the true formula is not offered;
+* third (6): real pairs whose letter a third look at the ink settled; counted apart, not in the rule.
+At most two a page, not in rows with a place asked, a mark, struck text or an unread outline.  21 lie on
+pages of held-back blocks.  How like the work they are, printed by the builder: signs that differ, asked
+49 / 33 / 45 (one, two or three, four and more), controls 15 / 13 / 12; longer candidate of one to three,
+four to nine, ten and more signs, asked 31 / 27 / 69, controls 10 / 14 / 16.  Typed-out candidates keep
+their signs as the scorer counts them at all 254 candidates and all 1,320 typed formulas (asserted).
+
+*Packet.*  `scripts/ms1927/arbiter.py packet data/ms1927/arbiter/lists DEST` (seed 92; the lists are the
+current edition's, rebuilt this morning with 0 files differing).  167 places; 13,120 words; two sittings
+of the same model and brief, one after the other, pages in order: 22 pages with 85 places (19 controls),
+15 pages with 82 places (21 controls).  Two dry builds are byte for byte the same.  The reader is told that
+some places are known to us; not which, not how many, not that there are sittings.
+
+*Rule, fixed now.*
+1. The reader (both sittings together) counts if it chose `A` or `B` at 15 or more of the 28 made
+   controls (near, ends, other), chose the true formula at 90 % or more of those, and took one of the two
+   wrong formulas at no more than 2 of the 6 `neither` controls.  Otherwise the round is a list and the
+   edition does not change.
+2. If it counts: where it requires the second reading, the second reading is printed, as doubtful (a short
+   formula gets the mark too).  Where it requires the first, where it says `either` or `neither`, the
+   text stays as it was.  **No doubt mark is lifted by this round**: each reading has one reader of the
+   ink, and the argument ranks them.  Every answer is listed in the page file.
+3. Evaluator beside it, sums over the held-back blocks: no formula that agreed with the transcription
+   symbol for symbol may be lost; if one is, nothing is applied.  (By the baseline this gate is nearly
+   empty; it stays as a guard against a shift of the stretches.)
+4. I see controls row by row only on pages outside held-back blocks, and no asked place, no candidate of
+   one and no answer to one: counts only.
+
+*Expectation.*  Chooses at 16 to 22 of the 28 made controls, right at 90 % or more of those; `either` more
+often at the ends kind than at the others (the brief says a written-out argument is a way of writing);
+takes a wrong formula at 1 or 2 of the 6 `neither` controls; agrees with the third look at 4 or more of
+the 6.  At the places asked: the first reading at 35 to 50, the second at 15 to 30, `either` at 35 to
+55, `neither` at 8 to 20.  The first reading more often than the second (on logic formulas the second
+reader's model typed 57 of 76 right against 67).  If the second is chosen as often as the first, the
+collator's formulas are no better than the second reader's where they differ, which would speak for
+printing the argument's choice in every such case from the start.
+
+*What it cannot show.*  That a chosen formula is what the ink has: no key reaches these places, and the
+controls' "true" formula is two readers' agreement.  A made-up wrong formula may be easier to rule out
+than a reader's real slip, even when it is cut from real slips.  One reader, one model.
+
+*Cost, stated before.*  About 130,000 tokens for the two sittings (I said about 120,000 for 87 places; the
+40 short places share the same pages and are added).  The English of pages whose German changes follows
+by program where the formula can be placed without doubt (`english.py`), otherwise the page is translated
+anew, about 15,000 to 40,000 tokens a page; I expect that for a few pages at most and will say what it
+came to.
