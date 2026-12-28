@@ -1,0 +1,40 @@
+{
+ "known": {
+  "latin name": [
+   6,
+   5,
+   1
+  ],
+  "latin single": [
+   5,
+   5,
+   0
+  ],
+  "german single": [
+   6,
+   6,
+   0
+  ]
+ },
+ "repeats": [
+  2,
+  2
+ ],
+ "asked": {
+  "items": 6,
+  "latin": 0,
+  "german": 5,
+  "cannot tell": 1,
+  "no answer": 0
+ },
+ "asked_80_or_more": {
+  "german": 1
+ },
+ "groups": 3,
+ "groups_holding_both_known_scripts": 1,
+ "gate_met": true,
+ "decision": "german",
+ "why": "the capital is German at 5 of 6 formulas",
+ "answers": 25,
+ "of": 25
+}

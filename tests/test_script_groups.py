@@ -41,3 +41,12 @@ def test_the_gate_and_the_rule():
     ans[10] = A("latin"); ans[9] = A("latin"); S = SG.judge(items, ans, gate); assert not S["gate_met"]   # the known German capital called Latin
     ans[9] = A("german", g="g2"); ans.update({k: A("german", 90, "g2") for k in range(1, 7)}); ans[10] = A("german", g="g2")
     assert SG.decide(SG.judge(items, ans, gate))[0] == "german"
+
+
+def test_answer_lines_with_or_without_the_word_item(tmp=None):
+    import tempfile
+    d = tempfile.mkdtemp(); f = os.path.join(d, "answers.tsv")
+    open(f, "w", encoding="utf-8").write("item\tanswer\tcertainty\tgroup\tnote\nitem01\tLatin\t90\tg1\tround top\n7\tgerman\t72\tg2\thook\nitem 12\tcannot tell\t30\tg3\t-\n")
+    A = SG.read_answers(f)
+    assert sorted(A) == [1, 7, 12] and A[1]["answer"] == "latin" and A[7]["certainty"] == 72 and A[12]["group"] == "g3"      # the header line is no answer
+

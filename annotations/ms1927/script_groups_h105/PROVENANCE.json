@@ -1,0 +1,64 @@
+{
+ "registered_and_reported": "H105",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "e3542a47",
+ "harness": "Claude Code sub-agent, one folder, pictures and three text files, no network; one sitting",
+ "reader": {
+  "model": "claude-opus-5-6",
+  "tokens": 94075,
+  "tool_calls": 43
+ },
+ "tokens_stated_before_the_round": "about 115,000",
+ "pictures": {
+  "items": 26,
+  "examples": 4,
+  "megapixels": 30.5,
+  "enlarged": 1.5,
+  "kept": "on the host only (data/ms1927/script_groups/h105); no picture is in Git"
+ },
+ "pipeline": "token lists of the edition as before H99 (data/ms1927/arbiter_ink/lists_h103) -> scripts/ms1927/script_groups.py packet --seed 105 --german-singles 6 -> one reader: groups by shape first, then four labelled examples, then a script for every item -> script_groups.py score, publish",
+ "gate": {
+  "latin name": [
+   5,
+   6
+  ],
+  "latin single": [
+   5,
+   5
+  ],
+  "german single": [
+   6,
+   6
+  ],
+  "repeats": [
+   2,
+   2
+  ],
+  "met": true
+ },
+ "asked": {
+  "items": 6,
+  "latin": 0,
+  "german": 5,
+  "cannot tell": 1,
+  "no answer": 0
+ },
+ "asked_with_certainty_80_or_more": {
+  "german": 1
+ },
+ "decision_by_the_registered_rule": "the rows stay as they are (rule 3)",
+ "unasked_observation": "a third group, capitals corrected by overwriting: 4 of the asked and both repeats, no known item",
+ "order_of_work_checked": "from the tool log: all 26 item pictures opened before groups.tsv was written; the examples first touched after it",
+ "departures": [
+  "the parser of the answer file now takes `item07` as well as `7` (the program had read no line); no judgement changed",
+  "the reader's closing message named items and what it saw there, against the brief; the host also printed one line of groups.tsv while looking for the parser's fault: declared in the notebook"
+ ],
+ "files": {
+  "TASK.md": "488d25a4f6a6691c8605fb76756dc639c3d619a2caa1e8fd38da6804b26a028f",
+  "answers.tsv": "427ddade41ea96e22c54ba8bf10ac3bfb9589624c446d8e3f7e3e4bd1628efd2",
+  "examples.md": "517f32aec5598934ba53ee432c0b58b1af0f14d39f1934fc87be3b4b75e1bda0",
+  "groups.tsv": "a6d331237c6689dadaff45f92d913c5ce1e6a0b59b0e33beec20aa282810c668",
+  "items.tsv": "faad8f8eb7693e4c1b47ca4e4e4cb39247f2976a2b97dfd14c7a866e52b8de6d",
+  "score.json": "f23107b695d2e861e501c23a2093b927080c1c0ca1337c158254f26c68b8359d"
+ }
+}

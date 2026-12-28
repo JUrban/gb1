@@ -218,9 +218,10 @@ def read_answers(path):
     if not os.path.exists(path):
         return out
     for r in csv.reader(open(path, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
-        if r and r[0].strip().isdigit():
+        num = "".join(c for c in r[0] if c.isdigit()) if r else ""            # `7`, `07` or `item07`
+        if num and r[0].strip().lower().replace("item", "").strip(" _").isdigit():
             r = [c.strip() for c in r] + [""] * 5
-            out[int(r[0])] = dict(answer=r[1].lower(), certainty=int(r[2]) if r[2].isdigit() else 0, group=r[3], note=r[4])
+            out[int(num)] = dict(answer=r[1].lower(), certainty=int(r[2]) if r[2].isdigit() else 0, group=r[3], note=r[4])
     return out
 
 

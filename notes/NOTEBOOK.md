@@ -22012,3 +22012,72 @@ not make (ink that is there and belongs to something else), by a reader who is n
 and says so.  Nothing in it touches H105.  For their comparison: H103 (pushed) has the other make's
 answer at 17 of H100's places, 16 the same; and H100 held two longer readings back as doubles, which
 their "printed twice" check should find again.
+
+## H105 result: shown no typing, the reader puts the six formulas with the German capital, and at four of them finds the capital written over an earlier Latin one (28 Dec 2026, 23:49 UTC)
+
+*Run as registered.*  The packet built from the registered command is the dry build file for file; one
+Opus sitting; the packet's files unchanged afterwards; answers and groups frozen by hash.  Tool log: 43
+calls, no path outside the folder; 94,075 tokens (stated: about 115,000).  From the log's order of calls:
+all 26 item pictures were opened before `groups.tsv` was written, and the examples were first touched
+after it.
+*Departures.*  (1) The answer file names items `item07` where my parser expected a number; the parser now
+takes both (test added).  No judgement changed; before the repair the program had read no line at all.
+(2) **Two exposures.**  The reader's closing message, against the brief, named seven items by number and
+said what it had seen there (below); and while finding out why the parser read nothing I printed one line
+of `groups.tsv`, the shape note of one such item.  Some of these items are asked formulas on a page inside
+a held-back block, which I meant to see by counts.  What I learned is a property of the ink at one capital
+letter, from our own reader, whose answers are published with the round; no word or formula of the draft.
+I make no rule from it beyond the registered one and say below what rests on it.
+
+*Known items* (`script_groups.py score`).  Latin names 5 of 6, single Latin capitals 5 of 5, single
+German capitals 6 of 6; both repeats answered like their first showing.  **Gate met.**  The one known item
+answered otherwise is a formula on another page (inside a held-back block) in which both typists have the
+name in Latin letters: the reader put its capital with the German shape, certainty 95.  Certainty at the
+known items: 90 to 96.
+*The six asked formulas.*  **`german` 5, `cannot tell` 1, `latin` 0**; certainty 95 at one, 72 at four, 35
+at the one undecided.  By rule 3: **the rows stay as they are** (the collator's letters printed, marked
+doubtful) and the name goes to the list for a human reader.  Expected: Latin at 5 or 6, at seven in ten.
+**Wrong.**
+
+*What the reader did that the design had not asked for.*  In step 1, before any example, it made three
+groups, not two: the Latin shape (10 items: every known Latin item but one), the German shape (9: the six
+known German capitals, the one known Latin name above, and 2 of the asked), and **a group of its own for
+capitals "corrected by overwriting", 6 items: 4 of the asked and both repeats, all on the page of the six
+rows and no known item among them.**  Its closing message says a German shape is written over a
+Latin-shaped one there, and at one further asked formula a struck name in the Latin shape with a
+replacement in the German shape above it.  I have not looked at the page.
+*If that is what the ink has, everything before it falls into place.*  The writer wrote the name as
+everywhere else, in Latin letters, and then corrected it to German letters on these rows.  The collator
+typed the correction (German), the second formula reader typed what lies under it (Latin); shown both
+typings, the Opus reader of the ink found the upper layer (H99) and the Sonnet reader the lower (H103),
+each with moderate certainty; the notebook's usage elsewhere is Latin because nothing was corrected there
+(H104).  **Three of my readings in a row were wrong in turn: "German, settled" (H99), "the collator's
+alphabet is the safer" (before H104), "the German typing is one make's slip" (H104).  Each took the last
+evidence for the whole of it.**  Two layers of ink was not among the answers any of my rounds offered;
+the round that offered no answers at all found it.
+*What rests on what.*  The registered result (five of six with the German shape, gate met) rests on the
+program.  The overwriting rests on one reader's unasked observation and on my reading of its message; it
+is a claim about the ink that a second reader or a person can check in a minute.
+
+*Next (H106, registered below):* the same packet before a reader of the other make.  The brief does not
+mention corrections; whether Sonnet, shown no typing, also sets these rows apart is the test.
+
+## H106 registered: the same cuttings before a reader of the other make (28 Dec 2026, 23:49 UTC)
+
+*What.*  The packet of H105 as built (the same 25 items, examples, brief and file of pointers; hashes
+checked), a new empty answer folder, reader `claude-sonnet-5-6`, one sitting, the prompt of H105.  Nothing
+of H105's answers is in the folder.
+*Rules.*
+1. Gate as in H105 (5 of 6, 4 of 5, 5 of 6; both repeats alike).  Not met: nothing follows.
+2. Gate met and 5 or 6 of the asked answered `german`, none `latin` with certainty 80 or more: two makes,
+   neither shown a typing, find the German capital.  By the stage's rule of two makes (H103) **the first
+   reading is printed plain on the six rows again**, and the page says who looked and how.
+3. Gate met and 5 or 6 answered `latin`, none `german` at 80 or more: the makes differ on the ink itself;
+   the rows stay marked and the name stays on the list for a human reader.
+4. Anything else: open, rows stay marked.
+5. Counted besides, deciding nothing: whether this reader, unprompted, puts asked items in a group apart
+   from both known shapes, and how many of them are the items H105's reader set apart.
+6. Counts only for the asked items; this time I do not print a line of the answer files, and the reader's
+   closing message is asked for in fixed fields.
+*Expectation.*  Gate met.  `german` at 5 or 6: six in ten; a group apart: even odds.
+*Cost.*  About 100,000 tokens of Sonnet, one sitting.
