@@ -1,0 +1,29 @@
+{
+  "compare": {
+    "False": {
+      "different": 1,
+      "extra": 1,
+      "same": false
+    },
+    "True": {
+      "different": 1,
+      "extra": 1,
+      "same": false
+    }
+  },
+  "extra_length": 5,
+  "fragment_starts": [
+    14
+  ],
+  "possible_starts": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "prompt_has_extra_as_standalone_formula": false,
+  "prompt_has_row_21": false,
+  "reverse_starts": [],
+  "unresolved_marks_if_first_cutoff_80": 1
+}

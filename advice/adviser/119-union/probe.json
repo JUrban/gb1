@@ -1,0 +1,149 @@
+{
+  "positions": {
+    "attachment": {
+      "component": {
+        "21": 23
+      },
+      "component_grid": {
+        "20": 1,
+        "21": 5,
+        "none": 3
+      },
+      "disk": {
+        "20": 115,
+        "21": 26
+      },
+      "disk_grid": {
+        "20": 3,
+        "20,21": 6
+      }
+    },
+    "earlier_P": {
+      "component": {
+        "15": 203
+      },
+      "component_grid": {
+        "15": 9
+      },
+      "disk": {
+        "15": 254
+      },
+      "disk_grid": {
+        "15": 9
+      }
+    },
+    "earlier_S": {
+      "component": {
+        "14": 164
+      },
+      "component_grid": {
+        "14": 9
+      },
+      "disk": {
+        "14": 202
+      },
+      "disk_grid": {
+        "14": 9
+      }
+    },
+    "lower_R": {
+      "component": {
+        "21": 428
+      },
+      "component_grid": {
+        "21": 9
+      },
+      "disk": {
+        "21": 497
+      },
+      "disk_grid": {
+        "21": 9
+      }
+    },
+    "lower_S": {
+      "component": {
+        "21": 137
+      },
+      "component_grid": {
+        "21": 9
+      },
+      "disk": {
+        "21": 170
+      },
+      "disk_grid": {
+        "21": 9
+      }
+    },
+    "lower_and": {
+      "component": {
+        "21": 487
+      },
+      "component_grid": {
+        "21": 9
+      },
+      "disk": {
+        "21": 533
+      },
+      "disk_grid": {
+        "21": 9
+      }
+    },
+    "upper_P": {
+      "component": {
+        "20": 203
+      },
+      "component_grid": {
+        "20": 9
+      },
+      "disk": {
+        "20": 252
+      },
+      "disk_grid": {
+        "20": 9
+      }
+    },
+    "upper_R_in_P": {
+      "component": {
+        "20": 316
+      },
+      "component_grid": {
+        "20": 9
+      },
+      "disk": {
+        "20": 413
+      },
+      "disk_grid": {
+        "20": 9
+      }
+    },
+    "upper_R_last": {
+      "component": {
+        "20": 193
+      },
+      "component_grid": {
+        "20": 9
+      },
+      "disk": {
+        "20": 378
+      },
+      "disk_grid": {
+        "20": 9
+      }
+    },
+    "upper_and": {
+      "component": {
+        "20": 373
+      },
+      "component_grid": {
+        "20": 9
+      },
+      "disk": {
+        "20": 431
+      },
+      "disk_grid": {
+        "20": 9
+      }
+    }
+  },
+  "rows": 24
+}

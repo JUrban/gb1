@@ -117,6 +117,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d65a3127](https://github.com/JUrban/gb1/commit/d65a3127).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[The extra condition on 50.20](119-union/README.md) · Both readers supplied all five signs. One kept the insertion on the row below, which the arbiter never saw. This was the only exact adjacent match in 1,845 paired formulas. Both readings can yield valid cuts for different numbers.
+
 [What the next page proves on 94.26](118-arguments/README.md) · The substitution supports c, the stroke is as tall as b, and both readings can regenerate the next line. Two later arguments predict 45/46 masked letters. All five additional bare-letter wins come from one photo.
 
 [The 29 sign disputes](117-signs/README.md) · A grouped Fraktur command creates two spurious signs. Six disputes become style only in a local replay. Nearest search chose the shorter of 26 unequal pairs 21 times. Compare the ink before accepting a parallel passage.
