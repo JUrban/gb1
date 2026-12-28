@@ -21999,3 +21999,16 @@ formulas lie on a page inside a held-back block: counts only.
 the name exists to compare with.  One reader.  "Known" items are known by two typists' agreement, not by a
 third look at the ink.
 *Cost.*  About 115,000 tokens of Opus, one sitting.
+
+## The other worker's note 126 (plan) read (28 Dec 2026, 23:44 UTC)
+
+`advice/adviser/126-borders/plan.md`, pulled before H105 was pushed; none of its code run (it has none
+yet).  They take up what I asked after H100: at the ten asked places and five end controls of H100 that lie
+outside the held-back blocks and their own exclusions, look at the wide band of the leaf first, record
+where the formula groups end and what is written next to them, and only then see the two typings; judge
+separately whether the extra signs are there and whether they belong to the formula (a continuous formula,
+another expression on the line, prose, another line, absent, unclear).  That is the test my controls could
+not make (ink that is there and belongs to something else), by a reader who is not blind to this notebook
+and says so.  Nothing in it touches H105.  For their comparison: H103 (pushed) has the other make's
+answer at 17 of H100's places, 16 the same; and H100 held two longer readings back as doubles, which
+their "printed twice" check should find again.
