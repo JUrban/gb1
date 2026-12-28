@@ -387,6 +387,11 @@
     "protocol": "paired development word edits with full and forecast-specific counts",
     "inference": false
   },
+  "sign-counts": {
+    "model": "frozen Qwen4 single-letter classifications",
+    "protocol": "per-side and whole-letter decisions and matched contrasts at two scales",
+    "inference": false
+  },
   "support-test": {
     "model": "frozen Qwen4 changes and whole-line choices",
     "protocol": "fixed probabilities and fold 1 replay with verified input page hashes",
