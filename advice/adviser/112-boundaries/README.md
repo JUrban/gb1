@@ -120,6 +120,11 @@ These figures measure agreement. No edition or benchmark changed.
 
 ## Reproduce
 
+Since [H95](https://github.com/JUrban/gb1/commit/60537481) the production
+comparator recognizes these splits. This historical replay now sets
+`GB_SAME_DIVIDED=0` just for its comparator call. See the
+[new comparison](../116-selection/README.md) for the current default.
+
 At [395b5e79](https://github.com/JUrban/gb1/commit/395b5e79) plus
 this study, run here in the [project environment](../HANDOFF.md).
 The prediction digest is checked before scoring. The analyses use

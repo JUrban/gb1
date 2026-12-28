@@ -1,10 +1,12 @@
 """Exploratory replay on unambiguous one-mark rows, selected before joining H92."""
 
 import json
+import os
 import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from unittest.mock import patch
 
 from join112 import ROOT, fnorm, joined, panel
 from split112 import packets
@@ -68,11 +70,10 @@ def signs(tokens):
     return tuple(x for t in tokens for x in fnorm(t["text"]))
 
 
-def replay():
-    """Find unique mark splits. Count the comparison's flag before joining labels."""
+def splits(counts):
+    """Yield the two readers' isolated token lists before the comparator runs."""
     a, b = packets("collation", 92), packets("formulas_second", 54)
-    counts = Counter(leaves=len(b))
-    found = {}
+    counts["leaves"] = len(b)
     for pg in sorted(b):
         first, edits1 = load(a[pg])
         second, edits2 = load(b[pg])
@@ -94,20 +95,32 @@ def replay():
                 continue
             counts["one_against_many"] += 1
             counts["reverse_equal"] += signs(x[::-1]) == signs(y[::-1])
-            if signs(x) != signs(y):
-                continue
-            counts["same_stream"] += 1
-            counts["at_least_one_insert"] += (
-                len(edits1[row]) > 1 or len(edits2[row]) > 1
-            )
-            _, extra = fc.compare(x, y, pg)
-            counts["extra_second"] += bool(extra)
-            counts["different_at_mark"] += x[0]["second"]["same"] is False
-            counts["first_long_at_mark"] += len(signs(x[:1])) >= 4
-            counts["unpaired_first"] += any(t["second"]["text"] is None for t in x[1:])
-            if x[0]["second"]["text"] != y[0]["text"]:
-                raise ValueError("original mark was not paired")
-            found[pg, row] = (signs(x[:1]), signs(y[:1]))
+            yield pg, row, x, y, len(edits1[row]) > 1 or len(edits2[row]) > 1
+
+
+def compare112(x, y, page):
+    """Reproduce the pre-H95 comparator without changing the default elsewhere."""
+    with patch.dict(os.environ, GB_SAME_DIVIDED="0"):
+        return fc.compare(x, y, page)
+
+
+def replay():
+    """Find unique mark splits. Count the comparison's flag before joining labels."""
+    counts = Counter()
+    found = {}
+    for pg, row, x, y, inserted in splits(counts):
+        if signs(x) != signs(y):
+            continue
+        counts["same_stream"] += 1
+        counts["at_least_one_insert"] += inserted
+        _, extra = compare112(x, y, pg)
+        counts["extra_second"] += bool(extra)
+        counts["different_at_mark"] += x[0]["second"]["same"] is False
+        counts["first_long_at_mark"] += len(signs(x[:1])) >= 4
+        counts["unpaired_first"] += any(t["second"]["text"] is None for t in x[1:])
+        if x[0]["second"]["text"] != y[0]["text"]:
+            raise ValueError("original mark was not paired")
+        found[pg, row] = (signs(x[:1]), signs(y[:1]))
     counts["leaves_with_match"] = len({pg for pg, _ in found})
     return counts, found
 

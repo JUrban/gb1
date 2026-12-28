@@ -3,10 +3,9 @@
 import json
 from pathlib import Path
 
-import pytest
-
 import join112 as j
 import mark112 as m
+import pytest
 import split112 as z
 
 
@@ -75,7 +74,7 @@ def test_comparator_sees_difference_despite_identical_signs():
     y = m.render(3, 2, [edit(r"$A \to B$"), edit("$C$", op="insert", where="after 3")])
     assert m.signs(x) == m.signs(y) != m.signs(y[::-1])
     assert m.signs(x) != m.signs(m.render(3, 2, [edit(r"$A \to B$ $\mathfrak{C}$")]))
-    _, extra = m.fc.compare(x, y, "pg")
+    _, extra = m.compare112(x, y, "pg")
     assert not x[0]["second"]["same"] and len(extra) == 1
     assert extra[0]["text"] == "$C$"
 
