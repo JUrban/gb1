@@ -89,3 +89,27 @@ python -B read109.py "$RUN" read > "$RUN/read.log"
 python -B read109.py "$RUN" replay > "$RUN/replay.log"
 cmp "$RUN/read.log" "$RUN/replay.log"
 ```
+
+## Scoring and checks
+
+The [scorer](score109.py) verifies the packet, request plan, sizes,
+per-call prompt lengths and sealed replies. The image-availability
+answer can veto both decisions. An unclear neighbour vetoes only
+that side. In the 17 equal pairs, a difference on both sides counts
+as one false comparison. The 11 comparisons with *two* real differences
+belong to neither group and are counted separately.
+
+The [tests](test_score109.py) replay 202 fabricated answers against
+the prepared requests without reading the live answer files. A
+one-byte change to one sealed response must stop evaluation. An
+all-present control gets 39 complete readings with no contrast votes.
+The exact-answer test gets all 55 votes, reversing every label reverses
+all 55, and unknowns never supply a contrast.
+
+```bash
+SIGNS109_HOST="$RUN" python -B -m unittest -q test_reader109 test_score109
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score109.py "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```

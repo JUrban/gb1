@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Local Qwen sign test](109-qwen-signs/README.md) · Can the reader distinguish a parenthesis from the next letter at two scales? Replayed the detectors in studies 106 to 108 and fixed 202 image requests.
+
 [Qwen on real endings](97-ending-check/README.md#result-on-28-december) · On 69 disagreements, text suggested one harmful switch. With the photograph no spelling won in both orders. The server counted image tokens on all 146 image calls.
 
 [H88 replay](98-edge-replay/README.md) · All 14 marked edges found in 32 flags. Both crossing scores put the same 12 edges first. Ten show useful writing.
