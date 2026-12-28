@@ -1,0 +1,235 @@
+{
+  "associations": {
+    "control_z": {
+      "centre": {
+        "Fraktur": 2,
+        "Fraktur_stable": 0,
+        "Latin": 1,
+        "Latin_stable": 1,
+        "tie": 0,
+        "unsupported": 0
+      },
+      "photographs": 1,
+      "possible_comparisons": 6,
+      "shared_photo_comparisons": 3,
+      "sides": {
+        "Fraktur": 3,
+        "Fraktur_stable": 3,
+        "Latin": 0,
+        "Latin_stable": 0,
+        "tie": 0,
+        "unsupported": 0
+      }
+    },
+    "dispute_a": {
+      "after_equals": 0,
+      "centre": {
+        "Fraktur": 6,
+        "Fraktur_stable": 5,
+        "Latin": 0,
+        "Latin_stable": 0,
+        "tie": 0,
+        "unsupported": 0
+      },
+      "island": {
+        "Fraktur": 6,
+        "Fraktur_stable": 6,
+        "Latin": 0,
+        "Latin_stable": 0,
+        "tie": 0,
+        "unsupported": 0
+      },
+      "photographs": 1,
+      "possible_comparisons": 48,
+      "shared_photo_comparisons": 0,
+      "sides": {
+        "Fraktur": 6,
+        "Fraktur_stable": 6,
+        "Latin": 0,
+        "Latin_stable": 0,
+        "tie": 0,
+        "unsupported": 0
+      }
+    },
+    "dispute_b": {
+      "centre": {
+        "Fraktur": 2,
+        "Fraktur_stable": 1,
+        "Latin": 4,
+        "Latin_stable": 3,
+        "tie": 0,
+        "unsupported": 0
+      },
+      "photographs": 2,
+      "possible_comparisons": 12,
+      "shared_photo_comparisons": 0,
+      "sides": {
+        "Fraktur": 6,
+        "Fraktur_stable": 6,
+        "Latin": 0,
+        "Latin_stable": 0,
+        "tie": 0,
+        "unsupported": 0
+      }
+    }
+  },
+  "exploratory_a": {
+    "after_equals_right": 8,
+    "checks": {
+      "after_equals": 7,
+      "centre": {
+        "all": {
+          "right": 3,
+          "right_stable": 0,
+          "tie": 0,
+          "unsupported": 0,
+          "wrong": 4,
+          "wrong_stable": 0
+        },
+        "separate_photos": {
+          "right": 3,
+          "right_stable": 0,
+          "tie": 0,
+          "unsupported": 0,
+          "wrong": 2,
+          "wrong_stable": 0
+        }
+      },
+      "island": {
+        "all": {
+          "right": 5,
+          "right_stable": 5,
+          "tie": 0,
+          "unsupported": 0,
+          "wrong": 2,
+          "wrong_stable": 2
+        },
+        "separate_photos": {
+          "right": 3,
+          "right_stable": 3,
+          "tie": 0,
+          "unsupported": 0,
+          "wrong": 2,
+          "wrong_stable": 2
+        }
+      },
+      "photos": 5,
+      "remaining": 382,
+      "remaining_Fraktur": 0,
+      "same_photo_sites": 2,
+      "sides": {
+        "all": {
+          "right": 0,
+          "right_stable": 0,
+          "tie": 0,
+          "unsupported": 0,
+          "wrong": 7,
+          "wrong_stable": 7
+        },
+        "separate_photos": {
+          "right": 0,
+          "right_stable": 0,
+          "tie": 0,
+          "unsupported": 0,
+          "wrong": 5,
+          "wrong_stable": 5
+        }
+      }
+    },
+    "island": {
+      "right": 8,
+      "right_stable": 4,
+      "tie": 0,
+      "unsupported": 0,
+      "wrong": 0,
+      "wrong_stable": 0
+    },
+    "neighbors": {
+      "archive_contrast": 3,
+      "both_match_archive": 2,
+      "both_match_at_all_shifts": 2,
+      "pairs": 3,
+      "photos": 2,
+      "shape_contrast": 2
+    }
+  },
+  "other_photo_a": {
+    "centre": {
+      "complete_histogram": {
+        "1": 2,
+        "3": 2,
+        "4": 2,
+        "5": 4,
+        "6": 4
+      },
+      "histogram": {
+        "1": 2,
+        "3": 4,
+        "4": 2,
+        "5": 4,
+        "6": 4
+      },
+      "original": {
+        "right": 6,
+        "right_stable": 4,
+        "tie": 0,
+        "unsupported": 0,
+        "wrong": 2,
+        "wrong_stable": 0
+      },
+      "with_missing": 2,
+      "with_ties": 0
+    },
+    "sides": {
+      "complete_histogram": {
+        "3": 2,
+        "4": 8,
+        "5": 4
+      },
+      "histogram": {
+        "3": 2,
+        "4": 10,
+        "5": 4
+      },
+      "original": {
+        "right": 4,
+        "right_stable": 4,
+        "tie": 0,
+        "unsupported": 0,
+        "wrong": 4,
+        "wrong_stable": 4
+      },
+      "with_missing": 2,
+      "with_ties": 0
+    }
+  },
+  "sample": {
+    "control": {
+      "letters": {
+        "z": 3
+      },
+      "photos": 1,
+      "rows": 1
+    },
+    "dispute": {
+      "letters": {
+        "a": 6,
+        "b": 6
+      },
+      "photos": 2,
+      "rows": 5
+    },
+    "eligible_occurrences": 12,
+    "eligible_questions": 10,
+    "example": {
+      "letters": {
+        "a": 8,
+        "b": 2,
+        "z": 2
+      },
+      "photos": 6,
+      "rows": 12
+    },
+    "example_a_photos": 3
+  }
+}
