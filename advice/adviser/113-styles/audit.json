@@ -1,0 +1,50 @@
+{
+  "formula_gate_errors": 0,
+  "free_ends": {
+    "controls": {
+      "lower_controls": 1,
+      "lower_exact_formula": 0,
+      "lower_latin": 3,
+      "lower_unique": 3,
+      "upper_controls": 4,
+      "upper_exact_formula": 3,
+      "upper_same": 7,
+      "upper_unique": 7
+    },
+    "disputes": {
+      "cleared_lower": 1,
+      "ends and style_lower_latin": 2,
+      "shared_base_exact_second": 4,
+      "shared_base_latin": 4,
+      "shares_lower_control_base": 4,
+      "style_lower_latin": 3,
+      "style_lower_same": 1,
+      "style_lower_unclear": 1,
+      "style_upper_latin": 1
+    }
+  },
+  "global": {
+    "controls": {
+      "lower_controls": 1,
+      "lower_exact_formula": 0,
+      "lower_latin": 3,
+      "lower_unique": 0,
+      "upper_controls": 4,
+      "upper_exact_formula": 3,
+      "upper_same": 7,
+      "upper_unique": 4
+    },
+    "disputes": {
+      "cleared_lower": 1,
+      "ends and style_lower_latin": 2,
+      "shared_base_exact_second": 4,
+      "shared_base_latin": 4,
+      "shares_lower_control_base": 4,
+      "style_lower_latin": 3,
+      "style_lower_same": 1,
+      "style_lower_unclear": 1,
+      "style_upper_latin": 1
+    }
+  },
+  "lower_control_bases": 1
+}

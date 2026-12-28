@@ -117,6 +117,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [395b5e79](https://github.com/JUrban/gb1/commit/395b5e79).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Lowercase Fraktur in H94](113-styles/README.md) · 27/30 H92 style disputes concern lowercase letters. H94 kept all seven Fraktur capitals on controls but rendered the three lowercase occurrences in Latin. Four disputes share that control letter. Six pairs are available for blind review.
+
 [H94 and split formulas](112-boundaries/README.md) · At 5 of 15 disputed ends the second reader had already typed all the signs at the shared mark, in separate pieces. Replaying 54 leaves found ten such matches across both readers. Of 12 conflicts between argument and search, ten were about ends.
 
 [H92 and H93 against formula search](111-arbiter/README.md) · On 15 real H93 disagreements Opus got 12 right and search got three. All 30 real script disputes put Fraktur on the collator’s side. Among the 34 long confirmations, search favours the other reading at 12.

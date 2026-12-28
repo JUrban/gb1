@@ -1,0 +1,310 @@
+{
+  "by_case": {
+    "lower": {
+      "capacity": {
+        "book": {
+          "can_pair": 2,
+          "can_pair_twice": 1,
+          "disjoint_pairs": 4,
+          "required": 6
+        },
+        "role": {
+          "can_pair": 0,
+          "can_pair_twice": 0,
+          "disjoint_pairs": 0,
+          "required": 8
+        },
+        "twin": {
+          "can_pair": 0,
+          "can_pair_twice": 0,
+          "disjoint_pairs": 0,
+          "required": 8
+        }
+      },
+      "guide": {
+        "all_fraktur": 0,
+        "all_latin": 6,
+        "any": 0,
+        "book": 0,
+        "distinct_bases": 6,
+        "leaf": 0,
+        "leaves": 5,
+        "questions": 27,
+        "role": 0,
+        "twin": 0
+      },
+      "support": {
+        "all_fraktur": 17,
+        "all_latin": 27,
+        "any": 17,
+        "book": 17,
+        "distinct_bases": 6,
+        "leaf": 5,
+        "leaves": 5,
+        "questions": 27,
+        "role": 0,
+        "twin": 0
+      }
+    },
+    "upper": {
+      "capacity": {
+        "book": {
+          "can_pair": 1,
+          "can_pair_twice": 1,
+          "disjoint_pairs": 190,
+          "required": 2
+        },
+        "role": {
+          "can_pair": 1,
+          "can_pair_twice": 1,
+          "disjoint_pairs": 94,
+          "required": 2
+        },
+        "twin": {
+          "can_pair": 1,
+          "can_pair_twice": 1,
+          "disjoint_pairs": 22,
+          "required": 2
+        }
+      },
+      "guide": {
+        "all_fraktur": 1,
+        "all_latin": 1,
+        "any": 1,
+        "book": 1,
+        "distinct_bases": 2,
+        "leaf": 1,
+        "leaves": 2,
+        "questions": 3,
+        "role": 1,
+        "twin": 0
+      },
+      "support": {
+        "all_fraktur": 3,
+        "all_latin": 1,
+        "any": 1,
+        "book": 1,
+        "distinct_bases": 2,
+        "leaf": 1,
+        "leaves": 2,
+        "questions": 3,
+        "role": 1,
+        "twin": 1
+      }
+    }
+  },
+  "coverage": {
+    "all27": {
+      "all_fraktur": 18,
+      "all_latin": 28,
+      "any": 18,
+      "book": 18,
+      "distinct_bases": 8,
+      "leaf": 6,
+      "leaves": 7,
+      "questions": 30,
+      "role": 1,
+      "twin": 1
+    },
+    "all29": {
+      "all_fraktur": 3,
+      "all_latin": 28,
+      "any": 1,
+      "book": 1,
+      "distinct_bases": 8,
+      "leaf": 1,
+      "leaves": 7,
+      "questions": 30,
+      "role": 1,
+      "twin": 1
+    },
+    "eligible_leaf": {
+      "all_fraktur": 6,
+      "all_latin": 11,
+      "any": 4,
+      "book": 4,
+      "distinct_bases": 4,
+      "leaf": 4,
+      "leaves": 4,
+      "questions": 13,
+      "role": 0,
+      "twin": 0
+    },
+    "excluded_leaf": {
+      "all_fraktur": 14,
+      "all_latin": 17,
+      "any": 14,
+      "book": 14,
+      "distinct_bases": 5,
+      "leaf": 2,
+      "leaves": 3,
+      "questions": 17,
+      "role": 1,
+      "twin": 1
+    },
+    "guide": {
+      "all_fraktur": 1,
+      "all_latin": 7,
+      "any": 1,
+      "book": 1,
+      "distinct_bases": 8,
+      "leaf": 1,
+      "leaves": 7,
+      "questions": 30,
+      "role": 1,
+      "twin": 0
+    },
+    "local_eligible": {
+      "all_fraktur": 0,
+      "all_latin": 10,
+      "any": 0,
+      "book": 0,
+      "leaf": 0,
+      "questions": 13,
+      "role": 0,
+      "twin": 0
+    },
+    "other_leaves_eligible": {
+      "all_fraktur": 4,
+      "all_latin": 11,
+      "any": 4,
+      "book": 4,
+      "leaf": 4,
+      "questions": 13,
+      "role": 0,
+      "twin": 0
+    },
+    "pooled": {
+      "all_fraktur": 20,
+      "all_latin": 28,
+      "any": 18,
+      "book": 18,
+      "distinct_bases": 8,
+      "leaf": 6,
+      "leaves": 7,
+      "questions": 30,
+      "role": 1,
+      "twin": 1
+    }
+  },
+  "inventory": {
+    "27": {
+      "agreed": 528,
+      "common_marks": 659,
+      "leaves": 40,
+      "rows_with_letters": 344
+    },
+    "29": {
+      "agreed": 984,
+      "common_marks": 1230,
+      "leaves": 89,
+      "rows_with_letters": 797
+    }
+  },
+  "lower": {
+    "fraktur_leaves": 2,
+    "fraktur_rows": 6,
+    "matched_bases_by_role": {
+      "fraktur_head": 1,
+      "fraktur_index": 10,
+      "latin_head": 5,
+      "latin_index": 10,
+      "latin_other": 542
+    },
+    "profile": {
+      "all_fraktur": 17,
+      "all_latin": 27,
+      "any": 17,
+      "book": 17,
+      "distinct_bases": 6,
+      "leaf": 5,
+      "leaves": 5,
+      "questions": 27,
+      "role": 0,
+      "twin": 0
+    }
+  },
+  "lower_sensitivity": {
+    "0": {
+      "fraktur_leaves": 5,
+      "fraktur_rows": 13,
+      "matched_bases_by_role": {
+        "fraktur_head": 5,
+        "fraktur_index": 10,
+        "fraktur_other": 9,
+        "latin_head": 22,
+        "latin_index": 47,
+        "latin_other": 1466
+      },
+      "profile": {
+        "all_fraktur": 25,
+        "all_latin": 27,
+        "any": 25,
+        "book": 25,
+        "distinct_bases": 6,
+        "leaf": 11,
+        "leaves": 5,
+        "questions": 27,
+        "role": 15,
+        "twin": 12
+      }
+    },
+    "60": {
+      "fraktur_leaves": 5,
+      "fraktur_rows": 12,
+      "matched_bases_by_role": {
+        "fraktur_head": 5,
+        "fraktur_index": 10,
+        "fraktur_other": 7,
+        "latin_head": 20,
+        "latin_index": 47,
+        "latin_other": 1383
+      },
+      "profile": {
+        "all_fraktur": 23,
+        "all_latin": 27,
+        "any": 23,
+        "book": 23,
+        "distinct_bases": 6,
+        "leaf": 11,
+        "leaves": 5,
+        "questions": 27,
+        "role": 13,
+        "twin": 10
+      }
+    }
+  },
+  "review": {
+    "across_photos": 6,
+    "capacity": {
+      "role": {
+        "can_pair": 3,
+        "can_pair_twice": 1,
+        "disjoint_pairs": 6,
+        "required": 8
+      },
+      "twin": {
+        "can_pair": 2,
+        "can_pair_twice": 0,
+        "disjoint_pairs": 1,
+        "required": 8
+      }
+    },
+    "identical": 1,
+    "max_pairs": 6,
+    "photos": 6,
+    "profile": {
+      "all_fraktur": 23,
+      "all_latin": 27,
+      "any": 23,
+      "book": 23,
+      "distinct_bases": 6,
+      "leaf": 11,
+      "leaves": 5,
+      "questions": 27,
+      "role": 13,
+      "twin": 10
+    },
+    "requirements_represented": 3
+  }
+}
