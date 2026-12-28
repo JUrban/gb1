@@ -159,5 +159,26 @@ def neighbors(items):
             yield Site(t.leaf, t.row, t.word, i + 3, t.plain, "neighbor")
 
 
+def checks():
+    """Exploratory negative controls after seeing the first results."""
+    pairs, pool = c.review_candidates()
+    used = {(e.leaf, e.row) for pair in pairs for e in pair}
+    rows = [
+        Site(e.leaf, e.row, e.word, e.pos, e.plain, "check", fraktur=e.fraktur)
+        for e in pool
+        if e.base == "a"
+        and (e.leaf, e.row) not in used
+        and e.pos
+        and e.plain[e.pos - 1] == "="
+    ]
+    if (
+        len({(t.leaf, t.row) for t in rows}) != len(rows)
+        or len(rows) != 7
+        or any(t.fraktur for t in rows)
+    ):
+        raise ValueError("negative controls changed")
+    return sorted(rows, key=lambda t: t.code)
+
+
 if __name__ == "__main__":
     print(json.dumps(sample()[1], sort_keys=True, indent=2))
