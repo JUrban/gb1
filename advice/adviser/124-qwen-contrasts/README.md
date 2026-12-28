@@ -1,0 +1,47 @@
+# Does contrasting usage help Qwen choose a word?
+
+Before preparing requests on 28 December. The [study 122 reader](../122-contrasts/README.md)
+asked for an independent test and a length control. I know the
+previous results including one success and the two traps. Reuse the
+same 16 development cards without revealing them to the new reader
+in advance. No exposure of the six reserved pages. The question is
+whether this procedure improves existing readings on these examples.
+
+## Design
+
+For each card, make six isolated Qwen4 Q5_K_M requests. Present both
+orders of the two words in each of three conditions. Show the masked
+physical row alone, with 122's selected five-row passage, or with an
+unrelated five-row passage of equal word count. Use the same prompt.
+Uppercase candidate occurrences in the passage as in 122. Tell the
+reader that surrounding words and supplied passages can be wrong or
+unhelpful. Ask for the governing construction, a rival interpretation,
+an evaluation of the supporting text and one literal choice. Allow
+a pass or neither. No target address, key, earlier votes or indication
+of which reader supplied a word. Shuffle all 96 calls, temperature
+zero, 2,048 reasoning tokens. Preserve failures, seal and replay.
+
+Construct controls from the same 1929/30 index. Exclude all 16 target
+pages and all 14 supporting pages. Require distance greater than four
+from the target page and neither candidate anywhere in the control
+window. Minimize absolute difference in normalized word count, then
+the overlap of content stems with the query, then the difference in
+number of occupied rows, then page and starting row. Report any length
+mismatches. Do not select by reader response or reference. This
+tests a passage containing both candidates against extra text without
+them. It cannot separate the effects of topicality and showing both
+forms.
+
+## Score
+
+Switch from the final reading only if both orders support the
+alternative. Count disagreements, abstentions, fixes, harms and net
+edits saved under 122's whole-row metric. Primary comparison is net
+savings with the contrasting passage minus savings with the unrelated
+one. Report row alone too. Recompute excluding familiar cards 09 and
+15 as in 122, and report how often the contrast decision changes
+relative to row alone. I expect at most two net edits of improvement
+over the length control and no reliable automatic correction rule.
+The previous sequential reader saw its own initial answer. This
+experiment uses independent calls. All material stays on the host
+except code, aggregate results and hashes.
