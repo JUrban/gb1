@@ -4,7 +4,7 @@
     marks_argument.py packet LISTS DEST [--per-page 2 --planted 8 --seed 91 --readers opus]
     marks_argument.py score DEST BLIND [--controls]     DEST against its hidden controls and against the blind readers of BLIND
     marks_argument.py check DEST                        evaluator: the formula score of the held-back blocks, sums only
-    marks_argument.py publish DEST OUT [--applied]
+    marks_argument.py publish DEST BLIND OUT [--applied]
 
 A reader gets the collated text of the pages, row by row, with numbered places ⟦n⟧ where a formula stands untyped,
 and no picture.  The reader names the formula that the sentence and the argument fix, or `not determined`, or
@@ -238,6 +238,8 @@ def decide(row, counting):
             return "printed as doubtful", f"[{row['answers'][first]['answer'].strip()}?]", "both blind readers typed it at the same place, and a reader who had the argument and no ink named the same formula"
         if any(k == "formula" for k, v in arg):
             return "the mark stays", None, "both blind readers typed the same; the reader of the argument named another formula"
+        if any(k == "nothing" for k, v in arg):
+            return "the mark stays", None, "both blind readers typed the same; the reader of the argument misses nothing there"
         return "the mark stays", None, "both blind readers typed the same; the argument does not fix the formula"
     if row["blind"] == "taken out":
         if all(k == "nothing" for k, v in arg):
@@ -300,14 +302,18 @@ def cmd_check(a):
     print(f"held-back blocks with pages of the edition: {T['blocks']} ({T['pages']} pages); marks changed by the outcome on them: {applied}")
     for k in ("n", "exact", "off", "unread", "extra", "wrong", "symbols"):
         print(f"  formulas, {k}: {T[k + ' before']} -> {T[k + ' after']}")
-    ok = T["exact after"] >= T["exact before"] and T["off after"] <= T["off before"]
-    print("guard (no formula of the transcription that was read symbol for symbol is lost, and none becomes a formula read otherwise):", "met" if ok else "NOT met")
-    json.dump(dict(T, guard_met=ok, changed=applied), open(f"{a.dest}/check.json", "w", encoding="utf-8"), indent=1)
+    ok = T["exact after"] >= T["exact before"]
+    h90 = ok and (T["off after"] + T["extra after"]) - (T["off before"] + T["extra before"]) <= T["exact after"] - T["exact before"]
+    print("gate as registered for this round (no formula that agreed with the transcription symbol for symbol is lost):", "met" if ok else "NOT met")
+    print("the rule of H90 beside it (and formulas read otherwise or where the transcription has none rise by no more than exact rises):", "met" if h90 else "NOT met")
+    json.dump(dict(T, gate_met=ok, rule_of_h90_met=h90, changed=applied), open(f"{a.dest}/check.json", "w", encoding="utf-8"), indent=1)
 
 
 def cmd_publish(a):
+    """publish DEST BLIND OUT: the round without the blind round's pictures: places, pages, answers, the outcome of the two halves."""
     os.makedirs(a.out, exist_ok=True)
     host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
+    blind = json.load(open(f"{a.blind}/score.json", encoding="utf-8"))
     with open(f"{a.out}/places.tsv", "w", encoding="utf-8") as f:
         f.write("number\tpage\tphoto side\trow\tkind\tkey\n")
         for x in host["places"]:
@@ -317,7 +323,8 @@ def cmd_publish(a):
     for n in readers:
         os.makedirs(f"{a.out}/{n}", exist_ok=True); shutil.copy(f"{a.dest}/{n}/answers.tsv", f"{a.out}/{n}/answers.tsv")
     shutil.copy(f"{a.dest}/{readers[0]}/pages.md", f"{a.out}/pages.md"); shutil.copy(f"{a.dest}/{readers[0]}/TASK.md", f"{a.out}/TASK.md")
-    out = dict(applied_to_the_edition=bool(a.applied), readers={n: dict(MK.MODELS.get(n) and {"model": MK.MODELS[n]} or {}, **score["readers"][n]) for n in readers},
+    out = dict(applied_to_the_edition=bool(a.applied), readers=blind["readers"],
+               argument_readers={n: dict({"model": MK.MODELS.get(n, n)}, **score["readers"][n]) for n in readers},
                marks=[{k: x.get(k) for k in ("name", "id", "page", "pname", "row", "k", "ord", "decision", "printed", "why", "blind", "same_place", "answers", "argument")} for x in score["asked"]])
     json.dump(out, open(f"{a.out}/outcome.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     if os.path.exists(f"{a.dest}/check.json"):
@@ -332,7 +339,7 @@ def main():
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("blind"); p.add_argument("--controls", action="store_true"); p.add_argument("--min-committed", type=int, default=10)
     p.add_argument("--share", type=float, default=0.8); p.add_argument("--min-planted", type=int, default=6); p.set_defaults(f=cmd_score)
     p = sub.add_parser("check"); p.add_argument("dest"); p.set_defaults(f=cmd_check)
-    p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.set_defaults(f=cmd_publish)
+    p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("blind"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
 
 

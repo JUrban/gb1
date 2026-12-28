@@ -54,7 +54,7 @@ def test_the_outcome_in_a_token_list():
              dict(pname="P", name="c", row=6, ord=1, decision="the mark stays", printed=None), dict(pname="Q", name="d", row=3, ord=1, decision="taken out", printed="")]
     out, done = MK.apply_outcome(T, "P", marks)
     assert done == ["a", "b"] and [t["text"] for t in out] == ["wir", "¤", "¤", "$x$.", "¤"]       # the full stop stays, the mark of row 5 is gone
-    assert out[3]["cert"] == 70 and out[3]["mark_read"]["decision"] == "printed as doubtful" and "cert" not in T[3]
+    assert out[3]["cert"] == 70 and out[3]["mark_read"]["decision"] == "printed as doubtful" and "cert" not in T[3] and "by" not in out[3]
     A = dict(marks_read=dict(by="x", readers=dict(opus=dict(formula_controls=8, formula_controls_right=7, planted_controls=6, planted_controls_right=6)),
                              marks=[dict(name="a", row=3, ord=2, decision="printed as doubtful", printed="[$x$?]", why="both", answers=dict(opus=dict(answer="$x$", certainty="80")))]))
     sec = "\n".join(MK.marks_section(A))
@@ -64,3 +64,13 @@ def test_the_outcome_in_a_token_list():
 def test_a_line_under_a_formula_is_not_compared():
     assert MK.plain("$\\underline{S(R)}$") == "$S(R)$" and MK.plain("$\\underline{\\underline{a_{1}}} \\to b$") == "$a_{1} \\to b$"
     assert MK.plain("nothing") == "nothing" and MK.plain("$\\overline{A}$") == "$\\overline{A}$"
+
+
+def test_the_section_with_a_reader_of_the_argument():
+    A = dict(marks_read=dict(by="x", readers=dict(opus=dict(formula_controls=8, formula_controls_right=8, planted_controls=6, planted_controls_right=6)),
+                             argument_readers=dict(opus=dict(formula_controls=28, committed=24, committed_right=20, planted=8, planted_no_formula=8)),
+                             marks=[dict(name="a", row=3, ord=1, decision="the mark stays", printed=None, why="the argument does not fix the formula",
+                                         answers=dict(opus=dict(answer="$x$", certainty="80")), argument=dict(opus=dict(answer="not determined", certainty="60", reason="r")))]))
+    sec = "\n".join(MK.marks_section(A))
+    assert "## Formula marks before two readers of the ink and a reader of the argument" in sec and "named a formula at 24 of 28" in sec
+    assert "| l03 | the mark stays |  | $x$ (80) | not determined (60) | the argument does not fix the formula |" in sec and "0 printed as doubtful, 0 taken out, 1 left" in sec

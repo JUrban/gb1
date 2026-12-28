@@ -1,0 +1,64 @@
+1	nothing	90	the sentence runs on without a gap (noch sehen, wie wir ...)
+2	nothing	60	sentence complete; a letter for the bound could stand here but is never used again
+3	not determined	75	a letter for the certain number, taken up again at place 4; the choice of letter is free; candidates $A$, $a$, $B$
+4	not determined	75	the same letter as at place 3, not fixed; candidates $A$, $a$, $B$
+5	not determined	70	number of the standpoint with the axiom in a list whose third item is the dual fraction; candidates $1$, $2$
+6	nothing	85	sentence complete: definition durch die normalfolge
+7	$(m,n)$	93	the pair that belongs to the union; pairs are written $(m,n)$ throughout
+8	nothing	55	sentence complete; a remark such as $\geq 0$ would be possible
+9	nothing	50	the sentence continues over the row (jede zerlegung ... der zahlenreihe); no formula is required
+10	nothing	88	sentence complete
+11	not determined	65	the closing bracket after the place suggests a list label; no other label is typed; candidates $1$, $a$
+12	nothing	60	only a page reference follows; the sentence before is complete
+13	nothing	75	sentence complete: die ganzen zahlen als individuen nehmen
+14	$Seq$	82	the basic relations of the number axioms are $Seq$ (named just before) and $=$
+15	$P$	72	the predicate whose extent is spoken of; next sentences use $P$; the form $P(x)$ is also possible
+16	$P$	85	wenn ... zutrifft, so trifft $P$ auf $\varepsilon_x P(x)$ zu; $P(x)$ less likely
+17	$P$	88	umfang von $P$, as a few rows before
+18	not determined	60	a name or word qualifying the axioms of set theory; candidates Zermelo, Mengen
+19	nothing	80	sentence complete
+20	$\varphi$	68	the function defined by the recursion scheme; $\varphi(n)$ also possible
+21	$\varphi(n)$	92	computation for every given value of $n$ by the two formulas
+22	not determined	85	free example of a finding on numerals; candidates $2+3=5$, $2<3$
+23	$a$	94	the hypothetical judgement concludes $a < 2a$
+24	not determined	70	a further relation of negation before the two for all and existence; candidates $\overline{\overline{P}} \to P$, $P \vee \overline{P}$, $\overline{P \& Q} \to \overline{P} \vee \overline{Q}$
+25	$\mathfrak{E}(a)$	74	parallel to the relation $\mathfrak{B}(a,b)$ for two numerals; the property is called $\mathfrak{E}$ on the next page
+26	nothing	85	sentence complete
+27	$x$	93	the conclusion is $\overline{P}(x)$ for the given thing
+28	nothing	88	sentence complete
+29	$\mathfrak{A}$	82	parallel to: für welche $\mathfrak{A}$ falsch ist; $\mathfrak{A}a$ possible
+30	not determined	60	the condition of existence and uniqueness, its form is not fixed; candidates $Sol \mathfrak{A}$, $(Ea)Aa \& (b)(c)(Ab \& Ac \to b=c)$, or only the uniqueness part
+31	nothing	88	sentence complete
+32	$A$	86	extent of the predicate in $\varepsilon_a A a$; the axiom that follows uses $A$; $Aa$ possible
+33	not determined	60	number of the axiom or the formula itself; candidates $3)$, $a'=b' \to a=b$, or nothing
+34	$Z0$	93	first axiom for the sign $Z$, beside $Za \to Za'$
+35	not determined	55	the premise with $Z$, form open; candidates $Za$, $Za \& Zb$, $Za \to a=a$
+36	not determined	55	letter of the given numeral not fixed; candidates $n$, $\mathfrak{n}$, $\mathfrak{z}$
+37	not determined	55	depends on the letter at place 36; candidates $y(n)$, $y(\mathfrak{n})$, $y$
+38	$y$	80	the function whose properties are given in the next row, letter as typed there
+39	not determined	75	a row before the least number theorem; candidates $(Ea)Aa \to (Ea)\{Aa \& (c)(c<a \to \overline{A}c)\}$, an abbreviation with $\mathfrak{A}a$
+40	$\hat{\mathfrak{A}}_A(a)$	78	abbreviation of the formula in $a$; the following rows use $\hat{\mathfrak{A}}_A$ with an argument
+41	$\varepsilon_a \hat{\mathfrak{A}}_A(a)$	80	the rule introduces the $\varepsilon$ of the predicate just proved to be uniquely satisfied
+42	$\kappa_a A a$	92	the short sign used in all following rows
+43	$\hat{\mathfrak{A}}_A(\kappa_a A a)$	68	the rule gives the predicate for its $\varepsilon$; the row with $\mathfrak{A} \kappa_a A a$ follows from it
+44	$\kappa_a A a$	92	it meets the conditions put on $\varepsilon_a A a$, by the formulas just derived
+45	$\mathfrak{F}b$	87	continued with $\mathfrak{F}0$ and $\mathfrak{F}b \to \mathfrak{F}b'$
+46	nothing	50	the sentences before and after are complete; a figure of an inference would be possible
+47	$\mathfrak{b}_1 \dots \mathfrak{b}_k$	87	the functionals named before, which are reduced to $\mathfrak{z}_1 \dots \mathfrak{z}_k$
+48	nothing	90	sentence complete
+49	$\mathfrak{B} a \to \mathfrak{A}$	96	premise of the rule that leads to $(Ea) \mathfrak{B} a \to \mathfrak{A}$
+50	nothing	82	sentence complete
+51	$\vee$	96	existence signs are replaced by disjunctions, beside $\&$ for the universal signs
+52	$\to \mathfrak{A}c \& \mathfrak{T}c$	72	step between the row before and the row with $(Ec)$ in front; could be written as a full implication
+53	$\mathfrak{S}$	96	the case opposite to: nur in $\mathfrak{S}$, nicht in $\mathfrak{T}$
+54	$\mathfrak{K}(\varepsilon, 0)$	90	first premise of the induction scheme beside $\mathfrak{K}(\varepsilon, a) \to \mathfrak{K}(\varepsilon, a')$
+55	$a = a$	96	first of the two axioms of identity; used in the derivation of symmetry
+56	nothing	70	sentence complete; at most a page reference
+57	$\varepsilon_a A a$	95	the symbol for which $A(\varepsilon_a Aa)$ holds
+58	$\delta$	88	the removal begins with the innermost $\delta$
+59	not determined	65	form fixed, letter of the consequent not; candidates $\mathfrak{a} = \mathfrak{a} \to (\mathfrak{A} \to \mathfrak{A})$, $\mathfrak{a} = \mathfrak{a} \to (\mathfrak{B} \to \mathfrak{B})$
+60	$\mathfrak{S} \to \mathfrak{T}$	97	inference: both premises are right, so $\mathfrak{T}$ is right
+61	$\varepsilon$	85	followed by the list $\varepsilon_a \mathfrak{A}a$, $\varepsilon_a \mathfrak{B}a$
+62	nothing	88	sentence complete
+63	nothing	75	formula before and remark after are complete
+64	$g(a)$	94	the function in the premise for which $\varepsilon_b(\mathfrak{A}a,b)$ is put

@@ -312,6 +312,17 @@ Working notes with every experiment, dead end and decision are in
   it can judge very little.  The readings are a list.  The rule that two answers count only if the readers
   looked at the same place was written this day and corrected the same morning by the other worker
   (`advice/adviser/99-same-ink`): the comparison of places now comes before any decision.
+- **28 Dec 2026: the same marks before a reader who has the argument and no ink** (H91,
+  `annotations/ms1927/unread_marks_h91/`, `scripts/ms1927/marks_argument.py`; 65,298 tokens).  The loop's
+  rule is that the mathematics may choose among readings the ink allows; here the two were asked apart.
+  A reader got the typed pages without photographs and said what the sentence and the argument fix at 64
+  numbered places.  At 28 typed formulas taken out it named a formula at 24 and the right one at 20; at 8
+  places set between words it never named one.  **Of the 11 formulas the two readers of the ink had agreed
+  on, the argument alone named the same at 3, another at 3, and did not fix one at 5.**  The 3 are now
+  printed as doubtful formulas in `edition/ms1927`, 2 marks that all three found empty are taken out, 23
+  stay with the candidates listed in the page files.  The held-back transcription cannot check any of the
+  five places.  The English followed: three pages changed at the mark by program, one translated anew
+  (38,105 tokens).
 
 ## Ground rules of the edition
 

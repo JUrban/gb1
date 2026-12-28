@@ -20016,3 +20016,77 @@ at such places, and the marks need the loop's reader with the ink in front of th
 separate channel.
 *Cost.*  One Opus reader, text only: **about 100,000 tokens**.  One agent, started after this entry is in
 the repository.
+
+## H91 result: the argument alone names 3 of the 11 formulas the readers of the ink agreed on, another at 3; five marks settled in the edition (28 Dec 2026, 02:29 UTC)
+
+*Run.*  One Opus reader, text only: 65,298 tokens in 5 tool calls (stated: about 100,000), tool log clean.
+All 64 places answered.  Packet identical to the registered dry build (signature `5dcc376700f2cc79`).
+Record without pictures: `annotations/ms1927/unread_marks_h91/`.
+*Controls* (by the program; I read keys and answers of the 18 on pages outside the held-back blocks and
+overrule nothing).  Formulas taken out: a formula named at **24 of 28**, the one that stood there at **20**
+(83 per cent), `not determined` at 4, `nothing` at 0.  Places between words: `nothing` at **8 of 8**.  By
+group: pages of held-back blocks 11 named, 1 wrong; other pages 13 named, 3 wrong.  The three I can see are
+one kind: the function letter without its argument (`$P$` for `$P(x)$` twice, `$\varphi$` for
+`$\varphi(n)$`).  The reader counts (10 or more named, 80 per cent or more right, 6 or more of 8).
+*The 28 marks*, the reader's answer against the two readers of the ink (H90):
+
+| the readers of the ink | the reader of the argument | marks | by the rule |
+|---|---|---|---|
+| typed the same | named that formula | 3 | printed as doubtful |
+| typed the same | named another formula | 3 | stays |
+| typed the same | `not determined` | 4 | stays |
+| typed the same | `nothing` | 1 | stays |
+| both `nothing` | `nothing` | 2 | taken out |
+| differed | named what one of them typed | 1 | stays, a candidate |
+| differed | named another formula | 1 | stays |
+| differed | `not determined` | 6 | stays |
+| differed | `nothing` | 7 | stays |
+
+Printed: 2 on pages of held-back blocks, 1 on another page; taken out: 2 on other pages; 23 stay.
+*The check, in sums.*  Over the 9 held-back blocks with pages in the edition every sum is the same before
+and after (60 formulas, 14 exact, 36 read otherwise, 10 unread, 33 where the transcription has none): the
+formula score does not see the two changed places on its pages.  The gate as registered is met, and so is
+the rule of H90, both without the transcription having said anything.  **The outcome goes into the
+edition.**
+*Against the expectations.*  A formula named at 12 to 20 of the 28 controls: 24, more than I expected;
+right at 70 to 90 per cent: 83.  `nothing` at a formula 0 to 3: 0.  No formula at 7 or 8 places between
+words: 8.  Marks with a formula named, 8 to 14: 8.  The same formula at 3 to 7 of the 11: 3.  `nothing`
+at the two empty marks: 2.  Candidates at 1 to 4 of the 15: 1.  All inside but the first.
+*What it says.*  (1) Two readers of one kind agreeing on the ink was not enough: of their 11 agreed
+formulas the argument asks for the same at 3, **for another at 3**, and fixes none at 5.  H90's rule would
+have printed all 11.  (2) The argument is a real channel for this writer's formulas: with no ink at all
+the reader named 20 of 28 formulas sign for sign and invented none where nothing was missing.  It errs in
+one direction I can see, towards the shorter form.  (3) The reader answered `nothing` at 10 of the 28
+marks and never at a formula that was really there (0 of 28): a good part of what is left may be no
+formula of the sentence at all (a sign in the margin, a label, a stroke).  That is a question for the ink
+with the argument beside it, and it is the next round's question, not a finding.
+*Into the edition* (`marks.py apply`, a step of `rebuild_edition.sh`; the rebuilt folder differs in 0
+files from the one committed).  Formula marks left: 28 to 23.  The 20 pages with a mark carry a table
+with all three answers at each mark; pages 39, 55, 65 and 84 change in their text.  `text.md`: marks 30
+to 25, doubtful formulas 196 to 199.
+*The English had to follow, which the registration did not foresee.*  A page's English is published only
+if its German is the text that was translated.  New in `english.py`: `carry` changes the English at a
+settled mark by program if nothing else in the German changed and the place is certain (one mark in the
+paragraph, or formulas and marks in the same order in both languages and no other mark within two
+formulas of it; tests on made-up sentences), and `publish --more` takes pages translated anew.  Pages 39,
+55 and 65 were carried (3 marks).  Page 84 has six marks close together and `carry` refused it, so one
+Sonnet translator did the page again through the chain of H85: 38,105 tokens, 6 tool calls, the check
+passes, the plain control (page 30 of 1929/30) at chrF 0.911 against 0.83 for the local model, the control
+with five words taken out supplied none of them; 96 English words where there were 93, and 94 per cent of
+the earlier English tokens stand in the same order.  Its brief is the file as it stands now (`fdcb5346`),
+not the one of the earlier batches.  Publishing again changes no file.
+*Departures.*  (1) The translation of page 84 was not in the registration: 38,105 tokens beyond the
+100,000 stated, 103,403 for the round.  (2) After scoring I made one reason more exact (`nothing` from the
+reader of the argument is no longer called "does not fix"); no decision changed.  (3) The check printed
+its gate as registered only after I corrected its wording; that was before it was run.
+*Cost of the two rounds on these 28 marks:* 258,449 + 65,298 + 38,105 = 361,852 tokens, about 12,900 a
+mark, for 5 marks settled.  Dear for what it settled; what it bought beyond them is the measurement in
+(1) and (2) and three programs that run on any page with marks.
+*Next, not started.*  The 3 marks where the argument names another formula than the ink: one reader with
+the picture and both candidates, the order drawn at random (a choice between two readings the ink may
+allow is what the argument is for).  The 8 marks where the readers of the ink typed something and the
+argument misses nothing: is there non-shorthand ink at the place at all.  Stage 8g on the 50 marks of the
+1934 manuscript could now use both channels from the start.
+*Owed from this morning.*  The published outcome files of H84 (1929/30) were not written again under the
+corrected same-place rule: no decision changes, only the reason at page 67 row 1.
+Tests: 399 of 399.  Supplied files: 299 unchanged.

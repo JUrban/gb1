@@ -12,7 +12,7 @@ the same pages with words taken out (does the translator supply what is not ther
         DEST/bNN/reader/{TASK.md, GUIDE.md, german.md, check.py}; DEST/bNN/host-only.json (never shown to a reader)
     python scripts/ms1927/english.py check DEST [--show-controls]
         counts only: sections that pass, kinds of failure, the controls; writes DEST/score.json
-    python scripts/ms1927/english.py publish DEST [--runs RUNS.json]
+    python scripts/ms1927/english.py publish DEST [--runs RUNS.json] [--more DEST2,…]
         edition/ms1927/en/ and edition/ms1927/earlier_pages/en/: one file a page, README.md, text.md, PROVENANCE.json
     python scripts/ms1927/english.py review-packet DEST OUT [--pages 20] [--plants 10] [--development KEYS]
         OUT/reader/{TASK.md, GUIDE.md, german.md, english.md}: accepted pages for a second reader who compares the two;
@@ -160,6 +160,9 @@ def plan(srcs, ctrls, chars, seed):
         batches[min(n - 1, int((cum + len(s["text"]) / 2) * n / max(total, 1)))].append(dict(kind="page", **s))
         cum += len(s["text"])
     batches = [b for b in batches if b]
+    if len(batches) == 1:                # one batch: the two of a page would stand side by side, so one of each page, the kinds in turn
+        pages = sorted({c["page"] for c in ctrls})
+        ctrls = [c for c in ctrls if c["kind"] == ("control_gapped" if pages.index(c["page"]) % 2 else "control_plain")]
     gapped, plain = [c for c in ctrls if c["kind"] == "control_gapped"], [c for c in ctrls if c["kind"] == "control_plain"]
     half = len(gapped) // 2
     plain = plain[half:] + plain[:half]                                  # so that the two of a page come far apart
@@ -302,6 +305,49 @@ def heading(x, folder=""):
     return f"## {'Page ' + str(no) if no is not None else 'Leaf outside the page sequence (cancelled; see the table of pages)'} ([page image {int(x['file'][1:4])}]({folder}{x['file']}))"
 
 
+SETTLED = r"\[\$(?:\\.|[^\\$])*\$ ?\?\]"                                    # a doubtful formula as a page file prints it
+ANCHOR = re.compile(SETTLED + "|" + C.MATH.pattern + "|¤")
+
+
+def carry(old_de, old_en, new_de):
+    """The English for a German text that differs from the translated one only where unread formula marks `¤` were
+    settled since: a mark printed as a doubtful formula `[$…$ ?]`, or a mark taken out (scripts/ms1927/marks.py).
+    -> (english, marks changed), or None if the German changed in any other way or the place in the English is not
+    certain.  A mark of the English is taken for the German one only if the paragraph has a single mark, or its
+    formulas and marks stand in the same order in both languages and no other mark stands within two formulas of
+    the settled one (two marks on either side of one formula could have changed places with their clauses).
+    Nothing is translated here."""
+    pd, pe, pn = C.paragraphs(old_de), C.paragraphs(old_en), C.paragraphs(new_de)
+    if not len(pd) == len(pe) == len(pn):
+        return None
+    out, n = [], 0
+    for d, e, g in zip(pd, pe, pn):
+        if d == g:
+            out.append(e); continue
+        segs = [x.strip() for x in d.split("¤")]
+        m = re.fullmatch(r"\s*" + (r"\s*(¤|" + SETTLED + r"|)\s*").join(re.escape(x) for x in segs) + r"\s*", g)
+        if m is None or len(segs) - 1 != e.count("¤"):
+            return None
+        if len(segs) > 2:
+            A = ANCHOR.findall(d); at = [i for i, x in enumerate(A) if x == "¤"]
+            if A != ANCHOR.findall(e):
+                return None
+            for k in range(1, len(segs)):
+                if m.group(k) != "¤" and any(j != at[k - 1] and abs(j - at[k - 1]) <= 2 for j in at):
+                    return None
+        parts = e.split("¤"); new = parts[0]
+        for k, rest in enumerate(parts[1:], 1):
+            r = m.group(k); n += r != "¤"
+            if r == "":                                                     # the mark goes, with one of the blanks around it
+                new = new.rstrip(" ") + (" " if new.rstrip(" ") and rest[:1] not in ".,;:)" else "") + rest.lstrip(" ")
+            else:
+                new += r + rest
+        if C.problems(g, new):
+            return None
+        out.append(new)
+    return ("\n\n".join(out), n) if n else None
+
+
 def cmd_publish(a):
     runs = json.load(open(a.runs, encoding="utf-8")) if a.runs else {}
     dirs = a.dirs.split(",") if a.dirs else DIRS
@@ -313,18 +359,35 @@ def cmd_publish(a):
     rev = review_result(a.review) if a.review else None
     rev_path = None if not rev else os.path.join(os.path.abspath(a.out), "REVIEW.md") if a.out else os.path.join(HERE, dirs[-1], "english_review.md")
     sampled = {h["key"] for h in rev[2].values()} if rev else set()
-    for b in batches(a.dest):
-        host, G, E, res = read_batch(a.dest, b)
-        if E is None:
-            continue
-        for n, h in host["sections"].items():
-            if h["kind"] != "page":
+    later = {}                                                   # folders of pages translated anew: {tag: controls of its check}
+    for dest in [a.dest] + (a.more.split(",") if getattr(a, "more", None) else []):
+        tag = "" if dest == a.dest else os.path.basename(os.path.normpath(dest)) + "/"
+        if tag:
+            rp, sp = os.path.join(dest, "runs.json"), os.path.join(dest, "score.json")
+            runs.update({tag + k: v for k, v in (json.load(open(rp, encoding="utf-8")) if os.path.exists(rp) else {}).items()})
+            later[tag.rstrip("/")] = (json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}).get("controls")
+        for b in batches(dest):
+            host, G, E, res = read_batch(dest, b)
+            if E is None:
                 continue
-            if res[n]:
-                failed.append(h["key"]); continue
-            if h["key"] not in cur or cur[h["key"]]["sha"] != h["sha"]:
-                stale.append(h["key"]); continue
-            done[h["key"]] = dict(english=E[n], batch=b, model=(runs.get(b) or {}).get("model", a.model), **cur[h["key"]])
+            for n, h in host["sections"].items():
+                if h["kind"] != "page":
+                    continue
+                if tag and (res[n] or h["key"] not in cur or cur[h["key"]]["sha"] != h["sha"]):
+                    continue                                     # a later translation counts only if it passes and is of the German as it stands
+                if res[n]:
+                    failed.append(h["key"]); continue
+                got = None
+                if h["key"] in cur and cur[h["key"]]["sha"] != h["sha"]:
+                    got = carry(G[n], E[n], cur[h["key"]]["text"])         # only unread formula marks settled since?
+                if h["key"] not in cur or (cur[h["key"]]["sha"] != h["sha"] and got is None):
+                    stale.append(h["key"]); continue
+                done[h["key"]] = dict(english=got[0] if got else E[n], batch=tag + b, model=(runs.get(tag + b) or {}).get("model", a.model), **cur[h["key"]])
+                if got:
+                    done[h["key"]].update(carried=got[1], translated_sha=h["sha"])
+                if tag:
+                    done[h["key"]]["again"] = True
+    stale = [k for k in stale if k not in done]
     for d in dirs:
         mine = [x for x in done.values() if x["dir"] == d]
         allp = [s for s in cur.values() if s["dir"] == d]
@@ -342,6 +405,12 @@ def cmd_publish(a):
             said = "" if not rev else (f"  A second reader compared {rev[0]['pages']} of the pages with the German and found {rev[0]['planted_caught']} of {rev[0]['planted']} faults planted for it "
                                        f"and {rev[0]['own_sure_changing_the_meaning']} of its own that change the meaning at certainty {rev[0]['certainty_from']} or more "
                                        f"([the review]({os.path.relpath(rev_path, out)})); this page was {'' if x['key'] in sampled else 'not '}among them.")
+            if x.get("again"):
+                said += "  **This page was translated anew after unread formula marks of its German were settled** (the page file says how)."
+            if x.get("carried"):
+                said += (f"  **After the translation {x['carried']} unread formula mark{'s' if x['carried'] != 1 else ''} of the German {'were' if x['carried'] != 1 else 'was'} settled** "
+                         "(the page file says how); the English was changed at "
+                         f"{'those places' if x['carried'] != 1 else 'that place'} by program (`english.py`, `carry`) and was not translated anew.")
             body = [f"# {x['title']}: English", "", " · ".join(nav), "", NOTE.format(back=f"{back}/{x['file']}", sha=x["sha"][:16], model=x["model"], review=said), "", en, ""]
             open(os.path.join(out, x["file"]), "w", encoding="utf-8").write("\n".join(body))
             f = C.feats(en)
@@ -363,9 +432,10 @@ def cmd_publish(a):
         score = json.load(open(os.path.join(a.dest, "score.json"), encoding="utf-8")) if os.path.exists(os.path.join(a.dest, "score.json")) else {}
         prov = dict(what="English of the running German text of the page files of this folder's parent", made_by="scripts/ms1927/english.py publish",
                     chain="gb1 chain v3 reading (see the parent folder), then translation step t1: one reader a batch of pages, text only, accepted by scripts/ms1927/english_check.py",
-                    brief=BRIEF, guide=GUIDE, pages={x["key"]: dict(file=x["file"], batch=x["batch"], model=x["model"], german_sha256=x["sha"]) for x in mine},
+                    brief=BRIEF, guide=GUIDE, pages={x["key"]: dict(dict(file=x["file"], batch=x["batch"], model=x["model"], german_sha256=x["sha"]),
+                                          **(dict(translated_german_sha256=x["translated_sha"], formula_marks_settled_since_by_program=x["carried"]) if x.get("carried") else {})) for x in mine},
                     runs={b: r for b, r in runs.items() if any(x["batch"] == b for x in mine)},
-                    controls=score.get("controls"), not_translated=sorted(s["key"] for s in allp if s["key"] not in done),
+                    controls=score.get("controls"), **(dict(controls_of_pages_translated_anew=later) if later and any(x.get("again") for x in mine) else {}), not_translated=sorted(s["key"] for s in allp if s["key"] not in done),
                     review=dict(rev[0], run=runs.get("review"), pages_compared=sorted(sampled & {x["key"] for x in mine})) if rev else None)
         json.dump(prov, open(os.path.join(out, "PROVENANCE.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         print(f"{os.path.relpath(out, HERE)}: {n} of {len(allp)} pages")
@@ -391,7 +461,8 @@ def cmd_publish(a):
                 "Text struck out on the paper is left out; `¤` is a formula not read, `[word?]` a doubtful word, `⟨…⟩` an unread one.", ""]
         open(os.path.join(HERE, "edition/ms1927/notebook_en.md"), "w", encoding="utf-8").write("\n".join(head + out))
         print(f"edition/ms1927/notebook_en.md: {len(main_s)} + {len(early)} pages")
-    print(f"published {len(done)}; failed the check {len(failed)}; German changed since the packet {len(stale)}")
+    print(f"published {len(done)}; failed the check {len(failed)}; German changed since the packet {len(stale)}; "
+          f"carried over where only formula marks were settled {sum(1 for x in done.values() if x.get('carried'))} pages ({sum(x.get('carried', 0) for x in done.values())} marks)")
 
 
 # ---------------------------------------------------------------- review: a second reader compares English and German
@@ -571,6 +642,7 @@ def main():
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("--runs"); p.add_argument("--model", default="claude-sonnet-5-6")
     p.add_argument("--dirs"); p.add_argument("--out", help="where the English goes (one folder; default: en/ inside each folder of pages)")
     p.add_argument("--review", help="a review folder (review-packet): its counts go on the pages and its findings into a file beside them")
+    p.add_argument("--more", help="further packet folders, comma separated: pages translated anew after their German changed (each with its runs.json, score.json)")
     p.add_argument("--photos", help="folder of the photographs from the repository root, or 'none'"); p.add_argument("--title", help="name of the manuscript in the headings"); p.set_defaults(f=cmd_publish)
     p = sub.add_parser("review-packet"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--pages", type=int, default=20); p.add_argument("--plants", type=int, default=10)
     p.add_argument("--seed", type=int, default=86); p.add_argument("--development", help="page keys that go in unchanged and whose findings the host reads"); p.set_defaults(f=cmd_review_packet)

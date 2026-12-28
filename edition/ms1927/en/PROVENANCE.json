@@ -129,7 +129,9 @@
    "file": "p039.md",
    "batch": "b02",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "15386e68c5720799059d8d105882f6c2997693bf720080eb14b9f212b2d8c2b4"
+   "german_sha256": "9920e8bee1fa5a70ad8a2e6c4c3a3bf107b850ce0c73cd4c07f1c7d601a57886",
+   "translated_german_sha256": "15386e68c5720799059d8d105882f6c2997693bf720080eb14b9f212b2d8c2b4",
+   "formula_marks_settled_since_by_program": 1
   },
   "p040": {
    "file": "p040.md",
@@ -213,7 +215,9 @@
    "file": "p055.md",
    "batch": "b03",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "8a72c447a433e4333c3db7860911a8f684624e843f6f806d00418fdefe1de6e8"
+   "german_sha256": "05cfbc93880072498d693c6eb953c9430633bb46ebff6a006e53489a690be8db",
+   "translated_german_sha256": "8a72c447a433e4333c3db7860911a8f684624e843f6f806d00418fdefe1de6e8",
+   "formula_marks_settled_since_by_program": 1
   },
   "p108": {
    "file": "p108.md",
@@ -291,7 +295,9 @@
    "file": "p065.md",
    "batch": "b04",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "da15f6a0094ffc7eb63623c5be498b2792f8632285c87bab5652db613541c6d0"
+   "german_sha256": "530fcc3d6917585788679bf1cfa871a8ec5c190c80befa8e5b907ff6fca575c9",
+   "translated_german_sha256": "da15f6a0094ffc7eb63623c5be498b2792f8632285c87bab5652db613541c6d0",
+   "formula_marks_settled_since_by_program": 1
   },
   "p066": {
    "file": "p066.md",
@@ -425,12 +431,6 @@
    "model": "claude-sonnet-5-6",
    "german_sha256": "1e5d8f463a93068b45122605c4c5c09f7b0291586b448d2a9de07cb10f6415e0"
   },
-  "p084": {
-   "file": "p084.md",
-   "batch": "b04",
-   "model": "claude-sonnet-5-6",
-   "german_sha256": "12bb630e10dbcb801a0bea4cac68ba5b1b6a3bc5204823e0b00eb6bd39a8dfe3"
-  },
   "p085": {
    "file": "p085.md",
    "batch": "b05",
@@ -556,6 +556,12 @@
    "batch": "b05",
    "model": "claude-sonnet-5-6",
    "german_sha256": "bcbeac75cddb4fb41629bdce71f7bb428de8e9c84163ed9d38e469c799050e1c"
+  },
+  "p084": {
+   "file": "p084.md",
+   "batch": "h91/b01",
+   "model": "claude-sonnet-5-6",
+   "german_sha256": "a5683534ffb5bf8edc8c4d3c1d082f17ba8c7eca48268673d730ac9733bb3013"
   }
  },
  "runs": {
@@ -588,6 +594,13 @@
    "tokens": 83192,
    "tool_calls": 8,
    "brief": "config/translate_reading.md after the pilot (c20b6311)"
+  },
+  "h91/b01": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 38105,
+   "tool_calls": 6,
+   "brief": "config/translate_reading.md (fdcb5346)",
+   "why": "page 84 translated anew after two unread formula marks of its German were settled (notebook H91); controls: one reviewed page of 1929/30 as it stands, one with five words taken out"
   }
  },
  "controls": [
@@ -672,6 +685,30 @@
    "gaps_english": 5
   }
  ],
+ "controls_of_pages_translated_anew": {
+  "h91": [
+   {
+    "batch": "b01",
+    "kind": "control_plain",
+    "page": 30,
+    "passes": true,
+    "failures": [],
+    "chrf": 0.911,
+    "local_model": 0.83
+   },
+   {
+    "batch": "b01",
+    "kind": "control_gapped",
+    "page": 53,
+    "passes": true,
+    "failures": [],
+    "planted": 5,
+    "supplied": 0,
+    "gaps_german": 5,
+    "gaps_english": 5
+   }
+  ]
+ },
  "not_translated": [],
  "review": {
   "pages": 20,

@@ -1,0 +1,65 @@
+number	page	photo side	row	kind	key
+1	17	IMG_1098_R	7	place between words	nothing
+2	17	IMG_1098_R	12	asked: p017_l12	-
+3	17	IMG_1098_R	16	asked: p017_l16	-
+4	17	IMG_1098_R	17	asked: p017_l17	-
+5	18	IMG_1099_L	0	formula taken out	$7$
+6	18	IMG_1099_L	4	place between words	nothing
+7	18	IMG_1099_L	7	formula taken out	$(m,n)$
+8	18	IMG_1099_L	15	asked: p018_l15	-
+9	26	IMG_1103_L	20	asked: p026_l20	-
+10	39	IMG_1109_R	2	asked: p039_l02	-
+11	42	IMG_1111_L	4	asked: p042_l04	-
+12	47	IMG_1113_R	3	asked: p047_l03	-
+13	47	IMG_1113_R	8	place between words	nothing
+14	47	IMG_1113_R	11	formula taken out	$Seq$
+15	55	IMG_1117_R	4	formula taken out	$P(x)$
+16	55	IMG_1117_R	14	formula taken out	$P(x)$
+17	55	IMG_1117_R	17	asked: p055_l17	-
+18	56	IMG_1118_S	2	asked: p056_l02	-
+19	56	IMG_1118_S	3	place between words	nothing
+20	56	IMG_1118_S	18	formula taken out	$\varphi(n)$
+21	56	IMG_1118_S	20	formula taken out	$\varphi(n)$
+22	63	IMG_1123_L	3	formula taken out	$2 < 3$
+23	63	IMG_1123_L	5	formula taken out	$a$
+24	63	IMG_1123_L	15	asked: p063_l15	-
+25	63	IMG_1123_L	23	asked: p063_l23	-
+26	65	IMG_1124_L	1	asked: p065_l01	-
+27	65	IMG_1124_L	6	formula taken out	$x$
+28	65	IMG_1124_L	17	place between words	nothing
+29	81	IMG_1133_R	4	formula taken out	$\mathfrak{A}$
+30	81	IMG_1133_R	15	asked: p081_l15	-
+31	81	IMG_1133_R	17	place between words	nothing
+32	81	IMG_1133_R	25	formula taken out	$A$
+33	82	IMG_1134_S	8	asked: p082_l08	-
+34	82	IMG_1134_S	16	formula taken out	$Z 0$
+35	82	IMG_1134_S	21	formula taken out	$Z a \& Z b$
+36	83	IMG_1135_L	1	asked: p083_l01	-
+37	83	IMG_1135_L	1	asked: p083_l01b	-
+38	83	IMG_1135_L	4	formula taken out	$y$
+39	83	IMG_1135_L	12	formula taken out	$\mathfrak{A} a$
+40	84	IMG_1135_R	9	asked: p084_l09	-
+41	84	IMG_1135_R	11	asked: p084_l11	-
+42	84	IMG_1135_R	12	formula taken out	$\kappa_a A a$
+43	84	IMG_1135_R	14	asked: p084_l14	-
+44	84	IMG_1135_R	19	formula taken out	$\kappa$
+45	84	IMG_1135_R	24	asked: p084_l24	-
+46	87	IMG_1137_L	20	asked: p087_l20	-
+47	92	IMG_1140_L	4	asked: p092_l04	-
+48	92	IMG_1140_L	8	place between words	nothing
+49	92	IMG_1140_L	15	formula taken out	$\mathfrak{B} a \to \mathfrak{A}$
+50	92	IMG_1140_L	19	asked: p092_l19	-
+51	92	IMG_1140_L	23	formula taken out	$\vee$
+52	95	IMG_1141_R	2	formula taken out	$\to \mathfrak{A}c \& \mathfrak{T}c$
+53	95	IMG_1141_R	5	formula taken out	$\mathfrak{S}$
+54	95	IMG_1141_R	8	asked: p095_l08	-
+55	113	IMG_1132_R	4	formula taken out	$a = a$
+56	113	IMG_1132_R	18	asked: p113_l18	-
+57	113	IMG_1132_R	22	formula taken out	$\varepsilon_a Aa$
+58	115	IMG_1138_L	5	formula taken out	$\delta$
+59	115	IMG_1138_L	10	asked: p115_l10	-
+60	115	IMG_1138_L	13	formula taken out	$\mathfrak{S} \to \mathfrak{T}$
+61	117	IMG_1144_R	4	formula taken out	$\varepsilon$
+62	117	IMG_1144_R	15	place between words	nothing
+63	117	IMG_1144_R	20	asked: p117_l20	-
+64	117	IMG_1144_R	23	formula taken out	$g(a)$

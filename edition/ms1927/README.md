@@ -201,6 +201,22 @@ its verdicts on these pages were the same at every row asked in both forms.  `re
 2k.)  A verdict is still a reading by a model of the same kind as the first reader; it is recorded as
 such, and no person has checked one.
 
+**The formula marks left.**  After these stages 28 places stood as `¤`: a formula on the paper that nobody had typed.
+They went before two channels that did not see each other (28 Dec 2026).  Two readers got the row, its neighbours
+and the photograph of the row, and no argument; 14 hidden controls lay among their 42 rows (a typed formula taken
+out, a mark set between two words), and each reader had all 14 right.  They typed the same at the same place at
+11 of the 28 marks.  A third reader got the typed pages of the 20 pages concerned and **no photograph**, and was
+asked what the sentence and the argument fix at each of 64 numbered places, or that they fix nothing: among
+them 28 typed formulas taken out (named at 24, the one that stood there at 20) and 8 places between words (no
+formula named at any).  **A mark is printed as a doubtful formula `[$…$?]` only where both readers of the ink
+typed the same and the reader of the argument, alone, named that formula: 3 marks.  It is taken out only where
+all three found nothing: 2 marks.  23 stay `¤`**, and what the readers typed there is listed in the page's
+table as candidates, not as text.  The held-back transcription cannot check these five places: three lie on
+pages it does not cover, and at the other two its formula score is the same before and after.  Folders [`unread_marks_h90`](../../annotations/ms1927/unread_marks_h90/README.md) and
+[`unread_marks_h91`](../../annotations/ms1927/unread_marks_h91/README.md); programs `scripts/ms1927/marks.py`,
+`scripts/ms1927/marks_argument.py`.  The English of three of the four pages was changed at the mark by program
+and that of page 84 translated anew.
+
 **Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v3: v2, which read the pages, and one stage added, the third look at letters), the
 commit of the code, every stage with its model, the number of readers and their tokens for each of the
 two runs, and for each page the stages it went through.  Every page file names the chain in its
@@ -217,7 +233,7 @@ so in the remark); the collator's changes for such rows are listed on the page w
 and show in the running text of the page that took them.
 
 <!-- collated pages: written by scripts/ms1927/collate.py edition -->
-92 of the 92 pages are collated so far: 1940 changes applied, 1366 of them formulas read; 28 formula marks left unread; 244 doubts listed and not applied.
+92 of the 92 pages are collated so far: 1940 changes applied, 1366 of them formulas read; 23 formula marks left unread; 244 doubts listed and not applied.
 
 | page | no. | changes applied | of them formulas read | formula marks left | doubts listed, not applied |
 |---|---|---|---|---|---|
@@ -239,7 +255,7 @@ and show in the running text of the page that took them.
 | [36](p036.md) | 34 | 37 | 30 | 0 | 0 |
 | [37](p037.md) | 35 | 34 | 30 | 0 | 5 |
 | [38](p038.md) | 36 | 8 | 6 | 0 | 3 |
-| [39](p039.md) | 37 | 22 | 15 | 1 | 4 |
+| [39](p039.md) | 37 | 22 | 15 | 0 | 4 |
 | [40](p040.md) | 38 | 16 | 13 | 0 | 1 |
 | [41](p041.md) | 39 | 14 | 2 | 0 | 5 |
 | [42](p042.md) | 40 | 14 | 10 | 1 | 3 |
@@ -253,7 +269,7 @@ and show in the running text of the page that took them.
 | [52](p052.md) | 48 | 9 | 6 | 0 | 2 |
 | [53](p053.md) | 49 | 34 | 22 | 0 | 1 |
 | [54](p054.md) | 50 | 16 | 11 | 0 | 5 |
-| [55](p055.md) | 51 | 25 | 18 | 1 | 2 |
+| [55](p055.md) | 51 | 25 | 18 | 0 | 2 |
 | [108](p108.md) | 52 | 13 | 6 | 0 | 1 |
 | [56](p056.md) | 53 | 8 | 5 | 1 | 2 |
 | [57](p057.md) | 54 | 23 | 18 | 0 | 3 |
@@ -266,7 +282,7 @@ and show in the running text of the page that took them.
 | [62](p062.md) | 61 | 23 | 13 | 0 | 2 |
 | [63](p063.md) | 62 | 18 | 10 | 2 | 7 |
 | [64](p064.md) | 63 | 7 | 6 | 0 | 1 |
-| [65](p065.md) | 64 | 14 | 6 | 1 | 6 |
+| [65](p065.md) | 64 | 14 | 6 | 0 | 6 |
 | [66](p066.md) | 65 | 8 | 7 | 0 | 9 |
 | [67](p067.md) | 66 | 0 | 0 | 0 | 0 |
 | [68](p068.md) | 67 | 8 | 6 | 0 | 0 |
@@ -289,7 +305,7 @@ and show in the running text of the page that took them.
 | [114](p114.md) | 84 | 20 | 19 | 0 | 0 |
 | [82](p082.md) | 85 | 25 | 17 | 1 | 1 |
 | [83](p083.md) | 86 | 17 | 14 | 2 | 3 |
-| [84](p084.md) | 87 | 29 | 20 | 4 | 6 |
+| [84](p084.md) | 87 | 29 | 20 | 2 | 6 |
 | [85](p085.md) | 88 | 27 | 21 | 0 | 1 |
 | [86](p086.md) | 89 | 23 | 16 | 0 | 2 |
 | [87](p087.md) | 90 | 18 | 7 | 1 | 6 |

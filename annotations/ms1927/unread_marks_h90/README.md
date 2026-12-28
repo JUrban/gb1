@@ -1,6 +1,9 @@
 # The formula marks the collation of the 1927 notebook left unread, before two blind readers (H90)
 
-**Listed, not applied: nothing in `edition/ms1927` was changed by this round.**
+**Listed, not applied: nothing in `edition/ms1927` was changed by this round alone.**  A second round put the
+same marks before a reader who had the argument and no photograph ([H91](../unread_marks_h91/README.md)); where
+that reader named the formula both readers here had typed (3 marks), or all three found nothing (2 marks),
+the edition was changed.
 
 The edition of the 1927 notebook has 28 places where a formula stands and nobody typed it (`¤`).  Two readers
 (`claude-opus-5-6`, `claude-sonnet-5-6`), each alone, got the row with the mark, two typed rows above and

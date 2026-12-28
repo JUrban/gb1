@@ -592,7 +592,7 @@
   "number": 37,
   "run": "N79",
   "rows": 21,
-  "words": 269,
+  "words": 268,
   "sum_p": 212.21,
   "H": 150,
   "M": 86,
@@ -605,7 +605,7 @@
   "collated": {
    "applied": 22,
    "formulas": 15,
-   "formula_marks_left": 1,
+   "formula_marks_left": 0,
    "doubts": 4,
    "not_placed": 0
   },
@@ -1045,7 +1045,7 @@
   "collated": {
    "applied": 25,
    "formulas": 18,
-   "formula_marks_left": 1,
+   "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
   },
@@ -1438,7 +1438,7 @@
   "number": 64,
   "run": "N79",
   "rows": 20,
-  "words": 204,
+  "words": 203,
   "sum_p": 155.41,
   "H": 92,
   "M": 82,
@@ -1451,7 +1451,7 @@
   "collated": {
    "applied": 14,
    "formulas": 6,
-   "formula_marks_left": 1,
+   "formula_marks_left": 0,
    "doubts": 6,
    "not_placed": 0
   },
@@ -2178,7 +2178,7 @@
   "number": 87,
   "run": "N79",
   "rows": 14,
-  "words": 237,
+  "words": 240,
   "sum_p": 70.28,
   "H": 46,
   "M": 32,
@@ -2191,7 +2191,7 @@
   "collated": {
    "applied": 29,
    "formulas": 20,
-   "formula_marks_left": 4,
+   "formula_marks_left": 2,
    "doubts": 6,
    "not_placed": 0
   },

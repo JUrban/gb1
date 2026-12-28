@@ -1,0 +1,34 @@
+{
+ "registered_and_reported": "H91",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "4ae0fd71",
+ "blind_half": "annotations/ms1927/unread_marks_h90 (H90)",
+ "harness": "Claude Code sub-agent, one folder, text only, no network, no programs",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 65298,
+   "tool_calls": 5
+  }
+ },
+ "tokens_in_all": 65298,
+ "pipeline": "collated token lists of the edition -> scripts/ms1927/marks_argument.py packet (the 20 pages with a mark as the edition prints them, 64 numbered places: 28 marks, 28 typed formulas taken out, 8 places set between words) -> one reader without pictures -> marks_argument.py score (against the blind readers of H90), check (sums over the held-back blocks), publish -> marks.py apply in scripts/ms1927/rebuild_edition.sh",
+ "brief": "TASK.md in this folder",
+ "outcome": {
+  "the mark stays": 23,
+  "taken out": 2,
+  "printed as doubtful": 3
+ },
+ "applied_to_the_edition": true,
+ "departures": [
+  "none in the round; declared before it: the host had seen the edition's own text of rows 0 to 14 of page 17, which hold one of the marks"
+ ],
+ "files": {
+  "places.tsv": "4c9761e06464041ec0a8b49810746e33d18da7bfe86d7c57b3fa2682e35f84c2",
+  "pages.md": "155de18ec31c75b203b2c0725288125cc8c573b22ed5c95db4a22d787a63bc4e",
+  "TASK.md": "09f6018c09085a672ae013873489b157f77d1f7bbfd17ee43900ec981f42b20b",
+  "opus/answers.tsv": "151e129f48d8c5d7f4cc9f21d3fa33a0fdd46bb850d8b841804b53205a6c4a95",
+  "outcome.json": "576c79ff2c9e755613d4f9458c5bf190a34793613700a5b3f73eaccd7f35ff40",
+  "check.json": "da49713206d7f6af6de64b1275f0d959402502c1600422306aa3f796f2cdb264"
+ }
+}

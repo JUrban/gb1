@@ -1,0 +1,21 @@
+{
+ "blocks": 9,
+ "pages": 31,
+ "n before": 60,
+ "n after": 60,
+ "exact before": 14,
+ "exact after": 14,
+ "off before": 36,
+ "off after": 36,
+ "unread before": 10,
+ "unread after": 10,
+ "extra before": 33,
+ "extra after": 33,
+ "wrong before": 358,
+ "wrong after": 358,
+ "symbols before": 303,
+ "symbols after": 303,
+ "gate_met": true,
+ "rule_of_h90_met": true,
+ "changed": 2
+}

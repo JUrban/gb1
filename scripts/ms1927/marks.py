@@ -414,8 +414,8 @@ def apply_outcome(tokens, pname, marks, by=BY):
             if not t["text"].strip():
                 drop.add(cand[0])
         else:
-            t["text"] = t["text"].replace(MARK, typed_of(x["printed"])); t["cert"] = 70; t["by"] = by
-        t["mark_read"] = dict(decision=x["decision"], name=x["name"]); done.append(x["name"])
+            t["text"] = t["text"].replace(MARK, typed_of(x["printed"])); t["cert"] = 70
+        t["mark_read"] = dict(decision=x["decision"], name=x["name"], by=by); done.append(x["name"])
     return [t for i, t in enumerate(out) if i not in drop], done
 
 
@@ -458,30 +458,47 @@ def cmd_apply(a):
             if not mine or "tokens" not in A:
                 continue
             A["tokens"], done = apply_outcome(A["tokens"], pname, mine, by=a.by)
-            A["marks_read"] = dict(by=a.by, readers=out["readers"], marks=[{k: x[k] for k in ("name", "row", "ord", "decision", "printed", "why", "answers")} | dict(found=x["name"] in done) for x in mine])
+            A["marks_read"] = dict(by=a.by, readers=out["readers"], argument_readers=out.get("argument_readers"),
+                                   marks=[{k: x.get(k) for k in ("name", "row", "ord", "decision", "printed", "why", "answers", "argument")} | dict(found=x["name"] in done) for x in mine])
             json.dump(A, open(f, "w", encoding="utf-8"), ensure_ascii=False); n += len(done)
     print(f"{n} marks changed in the lists ({sum(x['decision'] in ('printed as doubtful', 'taken out') for x in out['marks'])} to change)")
 
 
 def marks_section(A):
-    """The section of a page file on its formula marks that went before two blind readers (cmd_edition of collate.py)."""
+    """The section of a page file on its formula marks that went before readers (cmd_edition of collate.py): two
+    readers of the ink alone and, where the outcome has one, a reader of the argument alone."""
     R = A.get("marks_read")
     if not R:
         return []
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
-    rd = R["readers"]; names = sorted(rd)
-    rows = ["| row | outcome | printed | " + " | ".join(MODELS.get(n, n) for n in names) + " | why |", "|---|---|---|" + "---|" * len(names) + "---|"]
+    rd = R["readers"]; names = sorted(rd); ar = R.get("argument_readers") or {}; an = sorted(ar); M = lambda n: MODELS.get(n, n)
+    rows = ["| row | outcome | printed | " + " | ".join(f"{M(n)}, from the ink" for n in names) + "".join(f" | {M(n)}, from the argument" for n in an) + " | why |",
+            "|---|---|---|" + "---|" * (len(names) + len(an)) + "---|"]
     for x in R["marks"]:
+        arg = "".join(f" | {cell((x.get('argument') or {}).get(n, {}).get('answer', ''))} ({(x.get('argument') or {}).get(n, {}).get('certainty', '')})" for n in an)
         rows.append(f"| l{x['row']:02d} | {x['decision']} | {cell(x['printed']) if x['printed'] else ''} | " +
-                    " | ".join(f"{cell(x['answers'][n]['answer'])} ({x['answers'][n]['certainty']})" for n in names) + f" | {cell(x['why'])} |")
+                    " | ".join(f"{cell(x['answers'][n]['answer'])} ({x['answers'][n]['certainty']})" for n in names) + arg + f" | {cell(x['why'])} |")
     c = collections.Counter(x["decision"] for x in R["marks"])
-    return ["## Formula marks before two blind readers", "",
-            f"The formula marks that the collation left on this page went before two readers ({', '.join(MODELS.get(n, n) for n in names)}), each alone, with the row, "
-            "the typed rows above and below and the photograph of the row from the page built wider, and no argument (`scripts/ms1927/marks.py`, notebook H90).  "
-            "A mark is printed as a doubtful formula if both typed the same at the same place, taken out if both found only shorthand there, and left otherwise.  "
-            f"On this page: {c.get('printed as doubtful', 0)} printed as doubtful, {c.get('taken out', 0)} taken out, {sum(v for k, v in c.items() if k not in ('printed as doubtful', 'taken out'))} left.  "
-            "Hidden controls of the round: " + "; ".join(f"{MODELS.get(n, n)} {rd[n]['formula_controls_right']} of {rd[n]['formula_controls']} formulas taken out typed as they stood, "
-                                                          f"{rd[n]['planted_controls_right']} of {rd[n]['planted_controls']} marks set between words answered `nothing`" for n in names) + ".", ""] + rows + [""]
+    here = (f"On this page: {c.get('printed as doubtful', 0)} printed as doubtful, {c.get('taken out', 0)} taken out, "
+            f"{sum(v for k, v in c.items() if k not in ('printed as doubtful', 'taken out'))} left.  ")
+    ink = "; ".join(f"{M(n)} {rd[n]['formula_controls_right']} of {rd[n]['formula_controls']} formulas taken out typed as they stood, "
+                    f"{rd[n]['planted_controls_right']} of {rd[n]['planted_controls']} marks set between words answered `nothing`" for n in names)
+    if not an:
+        return ["## Formula marks before two blind readers", "",
+                f"The formula marks that the collation left on this page went before two readers ({', '.join(M(n) for n in names)}), each alone, with the row, "
+                "the typed rows above and below and the photograph of the row from the page built wider, and no argument (`scripts/ms1927/marks.py`, notebook H90).  "
+                "A mark is printed as a doubtful formula if both typed the same at the same place, taken out if both found only shorthand there, and left otherwise.  "
+                + here + "Hidden controls of the round: " + ink + ".", ""] + rows + [""]
+    arg = "; ".join(f"{M(n)} named a formula at {ar[n]['committed']} of {ar[n]['formula_controls']} formulas taken out, the one that stood there at {ar[n]['committed_right']}, "
+                    f"and no formula at {ar[n]['planted_no_formula']} of {ar[n]['planted']} places set between words" for n in an)
+    return ["## Formula marks before two readers of the ink and a reader of the argument", "",
+            f"The formula marks that the collation left on this page went before two readers ({', '.join(M(n) for n in names)}), each alone, with the row, the typed rows "
+            "above and below and the photograph of the row, and no argument (`scripts/ms1927/marks.py`, notebook H90); and, apart from them, before a reader "
+            f"({', '.join(M(n) for n in an)}) who had the typed pages and no photograph and was asked what the sentence and the argument fix at the place "
+            "(`scripts/ms1927/marks_argument.py`, notebook H91).  **A mark is printed as a doubtful formula only where both readers of the ink typed the same at the same "
+            "place and the reader of the argument named that formula; it is taken out only where all three found nothing there; otherwise it stays.**  What the readers "
+            "typed at a mark that stays is listed here as candidates and is no part of the text.  " + here +
+            "Hidden controls, from the ink: " + ink + ".  From the argument: " + arg + ".", ""] + rows + [""]
 
 
 def cmd_outcome(a):

@@ -135,3 +135,21 @@ def test_a_planted_fault_keeps_the_page_passing_and_is_found_by_the_words_a_revi
     span = E.locate(" not  provable, if one ", new) if "provable" in new else E.locate("to the second formula", new)
     assert span and span[0] < end + 25 and start - 25 < span[1]
     assert E.locate("words that are not there", new) is None
+
+
+def test_english_follows_a_settled_formula_mark():
+    de = "wir setzen ¤ gleich $a$ und $b$ und $c$, und die zahl ¤ ist gerade.\n\ndann gilt $b$."
+    en = "we set ¤ equal to $a$ and $b$ and $c$, and the number ¤ is even.\n\nthen $b$ holds."
+    got = E.carry(de, en, "wir setzen [$x$?] gleich $a$ und $b$ und $c$, und die zahl ist gerade.\n\ndann gilt $b$.")
+    assert got == ("we set [$x$?] equal to $a$ and $b$ and $c$, and the number is even.\n\nthen $b$ holds.", 2)
+    assert E.carry(de, en, de.replace("setzen ¤", "setzen [$x$ ?]"))[0].startswith("we set [$x$ ?] equal")        # with a blank before the question mark too
+    assert E.carry(de, en, de) is None                                            # nothing settled: not this function's case
+    assert E.carry(de, en, de.replace("gerade", "ungerade").replace("zahl ¤", "zahl")) is None      # a word changed too: stale
+    assert E.carry(de, en.replace("$a$ and $b$", "$b$ and $a$"), de.replace("setzen ¤", "setzen [$x$?]")) is None    # formulas in another order
+    near = "wir setzen ¤ gleich $a$, und die zahl ¤ ist gerade."                 # two marks on either side of one formula: not certain
+    assert E.carry(near, "we set ¤ equal to $a$, and the number ¤ is even.", near.replace("setzen ¤", "setzen [$x$?]")) is None
+    one = E.carry("es sei ¤ die menge $M$", "let the set $M$ be ¤", "es sei [$N$?] die menge $M$")
+    assert one == ("let the set $M$ be [$N$?]", 1)                                # a single mark is the same mark wherever it stands
+    gone = E.carry("die zahl ¤, die $a$ teilt", "the number ¤, which divides $a$", "die zahl, die $a$ teilt")
+    assert gone == ("the number, which divides $a$", 1)
+    assert E.carry("a ¤ b", "x ¤ y", "a ¤ b\n\nc") is None                        # another number of paragraphs

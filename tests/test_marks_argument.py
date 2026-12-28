@@ -31,6 +31,7 @@ def test_the_two_halves_must_agree():
     assert MA.decide(row, ["opus"])[:2] == ("printed as doubtful", "[$M$?]")
     assert MA.decide(dict(row, argument=arg("$N$")), ["opus"])[0] == "the mark stays" and "another formula" in MA.decide(dict(row, argument=arg("$N$")), ["opus"])[2]
     assert "does not fix" in MA.decide(dict(row, argument=arg("not determined")), ["opus"])[2]
+    assert "misses nothing" in MA.decide(dict(row, argument=arg("nothing")), ["opus"])[2] and MA.decide(dict(row, argument=arg("nothing")), ["opus"])[0] == "the mark stays"
     assert MA.decide(row, [])[0] == "the mark stays"                      # no reader of the argument counts
     out = dict(blind="taken out", same_place=True, answers=blind("nothing", "nothing"))
     assert MA.decide(dict(out, argument=arg("nothing")), ["opus"])[0] == "taken out"

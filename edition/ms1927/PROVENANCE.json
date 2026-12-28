@@ -2072,5 +2072,55 @@
   "rulings": "two lines for these pages (annotations/collation_rulings.tsv), both on the adviser's check of the photograph and the collator's note (note 72-moves): p. 75, the continuation of a row stands in front of a marginal group moved to the same word (both readers of the stage H61 chose the same, blind); p. 101, the words of a marginal note are moved in the order of their numbers (the layout step had put the first behind the others; ruling `numbered`, entered later the same day, one line of the page changes)",
   "known_places_no_setting_puts_right": "p. 75: the heading of the boxed laws is not at the star (the adviser's note 72-moves; at the neighbouring place of H61 one reader wrote that neither printed order is what the paper shows)",
   "chain": "gb1 chain v3.1"
+ },
+ "formula_marks_left_28_Dec_2026": {
+  "what": "the 28 formula marks the collation left: printed as a doubtful formula only where two readers of the ink typed the same at the same place and a reader of the argument, without the ink, named that formula; taken out only where all three found nothing",
+  "script": "scripts/ms1927/rebuild_edition.sh OUT (step `marks.py apply` with annotations/ms1927/unread_marks_h91/outcome.json)",
+  "readers_of_the_ink": {
+   "claude-opus-5-6": {
+    "tokens": 125244,
+    "tool_calls": 50
+   },
+   "claude-sonnet-5-6": {
+    "tokens": 133205,
+    "tool_calls": 51
+   }
+  },
+  "reader_of_the_argument": {
+   "claude-opus-5-6": {
+    "tokens": 65298,
+    "tool_calls": 5
+   }
+  },
+  "english": {
+   "carried by program (english.py carry)": [
+    39,
+    55,
+    65
+   ],
+   "translated anew (claude-sonnet-5-6, 38,105 tokens, 6 tool calls)": [
+    84
+   ]
+  },
+  "tokens_in_all": 361852,
+  "marks": {
+   "asked": 28,
+   "printed_as_doubtful": 3,
+   "taken_out": 2,
+   "left": 23
+  },
+  "pages_changed": [
+   39,
+   55,
+   65,
+   84
+  ],
+  "pages_with_the_table": 20,
+  "records": [
+   "annotations/ms1927/unread_marks_h90",
+   "annotations/ms1927/unread_marks_h91"
+  ],
+  "notebook": "H90, H91",
+  "tests": "399 of 399"
  }
 }
