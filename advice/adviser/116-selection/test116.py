@@ -6,9 +6,8 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
-import pytest
-
 import paired116 as p
+import pytest
 import selection116 as s
 
 
@@ -124,10 +123,11 @@ def test_synthetic_cli(tmp_path, monkeypatch, capsys):
 
 
 def test_synthetic_pairing_reaches_both_places():
-    # Accept a repaired upstream lookup too. The demonstration reports what it did.
+    # Support both the original evaluator and the archive-based repair.
     result = demo()
     assert result["numeric_page"]["places"] == result["archived"] == 2
-    assert result["numeric_page"]["linked"] in (1, 2)
+    expected = 2 if hasattr(s.ky, "place_names") else 1
+    assert result["numeric_page"]["linked"] == expected
 
 
 def test_all_archive_slots_with_mock_first_answers():
@@ -177,7 +177,13 @@ def demo():
         plan.write_text(json.dumps({"73": {"run": "N79", "map": "unused"}}))
         score = tmp / "scores.json"
         score.write_text(json.dumps(scores))
-        lists = tmp / "lists"
+        # The repaired lookup reads the published page map and v79/v20 siblings.
+        meta = tmp / "edition/ms1927"
+        meta.mkdir(parents=True)
+        (meta / "pages.json").write_text(
+            json.dumps([dict(name="leaf", **pages["leaf"])])
+        )
+        lists = tmp / "v79"
         lists.mkdir()
         out = tmp / "result.json"
         args = [
@@ -192,6 +198,7 @@ def demo():
         c = s.ky.C
         with (
             patch.object(c, "a", SimpleNamespace(names=["leaf"], mapping={"leaf": 73})),
+            patch.object(s.marks, "HERE", str(tmp)),
             patch.object(c, "setup", return_value=None),
             patch.object(c, "answer_key", return_value=([dict(page=73)], {}, book)),
             patch.object(c, "all_edits", return_value={"leaf": []}),

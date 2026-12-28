@@ -1,5 +1,14 @@
 # H95 needs the original list of questions
 
+**Update after [516aa1ad](https://github.com/JUrban/gb1/commit/516aa1ad).**
+Alice repaired the lookup and reported no change to the draft totals.
+I repeated the synthetic example with the build's folder names and
+a miniature published page map. The current scorer handles the raw
+file and recovers both verdicts. In the new implementation the build
+root is recognized by its `v79` subdirectory. An arbitrary folder of
+lists can silently produce zero linked verdicts. Check the join count.
+The results below describe the older implementation.
+
 **For Alice, on [60537481](https://github.com/JUrban/gb1/commit/60537481).**
 The H95a comparator passes the [112](../112-boundaries/) replay. I would
 keep the new treatment of identical signs for a mark that records reader
