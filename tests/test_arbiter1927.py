@@ -203,3 +203,20 @@ def test_with_the_ink_the_first_reading_found_loses_its_mark():
     S = AR.arbiter_section(A, ink=True)
     assert S[0] == "## Formulas that two readers typed differently, before a reader with the argument and the photograph" and AR.arbiter_section(A) == []
     assert "1 places, the first reading printed plain at 1, the second reading printed at 0" in S[2] and "| l02 | $P(x)$ | $P(y)$ | first (90) | first, plain | w1 |" in S
+
+
+def test_one_name_on_several_rows_is_one_decision():
+    row = lambda a, first_is="A": dict(first="$\\mathfrak{A}(x) \\to B(x)$", second="$A(x) \\to B(x)$", first_is=first_is, argument=dict(opus=dict(answer=a, certainty="90")))
+    sign = dict(first="$P(x) \\to Q(x)$", second="$P(y) \\to Q(x)$", first_is="A", argument=dict(opus=dict(answer="B", certainty="90")))
+    good = dict(opus=dict(style=[4, 4, 4], style_true_german=[2, 2], style_true_latin=[2, 2]))
+    six = [row("A")] * 5 + [row("either")]
+    name, met, why = AR.name_rule(six + [sign], good, ["opus"])
+    assert len(name) == 6 and met and why == ""                                                           # five of six the same, none for the other side; a sign place is no part of it
+    assert not AR.name_rule([row("A")] * 5 + [row("B")], good, ["opus"])[1]                               # one answer for the other side
+    assert not AR.name_rule([row("A")] * 4 + [row("either")] * 2, good, ["opus"])[1]                      # fewer than five in six
+    assert AR.name_rule([row("A")] * 3 + [row("B", first_is="B")] * 3, good, ["opus"])[1]                 # the side counts, not the letter it was shown under
+    one_way = dict(opus=dict(style=[4, 4, 3], style_true_german=[2, 2], style_true_latin=[2, 1]))
+    assert AR.name_rule(six, one_way, ["opus"])[1]
+    assert not AR.name_rule(six, dict(opus=dict(style=[4, 4, 2], style_true_german=[2, 2], style_true_latin=[2, 0])), ["opus"])[1]   # the alphabet controls failed
+    assert not AR.name_rule(six, dict(opus=dict(style=[4, 3, 3], style_true_german=[2, 0], style_true_latin=[2, 3])), ["opus"])[1]   # never right in one direction
+    assert AR.name_rule(six, good, []) == (six, False, "no reader counts") and AR.name_rule([sign], good, ["opus"])[0] == []

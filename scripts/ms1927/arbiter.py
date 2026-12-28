@@ -731,6 +731,27 @@ def decide(row, counting, ink=False, min_cert=80):
     return "as it was", "no answer" if got == {"no answer"} else "the readers of the argument differ"
 
 
+def name_rule(rows, readers, counting):
+    """Places that differ in the alphabet of letters alone are, after the style rule, one name typed as a group and
+    repeated down a page: one decision, not as many as there are rows.  They are acted on only if every counting
+    reader chose the true alphabet at 3 or more of the alphabet controls, at least once in each direction, and its
+    answers at these places are one and the same at five in six or more, with none for the other side (H99, rule 3).
+    -> (the rows of the name, met, why not)."""
+    from formulas import differ_in
+    name = [r for r in rows if differ_in(r["first"], r["second"])[0] == "style"]
+    if not name or not counting:
+        return name, bool(name) and bool(counting), "no reader counts"
+    for n in counting:
+        v = readers[n]
+        if not (v.get("style", [0, 0, 0])[2] >= 3 and v.get("style_true_german", [0, 0])[1] >= 1 and v.get("style_true_latin", [0, 0])[1] >= 1):
+            return name, False, "the reader did not choose the true alphabet at enough of the alphabet controls"
+        side = collections.Counter(("first" if r["argument"][n]["answer"] == r["first_is"] else "second") for r in name if r["argument"][n]["answer"] in ("A", "B"))
+        top = max(side.values(), default=0)
+        if len(side) > 1 or 6 * top < 5 * len(name):
+            return name, False, "the reader's answers at the rows of the one name are not one and the same"
+    return name, True, ""
+
+
 def cmd_score(a):
     places, ans, readers, score = judge(a.dest)
     for n in readers:
@@ -755,6 +776,13 @@ def cmd_score(a):
     tally = collections.Counter()
     for row in score["asked"]:
         row["decision"], row["why"] = decide(row, counting, ink=ink, min_cert=a.min_cert)
+    if ink:
+        name, met, why_not = name_rule(score["asked"], score["readers"], counting)
+        score["name_rule"] = dict(places=len(name), met=met, why_not=why_not)
+        print(f"places that differ in the alphabet of one name: {len(name)}; the rule for a name is {'met' if met else 'not met: ' + why_not}")
+        for row in name if not met else []:
+            row["decision"], row["why"] = "as it was", "one name on several rows: " + why_not
+    for row in score["asked"]:
         held = "pages of held-back blocks" if row["page"] in MK.HELD else "other pages"
         tally[(row["sub"], row["why"].split(";")[0])] += 1; tally[(held, row["decision"])] += 1
     score["counting"] = counting; score["ink"] = ink
@@ -868,7 +896,7 @@ def cmd_check(a):
         T["blocks"] += 1; T["pages"] += len(read)
         for k in ("n", "exact", "off", "unread", "extra", "wrong", "symbols"):
             T[f"{k} before"] += f0.get(k, 0); T[f"{k} after"] += f1.get(k, 0)
-    print(f"held-back blocks with pages of the edition: {T['blocks']} ({T['pages']} pages); formulas changed by the outcome on them: {applied}")
+    print(f"held-back blocks with pages of the edition: {T['blocks']} ({T['pages']} pages); formulas changed or settled by the outcome on them: {applied}")
     for k in ("n", "exact", "off", "unread", "extra", "wrong", "symbols"):
         print(f"  formulas, {k}: {T[k + ' before']} -> {T[k + ' after']}")
     ok = T["exact after"] >= T["exact before"]
