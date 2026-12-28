@@ -22081,3 +22081,52 @@ of H105's answers is in the folder.
    closing message is asked for in fixed fields.
 *Expectation.*  Gate met.  `german` at 5 or 6: six in ten; a group apart: even odds.
 *Cost.*  About 100,000 tokens of Sonnet, one sitting.
+
+## H106 result: both makes set the same four formulas apart; asked for a script, one says German and the other Latin; open (28 Dec 2026, 23:59 UTC)
+
+*Run as registered,* with two small departures: the prompt had one sentence more than H105's (on the number
+of groups, repeating the brief) and the fixed closing message of rule 6; the program printed the gate for
+single German capitals as 6 where 5 was registered (default corrected; met either way).  Packet = H105's
+as built, file for file; unchanged afterwards; answers frozen.  Tool log: 45 calls, no path outside the
+folder, H105's folder not touched; **102,041 tokens of Sonnet** (stated: about 100,000).  The closing
+message kept to the six fields.  Order of work, from the log: the examples are first named in the command
+that wrote `groups.tsv`, after the write; the file was not written again.  I printed no line of the answer
+files.
+
+*Known items.*  Latin names 5 of 6, single Latin capitals 5 of 5, single German capitals 6 of 6, repeats
+2 of 2: **gate met**.  The two readers answer all 17 known items alike, the one "wrong" item included: the
+formula on another page that both typists have in Latin letters is `german` for both (95, 90).
+*The six asked.*  `latin` 4, `german` 1, `cannot tell` 1; with certainty 80 or more: 1 `latin`, 1 `german`.
+**Rule 4: open; the rows stay marked.**  Expected `german` at 5 or 6 (six in ten): wrong.
+*Counted besides (rule 5).*  Sonnet made 4 groups; two of them hold no known item, and they hold 6 items:
+**the same six that Opus set apart** (4 of the asked, both repeats).  Even odds expected; it happened, and
+item for item.
+*The six, reader by reader* (printed by program without item numbers): the four set apart by both are
+`german` 72 / `latin` 65, `german` 72 / `latin` 55, `german` 72 / `latin` 60 and `cannot tell` 35 / `cannot
+tell` 40; of the two that each put with a known shape, one is `german` for both (95, 82), the other
+`german` 72 / `latin` 82 (the formula H105's reader described as a struck name with a replacement above).
+
+*Reading.*
+1. **That these capitals are not plain is now seen by both makes without prompting.**  It is the one thing
+   in this dispute that two makes agree on.
+2. **The makes differ in which script they name there, with or without typings in front of them.**  H103's
+   lesson ("a reader shown two typings finds its own make's") was too narrow: the typing shown is not the
+   cause.  Each make names the same script every time it is asked, in three different kinds of round
+   (typing, choosing between two typings at the ink, grouping with no typing).  A third round of the same
+   two makes would tell nothing more.
+3. **Neither typing is a slip.**  If one shape lies over the other, each typist typed something that is on
+   the paper.  The edition's present state (one printed, marked doubtful, the other listed) says exactly
+   as much as is known.  What decides it is which stroke was written last, and that needs a person, or a
+   picture at a resolution that shows stroke order.
+4. **A formula the typists agree on can still be typed in the wrong alphabet.**  Two typists (Opus, Sonnet)
+   have a Latin name where two readers of the ink (Opus, Sonnet), shown no typing, see the German capital.
+   The typists had the rows around it and typed the name as it is spelled elsewhere; the grouping readers
+   had only shapes.  No stage of the chain looks at agreed formulas.  One case; it goes on the list of
+   things to test (a grouping round over every occurrence of the name: 16 formulas), not into the edition.
+5. My three earlier readings of this name were each wrong for the same reason (H105's entry); H104's "the
+   German typing is the outlier" now has two facts against it: one plain German capital on the page of the
+   six rows for both readers, and one on another page.
+
+*Not done.*  No change to the edition.  The question for a human reader, as narrow as I can put it: on one
+page, at four capitals of one name, which of two superposed shapes was written last; and whether the
+struck name with its replacement is read as the replacement.

@@ -1,0 +1,79 @@
+{
+ "registered_and_reported": "H106",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "d9738e28",
+ "harness": "Claude Code sub-agent, one folder, pictures and three text files, no network; one sitting",
+ "reader": {
+  "model": "claude-sonnet-5-6",
+  "tokens": 102041,
+  "tool_calls": 45
+ },
+ "tokens_stated_before_the_round": "about 100,000",
+ "packet": "the packet of H105 as built, file for file (hashes checked), without the first reader's answers",
+ "pictures": {
+  "items": 26,
+  "examples": 4,
+  "megapixels": 30.5,
+  "kept": "on the host only (data/ms1927/script_groups/h106); no picture is in Git"
+ },
+ "gate": {
+  "latin name": [
+   5,
+   6
+  ],
+  "latin single": [
+   5,
+   5
+  ],
+  "german single": [
+   6,
+   6
+  ],
+  "repeats": [
+   2,
+   2
+  ],
+  "met": true
+ },
+ "asked": {
+  "items": 6,
+  "latin": 4,
+  "german": 1,
+  "cannot tell": 1,
+  "no answer": 0
+ },
+ "asked_with_certainty_80_or_more": {
+  "latin": 1,
+  "german": 1
+ },
+ "decision_by_the_registered_rule": "open (rule 4): the rows stay marked",
+ "with_h105": {
+  "known_items_answered_alike": [
+   17,
+   17
+  ],
+  "items_in_groups_without_a_known_item": {
+   "h105": 6,
+   "h106": 6,
+   "the_same_items": 6
+  },
+  "asked_h105_to_h106": {
+   "german->latin": 4,
+   "german->german": 1,
+   "cannot tell->cannot tell": 1
+  }
+ },
+ "order_of_work_checked": "from the tool log: the examples first named in the command that wrote groups.tsv, after the write; groups.tsv not written again",
+ "departures": [
+  "one sentence more in the prompt than in H105's (on the number of groups, as the brief has it) and a closing message in fixed fields",
+  "the gate for single German capitals was printed as 6 by the program's default; the registered 5 is now the default; met either way"
+ ],
+ "files": {
+  "TASK.md": "488d25a4f6a6691c8605fb76756dc639c3d619a2caa1e8fd38da6804b26a028f",
+  "answers.tsv": "f5253af755f09fa20364b9f36c49e6066d9391f044ad9782dd2d2ddb67fd3e51",
+  "examples.md": "517f32aec5598934ba53ee432c0b58b1af0f14d39f1934fc87be3b4b75e1bda0",
+  "groups.tsv": "6b437b43991dd38649a215d0756cdfbc227ad586efcde10d2c279a30bc8ff2e2",
+  "items.tsv": "faad8f8eb7693e4c1b47ca4e4e4cb39247f2976a2b97dfd14c7a866e52b8de6d",
+  "score.json": "378268b2ff4248f03ffc9867112b650656bd30d441731f5609d569edaa60517e"
+ }
+}

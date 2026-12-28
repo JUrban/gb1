@@ -299,7 +299,7 @@ def main():
     p.add_argument("--latin-names", type=int, default=6); p.add_argument("--latin-singles", type=int, default=5); p.add_argument("--german-singles", type=int, default=7)
     p.add_argument("--repeats", type=int, default=2); p.add_argument("--examples", type=int, default=2); p.add_argument("--zoom", type=float, default=1.5); p.set_defaults(f=cmd_packet)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--controls", action="store_true")
-    p.add_argument("--latin-names", type=int, default=5); p.add_argument("--latin-singles", type=int, default=4); p.add_argument("--german-singles", type=int, default=6); p.set_defaults(f=cmd_score)
+    p.add_argument("--latin-names", type=int, default=5); p.add_argument("--latin-singles", type=int, default=4); p.add_argument("--german-singles", type=int, default=5); p.set_defaults(f=cmd_score)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
 
