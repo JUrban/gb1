@@ -1,0 +1,186 @@
+{
+  "all": {
+    "10": {
+      "fix": 1,
+      "fix_pages": 1,
+      "fix_pairs": 1,
+      "harm": 9,
+      "largest_fix_group": 1,
+      "n": 10,
+      "tie": 0
+    },
+    "25": {
+      "fix": 5,
+      "fix_pages": 3,
+      "fix_pairs": 2,
+      "harm": 18,
+      "largest_fix_group": 4,
+      "n": 25,
+      "tie": 2
+    },
+    "50": {
+      "fix": 7,
+      "fix_pages": 5,
+      "fix_pairs": 4,
+      "harm": 41,
+      "largest_fix_group": 4,
+      "n": 50,
+      "tie": 2
+    },
+    "all": {
+      "fix": 23,
+      "fix_pages": 17,
+      "fix_pairs": 18,
+      "harm": 646,
+      "largest_fix_group": 4,
+      "n": 705,
+      "tie": 36
+    },
+    "inherited": {
+      "available": 25,
+      "selected": 21,
+      "single_option_available": 8
+    },
+    "omit_predicates": {
+      "10": {
+        "fix": 1,
+        "fix_pages": 1,
+        "fix_pairs": 1,
+        "harm": 9,
+        "largest_fix_group": 1,
+        "n": 10,
+        "tie": 0
+      },
+      "25": {
+        "fix": 1,
+        "fix_pages": 1,
+        "fix_pairs": 1,
+        "harm": 22,
+        "largest_fix_group": 1,
+        "n": 25,
+        "tie": 2
+      },
+      "50": {
+        "fix": 3,
+        "fix_pages": 3,
+        "fix_pairs": 3,
+        "harm": 45,
+        "largest_fix_group": 1,
+        "n": 50,
+        "tie": 2
+      },
+      "all": {
+        "fix": 19,
+        "fix_pages": 15,
+        "fix_pairs": 17,
+        "harm": 646,
+        "largest_fix_group": 2,
+        "n": 701,
+        "tie": 36
+      },
+      "inherited": {
+        "available": 21,
+        "selected": 17,
+        "single_option_available": 8
+      }
+    },
+    "same_reachable_sites": {
+      "both": 7,
+      "neither": 4,
+      "only_suffix": 14,
+      "only_wide": 0
+    }
+  },
+  "disjoint": {
+    "10": {
+      "fix": 1,
+      "fix_pages": 1,
+      "fix_pairs": 1,
+      "harm": 8,
+      "largest_fix_group": 1,
+      "n": 10,
+      "tie": 1
+    },
+    "25": {
+      "fix": 2,
+      "fix_pages": 2,
+      "fix_pairs": 2,
+      "harm": 22,
+      "largest_fix_group": 1,
+      "n": 25,
+      "tie": 1
+    },
+    "50": {
+      "fix": 3,
+      "fix_pages": 3,
+      "fix_pairs": 3,
+      "harm": 44,
+      "largest_fix_group": 1,
+      "n": 50,
+      "tie": 3
+    },
+    "all": {
+      "fix": 20,
+      "fix_pages": 17,
+      "fix_pairs": 18,
+      "harm": 530,
+      "largest_fix_group": 2,
+      "n": 574,
+      "tie": 24
+    },
+    "inherited": {
+      "available": 18,
+      "selected": 17,
+      "single_option_available": 11
+    },
+    "omit_predicates": {
+      "10": {
+        "fix": 1,
+        "fix_pages": 1,
+        "fix_pairs": 1,
+        "harm": 8,
+        "largest_fix_group": 1,
+        "n": 10,
+        "tie": 1
+      },
+      "25": {
+        "fix": 2,
+        "fix_pages": 2,
+        "fix_pairs": 2,
+        "harm": 22,
+        "largest_fix_group": 1,
+        "n": 25,
+        "tie": 1
+      },
+      "50": {
+        "fix": 3,
+        "fix_pages": 3,
+        "fix_pairs": 3,
+        "harm": 44,
+        "largest_fix_group": 1,
+        "n": 50,
+        "tie": 3
+      },
+      "all": {
+        "fix": 20,
+        "fix_pages": 17,
+        "fix_pairs": 18,
+        "harm": 530,
+        "largest_fix_group": 2,
+        "n": 574,
+        "tie": 24
+      },
+      "inherited": {
+        "available": 18,
+        "selected": 17,
+        "single_option_available": 11
+      }
+    },
+    "same_reachable_sites": {
+      "both": 9,
+      "neither": 1,
+      "only_suffix": 8,
+      "only_wide": 0
+    }
+  }
+}

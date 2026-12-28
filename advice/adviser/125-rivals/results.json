@@ -1,0 +1,792 @@
+{
+  "all": {
+    "coverage": {
+      "all": {
+        "frequent_selected": 7,
+        "joint_reachable": 8,
+        "joint_selected": 6,
+        "length_and_prefix_ok": 45,
+        "n": 93,
+        "prefix_reject": 18,
+        "short_alternative": 6,
+        "short_current": 24,
+        "wide_reachable": 28,
+        "wide_selected": 8
+      },
+      "earlier_joint": {
+        "frequent_selected": 7,
+        "joint_reachable": 8,
+        "joint_selected": 6,
+        "length_and_prefix_ok": 8,
+        "n": 27,
+        "prefix_reject": 1,
+        "short_alternative": 5,
+        "short_current": 13,
+        "wide_reachable": 8,
+        "wide_selected": 3
+      }
+    },
+    "frequent": {
+      "10": {
+        "donor_rows": 3,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 9,
+        "max_reuse": 4,
+        "n": 10,
+        "source_pages": 9,
+        "tie": 1
+      },
+      "25": {
+        "donor_rows": 4,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 24,
+        "max_reuse": 8,
+        "n": 25,
+        "source_pages": 15,
+        "tie": 1
+      },
+      "50": {
+        "donor_rows": 5,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 47,
+        "max_reuse": 20,
+        "n": 50,
+        "source_pages": 25,
+        "tie": 2
+      },
+      "all": {
+        "donor_rows": 148,
+        "fix": 9,
+        "fix_pages": 8,
+        "harm": 429,
+        "max_reuse": 26,
+        "n": 458,
+        "source_pages": 65,
+        "tie": 20
+      },
+      "missing": 740,
+      "ties_at_25": {
+        "max_fix": 0,
+        "min_fix": 0,
+        "needed": 21,
+        "sharing_rank": 22
+      }
+    },
+    "joint": {
+      "10": {
+        "donor_rows": 9,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 10,
+        "max_reuse": 2,
+        "n": 10,
+        "source_pages": 9,
+        "tie": 0
+      },
+      "25": {
+        "donor_rows": 19,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 23,
+        "max_reuse": 2,
+        "n": 25,
+        "source_pages": 21,
+        "tie": 1
+      },
+      "50": {
+        "donor_rows": 38,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 46,
+        "max_reuse": 2,
+        "n": 50,
+        "source_pages": 29,
+        "tie": 3
+      },
+      "advantage": {
+        "donor_rows": 2,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 2,
+        "max_reuse": 1,
+        "n": 2,
+        "source_pages": 2,
+        "tie": 0
+      },
+      "all": {
+        "donor_rows": 196,
+        "fix": 7,
+        "fix_pages": 6,
+        "harm": 429,
+        "max_reuse": 26,
+        "n": 458,
+        "source_pages": 65,
+        "tie": 22
+      },
+      "missing": 740,
+      "ties_at_25": {
+        "max_fix": 1,
+        "min_fix": 0,
+        "needed": 4,
+        "sharing_rank": 5
+      }
+    },
+    "matches": 1101,
+    "n": 1198,
+    "not_forced": 17,
+    "omit_87_100": {
+      "frequent": {
+        "10": {
+          "donor_rows": 3,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 9,
+          "max_reuse": 4,
+          "n": 10,
+          "source_pages": 9,
+          "tie": 1
+        },
+        "25": {
+          "donor_rows": 4,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 24,
+          "max_reuse": 8,
+          "n": 25,
+          "source_pages": 15,
+          "tie": 1
+        },
+        "50": {
+          "donor_rows": 6,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 47,
+          "max_reuse": 19,
+          "n": 50,
+          "source_pages": 24,
+          "tie": 2
+        },
+        "all": {
+          "donor_rows": 148,
+          "fix": 8,
+          "fix_pages": 7,
+          "harm": 424,
+          "max_reuse": 26,
+          "n": 452,
+          "source_pages": 64,
+          "tie": 20
+        },
+        "missing": 735,
+        "ties_at_25": {
+          "max_fix": 0,
+          "min_fix": 0,
+          "needed": 21,
+          "sharing_rank": 22
+        }
+      },
+      "joint": {
+        "10": {
+          "donor_rows": 9,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 10,
+          "max_reuse": 2,
+          "n": 10,
+          "source_pages": 9,
+          "tie": 0
+        },
+        "25": {
+          "donor_rows": 19,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 23,
+          "max_reuse": 2,
+          "n": 25,
+          "source_pages": 21,
+          "tie": 1
+        },
+        "50": {
+          "donor_rows": 38,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 46,
+          "max_reuse": 2,
+          "n": 50,
+          "source_pages": 29,
+          "tie": 3
+        },
+        "advantage": {
+          "donor_rows": 2,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 2,
+          "max_reuse": 1,
+          "n": 2,
+          "source_pages": 2,
+          "tie": 0
+        },
+        "all": {
+          "donor_rows": 196,
+          "fix": 6,
+          "fix_pages": 5,
+          "harm": 424,
+          "max_reuse": 26,
+          "n": 452,
+          "source_pages": 64,
+          "tie": 22
+        },
+        "missing": 735,
+        "ties_at_25": {
+          "max_fix": 1,
+          "min_fix": 0,
+          "needed": 4,
+          "sharing_rank": 5
+        }
+      },
+      "n": 1187,
+      "wide": {
+        "10": {
+          "donor_rows": 10,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 9,
+          "max_reuse": 1,
+          "n": 10,
+          "source_pages": 10,
+          "tie": 0
+        },
+        "25": {
+          "donor_rows": 21,
+          "fix": 2,
+          "fix_pages": 2,
+          "harm": 23,
+          "max_reuse": 3,
+          "n": 25,
+          "source_pages": 18,
+          "tie": 0
+        },
+        "50": {
+          "donor_rows": 42,
+          "fix": 2,
+          "fix_pages": 2,
+          "harm": 45,
+          "max_reuse": 5,
+          "n": 50,
+          "source_pages": 27,
+          "tie": 3
+        },
+        "advantage": {
+          "donor_rows": 84,
+          "fix": 3,
+          "fix_pages": 3,
+          "harm": 93,
+          "max_reuse": 6,
+          "n": 101,
+          "source_pages": 42,
+          "tie": 5
+        },
+        "all": {
+          "donor_rows": 538,
+          "fix": 10,
+          "fix_pages": 9,
+          "harm": 984,
+          "max_reuse": 12,
+          "n": 1071,
+          "source_pages": 68,
+          "tie": 77
+        },
+        "missing": 116,
+        "ties_at_25": {
+          "max_fix": 2,
+          "min_fix": 2,
+          "needed": 1,
+          "sharing_rank": 1
+        }
+      }
+    },
+    "origin": {
+      "frequent": {
+        "donor_row": [
+          100,
+          11
+        ],
+        "offers_reference": true,
+        "rank": 243
+      },
+      "joint": {
+        "donor_row": [
+          100,
+          11
+        ],
+        "offers_reference": true,
+        "rank": 156
+      },
+      "wide": {
+        "donor_row": [
+          102,
+          16
+        ],
+        "offers_reference": false,
+        "rank": 403
+      }
+    },
+    "wide": {
+      "10": {
+        "donor_rows": 10,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 9,
+        "max_reuse": 1,
+        "n": 10,
+        "source_pages": 10,
+        "tie": 0
+      },
+      "25": {
+        "donor_rows": 21,
+        "fix": 2,
+        "fix_pages": 2,
+        "harm": 23,
+        "max_reuse": 3,
+        "n": 25,
+        "source_pages": 18,
+        "tie": 0
+      },
+      "50": {
+        "donor_rows": 42,
+        "fix": 2,
+        "fix_pages": 2,
+        "harm": 45,
+        "max_reuse": 5,
+        "n": 50,
+        "source_pages": 27,
+        "tie": 3
+      },
+      "advantage": {
+        "donor_rows": 84,
+        "fix": 3,
+        "fix_pages": 3,
+        "harm": 93,
+        "max_reuse": 6,
+        "n": 101,
+        "source_pages": 42,
+        "tie": 5
+      },
+      "all": {
+        "donor_rows": 538,
+        "fix": 10,
+        "fix_pages": 9,
+        "harm": 991,
+        "max_reuse": 13,
+        "n": 1080,
+        "source_pages": 69,
+        "tie": 79
+      },
+      "missing": 118,
+      "ties_at_25": {
+        "max_fix": 2,
+        "min_fix": 2,
+        "needed": 1,
+        "sharing_rank": 1
+      }
+    }
+  },
+  "disjoint": {
+    "coverage": {
+      "all": {
+        "frequent_selected": 7,
+        "joint_reachable": 7,
+        "joint_selected": 7,
+        "length_and_prefix_ok": 45,
+        "n": 93,
+        "prefix_reject": 18,
+        "short_alternative": 6,
+        "short_current": 24,
+        "wide_reachable": 20,
+        "wide_selected": 10
+      },
+      "earlier_joint": {
+        "frequent_selected": 7,
+        "joint_reachable": 7,
+        "joint_selected": 7,
+        "length_and_prefix_ok": 8,
+        "n": 27,
+        "prefix_reject": 1,
+        "short_alternative": 5,
+        "short_current": 13,
+        "wide_reachable": 8,
+        "wide_selected": 5
+      }
+    },
+    "frequent": {
+      "10": {
+        "donor_rows": 2,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 10,
+        "max_reuse": 8,
+        "n": 10,
+        "source_pages": 9,
+        "tie": 0
+      },
+      "25": {
+        "donor_rows": 2,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 24,
+        "max_reuse": 14,
+        "n": 25,
+        "source_pages": 14,
+        "tie": 1
+      },
+      "50": {
+        "donor_rows": 5,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 47,
+        "max_reuse": 20,
+        "n": 50,
+        "source_pages": 25,
+        "tie": 2
+      },
+      "all": {
+        "donor_rows": 86,
+        "fix": 9,
+        "fix_pages": 8,
+        "harm": 293,
+        "max_reuse": 20,
+        "n": 311,
+        "source_pages": 57,
+        "tie": 9
+      },
+      "missing": 887,
+      "ties_at_25": {
+        "max_fix": 0,
+        "min_fix": 0,
+        "needed": 2,
+        "sharing_rank": 18
+      }
+    },
+    "joint": {
+      "10": {
+        "donor_rows": 8,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 10,
+        "max_reuse": 2,
+        "n": 10,
+        "source_pages": 10,
+        "tie": 0
+      },
+      "25": {
+        "donor_rows": 16,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 23,
+        "max_reuse": 6,
+        "n": 25,
+        "source_pages": 19,
+        "tie": 1
+      },
+      "50": {
+        "donor_rows": 34,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 48,
+        "max_reuse": 6,
+        "n": 50,
+        "source_pages": 23,
+        "tie": 1
+      },
+      "advantage": {
+        "donor_rows": 1,
+        "fix": 0,
+        "fix_pages": 0,
+        "harm": 1,
+        "max_reuse": 1,
+        "n": 1,
+        "source_pages": 1,
+        "tie": 0
+      },
+      "all": {
+        "donor_rows": 113,
+        "fix": 7,
+        "fix_pages": 6,
+        "harm": 293,
+        "max_reuse": 16,
+        "n": 311,
+        "source_pages": 57,
+        "tie": 11
+      },
+      "missing": 887,
+      "ties_at_25": {
+        "max_fix": 1,
+        "min_fix": 1,
+        "needed": 3,
+        "sharing_rank": 3
+      }
+    },
+    "matches": 1101,
+    "n": 1198,
+    "not_forced": 17,
+    "omit_87_100": {
+      "frequent": {
+        "10": {
+          "donor_rows": 2,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 10,
+          "max_reuse": 8,
+          "n": 10,
+          "source_pages": 9,
+          "tie": 0
+        },
+        "25": {
+          "donor_rows": 2,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 24,
+          "max_reuse": 14,
+          "n": 25,
+          "source_pages": 14,
+          "tie": 1
+        },
+        "50": {
+          "donor_rows": 6,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 47,
+          "max_reuse": 19,
+          "n": 50,
+          "source_pages": 24,
+          "tie": 2
+        },
+        "all": {
+          "donor_rows": 86,
+          "fix": 8,
+          "fix_pages": 7,
+          "harm": 290,
+          "max_reuse": 19,
+          "n": 307,
+          "source_pages": 56,
+          "tie": 9
+        },
+        "missing": 880,
+        "ties_at_25": {
+          "max_fix": 0,
+          "min_fix": 0,
+          "needed": 3,
+          "sharing_rank": 18
+        }
+      },
+      "joint": {
+        "10": {
+          "donor_rows": 8,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 10,
+          "max_reuse": 2,
+          "n": 10,
+          "source_pages": 10,
+          "tie": 0
+        },
+        "25": {
+          "donor_rows": 16,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 23,
+          "max_reuse": 6,
+          "n": 25,
+          "source_pages": 19,
+          "tie": 1
+        },
+        "50": {
+          "donor_rows": 34,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 48,
+          "max_reuse": 6,
+          "n": 50,
+          "source_pages": 23,
+          "tie": 1
+        },
+        "advantage": {
+          "donor_rows": 1,
+          "fix": 0,
+          "fix_pages": 0,
+          "harm": 1,
+          "max_reuse": 1,
+          "n": 1,
+          "source_pages": 1,
+          "tie": 0
+        },
+        "all": {
+          "donor_rows": 113,
+          "fix": 6,
+          "fix_pages": 5,
+          "harm": 290,
+          "max_reuse": 16,
+          "n": 307,
+          "source_pages": 56,
+          "tie": 11
+        },
+        "missing": 880,
+        "ties_at_25": {
+          "max_fix": 1,
+          "min_fix": 1,
+          "needed": 3,
+          "sharing_rank": 3
+        }
+      },
+      "n": 1187,
+      "wide": {
+        "10": {
+          "donor_rows": 9,
+          "fix": 1,
+          "fix_pages": 1,
+          "harm": 9,
+          "max_reuse": 2,
+          "n": 10,
+          "source_pages": 9,
+          "tie": 0
+        },
+        "25": {
+          "donor_rows": 19,
+          "fix": 2,
+          "fix_pages": 2,
+          "harm": 23,
+          "max_reuse": 3,
+          "n": 25,
+          "source_pages": 16,
+          "tie": 0
+        },
+        "50": {
+          "donor_rows": 34,
+          "fix": 2,
+          "fix_pages": 2,
+          "harm": 46,
+          "max_reuse": 6,
+          "n": 50,
+          "source_pages": 27,
+          "tie": 2
+        },
+        "advantage": {
+          "donor_rows": 52,
+          "fix": 2,
+          "fix_pages": 2,
+          "harm": 68,
+          "max_reuse": 7,
+          "n": 75,
+          "source_pages": 35,
+          "tie": 5
+        },
+        "all": {
+          "donor_rows": 325,
+          "fix": 11,
+          "fix_pages": 11,
+          "harm": 878,
+          "max_reuse": 20,
+          "n": 956,
+          "source_pages": 68,
+          "tie": 67
+        },
+        "missing": 231,
+        "ties_at_25": {
+          "max_fix": 2,
+          "min_fix": 2,
+          "needed": 2,
+          "sharing_rank": 3
+        }
+      }
+    },
+    "origin": {
+      "frequent": {
+        "donor_row": [
+          100,
+          11
+        ],
+        "offers_reference": true,
+        "rank": 170
+      },
+      "joint": {
+        "donor_row": [
+          100,
+          11
+        ],
+        "offers_reference": true,
+        "rank": 116
+      },
+      "wide": {
+        "donor_row": [
+          99,
+          17
+        ],
+        "offers_reference": true,
+        "rank": 313
+      }
+    },
+    "wide": {
+      "10": {
+        "donor_rows": 9,
+        "fix": 1,
+        "fix_pages": 1,
+        "harm": 9,
+        "max_reuse": 2,
+        "n": 10,
+        "source_pages": 9,
+        "tie": 0
+      },
+      "25": {
+        "donor_rows": 19,
+        "fix": 2,
+        "fix_pages": 2,
+        "harm": 23,
+        "max_reuse": 3,
+        "n": 25,
+        "source_pages": 16,
+        "tie": 0
+      },
+      "50": {
+        "donor_rows": 34,
+        "fix": 2,
+        "fix_pages": 2,
+        "harm": 46,
+        "max_reuse": 6,
+        "n": 50,
+        "source_pages": 27,
+        "tie": 2
+      },
+      "advantage": {
+        "donor_rows": 52,
+        "fix": 2,
+        "fix_pages": 2,
+        "harm": 68,
+        "max_reuse": 7,
+        "n": 75,
+        "source_pages": 35,
+        "tie": 5
+      },
+      "all": {
+        "donor_rows": 325,
+        "fix": 12,
+        "fix_pages": 12,
+        "harm": 884,
+        "max_reuse": 20,
+        "n": 964,
+        "source_pages": 69,
+        "tie": 68
+      },
+      "missing": 234,
+      "ties_at_25": {
+        "max_fix": 2,
+        "min_fix": 2,
+        "needed": 2,
+        "sharing_rank": 3
+      }
+    }
+  },
+  "index_pages": 119,
+  "scored_pages": 70
+}
