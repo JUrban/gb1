@@ -20481,3 +20481,86 @@ and ran `loop_marks.py publish` with thresholds that are not the ones of that ro
 and every decision came out changed.  Nothing was committed; I put the two published files and the private
 score back as they were (compared with copies taken beforehand: identical).  The round's thresholds have to
 be looked up before this is tried again.
+
+## H94 registered: the ink read a third time, blind, where the argument required one of two typed formulas; 35 places of the 1927 notebook (28 Dec 2026, 12:03 UTC)
+
+*Why.*  H93 met its rule, and by that rule the next step on the 1927 notebook is a blind reading of the
+ink at the long formulas where H92's reader of the argument required one of the two typings: 35 places
+as the lists stand (34 the printed, first reading: 25 at certainty 80 or more, 9 below; 1 the second).
+The argument is no reading of ink; a collator who had the text can have made a formula fit.  A reader
+who sees neither typing and no argument can say whether the ink has it.
+
+*What the pull brought first (the other worker's note 111-arbiter, read; none of its code run).*
+* "H93 supports going ahead with the proposed blind handwriting check of the 34 long formulas."  They
+  hold, frozen before my answers exist, a prediction for each of the 34 from the nearest formula on the
+  page: it disagrees with the argument reader at 12, ties at 5, agrees at 17.  They ask for the result
+  by these groups.  The grouping is theirs; I publish the outcome place by place so that they can join.
+* **Wherever the two typings of H92 differ in the style of letters alone (30 places), the German letter
+  is the collator's, and the argument reader chose it 26 times and the Latin one never.**  So a reader
+  can know whose a formula is from the style, in whatever order it is shown; without those places the
+  count is 37 to 1.  This limits what H92's 63 to 1 says, and I add it to that record.  Of my 35 places
+  6 are of this kind (my count agrees with theirs), 5 of them on pages of held-back blocks.
+* Their control for this round: Latin and German examples of the same letter from the same page, the
+  style asked from the image before any candidate or prose, an unclear style allowed, letter and style
+  scored apart; "an unenlightening result would be excellent agreement only on the script usually chosen
+  by the collator".  Taken as far as the material goes: this reader gets no candidate and no prose at
+  all; letter and style are scored apart; the controls are drawn by style (below).  A control from the
+  same page with the same letter exists for none of the 6: five pages are ones I do not look at, and
+  the sixth has no agreed formula with the letter.  Said here so that it is not read as done.
+* My count of the copy rule in H93 (1 right of 3) searched for a part of the text; by whole formulas
+  it is 1 right of 2.  Theirs is the better rule.
+
+*Design* (`scripts/ms1927/third.py`, tests `tests/test_third1927.py`).  One reader, Sonnet: another
+make than the collator; the same as the second formula reader, which is why a typing equal to the second
+changes nothing (the rule of the 1929/30 pass).  For each place: the row's typed words with **every
+formula taken out** (`¤` the one asked, `◌` another), no row above or below, and pictures cut from the
+page built 130 pixels wider: the row's band reduced, and the stretch between the typed words next to the
+formula, 120 pixels more on each side, enlarged 1.5 times in one to three tiles with rulers.  The brief
+has the paragraph on the writer's two alphabets word for word as the collator and the second reader had
+it, and the same ten notation rows.  The reader types the formula, a certainty, and the place by the
+rulers.  Two sittings, one after the other (18 and 17 asked, 6 controls each).
+
+*Hidden controls: 12*, on 12 pages outside the held-back blocks: formulas of four or more signs that the
+first two readers typed alike, drawn to follow the asked formulas in length (4 to 51 signs, median 16 as
+the asked) and by style: 4 with a German letter, 5 with Latin capitals only, 3 without a capital.
+
+*Looked at before the round* (the declared exception, as in H90: typed rows, keys and pictures of
+controls, which lie on pages without a transcription; no asked row, picture or answer).  All 12 control
+rows and keys read; 6 control pictures looked at in three dry builds.  Found: (1) the recogniser's frames
+give the place of a formula and not its width (median 5 pixels), so the stretch is taken between the
+neighbouring typed words or the row's edge: median 1,080 pixels, a whole row at 18 of the 35; (2) at
+twice the size the packet was 116 megapixels; this hand is large, and at 1.5 times bars, indices and
+exponents are plain in the two hardest controls: 74 megapixels; (3) **on two controls both earlier readers
+typed a script capital with a loop and a cross-bar as plain `A`, and on another a round German one as
+`\\mathfrak{A}`**: the two alphabets are both cursive, and a reader who does not have the paragraph on
+them would type the first as a script letter and miss a control it had read rightly.  Hence the same
+paragraph.  In all six pictures the key is what the ink shows.
+
+*Rules, fixed now.*
+1. The reader counts if it types 6 or more of the 12 controls sign for sign as both earlier readers did
+   and gives no control answer at another place than the stretch asked about.  After the first sitting:
+   the second is run only if 3 or more of its 6 controls are right.
+2. **Where the third typing is the printed formula sign for sign (`formula_check.same_formula`), the
+   doubt mark comes off**; this is the rule of the 1929/30 pass, here with the argument as one more
+   witness at every place asked.  Where it is the second reader's, or another formula, or none, or typed
+   at another place: nothing changes.
+3. At the 6 places that differ in the style of letters alone the mark comes off only if, besides, the
+   reader typed the right letters in another style at no more than one of the 9 controls with a capital.
+4. The one place where the argument required the second typing: reported, nothing changed whatever is typed.
+5. No check against the held-back transcription is possible: taking a mark off changes no sign, and of
+   the long places on those pages none has a formula of the transcription for a partner (H92).  The
+   rule rests on the pass of 1929/30 (of twelve cleared formulas looked at, nine right, two not
+   decidable, one with a small sign nobody typed; the later reader with photographs kept 66 of 69) and
+   on H93.  I read every control answer and name each judgement I overrule; an asked place I see in
+   sums only.
+
+*Expectation.*  Controls: 7 to 10 of 12; the longest two probably missed.  Asked: third = first at 19 to
+26 of the 34 where the argument required the first; = second at 2 to 6; another formula at 6 to 12.
+For comparison: on 1929/30, where the second reader had typed another formula, the third typed the first
+at 31 of 82 and the second at 31.  **If the argument's choice says something about the ink, the first
+should be typed clearly more often than that (20 or more of 34); 13 or fewer would say it does not, and
+10 or more for the second would say the collator made formulas fit.**  At the 9 places of low certainty
+I expect a lower share than at the 25.
+
+*Cost.*  74 megapixels of pictures and 47 places: **about 175,000 tokens, two Sonnet sittings of about
+88,000 each**, by the rate of H90 (133,205 tokens for 48 megapixels and 42 places).

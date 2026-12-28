@@ -866,8 +866,9 @@ SECOND_FROM = 4          # symbols: from this length a formula that a second rea
 
 
 def settled(t):
-    """A third look at single letters (scripts/ms1927/letters.py) left no difference between the two readings."""
-    return bool((t.get("third") or {}).get("settles"))
+    """A third look at single letters (scripts/ms1927/letters.py) left no difference between the two readings, or a
+    third reader who saw neither typed the first reading sign for sign (scripts/ms1927/third.py)."""
+    return bool((t.get("third") or {}).get("settles")) or bool((t.get("third_typing") or {}).get("clears"))
 
 
 def second_reading_section(A):
