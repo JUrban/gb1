@@ -1,0 +1,507 @@
+{
+  "18_keep_strikes_False": {
+    "after_1": {
+      "center": 4,
+      "covers": false,
+      "rank": 5,
+      "ties": [
+        3,
+        6
+      ],
+      "top3": [
+        "27.13",
+        "39.21",
+        "25.11"
+      ]
+    },
+    "after_5": {
+      "center": 16,
+      "covers": false,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.16",
+        "39.20",
+        "32.14"
+      ]
+    },
+    "around_1": {
+      "center": 18,
+      "covers": true,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.18",
+        "57.13",
+        "62.07"
+      ]
+    },
+    "around_5": {
+      "center": 16,
+      "covers": false,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.16",
+        "37.09",
+        "59.22"
+      ]
+    },
+    "before_1": {
+      "center": 17,
+      "covers": true,
+      "rank": 11,
+      "ties": [
+        10,
+        11
+      ],
+      "top3": [
+        "37.16",
+        "25.13",
+        "27.13"
+      ]
+    },
+    "before_5": {
+      "center": 17,
+      "covers": true,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.17",
+        "68.15",
+        "35.13"
+      ]
+    },
+    "worker": {
+      "9": {
+        "covers": 0,
+        "far": [
+          "27.14",
+          "53.02",
+          "39.02",
+          "58.22",
+          "89.06",
+          "115.09",
+          "115.15",
+          "33.24"
+        ]
+      }
+    }
+  },
+  "18_keep_strikes_True": {
+    "after_1": {
+      "center": 4,
+      "covers": false,
+      "rank": 6,
+      "ties": [
+        3,
+        7
+      ],
+      "top3": [
+        "27.13",
+        "39.21",
+        "25.11"
+      ]
+    },
+    "after_5": {
+      "center": 16,
+      "covers": false,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.16",
+        "39.20",
+        "32.14"
+      ]
+    },
+    "around_1": {
+      "center": 18,
+      "covers": true,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.18",
+        "57.13",
+        "62.07"
+      ]
+    },
+    "around_5": {
+      "center": 16,
+      "covers": false,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.16",
+        "66.15",
+        "37.09"
+      ]
+    },
+    "before_1": {
+      "center": 17,
+      "covers": true,
+      "rank": 13,
+      "ties": [
+        12,
+        13
+      ],
+      "top3": [
+        "37.16",
+        "25.13",
+        "29.16"
+      ]
+    },
+    "before_5": {
+      "center": 17,
+      "covers": true,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "50.17",
+        "68.15",
+        "27.13"
+      ]
+    },
+    "worker": {
+      "9": {
+        "covers": 0,
+        "far": [
+          "27.14",
+          "53.02",
+          "39.02",
+          "58.22",
+          "89.06",
+          "91.08",
+          "115.09",
+          "115.15"
+        ]
+      }
+    }
+  },
+  "50_keep_strikes_False": {
+    "after_1": {
+      "center": 1,
+      "covers": false,
+      "rank": 34,
+      "ties": [
+        33,
+        38
+      ],
+      "top3": [
+        "90.01",
+        "29.23",
+        "36.21"
+      ]
+    },
+    "after_5": {
+      "center": 0,
+      "covers": false,
+      "rank": 34,
+      "ties": [
+        33,
+        38
+      ],
+      "top3": [
+        "36.21",
+        "89.04",
+        "90.00"
+      ]
+    },
+    "around_1": {
+      "center": 7,
+      "covers": true,
+      "rank": 4,
+      "ties": [
+        4,
+        4
+      ],
+      "top3": [
+        "108.03",
+        "41.27",
+        "84.19"
+      ]
+    },
+    "around_5": {
+      "center": 7,
+      "covers": true,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "18.07",
+        "41.25",
+        "108.01"
+      ]
+    },
+    "before_1": {
+      "center": 1,
+      "covers": false,
+      "drop_one": {
+        "n": 19,
+        "ranks": {
+          "3": 7,
+          "4": 12
+        },
+        "top3_covers": 0
+      },
+      "rank": 4,
+      "ties": [
+        3,
+        4
+      ],
+      "top3": [
+        "19.21",
+        "108.03",
+        "17.09"
+      ]
+    },
+    "before_5": {
+      "center": 7,
+      "covers": true,
+      "drop_one": {
+        "n": 19,
+        "ranks": {
+          "1": 16,
+          "2": 2,
+          "3": 1
+        },
+        "top3_covers": 17
+      },
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "18.07",
+        "17.10",
+        "108.02"
+      ]
+    },
+    "worker": {
+      "17": {
+        "covers": 0,
+        "far": [
+          "17.08",
+          "18.03",
+          "18.05",
+          "18.12",
+          "18.16",
+          "19.01",
+          "27.13",
+          "33.01"
+        ]
+      },
+      "20": {
+        "covers": 0,
+        "far": [
+          "108.03",
+          "84.19",
+          "56.03",
+          "28.04",
+          "55.17",
+          "41.27",
+          "18.06",
+          "38.05"
+        ]
+      }
+    }
+  },
+  "50_keep_strikes_True": {
+    "after_1": {
+      "center": 1,
+      "covers": false,
+      "rank": 29,
+      "ties": [
+        28,
+        39
+      ],
+      "top3": [
+        "90.01",
+        "29.23",
+        "36.21"
+      ]
+    },
+    "after_5": {
+      "center": 0,
+      "covers": false,
+      "rank": 29,
+      "ties": [
+        28,
+        39
+      ],
+      "top3": [
+        "36.21",
+        "30.20",
+        "89.04"
+      ]
+    },
+    "around_1": {
+      "center": 7,
+      "covers": true,
+      "rank": 4,
+      "ties": [
+        4,
+        4
+      ],
+      "top3": [
+        "108.03",
+        "41.27",
+        "84.19"
+      ]
+    },
+    "around_5": {
+      "center": 7,
+      "covers": true,
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "18.07",
+        "41.25",
+        "108.01"
+      ]
+    },
+    "before_1": {
+      "center": 1,
+      "covers": false,
+      "drop_one": {
+        "n": 20,
+        "ranks": {
+          "3": 7,
+          "4": 13
+        },
+        "top3_covers": 0
+      },
+      "rank": 4,
+      "ties": [
+        4,
+        4
+      ],
+      "top3": [
+        "17.22",
+        "19.21",
+        "108.03"
+      ]
+    },
+    "before_5": {
+      "center": 7,
+      "covers": true,
+      "drop_one": {
+        "n": 20,
+        "ranks": {
+          "1": 16,
+          "2": 3,
+          "3": 1
+        },
+        "top3_covers": 18
+      },
+      "rank": 1,
+      "ties": [
+        1,
+        1
+      ],
+      "top3": [
+        "18.07",
+        "17.10",
+        "108.02"
+      ]
+    },
+    "worker": {
+      "17": {
+        "covers": 0,
+        "far": [
+          "17.08",
+          "17.22",
+          "18.03",
+          "18.05",
+          "18.12",
+          "18.16",
+          "19.01",
+          "27.13"
+        ]
+      },
+      "20": {
+        "covers": 0,
+        "far": [
+          "108.03",
+          "84.19",
+          "56.03",
+          "28.04",
+          "55.17",
+          "41.27",
+          "18.06",
+          "38.05"
+        ]
+      }
+    }
+  },
+  "away_from_50": {
+    "edits": {
+      "admitted_and_relation": [],
+      "entries": 1495,
+      "matches": {
+        "admitted": 0,
+        "bound": 0,
+        "formation": 1,
+        "normal": 0,
+        "real": 0,
+        "reducibility": 0,
+        "relation": 2
+      },
+      "reducibility": []
+    },
+    "input": {
+      "admitted_and_relation": [
+        [
+          51,
+          3
+        ]
+      ],
+      "entries": 1840,
+      "matches": {
+        "admitted": 11,
+        "bound": 8,
+        "formation": 103,
+        "normal": 17,
+        "real": 29,
+        "reducibility": 1,
+        "relation": 28
+      },
+      "reducibility": [
+        [
+          51,
+          5
+        ]
+      ]
+    }
+  },
+  "rows": 1864
+}

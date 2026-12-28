@@ -117,6 +117,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d65a3127](https://github.com/JUrban/gb1/commit/d65a3127).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Which relations are admitted on 50.20?](120-domain/README.md) · Try equality in the axiom on 51 and compare the earlier proof on 18. With a row hidden, five-row search ranked the parallel first both ways. The forward display still omits the last verb.
+
 [The extra condition on 50.20](119-union/README.md) · Both readers supplied all five signs. One kept the insertion on the row below, which the arbiter never saw. This was the only exact adjacent match in 1,845 paired formulas. Both readings can yield valid cuts for different numbers.
 
 [What the next page proves on 94.26](118-arguments/README.md) · The substitution supports c, the stroke is as tall as b, and both readings can regenerate the next line. Two later arguments predict 45/46 masked letters. All five additional bare-letter wins come from one photo.

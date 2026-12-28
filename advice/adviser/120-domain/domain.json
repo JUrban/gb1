@@ -1,0 +1,100 @@
+{
+  "infinite_family_spot_checks": 156,
+  "outside": {
+    "1": {
+      "all_x_all_y": false,
+      "all_x_exists_y": true,
+      "all_y_exists_x": true,
+      "exists_x_all_y": false,
+      "exists_x_exists_y": true,
+      "exists_y_all_x": true
+    },
+    "1/2": {
+      "all_x_all_y": false,
+      "all_x_exists_y": true,
+      "all_y_exists_x": true,
+      "exists_x_all_y": false,
+      "exists_x_exists_y": true,
+      "exists_y_all_x": true
+    },
+    "2": {
+      "all_x_all_y": false,
+      "all_x_exists_y": false,
+      "all_y_exists_x": true,
+      "exists_x_all_y": false,
+      "exists_x_exists_y": true,
+      "exists_y_all_x": false
+    },
+    "7/3": {
+      "all_x_all_y": false,
+      "all_x_exists_y": false,
+      "all_y_exists_x": true,
+      "exists_x_all_y": false,
+      "exists_x_exists_y": true,
+      "exists_y_all_x": false
+    }
+  },
+  "predicates": {
+    "all_four": {
+      "distinct_unions": 1,
+      "eligible": 2,
+      "not_a_cut": 0,
+      "other_cut": 0,
+      "unchanged": 1073741824
+    },
+    "no_restriction": {
+      "distinct_unions": 16,
+      "eligible": 32,
+      "not_a_cut": 1073741772,
+      "other_cut": 50,
+      "unchanged": 2
+    },
+    "omit_downward": {
+      "distinct_unions": 11,
+      "eligible": 20,
+      "not_a_cut": 1073721344,
+      "other_cut": 16384,
+      "unchanged": 4096
+    },
+    "omit_inhabited": {
+      "distinct_unions": 1,
+      "eligible": 3,
+      "not_a_cut": 0,
+      "other_cut": 0,
+      "unchanged": 1073741824
+    },
+    "omit_no_maximum": {
+      "distinct_unions": 3,
+      "eligible": 4,
+      "not_a_cut": 805306368,
+      "other_cut": 0,
+      "unchanged": 268435456
+    },
+    "omit_proper": {
+      "distinct_unions": 2,
+      "eligible": 3,
+      "not_a_cut": 536870912,
+      "other_cut": 0,
+      "unchanged": 536870912
+    }
+  },
+  "selector_checks": {
+    "delta_in_domain": false,
+    "distinct_cells": 5,
+    "points": 576,
+    "selectors": {
+      "base": {
+        "long": 1,
+        "short": 1
+      },
+      "plus_band": {
+        "long": 1,
+        "short": 7
+      },
+      "plus_equal": {
+        "long": 1,
+        "short": 3
+      }
+    }
+  }
+}
