@@ -1,0 +1,205 @@
+{
+  "controls": [
+    {
+      "key": "long",
+      "n": 2,
+      "right": true,
+      "vote": "long"
+    },
+    {
+      "key": "long",
+      "n": 5,
+      "right": true,
+      "vote": "long"
+    },
+    {
+      "key": "short",
+      "n": 14,
+      "right": true,
+      "vote": "short"
+    },
+    {
+      "key": "short",
+      "n": 17,
+      "right": true,
+      "vote": "short"
+    },
+    {
+      "key": "long",
+      "n": 31,
+      "right": true,
+      "vote": "long"
+    }
+  ],
+  "double_prints": {
+    "12": {
+      "page": 1,
+      "running": 1
+    },
+    "19": {
+      "page": 1,
+      "running": 1
+    }
+  },
+  "edition": "3e14d01bf938f7d78c0ca99e6a2691b611063961",
+  "real": [
+    {
+      "action": "as it was",
+      "extensions": [],
+      "h100": "long",
+      "h103": null,
+      "ink": "yes",
+      "n": 3,
+      "role": "prose",
+      "vote": "short"
+    },
+    {
+      "action": "first reading found in the ink, mark off",
+      "extensions": [],
+      "h100": "long",
+      "h103": "confirmed",
+      "ink": "yes",
+      "n": 6,
+      "role": "another",
+      "vote": "short"
+    },
+    {
+      "action": "first reading found in the ink, mark off",
+      "extensions": [],
+      "h100": "long",
+      "h103": "confirmed",
+      "ink": "yes",
+      "n": 8,
+      "role": "unclear",
+      "vote": "short"
+    },
+    {
+      "action": "second reading printed, as doubtful",
+      "extensions": [
+        {
+          "adjacent": "unread",
+          "side": "right",
+          "signs": 9,
+          "whole": "same row with gap"
+        }
+      ],
+      "h100": "long",
+      "h103": "confirmed",
+      "ink": "yes",
+      "n": 12,
+      "role": "another",
+      "vote": "short"
+    },
+    {
+      "action": "as it was",
+      "extensions": [
+        {
+          "adjacent": "same formula",
+          "side": "right",
+          "signs": 17,
+          "whole": "same row with gap"
+        }
+      ],
+      "h100": "long",
+      "h103": null,
+      "ink": "yes",
+      "n": 13,
+      "role": "another",
+      "vote": "short"
+    },
+    {
+      "action": "first reading found in the ink, mark off",
+      "extensions": [
+        {
+          "adjacent": "edge",
+          "side": "left",
+          "signs": 11,
+          "whole": "above"
+        }
+      ],
+      "h100": "short",
+      "h103": "taken back",
+      "ink": "yes",
+      "n": 16,
+      "role": "above_linked",
+      "vote": "long"
+    },
+    {
+      "action": "second reading printed, as doubtful",
+      "extensions": [
+        {
+          "adjacent": "word",
+          "side": "left",
+          "signs": 2,
+          "whole": "label"
+        }
+      ],
+      "h100": "long",
+      "h103": "confirmed",
+      "ink": "yes",
+      "n": 19,
+      "role": "label",
+      "vote": "short"
+    },
+    {
+      "action": "as it was",
+      "extensions": [
+        {
+          "adjacent": "word",
+          "side": "left",
+          "signs": 1,
+          "whole": null
+        }
+      ],
+      "h100": "neither",
+      "h103": null,
+      "ink": "mixed",
+      "n": 20,
+      "role": "unclear",
+      "vote": "unresolved"
+    },
+    {
+      "action": "as it was",
+      "extensions": [],
+      "h100": "long",
+      "h103": null,
+      "ink": "uncertain",
+      "n": 32,
+      "role": "unclear",
+      "vote": "unresolved"
+    },
+    {
+      "action": "as it was",
+      "extensions": [],
+      "h100": "either",
+      "h103": null,
+      "ink": "yes",
+      "n": 37,
+      "role": "unclear",
+      "vote": "unresolved"
+    }
+  ],
+  "totals": {
+    "action": {
+      "as it was": 5,
+      "first reading found in the ink, mark off": 3,
+      "second reading printed, as doubtful": 2
+    },
+    "h100": {
+      "either": 1,
+      "long": 7,
+      "neither": 1,
+      "short": 1
+    },
+    "ink": {
+      "mixed": 1,
+      "uncertain": 1,
+      "yes": 8
+    },
+    "vote": {
+      "long": 1,
+      "short": 6,
+      "unresolved": 3
+    }
+  }
+}
