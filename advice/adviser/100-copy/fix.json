@@ -1,0 +1,148 @@
+{
+  "archive": {
+    "agree_on_letter": false,
+    "changed_reasons": [
+      "p067_l01"
+    ],
+    "control_scores_unchanged": true,
+    "different_sites": [
+      "p067_l01"
+    ],
+    "p067_l01": [
+      "the row stays as it is",
+      null,
+      "the two readers did not look at the same ink: to be asked again with the place given"
+    ],
+    "unchanged": 10
+  },
+  "point_pairs": {
+    "122/opus/next": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 21,
+      "zero_pad": 0
+    },
+    "122/opus/own": {
+      "default": 25,
+      "locator": 25,
+      "missing": 0,
+      "no_mask": 25,
+      "pairs": 25,
+      "zero_pad": 25
+    },
+    "122/opus/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 18,
+      "zero_pad": 0
+    },
+    "122/sonnet/next": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 21,
+      "zero_pad": 0
+    },
+    "122/sonnet/own": {
+      "default": 25,
+      "locator": 25,
+      "missing": 0,
+      "no_mask": 25,
+      "pairs": 25,
+      "zero_pad": 25
+    },
+    "122/sonnet/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 18,
+      "zero_pad": 0
+    },
+    "123/opus/next": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 11,
+      "zero_pad": 0
+    },
+    "123/opus/own": {
+      "default": 14,
+      "locator": 14,
+      "missing": 0,
+      "no_mask": 14,
+      "pairs": 14,
+      "zero_pad": 14
+    },
+    "123/opus/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 9,
+      "zero_pad": 0
+    },
+    "123/sonnet/next": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 11,
+      "zero_pad": 0
+    },
+    "123/sonnet/own": {
+      "default": 14,
+      "locator": 14,
+      "missing": 0,
+      "no_mask": 14,
+      "pairs": 14,
+      "zero_pad": 14
+    },
+    "123/sonnet/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 9,
+      "zero_pad": 0
+    },
+    "numbered/pair/next": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 211,
+      "zero_pad": 0
+    },
+    "numbered/pair/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 97,
+      "zero_pad": 0
+    }
+  },
+  "synthetic": {
+    "agree_on_letter": true,
+    "changed_reasons": [
+      "p067_l01"
+    ],
+    "control_scores_unchanged": true,
+    "different_sites": [
+      "p067_l01"
+    ],
+    "p067_l01": [
+      "the row stays as it is",
+      null,
+      "the two readers did not look at the same ink: to be asked again with the place given"
+    ],
+    "unchanged": 10
+  }
+}
