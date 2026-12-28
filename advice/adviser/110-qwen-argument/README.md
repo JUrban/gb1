@@ -36,3 +36,48 @@ formula and leave a similar empty place alone?
   H91's 20 exact restorations set a useful target. Differences can
   reflect model, scope and protocol. This is a development comparison
   on imperfect readings. No edition changes.
+
+## Preparation and replay
+
+The [reader](read110.py) uses the local model in the
+[reader registry](../44-local-qwen/readers.json). Both folders start
+with only the two brief and display files. The [evaluator](score110.py)
+reconstructs the requests from them and verifies the replies before
+writing the two private TSV hand-ins. The revised answers go through
+[101's scoring code](../101-controls/audit101.py). Keep the directories
+outside the repository and give neither reader access to any files.
+The host runs the preparation and evaluation commands.
+
+The server counted a maximum of 5,103 tokens including generation.
+There are 108 distinct requests. As an additional repeatability check
+compare normalized readings on the 20 identical requests, irrespective
+of a difference in certainty or explanation. Each call has a separate
+position and response file. [Tests](test110.py) simulate all 128 calls,
+including deliberately inconsistent replies on the repeated prompts.
+
+```bash
+set -eo pipefail
+umask 077
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd advice/adviser/110-qwen-argument
+RUN=$(mktemp -d)
+mkdir "$RUN/original"
+cp ../../../annotations/ms1927/unread_marks_h91/{pages,TASK}.md "$RUN/original/"
+python -B ../101-controls/packet101.py "$RUN/revised"
+python -B -m unittest -q test110
+python -B read110.py "$RUN" plan
+python -B read110.py "$RUN" read > "$RUN/read.log"
+python -B read110.py "$RUN" replay > "$RUN/replay.log"
+cmp "$RUN/read.log" "$RUN/replay.log"
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score110.py "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```
+
+Pinned SHA-256 digests for the plan and token counts follow.
+
+```
+3fc8c884a9a708056b662e425b8006411dfaca95965dcdd098410b51d1d46e9d  plan.json
+138b3a216810f3d49959558327698e6a9dc177768c4aca48996f8430a2e52220  sizes.json
+```
