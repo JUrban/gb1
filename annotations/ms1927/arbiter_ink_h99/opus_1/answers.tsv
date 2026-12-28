@@ -1,0 +1,25 @@
+1	either	50	-	dots between b_11 and b_m; at x 2160 and 2205, y 2815 two very pale evenly spaced specks, far fainter than the row's ink: weak dots or paper marks; argument prefers A (dots as in the a-row)
+2	A	88	-	two premises stacked or run together; ink has a German A alone at y 775-815, below it A -> B at y 830-880, then the line and B: two stacked rows; modus ponens agrees
+3	B	95	-	extra premise B on top; ink has only B -> C at y 960-1010, line, C below; above it is only the conclusion of the figure of the row before
+4	B	93	-	opening brace; nothing but blank paper (a pale speck at x 590) before A at x 610; the sign at x 480-540 is the & of the text
+5	A	95	-	last closing bracket; stroke at x 2335-2345, y 2895-2925 closes P(x) at the paper edge
+6	B	97	-	V or R; at x 1350-1400 a script R with bowl and leg
+7	B	75	-	bar over the comma or bar standing alone; bar at x 1335-1375, y 2665 stands alone, commas low at x 1305 and 1400 on both sides of it; nearly a matter of typing
+8	A	95	-	& S(R) present or not; written below the row at x 1180-1480, y 2600-2660 and led in by a brace after P(R); belongs to the formula
+9	B	92	-	one row or array; ink has three rows a, b, k stacked with vertical dots at x 1860, y 2610-2630
+10	neither	75	(b+c)	a.b against (b+c); ink clearly bracket, b, plus, c, bracket at x 400-630; the b is the looped Latin b of the page, not a German letter; otherwise B; argument a=b+c agrees
+11	B	94	-	German or Latin a; small Latin a at x 1610-1635, y 2315-2350, like the other a of the page
+12	either	45	-	sign = before <; at x 755-780, y 2580-2600 a small z-like mark stands below the line before <: a joined = or a small shorthand word; argument prefers B
+13	B	95	-	Latin or German B; at x 945-1025 the looped L-shaped German B, same as in the next row
+14	B	80	-	bar over Aa or A only; bar x 1160-1222 is centred on the tip of A (x 1190) with the usual length of a bar over A only, reaching the a only by the slant; next row has the same
+15	B	90	-	end of row; under the arrow and double-barred A b stands -> Ab at x 680-945, y 470-495; the formula of A stands only further below on the page
+16	A	78	-	both formulas are in the ink: B's at the left x 275-1050, A's at the right x 1485-2085, y 810-890, directly under the introducing words and above the words that go on; it is the contraposition of the formula named next, so A
+17	B	95	-	Latin or German A; at x 1890-1945 the round open German A without cross stroke
+18	either	50	-	A(a) or Aa; at x 1840-1895, y 430-475 a heavy a written over an earlier (a) or the reverse, bracket strokes still visible at both sides; the later rows write Aa
+19	A	88	-	opening brace; in the band the formula starts with A, before it only blank paper and the long separating curve
+20	A	96	-	end of formula; Sol and German B at x 1960-2140 clearly written
+21	A	96	-	continuation with arrow; after Ab at x 1280 comes a comma and the next word, no arrow
+22	either	45	-	hat over the German letter; a hook at x 705-725, y 1240-1260 is there but grows out of the letter, which has a closed loop unlike the plain German A of the row; A unlikely; B or another German letter such as R with index A
+23	either	45	-	hatted German A or Re before index A; inserted letter at x 1865-1980, y 1520-1610 has loop, bowl, leg and a joined hook: looks like one German capital, perhaps R, with index A; argument wants the abbreviation defined above, a single letter
+24	either	55	-	only the typing of the ditto mark differs; two strokes at x 1320-1345, y 1785-1830
+25	A	95	-	first letter A or barred B; at x 690-760 a script A with cross stroke, no bar above; induction formula needs Aa

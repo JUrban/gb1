@@ -475,6 +475,9 @@ says nothing.  For every place you have photographs of the manuscript.  **Say wh
    next to it in the picture.
 4. **Go back and forth.**  If the ink does not show what the argument needs, think about the argument again; if
    the argument needs something that neither typing has, look in the ink for exactly that.
+5. **Before you answer `A` or `B`, check the one you chose against the ink sign by sign**, also where the two
+   typings agree, and the alphabet of every letter (a German capital typed as a Latin one is another formula).
+   If the ink has your candidate but for one sign, the answer is `neither`, with the formula you see.
 
 The rule: the mathematics tells you what to look for and may choose between readings that the ink allows.  It
 may not put on the page what the ink does not show.  An answer `A` or `B` means: I saw it.

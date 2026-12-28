@@ -347,6 +347,21 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026, evening: the argument and the ink together, on the formula disputes of the 1927 notebook**
+  (H99, [`annotations/ms1927/arbiter_ink_h99`](annotations/ms1927/arbiter_ink_h99/README.md)).  The 29 long
+  formulas whose two typings differ in a sign (23) or in the alphabet of one name (6 rows) went before one
+  reader (`claude-opus-5-6`, two sittings) who had both typings in an order drawn at random, the typed pages
+  and enlarged photographs of each place, with the order of work fixed: where exactly do the two differ, which
+  stroke would tell them apart, is it there.  Hidden controls: the true formula at 16 of 16 chosen among 17,
+  the true alphabet at 4 of 4, a wrong formula taken at 1 of 3 where both were wrong; the rule fixed beforehand
+  is met.  **12 formulas are now printed plain (the first reading found in the ink with certainty 80 or
+  more; six of them one name, which is in German letters), 6 print the second reading, as doubtful, 11 stay
+  as they were.**  At a sign the second reader's formula was in the ink at 6 of 16 places decided; the
+  argument alone (H92) had sided with the collator 63 to 1.  So the correcting opinion comes from the ink, and
+  the argument's part is to say where to look.  Open long formula disputes 57 → 45 (26 of them only about
+  where the formula ends, not asked yet); doubt marks on formulas in the text 172 → 161.  Limits: no key
+  reaches these places, the reader is of the first reader's make, the second sitting never answered
+  `either` and made the one real control fault, and no reader of another make has looked.  257,777 tokens.
 - **28 Dec 2026, later: a defect of the formula comparison, found by the other worker, repaired** (H98,
   `src/formulas.py`; their note `advice/adviser/117-signs`).  A name in German letters typed as one group
   (`\mathfrak{Eind}`) was taken apart into invented signs, so it never matched the same name typed letter by

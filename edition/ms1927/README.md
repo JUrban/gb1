@@ -230,15 +230,25 @@ the draft has the first reader's formula at 25 of the 31 places where the second
 second reader's at none, and the first reader's letter at 34 of 35 letters typed in two alphabets
 ([`annotations/ms1927/keyed_h95`](../../annotations/ms1927/keyed_h95/README.md)).  By a rule fixed
 beforehand, a second reading that differs only in the alphabet of letters no longer marks a formula.
-**68 of the 652 long formulas are now printed as doubtful after two readings** (57 where the two differ:
-26 in where the formula ends, 23 in a sign, 6 in the alphabet of one name, 2 in both ends and alphabet; 11
-where the second reader typed none).  (Until 28 Dec 2026 the six counted as sign differences: one reader types
-the name as a group of German letters, the other in Latin letters, and the comparison took the group apart
-wrongly; found by the other worker, `advice/adviser/117-signs`.  The six stand on six rows of one page and
-keep their mark until the name has been read in the ink: one name repeated is one decision, and the rule
-on alphabets was measured on single letters.)  The sentence above, that a marked formula is more likely wrong than right, was measured on the
+**56 long formulas are now printed as doubtful after two readings** (45 where the two differ and
+nothing settled it: 26 in where the formula ends, 17 in a sign, 2 in both ends and alphabet; 11 where the
+second reader typed none).  Until the evening of 28 Dec 2026 they were 68.  (First the six rows of one
+name: one reader types it as a group of German letters, the other in Latin letters, and the comparison had
+taken the group apart wrongly and counted a sign difference; found by the other worker,
+`advice/adviser/117-signs`.)  Then the 23 places that differ in a sign and those six rows went before **a
+reader who had both typings in an order drawn at random, the typed pages and enlarged photographs of each
+place**, and who works from the argument to the ink and back: where exactly do the two differ, which stroke
+would tell them apart, is it there
+([`annotations/ms1927/arbiter_ink_h99`](../../annotations/ms1927/arbiter_ink_h99/README.md); notebook H99).
+The reader passed its hidden controls (the true formula at 16 of 16 chosen among 17, the true alphabet at 4
+of 4, a wrong formula taken at 1 of 3 where both were wrong).  By the rule fixed beforehand: **where it
+found the first reading in the ink with certainty 80 or more the formula is printed plain (12, six of
+them the name, which is in German letters); where it found the second, the second is printed, as doubtful
+(6); 11 stay as they were.**  At a sign the second reader's formula was the one in the ink at 6 of 16
+places decided, so the mark at a sign dispute was no formality.  No key reaches these places, the reader is
+of the first reader's make, and no reader of another make has looked yet.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
 1929/30 manuscript; on the keyed blocks of this notebook the draft has the marked long formula at 9 of 12
-and the unmarked one at 37 of 48, so until today the mark told little apart here.  For the places that
+and the unmarked one at 37 of 48, so the mark told little apart here.  For the places that
 differ in a sign there is no key.
 
 **Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v3: v2, which read the pages, and one stage added, the third look at letters), the

@@ -1,0 +1,50 @@
+number	page	photo side	row	kind	A	B	true (controls)	first reading shown as (asked)
+1	31	IMG_1105_R	22	asked: p031_l22_f2	$b_1b_{11}\ldots b_m$	$b_1b_{11}b_m$	-	A
+2	45	IMG_1112_R	5	asked: p045_l05_f1	$\frac{\begin{matrix}\mathfrak A\\ \mathfrak A\to\mathfrak B\end{matrix}}{\mathfrak B}$	$\frac{\mathfrak A\mathfrak A\to\mathfrak B}{\mathfrak B}$	-	B
+3	45	IMG_1112_R	6	asked: p045_l06_f1	$\frac{\begin{matrix}\mathfrak B\\ \mathfrak B\to\mathfrak C\end{matrix}}{\mathfrak C}$	$\frac{\mathfrak B\to\mathfrak C}{\mathfrak C}$	-	B
+4	45	IMG_1112_R	15	control, near	$\{A(x)\&B(x)$	$A(x)\&B(x)$	B	-
+5	47	IMG_1113_R	21	asked: p047_l21_f1	$P(1)\&(x)(y)(P(x)\&Seq(x, y)\to P(y))\to(x)P(x)$	$P(1)\&(x)(y)(P(x)\&{\it Seq}(x, y)\to P(y))\to(x)P(x$	-	A
+6	50	IMG_1115_L	28	control, other	$V(x, y)$	$R(x, y)$	B	-
+7	50	IMG_1115_L	29	asked: p050_l29_f3	$\&, \vee, \to, \overline, (x), (Ex)$	$\&, \vee, \to, \overline{\phantom A}, (x), (Ex)$	-	B
+8	50	IMG_1115_L	20	asked: p050_l20_f1	$V(x, y):(ER)(P(R)\&S(R)\&R(x, y))$	$V(x, y):(ER)(P(R)\&R(x, y))$	-	A
+9	54	IMG_1117_L	22	asked: p054_l22_f1	$a_1\ldots a_mb_1\ldots b_n\vdots k_1\ldots k_s$	$\begin{matrix}a_1\ldots a_m\\ b_1\ldots b_n\\ \vdots\\ k_1\ldots k_s\end{matrix}$	-	A
+10	59	IMG_1120_S	6	control, neither	$a\cdot b$	$(\mathfrak b+c)$	neither	-
+11	59	IMG_1120_S	20	control, near	$\mathfrak a=b\cdot q=q\cdot b$	$a=b\cdot q=q\cdot b$	B	-
+12	59	IMG_1120_S	22	asked: p059_l22_f1	$a=b\cdot q+r=<b\cdot q+q, r<q$	$a=b\cdot q+r<b\cdot q+q, r<q$	-	B
+13	78	IMG_1131_R	9	control, style	$\mathfrak Aa\to B(a)$	$\mathfrak Aa\to\mathfrak B(a)$	B	-
+14	78	IMG_1131_R	24	asked: p078_l24_f1	$\overline{(a)}Aa\to(Ea)\overline{Aa}$	$\overline{(a)}Aa\to(Ea)\overline Aa$	-	A
+15	79	IMG_1132_S	3	asked: p079_l03_f2	$\overline{(Ea)}\overline Aa\to(a)Aa$	$\to Ab$	-	A
+16	79	IMG_1132_S	8	asked: p079_l08_f1	$\overline Ab\to\overline{(a)}Aa$	$\overline{(Ea)}\overline Aa\to(a)Aa$	-	A
+17	79	IMG_1132_S	23	control, style	$(Ea)Aa$	$(Ea)\mathfrak Aa$	B	-
+18	80	IMG_1133_L	4	asked: p080_l04_f1	${\it Sol}(A)\&(a)(A(a)\rightleftarrows Ba)$	$Sol(A)\&(a)(Aa\rightleftarrows Ba)$	-	B
+19	80	IMG_1133_L	8	control, near	$A(\epsilon_aBa)\&A(\epsilon_aAa)$	$\{A(\epsilon_aBa)\&A(\epsilon_aAa)$	A	-
+20	80	IMG_1133_L	23	control, ends	$Sol\mathfrak B$	$So$	A	-
+21	84	IMG_1135_R	7	control, other	$(Eb)Ab$	$(Eb)Ab\to\mathfrak A\kappa_aAa$	A	-
+22	84	IMG_1135_R	10	asked: p084_l10_f1	$(Sol\mathfrak A_A)$	$(Sol\hat{\mathfrak A}_A)$	-	B
+23	84	IMG_1135_R	15	asked: p084_l15_f1	$(a)(Aa\rightleftarrows Ba)\to\hat{\mathfrak A}_A(\kappa_aBa)$	$(a)(Aa\rightleftarrows Ba)\to Re_A(\kappa_aBa),$	-	A
+24	84	IMG_1135_R	17	asked: p084_l17_f1	$''\to(\kappa_aAa=\kappa_aBa)$	$"\to(\kappa_aAa=\kappa_aBa)$	-	B
+25	84	IMG_1135_R	24	control, near	$(a)(Aa\to Aa')\to(A0\to Ab)$	$(a)(\overline Ba\to Aa')\to(A0\to Ab)$	A	-
+26	85	IMG_1136_L	8	control, neither	$Aa\to\mathfrak Aa', \mathfrak A0$	$a\neq 0\to a=(\delta a)'$	neither	-
+27	85	IMG_1136_L	20	control, style	$\epsilon_aAa$	$\epsilon_a\mathfrak Aa$	A	-
+28	85	IMG_1136_L	22	asked: p085_l22_f1	$a\neq 0\to a=(\delta a)'$	$\epsilon_aAa=b'\to\overline Ab$	-	A
+29	88	IMG_1137_R	5	asked: p088_l05_f1	$\mathfrak S, \mathfrak S\to\mathfrak T/\mathfrak T;\mathfrak S, \mathfrak S\to\mathfrak T/\mathfrak T$	$\begin{array}c\mathfrak S\mathfrak S\to\mathfrak T\\ \diagdown\diagup\\ \mathfrak T\end{array}$	-	A
+30	89	IMG_1138_S	4	asked: p089_l04_f1	$\delta(\mathfrak a')$	$\delta(n')$	-	A
+31	89	IMG_1138_S	24	control, near	$\frac{\mathfrak A0\to\mathfrak A0'}{\mathfrak A1}$	$\frac{\mathfrak A0\to\mathfrak A0'}{\mathfrak K1}$	A	-
+32	93	IMG_1140_R	2	asked: p093_l02_f2	$\mathfrak{Sol}\mathfrak A$	$Sol\mathfrak A$	-	A
+33	93	IMG_1140_R	8	asked: p093_l08_f2	$Sol\mathfrak B$	$\mathfrak{Sol}\mathfrak B$	-	B
+34	93	IMG_1140_R	12	asked: p093_l12_f1	$Sol\mathfrak A$	$\mathfrak{Sol}\mathfrak A$	-	B
+35	93	IMG_1140_R	14	asked: p093_l14_f1	$Sol_b\mathfrak Ba, b$	$\mathfrak{Sol}_b\mathfrak Ba, b$	-	B
+36	93	IMG_1140_R	15	asked: p093_l15_f1	$\mathfrak{Sol}_a\mathfrak Aa, \epsilon_b(\mathfrak Ba, b)$	$Sol_a\mathfrak Aa, \epsilon_b(\mathfrak Ba, b)$	-	A
+37	93	IMG_1140_R	16	asked: p093_l16_f1	$Sol_a\mathfrak A(a, c)$	$\mathfrak{Sol}_a\mathfrak A(a, c)$	-	B
+38	93	IMG_1140_R	23	control, neither	$\{\epsilon(\mathfrak A)$	$\epsilon_a(\mathfrak Aa)$	neither	-
+39	93	IMG_1140_R	25	control, near	$\epsilon(\mathfrak K)$	$\epsilon(\mathfrak A)$	B	-
+40	94	IMG_1141_L	22	control, near	$(Eb)(\mathfrak Ab\&Ab)\to(\mathfrak Ac\to Ac)$	$(Eb)(\mathfrak Ab\&Aa)\to(\mathfrak Ac\to Ac)$	A	-
+41	94	IMG_1141_L	26	asked: p094_l26_f3	$Bb:\mathfrak Sc\to\mathfrak Tc$	$Bc:\mathfrak Sc\to\mathfrak Tc$	-	B
+42	95	IMG_1141_R	2	control, ends	$\to\mathfrak Ac\&\mathfrak Tc$	$c\&\mathfrak Tc$	A	-
+43	95	IMG_1141_R	11	asked: p095_l11_f1	$(Eb)(\mathfrak Ab\&(\mathfrak Kb, a\to\mathfrak Kb, a'))$	$(Eb)(\mathfrak Ab\&\underbrace{(\mathfrak Kb, a\to\mathfrak Kb, a')})$	-	A
+44	96	IMG_1142_S	4	asked: p096_l04_f1	$(Ea)(Eb)(\mathfrak A(a, u)\&\mathfrak Ab, v)\&(u=v\to(Aa\to Ab)))$	$(Ea)(Eb)(\mathfrak A(a, u)\&\mathfrak A(b, v)\&(u=v\to(Aa\to Ab)))$	-	B
+45	96	IMG_1142_S	12	control, other	$(Ec)\mathfrak Ac, u$	$\mathfrak B\epsilon(k)$	B	-
+46	96	IMG_1142_S	17	control, style	$(\mathfrak Ea)(\mathfrak Eb)(\mathfrak A(a, u)\&\mathfrak A(b, u')\&(\mathfrak Ka, u\to\mathfrak Kb, u'))$	$(Ea)(Eb)(\mathfrak A(a, u)\&\mathfrak A(b, u')\&(\mathfrak Ka, u\to\mathfrak Kb, u'))$	B	-
+47	97	IMG_1143_L	7	control, near	$(a)(b)(\mathfrak Aa\&\mathfrak K\mathfrak b\to a=b)$	$(a)(b)(\mathfrak Aa\&\mathfrak Ab\to a=b)$	B	-
+48	97	IMG_1143_L	13	asked: p097_l13_f1	$\mathfrak{Vol}\mathfrak K_A$	${\it Vol}R_A$	-	A
+49	112	IMG_1130_L	4	asked: p112_l04_f1	$\frac{\begin{array}c\mathfrak S\\ \mathfrak S\to\mathfrak T\end{array}}{\mathfrak T}$	$\frac{\mathfrak S\mathfrak S\to\mathfrak T}{\mathfrak T}$	-	B

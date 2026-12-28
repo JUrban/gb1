@@ -2160,5 +2160,40 @@
    "p093.md (the section on the second reading: what the two readings differ in)"
   ],
   "text_md_and_pages_json": "byte for byte the same"
+ },
+ "argument_and_photograph_28_Dec_2026": {
+  "registered_and_reported": "H99 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "e583f47a",
+  "what": "the 29 long formulas whose two typings differ in a sign (23) or in the alphabet of one name (6) before one reader with both typings in random order, the typed pages and enlarged photographs of each place; 20 hidden controls",
+  "stage": "scripts/ms1927/arbiter.py --ink (packet, score, check, publish, apply); applied inside scripts/ms1927/rebuild_edition.sh after the rule on letter style",
+  "reader": "claude-opus-5-6, two sittings one after the other",
+  "tokens_in_all": 257777,
+  "record": "annotations/ms1927/arbiter_ink_h99",
+  "outcome": {
+   "first reading found in the ink, printed plain": 12,
+   "second reading printed, as doubtful": 6,
+   "as it was": 11
+  },
+  "long_formulas_the_two_readers_typed_differently_and_nothing_settled": {
+   "before": {
+    "ends": 26,
+    "signs": 23,
+    "style": 6,
+    "ends and style": 2
+   },
+   "after": {
+    "ends": 26,
+    "signs": 17,
+    "style": 0,
+    "ends and style": 2
+   }
+  },
+  "doubt_marks_on_formulas_in_text.md": {
+   "before": 172,
+   "after": 161
+  },
+  "page_files_changed": 19,
+  "english": "followed by program on every changed page; 110 of 110 pages published",
+  "limits": "no key reaches these places; the reader is of the first reader's make; no reader of another make has looked"
  }
 }

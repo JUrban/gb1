@@ -1,0 +1,112 @@
+{
+ "registered_and_reported": "H99",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "e583f47a",
+ "scorer_rule_for_the_one_name_committed_before_any_answer_was_seen": "ef19bc54",
+ "harness": "Claude Code sub-agent, one folder, typed pages and pictures, no network; two sittings of one model and brief, one after the other",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "sittings": {
+    "opus_1": {
+     "tokens": 130432,
+     "tool_calls": 54,
+     "pages": 10,
+     "places": 25,
+     "asked": 15,
+     "controls": 10
+    },
+    "opus_2": {
+     "tokens": 127345,
+     "tool_calls": 47,
+     "pages": 9,
+     "places": 24,
+     "asked": 14,
+     "controls": 10
+    }
+   }
+  }
+ },
+ "tokens_in_all": 257777,
+ "tokens_stated_before_the_round": "about 230,000",
+ "pictures": {
+  "files": 58,
+  "megapixels": 68.7,
+  "enlarged": 1.5,
+  "kept": "on the host only (data/ms1927/arbiter_ink/h99); no picture is in Git"
+ },
+ "pipeline": "collated token lists of the edition as built on 28 Dec 2026 -> scripts/ms1927/arbiter.py packet --seed 99 --sittings 2 --near 8 --ends 2 --other 3 --neither 3 --third 0 --style 4 --ink 1.5 --kinds signs,style (19 pages as the edition prints them; 49 numbered places: the 29 long formulas whose two typings differ in a sign or in the alphabet of one name and that nothing had settled, 20 hidden controls; both candidates in one uniform typing, order drawn at random; for every place the band of its row and the stretch between the neighbouring typed words enlarged in tiles) -> one reader with the typed pages and the pictures -> arbiter.py score --min-decided 13 --share 0.9 --max-forced 1, check (sums over the held-back blocks), publish --applied -> arbiter.py apply inside scripts/ms1927/rebuild_edition.sh",
+ "brief": "TASK.md in this folder",
+ "outcome": {
+  "as it was": 11,
+  "second reading printed, as doubtful": 6,
+  "first reading found in the ink, mark off": 12
+ },
+ "reader_counts_by_the_registered_rule": true,
+ "rule_for_the_one_name_met": true,
+ "applied_to_the_edition": true,
+ "controls": {
+  "with_a_true_candidate": 17,
+  "chose_one": 16,
+  "the_true_one": 16,
+  "said_neither": 1,
+  "both_wrong": 3,
+  "both_wrong_said_neither": 2,
+  "both_wrong_took_one": 1,
+  "alphabet": {
+   "controls": 4,
+   "true_one": 4,
+   "true_letter_German": [
+    2,
+    2
+   ],
+   "true_letter_Latin": [
+    2,
+    2
+   ]
+  }
+ },
+ "evaluator": {
+  "check.json": "formula score over the nine held-back blocks with pages of the edition, before and after, in sums: the same in every sum (14 of 60 formulas sign for sign before and after); gate met",
+  "keyed.py": "the notebook's draft transcription reaches none of the 29 places (no verdict cell); its other 410 sums are unchanged"
+ },
+ "edition": {
+  "page_files_changed": 19,
+  "of_them_the_same_but_for_doubt_marks": 13,
+  "doubt_marks_on_formulas_in_text.md": [
+   172,
+   161
+  ],
+  "long_formulas_two_readers_typed_differently_and_nothing_settled": {
+   "before": {
+    "ends": 26,
+    "signs": 23,
+    "style": 6,
+    "ends and style": 2
+   },
+   "after": {
+    "ends": 26,
+    "signs": 17,
+    "style": 0,
+    "ends and style": 2
+   }
+  },
+  "english": "110 of 110 pages; the English followed by program at every changed place (english.py publish)"
+ },
+ "departures": [
+  "the first sitting listed the names of interpreters outside its folder in one command while looking for an image library (ls /project/*/bin/python*); it opened no file outside its folder; the second sitting's prompt therefore had two more sentences (no listing or searching outside the folder; plain python3 is enough for a cutting)",
+  "both sittings made enlarged cuttings of their pictures with a small program of their own, inside their folders, as the brief allows",
+  "tokens 12 per cent over the figure stated beforehand",
+  "two of the 29 places had been shown to the host by the other worker's notes 118 and 119 before the round (declared at registration); without them: first reading 14 (11 with certainty 80 or more), second 6, either 6, neither 1"
+ ],
+ "files": {
+  "places.tsv": "bd12ee0584e2828fd303c2949b8623a6fe0eceeb8889e4cd8e32682849d6e7c9",
+  "TASK.md": "2792ef88f5e580ef6e8336ab1b378dd3484183735fc21372c559d595a0679df1",
+  "outcome.json": "49373fc985433e3edd6d5085a35b56ebc50944123fe58b8619f87b307f832404",
+  "check.json": "a7e47304b025872363d51d0c4efb9fca057d1bfe84278151b16d3e6cf33feb57",
+  "opus_1/pages.md": "838819a8a77fbce8e4e595c6c29f4c72f7f34f0eb241c8187bb1899973eb2ed9",
+  "opus_1/answers.tsv": "e350c0f6a25e03d3bbb59811b031d3f6550e87a7c287dae8b2a3d89027949695",
+  "opus_2/pages.md": "692600cd3729cb55e123178153fc7d95cc8f0911804aa8dc7dcaf71ab4c29073",
+  "opus_2/answers.tsv": "a21d6949499b7f68ca851ce061b08065b77e60d9e4649406210a8f99ec8b853c"
+ }
+}

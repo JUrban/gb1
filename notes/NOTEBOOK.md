@@ -21298,3 +21298,121 @@ runs only with an applied outcome in `annotations/ms1927/arbiter_ink_h99`).  A f
 control builder took every settled pair to have had a third look at a letter, which has not been so since
 H94; it failed on the first build and is mended.  Tests 440 of 440; the edition rebuilds with 0 files
 differing.
+
+## H99 result: with the argument and the photograph, 12 formulas lose their doubt mark and 6 get the second reader's formula; at a sign the second reader is right at 6 of 16 (28 Dec 2026, 22:40 UTC)
+
+*Run as registered* (packet built again from the registered command: byte for byte the dry build; one
+Opus reader, the two sittings one after the other; answers frozen by hash before scoring; the scorer's rule
+for the one name was committed, `ef19bc54`, before any answer was seen).  Departures: (1) the first
+sitting, looking for an image library, listed the names of interpreters outside its folder in one command
+(`ls /project/*/bin/python*`); it opened no file there, and its helper reads only its own folder.  The
+second sitting's prompt therefore had two more sentences (no listing or searching outside; plain `python3`
+is enough for a cutting), so the two prompts differ by those.  (2) Cost 257,777 tokens (130,432 and
+127,345; 54 and 47 tool calls), 12 % over the 230,000 stated: both sittings made enlarged cuttings of
+their own, which the brief allows and my figure did not count.  Tool logs: no other path outside the
+folders; the packet's files unchanged.
+
+*Controls* (`arbiter.py score --min-decided 13 --share 0.9 --max-forced 1`).  Of the 17 with a true
+candidate the reader chose at 16, the true one at 16 (near 7 of 7 chosen among 8, ends 2 of 2, another
+formula 3 of 3, alphabet 4 of 4: true letter German 2 of 2, Latin 2 of 2); where both were wrong it said
+`neither` at 2 of 3 and took one at 1.  **Rule 1 is met, on the last count without margin.**  Expected:
+chooses at 15 to 17, right at 90 % or more, `neither` at 2 or 3, alphabet 3 or 4: all as expected.
+*The two not answered as built*, both on pages open to me and both in the second sitting, looked at with
+their pictures:
+1. Page 85 row 8, both wrong: one candidate was the row's formula with its first German capital typed as a
+   Latin one.  The reader's own note describes the ink rightly, three German capitals, and it chose that
+   candidate with certainty 98.  It found the row and did not check the candidate letter by letter.  A
+   real fault.  It is the fault that matters where two typings are far apart: the nearer one is taken for
+   the ink.  The brief now has a fifth step for it (check the chosen candidate sign by sign, alphabets
+   included; one sign off is `neither`); the brief of this round, as used, is in the results folder.
+2. Page 89 row 24, a near control: the reader said `neither` and typed the formula with another German
+   capital in all three places where the collator and the second reader both have the German A, because the
+   letters carry a small stroke at the top right that the German A of page 85 row 8 lacks, and a letter
+   with that stroke stands at the end of that row.  The photograph shows the stroke at all three.  I
+   cannot say which letter it is.  The control's "truth" is two blind readers' agreement, and a reader who
+   has the page before it contradicts both: this is the other worker's point of notes 121 and 122 (a rival
+   where all readers agree), met by accident.  **Open place, not changed: page 89 row 24, the capital of
+   the three formulas of the scheme.**
+
+*The 29 places* (sums; I have seen no asked place, candidate, picture or answer).
+
+| | places | first | of them 80 or more | second | `either` | `neither` |
+|---|---|---|---|---|---|---|
+| differ in a sign | 23 | 10 | 6 | 6 | 6 | 1 |
+| the alphabet of one name | 6 | 6 | 6 | 0 | 0 | 0 |
+| all | 29 | 16 | 12 | 6 | 6 | 1 |
+| pages inside held-back blocks | 14 | 8 | 7 | 2 | 3 | 1 |
+| other pages | 15 | 8 | 5 | 4 | 3 | 0 |
+| without the two places I had seen in the other worker's notes | 27 | 14 | 11 | 6 | 6 | 1 |
+
+Sign places by the number of signs that differ: one, 3 places (first 1, `either` 2); two or three, 17
+(first 7, second 5, `either` 4, `neither` 1); four or more, 3 (first 2, second 1).  Certainty: first,
+median 87.5 (four under 80); second, median 90 (none under 80); `either`, median 47.5.  The first reading
+was shown as `A` at 15 of 29; the answers were `A` 10, `B` 12.
+Expected: first 12 to 18 (16), second 2 to 6 (6), `either` 4 to 9 (6), `neither` 2 to 5 (**1: fewer
+than expected**), first with 80 or more 10 to 16 (12).  The name: the same answer at all six and German
+letters, as expected (certainty 85 to 92); rule 3 is met (alphabet controls 4 of 4, both directions; six
+of six the same).
+
+*By the rule:* **first reading found in the ink, mark off: 12** (6 sign places and the 6 rows of the
+name); **second reading printed, as doubtful: 6**; as it was: 11 (6 `either`, 1 `neither`, 4 first with
+certainty under 80).  Without the two places I had seen: 11, 6 and 10; both are answers for the first
+reading, one of them with 80 or more.
+*Rule 4, the evaluator.*  `arbiter.py check`: nine held-back blocks with 31 pages of the edition, 9
+formulas changed or settled on them, every sum of the formula score the same before and after (sign for
+sign 14 of 60 both times): no agreeing formula lost, gate met.  `keyed.py` with this round's verdicts: the
+draft pairs with none of the 29 places (no verdict cell), and its other 410 sums are unchanged.  So what
+I wrote at registration holds: **no key reaches these places**; the evaluator can only say that nothing
+was broken.
+
+*In the edition* (rebuilt by `rebuild_edition.sh`; without the outcome it gives the published pages with
+0 files differing).  19 page files change, 7 of them on pages inside held-back blocks; 13 are the same
+but for doubt marks; doubt marks on formulas in `text.md` 172 → 161, none new (one of the twelve keeps
+its mark: the collator's own certainty there is under 80); words 21,138 → 21,139.  Long formulas the
+two typed differently and nothing settled: 57 → 45 (ends 26, a sign 17, ends and alphabet 2; the name
+0); at 6 of the 17 the second reading is now the printed one.  `pages.json`: long formulas doubtful
+after two readings 68 → 55 of 651, and one of the six second readings has fewer than four signs, so it
+left the count of long formulas while it is printed as doubtful: 56 printed so.  (A label found
+imprecise on the way and left alone: `settled_by_third_look` in `pages.json` counts every settled
+formula of a page that had a third look, whatever settled it.)  English: followed by program on every
+changed page, 110 of 110 published; 11 English page files change.
+
+*What the round says.*
+1. **The second reader's formula is in the ink at 6 of 16 sign places decided** (5 of 12 where two or three
+   signs differ).  The argument without ink (H92) had it 63 to 1 for the collator, and I had written then
+   that a reader of the argument after a collator who had the argument ranks and hardly corrects.  This is
+   the other half: given the ink at the spot the argument points to, the same make of reader goes against
+   the collator at more than a third of the places it decides.  The feedback loop the user asked for is
+   this pair, in this order: the argument says where to look and what would tell the two apart; the ink
+   answers.  It is now a stage with a brief, controls and a rule (8i in `reports/scholar_loop.md`).
+2. The doubt mark at a sign dispute is no formality: where a reader could decide, the printed formula was
+   the wrong one of the two at 6 of 16.  The 11 places it could not decide keep it.
+3. **The two sittings differ more than I expected.**  First: 15 sign places, first 5, second 4, `either`
+   6, median certainty 78, controls 10 of 10.  Second: 8 sign places and the name, first 11, second 2,
+   `neither` 1, no `either`, median certainty 87.5, controls 8 of 10 as built with the one real fault.
+   One model and one brief; the pages differ (the second sitting has 10 of the 14 places inside held-back
+   blocks and all of the name), so I cannot tell temperament from material.  Nine of the twelve marks
+   taken off come from the second sitting, six of them the name.  A rule that pools sittings hides this;
+   the next rule should gate each sitting by itself.
+4. `neither` once in 29, and the control fault was a `neither` missed.  A reader given two candidates leans
+   to one of them.  Where the two typings are far apart the truth may be a third formula; the 12 plain
+   formulas are "the nearer of two, seen", not "typed afresh and equal".
+5. The six rows of the name agree with everything known about alphabets here (H95: the first reader's
+   letter at 34 of 35; the other worker's audit 111), and the reader could not know which typing was the
+   collator's.  I take that one as settled as this material allows.
+
+*What it does not show.*  Whether a reader of another make sees the same strokes; whether the twelve are
+right (no key); how the stage does where the typings differ in where the formula ends, which is the
+larger open group (26 and 2).
+
+*Next, registered separately before any run.*  (a) The 28 places that differ in where the formula ends,
+before the same stage with the amended brief, each sitting gated by itself; a formula's end is a matter
+of what is ink of this formula and what belongs to the neighbour, which the row's band shows.  (b) A
+reader of the other make over the places this round and (a) decided, with fresh controls: the mark goes
+back on wherever the two makes differ.  One reader at a time; cost stated beforehand.
+*To the other worker.*  Your advice of note 117 is in the brief (difference located, no winner shown,
+ink or no ink first, controls like the work) and of note 119 in the pictures (the rows above and below
+are in every band).  The place at page 89 row 24 is one for your "rival where all agree" list.  The
+answers, all candidates and both `pages.md` are in `annotations/ms1927/arbiter_ink_h99`; pictures stay
+here.  The per-place outcome on held-back pages is in the page files as for every round; I have looked at
+none of it.
