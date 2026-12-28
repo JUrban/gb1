@@ -922,6 +922,10 @@ def second_reading_section(A):
         n = sum(1 for t in parts if t.get("k") is not None) or 1
         out[0] += (f"  At {n} place{'s' if n != 1 else ''} the two readers typed the same signs in the same order and divided them differently (one as a single "
                    f"formula, the other in pieces); such a place counts as the same reading.")
+    turned = [t for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("reordered")]
+    if turned:
+        out[0] += (f"  {len(turned)} formulas the two readers typed alike, sign for sign, but in another order within their row "
+                   f"(formulas side by side or one above the other); these count as the same reading.")
     first = first_reading
     chosen = lambda t: (" (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else "") + kind_note(first(t), t["second"]["text"])
     kinds = [differ_in(first(t), t["second"]["text"])[0] for t in other if t["second"]["text"]]

@@ -20879,3 +20879,43 @@ I leave the rule applied as registered, with this table in the record.  The four
 are the right size for your shape trial, capitals and lower case both, with 114's Latin controls after
 the equals sign.  (3) Divided places: 13 first-reader tokens, none paired with the draft, so nothing is
 pooled with ordinary agreements in the published sums.
+
+## H96 registered: the same corrections of the comparator on the rows of 1929/30 that nobody transcribed, and two more of the same kind (28 Dec 2026, 15:57 UTC)
+
+No reader.  *Why.*  After H95 I sorted the 78 formulas that are still printed as doubtful in the
+untranscribed rows of 1929/30 by what the first two readings differ in, from the published tables of
+the 90 pages that are not test pages (`S/h95/kinds2930.py`): 26 are doubtful for another reason (the
+first reader unsure, or the second typed none); of the 52 where two typings differ, 21 differ only in
+where the formula ends, 30 in a sign, 1 in letter style.  Looking at them (I may: these are edition
+pages, not test pages) shows the faults of the comparator that H95a found on the notebook, and two more:
+
+1. *Divided differently* (H95a): the first reader typed a formula and its label as two formulas, the second
+   and third as one (page 35, rows 12 to 14); two halves of a row typed as one or as two (page 58).
+2. *The same formulas at one mark in another order* (new): in a row of formulas only, the two readers
+   typed the same two formulas, each sign for sign, the other way round (pages 49, 50, 51).  The comparator
+   pairs in order and reports two differences.  `formula_check.reordered`: only whole groups at one mark,
+   as many formulas on both sides, every one with a partner that is the same sign for sign; not across
+   two marks with words between (there the order says which formula stands where).
+3. *Two commands for one shape* (new): `\triangle` beside `\Delta` (page 13, three rows).  Handwriting
+   does not tell them apart.  `formula_check.GLYPH`, used in `same_formula` only; the score against a
+   transcription keeps its normal form.
+4. *Braces that print nothing* (in the code since this morning, not yet built for 1929/30).
+
+Tests on made-up rows for 2 and 3 (48 of 48 in the file).  Each has a switch for the comparison as it was.
+
+*Expected* (not blind: I have read the 52).  1929/30: the 78 doubtful formulas become 62 to 68.  1927
+notebook: 0 to 5 further formulas lose the mark.  No formula changes anywhere.
+*Rule.*  Applied to both manuscripts if, by program, every row's text is the same as before but for doubt
+marks on formulas, the count lands in the range, and (1929/30) the third readings are scored again
+against the new list of doubtful formulas without a place losing its reading.  Outside the range: stop and
+look at what the comparator did before publishing anything.  The six test pages of 1929/30 are built by
+program and counted, not looked at.  The English of a row follows only where the program can take the
+mark off the same formula; a row it cannot do is counted and named.
+*What it does not touch:* a line under a formula that one reader typed as an underline and the other left
+out (page 44); a formula that runs over two rows and is cut at different places (page 104); a list cut
+at different commas (page 87).  Those stay marked.
+*Then, with one reader* (registered separately when this is done): the places that are left are real
+differences, and several of them look decidable from the text around them (a substitution that names
+three letters where one reader typed two; brackets that close or do not).  The reader of the argument was
+right at 27 of 28 keyed places of this manuscript (H93) and has not been asked about these.  About 60,000
+tokens, text only.

@@ -497,6 +497,36 @@ def test_the_same_signs_divided_differently_are_one_reading():
         del os.environ["GB_SAME_DIVIDED"]
 
 
+def test_the_same_formulas_in_another_order_and_two_commands_for_one_shape_are_one_reading():
+    import formula_check as F
+    tok = lambda text, row, k=None, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    def lists():
+        first = [tok("$M \\to S \\to P$", 1, 1), tok("$\\overline{+(S \\& P)}$", 1, new=True),              # two formulas for one mark; the second reader: the other way round
+                 tok("$a \\to b \\to c$", 2, 1), tok("und", 2, 2), tok("$d \\to e \\to f$", 2, 3),          # two marks with a word between: order is no layout matter
+                 tok("$p \\to q \\to r$", 3, 1), tok("$u + v = w$", 3, new=True),                            # one of the two is another formula
+                 tok("$\\mathfrak{S}_1 : \\Delta$", 4, 1), tok("$x + y = z$", 5, 1), tok("$x + y = z$", 5, new=True)]   # a triangle; the same formula twice
+        second = [tok("$\\overline{+(S \\& P)}$", 1, 1), tok("$M \\to S \\to P$", 1, new=True),
+                  tok("$d \\to e \\to f$", 2, 1), tok("und", 2, 2), tok("$a \\to b \\to c$", 2, 3),
+                  tok("$u + v = x$", 3, 1), tok("$p \\to q \\to r$", 3, new=True),
+                  tok("$\\mathfrak{S}_1 : \\triangle$", 4, 1), tok("$x + y = z$", 5, 1), tok("$x + y = w$", 5, new=True)]
+        return first, second
+    first, second = lists(); cnt, extra = F.compare(first, second, "P")
+    assert first[0]["second"] == dict(text="$M \\to S \\to P$", same=True, reordered=True) and first[1]["second"]["same"] and first[1]["second"]["reordered"]
+    assert cnt["same formulas at one mark, in another order"] == 1
+    assert not first[2]["second"]["same"] and not first[4]["second"]["same"]                               # at two marks: stays a difference
+    assert not first[5]["second"]["same"] and not first[6]["second"]["same"]                               # one formula without a partner: nothing is turned
+    assert first[7]["second"]["same"] and "reordered" not in first[7]["second"]                            # one shape, two commands
+    assert first[8]["second"]["same"] and not first[9]["second"]["same"] and "reordered" not in first[8]["second"]
+    sec = "\n".join(C.second_reading_section(dict(tokens=first, second_formula_reading=dict(by="a second reader"))))
+    assert "2 formulas the two readers typed alike, sign for sign, but in another order within their row" in sec
+    os.environ["GB_SAME_REORDERED"] = "0"; os.environ["GB_SAME_GLYPH"] = "0"
+    try:
+        first, second = lists(); cnt, extra = F.compare(first, second, "P")
+        assert not first[0]["second"]["same"] and not first[7]["second"]["same"] and cnt["same formulas at one mark, in another order"] == 0
+    finally:
+        del os.environ["GB_SAME_REORDERED"]; del os.environ["GB_SAME_GLYPH"]
+
+
 def test_the_provenance_record_names_the_stages_each_page_went_through():
     import json, tempfile
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))

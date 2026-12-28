@@ -33,11 +33,20 @@ def symbols(text):
     return tuple(fnorm(text) or ())
 
 
+GLYPH = {"\\triangle": "\\Delta", "\\bigtriangleup": "\\Delta"}      # two commands for one shape in handwriting
+
+
+def one_glyph(signs):
+    return tuple(GLYPH.get(x, x) for x in signs) if os.environ.get("GB_SAME_GLYPH", "1") != "0" else tuple(signs)
+
+
 def same_formula(a, b):
     """Two typings of one piece of writing are the same formula: the same signs, also where one reader put braces
-    that print nothing (`{A \\to B} \\vee C` beside `A \\to B \\vee C`; formulas.fprinted).  GB_SAME_AS_PRINTED=0:
-    as until 28 Dec 2026, when such a pair counted as two readings and the formula was printed as doubtful."""
-    return symbols(a) == symbols(b) or (os.environ.get("GB_SAME_AS_PRINTED", "1") != "0" and fprinted(a) == fprinted(b))
+    that print nothing (`{A \\to B} \\vee C` beside `A \\to B \\vee C`; formulas.fprinted), or typed another command
+    for a shape that handwriting does not tell apart (a triangle: `\\triangle` beside `\\Delta`; GB_SAME_GLYPH=0 for
+    the comparison of before).  GB_SAME_AS_PRINTED=0: as until 28 Dec 2026, when a pair that differs in such braces
+    counted as two readings and the formula was printed as doubtful."""
+    return one_glyph(symbols(a)) == one_glyph(symbols(b)) or (os.environ.get("GB_SAME_AS_PRINTED", "1") != "0" and one_glyph(fprinted(a)) == one_glyph(fprinted(b)))
 
 
 def group(forms, i):
@@ -67,6 +76,32 @@ def divided(first, second, pairs):
             a = " ".join(first[x][2].strip()[1:-1] for x in gi); b = " ".join(second[x][2].strip()[1:-1] for x in gj)
             if same_formula(f"${a}$", f"${b}$"):
                 out[i] = (gi, gj)
+    return out
+
+
+def reordered(first, second, pairs, taken=()):
+    """Places of one row where the two readers typed the same formulas for one mark in another order (two formulas
+    side by side or one above the other: which comes first is a matter of the layout, not of a sign):
+    {index of the first reader's formula at the mark: {each of its formulas: its partner in the second reading}}.
+    Only whole groups at one and the same mark, of two or more formulas and as many on both sides, every formula
+    with a partner that is the same sign for sign.  GB_SAME_REORDERED=0: as until 28 Dec 2026."""
+    out = {}
+    if os.environ.get("GB_SAME_REORDERED", "1") == "0":
+        return out
+    for i, j in pairs:
+        if i is None or j is None or i in taken or first[i][3] is None or first[i][3] != second[j][3]:
+            continue
+        gi, gj = group(first, i), group(second, j)
+        if len(gi) != len(gj) or len(gi) < 2 or all(same_formula(first[x][2], second[y][2]) for x, y in zip(gi, gj)):
+            continue
+        left, to = list(gj), {}
+        for x in gi:
+            y = next((y for y in left if same_formula(first[x][2], second[y][2])), None)
+            if y is None:
+                break
+            to[x] = y; left.remove(y)
+        else:
+            out[i] = to
     return out
 
 
@@ -148,6 +183,13 @@ def compare(tokens, other, page, read=None, neighbours=False):
                 tokens[A[key][x][0]]["second"] = dict(text=text, same=True, divided=dict(first=len(gi), second=len(gj)))
                 cnt[(length_class(len(A[key][x][1])), "same")] += 1
             cnt["same signs, divided differently"] += 1
+        ro = reordered(A.get(key, []), B.get(key, []), pairs, taken=mine)
+        for i, to in ro.items():                            # the same formulas at one mark, in another order
+            for x, y in to.items():
+                tokens[A[key][x][0]]["second"] = dict(text=B[key][y][2], same=True, reordered=True)
+                cnt[(length_class(len(A[key][x][1])), "same")] += 1
+            cnt["same formulas at one mark, in another order"] += 1
+        mine |= {x for to in ro.values() for x in to}; theirs |= {y for to in ro.values() for y in to.values()}
         for i, j in pairs:
             if i in mine or j in theirs:
                 if i is not None and i not in mine:         # a formula of the first reader that was paired with a piece
@@ -240,6 +282,7 @@ def main():
     print(f"   of the same: typed by the second reader in the row above or below: {tot['same, one row apart']}")
     print(f"   of the same: typed with braces that print nothing by one of the two: {tot['same, but for braces that print nothing']}")
     print(f"   of the same: the same signs in the same order, divided into formulas differently by the two: {tot['same signs, divided differently']} places")
+    print(f"   of the same: the same formulas at one mark, typed in another order by the two: {tot['same formulas at one mark, in another order']} places")
     print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 
 
