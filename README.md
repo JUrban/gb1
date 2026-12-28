@@ -303,6 +303,15 @@ Working notes with every experiment, dead end and decision are in
   (`notes/transcription_doubts.md`).  Both readers got all 15 sound hidden controls; 3 of 18 controls were
   built on rows whose typed text and line of ink do not match, which is a finding of its own.  Top and bottom
   edges, and the two notebooks, are not done.
+- **28 Dec 2026: the unread formula marks of the 1927 notebook before two blind readers** (H90,
+  `annotations/ms1927/unread_marks_h90/`, `scripts/ms1927/marks.py`; 0.26 million tokens).  The stage that
+  had run on 1929/30 now runs on a second manuscript, with one picture a place cut from the page built
+  wider.  Both readers had all 14 hidden controls right and typed the same at 11 of the 28 marks; at 2 both
+  found only shorthand.  **Nothing was taken into the edition**: the check fixed beforehand (the formula
+  score against the held-back transcription, in sums) does not confirm the readings, and on those pages
+  it can judge very little.  The readings are a list.  The rule that two answers count only if the readers
+  looked at the same place was written this day and corrected the same morning by the other worker
+  (`advice/adviser/99-same-ink`): the comparison of places now comes before any decision.
 
 ## Ground rules of the edition
 

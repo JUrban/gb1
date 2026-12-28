@@ -1,0 +1,42 @@
+p017_l12	$G$	60	(1765, 1465) longhand capital like a cursive G between the words for "Zahl" and "gibt"
+p017_l16	$G$	80	(750, 1840) longhand capital G before the comma
+p017_l17	$G$	85	(1480, 1955) longhand capital G after "wie"
+p018_l15	$(\geq 0)$	60	(1090-1270, 1945) parentheses with 0 and a one-stroke sign before it, read as greater-or-equal
+p026_l20	$o \; o \; o \quad o$	45	(490-1060, 2660) no words; one row of small circles of the dot diagram, four circles with a gap before the last
+p039_l02	nothing	55	(1680-2000, 320) only shorthand outlines, one with a heavy crossed stroke, between "wir" and "als"
+p042_l04	cannot read	30	(1510, 775) small sign with a slanted stroke and crossbar before a closing bracket; may be a numeral such as 4 or a dagger
+p043_l15	nothing	75	(1370-1900, 2095) only shorthand between "wir" and "das Subjekt"
+p045_l15	$x$	90	(1305, 2190) single letter x before the shorthand for "hat sowohl"
+p047_l02	nothing	75	(900-1200, 410) only shorthand between "sich" and "dar"
+p047_l03	$V$	65	(2040, 545) large V-shaped check sign standing before "S. 47"
+p050_l14	$S(R)$	85	(785-990, 1650) underlined S(R) with a dot after it; the closing bracket is its own
+p052_l13	nothing	75	(1500-1900, 1990) only shorthand between "welches" and "dann"
+p055_l14	$P(x)$	95	(1255-1370, 1250) P(x) after the struck sign and "wenn"
+p055_l17	$P$	95	(1555, 1530) capital P after "Umfang von"
+p056_l02	$\mathfrak{Z}$	45	(545-600, 450) z-like sign with crossbar and descending loop before the word for "Axiome"
+p056_l16	$\varphi(0) =$	90	(660-850, 2440) struck-over phi (0) followed by = and then shorthand
+p063_l15	$(\mathfrak{A})$	45	(270-365, 1895) bracketed single letter, an overwritten a-like or Fraktur A, as a list label left of the formulas
+p063_l23	$\mathfrak{B}(a)$	50	(1730-1880, 2420) Fraktur capital with bottom loop, then (a), before the opening bracket
+p065_l01	nothing	70	(1550-1850, 360) shorthand outlines and a comma only; the small sign at 1720 is taken as shorthand
+p071_l20	nothing	85	(1200-1350, 2810) only shorthand between "aus" and "den vorhergehenden"
+p079_l23	$(Ea)$	95	(930-1070, 2665) (Ea) after "für"
+p081_l15	$Sol$	90	(930-1000, 1770) longhand word Sol between shorthand
+p082_l08	$2^e$	35	(1140-1180, 850) a 2-like or &-like sign with a small e above it, between "das" and "Axiom"
+p083_l01	$\mathfrak{k}$	60	(1720, 395) crossed k-like letter after "Zahlzeichen"
+p083_l01b	$y(\mathfrak{k})$	65	(2060-2200, 440) y, bracket, the same crossed k-like letter, bracket
+p084_l09	$\hat{\mathfrak{A}}_A a$	50	(850-945, 1270) heavily overwritten Fraktur capital with index A and a following a, after struck Sol
+p084_l11	$\varepsilon_a \hat{\mathfrak{A}}_A a$	75	(1960-2125, 1420) epsilon_a, overwritten capital with mark above and index A, then a
+p084_l14	$\hat{\mathfrak{A}}_A (\kappa_a A a)$	75	(700-1060, 1650) overwritten capital with index A, then (kappa_a A a)
+p084_l24	$\mathfrak{F} b$	60	(2000-2110, 2790) crossed F-like capital followed by b, before the comma
+p087_l20	$\mid \quad \lor$	70	(1460-1735, 2665) an upright stroke and a large V, no words
+p092_l04	$\mathfrak{t}_1 \dots \mathfrak{t}_k$	40	(1970-2190, 455) two indexed crossed tall letters with dots between, indices 1 and k
+p092_l19	cannot read	30	(140-240, 2120) margin signs before double upright bars at the start of the row, looking like "b/ f/ c:"
+p095_l08	$\mathfrak{K}(\varepsilon, 0)$	55	(755-970, 1030) K(epsilon, blotted sign); the second argument is overwritten and may be a or 0
+p108_l11	nothing	85	(1650-2000, 1720) only shorthand between "erfüllen" and the end of the row
+p109_l15	nothing	65	(1260-1450, 1710) only shorthand between "vieler" and "Primzahlen"
+p113_l18	cannot read	40	(830-1020, 2335) crossed-out longhand signs after the bracket, perhaps V, a letter with a dot and a circled sign
+p114_l08	$\mathfrak{A}$	97	(1520, 1180) Fraktur A after "wo"
+p115_l07	$b$	97	(1995, 1060) letter b before the last shorthand word
+p115_l10	$\mathfrak{A} \to (\mathfrak{D} \to \mathfrak{D})$	75	(1310-1650, 1465) formula in longhand continuing past the enlarged part
+p116_l09	$c$	95	(1290, 1120) underlined c at the end of the row
+p117_l20	$\}$	65	(1840, 2180) large brace or stroke right of the formulas, before the shorthand of "hier"; nothing else stands between

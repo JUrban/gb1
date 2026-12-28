@@ -1,0 +1,50 @@
+{
+ "registered_and_reported": "H90",
+ "notebook": "notes/NOTEBOOK.md",
+ "registered_at_commit": "7eda8d34",
+ "harness": "Claude Code sub-agents, one folder each, one after the other, no network, no programs",
+ "readers": {
+  "opus": {
+   "model": "claude-opus-5-6",
+   "tokens": 125244,
+   "tool_calls": 50
+  },
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "tokens": 133205,
+   "tool_calls": 51
+  }
+ },
+ "tokens_in_all": 258449,
+ "pipeline": "collated token lists of the edition (scripts/ms1927/rebuild_edition.sh) -> scripts/ms1927/marks.py packet (one picture a place from the page built 130 pixels wider, place along the row from the recogniser's frames, hidden controls) -> two readers, each alone -> marks.py score (rule loop_marks.decide2 with the same-place test first), check (sums over the held-back blocks), publish",
+ "brief": "TASK.md in this folder (config/unread_mark.md, the paragraph on neighbouring rows, the paragraph for this notebook)",
+ "rows": {
+  "asked": 28,
+  "pages": 20,
+  "asked_on_pages_inside_held_back_blocks": 16,
+  "hidden_controls": 14,
+  "formula_taken_out": 8,
+  "mark_where_nothing_stands": 6
+ },
+ "outcome": {
+  "the mark stays": 15,
+  "taken out": 2,
+  "printed as doubtful": 11
+ },
+ "applied_to_the_edition": false,
+ "why_not_applied": "the registered rule on the sums over the held-back blocks is not met (check.json); the readings are listed here and nothing in edition/ms1927 changes",
+ "departures": [
+  "after the first reader's answers at the controls, before any answer at an asked mark was counted: a line typed under a formula is left out of the comparison (by the judge as registered the first reader has 7 of 8 formulas, with it 8 of 8)",
+  "the readers cost 258,449 tokens against 230,000 stated"
+ ],
+ "pictures": "not in Git (data/ms1927/marks/h90 on the machine that made them)",
+ "files": {
+  "places.tsv": "6c498eb0f68d49240baf52cd7b6a548670791e75278d114e573ba0a4827e0d83",
+  "rows.md": "fcf07a0af24c9ba7dc9eac8a0e35e7e284047538b6cc861866e252d16030fc1c",
+  "TASK.md": "6fadc909fe470dd8bca5cdd355d3580a6220080359d6dd21904b6b8dbf10f3f3",
+  "opus/answers.tsv": "c40199ee110d347e4447b3bd6e5ec6f623658a6d4528f5485c6710f79aeb1aed",
+  "sonnet/answers.tsv": "9912aa4d3575b61a02ff17544c0c83398e00f03782f3db68619477d596b3dd76",
+  "outcome.json": "5a955f979993a3e6bc7c550988911a639b8b339fb4b0747f4efb630eba55d48b",
+  "check.json": "3215dcd604f63f0db309ddb58eb516aa19d423886ffa3c369c5fb4a7f222505b"
+ }
+}

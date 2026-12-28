@@ -1,6 +1,6 @@
 #!/bin/bash
 # The published 1927 pages from the collators' lists: apply -> second reading of the formulas -> third look at
-# single letters -> pages -> continuous text.  Builds into a new folder (a copy of edition/ms1927 with the pages
+# single letters -> formula marks left, read by two blind readers -> pages -> continuous text.  Builds into a new folder (a copy of edition/ms1927 with the pages
 # written again); compare it with edition/ms1927 and copy what changed (rsync -ac OUT/edition/ edition/ms1927/).
 #   scripts/ms1927/rebuild_edition.sh OUT          as the pages are built now
 #   scripts/ms1927/rebuild_edition.sh OUT old      as they were built until 26 Dec 2026 (moved words, formulas
@@ -19,6 +19,10 @@ for n in 79 20; do
   cp -r $O/a$n $O/v$n
 done
 $P scripts/ms1927/letters.py apply annotations/ms1927/letters/KEY.json annotations/ms1927/letters $O/v79 $O/v20 --by claude-opus-5-6 > $O/letters.log 2>&1 || { echo "letters failed"; tail -3 $O/letters.log; exit 1; }
+MK=annotations/ms1927/unread_marks/outcome.json                # the formula marks the collation left, before two blind readers (H90)
+if [ -f $MK ] && [ "$2" != old ]; then
+  $P scripts/ms1927/marks.py apply $MK $O/v79 $O/v20 --by "claude-opus-5-6 and claude-sonnet-5-6" > $O/marks.log 2>&1 || { echo "marks failed"; tail -3 $O/marks.log; exit 1; }
+fi
 cp -r edition/ms1927 $O/edition
 V1=$(cat $D/n79_v1_names.txt)
 $P scripts/ms1927/collate.py edition data/ms1927/N79 $O/edition --applied $O/v79 --note edition/ms1927/note_collated.txt --skip $V1 > $O/edition79.log 2>&1 || { echo "edition 79 failed"; tail -3 $O/edition79.log; exit 1; }

@@ -19895,3 +19895,69 @@ and the sums are reported.
 `nothing` at 2 to 6, places not on the same ink at 0 to 3.  In the sums: unread down by 4 to 9, exact up by
 3 to 7, wrong and extra together up by 0 to 3.
 About 115,000 tokens a reader (48 megapixels of pictures), **0.23 million in all**, one reader at a time.
+
+## H90 result: both readers pass every control and agree at 11 of the 28 marks; the check against the transcription cannot confirm them, so they stay a list (28 Dec 2026, 02:04 UTC)
+
+*Run.*  Opus, then Sonnet, each alone, one after the other: 125,244 and 133,205 tokens, **258,449 in all**
+(stated: 230,000; first named to the user: 560,000), 50 and 51 tool calls, tool logs clean (`outside paths:
+none`).  Both answered all 42 rows.  Tables without pictures: `annotations/ms1927/unread_marks_h90/`.
+*Departures.*  (1) After I had seen the first reader's answers at the controls, and before any answer at an
+asked mark was counted: a line typed under a formula is left out of the comparison (`marks.plain`); the
+first reader typed one control with the line the paper has.  By the judge as registered that reader has 7
+of 8 formulas, with it 8 of 8; the reader counts either way.  (2) The cost, above.  (3) As declared, I read
+the 14 control rows and their answers and looked at 4 control pictures; I have seen no asked row, picture
+or answer, only the counts below.
+*Controls.*  Formula taken out and typed as it stood: Opus 8 of 8, Sonnet 8 of 8.  Mark set between two
+words answered `nothing`: 6 of 6 each.  No judgement overruled.  Both count.  The places the readers named
+lie inside the enlarged part of the picture at all 28 control answers (median 49 pixels from the place
+the program found, largest 178) and at 55 of the 56 answers at asked marks (median 72, largest 490: one
+answer was read off the reduced band).
+*The 28 marks.*  Both typed the same at the same place: **11** (7 on pages of held-back blocks, 4 on other
+pages); by the rule, printed as doubtful.  Both answered `nothing`: **2** (other pages); by the rule, taken
+out.  Nothing follows at **15**: both typed, and differently, at 10; one typed and the other could not read
+at 2; one answered `nothing` and the other typed at 2; one answered `nothing` and the other could not read
+at 1.  At 2 of the 15 the readers also looked at different places (their answers differ there too, so the
+place rule decided nothing by itself this time).  The agreed
+readings have 1 to 11 signs (1, 1, 1, 2, 3, 3, 4, 4, 5, 8, 11).  They are not sure: at 6 of the 11 one of the
+two readers gave a certainty below 60.
+*The check against the transcription, in sums* (`marks.py check`; 9 held-back blocks have pages in the
+edition, 31 pages, 16 of the marks, 7 of them changed by the outcome):
+
+| formulas of the transcription on those pages | before | after |
+|---|---|---|
+| counted | 60 | 60 |
+| read symbol for symbol | 14 | 14 |
+| read otherwise | 36 | 37 |
+| not read | 10 | 9 |
+| formulas read where the transcription has none | 33 | 34 |
+| symbols wrong (the transcription's formulas have 303) | 358 | 357 |
+
+**The rule is not met** ("exact" does not fall, but "read otherwise" and "read where the transcription has
+none" rise by 2 and "exact" by 0).  **The outcome stays out of the edition**; `edition/ms1927` is unchanged
+and the readings are a list in the folder named above.
+*What the check could and could not see.*  Of the 7 marks it changed, one stood where the transcription
+has a formula: that one has 17 symbols, the readers typed 8, and 16 of the 17 are counted wrong, so either
+the two readers agreed on something else that stands there or the program paired the mark with a formula
+of another row.  One more became a formula where the transcription has none; five lie where it has
+nothing to compare.  The state before the round shows how little this instrument can say on these pages:
+14 of 60 symbol for symbol and 33 formulas where the transcription has none, on pages where it leaves out
+whole rows of formulas.  **I should have printed the state before the round before I tied a rule to it**;
+and the rule counted "read where the transcription has none" as harm, which on these pages it is not.  I
+do not change the rule after the fact.
+*Against the expectations.*  Controls 6 to 8 and 5 or 6: 8 and 6.  Alike at 8 to 14: 11.  Both `nothing` at
+2 to 6: 2.  Places not the same at 0 to 3: 2.  In the sums, unread down by 4 to 9: **1**; exact up by 3 to
+7: **0**; wrong and extra up by 0 to 3: 2.  The first four held, the two that needed the transcription
+did not.
+*What stands.*  The stage runs on a second manuscript with one picture a place and 6,154 tokens a row for
+the pair of readers (H83 and H84: 12,525), all hidden controls right, and the place rule of this morning,
+corrected by the other worker the same morning, did its work in the scorer.  The readings themselves have
+no confirmation: two readers of one family agreeing, half of them unsure.  What would settle them: a reader
+of the scholar loop who has the argument of the page (stage 8, as on 1929/30, where a mark is printed only
+if a blind reader types what the loop's reader read), or a person.  Not started; it needs the ledgers of
+1927 opened for these 13 places.
+*Owed from H89, counted by program.*  On the 119 development pages of 1929/30, 186 of 2,477 typed rows
+that have a frame begin where another row ends on the same line (transcribed rows 101 of 1,223, second
+pass 56 of 1,030, first reading 29 of 224), on 82 pages; among the rows a control could be drawn from, 42
+of 747.  A row over two lines of ink and a line longer than its row cannot be counted without reading.
+The control builder now leaves such rows out.
+Tests: 392 of 392 pass.

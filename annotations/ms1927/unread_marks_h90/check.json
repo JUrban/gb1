@@ -1,0 +1,21 @@
+{
+ "blocks": 9,
+ "pages": 31,
+ "n before": 60,
+ "n after": 60,
+ "exact before": 14,
+ "exact after": 14,
+ "off before": 36,
+ "off after": 37,
+ "unread before": 10,
+ "unread after": 9,
+ "extra before": 33,
+ "extra after": 34,
+ "wrong before": 358,
+ "wrong after": 357,
+ "symbols before": 303,
+ "symbols after": 303,
+ "rule_met": false,
+ "marks_on_held_back_pages": 16,
+ "changed": 7
+}

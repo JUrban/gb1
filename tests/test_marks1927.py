@@ -43,3 +43,24 @@ def test_asked_marks_and_names():
 
 def test_the_pages_inside_held_back_blocks():
     assert {17, 27, 73, 99, 102} <= MK.HELD and not ({28, 51, 100, 108} & MK.HELD) and len(MK.HELD) == 31
+
+
+def test_the_outcome_in_a_token_list():
+    T = [dict(text="wir", struck=False, row=3, pg="P", k=1), dict(text="¤", struck=False, row=3, pg="P", k=2), dict(text="¤", struck=True, row=3, pg="P", k=3),
+         dict(text="¤.", struck=False, row=3, pg="P", k=4), dict(text="¤", struck=False, row=5, pg="P", k=1), dict(text="¤", struck=False, row=6, pg="P", k=1)]
+    assert [MK.ordinal(T, "P", i) for i in (1, 3, 4)] == [1, 2, 1]
+    assert MK.typed_of("[$x \\to y$?]") == "$x \\to y$"
+    marks = [dict(pname="P", name="a", row=3, ord=2, decision="printed as doubtful", printed="[$x$?]"), dict(pname="P", name="b", row=5, ord=1, decision="taken out", printed=""),
+             dict(pname="P", name="c", row=6, ord=1, decision="the mark stays", printed=None), dict(pname="Q", name="d", row=3, ord=1, decision="taken out", printed="")]
+    out, done = MK.apply_outcome(T, "P", marks)
+    assert done == ["a", "b"] and [t["text"] for t in out] == ["wir", "¤", "¤", "$x$.", "¤"]       # the full stop stays, the mark of row 5 is gone
+    assert out[3]["cert"] == 70 and out[3]["mark_read"]["decision"] == "printed as doubtful" and "cert" not in T[3]
+    A = dict(marks_read=dict(by="x", readers=dict(opus=dict(formula_controls=8, formula_controls_right=7, planted_controls=6, planted_controls_right=6)),
+                             marks=[dict(name="a", row=3, ord=2, decision="printed as doubtful", printed="[$x$?]", why="both", answers=dict(opus=dict(answer="$x$", certainty="80")))]))
+    sec = "\n".join(MK.marks_section(A))
+    assert "1 printed as doubtful, 0 taken out, 0 left" in sec and "| l03 | printed as doubtful | [$x$?] | $x$ (80) | both |" in sec and MK.marks_section({}) == []
+
+
+def test_a_line_under_a_formula_is_not_compared():
+    assert MK.plain("$\\underline{S(R)}$") == "$S(R)$" and MK.plain("$\\underline{\\underline{a_{1}}} \\to b$") == "$a_{1} \\to b$"
+    assert MK.plain("nothing") == "nothing" and MK.plain("$\\overline{A}$") == "$\\overline{A}$"

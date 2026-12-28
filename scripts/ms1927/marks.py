@@ -5,6 +5,9 @@ readers who have the row with the mark, the rows above and below as typed, and t
     marks.py packet LISTS DEST [--controls 8 --planted 6 --seed 90 --readers opus,sonnet]
     marks.py score DEST [--controls]            counts only; --controls prints the hidden controls row by row
     marks.py outcome DEST OUT.json              what the edition does at each mark (the rule of loop_marks.decide2)
+    marks.py check DEST                         evaluator: the formula score of the held-back blocks before and after, sums only
+    marks.py apply OUT.json LISTS [LISTS ...]   the outcome into collated token lists (rebuild_edition.sh, after letters.py)
+    marks.py publish DEST OUT [--applied]       the round's tables without pictures
 
 LISTS is a folder built by scripts/ms1927/rebuild_edition.sh: its v79 and v20 hold the collated token lists.
 
@@ -293,6 +296,18 @@ def cmd_packet(a):
     print("megapixels:", round(sum(Image.open(f).size[0] * Image.open(f).size[1] for f in glob.glob(f"{a.dest}/{names[0]}/p*.png")) / 1e6, 1))
 
 
+UNDER = re.compile(r"\\underline\s*\{((?:[^{}]|\{[^{}]*\})*)\}")
+
+
+def plain(answer):
+    """An answer without the line a reader typed under it: `$\\underline{S(R)}$` is the formula `$S(R)$`, underlined on
+    the paper for emphasis.  (The first reader of H90 typed one hidden control so; the key has no line.)"""
+    prev = None
+    while prev != answer:
+        prev, answer = answer, UNDER.sub(r"\1", answer)
+    return answer
+
+
 def read_answers(path, names):
     import loop_marks as LM
     return LM.read_answers(path, names)
@@ -317,7 +332,7 @@ def judge_all(dest):
     score = dict(readers={}, asked=[])
     for n in readers:
         ctl = [x for x in places if x["kind"] == "control"]
-        right = {x["name"] for x in ctl if x["name"] in ans[n] and LM.norm(ans[n][x["name"]][0]) == LM.norm(x["key"])}
+        right = {x["name"] for x in ctl if x["name"] in ans[n] and LM.norm(plain(ans[n][x["name"]][0])) == LM.norm(x["key"])}
         pl = [x for x in ctl if x.get("planted")]
         kinds = collections.Counter(("nothing" if LM.norm(v[0]) == "nothing" else "cannot read" if LM.norm(v[0]) == "cannot read" else "typed") for v in ans[n].values())
         score["readers"][n] = dict(model=MODELS.get(n, n), answers=len(ans[n]), of=len(places), formula_controls=len(ctl) - len(pl),
@@ -330,6 +345,7 @@ def judge_all(dest):
 def cmd_score(a):
     import loop_marks as LM
     places, ans, readers, score = judge_all(a.dest)
+    lists = load_lists(json.load(open(f"{a.dest}/host-only.json", encoding="utf-8"))["lists"])
     for n in readers:
         v = score["readers"][n]
         print(f"{n}: answers {v['answers']} of {v['of']}; formula taken out, typed as it stood: {v['formula_controls_right']} of {v['formula_controls']}; "
@@ -346,9 +362,12 @@ def cmd_score(a):
         if len(spots) == 2 and None not in spots and x["pname"] not in inks:
             inks.clear(); inks[x["pname"]] = wide_ink(x["pname"])
         sp = LM.same_place(spots[0], spots[1], inks.get(x["pname"])) if len(spots) == 2 else None
-        dec, printed, why = LM.decide2({n: v[0] for n, v in got.items()}, None, None, [tuple(s) for s in x.get("near", [])], counting, same_ink=sp)
+        dec, printed, why = LM.decide2({n: plain(v[0]) for n, v in got.items()}, None, None, [tuple(s) for s in x.get("near", [])], counting, same_ink=sp)
+        if dec == "printed as doubtful":                       # as the first counting reader typed it, a line under it included
+            printed = f"[{got[sorted(counting)[0]][0].strip()}?]"
         group = "held-back block" if x["page"] in HELD else "other page"
-        score["asked"].append(dict(name=x["name"], page=x["page"], pname=x["pname"], row=x["row"], k=x["k"], i=x["i"], group=group, same_place=sp, decision=dec, printed=printed, why=why,
+        score["asked"].append(dict(name=x["name"], page=x["page"], pname=x["pname"], row=x["row"], k=x["k"], i=x["i"], ord=ordinal(lists[x["pname"]]["tokens"], x["pname"], x["i"]),
+                                   group=group, same_place=sp, decision=dec, printed=printed, why=why,
                                    answers={n: dict(answer=v[0], certainty=v[1], note=v[2]) for n, v in got.items()}))
         tally[(group, dec)] += 1; tally[("all", dec)] += 1; tally[("all", "same place: " + str(sp))] += 1
     json.dump(score, open(f"{a.dest}/score.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
@@ -362,12 +381,136 @@ def cmd_score(a):
                       " | ".join(f"{n}: {ans[n].get(x['name'], ('-', '', ''))[0]} ({ans[n].get(x['name'], ('', '-', ''))[1]})" for n in readers))
 
 
+BLOCKS = (12, 13, 14, 16, 20, 21, 73, 78, 81, 84, 90, 91, 101, 104, 105)      # the blocks with a held-back transcription
+BY = "two blind readers"
+
+
+def ordinal(tokens, pname, i):
+    """Which unread mark of its row a token is (from 1), counted on the page's own unstruck tokens."""
+    return sum(1 for j, t in enumerate(tokens[:i + 1]) if is_mark(t) and not t["struck"] and (t.get("pg") or pname) == pname and t["row"] == tokens[i]["row"])
+
+
+def typed_of(printed):
+    """`[$…$?]` as the rule prints it -> `$…$`."""
+    m = re.fullmatch(r"\[(.*)\?\]", (printed or "").strip())
+    return (m.group(1) if m else printed or "").strip()
+
+
+def apply_outcome(tokens, pname, marks, by=BY):
+    """A page's token list with the outcome at its marks: a mark printed as doubtful becomes the typed formula with
+    certainty 70 (the edition prints `[$…$ ?]`), a mark taken out goes.  A mark is found by its row and its number
+    among the row's unread marks, not by its place in the list.  -> (tokens, the marks that were found)."""
+    out = [dict(t) for t in tokens]; drop = set(); done = []
+    for x in marks:
+        if x["pname"] != pname or x["decision"] not in ("printed as doubtful", "taken out"):
+            continue
+        idx = [i for i, t in enumerate(out) if is_mark(t) and not t["struck"] and (t.get("pg") or pname) == pname and t["row"] == x["row"] and i not in drop]
+        cand = [i for i in idx if ordinal(tokens, pname, i) == x["ord"]]
+        if len(cand) != 1:
+            continue
+        t = out[cand[0]]
+        if x["decision"] == "taken out":
+            t["text"] = t["text"].replace(MARK, "")
+            if not t["text"].strip():
+                drop.add(cand[0])
+        else:
+            t["text"] = t["text"].replace(MARK, typed_of(x["printed"])); t["cert"] = 70; t["by"] = by
+        t["mark_read"] = dict(decision=x["decision"], name=x["name"]); done.append(x["name"])
+    return [t for i, t in enumerate(out) if i not in drop], done
+
+
+def cmd_check(a):
+    """check DEST: evaluator.  Opens the transcription; prints sums over the held-back blocks and nothing else."""
+    sys.path.insert(0, f"{HERE}/scripts/ms1927")
+    import collate as C
+    host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
+    lists = load_lists(host["lists"]); marks = score["asked"]
+    C.setup(f"{HERE}/data/ms1927/N79", f"{HERE}/annotations/ms1927/collation/edition_map.json", key=True)
+    T = collections.Counter(); applied = 0
+    for b in BLOCKS:
+        if b not in C.a.nums or str(b) not in C.a.fkey:
+            continue
+        pg = C.block_pages(b); read = {n for n in pg if n in lists}
+        if not read:
+            continue
+        A0 = {n: (lists[n]["tokens"] if n in lists else []) for n in pg}; A1 = {}
+        for n in pg:
+            A1[n], done = apply_outcome(A0[n], n, marks) if n in lists else ([], []); applied += len(done)
+        f0, f1 = C.formulas(b, A0, read)[0], C.formulas(b, A1, read)[0]
+        T["blocks"] += 1; T["pages"] += len(read)
+        for k in ("n", "exact", "off", "unread", "extra", "wrong", "symbols"):
+            T[f"{k} before"] += f0.get(k, 0); T[f"{k} after"] += f1.get(k, 0)
+    on = [x for x in marks if x["group"] == "held-back block"]
+    print(f"held-back blocks with pages of the edition: {T['blocks']} ({T['pages']} pages); marks on them: {len(on)}, of them changed by the outcome: {applied}")
+    for k in ("n", "exact", "off", "unread", "extra", "wrong", "symbols"):
+        print(f"  formulas, {k}: {T[k + ' before']} -> {T[k + ' after']}")
+    ok = T["exact after"] >= T["exact before"] and (T["off after"] + T["extra after"]) - (T["off before"] + T["extra before"]) <= T["exact after"] - T["exact before"]
+    print("rule (exact does not fall; wrong formulas and formulas read where the draft has none rise by no more than exact rises):", "met" if ok else "NOT met")
+    json.dump(dict(T, rule_met=ok, marks_on_held_back_pages=len(on), changed=applied), open(f"{a.dest}/check.json", "w", encoding="utf-8"), indent=1)
+
+
+def cmd_apply(a):
+    out = json.load(open(a.outcome, encoding="utf-8")); n = 0
+    for d in a.lists:
+        for f in sorted(glob.glob(f"{d}/*.json")):
+            A = json.load(open(f, encoding="utf-8")); pname = os.path.basename(f)[:-5]
+            mine = [x for x in out["marks"] if x["pname"] == pname]
+            if not mine or "tokens" not in A:
+                continue
+            A["tokens"], done = apply_outcome(A["tokens"], pname, mine, by=a.by)
+            A["marks_read"] = dict(by=a.by, readers=out["readers"], marks=[{k: x[k] for k in ("name", "row", "ord", "decision", "printed", "why", "answers")} | dict(found=x["name"] in done) for x in mine])
+            json.dump(A, open(f, "w", encoding="utf-8"), ensure_ascii=False); n += len(done)
+    print(f"{n} marks changed in the lists ({sum(x['decision'] in ('printed as doubtful', 'taken out') for x in out['marks'])} to change)")
+
+
+def marks_section(A):
+    """The section of a page file on its formula marks that went before two blind readers (cmd_edition of collate.py)."""
+    R = A.get("marks_read")
+    if not R:
+        return []
+    cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
+    rd = R["readers"]; names = sorted(rd)
+    rows = ["| row | outcome | printed | " + " | ".join(MODELS.get(n, n) for n in names) + " | why |", "|---|---|---|" + "---|" * len(names) + "---|"]
+    for x in R["marks"]:
+        rows.append(f"| l{x['row']:02d} | {x['decision']} | {cell(x['printed']) if x['printed'] else ''} | " +
+                    " | ".join(f"{cell(x['answers'][n]['answer'])} ({x['answers'][n]['certainty']})" for n in names) + f" | {cell(x['why'])} |")
+    c = collections.Counter(x["decision"] for x in R["marks"])
+    return ["## Formula marks before two blind readers", "",
+            f"The formula marks that the collation left on this page went before two readers ({', '.join(MODELS.get(n, n) for n in names)}), each alone, with the row, "
+            "the typed rows above and below and the photograph of the row from the page built wider, and no argument (`scripts/ms1927/marks.py`, notebook H90).  "
+            "A mark is printed as a doubtful formula if both typed the same at the same place, taken out if both found only shorthand there, and left otherwise.  "
+            f"On this page: {c.get('printed as doubtful', 0)} printed as doubtful, {c.get('taken out', 0)} taken out, {sum(v for k, v in c.items() if k not in ('printed as doubtful', 'taken out'))} left.  "
+            "Hidden controls of the round: " + "; ".join(f"{MODELS.get(n, n)} {rd[n]['formula_controls_right']} of {rd[n]['formula_controls']} formulas taken out typed as they stood, "
+                                                          f"{rd[n]['planted_controls_right']} of {rd[n]['planted_controls']} marks set between words answered `nothing`" for n in names) + ".", ""] + rows + [""]
+
+
 def cmd_outcome(a):
     score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
     out = dict(readers={n: {k: v[k] for k in ("model", "formula_controls", "formula_controls_right", "planted_controls", "planted_controls_right")} for n, v in score["readers"].items()},
-               marks=[{k: x[k] for k in ("name", "page", "pname", "row", "k", "decision", "printed", "why", "same_place", "answers")} for x in score["asked"]])
+               marks=[{k: x[k] for k in ("name", "page", "pname", "row", "k", "ord", "decision", "printed", "why", "same_place", "answers")} for x in score["asked"]])
     json.dump(out, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"{a.out}: {len(out['marks'])} marks;", dict(collections.Counter(x["decision"] for x in out["marks"])))
+
+
+def cmd_publish(a):
+    """publish DEST OUT: the round without its pictures: what was asked, the answers, the outcome, the sums of the check."""
+    os.makedirs(a.out, exist_ok=True)
+    host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
+    with open(f"{a.out}/places.tsv", "w", encoding="utf-8") as f:
+        f.write("name\tpage\tphoto side\trow\tkind\tkey\tplace found by\n")
+        for x in host["places"]:
+            f.write("\t".join(str(v) for v in (x["name"], x["page"], x["pname"], x["row"], ("mark where nothing stands" if x.get("planted") else "formula taken out") if x["kind"] == "control" else "asked",
+                                               x["key"] if x["kind"] == "control" else "-", x.get("how", "-"))) + "\n")
+    readers = sorted(score["readers"])
+    for n in readers:
+        os.makedirs(f"{a.out}/{n}", exist_ok=True); shutil.copy(f"{a.dest}/{n}/answers.tsv", f"{a.out}/{n}/answers.tsv")
+    shutil.copy(f"{a.dest}/{readers[0]}/rows.md", f"{a.out}/rows.md"); shutil.copy(f"{a.dest}/{readers[0]}/TASK.md", f"{a.out}/TASK.md")
+    out = dict(applied_to_the_edition=bool(a.applied), readers=score["readers"],
+               marks=[{k: x[k] for k in ("name", "page", "pname", "row", "k", "ord", "decision", "printed", "why", "same_place", "answers")} for x in score["asked"]])
+    json.dump(out, open(f"{a.out}/outcome.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    if os.path.exists(f"{a.dest}/check.json"):
+        shutil.copy(f"{a.dest}/check.json", f"{a.out}/check.json")
+    print(f"{a.out}: {len(host['places'])} places, {len(readers)} readers, {len(out['marks'])} marks;", dict(collections.Counter(x["decision"] for x in out["marks"])), "| no pictures")
 
 
 def main():
@@ -377,6 +520,9 @@ def main():
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--controls", action="store_true"); p.add_argument("--min-controls", type=int, default=6)
     p.add_argument("--min-planted", type=int, default=5); p.set_defaults(f=cmd_score)
     p = sub.add_parser("outcome"); p.add_argument("dest"); p.add_argument("out"); p.set_defaults(f=cmd_outcome)
+    p = sub.add_parser("check"); p.add_argument("dest"); p.set_defaults(f=cmd_check)
+    p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.set_defaults(f=cmd_publish)
+    p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY); p.set_defaults(f=cmd_apply)
     a = ap.parse_args(); a.f(a)
 
 

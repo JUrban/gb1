@@ -1014,6 +1014,10 @@ def cmd_edition(args):
                + (f"  The running text below also holds rows of {', '.join(link(x) for x in A['changed_by_the_collation_of'])}, taken in at the writer's mark, with the changes of that page's collation."
                   if A.get("changed_by_the_collation_of") else ""), "",
                "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""] + second_reading_section(A)
+        if A.get("marks_read"):                                 # scripts/ms1927/marks.py: the marks left went before two blind readers
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import marks as MK
+            sec += MK.marks_section(A)
         path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
         heading = HEADING.search(doc)
         if not heading:
