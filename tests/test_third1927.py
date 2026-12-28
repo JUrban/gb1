@@ -73,3 +73,23 @@ def test_letters_and_their_style_are_counted_apart():
     assert T.decide(dict(outcome="first", at_place=True, style_only=False), True, styles_kept=False)[0] == "doubt mark off"
     assert T.passes(dict(controls_right=6, controls_at_another_place=0, style_mistaken=1), 6) == (True, True)
     assert T.passes(dict(controls_right=5, controls_at_another_place=0, style_mistaken=2), 6) == (False, False)
+
+
+def test_the_page_says_what_a_third_typing_did():
+    import collate as C
+    sec = lambda text: dict(text=text, same=False)
+    toks = [tok("$A \\to B \\lor C$", k=1, cert=90, second=sec("$A \\to B \\& C$")), tok("$X \\lor Y \\lor Z$", row=2, k=1, cert=90, second=sec("$X \\lor Y \\lor W$")),
+            tok("$A \\to (B \\to A)$", row=3, k=1, cert=90, second=dict(text="$A \\to (B \\to A)$", same=True))]
+    P = [dict(pname="p", pg="p", row=1, ord=1, first=toks[0]["text"], second="$A \\to B \\& C$", third="$A\\to B\\lor C$", outcome="first", decision="doubt mark off", name="a",
+              argument="first", argument_certainty=90),
+         dict(pname="p", pg="p", row=2, ord=1, first=toks[1]["text"], second="$X \\lor Y \\lor W$", third="$X \\lor Y$", outcome="another", decision="stays doubtful", name="b",
+              argument="first", argument_certainty=70)]
+    out, done = T.apply_outcome(toks, "p", P)
+    A = dict(tokens=out, second_formula_reading=dict(by="a second reader"),
+             third_typing=dict(by=T.BY, reader=dict(sonnet=dict(controls=12, controls_right=9)), places=[dict(x, found=x["name"] in done) for x in P]))
+    text = "\n".join(C.second_reading_section(A))
+    assert "of the other 2, 1 a third reader who saw neither typing typed as the first, sign for sign, and it is printed plain" in text and "1 are printed as doubtful" in text
+    page = "\n".join(T.third_section(A))
+    assert "1 at the place" not in page and "the mark taken off at 1" in page and "| l01 |" in page and "printed plain" in page and "| doubtful |" in page and "9 of 12" in page
+    before = "\n".join(C.second_reading_section(dict(tokens=toks, second_formula_reading=dict(by="a second reader"))))
+    assert "the other 2 are printed as doubtful in the running text, and the second reading is given here." in before

@@ -880,9 +880,12 @@ def second_reading_section(A):
     long_ = [t for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(fnorm(t["text"]) or ()) >= SECOND_FROM]
     other = [t for t in long_ if not t["second"]["same"]]; extra = sr.get("formulas_only_the_second_reader_has") or []
     looked = [t for t in other if t.get("third")]; done = [t for t in looked if settled(t)]
-    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked else
-            f"; of the other {len(other)}, {len(done)} differ only in a letter that a third look settled (below) and are printed plain, "
-            f"{len(other) - len(done)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
+    typed3 = [t for t in other if (t.get("third_typing") or {}).get("clears") and t not in done]       # scripts/ms1927/third.py
+    again = (f"{len(typed3)} a third reader who saw neither typing typed as the first, sign for sign, and {'they are' if len(typed3) != 1 else 'it is'} printed plain "
+             f"(section on the third typing, below), ") if typed3 else ""
+    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked and not typed3 else
+            f"; of the other {len(other)}, " + (f"{len(done)} differ only in a letter that a third look settled (below) and are printed plain, " if looked else "") + again +
+            f"{len(other) - len(done) - len(typed3)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
     out = [f"**The formulas, read a second time** ({sr['by']}; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed "
            f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
            f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
@@ -1024,6 +1027,10 @@ def cmd_edition(args):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import arbiter as AR
             sec += AR.arbiter_section(A)
+        if A.get("third_typing"):                               # scripts/ms1927/third.py: such formulas typed a third time by a reader who saw neither typing
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import third as TH
+            sec += TH.third_section(A)
         path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
         heading = HEADING.search(doc)
         if not heading:

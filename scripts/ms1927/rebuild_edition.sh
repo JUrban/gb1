@@ -1,6 +1,6 @@
 #!/bin/bash
 # The published 1927 pages from the collators' lists: apply -> second reading of the formulas -> third look at
-# single letters -> formula marks left, settled where two readers of the ink and a reader of the argument agree -> of two typed formulas the one the argument requires -> pages -> continuous text.  Builds into a new folder (a copy of edition/ms1927 with the pages
+# single letters -> formula marks left, settled where two readers of the ink and a reader of the argument agree -> of two typed formulas the one the argument requires -> such formulas typed a third time, blind -> pages -> continuous text.  Builds into a new folder (a copy of edition/ms1927 with the pages
 # written again); compare it with edition/ms1927 and copy what changed (rsync -ac OUT/edition/ edition/ms1927/).
 #   scripts/ms1927/rebuild_edition.sh OUT          as the pages are built now
 #   scripts/ms1927/rebuild_edition.sh OUT old      as they were built until 26 Dec 2026 (moved words, formulas
@@ -26,6 +26,10 @@ fi
 AR=annotations/ms1927/arbiter_h92/outcome.json                # formulas that the two readers typed differently, before a reader of the argument (H92)
 if [ -f $AR ] && [ "$2" != old ] && grep -q '"applied_to_the_edition": true' $AR; then
   $P scripts/ms1927/arbiter.py apply $AR $O/v79 $O/v20 > $O/arbiter.log 2>&1 || { echo "arbiter failed"; tail -3 $O/arbiter.log; exit 1; }
+fi
+TH=annotations/ms1927/third_h94/outcome.json                  # such formulas typed a third time by a reader who saw neither typing (H94): the doubt mark off where it is the printed formula
+if [ -f $TH ] && [ "$2" != old ]; then
+  $P scripts/ms1927/third.py apply $TH $O/v79 $O/v20 > $O/third.log 2>&1 || { echo "third failed"; tail -3 $O/third.log; exit 1; }
 fi
 cp -r edition/ms1927 $O/edition
 V1=$(cat $D/n79_v1_names.txt)

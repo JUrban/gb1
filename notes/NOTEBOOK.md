@@ -20564,3 +20564,20 @@ I expect a lower share than at the 25.
 
 *Cost.*  74 megapixels of pictures and 47 places: **about 175,000 tokens, two Sonnet sittings of about
 88,000 each**, by the rate of H90 (133,205 tokens for 48 megapixels and 42 places).
+
+## The H84 files written again under the corrected same-place rule; the stage after H94 wired in, inert (28 Dec 2026, 12:07 UTC)
+
+*H84 (owed since the morning of 28 Dec).*  `loop_marks.py score data/unread_marks/h84`, then `publish`
+with that round's own gates (`--rule h84 --min-controls 3 --min-planted 3 --notebook H84`, as
+`reports/scholar_loop.md` gives them; this afternoon I had run it with the defaults).  Every decision is as
+it was (printed 1, printed as doubtful 1, taken out 4, the mark stays 3, the row stays as it is 1).
+Changed: the reason at page 67 row 1 ("the two readers did not look at the same ink: to be asked again
+with the place given", where the file said that one of the two had typed the loop's reading), the fields
+of the same-place test in the published `score.json`, and that one line of `edition/pages/p067.md`
+(page 67 built alone; no other page file differs).
+*While the first sitting of H94 reads* (nothing of its answers seen): `third.py apply` is called by
+`rebuild_edition.sh` after the arbiter stage if `annotations/ms1927/third_h94/outcome.json` exists;
+`collate.py edition` prints a section for the places typed a third time and counts them in the
+sentence on the second reading; `third.py publish` writes its sums to `summary.json`.  No scoring or
+rule changed since the registration.  A rebuild with the stage in place and no outcome: 0 files differ
+from `edition/ms1927`.  The other worker's finding on letter style is added to the record of H92.

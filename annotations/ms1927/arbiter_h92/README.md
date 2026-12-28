@@ -46,6 +46,16 @@ which the two readers differed, and the third, blind reading there sided with ea
 (An earlier version of this file said the reader's choices were "in line with" the letters stage and left the
 other two counts out; corrected 28 Dec 2026, notebook "H93 registered".)  No doubt mark is lifted by it.
 
+**Added 28 Dec 2026, from the other worker's audit** (`advice/adviser/111-arbiter/README.md`): at the 30 places
+where the two typings differ in the style of letters alone, the German letter is always the collator's and the
+Latin one the second reader's; the reader of the argument chose the German one 26 times and the Latin one
+never.  A reader could therefore tell whose formula it was from the style, whatever the order shown.  Without
+those places the count is 37 for the collator and 1 for the second reader.  The same audit: a rule that takes
+the candidate nearest to another formula on the page agrees with the reader at 26 of the 64 decided places
+and disagrees at 21, and on the eight controls whose wrong candidate was a formula of the same page that rule
+took the wrong one seven times and the reader never.  Where the answer is known (H93, 1929/30) the same kind
+of reader chose the ink's formula at 27 of 28 places.
+
 **Hidden controls (40).**  Formulas the collator and the second reader typed alike, shown beside a wrong one
 cut from real differences between the two readers.
 

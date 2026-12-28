@@ -212,7 +212,7 @@
    },
    "decision": "the row stays as it is",
    "printed": null,
-   "why": "one of the two readers typed what the reader of the loop read"
+   "why": "the two readers did not look at the same ink: to be asked again with the place given"
   },
   {
    "page": 103,

@@ -503,7 +503,7 @@ def cmd_publish(a):
     A = [x for x in P if x["kind"] == "asked"]
     json.dump(dict(round="H94", reader={reader: sc}, counting=counting, styles_kept=kept, applied_to_the_edition=bool(a.applied), seed=host["seed"],
                    asked=len(A), outcomes=dict(collections.Counter(x["outcome"] for x in A)),
-                   decisions=dict(collections.Counter(decide(x, counting, kept)[0] for x in A))), open(f"{a.out}/outcome.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+                   decisions=dict(collections.Counter(decide(x, counting, kept)[0] for x in A))), open(f"{a.out}/summary.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"{a.out}: {len(P)} places")
 
 

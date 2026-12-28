@@ -42,6 +42,7 @@
      "certainty": "90"
     }
    },
+   "same_place": true,
    "readers_alike": true,
    "loop": "I",
    "as_the_loop": [
@@ -61,6 +62,7 @@
      "certainty": "30"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": null,
    "as_the_loop": []
@@ -77,6 +79,7 @@
      "certainty": "30"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": null,
    "as_the_loop": []
@@ -93,6 +96,7 @@
      "certainty": "40"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": null,
    "as_the_loop": []
@@ -109,6 +113,7 @@
      "certainty": "60"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": null,
    "as_the_loop": []
@@ -125,6 +130,7 @@
      "certainty": "50"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": null,
    "as_the_loop": []
@@ -141,6 +147,7 @@
      "certainty": "70"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": "-",
    "as_the_loop": []
@@ -157,6 +164,7 @@
      "certainty": "70"
     }
    },
+   "same_place": false,
    "readers_alike": false,
    "loop": "$\\mathfrak{A}$",
    "as_the_loop": [
@@ -175,6 +183,7 @@
      "certainty": "85"
     }
    },
+   "same_place": true,
    "readers_alike": true,
    "loop": null,
    "as_the_loop": []
@@ -191,6 +200,7 @@
      "certainty": "60"
     }
    },
+   "same_place": true,
    "readers_alike": false,
    "loop": "„$n$",
    "as_the_loop": []
