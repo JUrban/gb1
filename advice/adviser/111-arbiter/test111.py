@@ -143,6 +143,9 @@ def test_h93_gate_allows_zero_decisions_on_real_disagreements(tmp_path):
         answer = t["transcription_is"] if t["group"] == "made" else "either"
         rows.append(f"{t['id']}\t{answer}\t80\t-\t-\n")
     (tmp_path / "opus").mkdir()
+    (tmp_path / "opus/pages.md").write_text(
+        "## Page 10\n    r01: blind synthetic example\n"
+    )
     (tmp_path / "opus/answers.tsv").write_text("".join(rows))
     arbiter2930.cmd_score(
         Namespace(dest=str(tmp_path), min_decided=15, share=0.85, max_wrong=3)
@@ -152,3 +155,36 @@ def test_h93_gate_allows_zero_decisions_on_real_disagreements(tmp_path):
     assert all(
         t["result"] == "no choice" for t in result["rows"] if t["group"] == "readers"
     )
+
+
+def test_h93_context_repeats_no_target_copy():
+    import transfer111 as t
+
+    sample = """## Page 40
+(the last rows of page 39, for the context)
+
+    r21: ⟦1⟧ $x$
+    m01: ⟦2⟧ $y$
+
+Candidates:
+* ⟦2⟧  A: `$z$`   B: `$x$`
+"""
+    (page,) = t.adapt(sample)
+    assert page.gaps == {2: 1}
+    assert page.context == (("x",), ("y",))
+    with pytest.raises(ValueError):
+        t.adapt(sample.replace("page 39", "page 45"))
+    with pytest.raises(ValueError):
+        t.adapt(sample.replace("Page 40", "Page 45"))
+
+
+def test_h93_transfer():
+    import transfer111 as t
+
+    actual = t.audit()
+    assert actual == json.loads((HERE / "transfer.json").read_text())
+    assert actual["all"]["opus"] == [27, 1, 2]
+    for group in actual.values():
+        table = group["nearest_by_opus"]
+        assert list(map(sum, table)) == group["nearest"]["both"]
+        assert list(map(sum, zip(*table, strict=True))) == group["opus"]

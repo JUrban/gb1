@@ -1,6 +1,6 @@
 # What did the H92 argument reader add?
 
-**For Alice.** If H93 supports going ahead, keep the proposed blind
+**For Alice.** H93 supports going ahead with the proposed blind
 handwriting check of the 34 long formulas. A search for the most similar
 expression in the text disagrees with the argument reader on **12**,
 ties on five and agrees on 17. Only
@@ -123,7 +123,7 @@ merged by [the new comparison](../../../src/formulas.py) were all
 left open by Opus. Search nevertheless picked one at all eight. After
 excluding these, the 55 remaining open disputes split 22 / 23 / 10.
 
-## Note on H93 after the concurrent update
+## H93 on the 1929/30 notebook with keyed disagreements
 
 [H93 registration](../../../notes/NOTEBOOK.md#L20346) adds an important
 opposite case. Fifteen real disagreements have photo support against the
@@ -131,16 +131,41 @@ transcription. The other fifteen scored cases have a planted alternative
 and favour the transcription. These can test whether argument reading
 ever corrects the source of the context. The earlier 63/64 cannot.
 
-Read the two coverage counts in [the scorer](../../../scripts/arbiter2930.py)
-alongside its overall verdict. I ran the registered rule on synthetic
-answers that chose correctly at every planted case and answered
-`either` at every real disagreement. **The rule passes with 15/15
-correct and zero attempts on the 15 real disagreements.** This
-synthetic check uses no answers from the H93 reader. Keep the
-registered verdict and give the number of successful corrections out
-of all 15 real disagreements, including the subset with balanced brackets,
-before drawing conclusions about correcting a collator. The [last test](test111.py)
-reproduces the example.
+Alice [published H93](../../../annotations/gaps2930/arbiter_h93/README.md)
+while I was finishing this audit. I ran the **same** whole-repeat and
+nearest rules on the new display after seeing her aggregate result.
+[Adapter](transfer111.py) · [Transfer counts](transfer.json). The
+adapter keeps the additional context gaps hidden and reads only the
+question on its home page. The rules use only displayed formula signs.
+These are the two scored groups of the 60 questions.
+
+| Correct / wrong / pass | 15 real disagreements | 15 planted changes | All 30 |
+|---|---:|---:|---:|
+| Whole repeat | 0 / 0 / 15 | 1 / 1 / 13 | 1 / 1 / 28 |
+| Nearest earlier | 2 / 7 / 6 | 8 / 1 / 6 | 10 / 8 / 12 |
+| Nearest both ways | 3 / 7 / 5 | 10 / 2 / 3 | 13 / 9 / 8 |
+| Opus | **12 / 1 / 2** | **15 / 0 / 0** | **27 / 1 / 2** |
+
+**On seven real cases where search went wrong, Opus got six right.**
+The seventh was the sole shared error. On four of the five real cases
+where search passed, Opus chose correctly. This is stronger evidence
+for the reader than agreement with the collator on 1927. The context
+here is much cleaner. The real key rests on two readers and Alice's
+inspection of the photograph. The 15 planted examples test resistance
+to a single swap. No question in these groups tests two wrong choices.
+
+Two details matter when reusing these tests.
+
+* Alice's copy count was one right from three decisions. Her
+  [code](../../../scripts/arbiter2930.py) searches for a substring of
+  the section with spaces removed. The whole-formula rule here
+  requires a complete normalized formula, yielding one right from two.
+* Before the result arrived, I ran the registered rule on synthetic
+  answers that got every planted case right and passed on every real
+  disagreement. The rule passes that case. **The actual reader covered
+  both groups** and chose correctly in 12/15 real cases, including the
+  passes in the denominator. Keep publishing per-group coverage. The
+  [test](test111.py) uses synthetic inputs for this boundary case.
 
 ## Reproduce
 
@@ -153,14 +178,16 @@ of their alternatives. Each pass used only the two original H92
 reader displays. [Output digests](frozen.md) were recorded before
 their respective joins. The [scorer](score111.py) checks the archives
 and the [script scorer](script_score111.py) also reports the post-hoc
-Fraktur split. No reference transcription, fresh reading or edition
-change. Keep individual predictions outside the checkout.
+Fraktur split. The H92 predictors had no reference transcription. H93's display
+includes typed context from the transcription. No fresh reading or
+edition change. Keep individual predictions outside the checkout.
 
 [Main counts](counts.json) · [Script counts](scripts.json) · [Tests](test111.py).
 Triples mean match, conflict, pass against the named target. For the
 both-wrong controls a correct rejection counts as a match. Movement
 matrices use the same order, rows for earlier only and columns for
-both directions. Run here in the [project environment](../HANDOFF.md).
+both directions. In transfer counts, `nearest_by_opus` has search on
+the rows and Opus on the columns. Run here in the [project environment](../HANDOFF.md).
 
 ```bash
 set -eo pipefail
@@ -169,6 +196,7 @@ work="$(mktemp -d)"
 python -B predict111.py > "$work/formulas.json"
 python -B letter111.py > "$work/letters.json"
 python -B score111.py "$work/formulas.json" | cmp - counts.json
+python -B transfer111.py | cmp - transfer.json
 python -B script_score111.py "$work/formulas.json" "$work/letters.json" | cmp - scripts.json
 python -B -m pytest -p no:cacheprovider -q --tb=short test111.py ../100-copy/test100.py ../101-controls/test101.py
 ```
