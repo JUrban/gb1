@@ -11,3 +11,14 @@ the exact bytes from `python -B predict111.py`, including the newline.
 as whole-copy vote then nearest-formula vote. A dash means no decision.
 No per-question prediction file in Git. No outcome, answer or control
 key joined yet.
+
+## Exploratory script check
+
+After the main study and before joining these letter votes at e4418078,
+`python -B letter111.py` produced 11,970 bytes, including its newline.
+Each triple holds letter counts, unanimous evidence and pooled script
+counts in that order.
+
+```
+f0e005d84854fee1cebf5b12b98caed39d4121846f9c1962bca87f0d7e36f921
+```
