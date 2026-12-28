@@ -1,0 +1,28 @@
+--- a/scripts/loop_marks.py
++++ b/scripts/loop_marks.py
+@@ -427,2 +427,4 @@
+     stays = "the row stays as it is" if now is not None else "the mark stays"
++    if same_ink is False:
++        return stays, None, "the two readers did not look at the same ink: to be asked again with the place given"
+     if loop == "-":
+@@ -439,5 +441,2 @@
+             return stays, None, "both readers typed what the row has"
+-        if same_ink is False:
+-            return stays, None, ("one of the two readers typed what the reader of the loop read, but the two did not look at the same ink: "
+-                                 "to be asked again with the place given") if same else "the two readers did not look at the same ink: to be asked again with the place given"
+         return stays, None, "one of the two readers typed what the reader of the loop read" if same else "neither reader typed what the reader of the loop read"
+@@ -450,4 +449,2 @@
+         return "printed as doubtful", f"[{answers[sorted(counting)[0]].strip()}?]", "both readers typed it; no reader who had the argument has read this mark"
+-    if same_ink is False:
+-        return stays, None, "the two readers did not look at the same ink: to be asked again with the place given"
+     return stays, None, "the two readers did not answer the same"
+@@ -472,2 +469,3 @@
+     loop = {(x["page"], x["row"]): x for x in json.load(open(f"{HERE}/annotations/scholar_loop/ms2930/unread_marks.json", encoding="utf-8"))["readings"]}
++    locations = {q["name"]: q.get("same_place") for q in score.get("asked", [])} if h84 else {}
+     marks = []; tally = {}
+@@ -480,3 +478,4 @@
+         if h84:
+-            decision, printed, why = decide2({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, x.get("old"), near, counting)
++            decision, printed, why = decide2({n: ans[n].get(x["name"], ("",))[0] for n in readers}, lp["reading"] if lp else None, x.get("old"), near, counting,
++                                             same_ink=locations.get(x["name"]) if len(counting) == 2 else None)
+         else:

@@ -1,0 +1,237 @@
+{
+  "counts": {
+    "122/opus/next": {
+      "default": 6,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 4,
+      "pairs": 21,
+      "zero_pad": 3
+    },
+    "122/opus/own": {
+      "default": 25,
+      "locator": 25,
+      "missing": 0,
+      "no_mask": 25,
+      "pairs": 25,
+      "zero_pad": 25
+    },
+    "122/opus/repeat": {
+      "default": 2,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 18,
+      "zero_pad": 2
+    },
+    "122/sonnet/next": {
+      "default": 6,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 4,
+      "pairs": 21,
+      "zero_pad": 3
+    },
+    "122/sonnet/own": {
+      "default": 25,
+      "locator": 25,
+      "missing": 0,
+      "no_mask": 25,
+      "pairs": 25,
+      "zero_pad": 25
+    },
+    "122/sonnet/repeat": {
+      "default": 2,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 18,
+      "zero_pad": 2
+    },
+    "123/opus/next": {
+      "default": 3,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 3,
+      "pairs": 11,
+      "zero_pad": 0
+    },
+    "123/opus/own": {
+      "default": 14,
+      "locator": 14,
+      "missing": 0,
+      "no_mask": 14,
+      "pairs": 14,
+      "zero_pad": 14
+    },
+    "123/opus/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 9,
+      "zero_pad": 0
+    },
+    "123/sonnet/next": {
+      "default": 3,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 3,
+      "pairs": 11,
+      "zero_pad": 0
+    },
+    "123/sonnet/own": {
+      "default": 14,
+      "locator": 14,
+      "missing": 0,
+      "no_mask": 14,
+      "pairs": 14,
+      "zero_pad": 14
+    },
+    "123/sonnet/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 9,
+      "zero_pad": 0
+    },
+    "numbered/pair/next": {
+      "default": 53,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 53,
+      "pairs": 211,
+      "zero_pad": 0
+    },
+    "numbered/pair/repeat": {
+      "default": 0,
+      "locator": 0,
+      "missing": 0,
+      "no_mask": 0,
+      "pairs": 97,
+      "zero_pad": 0
+    }
+  },
+  "examples": [
+    {
+      "blanks": [
+        1,
+        3
+      ],
+      "group": "122/opus/repeat",
+      "hits": {
+        "default": true,
+        "locator": false,
+        "no_mask": false,
+        "zero_pad": true
+      },
+      "points": [
+        [
+          668,
+          2292
+        ],
+        [
+          1024,
+          2300
+        ]
+      ],
+      "row": "p122_r14"
+    },
+    {
+      "blanks": [
+        2,
+        4
+      ],
+      "group": "122/opus/repeat",
+      "hits": {
+        "default": true,
+        "locator": false,
+        "no_mask": false,
+        "zero_pad": true
+      },
+      "points": [
+        [
+          786,
+          2304
+        ],
+        [
+          1088,
+          2300
+        ]
+      ],
+      "row": "p122_r14"
+    },
+    {
+      "blanks": [
+        1,
+        3
+      ],
+      "group": "122/sonnet/repeat",
+      "hits": {
+        "default": true,
+        "locator": false,
+        "no_mask": false,
+        "zero_pad": true
+      },
+      "points": [
+        [
+          668,
+          2295
+        ],
+        [
+          1024,
+          2300
+        ]
+      ],
+      "row": "p122_r14"
+    },
+    {
+      "blanks": [
+        2,
+        4
+      ],
+      "group": "122/sonnet/repeat",
+      "hits": {
+        "default": true,
+        "locator": false,
+        "no_mask": false,
+        "zero_pad": true
+      },
+      "points": [
+        [
+          786,
+          2304
+        ],
+        [
+          1088,
+          2300
+        ]
+      ],
+      "row": "p122_r14"
+    }
+  ],
+  "overview": {
+    "122": {
+      "blanks": 27,
+      "pages": 1,
+      "rows": 4,
+      "used": 25,
+      "used_rows": 4
+    },
+    "123": {
+      "blanks": 15,
+      "pages": 1,
+      "rows": 3,
+      "used": 14,
+      "used_rows": 3
+    },
+    "numbered": {
+      "blanks": 316,
+      "pages": 19,
+      "rows": 55,
+      "used": 265,
+      "used_rows": 54
+    }
+  }
+}

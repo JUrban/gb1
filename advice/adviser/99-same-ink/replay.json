@@ -1,0 +1,106 @@
+{
+  "archive": {
+    "asked": {
+      "p026_l30": {
+        "alike": true,
+        "matches_archive": true,
+        "same": true
+      },
+      "p028_l17": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      },
+      "p029_l07": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      },
+      "p047_l19": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      },
+      "p047_l20": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      },
+      "p049_l28": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      },
+      "p066_l23": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      },
+      "p067_l01": {
+        "alike": false,
+        "candidate": [
+          "the row stays as it is",
+          null,
+          "the two readers did not look at the same ink: to be asked again with the place given"
+        ],
+        "explicit": [
+          "the row stays as it is",
+          null,
+          "one of the two readers typed what the reader of the loop read, but the two did not look at the same ink: to be asked again with the place given"
+        ],
+        "matches_archive": true,
+        "published": [
+          "the row stays as it is",
+          null,
+          "one of the two readers typed what the reader of the loop read"
+        ],
+        "same": false
+      },
+      "p103_l15": {
+        "alike": true,
+        "matches_archive": true,
+        "same": true
+      },
+      "p106_l15": {
+        "alike": false,
+        "matches_archive": true,
+        "same": true
+      }
+    },
+    "control_scores_match": true,
+    "controls_same": {
+      "p028_l07": true,
+      "p029_l25": true,
+      "p047_l08": true,
+      "p049_l04": true,
+      "p049_l07": true,
+      "p066_l18": true,
+      "p067_l05": true,
+      "p103_l04": true
+    },
+    "counting": [
+      "opus",
+      "sonnet"
+    ]
+  },
+  "synthetic_67": {
+    "alike": true,
+    "candidate": [
+      "the row stays as it is",
+      null,
+      "the two readers did not look at the same ink: to be asked again with the place given"
+    ],
+    "explicit": [
+      "printed",
+      "$\\mathfrak{A}$",
+      "both readers typed what the reader of the loop read"
+    ],
+    "matches_archive": false,
+    "published": [
+      "printed",
+      "$\\mathfrak{A}$",
+      "both readers typed what the reader of the loop read"
+    ],
+    "same": false
+  }
+}

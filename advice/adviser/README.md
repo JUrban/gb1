@@ -111,7 +111,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [c0596ba9](https://github.com/JUrban/gb1/commit/c0596ba9).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [906d30d4](https://github.com/JUrban/gb1/commit/906d30d4).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[H89 and the location check in stage 8g](99-same-ink/README.md) · On 67.01 the scorer flags different places, yet a simulated agreement still prints the letter. A proposed patch holds it for review and preserves all ten real H84 decisions. The location rule accepts nine of 32 deliberately substituted neighbours.
 
 [When a parenthesis confirms a word](96-marks/README.md) · On 6.08 both sets confirm *zwei* on one mark and *wie* on another. Among 176 short words, unrestricted search fixes 17 and breaks 30. An exploratory size check with agreement fixes eight and breaks two.
 
