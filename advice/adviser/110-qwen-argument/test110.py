@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import read110 as r
 import score110 as s
@@ -15,6 +16,40 @@ def fake(choice, expression="-", certainty=70):
 
 
 class Argument(unittest.TestCase):
+    def test_completion_envelope_and_resumption(self):
+        counts = Counter()
+        def serve(server, route, body=None):
+            if route == "/v1/models":
+                return {"data": [{"id": r.ALIAS}]}
+            self.assertEqual(route, "/v1/chat/completions")
+            counts[r.digest(body)] += 1
+            result = fake("not determined")
+            return {"choices": [{"message": {"content": result["content"]},
+                                 "finish_reason": "stop"}],
+                    "usage": {"prompt_tokens": 500, "completion_tokens": 31}}
+
+        with tempfile.TemporaryDirectory() as work, patch.object(r.Server, "request", serve):
+            dest = Path(work)
+            for name in r.PAGES:
+                folder = dest / name
+                folder.mkdir()
+                text = ((s.study.m.H91 / "pages.md").read_text() if name == "original"
+                        else s.study.packet.packet()[0])
+                (folder / "pages.md").write_text(text)
+                (folder / "TASK.md").write_bytes((s.study.m.H91 / "TASK.md").read_bytes())
+            with patch.object(r.Ask, "text_size", lambda self, **job:
+                              (r.digest(self.body(**job)), 500, r.BUDGET + r.ANSWER)):
+                r.run(dest, "plan")
+            self.assertEqual(r.digest((dest / "plan.json").read_bytes()), s.PLAN)
+            plan, replies, seal = r.run(dest, "read")
+            self.assertEqual(counts, Counter(x["pin"] for x in plan))
+            self.assertTrue(all(x["usage"]["completion_tokens"] == 31 for x in replies))
+            self.assertTrue(all(x["content"] == fake("not determined")["content"] for x in replies))
+            self.assertEqual(r.run(dest, "replay")[2], seal)
+            next((dest / "calls").glob("*.json")).unlink()
+            self.assertEqual(r.run(dest, "read")[2], seal)
+            self.assertEqual(sum(counts.values()), 129)
+
     def test_strict_answer(self):
         for bad in [{}, dict(fake("nothing"), finish="length"), fake("nothing", "$x$"),
                     fake("not determined", certainty=True), fake("nothing", certainty=101),

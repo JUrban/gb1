@@ -39,6 +39,17 @@ formula and leave a similar empty place alone?
 
 ## Preparation and replay
 
+**Execution note, 28 December.** The first launch stopped before saving
+any response. I looked up usage inside the completion choice instead
+of on the response envelope. The first replay test supplied saved
+records, so it missed this step. The new test exercises the server
+interface, saves 128 simulated replies, verifies replay and replaces
+one deliberately removed record. The repaired writer keeps the
+answer even if usage is absent. Restart from the unchanged plan
+and sizes below. Discard the failed launch entirely. Some requests
+may therefore have reached the server twice. No saved answers
+were inspected or selected from that run.
+
 The [reader](read110.py) uses the local model in the
 [reader registry](../44-local-qwen/readers.json). Both folders start
 with only the two brief and display files. The [evaluator](score110.py)

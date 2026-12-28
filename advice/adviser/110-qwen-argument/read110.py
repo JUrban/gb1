@@ -92,9 +92,10 @@ def run(dest, mode):
         if mode == "read" and not path.exists():
             body = client.body(**get(order[j]))
             check(digest(body) == pin)
-            response, = server.request("/v1/chat/completions", body)["choices"]
+            result = server.request("/v1/chat/completions", body)
+            response, = result["choices"]
             save_new(path, dict(request=pin, position=j, model=ALIAS, finish=response["finish_reason"],
-                                content=response["message"].get("content"), usage=response["usage"]))
+                                content=response["message"].get("content"), usage=result.get("usage")))
         raw = path.read_bytes()
         reply = decode(raw)
         check(reply["request"] == pin and reply["model"] == ALIAS and reply["position"] == j)
