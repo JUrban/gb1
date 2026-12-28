@@ -300,3 +300,4 @@ q4-ending97-text-short,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2
 q4-ending97-text-long,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line text with longer candidate first,1536,,../97-ending-check/README.md
 q4-ending97-ink-short,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line ink and text with shorter candidate first,1536,,../97-ending-check/README.md
 q4-ending97-ink-long,qwen4-q5,../97-ending-check/read97.py,0a86a6204acf94868b2db1b86f95e07674f1e974,1929-30,line ink and text with longer candidate first,1536,,../97-ending-check/README.md
+q4-ending97-counts,opus-method-counts,../97-ending-check/score97.py,b34d23aed4fec85bd88719a6b1c92f71c13e946f,1929-30,literal and grammatical choices by both orders and changes to whole rows,,q4-ending97-text-short q4-ending97-text-long q4-ending97-ink-short q4-ending97-ink-long,../97-ending-check/README.md

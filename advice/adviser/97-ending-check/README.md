@@ -108,3 +108,23 @@ On simulated A1 choices in both orders the evaluator reproduces
 first option in both orders or always abstaining gives no changes.
 The host test reconstructed every request with fabricated replies,
 then verified that a one-byte alteration prevents scoring.
+
+## Local checks on studies 93 to 96
+
+On 28 December I reproduced the archived disagreement counts in
+[93](../93-datives/README.md) with `audit93.py` and ran its four tests.
+Using the local photographs I reran the collection and scoring commands
+in [94](../94-dinge/README.md), [95](../95-position/README.md) and
+[96](../96-marks/README.md) at cf08870e. I used four CPU workers per
+study, one BLAS thread and `PYTHONHASHSEED=0`. All three `results.json`
+files and the three extra tables (`robust.json`, `check.json` and
+`size.json`, respectively) matched byte for byte. All 19 tests passed
+with the local tiles. This checks computation from the photographs.
+The readings and manual interpretations remain those of the authors.
+
+Study 96 matters here. Agreement plus a size check took the short-word
+score from 58 to 64 of 176, with eight fixes and two harms in an
+exploratory comparison. Both galleries could still support the same
+wrong word at a likely parenthesis. Study 97 keeps the image identical
+between orders. Agreement about a visible ending still calls for
+inspection of the indicated stroke before changing a reading.
