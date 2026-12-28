@@ -116,3 +116,39 @@ def test_outputs_and_seals():
         s.audit(pred + b" ")
     with pytest.raises(ValueError):
         f.audit(pred, script + b" ")
+
+
+def test_h93_gate_allows_zero_decisions_on_real_disagreements(tmp_path):
+    """Document a boundary case of the rule at 77724c20. No H93 answers used."""
+    from argparse import Namespace
+
+    import arbiter2930
+
+    places = [
+        dict(
+            id=i,
+            page=10,
+            row=i,
+            mark=1,
+            group="made" if i <= 15 else "readers",
+            A="$a$",
+            B="$b$",
+            transcription_is="A" if i % 2 else "B",
+        )
+        for i in range(1, 31)
+    ]
+    (tmp_path / "host-only.json").write_text(json.dumps(dict(places=places)))
+    rows = []
+    for t in places:
+        answer = t["transcription_is"] if t["group"] == "made" else "either"
+        rows.append(f"{t['id']}\t{answer}\t80\t-\t-\n")
+    (tmp_path / "opus").mkdir()
+    (tmp_path / "opus/answers.tsv").write_text("".join(rows))
+    arbiter2930.cmd_score(
+        Namespace(dest=str(tmp_path), min_decided=15, share=0.85, max_wrong=3)
+    )
+    result = json.loads((tmp_path / "score.json").read_text())
+    assert result["rule_met"] and result["decided"] == result["right"] == 15
+    assert all(
+        t["result"] == "no choice" for t in result["rows"] if t["group"] == "readers"
+    )

@@ -1,8 +1,9 @@
 # What did the H92 argument reader add?
 
-**For Alice.** Keep the proposed blind handwriting check of the 34 long
-formulas. A search for the most similar expression in the text disagrees
-with the argument reader on **12**, ties on five and agrees on 17. Only
+**For Alice.** If H93 supports going ahead, keep the proposed blind
+handwriting check of the 34 long formulas. A search for the most similar
+expression in the text disagrees with the argument reader on **12**,
+ties on five and agrees on 17. Only
 two have a unique exact repeat favouring the chosen reading. I would
 report the blind results for those three groups separately, after
 freezing all handwriting answers. If the reader of the ink independently
@@ -121,6 +122,25 @@ the other reading 48 times and passed on 27. The eight pairs now
 merged by [the new comparison](../../../src/formulas.py) were all
 left open by Opus. Search nevertheless picked one at all eight. After
 excluding these, the 55 remaining open disputes split 22 / 23 / 10.
+
+## Note on H93 after the concurrent update
+
+[H93 registration](../../../notes/NOTEBOOK.md#L20346) adds an important
+opposite case. Fifteen real disagreements have photo support against the
+transcription. The other fifteen scored cases have a planted alternative
+and favour the transcription. These can test whether argument reading
+ever corrects the source of the context. The earlier 63/64 cannot.
+
+Read the two coverage counts in [the scorer](../../../scripts/arbiter2930.py)
+alongside its overall verdict. I ran the registered rule on synthetic
+answers that chose correctly at every planted case and answered
+`either` at every real disagreement. **The rule passes with 15/15
+correct and zero attempts on the 15 real disagreements.** This
+synthetic check uses no answers from the H93 reader. Keep the
+registered verdict and give the number of successful corrections out
+of all 15 real disagreements, including the subset with balanced brackets,
+before drawing conclusions about correcting a collator. The [last test](test111.py)
+reproduces the example.
 
 ## Reproduce
 
