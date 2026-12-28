@@ -20668,3 +20668,22 @@ reader has more; a letter's style; a sign).  Count first what it changes on the 
 (b) The 30 style places: one blind reader of the collator's make with matched examples of both styles
 from the same page, as the other worker proposed; small.  (c) The 39 sign places are where a third
 reading and the argument are worth their cost.
+
+## The pages of the 1927 notebook now say what two readings of a formula differ in (28 Dec 2026, 12:19 UTC)
+
+No reader.  The first half of step (a) after H94: `formulas.fit` (the fewest signs to change so that the
+shorter typing stands inside the longer) and `formulas.differ_in` (`style`, `ends`, `ends and style`,
+`signs`), with tests; `third.py` uses them.  In the table "The formulas, read a second time" of a page
+the second reading now carries a note where no sign differs ("no sign differs; the first reading has 2
+more at an end", "the same signs; only the style of letters differs"), and a line under the table counts
+the kinds.  A difference of signs gets no note.
+Rebuilt: 24 page files differ (10 of pages inside held-back blocks), all in the tables: on every one the
+running text and all below it is byte for byte as before; `pages.json` and `text.md` unchanged; 62 notes
+and 24 count lines added.  English and the whole-notebook files: no file changed.  Seen on a development
+page (page 6, row 17: a closing bracket only the first reader typed): "no sign differs; the first reading
+has 1 more at an end".  The development pages 1 to 16 and the pages of 1929/30 get the notes when they
+are next built; not built now.
+**No doubt mark changes by this.**  What to print where no sign differs is the second half and needs a
+rule first: where the printed formula stands whole inside the second reader's typing (15 long places),
+every printed sign has two readers and the open question is whether more belongs to it; where the
+collator typed a run more (24 long places), H94's blind reader had the whole run at 9 of 15.

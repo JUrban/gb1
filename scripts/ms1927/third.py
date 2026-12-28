@@ -336,30 +336,22 @@ def sides(first, second, third):
 
 
 def fit(a, b):
-    """The fewest signs to change so that the shorter of two typings stands somewhere inside the longer one: 0 where
-    they differ only in where the formula begins and ends."""
-    if len(a) > len(b):
-        a, b = b, a
-    prev = [0] * (len(b) + 1)                                   # the longer one may begin earlier
-    for i, x in enumerate(a, 1):
-        cur = [i]
-        for j, y in enumerate(b, 1):
-            cur.append(min(prev[j] + 1, cur[-1] + 1, prev[j - 1] + (x != y)))
-        prev = cur
-    return min(prev)                                            # and end later
+    """formulas.fit: the fewest signs to change so that the shorter typing stands somewhere inside the longer one."""
+    from formulas import fit as f
+    return f(a, b)
 
 
 def kind_of(first, second):
-    """What two typings of one formula differ in."""
-    import arbiter as AR
-    f, s = AR.norm(first), AR.norm(second)
-    if plain(first) == plain(second):
+    """What two typings of one formula differ in (formulas.differ_in), in words."""
+    from formulas import differ_in
+    k, n = differ_in(first, second)
+    if k == "style":
         return "the style of letters only"
-    if fit(f, s) == 0:
-        return "only where the formula ends: the first has more" if len(f) > len(s) else "only where the formula ends: the second has more"
-    if fit(plain(first), plain(second)) == 0:
+    if k == "ends":
+        return "only where the formula ends: the first has more" if n > 0 else "only where the formula ends: the second has more"
+    if k == "ends and style":
         return "where it ends and the style of letters"
-    return "signs, the two as long within one sign" if abs(len(f) - len(s)) <= 1 else "signs, and one is longer"
+    return "signs, the two as long within one sign" if abs(n) <= 1 else "signs, and one is longer"
 
 
 def third_says(first, second, answer, outcome):

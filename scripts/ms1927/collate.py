@@ -30,7 +30,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
 from ms1927.running_text import HEADING, INLINE_MATH, join_punctuation, protect_math  # noqa: E402
 import score1927 as S                                    # noqa: E402
-from formulas import fnorm, dist, macros_of, expand, plain_letters   # noqa: E402
+from formulas import fnorm, dist, macros_of, expand, plain_letters, differ_in   # noqa: E402
 
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 SIGLA = ("der die das den dem des ein eine einer einen und oder aber auch nicht nur noch nun so dass wenn als wie in an auf aus bei "
@@ -871,6 +871,20 @@ def settled(t):
     return bool((t.get("third") or {}).get("settles")) or bool((t.get("third_typing") or {}).get("clears"))
 
 
+def kind_note(first, second):
+    """A note for the table of second readings where two typings do not differ in a sign (formulas.differ_in)."""
+    if not second:
+        return ""
+    k, n = differ_in(first, second)
+    if k == "style":
+        return " *(the same signs; only the style of letters differs)*"
+    if k == "ends":
+        return f" *(no sign differs; the {'first' if n > 0 else 'second'} reading has {abs(n)} more at an end)*"
+    if k == "ends and style":
+        return " *(no sign differs but for the style of letters; one reading has more at an end)*"
+    return ""
+
+
 def second_reading_section(A):
     """Lines for the page: what a second, independent reading of the formulas said (none if there was no such reading)."""
     sr = A.get("second_formula_reading")
@@ -891,7 +905,8 @@ def second_reading_section(A):
            f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
            + (f"  {len(extra)} formulas only the second reader has are listed below the table." if extra else ""), ""]
     first = lambda t: (t.get("third") or {}).get("was") or (t.get("arbiter") or {}).get("was") or t["text"]
-    chosen = lambda t: " (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else ""
+    chosen = lambda t: (" (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else "") + kind_note(first(t), t["second"]["text"])
+    kinds = [differ_in(first(t), t["second"]["text"])[0] for t in other if t["second"]["text"]]
     if other and not looked:
         out += ["| row | first reading (printed" + (", unless the second is marked so" if any(t.get("arbiter") for t in other) else "") + ") | second reading |", "|---|---|---|"]
         out += [f"| l{t['row']:02d} | {cell(first(t))} | {(cell(t['second']['text']) + chosen(t)) if t['second']['text'] else 'no formula typed at this place'} |" for t in other] + [""]
@@ -900,6 +915,12 @@ def second_reading_section(A):
                                    for k in t["third"]["looks"]) + ("; no other difference" if settled(t) else "") if t.get("third") else ""
         out += ["| row | first reading | second reading | third look at one letter |", "|---|---|---|---|"]
         out += [f"| l{t['row']:02d} | {cell(first(t))} | {(cell(t['second']['text']) + chosen(t)) if t['second']['text'] else 'no formula typed at this place'} | {cell(note(t))} |" for t in other] + [""]
+    if kinds and len(kinds) > kinds.count("signs"):
+        n = len(kinds); say = lambda k, what: [f"{kinds.count(k)} {what}"] if kinds.count(k) else []
+        out += [f"What the two readings differ in, at the {n} place{'s' if n != 1 else ''} with a second reading above: " + ", ".join(
+            say("signs", "in a sign") + say("ends", "only in where the formula ends (no sign differs; one reader typed more)") +
+            say("style", "only in the style of letters (German or Latin)") + say("ends and style", "in where it ends and the style of letters")) + ".", ""]
+    if other and looked:
         tl = A.get("third_look") or {}
         for q in tl.get("questions") or []:
             if not q.get("rows"):                            # a question no row of which could be put to the judge

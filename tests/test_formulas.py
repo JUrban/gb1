@@ -67,3 +67,13 @@ def test_braces_that_print_nothing_are_no_difference_between_two_typings():
         assert fprinted(a) != fprinted(b), (a, b)
     for a in ["$\\overline{A \\vee B} \\to \\mathfrak{A}$", "$a_{n+1} \\leq b^{2}$", "$(x)(Ey) F(x,y)$", "$\\{a, b\\}$", "$A {$", "$\\frac{a}{b}$"]:
         assert fprinted(a) == fnorm(a), a                                  # nothing to drop: the same list as the strict one
+
+
+def test_what_two_typings_differ_in():
+    from formulas import fit, differ_in, fnorm
+    n = lambda x: tuple(fnorm(x))
+    assert fit(n("A \\to B"), n("(x) A \\to B \\lor C")) == 0 and fit(n("A \\to B"), n("A \\to C")) == 1 and fit((), n("A")) == 0
+    assert differ_in("$A \\to B \\lor C$", "$A \\to B$") == ("ends", 2) and differ_in("$A \\to B$", "$A \\to B \\lor C$") == ("ends", -2)
+    assert differ_in("$\\mathfrak{A} \\to B$", "$A \\to B$") == ("style", 0)
+    assert differ_in("$\\mathfrak{A} \\to B \\lor C$", "$A \\to B$")[0] == "ends and style"
+    assert differ_in("$A \\to B$", "$A \\to C$") == ("signs", 0) and differ_in("$A \\to B \\lor C \\lor D$", "$A \\& C$")[0] == "signs"

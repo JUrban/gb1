@@ -56,6 +56,36 @@ def expand(tex, macros, rounds=4):
 
 def plain_letters(symbols):
     return [t[2:] if t[:2] in ("FR", "SC") and len(t) == 3 else t for t in symbols if t not in STYLES]
+def fit(a, b):
+    """The fewest signs to change so that the shorter of two sign sequences stands somewhere inside the longer one:
+    0 where two typings differ only in where the formula begins and ends."""
+    if len(a) > len(b):
+        a, b = b, a
+    prev = [0] * (len(b) + 1)                                   # the longer one may begin earlier
+    for i, x in enumerate(a, 1):
+        cur = [i]
+        for j, y in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[-1] + 1, prev[j - 1] + (x != y)))
+        prev = cur
+    return min(prev)                                            # and end later
+
+
+def differ_in(first, second):
+    """What two typings of one formula differ in -> (kind, n).  `style`: the same signs once the style of letters
+    (German, script, Latin) is taken off.  `ends`: no sign differs, one typing stands inside the other; n > 0: the
+    first has n signs more, n < 0 the second.  `ends and style`: both.  `signs`: a sign differs; n is the
+    difference in length.  (Notebook H94: of 119 such places of the 1927 notebook 46 are `ends`, 30 `style`,
+    4 both and 39 `signs`.)"""
+    f, s = tuple(fnorm(first) or ()), tuple(fnorm(second) or ()); pf, ps = tuple(plain_letters(f)), tuple(plain_letters(s))
+    if pf == ps:
+        return "style", 0
+    if fit(f, s) == 0:
+        return "ends", len(f) - len(s)
+    if fit(pf, ps) == 0:
+        return "ends and style", len(pf) - len(ps)
+    return "signs", len(f) - len(s)
+
+
 def _signs(tex):
     s = tex.replace("$", " ")
     for a, b in SYN:

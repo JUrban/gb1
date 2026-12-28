@@ -108,3 +108,15 @@ def test_two_typings_that_differ_only_in_where_the_formula_ends():
     assert T.third_says("$A \\to B \\lor C$", "$A \\to B$", "$(x) A \\to B \\lor C$", "another") == "other ends, no sign changed against the first and the second"
     assert T.third_says("$A \\to B$", "$A \\to C$", "$A \\to D \\to D$", "another").startswith("signs changed against both")
     assert T.third_says("$A \\to B$", "$A \\to C$", "$A \\to B$", "first") == "the first, sign for sign"
+
+
+def test_the_table_of_second_readings_names_what_differs():
+    import collate as C
+    sec = lambda text: dict(text=text, same=False)
+    toks = [tok("$A \\to B \\lor C$", k=1, cert=90, second=sec("$A \\to B$")), tok("$\\mathfrak{A} \\to (B \\to C)$", row=2, k=1, cert=90, second=sec("$A \\to (B \\to C)$")),
+            tok("$X \\lor Y \\lor Z$", row=3, k=1, cert=90, second=sec("$X \\lor Y \\lor W$"))]
+    text = "\n".join(C.second_reading_section(dict(tokens=toks, second_formula_reading=dict(by="a second reader"))))
+    assert "*(no sign differs; the first reading has 2 more at an end)*" in text and "*(the same signs; only the style of letters differs)*" in text
+    assert "at the 3 places with a second reading above: 1 in a sign, 1 only in where the formula ends (no sign differs; one reader typed more), 1 only in the style of letters (German or Latin)." in text
+    only = "\n".join(C.second_reading_section(dict(tokens=toks[2:], second_formula_reading=dict(by="a second reader"))))
+    assert "What the two readings differ in" not in only and "*(" not in only            # a difference of signs needs no note
