@@ -334,6 +334,21 @@ Working notes with every experiment, dead end and decision are in
   were broken by the builder (a letter command without its letter), which is corrected.  What the round
   shows: a reader of the argument after a collator who had the argument ranks and hardly corrects; a second
   opinion that can correct has to come from the ink.  135,529 tokens.
+- **28 Dec 2026: the same stage tried where the answer is known** (H93, `scripts/arbiter2930.py`, record
+  `annotations/gaps2930/arbiter_h93/`).  On 1929/30 there are 15 formulas where two blind readers of two models
+  and the photograph stand against the transcription.  A reader with the typed pages and no photograph, not
+  told that a transcription is involved, was given the transcription's formula and the readers' in random
+  order, and beside them 15 formulas all three typed alike with one real change put in.  It chose at 28 of the
+  30 places and chose the ink's formula at 27: against the transcription 12 times of 13 where the
+  transcription is wrong, with it 15 times of 15 where it is right; where two typings are the same ink it said
+  so at 11 of 12.  The rule fixed beforehand is met: **the argument can choose between two typed formulas**,
+  and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
+  `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
+  formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **28 Dec 2026: braces that print nothing are no second reading.**  Two typings such as `{A \to B} \vee C` and
+  `A \to B \vee C` counted as two readings of a formula; they print the same signs.  The comparison now sees
+  that (`formulas.fprinted`): 7 doubt marks of the 1927 notebook came off by program, on two pages, and the
+  English followed by program.  On 1929/30 the rule changes nothing.
 
 ## Ground rules of the edition
 

@@ -559,6 +559,52 @@ letter read three ways (page 123 row 18).
 | 123 | 18 | `\sim F(x,y)\,A(x,y)` | `\sim \mathfrak{F}_{(x,y)} A(x,y)` | `\sim f_{(x,y)} A(x,y)` |
 
 
+### A third witness: a reader of the argument alone (28 Dec 2026, notebook H93)
+
+The 45 places were put before a reader (`claude-opus-5-6`) who had the pages as typed and no photograph, with the
+transcription's formula and the readers' formula as `A` and `B` in an order drawn at random, both typed out by one
+program, and who was not told that a transcription is involved.  Among them, as a check, stood 15 formulas that
+the transcription and both readers typed alike beside the same formula with one real change: there it took the
+agreed formula 15 times of 15.  Record: `annotations/gaps2930/arbiter_h93/`.  What the argument requires is no
+reading of the ink; it is entered here as a third witness, and the transcription is not changed.
+
+**The 15 places where the photograph has the readers' formula:** the argument requires the readers' formula at 12,
+the transcription's at 1 (page 118, row 8: the two differ only in the name of a bound variable, which no
+argument decides; its lowest certainty), and does not decide at 2.
+
+| page | row | the argument requires | certainty | the reader's reason |
+|---|---|---|---|---|
+| 10 | 12 | the readers' formula | 93 | the next row distributes over C&not-C into the two disjunctions with C and not-C |
+| 22 | 12 | the readers' formula | 97 | introduction of A~B from A→B and B→A; C has no role |
+| 28 | 3 | the readers' formula | 96 | replaces the third formula of group II (conjunction): A→(B→A&B) |
+| 53 | 1 | the readers' formula | 95 | starting formula with argument-free variables, before the substitution |
+| 53 | 3 | the readers' formula | 96 | A(a) and B(a) substituted in all places |
+| 60 | 5 | the readers' formula | 95 | composition of (x) and (Ey) over x<y; (x)(Ex) binds x twice and leaves y free |
+| 66 | 14 | the readers' formula | 82 | renaming x to y in the row just before, which has A(b); c is not introduced yet |
+| 81 | 17 | the readers' formula | 84 | the bracket opened before x≠y must be closed at the end |
+| 117 | 19 | the readers' formula | 88 | no bracket is open; A has a surplus closing bracket |
+| 118 | 8 | the transcription's formula | 72 | the formula to be proved is (EX)(x)X(x) as in the row above; B differs only by renaming |
+| 119 | 11 | the readers' formula | 92 | needs a contradiction for A(x): its negation is (x)(not-A(x) or A(x)) in the next row, so that anything follows |
+| 120 | 3 | the readers' formula | 93 | existence of the complement predicate; well-formed, B is garbled with free a |
+| 120 | 12 | the readers' formula | 86 | only the square bracket is still open; A has a surplus round bracket |
+| 123 | 10 | does not decide | 70 | converse or equality are both relations between predicates; text does not decide |
+| 123 | 11 | does not decide | 55 | example of a relation between predicates, both typings doubtful; text does not decide |
+
+**The 6 places not decided from the photograph:** the argument requires the readers' formula at 4 and does not decide at 2.
+
+| page | row | the argument requires | certainty | the reader's reason |
+|---|---|---|---|---|
+| 23 | 16 | the readers' formula | 80 | chain over all premises P_1..P_k ending in one of them, P_h, as in the special case P_h→(P_k→P_h) |
+| 39 | 4 | the readers' formula | 95 | "so muss auch a_k dazu gehören": the element, not an arrow |
+| 51 | 27 | does not decide | 85 | the name of the argument variable is not decided by the text |
+| 60 | 17 | the readers' formula | 92 | put a=0 for A(a) in A(a)→(Ex)A(x), then 0 for a gives 0=0→(Ex)(x=0) |
+| 88 | 12 | the readers' formula | 82 | the logical function is called Phi in the following rows |
+| 119 | 9 | does not decide | 58 | the step gives (X)(Y)(X&Y)→A in both; the long bar can only be the inference line of the derivation |
+
+Of the 12 places where the transcription's formula is unbalanced or garbled as typed it took the readers' formula at 10
+and did not decide at 2; of the 12 that are another way of typing the same ink it did not decide at 11
+(at page 63, row 5, it required the readers' typing, which has the conclusion under the line).
+
 ## The 1927 working transcription, development pages: a formula, three additions in the margin, three words typed together (26 Dec 2026, notebook H30 and after)
 
 Status: **observations for the editors, not findings.**  They come from the machine reading of pages the chain

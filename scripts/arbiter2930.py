@@ -312,6 +312,20 @@ def cmd_packet(a):
         print(f"  {f}: sha256 {hashlib.sha256(open(f'{dest}/{f}', 'rb').read()).hexdigest()[:16]}")
 
 
+def copies(dest):
+    """{place: the candidate (A or B) that stands elsewhere in the text of its own page's section and the other does not}:
+    a rule that needs no understanding, to hold beside the reader (the other worker's note 111-arbiter measured
+    this shortcut on H92).  Typed formulas are compared without blanks; the candidate lines are not text."""
+    host = json.load(open(f"{dest}/host-only.json", encoding="utf-8")); out = {}
+    sec = re.split(r"^## Page (\d+)\s*$", open(f"{dest}/opus/pages.md", encoding="utf-8").read(), flags=re.M)
+    text = {int(sec[i]): "".join(l for l in sec[i + 1].split("\n") if not l.startswith("* ⟦")).replace(" ", "") for i in range(1, len(sec), 2)}
+    for p in host["places"]:
+        has = {c: p[c].replace(" ", "")[1:-1] in text[p["page"]] for c in "AB"}
+        if has["A"] != has["B"]:
+            out[p["id"]] = "A" if has["A"] else "B"
+    return out
+
+
 def judge(dest):
     import arbiter as AR
     host = json.load(open(f"{dest}/host-only.json", encoding="utf-8")); ans = AR.read_answers(f"{dest}/opus/answers.tsv"); rows = []
@@ -341,6 +355,11 @@ def cmd_score(a):
     side = collections.Counter((r["group"], r["took"]) for r in dec)
     print(f"   took the transcription's formula: where it is the ink's (made) {side[('made', 'transcription')]} of {sum(r['group'] == 'made' for r in dec)} decided, "
           f"where it is not (readers) {side[('readers', 'transcription')]} of {sum(r['group'] == 'readers' for r in dec)} decided")
+    cp = copies(a.dest); side = lambda r, c: "transcription" if r["transcription_is"] == c else "reader"
+    for g in ("readers", "made"):
+        sel = [r for r in key if r["group"] == g and r["id"] in cp]
+        print(f"   without understanding, the candidate that stands elsewhere on the page ({g}): decides {len(sel)} of {sum(r['group'] == g for r in key)}, "
+              f"right {sum(side(r, cp[r['id']]) == TRUTH[g] for r in sel)}; the reader took the same candidate at {sum(r['took'] == side(r, cp[r['id']]) for r in sel)}")
     ok = len(dec) >= a.min_decided and right >= a.share * len(dec) and max(wrong.values()) <= a.max_wrong
     print(f"rule (decided at {a.min_decided} or more, right at {round(100 * a.share)} % or more of them, wrong at no more than {a.max_wrong} in either group): {'met' if ok else 'not met'}")
     cert = lambda sel: sorted(int(r["certainty"]) for r in sel if str(r["certainty"]).strip().isdigit())

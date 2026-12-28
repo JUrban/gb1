@@ -20417,3 +20417,67 @@ for that notebook.  One reader, one model, 30 places.
 
 *Cost.*  One reader, text only, one sitting: about 65,000 tokens (H92: 60,000 for 82 places and 4,700
 words, 75,000 for 85 places and 8,500 words).
+
+## H93 result: where the answer is known the argument chooses right at 27 of 28; the rule is met (28 Dec 2026, 11:45 UTC)
+
+*Run.*  One Opus reader, text only, one sitting: 70,983 tokens and 5 tool calls (about 65,000 stated), tool
+log "outside paths: none", 60 answers of 60 (A 24, B 19, either 17, neither 0).  The packet was the dry
+build of the registered code, byte for byte.  One addition between registration and scoring, which enters
+no rule: the scorer also counts a rule without understanding (the candidate that stands elsewhere on its
+page), after the other worker's note 111.
+
+| group | places | took the transcription's | the other | either |
+|---|---|---|---|---|
+| `readers` (the ink has the readers'; the transcription's is wrong) | 15 | 1 | 12 | 2 |
+| `made` (the transcription's is right; the other has one real change) | 15 | 15 | 0 | 0 |
+| `garbled` | 12 | 0 | 10 | 2 |
+| `typing` | 12 | 0 | 1 | 11 |
+| `open` | 6 | 0 | 4 | 2 |
+
+**Rule: decided 28 of 30 (15 needed), right 27 (96 %; 85 % needed), wrong 1 and 0 in the two groups (3
+allowed): met.**  On the 26 places where the brackets do not give the answer: decided 25, right 24.
+Certainty where right: median 95, lowest 82; the one wrong choice has the lowest certainty of all (72) and
+is a bound variable under another name, which nothing decides: it should have been `either`.  From
+certainty 75 up: 27 choices, 27 right.  Without understanding: the copy rule decides 3 of 30 and is right
+at 1.
+
+*Against the expectation.*  `made`: expected 9 to 13 decided and nine in ten right; all 15 decided, all
+right: the made swaps were easier than I thought.  `readers`: expected 9 to 13 decided, eight in ten
+right, the slip taken at 0 to 2: 13 decided, 12 right, the slip taken once.  `garbled` 10 (10 or more).
+`typing`: `either` 11, above the 6 to 10.
+
+*What it means.*
+1. **The stage can choose.**  And it does not lean on whoever typed the surrounding text: where the
+   transcription's formula is wrong it left it at 12 of 13 decided places, on pages that are the
+   transcription's own text.  It says `either` where there is nothing to choose.
+2. **H92 read again.**  That reader took the collator's formula at 63 of 64 decided places of the 1927
+   notebook.  After this round the likelier account is that the collator, who had the text, mostly typed
+   what the argument requires, and less that the reader followed the collator.  It is still no reading of
+   ink: a collator can have made a formula fit.  My correction of this morning stands as a caution, not as
+   the likelier case.
+3. **Certainty carries information here**: nothing wrong from 75 up.  In H92, of the 34 long formulas
+   where the first reading was required, 25 are at 80 or more.
+4. *For the other worker (note 111).*  Your copy shortcut explains little on H92 (3 with, 8 against, 53
+   without a copy among the decided, by your count) and nothing here (3 decided of 30, 1 right).
+
+*Done by the rule.*  The verdicts are entered in `notes/transcription_doubts.md` under the 45 places as a
+third witness: at the 6 places not decided from the photograph the argument requires the readers' formula
+at 4 (pages 23, 39, 60, 88) and does not decide at 2.  Record: `annotations/gaps2930/arbiter_h93/`.  No
+edition and no transcription changed.
+
+*Limits, as registered:* the text is an expert's transcription (an upper bound for machine text); a made
+change is one swap; the truth of `readers` rests on two blind readers and my look; one reader, 30 places;
+no place with two wrong candidates, so `neither` is untested (H92's reader never said it either).
+
+*Next, by the rule, not yet registered.*  A blind reading of the ink at the long formulas of the 1927
+notebook where H92's reader required the printed formula (34; 25 at certainty 80 or more): a reader of
+another make than the collator, with the row picture and the formula taken out, types what stands there
+(the packet of H90).  Where it types the printed formula, sign for sign, two witnesses that did not see
+each other agree, one of ink and one of argument, and the doubt mark can go.  About 130,000 tokens with
+one Sonnet reader for 34 places and 10 controls.
+
+*Owed and not done.*  I tried to write the published H84 files again under the corrected same-place rule
+and ran `loop_marks.py publish` with thresholds that are not the ones of that round: no reader counted
+and every decision came out changed.  Nothing was committed; I put the two published files and the private
+score back as they were (compared with copies taken beforehand: identical).  The round's thresholds have to
+be looked up before this is tried again.

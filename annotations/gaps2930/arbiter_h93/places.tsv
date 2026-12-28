@@ -1,0 +1,61 @@
+place	page	row	group	A	B	the transcription's is	the reader took	result	certainty	formula required (neither)	reason
+1	5	22	typing	$\&, \vee, \to, \stackrel-$	$\&, \vee, \to, ^-$	A	either	no choice	90	-	same list of the four connectives; only the typing of the negation bar differs
+2	6	12	garbled	$(A\&B)\vee C$	$(A\&B)\vee C)$	B	reader	right	88	-	left side of the distributive law with (A∨C)&(B∨C); B has a surplus closing bracket
+3	10	8	made	$\overline A\to\overline A\vee\overline C$	$\overline A\to\overline A\vee\overline B$	B	transcription	right	96	-	contraposition of A&B→A gives the negation of A&B, i.e. not-A or not-B; C does not occur
+4	10	11	made	$(\overline A\vee B)\&(\overline B\vee C)\&(\overline C\vee A)$	$(\overline A\vee B)\&(\overline B\vee C)\&(\overline C\&A)$	A	transcription	right	96	-	conjunctive form of the cyclic A→B, B→C, C→A; last member must be not-C or A
+5	10	12	readers	$\overline A\vee B)\&(C\vee\overline C)$	$\overline A\vee B\vee(C\&\overline C)$	A	reader	right	93	-	the next row distributes over C&not-C into the two disjunctions with C and not-C
+6	10	17	garbled	$A\underbrace{\vee B)\&(A\vee\overline B)\&(\overline A\vee\overline B})$	$(A\vee B)\&(A\vee\overline B)\&(\overline A\vee\overline B)$	A	either	no choice	75	-	same three-membered conjunctive normal form; only a brace under it and the bracket placing differ
+7	16	13	garbled	$A\to\overline A\to B)$	$A\to(\overline A\to B)$	A	reader	right	94	-	Lukasiewicz's axiom A→(not-A→B); A lacks the opening bracket
+8	22	10	made	$(A\sim C)\to(A\to B)$	$(A\sim B)\to(A\to B)$	B	transcription	right	97	-	equivalence axiom must have the same B on both sides; C has no role
+9	22	11	typing	$\ldots\to(B\to A)$	$(A\sim B)\to(B\to A)$	B	either	no choice	85	-	dots for the repeated premise A~B or the premise written out: same formula
+10	22	12	readers	$(A\to B)\to((B\to A)\to(A\sim B))$	$(A\to B)\to((B\to A)\to(A\sim C))$	B	reader	right	97	-	introduction of A~B from A→B and B→A; C has no role
+11	23	12	made	$\mathfrak P_1, \ldots, \mathfrak P_t$	$\mathfrak P_1, \ldots, \mathfrak P_k$	B	transcription	right	82	-	the number of premises is k in the formulas that follow (P_k→E, P_k→P_h)
+12	23	13	made	$\mathfrak P_1\to(\mathfrak P_2\to\ldots\to(\mathfrak P_k\to\mathfrak E))$	$\mathfrak P_1\to(\mathfrak P_2\to\ldots\to(\mathfrak P_h\to\mathfrak E))$	A	transcription	right	84	-	the chain runs over all premises P_1..P_k and ends in E; h is an index of one of the premises
+13	23	16	open	$(\mathfrak P_1\to(\mathfrak P_2\to\ldots\to(\mathfrak P_k\to\mathfrak P_h)$	$\mathfrak P_1\to(\mathfrak P_2\to\ldots\to(\mathfrak P_t\to\mathfrak P_k)$	B	reader	no truth	80	-	chain over all premises P_1..P_k ending in one of them, P_h, as in the special case P_h→(P_k→P_h)
+14	26	6	typing	$\mathfrak B\to\mathfrak C$	$\underline{\mathfrak B\to\mathfrak C}$	B	either	no choice	88	-	same formula; only the line under it differs
+15	26	12	garbled	$\underline{\overline A\to\overline{\overline A})\to\overline{\overline A}}$	$(\overline A\to\overline{\overline A})\to\overline{\overline A}$	A	either	no choice	60	-	same formula intended; A has the inference line but lacks a bracket, B has the bracket but no line
+16	28	3	readers	$A\to(B\to A\&B)$	$A\to(B\to A\vee B)$	B	reader	right	96	-	replaces the third formula of group II (conjunction): A→(B→A&B)
+17	31	15	made	$a_1\to a_2, a_2\to a_3, \ldots, a_{n-1}\to a_n, a_n\to a_1$	$a_1\to a_2, x_2\to a_3, \ldots, a_{n-1}\to a_n, a_n\to a_1$	A	transcription	right	97	-	cycle through a_1..a_n; x_2 breaks the chain
+18	31	21	made	$ab\to a$	$ab\to c$	B	transcription	right	85	-	immediate inference adds a premise element with the same conclusion c (cf. ab→c, abd→c on the next page)
+19	31	27	typing	$\underline{rstu\to v}$	$rstu\to v$	A	either	no choice	88	-	same formula; only the inference line under it differs
+20	32	8	typing	$\underline{ref\to t}$	$ref\to t$	A	either	no choice	88	-	same formula; only the inference line under it differs
+21	32	13	typing	$rstu\to v$	$\underline{rstu\to v}$	B	either	no choice	88	-	same formula; only the inference line under it differs
+22	32	25	typing	$\underline{ab\to c}$	$ab\to c$	A	either	no choice	88	-	same formula; only the inference line under it differs
+23	38	1	garbled	$a_0, a_1a_2, a_3\ldots$	$a_o, a_1a_2, a_3\ldots$	B	reader	right	88	-	the elements are numbered from 0, a_0 is used in all that follows
+24	39	4	open	$a_k$	$\to a_k$	B	reader	no truth	95	-	"so muss auch a_k dazu gehören": the element, not an arrow
+25	44	26	typing	$\overline B\to\overline A$	$\overline{\overline B\to\overline A}$	B	either	no choice	60	-	contrapositive of A→B in both; the long bar can only be an inference line, as in the row A&C→B&C below
+26	51	27	open	$(f(u)+g(u))(f(u)-g(u))=f^2(u)-g^2(u)$	$(f(a)+g(a))(f(a)-g(a))=f^2(a)-g^2(a)$	B	either	no choice	85	-	the name of the argument variable is not decided by the text
+27	52	2	garbled	$A, A(a), A(a, b)$	$A, A(a), A(a, b,$	B	reader	right	94	-	variables with 0, 1, 2 arguments; B is broken off
+28	52	18	made	$A(a)\vee\overline A(u)$	$A(a)\vee\overline A(a)$	B	transcription	right	96	-	substitution of A(a) for A in both places
+29	53	1	readers	$(A\to B)\to(\overline B\to\overline A)$	$(A\to B)\to(\overline B\to\overline{A(a)})$	B	reader	right	95	-	starting formula with argument-free variables, before the substitution
+30	53	3	readers	$(A(a)\to B(a))\to(\overline{B(a)}\to\overline A)$	$(A(a)\to B(a))\to(\overline{B(a)}\to\overline{A(a)})$	A	reader	right	96	-	A(a) and B(a) substituted in all places
+31	57	16	garbled	$A)r):r=c$	$A(r):r=c$	A	reader	right	96	-	pattern A(r) : ... as in the following rows; A is a bracket slip
+32	60	5	readers	$(x)(Ey)(x<y)$	$(x)(Ex)(x<y)$	B	reader	right	95	-	composition of (x) and (Ey) over x<y; (x)(Ex) binds x twice and leaves y free
+33	60	8	made	$(Ex)\mathfrak B(x)\to\mathfrak A$	$(Ey)\mathfrak B(x)\to\mathfrak A$	A	transcription	right	95	-	the bound variable must be the x of B(x)
+34	60	17	open	$c=0\to(Ex)(x=0)$	$a=0\to(Ex)(x=0)$	A	reader	no truth	92	-	put a=0 for A(a) in A(a)→(Ex)A(x), then 0 for a gives 0=0→(Ex)(x=0)
+35	63	5	typing	$\frac{\mathfrak A\to\mathfrak B}{\mathfrak B}$	$\underline{\mathfrak A\to\mathfrak B}$	B	reader	no truth	86	-	the inference schema needs its conclusion B under the line
+36	63	21	made	$(a)\mathfrak A(x)$	$(x)\mathfrak A(x)$	B	transcription	right	96	-	the all-quantifier must bind x, beside (Ex)A(x)
+37	65	9	made	$(\mathfrak A\to\mathfrak B)\vee(\mathfrak A\to\mathfrak C)$	$(\mathfrak A\to\mathfrak B)\&(\mathfrak A\to\mathfrak C)$	A	transcription	right	93	-	A→(B∨C) is equivalent to the disjunction of the implications; the & form belongs to the row before
+38	65	10	made	$(\mathfrak A\to\mathfrak C)\&(\mathfrak B\to\mathfrak C)$	$(\mathfrak A\to\mathfrak C)\vee(\mathfrak B\to\mathfrak C)$	A	transcription	right	95	-	(A∨B)→C is equivalent to the conjunction of the two implications
+39	65	14	garbled	$(\overline{\mathfrak A}\vee\mathfrak B)\&(\overline{\mathfrak B}\vee\mathfrak A)$	$(\overline{\mathfrak A}\vee\mathfrak B)\&(\overline{\mathfrak B}\vee\mathfrak A$	B	reader	right	88	-	same formula, B lacks the last closing bracket
+40	66	14	readers	$(y)A(y)\to A(b)$	$(y)A(y)\to A(c)$	B	reader	right	82	-	renaming x to y in the row just before, which has A(b); c is not introduced yet
+41	81	17	readers	$\&{\it Inc}(x, u)\&{\it Inc}(y, u)\to z=u)$	$\&{\it Inc}(x, u)\&{\it Inc}(y, u)\to z=u$	B	reader	right	84	-	the bracket opened before x≠y must be closed at the end
+42	88	11	made	$A(x)$	$A(a)$	B	transcription	right	94	-	the sentence speaks of a running through the domain
+43	88	12	open	$\psi(a)$	$\Phi(a)$	A	reader	no truth	82	-	the logical function is called Phi in the following rows
+44	114	4	garbled	$(x)A(x)\to A(a)$	$x)A(x)\to A(a)$	B	reader	right	93	-	A is the well-formed axiom; B lacks the opening bracket
+45	117	18	made	$(y)(y)(Z(x)\&Sq(x, y)\to Z(y))$	$(x)(y)(Z(x)\&Sq(x, y)\to Z(y))$	B	transcription	right	95	-	x and y must both be bound
+46	117	19	readers	$Z(a)\&Sq(a, b)\to Z(b))$	$Z(a)\&Sq(a, b)\to Z(b)$	A	reader	right	88	-	no bracket is open; A has a surplus closing bracket
+47	118	2	garbled	$(x)(A(x)\vee\overline{A(x)}$	$(x)(A(x)\vee\overline{A(x)})$	A	reader	right	88	-	the bracket after (x) must be closed
+48	118	3	garbled	$(X)(x)(X(x)\vee\overline{X(x)}$	$(X)(x)(X(x)\vee\overline{X(x)})$	A	reader	right	88	-	the bracket after (X)(x) must be closed
+49	118	8	readers	$(y)A(y)\to(EX)(x)X(x)$	$(y)A(y)\to(EX)(y)X(y)$	A	transcription	wrong	72	-	the formula to be proved is (EX)(x)X(x) as in the row above; B differs only by renaming
+50	118	10	garbled	$(y)(A(y)\vee\overline{A(y)})$	$(y)(A(y)\vee\overline{A(y)}$	B	reader	right	88	-	the bracket after (y) must be closed
+51	118	18	made	$(X)(Y)(x)\mathfrak A(X, Y, x)\sim(X)(Y)(Z)(x)(y)\mathfrak B(X, Y, Z, x, y)$	$(X)(Y)(x)\mathfrak A(X, Y, x)\sim(X)(Y)(Z)(x)(x)\mathfrak B(X, Y, Z, x, y)$	A	transcription	right	95	-	two different individual variables x, y stand for a, e
+52	119	9	open	$\overline{(X)(Y)(X\&Y)\to A}$	$(X)(Y)(X\&Y)\to A$	A	either	no choice	58	-	the step gives (X)(Y)(X&Y)→A in both; the long bar can only be the inference line of the derivation
+53	119	11	readers	$\to(Ex)(A(x)\vee\overline{A(x)})$	$\to(Ex)(A(x)\&\overline{A(x)})$	A	reader	right	92	-	needs a contradiction for A(x): its negation is (x)(not-A(x) or A(x)) in the next row, so that anything follows
+54	120	3	readers	$(X)(EY)(x)((\overline{X(x)}\vee\overline{Y(x)})\&(X(x)\vee Y(x)))$	$(X)(EY)(x)(\overline{X(x)}\vee\overline{Y(x)})\&(X(a)\o 9rY(a))$	B	reader	right	93	-	existence of the complement predicate; well-formed, B is garbled with free a
+55	120	12	readers	$\&(x)(Ey)Y(x, y))]$	$\&(x)(Ey)Y(x, y)]$	A	reader	right	86	-	only the square bracket is still open; A has a surplus round bracket
+56	123	10	readers	$(x)(y)(A(x, y)\sim B(y, x))$	$(x)(y)(A(x, y)\sim B(x, y))$	B	either	no choice	70	-	converse or equality are both relations between predicates; text does not decide
+57	123	11	readers	$(x)(y)(ABx, y)\sim A(x, y))$	$(x)(y)(B(x, y)\sim A(x))$	A	either	no choice	55	-	example of a relation between predicates, both typings doubtful; text does not decide
+58	123	15	typing	$\mathfrak{Eind}._{x, y}A(x, y):$	$\mathfrak E\mathfrak i\mathfrak n\mathfrak d_{x, y}A(x, y)$	B	either	no choice	88	-	same symbol; only the way of writing differs
+59	123	16	typing	$\mathfrak U\mathfrak m\mathfrak k\mathfrak e\mathfrak i\mathfrak n\mathfrak d_{x, y}A(x, y)\sim\mathfrak E\mathfrak i\mathfrak n\mathfrak d_{x, y}A(x, y)\&\mathfrak E\mathfrak i\mathfrak n\mathfrak d_{x, y}A(y, x)$	$\mathfrak{Umkeind}._{x, y}A(x, y)\sim\mathfrak{Eind}._{x, y}A(x, y)\&\mathfrak{Eind}_{x, y}A(y, x)$	A	either	no choice	90	-	same formula; only the way of writing the symbol differs
+60	123	17	typing	$\mathfrak E\mathfrak i\mathfrak n\mathfrak d_{x, y}A(x, y)\&(x)(Ey)A(x, y)$	$\mathfrak{Eind}_{x, y}A(x, y)\&(x)(Ey)A(x, y)$	A	either	no choice	92	-	same formula; only the way of writing the symbol differs

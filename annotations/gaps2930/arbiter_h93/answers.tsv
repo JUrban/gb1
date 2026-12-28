@@ -1,0 +1,60 @@
+1	either	90	-	same list of the four connectives; only the typing of the negation bar differs
+2	A	88	-	left side of the distributive law with (A∨C)&(B∨C); B has a surplus closing bracket
+3	B	96	-	contraposition of A&B→A gives the negation of A&B, i.e. not-A or not-B; C does not occur
+4	A	96	-	conjunctive form of the cyclic A→B, B→C, C→A; last member must be not-C or A
+5	B	93	-	the next row distributes over C&not-C into the two disjunctions with C and not-C
+6	either	75	-	same three-membered conjunctive normal form; only a brace under it and the bracket placing differ
+7	B	94	-	Lukasiewicz's axiom A→(not-A→B); A lacks the opening bracket
+8	B	97	-	equivalence axiom must have the same B on both sides; C has no role
+9	either	85	-	dots for the repeated premise A~B or the premise written out: same formula
+10	A	97	-	introduction of A~B from A→B and B→A; C has no role
+11	B	82	-	the number of premises is k in the formulas that follow (P_k→E, P_k→P_h)
+12	A	84	-	the chain runs over all premises P_1..P_k and ends in E; h is an index of one of the premises
+13	A	80	-	chain over all premises P_1..P_k ending in one of them, P_h, as in the special case P_h→(P_k→P_h)
+14	either	88	-	same formula; only the line under it differs
+15	either	60	-	same formula intended; A has the inference line but lacks a bracket, B has the bracket but no line
+16	A	96	-	replaces the third formula of group II (conjunction): A→(B→A&B)
+17	A	97	-	cycle through a_1..a_n; x_2 breaks the chain
+18	B	85	-	immediate inference adds a premise element with the same conclusion c (cf. ab→c, abd→c on the next page)
+19	either	88	-	same formula; only the inference line under it differs
+20	either	88	-	same formula; only the inference line under it differs
+21	either	88	-	same formula; only the inference line under it differs
+22	either	88	-	same formula; only the inference line under it differs
+23	A	88	-	the elements are numbered from 0, a_0 is used in all that follows
+24	A	95	-	"so muss auch a_k dazu gehören": the element, not an arrow
+25	either	60	-	contrapositive of A→B in both; the long bar can only be an inference line, as in the row A&C→B&C below
+26	either	85	-	the name of the argument variable is not decided by the text
+27	A	94	-	variables with 0, 1, 2 arguments; B is broken off
+28	B	96	-	substitution of A(a) for A in both places
+29	A	95	-	starting formula with argument-free variables, before the substitution
+30	B	96	-	A(a) and B(a) substituted in all places
+31	B	96	-	pattern A(r) : ... as in the following rows; A is a bracket slip
+32	A	95	-	composition of (x) and (Ey) over x<y; (x)(Ex) binds x twice and leaves y free
+33	A	95	-	the bound variable must be the x of B(x)
+34	B	92	-	put a=0 for A(a) in A(a)→(Ex)A(x), then 0 for a gives 0=0→(Ex)(x=0)
+35	A	86	-	the inference schema needs its conclusion B under the line
+36	B	96	-	the all-quantifier must bind x, beside (Ex)A(x)
+37	A	93	-	A→(B∨C) is equivalent to the disjunction of the implications; the & form belongs to the row before
+38	A	95	-	(A∨B)→C is equivalent to the conjunction of the two implications
+39	A	88	-	same formula, B lacks the last closing bracket
+40	A	82	-	renaming x to y in the row just before, which has A(b); c is not introduced yet
+41	A	84	-	the bracket opened before x≠y must be closed at the end
+42	B	94	-	the sentence speaks of a running through the domain
+43	B	82	-	the logical function is called Phi in the following rows
+44	A	93	-	A is the well-formed axiom; B lacks the opening bracket
+45	B	95	-	x and y must both be bound
+46	B	88	-	no bracket is open; A has a surplus closing bracket
+47	B	88	-	the bracket after (x) must be closed
+48	B	88	-	the bracket after (X)(x) must be closed
+49	A	72	-	the formula to be proved is (EX)(x)X(x) as in the row above; B differs only by renaming
+50	A	88	-	the bracket after (y) must be closed
+51	A	95	-	two different individual variables x, y stand for a, e
+52	either	58	-	the step gives (X)(Y)(X&Y)→A in both; the long bar can only be the inference line of the derivation
+53	B	92	-	needs a contradiction for A(x): its negation is (x)(not-A(x) or A(x)) in the next row, so that anything follows
+54	A	93	-	existence of the complement predicate; well-formed, B is garbled with free a
+55	B	86	-	only the square bracket is still open; A has a surplus round bracket
+56	either	70	-	converse or equality are both relations between predicates; text does not decide
+57	either	55	-	example of a relation between predicates, both typings doubtful; text does not decide
+58	either	88	-	same symbol; only the way of writing differs
+59	either	90	-	same formula; only the way of writing the symbol differs
+60	either	92	-	same formula; only the way of writing the symbol differs

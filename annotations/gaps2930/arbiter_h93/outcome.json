@@ -1,0 +1,9 @@
+{
+ "rule_met": true,
+ "decided": 28,
+ "right": 27,
+ "wrong": {
+  "readers": 1,
+  "made": 0
+ }
+}
