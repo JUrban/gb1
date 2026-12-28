@@ -39,10 +39,12 @@ short ones (printed plain): first 29, `either` 11.  Certainty where the first re
 **Read with care.**  Where the argument decides at all, it sides with the collator: 63 to 1.  The collator
 typed its formulas with the page's text before it, the second reader typed blind from the rows; a reader of
 the argument will find that the formula of the one who used the argument fits the argument.  That is
-agreement with the collator's understanding, not a second witness of the ink.  It is in line with the third
-look at single letters (stage 10, from the ink: nine questions for the collator's letter, one for the second
-reader's), and it means that this stage can rank two readings but can hardly correct the first one.  No doubt
-mark is lifted by it.
+agreement with the collator's understanding, not a second witness of the ink.  Whether the collator's formula
+is the ink's at these places is not known: the third look at single letters went with the collator (nine
+questions to one), but on eight pages of 1929/30 with a key the first reader was right at 1 of 14 formulas on
+which the two readers differed, and the third, blind reading there sided with each of the two equally often.
+(An earlier version of this file said the reader's choices were "in line with" the letters stage and left the
+other two counts out; corrected 28 Dec 2026, notebook "H93 registered".)  No doubt mark is lifted by it.
 
 **Hidden controls (40).**  Formulas the collator and the second reader typed alike, shown beside a wrong one
 cut from real differences between the two readers.

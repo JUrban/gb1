@@ -38,11 +38,13 @@ PAIR = {"(": ")", "[": "]", "{": "}"}
 SPACING = {"\\,", "\\;", "\\!", "\\:", "\\>", "\\ ", "~", "\\quad", "\\qquad", "\\left", "\\right", "\\displaystyle", "\\textstyle", "\\scriptstyle", "\\scriptsize", "\\small",
            "\\footnotesize", "\\normalsize"}
 SAME = {"\\rightarrow": "\\to", "\\longrightarrow": "\\to", "\\Rightarrow": "\\to", "\\lor": "\\vee", "\\land": "\\&", "\\wedge": "\\&", "\\bar": "\\overline", "\\ne": "\\neq",
-        "\\le": "\\leq", "\\ge": "\\geq", "\\leqslant": "\\leq", "\\geqslant": "\\geq", "\\lnot": "\\neg", "\\sim": "\\neg", "\\varepsilon": "\\epsilon", "\\varphi": "\\phi",
+        "\\le": "\\leq", "\\ge": "\\geq", "\\leqslant": "\\leq", "\\geqslant": "\\geq", "\\lnot": "\\neg", "\\varepsilon": "\\epsilon", "\\varphi": "\\phi",
         "\\frak": "\\mathfrak", "\\mathfr": "\\mathfrak", "\\cal": "\\mathcal", "\\mathscr": "\\mathcal", "\\times": "\\cdot", "\\cdots": "\\ldots", "\\dots": "\\ldots",
         "\\lt": "<", "\\gt": ">", "\\mid": "|", "\\vert": "|", "\\lbrace": "\\{", "\\rbrace": "\\}"}
 
 
+# `\\sim` is not in SAME: the scorer takes it for a negation sign, but between two formulas it is "equivalent", and a
+# reader of the argument must see which was typed (found on the 1929/30 pages, 28 Dec 2026; the packet of H92 held none).
 def signs(text):
     """The signs of a typed formula in order, in one typing for every reader: a command, an escaped sign or one
     character; commands that only space the formula are left out, commands that the scorer takes for one sign are

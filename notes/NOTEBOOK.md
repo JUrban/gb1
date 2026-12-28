@@ -20253,7 +20253,8 @@ neither at 8 to 20 (0).
    agreement with the collator's understanding and no second witness of the ink.  It agrees with what the
    ink said where it was asked (stage 10: nine letter questions for the collator, one for the second
    reader), so it is probably mostly right; but this stage cannot tell "fits because he wrote it" from
-   "fits because the collator made it fit".
+   "fits because the collator made it fit".  *(Corrected the same day, see "H93 registered": two earlier
+   counts speak against "probably mostly right", and I had left them out.)*
 2. **So the stage ranks and hardly corrects.**  Had the reader counted, one formula of 127 would have
    changed.  A text-only arbiter after a collator who had the text is nearly idle.  To correct the collator
    the second opinion must come from the ink.
@@ -20341,3 +20342,78 @@ Tests: one new for the comparison in `formula_check`, one for `fprinted`, one fo
 `either`, as they should be).  The record stays as run.
 
 Counted after the rebuild: 119 places where two typed formulas differ (80 long, 39 short), 127 before (87, 40).  A second rebuild differs from the edition in 0 files.  Tests: 412 of 412.  Supplied files: 299 unchanged.
+
+## H93 registered: the argument as arbiter where the answer is known, 60 places of 1929/30 (28 Dec 2026, 11:41 UTC)
+
+*Why, and a correction to what I wrote under H92.*  H92 found that a reader of the argument takes the
+collator's formula at 63 of 64 places it decides, and I wrote that this "is probably mostly right".  Two
+earlier counts with a key or a third reading say otherwise, and I had not held them against it:
+on the eight keyed pages of H12 the first reader was right at 1 of 14 formulas on which the two readers
+differed (nine of them one page with two columns), and in the third reading of 1929/30 the third reader
+sided with the first and the second equally often (31 and 31 of 82).  So where two readers differ the
+printed formula may well be wrong more often than not, and a reader who finds it fits the argument has
+said little.  H92 could not tell which: no key reaches its places.  **Before the stage is used again it
+has to be tried where the answer is known.**  The sentence in H92's record is corrected with this entry.
+
+*Material, all in hand, no photograph and no new reading of ink.*  The third, blind reading of formulas
+on 241 transcribed rows of 1929/30 and its re-check by a reader of another model (26 Dec) left 65
+formulas of four or more signs that the first blind reader typed otherwise than the transcription
+(recomputed by `scripts/arbiter2930.py`: 45 where both blind readers typed the same, 15 where the second
+has the transcription's, 5 with three formulas).  The 45 were sorted then: at 15 the photograph has the
+readers' formula (I looked); 12 are unbalanced or garbled as the transcription types them; 12 another way
+of typing; 6 not decided.
+
+*Places asked (60 on 29 pages, none on a test page).*
+- `readers` 15: the transcription's formula against the two readers' formula; the ink has the readers'.
+  Here the candidate that comes from the typist of the surrounding text is the wrong one.
+- `made` 15: a formula that the transcription and both blind readers typed alike, against the same
+  formula with one real change: a letter for a letter or a sign of connection for another, drawn from
+  the 22 such changes that occur between the typings of this run.  Here the transcription's is right.
+- `garbled` 12, `typing` 12, `open` 6: as sorted on 26 Dec; no rule rests on them.
+Left out: the 5 with three formulas, and the 15 where the second reader has the transcription's.  I had
+meant those as the arm "the transcription is right"; looked at in the dry build, 11 of the 15 are a row
+with two formulas that the transcription types as one and the reader as two, which is no dispute about a
+sign.  The `made` places take that arm.
+
+*What the reader gets.*  One reader (Opus), text only: the 29 pages as the edition has them in German
+(the transcription's rows, and the rows it leaves out as the second pass typed them, marked as such), a
+few rows of the neighbouring pages, the asked formula taken out wherever its row is shown, and under each
+page the two candidates as A and B: order drawn so that in every group the transcription's is A as often
+as B, every formula of the packet typed out by one program.  It is not told that a transcription is
+involved.  Answers A, B, either, neither, with certainty and reason, as in H92.
+
+*Looked at before the round, as H92 taught* (these are pages of 1929/30 that I may read).  Three faults
+found and mended in dry builds: (1) the rows of a neighbouring page shown for context gave away the
+transcription's formula of a place of that page; (2) the uniform typing wrote the sign for "equivalent"
+as a negation sign, because the scorer takes the two for one (H92's packet held no such sign: counted);
+(3) made changes that put an arrow before a formula or dropped one between two were plain from the form:
+the made changes are now swaps only.  Checked by program: no command is used by two or more candidates of
+one side and none of the other in `readers`, `made`, `garbled` or `open` (in `typing` the typing is the
+difference); in `made` both candidates have the same number of signs; in `readers` the transcription's
+is the longer one at 5 and the shorter at 2; exactly one candidate has a bracket too many or too few at
+4 places of `readers` and 11 of `garbled`, none of `made`.  Two dry builds are byte for byte the same
+(pages.md sha256 dd418f13bce95289, TASK.md c577ee7ff716ee7b; 7,033 words).
+
+*Expectation.*  `made`: decides at 9 to 13, right at nine in ten of those.  `readers`: decides at 9 to
+13, right at eight in ten; takes the transcription's slip at 0 to 2.  `garbled`: the readers' at 10 or
+more.  `typing`: `either` at 6 to 10.  `open`: none.
+
+*Rule, fixed now.*  Over the 30 places of `readers` and `made`: the argument **can choose** if it
+decides at 15 or more, is right at 85 per cent or more of those, and is wrong at no more than 3 in either
+group.
+- Met: the stage stays in the loop for formulas as a chooser between two typings; its verdicts on the 45
+  places go into `notes/transcription_doubts.md` as a third witness beside the two readers and the
+  photograph (the transcription itself is never changed); and the next step on the 1927 notebook is to
+  spend a blind reading of the ink where H92's reader required a formula.
+- Not met: the stage is taken out of the loop for formulas, and this is reported with the counts.
+Either way nothing changes in any edition by this round.  Also reported, whatever it is: how often the
+transcription's formula is taken where it is the ink's (`made`) and where it is not (`readers`); and
+the result on the places where both candidates are balanced in their brackets.
+
+*Limits.*  The truth of `readers` is two blind readers and my own look at the photograph.  A made
+change is one swap, easier or harder than a real slip, I cannot say which.  The text around the places
+is an expert's transcription, cleaner than the machine text of 1927: what is measured is an upper bound
+for that notebook.  One reader, one model, 30 places.
+
+*Cost.*  One reader, text only, one sitting: about 65,000 tokens (H92: 60,000 for 82 places and 4,700
+words, 75,000 for 85 places and 8,500 words).
