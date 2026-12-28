@@ -109,10 +109,15 @@ def depth(sg):
     return out
 
 
+STRICT_START = False                                            # H100: a wrong candidate may not begin with an index or a prime unless the true one does
+
+
 def sound(decoy, truth):
     """A wrong candidate must be a formula, differ from the true one as the scorer counts, keep the braces of the
     typing closed and be no worse in its round and square brackets than the true one is."""
     if not decoy or not norm(show(decoy)) or norm(show(decoy)) == norm(show(truth)):
+        return False
+    if STRICT_START and decoy[0] in ("_", "^", "'") and truth[0] != decoy[0]:
         return False
     bare = lambda sg: sum(x in LETTER_COMMANDS for x in sg)       # a letter command whose letter is not a single letter (\mathfrak{ab}) or is missing
     if bare(decoy) > bare(truth) or (decoy[-1] in NEEDS and truth[-1] not in NEEDS):
@@ -153,16 +158,16 @@ def differences(a, b):
     return [(c, tuple(x), tuple(y)) for c, x, y in out]
 
 
-def pools(pairs):
+def pools(pairs, shortest=2):
     """From the real pairs of readings: `near`, the changes of up to three signs on each side (both directions),
-    and `ends`, the runs of two to six signs that one reading has more than the other at its left or right end."""
+    and `ends`, the runs of two (shortest) to six signs that one reading has more than the other at its left or right end."""
     near, ends = [], []
     for a, b in pairs:
         for x, y in ((a, b), (b, a)):
             for ctx, src, dst in differences(x, y):
                 if len(src) <= 3 and len(dst) <= 3 and all(depth(r)["{"] == (0, False) and "\\\\" not in r for r in (src, dst)):   # (a line break is typing, not ink)
                     near.append((ctx, src, dst))
-            if 2 <= len(y) - len(x) <= 6 and len(x) >= 1:
+            if shortest <= len(y) - len(x) <= 6 and len(x) >= 1:
                 if y[:len(x)] == x:
                     ends.append(("right", tuple(y[len(x):])))
                 elif y[len(y) - len(x):] == x:
@@ -189,12 +194,13 @@ def near_decoy(truth, near, rng, tries=200):
     return None
 
 
-def ends_decoy(truth, ends, rng, tries=200):
-    """The true formula with a run at one end more (a run that a real reading had more at that end) or less."""
+def ends_decoy(truth, ends, rng, tries=200, longer=None, shortest=2):
+    """The true formula with a run at one end more (a run that a real reading had more at that end) or less;
+    longer: True for more, False for less, None for either at random."""
     for _ in range(tries):
-        if rng.random() < 0.5 and len(truth) >= 4:
-            k = rng.randint(2, max(2, min(6, len(truth) // 2))); d = list(truth[:-k]) if rng.random() < 0.5 else list(truth[k:])
-        elif ends:
+        if (rng.random() < 0.5 if longer is None else not longer) and len(truth) >= 4:
+            k = rng.randint(shortest, max(2, min(6, len(truth) // 2))); d = list(truth[:-k]) if rng.random() < 0.5 else list(truth[k:])
+        elif ends and longer is not False:
             side, run = rng.choice(ends); d = list(truth) + list(run) if side == "right" else list(run) + list(truth)
         else:
             continue
@@ -258,7 +264,7 @@ def asked_places(lists, kinds=None):
     return out
 
 
-def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
+def control_places(lists, pages, asked, quota, rng, per_page=2, only=None, groups=None):
     """Hidden controls on the pages of the packet.  quota: {kind: how many}.  A control stands at a formula that the
     collator typed with certainty 80 or more and the second reader typed alike, in a row without a place asked,
     a mark, struck text or an unread outline, and not next to another control's row."""
@@ -267,7 +273,9 @@ def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
     for n, L in lists.items():                                   # the pairs a third look settled are real pairs too
         pairs += [(signs(C.first_reading(t)), signs(t["second"]["text"])) for t in L["tokens"]      # (settled since H94 also without a third look)
                   if formula_token(t) and C.settled(t) and (t.get("second") or {}).get("text")]
-    near, ends = pools(pairs)
+    near, ends = pools(pairs, shortest=1 if quota.get("balance_ends") else 2)   # H100: where the work is about ends, a single sign more counts
+    global STRICT_START
+    STRICT_START = bool(quota.get("balance_ends")); runs_used = set()
     taken = {(x["pname"], x["pg"], x["row"]) for x in asked}; cand, third = [], []
     for n in pages:
         T = lists[n]["tokens"]; rows = collections.defaultdict(list)
@@ -288,6 +296,7 @@ def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
     rng.shuffle(cand); rng.shuffle(third)
     kinds = [k for k in ("near", "ends", "other", "neither", "style") for _ in range(quota.get(k, 0))]; rng.shuffle(kinds)
     to_german = drawn(quota.get("style", 0), rng)                # as many controls whose true letter is Latin as German
+    to_longer = drawn(quota.get("ends", 0), rng) if quota.get("balance_ends") else []   # as many wrong candidates with a run more as with a run less (H100)
     # as large a share of short formulas (one to three signs) among the controls as among the places asked; only a
     # change of signs can be put into a short formula
     n_short = round(sum(x["sub"] == "short" for x in asked) / max(1, len(asked)) * (len(kinds) + quota.get("third", 0)))
@@ -309,7 +318,13 @@ def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
                 d = d2 if d2 is not None and sound(d2, truth) else d
             return d
         if kind == "ends":
-            return ends_decoy(truth, ends, rng)
+            if not quota.get("balance_ends"):
+                return ends_decoy(truth, ends, rng)
+            fresh = sorted(set(ends) - runs_used) or ends           # a real run is added to one control only, while there are others
+            d = ends_decoy(truth, fresh, rng, longer=to_longer[-1] if to_longer else None, shortest=1)
+            if d is not None and len(d) > len(truth):
+                runs_used.update(e for e in fresh if (list(truth) + list(e[1]) if e[0] == "right" else list(e[1]) + list(truth)) == d)
+            return d
         if kind == "other":
             return other_decoy(truth, page_formulas(n, i), rng)
         if kind == "style":
@@ -324,6 +339,8 @@ def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
                 continue
             if only and c not in only:                           # with photographs: only formulas whose row the page picture places
                 continue
+            if groups and n not in groups[kth % len(groups)]:    # the sittings in turn, so that each has its share of the controls
+                continue
             if kind == "neither":
                 a = near_decoy(truth, near, rng); b = other_decoy(truth, page_formulas(n, i), rng) or ends_decoy(truth, ends, rng) or near_decoy(truth, near, rng)
                 if a is None or b is None or norm(show(a)) == norm(show(b)):
@@ -335,6 +352,8 @@ def control_places(lists, pages, asked, quota, rng, per_page=2, only=None):
                     continue
                 if kind == "style":
                     to_german.pop()
+                if kind == "ends" and to_longer:
+                    to_longer.pop()
                 pair, key = [truth, d], None
             flip = flips.pop()
             if flip:
@@ -479,6 +498,11 @@ says nothing.  For every place you have photographs of the manuscript.  **Say wh
    typings agree, and the alphabet of every letter (a German capital typed as a Latin one is another formula).
    If the ink has your candidate but for one sign, the answer is `neither`, with the formula you see.
 
+Where one typing only has more at an end than the other, the question is whether that ink is there, next to
+the formula on the row, and reads as typed.  Whether the writer meant it as part of the same formula or as the
+next one is not asked: if the ink is there and reads so, the longer typing is the one the ink has; if there is
+no such ink at that end (or it belongs to another row, or is a word), the shorter one.
+
 The rule: the mathematics tells you what to look for and may choose between readings that the ink allows.  It
 may not put on the page what the ink does not show.  An answer `A` or `B` means: I saw it.
 
@@ -551,8 +575,15 @@ def cmd_packet(a):
         pair = [show(signs(x["first"])), show(signs(x["second"]))]
         assert norm(pair[0]) == norm(x["first"]) and norm(pair[1]) == norm(x["second"]), "typing a candidate out changed its signs"
         x["A"], x["B"] = pair[::-1] if flip else pair; x["first_is"] = "B" if flip else "A"
-    quota = dict(near=a.near, ends=a.ends, other=a.other, neither=a.neither, third=a.third, style=a.style)
-    ctl, unmet, pool = control_places(lists, pages, asked, quota, rng, only=only)
+    quota = dict(near=a.near, ends=a.ends, other=a.other, neither=a.neither, third=a.third, style=a.style, **(dict(balance_ends=1) if a.balance_ends else {}))
+    groups = None
+    if a.even_controls and a.sittings > 1:                       # H100: the sittings are fixed first, by the places asked, and the controls dealt out to them in turn
+        per0 = collections.Counter(x["pname"] for x in asked); groups, tot = [[]], 0
+        for n in pages:
+            if len(groups) < a.sittings and tot >= len(asked) * len(groups) / a.sittings:
+                groups.append([])
+            groups[-1].append(n); tot += per0[n]
+    ctl, unmet, pool = control_places(lists, pages, asked, quota, rng, only=only, groups=groups)
     places = sorted(asked + ctl, key=lambda x: (x["page"], x["i"]))
     for k, x in enumerate(places, 1):
         x["id"] = k
@@ -571,6 +602,7 @@ def cmd_packet(a):
         if len(sit) < a.sittings and tot >= len(places) * len(sit) / a.sittings:
             sit.append([])
         sit[-1].append(n); tot += per[n]
+    sit = groups or sit
     os.makedirs(a.dest, exist_ok=False); folders = {}
     for name in a.readers.split(","):
         for k, group in enumerate(sit, 1):
@@ -591,6 +623,10 @@ def cmd_packet(a):
     sub = collections.Counter(x["sub"] for x in places)
     print(f"places: {len(places)}: asked {len(asked)} ({sub['long']} of four or more signs, {sub['short']} shorter) on {len(pages)} pages; hidden controls {len(C)}: "
           + ", ".join(f"{k} {sub[k]}" for k in ("near", "ends", "other", "neither", "third", "style")) + f"; not found: {unmet}; on pages inside held-back blocks: {sum(x['page'] in MK.HELD for x in C)}")
+    en = [x for x in ctl if x["sub"] == "ends"]
+    if en:
+        more = sum(len(signs(x["B"] if x["truth"] == "A" else x["A"])) > len(signs(x["A"] if x["truth"] == "A" else x["B"])) for x in en)
+        print(f"controls with a changed end: the wrong candidate has a run more at {more}, a run less at {len(en) - more}")
     if a.ink:
         tl = collections.Counter((x["kind"], x["ink"]["tiles"]) for x in places)
         print(f"pictures: {sum(len(x['files']) for x in places)}; megapixels: asked {mp['asked']:.1f}, controls {mp['control']:.1f}, all {mp['all']:.1f}; tiles a place: "
@@ -692,6 +728,8 @@ def judge(dest):
             mine = set(folders[fo].get("places") or []); syn = [x for x in places if x["id"] in mine and x["kind"] == "control" and x["sub"] in ("near", "ends", "other", "style")]
             dec = [x for x in syn if get(n, x)["answer"] in ("A", "B")]
             w.update(made_controls=len(syn), made_decided=len(dec), made_right=sum(get(n, x)["answer"] == x["truth"] for x in dec))
+            nei = [x for x in places if x["id"] in mine and x["kind"] == "control" and x["sub"] == "neither"]
+            w.update(neither_controls=len(nei), neither_chose_one=sum(get(n, x)["answer"] in ("A", "B") for x in nei), places=sorted(mine))
     return places, ans, readers, score
 
 
@@ -699,6 +737,36 @@ def counts(v, a):
     """The reader counts if it chose at enough of the made controls, chose the true formula at nearly all of those,
     and did not take one of two wrong formulas too often."""
     return v["made_decided"] >= a.min_decided and v["made_right"] >= a.share * v["made_decided"] and v["neither_chose_one"] <= a.max_forced
+
+
+def ends_rule(rows, places, answers, limit=2):
+    """Where the two typings differ in where the formula ends, a reader can err in two directions: take a run that is
+    not there, or leave one off that is.  The controls with a changed end measure each by itself: if the reader chose
+    the longer wrong candidate at `limit` or more of them, none of its choices of a longer typing is acted on, and
+    likewise for the shorter (H100).  answers: {place id: 'A', 'B', …} of one reader.
+    -> ({'longer': wrong choices, 'shorter': …, 'longer_controls': n, 'shorter_controls': n}, rows held back)."""
+    ln = lambda x, k: len(signs(x[k]))
+    st = dict(longer=0, shorter=0, longer_controls=0, shorter_controls=0)
+    for x in places:
+        if x["kind"] == "control" and x["sub"] == "ends":
+            wrong = "B" if x["truth"] == "A" else "A"; d = "longer" if ln(x, wrong) > ln(x, x["truth"]) else "shorter"
+            st[d + "_controls"] += 1; st[d] += answers.get(x["id"]) == wrong
+    by_id = {x["id"]: x for x in places}; held = []
+    for r in rows:
+        x = by_id[r["id"]]; a = answers.get(r["id"])
+        if a in ("A", "B") and ln(x, "A") != ln(x, "B"):
+            d = "longer" if ln(x, a) > ln(x, "B" if a == "A" else "A") else "shorter"
+            if st[d] >= limit:
+                held.append((r, d))
+    return st, held
+
+
+def sitting_counts(w, a):
+    """A sitting counts by itself (H100, after H99: one sitting of a reader was cautious and one was not): it chose at
+    half or more of its controls with a true candidate, and of all its controls it answered at most `per_sitting`
+    wrongly (a wrong candidate chosen, or one of two wrong ones taken)."""
+    wrong = (w["made_decided"] - w["made_right"]) + w["neither_chose_one"]
+    return 2 * w["made_decided"] >= w["made_controls"] and wrong <= a.per_sitting
 
 
 def decide(row, counting, ink=False, min_cert=80):
@@ -766,6 +834,11 @@ def cmd_score(a):
         for fo, w in v["sittings"].items():
             print(f"    {fo}: answers {w['answers']} of {w['of']}; made controls: chose at {w['made_decided']} of {w['made_controls']}, the true formula at {w['made_right']}")
     counting = [n for n in readers if counts(score["readers"][n], a)]
+    if a.per_sitting is not None:                                # H100: the gate is on each sitting; a reader counts with any sitting that does
+        for n in readers:
+            for fo, w in score["readers"][n]["sittings"].items():
+                w["counts"] = sitting_counts(w, a)
+        counting = [n for n in readers if any(w["counts"] for w in score["readers"][n]["sittings"].values())]
     ink = bool(json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")).get("ink"))
     for n in readers if ink else []:                             # the alphabet controls, by the true letter's alphabet
         st = [x for x in places if x["kind"] == "control" and x["sub"] == "style"]; g = lambda x: ans[n].get(x["id"], {}).get("answer")
@@ -779,10 +852,31 @@ def cmd_score(a):
     tally = collections.Counter()
     for row in score["asked"]:
         row["decision"], row["why"] = decide(row, counting, ink=ink, min_cert=a.min_cert)
+    if a.per_sitting is not None:                                # each sitting gated by itself: the places of one that fails stay as they were
+        failed = set()
+        for n in counting:
+            for fo, w in score["readers"][n]["sittings"].items():
+                print(f"    {fo}: controls with a true candidate: chose at {w['made_decided']} of {w['made_controls']}, the true one at {w['made_right']}; both wrong: took one at "
+                      f"{w['neither_chose_one']} of {w['neither_controls']}; the sitting {'counts' if w['counts'] else 'does NOT count'}")
+                if not w["counts"]:
+                    failed |= set(w["places"])
+        for row in score["asked"]:
+            if row["id"] in failed:
+                row["decision"], row["why"] = "as it was", "the sitting that had this place did not pass its controls"
+    if a.ends_rule is not None:                                  # the two directions of an end, each measured by its own controls
+        for n in counting:
+            st, held = ends_rule(score["asked"], places, {k: v["answer"] for k, v in ans[n].items()}, a.ends_rule)
+            score["readers"][n]["ends_rule"] = st
+            print(f"    {n}: controls with a changed end: took a run that is not there at {st['longer']} of {st['longer_controls']}, left one off that is there at {st['shorter']} of {st['shorter_controls']}; "
+                  f"choices not acted on for that: {len(held)}")
+            for row, d in held:
+                if row["decision"] != "as it was":
+                    row["decision"], row["why"] = "as it was", f"the reader chose the {d} typing, and at the controls it chose a wrong {d} one too often"
     if ink:
         name, met, why_not = name_rule(score["asked"], score["readers"], counting)
         score["name_rule"] = dict(places=len(name), met=met, why_not=why_not)
-        print(f"places that differ in the alphabet of one name: {len(name)}; the rule for a name is {'met' if met else 'not met: ' + why_not}")
+        if name:
+            print(f"places that differ in the alphabet of one name: {len(name)}; the rule for a name is {'met' if met else 'not met: ' + why_not}")
         for row in name if not met else []:
             row["decision"], row["why"] = "as it was", "one name on several rows: " + why_not
     for row in score["asked"]:
@@ -937,10 +1031,15 @@ def main():
         p.add_argument(f"--{k}", type=int, default=v)
     p.add_argument("--ink", type=float, default=0, help="with photographs of every place, enlarged so many times (1.5)")
     p.add_argument("--kinds", help="ask only long places whose typings differ in these ways, comma-separated: signs, style, ends, ends and style")
+    p.add_argument("--balance-ends", action="store_true", help="of the controls with a changed end, as many with a run more as with a run less (H100)")
+    p.add_argument("--even-controls", action="store_true", help="divide the pages between the sittings by the places asked and deal the controls out to the sittings in turn (H100)")
     p.set_defaults(f=cmd_packet)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--controls", action="store_true"); p.add_argument("--min-decided", type=int, default=15)
     p.add_argument("--share", type=float, default=0.9); p.add_argument("--max-forced", type=int, default=2)
-    p.add_argument("--min-cert", type=int, default=80, help="with the ink: the certainty from which an answer A or B is acted on"); p.set_defaults(f=cmd_score)
+    p.add_argument("--min-cert", type=int, default=80, help="with the ink: the certainty from which an answer A or B is acted on")
+    p.add_argument("--per-sitting", type=int, default=None, help="gate each sitting by itself: how many of its controls it may answer wrongly (H100)")
+    p.add_argument("--ends-rule", type=int, default=None, help="from so many wrong choices of a longer (shorter) candidate at the end controls, no choice of a longer (shorter) typing is acted on (H100)")
+    p.set_defaults(f=cmd_score)
     p = sub.add_parser("check"); p.add_argument("dest"); p.set_defaults(f=cmd_check)
     p = sub.add_parser("apply"); p.add_argument("outcome"); p.add_argument("lists", nargs="+"); p.add_argument("--by", default=BY); p.set_defaults(f=cmd_apply)
     p = sub.add_parser("publish"); p.add_argument("dest"); p.add_argument("out"); p.add_argument("--applied", action="store_true"); p.set_defaults(f=cmd_publish)

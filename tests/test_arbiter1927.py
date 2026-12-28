@@ -220,3 +220,27 @@ def test_one_name_on_several_rows_is_one_decision():
     assert not AR.name_rule(six, dict(opus=dict(style=[4, 4, 2], style_true_german=[2, 2], style_true_latin=[2, 0])), ["opus"])[1]   # the alphabet controls failed
     assert not AR.name_rule(six, dict(opus=dict(style=[4, 3, 3], style_true_german=[2, 0], style_true_latin=[2, 3])), ["opus"])[1]   # never right in one direction
     assert AR.name_rule(six, good, []) == (six, False, "no reader counts") and AR.name_rule([sign], good, ["opus"])[0] == []
+
+
+def test_each_sitting_gated_by_itself_and_end_controls_in_both_directions():
+    class a: per_sitting = 1
+    w = dict(made_controls=8, made_decided=7, made_right=7, neither_controls=2, neither_chose_one=1)
+    assert AR.sitting_counts(w, a)                                                                        # one of its controls wrong
+    assert not AR.sitting_counts(dict(w, made_right=6), a)                                                # two
+    assert not AR.sitting_counts(dict(w, made_decided=3, made_right=3, neither_chose_one=0), a)           # chose at fewer than half
+    truth = AR.signs("$P(x) \\to Q(x) \\& R(x)$"); rng = random.Random(3); runs = [("right", ("\\vee", "S"))]
+    for _ in range(20):
+        assert len(AR.ends_decoy(truth, runs, rng, longer=True)) > len(truth) > len(AR.ends_decoy(truth, runs, rng, longer=False))
+    assert AR.ends_decoy(truth, [], rng, longer=True) is None                                             # no real run to add: no such control
+
+
+def test_the_two_directions_of_an_end_are_measured_apart():
+    ctl = lambda i, truth, A, B: dict(id=i, kind="control", sub="ends", truth=truth, A=A, B=B)
+    places = [ctl(1, "A", "$P(x)$", "$P(x) \\to Q$"), ctl(2, "B", "$P(x) \\to Q$", "$P(x)$"), ctl(3, "A", "$P(x) \\to Q$", "$P(x)$"),
+              dict(id=4, kind="asked", A="$R(a)$", B="$R(a) \\vee S$"), dict(id=5, kind="asked", A="$R(a) \\vee S$", B="$R(a)$"), dict(id=6, kind="asked", A="$R(a)$", B="$R(b)$")]
+    rows = [dict(id=4), dict(id=5), dict(id=6)]
+    st, held = AR.ends_rule(rows, places, {1: "B", 2: "A", 3: "A", 4: "B", 5: "B", 6: "A"})
+    assert st == dict(longer=2, shorter=0, longer_controls=2, shorter_controls=1)                         # twice it took a run that is not there
+    assert [(r["id"], d) for r, d in held] == [(4, "longer")]                                             # its choice of a longer typing is not acted on; of a shorter one it is
+    st, held = AR.ends_rule(rows, places, {1: "A", 2: "A", 3: "B", 4: "B", 5: "B", 6: "A"})
+    assert st["longer"] == 1 and st["shorter"] == 1 and held == []                                        # once each way: under the limit

@@ -21424,3 +21424,71 @@ they expect at most three repairs in the first 25 reviews and more damage than r
 automatic change.  Nothing is asked of me and none of their code was run.  It bears on H99 in one point:
 the control at page 89 row 24, where two blind readers agree and a reader with the page before it sees
 another letter, is a case of the same question for formulas, found by a reader and not by a search.
+
+## H100 registered: where does the formula end?  The 28 long places that differ only at an end, before the reader with the argument and the photograph (28 Dec 2026, 22:54 UTC)
+
+*What is asked.*  The long formulas of the 1927 notebook that the two readers typed differently and
+nothing has settled, where the typings differ in where the formula ends (26) or in that and the alphabet
+(2): 28 places on 18 pages, 9 on pages inside held-back blocks.  By count (no place seen): the first
+reading is the longer one at 13, the second at 15; the longer has two or three signs more at 16, four to
+nine at 3, ten or more at 9; at one end only at 18 (right 10, left 8), at both ends or inside at 10.
+The stage is H99's (8i), with what H99 taught:
+* the brief has a fifth step (check the chosen candidate against the ink sign by sign, alphabets included;
+  one sign off is `neither`) and a paragraph on ends: the question is whether the ink of the extra run is
+  there next to the formula and reads as typed, not whether the writer meant one formula or two;
+* **each sitting is gated by itself**; the pages are divided by the places asked (15 and 13) and the
+  controls dealt out to the sittings in turn (10 and 10);
+* the controls are mostly of the work's kind: 10 with a changed end, **5 where the wrong candidate has a
+  run more and 5 where it has a run less**, so that taking ink that is not there and leaving off ink that
+  is are measured apart; 3 with one or two real changes, 1 other formula of the page, 2 with one letter in
+  the other alphabet (one each way), 4 where both are wrong.  A real run is added to one control only (the
+  first build put the same run on three controls: a tell), single signs at an end count as runs here
+  (8 of the 28 places differ by one sign), and a wrong candidate may not begin with a bare index.
+
+*Looked at before the round:* the 17 controls on pages outside held-back blocks, as typed.  Left as
+they are and noted: a stray opening brace tells the candidates apart at 4 of the 20 controls (and at 4 of
+the 28 places asked); where a control has a true candidate the one with the brace is the wrong one, so a
+reader who distrusts braces gets those right for a poor reason.
+
+*Packet.*  `arbiter.py packet LISTS DEST --seed 100 --sittings 2 --near 3 --ends 10 --other 1 --neither 4
+--third 0 --style 2 --balance-ends --even-controls --ink 1.5 --kinds "ends,ends and style"` on the lists
+of the edition as published after H99 (a rebuild gives 0 files differing).  48 places, 57 pictures, 73.1
+megapixels, 7,763 words; sittings of 11 pages with 25 places and 7 pages with 23.  Two builds are byte
+for byte the same.  One Opus reader a sitting, one after the other; both prompts the same, with the two
+sentences the second sitting of H99 got.
+
+*Rule, fixed now.*
+1. A sitting counts if it chose at half or more of its controls with a true candidate and answered at
+   most one of its ten controls wrongly (a wrong candidate chosen, or one of two wrong ones taken).  The
+   places of a sitting that does not count stay as they were.
+2. In a sitting that counts: first reading found in the ink with certainty 80 or more, the mark comes
+   off; second reading found so, it is printed, as doubtful; everything else stays (as H99).
+3. The two directions, over both sittings: if the reader chose the longer wrong candidate at 2 or more
+   of the 5 controls where a run was added, no choice of a longer typing is acted on; if it chose the
+   shorter wrong one at 2 or more of the 5 where a run was cut, no choice of a shorter typing.
+4. Evaluator, sums over the held-back blocks: no formula that agreed with the draft sign for sign may be
+   lost (`arbiter.py check`); if one is, nothing is applied.  `keyed.py` reported.
+5. I see controls row by row only on pages outside held-back blocks (17 of the 20); no asked place,
+   candidate, picture or answer: counts only.
+
+*Expectation.*  Controls: the true one at 14 to 16 of the 16 that have one, `neither` at 3 or 4 of 4;
+both sittings count.  Asked: whether ink stands at an end is easier to see than which sign it is, so
+fewer `either` than in H99: first 11 to 17, second 6 to 12, `either` 2 to 6, `neither` 0 to 3.  I expect
+the longer typing chosen at 60 % or more of the places decided (a reader more often leaves ink off than
+invents it), and so the second reading more often than in H99, since it is the longer one at 15 of 28.
+Marks off 8 to 14.  If the shorter typing wins most places, one reader has been running formulas into
+their neighbours, and the comparison of two typings should try the shorter one first.
+
+*What it cannot show.*  As H99: no key (the draft pairs with one long place of this kind), a reader of
+the first reader's make, both typings seen.  New here: where a longer second reading is printed, the ink
+of its extra run may already stand in the text as the next word or formula of the first reading; the
+comparison joins such pieces only where the signs are the same.  The printed formula is marked as
+doubtful and the page's table shows both; a count of such doubles needs a look at the rows, which a reader
+of the pages can make and I cannot on held-back pages.
+
+*Cost, stated before.*  About 275,000 tokens: 73.1 megapixels at the 3,750 a megapixel that H99 cost with
+the readers' own cuttings, and the pages' text.
+*Code.*  `arbiter.py`: `--balance-ends`, `--even-controls`, `score --per-sitting 1 --ends-rule 2`
+(`sitting_counts`, `ends_rule`), the control builder's runs of one sign, no run twice, no bare index at
+the front; all of it off unless asked for, and H99's stored decisions come out the same with today's
+code.  Tests 443 of 443.
