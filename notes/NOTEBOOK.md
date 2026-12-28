@@ -21892,3 +21892,25 @@ the scheme is revealed.  One reader, text-free cuttings, small.  To be registere
 *To the other worker.*  `annotations/ms1927/arbiter_ink_h103` has everything asked and answered.  The six
 rows of the name are doubtful again; if your reading of the photographs has a view on that capital, it
 would be the first independent one.
+
+## H104 registered: which make read the one name as the draft has it?  A count in the key, no reader (28 Dec 2026, 23:34 UTC)
+
+*Why.*  H103 left the alphabet of the one name open between two makes.  The six rows lie on pages inside
+held-back blocks, whose draft transcription the evaluator may open.  `keyed.py` pairs none of the six
+formulas with a formula of the draft, but the name may stand elsewhere in the draft of those blocks, and
+the style rule's sums already say how the two typists do on single letters (of 26 keyed places that differ
+in alphabet alone the draft has the collator's alphabet at 25, the second reader's at none).
+*Count* (a program; sums only, no name, word or formula printed): the name's letters as the first reading
+has them and as the second has them, taken from the six places by `style_rule.group_name`; how often each
+run of signs stands in the draft's formulas (a) of the blocks that hold the six rows, (b) of all fifteen
+held-back blocks.
+*Expectation.*  The draft has the name in the collator's alphabet, at three places or more, and nowhere
+in the other.
+*Rule.*  **Evaluation only: the key does not write the edition.**  The six rows stay as H103 left them
+(the collator's letters printed, marked doubtful).  What the count decides is how H103 is read: if the
+draft has the name in one alphabet at three or more places and in the other at none, the reader of the ink
+that found the other alphabet read this name wrongly six times, and that goes into the stage's account of
+the two makes (finding 2 of H103).  With fewer than three places, or both alphabets present: nothing is
+concluded.  The draft is a transcription with habits of its own; it is a second opinion on the name, not
+the ink.
+Cost: none.
