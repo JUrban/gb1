@@ -53,3 +53,39 @@ failures. An unavailable image or invalid reply abstains on both sides.
   question format before interpreting a poor manuscript result.
 
 Only aggregates and code leave the host. No proposed edition change.
+
+## Preflight before inference
+
+The local photographs reproduced both [106](../106-transfer/README.md)
+and [107](../107-same/README.md) byte for byte. The [108](../108-strokes/README.md)
+parts calculation, which verifies the earlier stroke results, matched too.
+As a diagnostic report closing-sign decisions on the six cases followed
+by a dot or comma and a y separately from the other eleven negatives.
+
+[Preparation](prepare109.py) reads only centres and photos for the
+manuscript images. The [reader](read109.py) takes an anonymous packet.
+The server counted 246 prompt tokens at native scale and 654 at four
+times that scale, for each of the 101 images. All 202 requests fit.
+SHA-256 hashes for this run follow.
+
+```
+9bc2a125724f3543b37a9e91a37dc140956024d4fcac86482193592396df16ea  packet.json
+29faa0d3f24205fbe2cedd3246b5fff25afa9909ee85961fd107c016ab518d7c  plan.json
+838c56560babdb04456f0951fac579dcd4acf3df77c6dcd744991f1a11a405a4  sizes.json
+```
+
+In this directory with the [local server](../44-local-qwen/README.md)
+and the photographs available, set RUN to a new private directory
+outside the checkout. Preserve the files between steps.
+
+```bash
+set -eo pipefail
+umask 077
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=0
+python -B -m unittest -q test_reader109
+python -B prepare109.py "$RUN"
+python -B read109.py "$RUN" plan
+python -B read109.py "$RUN" read > "$RUN/read.log"
+python -B read109.py "$RUN" replay > "$RUN/replay.log"
+cmp "$RUN/read.log" "$RUN/replay.log"
+```
