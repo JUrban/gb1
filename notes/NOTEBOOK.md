@@ -21914,3 +21914,47 @@ the two makes (finding 2 of H103).  With fewer than three places, or both alphab
 concluded.  The draft is a transcription with habits of its own; it is a second opinion on the name, not
 the ink.
 Cost: none.
+
+## H104 result: the draft does not have the name at all; but elsewhere in the notebook both typists have it in Latin letters, and the collator has it in German only on that one page (28 Dec 2026, 23:37 UTC)
+
+No reader.  Scripts and sums: `annotations/ms1927/arbiter_ink_h103/name_h104/`.
+
+*The registered count.*  The six rows hold one name of three letters, on one page, in one held-back block.
+In the draft's formulas the name stands 0 times as the first reading has it and 0 times as the second has
+it, in the block of the rows (4 formulas of the draft) and in all fifteen blocks (160 formulas).
+**Expectation not met; by the rule nothing is concluded from the key.**  An extra look, not registered:
+the name's letters stand in no formula of the draft in any alphabet and nowhere as a word (1,812 words).
+The draft has not typed these rows.
+
+*What I counted next, not registered* (`name_elsewhere.py`, the lists of both typists, sums only): how the
+same name is typed on the other pages of the notebook.
+
+| | formulas with the name | collator: German | collator: Latin | second reader: German | second reader: Latin |
+|---|---|---|---|---|---|
+| the page of the six rows | 7 | 6 | 1 | 0 | 7 |
+| the other pages (3) | 9 | 0 | 9 | 0 | 9 |
+
+**The collator typed the name in German letters at 6 formulas of one page and in Latin letters at the 10
+others, one of them on that page; the second reader typed it in Latin letters at all 16.**
+
+*Reading.*  This turns my prior round.  Before the count I held that the collator's alphabet was the safer
+one (25 of 26 keyed single letters) and that Sonnet's six contradictions were the weaker reading.  The
+usage of the name says the opposite for this name: the German typing is the outlier, confined to one page
+of one sitting of the collator, and the first reader of the ink (H99), of the collator's make, found that
+outlier in the photograph six times at 85 to 92.  Either the writer wrote the name in another script on
+that one page, which the argument could tell, or one make typed and then confirmed its own slip.  I do not
+know which, and neither count is the ink.  What is certain: **H99's "printed plain" on these rows was
+wrong as a decision, whatever the letter is**, and H103 caught it.
+*Nothing changes in the edition by this entry*: the rows are printed with the collator's letters and the
+doubt mark, the second reading listed.  A rule "one name, one alphabet through the notebook" would print
+the Latin form; I do not adopt it from one name, and context may rank two readings but both makes claim to
+have seen their own in the ink.
+*What would decide.*  The shape of the letters, asked without any typed candidate in front of the reader:
+cuttings of the formulas that hold the name, the six disputed among the ten on which both typists agree,
+shuffled, with formulas that hold capitals both typed in German letters as the contrast; the reader sorts
+by script.  No typing of either make is shown, so neither make has its own to recognise.  That is the
+other worker's grouping design (note 125).  Next, registered by itself.
+
+*For the stage's rules* (added to H103's list): 6. Before a round, count how each name of several letters
+is typed through the notebook; a formula that departs from the notebook's usage is flagged as such in the
+round's record, so that agreement of a reader with its own make's outlier is seen for what it is.

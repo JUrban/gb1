@@ -21,6 +21,7 @@ first reading as doubtful with the second listed.  The round adds no decision.
 | `sonnet_1/`, `sonnet_2/`, `TASK.md` | the text the reader had and its answers as handed in; the 64 pictures stay on the host |
 | `outcome.json` | this reader's answers under the rule of H99 and H100, for the record; not applied |
 | `PROVENANCE.json` | model, cost, chain, hashes |
+| `name_h104/` | two counts with no reader made afterwards (H104): the name in the draft, and the name on the other pages of the notebook |
 
 **Hidden controls.**  By the program 19 of 20: the true formula at 16 of 16 (three real changes 6 of 6, a
 run added at an end refused 3 of 3, a run cut off restored 3 of 3, another formula 2 of 2, alphabet 2 of
@@ -57,6 +58,12 @@ This reader's certainty: median 92 where it confirms, 75 where it contradicts (7
   letters do not test it.  H99's "printed plain" on those six rows was more than one reader's eye could
   carry; the rows are doubtful again.  The question needs another instrument: cuttings of the letter
   grouped by shape before any letter is named (the other worker's advice in note 125), or a human reader.
+* **Counted afterwards with no reader** (H104, `name_h104/`): the notebook's draft has not typed these
+  rows, so no key speaks.  But the same name stands in 10 other formulas of the notebook, one of them on
+  the same page, and there both typists have it in Latin letters; the collator's German typing is confined
+  to these six rows of one page.  So the German reading that H99 printed plain is the outlier in the
+  notebook's own usage, and the first reader of the ink, of the collator's make, had confirmed it six
+  times.  Which letter the ink has is still open; a round that shows no typing of either make is next.
 * All seven contradictions go from the first reading to the second, none the other way.  Six of the seven
   are one name, so these are two decisions, too few to call a habit of the make; it is listed so that a
   later round can count it.

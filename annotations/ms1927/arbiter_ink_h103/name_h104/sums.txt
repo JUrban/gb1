@@ -1,0 +1,40 @@
+# name_in_key.py PLAN (the plan of the fifteen held-back blocks; on the host)
+rows of a name typed as one command: 6 | on pages: 1 | different names (first, second): 1 | letters in the name: [3] | rows a name: [6]
+  a name on 6 rows: German letters in the first reading's 3 of 3, in the second's 0 of 3
+blocks 15
+blocks that hold the rows 1
+formulas of the draft 160
+the name as the first reading has it, all blocks 0
+the name as the first reading has it, blocks of the rows 0
+the name as the second reading has it, all blocks 0
+the name as the second reading has it, blocks of the rows 0
+extra: formulas of the draft in the blocks of the rows 4
+extra: formulas that hold the name's letters in a row, in any alphabet or mix, all blocks 0
+extra: formulas that hold the name's letters in a row, in any alphabet or mix, blocks of the rows 0
+extra: the name as a word whatever the case, all blocks 0
+extra: the name as a word whatever the case, blocks of the rows 0
+extra: the name as a word, all blocks 0
+extra: the name as a word, blocks of the rows 0
+extra: words of the draft 1812
+
+# name_elsewhere.py LISTS (the lists as before H99)
+other pages | both German 0
+other pages | both Latin 9
+other pages | collator German, second Latin 0
+other pages | collator Latin, second German 0
+other pages | collator: German 0
+other pages | collator: Latin 9
+other pages | formulas with the name in a reading 9
+other pages | second reader: German 0
+other pages | second reader: Latin 9
+the page of the six rows | both German 0
+the page of the six rows | both Latin 1
+the page of the six rows | collator German, second Latin 6
+the page of the six rows | collator Latin, second German 0
+the page of the six rows | collator: German 6
+the page of the six rows | collator: Latin 1
+the page of the six rows | formulas with the name in a reading 7
+the page of the six rows | second reader: German 0
+the page of the six rows | second reader: Latin 7
+pages where the collator has the name in Latin letters: 4 | in German letters: 1 | both on one page: 1
+of them on pages inside held-back blocks: Latin 3 German 1
