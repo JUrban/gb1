@@ -1,0 +1,14 @@
+{
+  "all": {
+    "joint": 458,
+    "sha256": "ff7c6de3607330b8ff37e6e55703fc8f911bd95e95987e61425529918f2825ad",
+    "sites": 1198,
+    "wide": 1080
+  },
+  "disjoint": {
+    "joint": 311,
+    "sha256": "1965727683c9d79481ac11eac67971cd4d8f1450b7caa6b3b2c898df66c3cdce",
+    "sites": 1198,
+    "wide": 964
+  }
+}
