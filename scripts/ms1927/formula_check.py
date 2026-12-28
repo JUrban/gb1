@@ -40,6 +40,36 @@ def same_formula(a, b):
     return symbols(a) == symbols(b) or (os.environ.get("GB_SAME_AS_PRINTED", "1") != "0" and fprinted(a) == fprinted(b))
 
 
+def group(forms, i):
+    """The formula `i` of one row's list (`formulas_by_row`) with the formulas that follow it directly in the token
+    list and have no mark of their own: a formula typed in pieces (an insertion after the mark, or several spans in
+    one edit).  Nothing may stand between the pieces."""
+    out = [i]
+    while out[-1] + 1 < len(forms) and forms[out[-1] + 1][0] == forms[out[-1]][0] + 1 and forms[out[-1] + 1][3] is None:
+        out.append(out[-1] + 1)
+    return out
+
+
+def divided(first, second, pairs):
+    """Places of one row where the two readers typed the same signs in the same order and divided them differently:
+    {index of the first reader's formula at a mark: (its pieces, the second reader's pieces)}.  Only formulas at one
+    and the same mark are joined with what follows them, and only where the whole agrees sign for sign, letter
+    styles included (the other worker's replay of the readers' edits, advice/adviser/112-boundaries: of 15 such
+    rows of the 1927 notebook, 10 are the same signs).  GB_SAME_DIVIDED=0: as until 28 Dec 2026."""
+    out = {}
+    if os.environ.get("GB_SAME_DIVIDED", "1") == "0":
+        return out
+    for i, j in pairs:
+        if i is None or j is None or first[i][3] is None or first[i][3] != second[j][3]:
+            continue
+        gi, gj = group(first, i), group(second, j)
+        if len(gi) + len(gj) > 2 and not same_formula(first[i][2], second[j][2]):
+            a = " ".join(first[x][2].strip()[1:-1] for x in gi); b = " ".join(second[x][2].strip()[1:-1] for x in gj)
+            if same_formula(f"${a}$", f"${b}$"):
+                out[i] = (gi, gj)
+    return out
+
+
 def length_class(n):
     return "1-3" if n <= 3 else "4-10" if n <= 10 else "11+"
 
@@ -110,7 +140,21 @@ def compare(tokens, other, page, read=None, neighbours=False):
     for key in sorted(set(A) | set(B)):
         if read is not None and key[0] not in read:
             continue
-        for i, j in pair_by_mark(A.get(key, []), B.get(key, [])):
+        pairs = pair_by_mark(A.get(key, []), B.get(key, [])); dv = divided(A.get(key, []), B.get(key, []), pairs)
+        mine = {x for gi, _ in dv.values() for x in gi}; theirs = {x for _, gj in dv.values() for x in gj}
+        for i, (gi, gj) in dv.items():                      # the same signs, divided differently: no second reading
+            text = " ".join(B[key][x][2] for x in gj)
+            for x in gi:
+                tokens[A[key][x][0]]["second"] = dict(text=text, same=True, divided=dict(first=len(gi), second=len(gj)))
+                cnt[(length_class(len(A[key][x][1])), "same")] += 1
+            cnt["same signs, divided differently"] += 1
+        for i, j in pairs:
+            if i in mine or j in theirs:
+                if i is not None and i not in mine:         # a formula of the first reader that was paired with a piece
+                    tokens[A[key][i][0]]["second"] = dict(text=None, same=False); cnt[(length_class(len(A[key][i][1])), "no formula there")] += 1
+                elif j is not None and j not in theirs:
+                    extra.append(dict(pg=key[0], row=key[1], text=B[key][j][2])); cnt["only the second reader"] += 1
+                continue
             if i is None:
                 extra.append(dict(pg=key[0], row=key[1], text=B[key][j][2])); cnt["only the second reader"] += 1
                 continue

@@ -904,6 +904,11 @@ def second_reading_section(A):
            f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
            f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
            + (f"  {len(extra)} formulas only the second reader has are listed below the table." if extra else ""), ""]
+    parts = [t for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("divided")]
+    if parts:
+        n = sum(1 for t in parts if t.get("k") is not None) or 1
+        out[0] += (f"  At {n} place{'s' if n != 1 else ''} the two readers typed the same signs in the same order and divided them differently (one as a single "
+                   f"formula, the other in pieces); such a place counts as the same reading.")
     first = lambda t: (t.get("third") or {}).get("was") or (t.get("arbiter") or {}).get("was") or t["text"]
     chosen = lambda t: (" (printed: the reader of the argument requires it, see below)" if t.get("arbiter") else "") + kind_note(first(t), t["second"]["text"])
     kinds = [differ_in(first(t), t["second"]["text"])[0] for t in other if t["second"]["text"]]

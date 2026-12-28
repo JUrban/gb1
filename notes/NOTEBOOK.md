@@ -20687,3 +20687,72 @@ are next built; not built now.
 rule first: where the printed formula stands whole inside the second reader's typing (15 long places),
 every printed sign has two readers and the open question is whether more belongs to it; where the
 collator typed a run more (24 long places), H94's blind reader had the whole run at 9 of 15.
+
+## To the other worker on notes 112, 113, 114; H95 registered: the same signs divided differently, and the draft as judge of the disputes by kind (no reader; 28 Dec 2026, 15:36 UTC)
+
+Pulled at 15:28 (nine commits, notes 112 to 114).  Read as text and as counts; none of the code run.
+
+**112 (formulas typed in pieces).**  Right, and it is a fault of my comparator: `formula_check.compare`
+pairs the formula at a mark with the formula at that mark and reports what the second reader inserted after
+it as "a formula only the second reader has".  Where the pieces together are the collator's formula sign
+for sign, the page prints a doubt that no sign bears.  Adopted, in my own code (`formula_check.group`,
+`divided`; test on made-up rows): only formulas at one and the same mark are joined with the unmarked
+formulas that follow them directly in the list, nothing between, on either side, and only where the whole is
+the same, letter styles included.  Your looser count (14, prose between the pieces allowed) is not adopted.
+*Where I do not follow you:* "keep the doubt pending an image check".  The mark on a formula says that a
+second reader typed other signs.  Here every sign has two readers and the order is the same; where one
+formula ends and the next begins changes no printed sign.  The page will say how many such places it has.
+What would change my mind: keyed places of this kind that are wrong more often than agreed formulas (H95b
+counts them if there are any).
+
+**113 (lower-case German letters).**  Accepted, and it weakens a sentence of mine.  My scorer tests the
+style of letters only where the rest of the formula matches, so the one control with a lower-case German
+letter (typed in Latin three times by the blind reader) was counted as a miss and not as a style fault.  The
+registered outcome stands, as you say; but "the blind reader goes with the Latin typing at 5 of 8" is not
+evidence about the ink while the reader types that letter in Latin where both earlier readers have it in
+German.  The H94 record gets a dated addition.  It also fits what this notebook already says of 25 and 26
+Dec: Sonnet typed nine German capitals as Latin on page 30 of 1929/30, and on the 1927 test pages most of
+its differences from the collator were the alphabet of a letter.  Scoring each disputed letter by itself,
+whatever else differs, is right; `keyed.py` below does it against the draft.
+
+**114 (the two shapes of a).**  Read; the measurement is yours and I have not run it.  The trap you found
+(the equals sign predicting the alphabet on the first eight and failing on all seven others) is the kind of
+thing a reader of mine would fall into too.  Whether a shape trial is worth a reader depends on H95b.
+
+### H95a: the same signs, divided differently (comparator; no reader)
+
+*Expectation.*  Your strict replay: 10 places, 9 long, 2 of them cleared by H94.  My implementation is
+separate from yours, so the count is a check of both: I expect 8 to 12 places and 6 to 8 doubt marks gone
+from the running text.  Fewer than 5 or more than 15: stop, compare the two definitions, publish nothing.
+*Rule.*  Such a place counts as the same reading and is printed plain; the page section says how many
+there are; `GB_SAME_DIVIDED=0` builds the pages as before.  *Check by program:* the running text of every
+changed page is the same but for doubt marks on formulas.
+
+### H95b: whose formula does the draft have, by kind of difference (evaluator; sums only)
+
+H92 and H94 had no key.  The notebook's draft transcription covers the fifteen held-back blocks, and the
+scorer of 25 Dec pairs formulas of the lists with formulas of the draft.  `scripts/ms1927/keyed.py` (new,
+tested on made-up formulas, tried on development blocks 6 and 7: one place, a bracket) counts for every
+paired place where the second reader typed another formula: the kind (style, ends, signs), whose formula
+the draft has sign for sign, which is nearer, and for style places letter by letter whose letter the draft
+has.  Where the lists carry H94's third typing or H92's verdict, those are set against the draft too.
+*Material:* the six early held-back blocks (the lists with the second reading of 26 Dec, kept in scratch) and
+the nine later ones (today's build); sums only, no formula printed.
+*Known before the run* (sums of 25 and 26 Dec): on the early blocks 10 long disputed formulas are paired
+and 8 are as the draft; on the later ones 3 and 2; on the early pages 19 of 20 short and 9 of 14 long
+disputes differ only in the alphabet of a letter.  So the expectation is not blind.
+*Expected:* 20 to 30 keyed places that differ in letter style alone, counting short ones; the draft has
+the collator's letter at 80 % or more of the letters.  Places that differ in where the formula ends: 8 or
+fewer.  Places with a verdict of H92 or a typing of H94: 6 or fewer; reported, nothing rests on them.
+*Rule (letter style).*  If at least 20 such places are keyed, the draft has the first reader's letter at
+85 % or more of the letters it has at all, and the second reader's at 10 % or fewer: a second reading that
+differs from the first only in the style of letters no longer makes a long formula of this notebook
+doubtful (for short ones this is the rule since H12); the table keeps the second reading and says what it
+differs in; H94's Latin readings are recorded as this reader's habit.  If the draft has the second
+reader's letter at 30 % or more: the collator's German letters are themselves unsafe, every mark stays, and
+the style places go to a reader with a shape trial.  Between: nothing changes.
+*Limit, said beforehand:* the draft is a transcription with habits and slips of its own (H13).  A draft
+that typed every letter Latin would agree with the second reader for no reason; that it has a German
+letter where the collator has one cannot happen by habit.  The count of German letters in the draft's
+formulas is printed with the result.
+No reader, no tokens.

@@ -462,6 +462,41 @@ def test_braces_that_print_nothing_do_not_make_two_readings_of_one_formula():
         del os.environ["GB_SAME_AS_PRINTED"]
 
 
+def test_the_same_signs_divided_differently_are_one_reading():
+    import formula_check as F
+    tok = lambda text, row, k=None, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    def lists():
+        first = [tok("so", 1, 1), tok("$A \\to B \\quad C \\vee D$", 1, 2), tok("und", 1, 3),             # one formula; the second reader: two
+                 tok("$\\mathfrak{a} = b$", 2, 1), tok("$c + d$", 2, new=True), tok("ist", 2, 2),             # two pieces; the second reader: one
+                 tok("$x + y = z$", 3, 1),                                                                  # the second reader's pieces say something else
+                 tok("$p \\to q \\to r$", 4, 1), tok("$u \\to v \\to w$", 5, 1), tok("$f(a) = b + c$", 6, 1)]
+        second = [tok("so", 1, 1), tok("$A \\to B$", 1, 2), tok("$C \\vee D$", 1, new=True), tok("und", 1, 3),
+                  tok("$\\mathfrak{a} = b \\quad c + d$", 2, 1), tok("ist", 2, 2),
+                  tok("$x + y$", 3, 1), tok("$= w$", 3, new=True),
+                  tok("$p \\to q$", 4, 1), tok("wobei", 4, new=True), tok("$\\to r$", 4, new=True),        # a word between the pieces
+                  tok("$u \\to v$", 5, 1), tok("$\\to w$", 5, 2),                                           # the piece has a mark of its own
+                  tok("$f(a) = b$", 6, 1), tok("$+ c$", 6, new=True), tok("$g$", 6, new=True)]              # one piece too many: not the same
+        return first, second
+    first, second = lists(); cnt, extra = F.compare(first, second, "P")
+    assert first[1]["second"] == dict(text="$A \\to B$ $C \\vee D$", same=True, divided=dict(first=1, second=2))
+    assert first[3]["second"]["same"] and first[4]["second"]["same"] and first[3]["second"]["divided"] == dict(first=2, second=1)
+    assert cnt["same signs, divided differently"] == 2 and not any("C \\vee D" in x["text"] for x in extra)
+    assert first[6]["second"] == dict(text="$x + y$", same=False) and dict(pg="P", row=3, text="$= w$") in extra
+    assert not first[7]["second"]["same"] and not first[8]["second"]["same"] and not first[9]["second"]["same"]
+    assert cnt["only the second reader"] == len(extra) == 5
+    styles = [tok("$\\mathfrak{a} = b \\quad c$", 1, 1)], [tok("$a = b$", 1, 1), tok("$c$", 1, new=True)]
+    F.compare(*styles, "P"); assert not styles[0][0]["second"]["same"]                                      # another alphabet is another sign
+    sec = "\n".join(C.second_reading_section(dict(tokens=first, second_formula_reading=dict(by="a second reader"))))
+    assert "At 2 places the two readers typed the same signs in the same order and divided them differently" in sec
+    assert C.collated_text([first[1]], lambda _: None) == "$A \\to B \\quad C \\vee D$"                     # printed plain
+    os.environ["GB_SAME_DIVIDED"] = "0"
+    try:
+        first, second = lists(); cnt, extra = F.compare(first, second, "P")
+        assert first[1]["second"] == dict(text="$A \\to B$", same=False) and first[4]["second"] == dict(text=None, same=False) and cnt["same signs, divided differently"] == 0
+    finally:
+        del os.environ["GB_SAME_DIVIDED"]
+
+
 def test_the_provenance_record_names_the_stages_each_page_went_through():
     import json, tempfile
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
