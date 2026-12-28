@@ -1,0 +1,273 @@
+{
+  "archived_formula_scores": {
+    "all": {
+      "abstain": 4,
+      "correct": 20,
+      "wrong_formula": 4
+    },
+    "paired": {
+      "abstain": 1,
+      "correct": 5,
+      "wrong_formula": 2
+    }
+  },
+  "candidate_rows": 226,
+  "coverage": {
+    "formula": {
+      "candidates": {
+        "any_page": 16,
+        "same_page": 12
+      },
+      "new": {
+        "any_page": 12,
+        "same_page": 8
+      },
+      "old": {
+        "any_page": 2,
+        "same_page": 1
+      }
+    },
+    "open_nothing": {
+      "any_pair": {
+        "any_page": 0,
+        "same_page": 0
+      },
+      "candidates": {
+        "any_page": 3,
+        "same_page": 3
+      },
+      "cross_page_pair": {
+        "any_page": 1,
+        "same_page": 1
+      },
+      "formula": {
+        "any_page": 3,
+        "same_page": 0
+      },
+      "new": {
+        "any_page": 0,
+        "same_page": 0
+      },
+      "old": {
+        "any_page": 0,
+        "same_page": 0
+      },
+      "paired": {
+        "any_page": 0,
+        "same_page": 0
+      }
+    },
+    "real": {
+      "any_pair": {
+        "any_page": 9,
+        "same_page": 1
+      },
+      "candidates": {
+        "any_page": 12,
+        "same_page": 11
+      },
+      "cross_page_pair": {
+        "any_page": 10,
+        "same_page": 9
+      },
+      "formula": {
+        "any_page": 16,
+        "same_page": 3
+      },
+      "new": {
+        "any_page": 9,
+        "same_page": 1
+      },
+      "old": {
+        "any_page": 4,
+        "same_page": 0
+      },
+      "paired": {
+        "any_page": 9,
+        "same_page": 1
+      }
+    },
+    "removed": {
+      "any_pair": {
+        "any_page": 1,
+        "same_page": 0
+      },
+      "candidates": {
+        "any_page": 1,
+        "same_page": 1
+      },
+      "cross_page_pair": {
+        "any_page": 1,
+        "same_page": 1
+      },
+      "formula": {
+        "any_page": 2,
+        "same_page": 0
+      },
+      "new": {
+        "any_page": 1,
+        "same_page": 0
+      },
+      "old": {
+        "any_page": 1,
+        "same_page": 0
+      },
+      "paired": {
+        "any_page": 1,
+        "same_page": 0
+      }
+    },
+    "said_nothing": {
+      "any_pair": {
+        "any_page": 1,
+        "same_page": 0
+      },
+      "candidates": {
+        "any_page": 4,
+        "same_page": 4
+      },
+      "cross_page_pair": {
+        "any_page": 2,
+        "same_page": 2
+      },
+      "formula": {
+        "any_page": 5,
+        "same_page": 0
+      },
+      "new": {
+        "any_page": 1,
+        "same_page": 0
+      },
+      "old": {
+        "any_page": 1,
+        "same_page": 0
+      },
+      "paired": {
+        "any_page": 1,
+        "same_page": 0
+      }
+    }
+  },
+  "detectors": {
+    "new": {
+      "lengths": {
+        "balanced_accuracy": 0.450893,
+        "empty_credit": 0.5,
+        "formula_credit": 23.5
+      },
+      "plain": {
+        "balanced_accuracy": 0.526786,
+        "empty_credit": 1,
+        "formula_credit": 26
+      }
+    },
+    "old": {
+      "lengths": {
+        "balanced_accuracy": 0.361607,
+        "empty_credit": 0.5,
+        "formula_credit": 18.5
+      },
+      "plain": {
+        "balanced_accuracy": 0.964286,
+        "empty_credit": 8,
+        "formula_credit": 26
+      }
+    },
+    "paired": {
+      "lengths": {
+        "balanced_accuracy": 0.46875,
+        "empty_credit": 4.0,
+        "formula_credit": 3.5
+      },
+      "plain": {
+        "balanced_accuracy": 0.5,
+        "empty_credit": 1,
+        "formula_credit": 7
+      }
+    }
+  },
+  "main_rows": 461,
+  "open_nothing_rows": {
+    "eligible": 3,
+    "short": 3,
+    "unclassified_flank": 2
+  },
+  "pair_costs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    4
+  ],
+  "pairable_formulas": 12,
+  "possible_pages": 9,
+  "possible_pairs": 203,
+  "profiles": {
+    "candidates": {
+      "edge": 374,
+      "has_formula": 771,
+      "n": 2251,
+      "plain": 649,
+      "usable": 2251
+    },
+    "formula": {
+      "edge": 9,
+      "has_formula": 15,
+      "n": 28,
+      "plain": 2,
+      "usable": 16
+    },
+    "new": {
+      "edge": 3,
+      "has_formula": 5,
+      "n": 8,
+      "plain": 1,
+      "usable": 8
+    },
+    "old": {
+      "edge": 0,
+      "has_formula": 0,
+      "n": 8,
+      "plain": 8,
+      "usable": 8
+    },
+    "open_nothing": {
+      "edge": 4,
+      "has_formula": 4,
+      "n": 8,
+      "plain": 0,
+      "usable": 3
+    },
+    "paired": {
+      "edge": 3,
+      "has_formula": 5,
+      "n": 8,
+      "plain": 1,
+      "usable": 8
+    },
+    "real": {
+      "edge": 9,
+      "has_formula": 9,
+      "n": 28,
+      "plain": 4,
+      "usable": 12
+    },
+    "removed": {
+      "edge": 0,
+      "has_formula": 0,
+      "n": 2,
+      "plain": 1,
+      "usable": 1
+    },
+    "said_nothing": {
+      "edge": 4,
+      "has_formula": 4,
+      "n": 10,
+      "plain": 1,
+      "usable": 4
+    }
+  }
+}

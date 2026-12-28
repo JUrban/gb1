@@ -113,6 +113,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [87264aac](https://github.com/JUrban/gb1/commit/87264aac).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Matched empty places for H91](101-controls/README.md) · A layout rule drops from 96.4% to 52.7% balanced accuracy on revised controls. None of 203 possible pairs matches the eight open marks answered `nothing`. A fresh reader packet and scorer are ready.
+
 [H91 and the nearest formula](100-copy/README.md) · The text reader recovered 20 of 28 hidden formulas in 1927. Copying the nearest recovered two. Earlier examples restored two omitted arguments but also spoiled four bare signs in a second test. Alice’s fix for study 99 passes the full replay.
 
 [H89 and the location check in stage 8g](99-same-ink/README.md) · At H89 the scorer flagged different places on 67.01, yet a simulated agreement printed the letter. The old location rule accepted nine of 32 deliberately substituted neighbours. Fixed in H90.
