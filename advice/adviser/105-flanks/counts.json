@@ -1,0 +1,1392 @@
+{
+  "1927": {
+    "displaced/opus": {
+      "joint": {
+        "pair": [
+          1,
+          3
+        ]
+      },
+      "joint_avg": {
+        "pair": [
+          1,
+          9
+        ]
+      },
+      "joint_mid": {
+        "pair": [
+          1,
+          9
+        ]
+      },
+      "opposite_avg": {
+        "left": [
+          1,
+          9
+        ],
+        "pair": [
+          1,
+          9
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "separate": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_avg": {
+        "left": [
+          1,
+          4
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_mid": {
+        "left": [
+          1,
+          9
+        ],
+        "pair": [
+          1,
+          9
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "unpaired_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_mid": {
+        "left": [
+          1,
+          6
+        ],
+        "pair": [
+          1,
+          6
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "unpaired_photos_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      }
+    },
+    "displaced/sonnet": {
+      "joint": {
+        "pair": [
+          0,
+          1
+        ]
+      },
+      "joint_avg": {
+        "pair": [
+          1,
+          7
+        ]
+      },
+      "joint_mid": {
+        "pair": [
+          1,
+          7
+        ]
+      },
+      "opposite_avg": {
+        "left": [
+          1,
+          9
+        ],
+        "pair": [
+          1,
+          9
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "separate": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_avg": {
+        "left": [
+          0,
+          1
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_mid": {
+        "left": [
+          1,
+          8
+        ],
+        "pair": [
+          1,
+          8
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "unpaired_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_mid": {
+        "left": [
+          1,
+          4
+        ],
+        "pair": [
+          1,
+          4
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "unpaired_photos_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      }
+    },
+    "other/opus": {
+      "joint": {
+        "pair": [
+          0,
+          0
+        ]
+      },
+      "joint_avg": {
+        "pair": [
+          0,
+          1
+        ]
+      },
+      "joint_mid": {
+        "pair": [
+          0,
+          0
+        ]
+      },
+      "opposite_avg": {
+        "left": [
+          0,
+          7
+        ],
+        "pair": [
+          0,
+          7
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "separate": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_mid": {
+        "left": [
+          1,
+          7
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_mid": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_photos_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      }
+    },
+    "other/sonnet": {
+      "joint": {
+        "pair": [
+          0,
+          0
+        ]
+      },
+      "joint_avg": {
+        "pair": [
+          1,
+          4
+        ]
+      },
+      "joint_mid": {
+        "pair": [
+          1,
+          3
+        ]
+      },
+      "opposite_avg": {
+        "left": [
+          1,
+          8
+        ],
+        "pair": [
+          1,
+          8
+        ],
+        "right": [
+          1,
+          9
+        ]
+      },
+      "separate": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "separate_mid": {
+        "left": [
+          1,
+          9
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_mid": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      },
+      "unpaired_photos_avg": {
+        "left": [
+          0,
+          0
+        ],
+        "pair": [
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "all": {
+    "joint": {
+      "both": {
+        "always": 5,
+        "centre": 41,
+        "ever": 44,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 2,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 2,
+        "centre": 15,
+        "ever": 34,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "joint_avg": {
+      "both": {
+        "always": 16,
+        "centre": 43,
+        "ever": 46,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 1,
+        "centre": 6,
+        "ever": 8,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 9,
+        "centre": 37,
+        "ever": 61,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "joint_mid": {
+      "both": {
+        "always": 11,
+        "centre": 42,
+        "ever": 46,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 1,
+        "centre": 6,
+        "ever": 9,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 5,
+        "centre": 24,
+        "ever": 56,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "opposite_avg": {
+      "both": {
+        "always": 9,
+        "centre": 26,
+        "ever": 36,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 1,
+        "centre": 9,
+        "ever": 13,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 12,
+        "centre": 23,
+        "ever": 40,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "separate": {
+      "both": {
+        "always": 0,
+        "centre": 6,
+        "ever": 12,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 2,
+        "ever": 4,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "separate_avg": {
+      "both": {
+        "always": 0,
+        "centre": 6,
+        "ever": 10,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 1,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 2,
+        "ever": 9,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "separate_mid": {
+      "both": {
+        "always": 5,
+        "centre": 25,
+        "ever": 36,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 3,
+        "ever": 4,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 3,
+        "centre": 15,
+        "ever": 27,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "unpaired_avg": {
+      "both": {
+        "always": 0,
+        "centre": 4,
+        "ever": 7,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 0,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 1,
+        "ever": 4,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "unpaired_mid": {
+      "both": {
+        "always": 1,
+        "centre": 16,
+        "ever": 25,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 2,
+        "centre": 7,
+        "ever": 21,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    },
+    "unpaired_photos_avg": {
+      "both": {
+        "always": 0,
+        "centre": 1,
+        "ever": 4,
+        "missing": 0,
+        "n": 49,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 0,
+        "missing": 0,
+        "n": 125,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 95,
+        "ties": 0
+      }
+    }
+  },
+  "cutoffs": {
+    "left": {
+      "maximum": -0.013285,
+      "median": -0.01662,
+      "minimum": -0.018412,
+      "n": 17,
+      "negative": 17
+    },
+    "right": {
+      "maximum": -0.012178,
+      "median": -0.018414,
+      "minimum": -0.020622,
+      "n": 17,
+      "negative": 17
+    }
+  },
+  "hand": {
+    "joint": {
+      "both": {
+        "always": 5,
+        "centre": 18,
+        "ever": 18,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 2,
+        "centre": 13,
+        "ever": 20,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "joint_avg": {
+      "both": {
+        "always": 15,
+        "centre": 18,
+        "ever": 18,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 8,
+        "centre": 18,
+        "ever": 20,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "joint_mid": {
+      "both": {
+        "always": 8,
+        "centre": 16,
+        "ever": 17,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 4,
+        "centre": 7,
+        "ever": 15,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "opposite_avg": {
+      "both": {
+        "always": 6,
+        "centre": 13,
+        "ever": 15,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 8,
+        "centre": 14,
+        "ever": 19,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "separate": {
+      "both": {
+        "always": 0,
+        "centre": 4,
+        "ever": 10,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 2,
+        "ever": 4,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "separate_avg": {
+      "both": {
+        "always": 0,
+        "centre": 6,
+        "ever": 8,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 2,
+        "ever": 8,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "separate_mid": {
+      "both": {
+        "always": 5,
+        "centre": 11,
+        "ever": 15,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 3,
+        "centre": 8,
+        "ever": 12,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "unpaired_avg": {
+      "both": {
+        "always": 0,
+        "centre": 4,
+        "ever": 7,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 0,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 1,
+        "ever": 4,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "unpaired_mid": {
+      "both": {
+        "always": 1,
+        "centre": 9,
+        "ever": 13,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 2,
+        "centre": 4,
+        "ever": 10,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    },
+    "unpaired_photos_avg": {
+      "both": {
+        "always": 0,
+        "centre": 1,
+        "ever": 3,
+        "missing": 0,
+        "n": 18,
+        "ties": 0
+      },
+      "neither": {
+        "always": 0,
+        "centre": 0,
+        "ever": 0,
+        "missing": 0,
+        "n": 1,
+        "ties": 0
+      },
+      "single": {
+        "always": 0,
+        "centre": 1,
+        "ever": 1,
+        "missing": 0,
+        "n": 20,
+        "ties": 0
+      }
+    }
+  },
+  "matched": {
+    "left": {
+      "pairs": 29,
+      "scores": {
+        "opposite_avg": {
+          "mean_photo": 0.4823,
+          "missing": 0,
+          "n": 142,
+          "photos": 3,
+          "ties": 0,
+          "wins": 74
+        },
+        "separate_avg": {
+          "mean_photo": 0.9568,
+          "missing": 0,
+          "n": 142,
+          "photos": 3,
+          "ties": 0,
+          "wins": 133
+        },
+        "unpaired_avg": {
+          "mean_photo": 0.9352,
+          "missing": 0,
+          "n": 142,
+          "photos": 3,
+          "ties": 0,
+          "wins": 126
+        },
+        "unpaired_photos_avg": {
+          "mean_photo": 0.9537,
+          "missing": 0,
+          "n": 142,
+          "photos": 3,
+          "ties": 0,
+          "wins": 127
+        }
+      },
+      "singles": 21,
+      "symbols": 2
+    },
+    "photo": {
+      "pairs": 29,
+      "scores": {
+        "opposite_avg": {
+          "mean_photo": 0.3498,
+          "missing": 0,
+          "n": 238,
+          "photos": 3,
+          "ties": 0,
+          "wins": 105
+        },
+        "separate_avg": {
+          "mean_photo": 0.8976,
+          "missing": 0,
+          "n": 238,
+          "photos": 3,
+          "ties": 0,
+          "wins": 185
+        },
+        "unpaired_avg": {
+          "mean_photo": 0.8743,
+          "missing": 0,
+          "n": 238,
+          "photos": 3,
+          "ties": 0,
+          "wins": 172
+        },
+        "unpaired_photos_avg": {
+          "mean_photo": 0.8781,
+          "missing": 0,
+          "n": 238,
+          "photos": 3,
+          "ties": 0,
+          "wins": 170
+        }
+      },
+      "singles": 34,
+      "symbols": 2
+    },
+    "right": {
+      "pairs": 21,
+      "scores": {
+        "opposite_avg": {
+          "mean_photo": 0.2201,
+          "missing": 0,
+          "n": 96,
+          "photos": 2,
+          "ties": 0,
+          "wins": 31
+        },
+        "separate_avg": {
+          "mean_photo": 0.7179,
+          "missing": 0,
+          "n": 96,
+          "photos": 2,
+          "ties": 0,
+          "wins": 52
+        },
+        "unpaired_avg": {
+          "mean_photo": 0.6795,
+          "missing": 0,
+          "n": 96,
+          "photos": 2,
+          "ties": 0,
+          "wins": 46
+        },
+        "unpaired_photos_avg": {
+          "mean_photo": 0.6603,
+          "missing": 0,
+          "n": 96,
+          "photos": 2,
+          "ties": 0,
+          "wins": 43
+        }
+      },
+      "singles": 13,
+      "symbols": 2
+    },
+    "row": {
+      "pairs": 24,
+      "scores": {
+        "opposite_avg": {
+          "mean_photo": 0.3016,
+          "missing": 0,
+          "n": 40,
+          "photos": 3,
+          "ties": 0,
+          "wins": 18
+        },
+        "separate_avg": {
+          "mean_photo": 0.9167,
+          "missing": 0,
+          "n": 40,
+          "photos": 3,
+          "ties": 0,
+          "wins": 33
+        },
+        "unpaired_avg": {
+          "mean_photo": 0.9167,
+          "missing": 0,
+          "n": 40,
+          "photos": 3,
+          "ties": 0,
+          "wins": 33
+        },
+        "unpaired_photos_avg": {
+          "mean_photo": 0.9167,
+          "missing": 0,
+          "n": 40,
+          "photos": 3,
+          "ties": 0,
+          "wins": 33
+        }
+      },
+      "singles": 22,
+      "symbols": 2
+    }
+  },
+  "no_pair_pool": {
+    "left": 19,
+    "n": 161,
+    "photos": 11,
+    "right": 33
+  },
+  "side_check": {
+    "opposite_avg": {
+      "both": {
+        "both": 26,
+        "left": 19,
+        "missing": 0,
+        "neither": 0,
+        "right": 4
+      },
+      "left": {
+        "both": 7,
+        "left": 12,
+        "missing": 0,
+        "neither": 15,
+        "right": 3
+      },
+      "neither": {
+        "both": 9,
+        "left": 78,
+        "missing": 0,
+        "neither": 37,
+        "right": 1
+      },
+      "right": {
+        "both": 16,
+        "left": 36,
+        "missing": 0,
+        "neither": 5,
+        "right": 1
+      }
+    },
+    "separate": {
+      "both": {
+        "both": 6,
+        "left": 10,
+        "missing": 0,
+        "neither": 24,
+        "right": 9
+      },
+      "left": {
+        "both": 2,
+        "left": 12,
+        "missing": 0,
+        "neither": 23,
+        "right": 0
+      },
+      "neither": {
+        "both": 1,
+        "left": 0,
+        "missing": 0,
+        "neither": 124,
+        "right": 0
+      },
+      "right": {
+        "both": 0,
+        "left": 0,
+        "missing": 0,
+        "neither": 38,
+        "right": 20
+      }
+    },
+    "separate_avg": {
+      "both": {
+        "both": 6,
+        "left": 10,
+        "missing": 0,
+        "neither": 23,
+        "right": 10
+      },
+      "left": {
+        "both": 2,
+        "left": 18,
+        "missing": 0,
+        "neither": 17,
+        "right": 0
+      },
+      "neither": {
+        "both": 0,
+        "left": 1,
+        "missing": 0,
+        "neither": 123,
+        "right": 1
+      },
+      "right": {
+        "both": 0,
+        "left": 0,
+        "missing": 0,
+        "neither": 34,
+        "right": 24
+      }
+    },
+    "separate_mid": {
+      "both": {
+        "both": 25,
+        "left": 21,
+        "missing": 0,
+        "neither": 1,
+        "right": 2
+      },
+      "left": {
+        "both": 6,
+        "left": 25,
+        "missing": 0,
+        "neither": 6,
+        "right": 0
+      },
+      "neither": {
+        "both": 3,
+        "left": 6,
+        "missing": 0,
+        "neither": 112,
+        "right": 4
+      },
+      "right": {
+        "both": 9,
+        "left": 1,
+        "missing": 0,
+        "neither": 9,
+        "right": 39
+      }
+    },
+    "unpaired_avg": {
+      "both": {
+        "both": 4,
+        "left": 4,
+        "missing": 0,
+        "neither": 36,
+        "right": 5
+      },
+      "left": {
+        "both": 1,
+        "left": 13,
+        "missing": 0,
+        "neither": 22,
+        "right": 1
+      },
+      "neither": {
+        "both": 0,
+        "left": 0,
+        "missing": 0,
+        "neither": 124,
+        "right": 1
+      },
+      "right": {
+        "both": 0,
+        "left": 1,
+        "missing": 0,
+        "neither": 36,
+        "right": 21
+      }
+    },
+    "unpaired_mid": {
+      "both": {
+        "both": 16,
+        "left": 11,
+        "missing": 0,
+        "neither": 15,
+        "right": 7
+      },
+      "left": {
+        "both": 3,
+        "left": 25,
+        "missing": 0,
+        "neither": 7,
+        "right": 2
+      },
+      "neither": {
+        "both": 1,
+        "left": 4,
+        "missing": 0,
+        "neither": 115,
+        "right": 5
+      },
+      "right": {
+        "both": 4,
+        "left": 1,
+        "missing": 0,
+        "neither": 12,
+        "right": 41
+      }
+    },
+    "unpaired_photos_avg": {
+      "both": {
+        "both": 1,
+        "left": 3,
+        "missing": 0,
+        "neither": 40,
+        "right": 5
+      },
+      "left": {
+        "both": 1,
+        "left": 15,
+        "missing": 0,
+        "neither": 20,
+        "right": 1
+      },
+      "neither": {
+        "both": 0,
+        "left": 0,
+        "missing": 0,
+        "neither": 124,
+        "right": 1
+      },
+      "right": {
+        "both": 0,
+        "left": 1,
+        "missing": 0,
+        "neither": 36,
+        "right": 21
+      }
+    }
+  }
+}

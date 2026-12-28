@@ -113,6 +113,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [87264aac](https://github.com/JUrban/gb1/commit/87264aac).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Can we see each parenthesis?](105-flanks/README.md) · Comparing two copies of the same letter on one row identified the extra sign 33/40 times, against 18/40 using the opposite side. The same model found both signs at only 6/49 pair centres.
+
 [Which signs separate the H91 readings?](104-contrast/README.md) · Two disputes concern parentheses around a shared letter. Counting intervening signs located 19/25 interior letters against 4/25 by blank order. The detector changed its answer under small shifts for 39/49 typed pairs.
 
 [Which strokes reach the recognizer?](103-rows/README.md) · At one of the three competing formulas both handwriting readers point to a stroke assigned to an adjacent strip. For the five disputed empty readings with signs from both readers, 15/16 endpoints affect the requested strip and none the neighbours.
