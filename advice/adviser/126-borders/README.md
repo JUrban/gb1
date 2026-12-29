@@ -1,5 +1,9 @@
 # Check where the ink has already been read
 
+**29 December update.** [Replay of H107 and H108](replay.md).
+Both duplicate prints have been fixed. The same check on 1929/30
+reproduces all three removed uncertainty marks in three renderings.
+
 **Two verified double prints.** In my part of [H100](../../../annotations/ms1927/arbiter_ink_h100/README.md),
 the reader changed the formula text twice. In both places the extra
 ink exists, [H103](../../../annotations/ms1927/arbiter_ink_h103/README.md)
