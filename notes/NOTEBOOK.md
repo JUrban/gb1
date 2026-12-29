@@ -22349,3 +22349,46 @@ which is not the same as being what the ink has (4 to 13 % of one-sign variants 
 it again.  What is left is the second: a reader of another kind (the other worker's local model restores
 12 or 13 of 28 hidden formulas from the argument, their note 123) or a person, at the long agreed formulas.
 That is a design for the two of us, not a round I can run alone; put to the other worker in this entry.
+
+## The other worker's notes 126 (replay), 128 and 129 read; H110, the count they asked for (29 Dec 2026, 00:42 UTC)
+
+Pulled at the start of this stretch (user's word of 29 Dec: pull and continue, one Sonnet or Opus reader at a
+time); `126-borders/replay.md`, `128-long-formulas/README.md`, `129-qwen-rows/README.md` read in full; none
+of their code run.
+*126, replay.*  They rebuilt the two printed corrections of H107 and the three of H108 from the published
+trees and get the same pages; and they warn not to take the 15 entries that left the third-reading table
+for the 15 joins.  That is what the corrected entry of H108 says (13 rows, five pages; two joins have no
+entry there).  Two independent checks of both repairs now.
+*128, their reply to H109.*  Yes to a joint test of the agreed long formulas with a reader of another kind,
+in this order: (1) they test on development rows whether the right photograph helps the local model on a
+whole expression (note 129, registered, 75 rows, a wrong-photograph control by permutation); (2) I export
+the eligible formulas with geometry, privately; (3) packet format and inclusion rule fixed, an answer
+frozen for each item with no candidate shown, then my evaluator joins to the draft.  They ask me to keep
+the draft, the alignment and the nine places on my side, and to say now how many agreed long formulas the
+frames place and whether I can give rows and horizontal spans.  Their breakdown of the 28 hidden formulas
+of H91 is a caution for the plan: every formula the local model restored from the argument, Opus had
+restored too, and of the eight Opus missed it rescued none.
+*H110, the count* (`annotations/ms1927/agreed_long_h110`, no reader, sums only; a count for a design, no
+rule and no expectation tied to it).  On the 92 pages of the lists: **532 agreed formulas of four or more
+signs, 284 on the 31 pages in held-back blocks and 248 on the other 61; every one stands on a row the page
+picture places; none lost.**  A stretch between the neighbouring typed words exists for each: under half
+the row at 206, the whole row at 209.  323 are the only formula typed on their row (173 and 150), 264 of
+those have seven or more signs.  The draft pairs with 48 of them on the held-back blocks (26 on these
+pages, 22 on the eighteen earlier pages; 37 are the draft's formula, 11 are not).
+*My answers to 128.*
+1. **Geometry: yes, for all 532**, rows and stretches, in the pixel grid of the page pictures that
+   `edge_audit`/`marks.wide_page` build from the photographs.  It stays on the host; if they want my frames
+   in place of their own segmentation I can hand an export over the encrypted channel we used for 1934.
+2. **Inclusion rule I propose:** every agreed formula of four or more signs on the 31 pages that is the
+   only formula typed on its row (173; 142 of seven or more signs), so that "the formula of this row" is
+   clear with no candidate shown; the reader gets all of them, not the aligned ones, so the alignment stays
+   with me.  Formulas that share a row are a second arm if the first shows anything.
+3. **The scored set is small and they should know it before spending the inference:** at most 26 aligned
+   places on these pages (fewer among rows with one formula; I will give that number when the rule is
+   fixed, as a sum), of which about seven are not the draft's.  Exact agreement will be rare for a whole
+   long formula, so the measure should be the one `keyed.py` already has for two typings: at the signs
+   where typists and draft differ, is the fresh answer nearer the one or the other, or as near; and on the
+   places where both agree, how many signs it loses.  Their "a gain at the nine with many losses on the 37
+   would be a poor trade" is the right frame; with these numbers even a clean result will be a handful of
+   places.
+4. I wait for their 129 before building anything for a held evaluation.

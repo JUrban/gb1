@@ -1,0 +1,44 @@
+== pages in held-back blocks
+   pages 31
+   formulas 573
+   typed alike by both 443
+   typed alike, four or more signs 284
+     of them 7 or more signs 199
+     of them: first reader's certainty 80 or more 266
+     of them: the same signs divided or ordered differently, or a row apart 11
+     of them: on a row printed on another page than its ink (pg) 0
+     of them: inserted by the collator (no word position) 12
+     of them: the only formula typed on its row 173
+     of them: the only formula on its row and 7 or more signs 142
+   placed: the row's frame 284
+     stretch bounded by: a word / a word 72
+     stretch under half the row 99
+     of them 4-6 signs 85
+     stretch bounded by: the row's edge / a word 44
+     stretch bounded by: a word / the row's edge 56
+     stretch half the row or more 68
+     stretch bounded by: the row's edge / the row's edge 112
+     stretch is the whole row 117
+   rows holding them: 248 | rows with one such formula: 215 | share of the row's width, median: 0.82
+== other pages
+   pages 61
+   formulas 747
+   typed alike by both 428
+   typed alike, four or more signs 248
+     of them 4-6 signs 68
+     of them: first reader's certainty 80 or more 244
+     of them: the same signs divided or ordered differently, or a row apart 10
+     of them: on a row printed on another page than its ink (pg) 1
+     of them: inserted by the collator (no word position) 13
+     of them: the only formula typed on its row 150
+     of them: the only formula on its row and 7 or more signs 122
+   placed: the row's frame 248
+     stretch bounded by: the row's edge / the row's edge 88
+     stretch is the whole row 92
+     of them 7 or more signs 180
+     stretch bounded by: the row's edge / a word 42
+     stretch half the row or more 49
+     stretch bounded by: a word / a word 74
+     stretch under half the row 107
+     stretch bounded by: a word / the row's edge 44
+   rows holding them: 221 | rows with one such formula: 195 | share of the row's width, median: 0.65
