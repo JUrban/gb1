@@ -22227,3 +22227,41 @@ one; it does not measure whether the asked pairs are of that kind.  The other wo
 the candidates out at first: sorting shapes before naming letters (note 125), looking at the band of the
 page before seeing the typings (note 126).  That order (the ink first, the candidates after) is now in the
 loop report as a rule for the next brief, with a program check of the assembled row before any print.
+
+## After H107: nothing else is printed twice in 1927; the same places in the 1929/30 gap rows; H100 and H102 recounted (29 Dec 2026, 00:13 UTC)
+
+*1927, every formula printed in another typing than the collator's* (`S/h107/printed_twice.py`, the doubles
+check as extended in H107): 18 such formulas before H107, 16 now.  Before: the check flags exactly the two
+reported rows (pages 80 and 89).  Now: none.  Of the 16, 9 are no longer than the collator's at an end, 7
+are longer with the edge of the row next to the extra run and 4 with a word.
+*H100 recounted.*  "The longer typing was in the ink at 23 of 25 places" counted four places that were no
+difference at an end (all four "longer").  Of the 21 real ones the reader chose the longer at **19** and
+the shorter at 2.  The finding stands.
+*The 1929/30 gap rows* (`annotations/gaps2930/ends_h102/gapjoined.py`; sums, then the rows, none on a test
+page).  Of the 135 formulas that were doubtful after two readings, 68 have another second typing; at
+**12** the second typing is the collator's formula joined with what stands next to it: a label 8 (page 55,
+the axioms "(A) …" to "(9') …": label as a word for the collator, inside the formula for the second
+typist), a comma or colon and a formula 3, a formula 1.  The third blind typing has the collator's
+division at 11 and the second's at 1.
+*H102 recounted.*  Its 34 "end disputes" held these 12.  The 22 real ones: the longer is the second
+reader's at 14 and the collator's at 8; **the third typing has the longer at 8, the shorter at 10, neither
+at 4** (H102 had 9, 21 and 4 over all 34 and read "the shorter" as the third typist's verdict; eleven of
+those were a label the third typist left outside like the collator).  H102's decision (nothing changes)
+stands; its reason does not: on real end differences a third typing splits evenly, and H100's reader
+with the photograph found the longer at 19 of 21.  **The default "where two typings differ at an end,
+print the longer, as doubtful" (H101) is back on the table for the gap rows**, to be tested with the
+controls of H100 built on transcribed rows; not applied now.
+
+## H108 registered: the comparator of H107 on the 1929/30 gap rows (29 Dec 2026, 00:13 UTC)
+
+*What.*  `S/g30r/chain96.sh` (apply, second reading, single letters, third readings scored again in a copy,
+publish) first with `GB_SAME_JOINED=0`, then as the code stands; the 96 records against the published
+`annotations/gaps2930/p*.json`; then all 125 pages built.  No reader.
+*Applied if* (a) with the switch off the 96 records are the published ones; (b) with the rule, no row's text
+differs otherwise than by doubt marks on formulas, and the stored third readings are unchanged where a
+place had none; (c) tests pass.  Test pages are built by program and counted only, as always.
+*Expectation.*  The 12 places and perhaps a few more (formulas outside the third-reading file, test
+pages) become one reading.  Marks: eleven of the twelve have a third typing like the collator's, which
+may have taken the mark off already, so I expect only 1 to 5 doubt marks fewer in the rows' texts (72
+now).  One I know of: page 35 row 11, where a formula is marked because the second typing "has 3 more at
+an end", and the three are the colon and the name printed next to it.
