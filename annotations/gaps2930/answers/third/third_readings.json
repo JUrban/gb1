@@ -182,16 +182,6 @@
    ]
   },
   "p035": {
-   "11": [
-    {
-     "token_index": 0,
-     "text": "$A \\to (B \\to (E \\to (F \\to T)))$",
-     "second": "$A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$",
-     "third": "$A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$",
-     "same_as": "second",
-     "cert": 90
-    }
-   ],
    "13": [
     {
      "token_index": 2,
@@ -206,16 +196,6 @@
     {
      "token_index": 22,
      "text": "$\\mathfrak{P}_{10}$",
-     "second": null,
-     "third": null,
-     "same_as": "none",
-     "cert": 90
-    }
-   ],
-   "16": [
-    {
-     "token_index": 2,
-     "text": "$\\mathfrak{P}_{11}$",
      "second": null,
      "third": null,
      "same_as": "none",
@@ -264,24 +244,6 @@
    ]
   },
   "p038": {
-   "02": [
-    {
-     "token_index": 0,
-     "text": "$a_0 \\to a_k$",
-     "second": "$a_0 \\to a_k : \\quad a_{k+1} \\to a_k$",
-     "third": "$a_0 \\to a_k$",
-     "same_as": "collator",
-     "cert": 92
-    },
-    {
-     "token_index": 2,
-     "text": "$a_{k+1} \\to a_k$",
-     "second": null,
-     "third": "$a_{k+1} \\to a_k$",
-     "same_as": "collator",
-     "cert": 92
-    }
-   ],
    "07": [
     {
      "token_index": 1,
@@ -418,16 +380,6 @@
      "third": "$A \\to B$",
      "same_as": "neither",
      "cert": 93
-    }
-   ],
-   "24": [
-    {
-     "token_index": 0,
-     "text": "$II \\ III \\ M P \\ P M \\ M P \\ P M$",
-     "second": "$M P \\quad P M \\quad M P \\quad P M$",
-     "third": "$M P$",
-     "same_as": "neither",
-     "cert": 80
     }
    ]
   },
@@ -656,46 +608,6 @@
    ]
   },
   "p055": {
-   "04": [
-    {
-     "token_index": 1,
-     "text": "$Zw(a,b,c) \\to Zw(c,b,a)$",
-     "second": "$(A) \\quad Zw(a,b,c) \\to Zw(c,b,a)$",
-     "third": "$Zw(a, b, c) \\to Zw(c, b, a)$",
-     "same_as": "collator",
-     "cert": 96
-    }
-   ],
-   "05": [
-    {
-     "token_index": 1,
-     "text": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$",
-     "second": "$(B) \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c) \\vee Zw(ca,b)$",
-     "third": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c) \\vee Zw(c a, b)$",
-     "same_as": "collator",
-     "cert": 85
-    }
-   ],
-   "07": [
-    {
-     "token_index": 1,
-     "text": "$a \\neq b \\& b \\neq c \\& c \\neq a$",
-     "second": "$(C) \\quad a \\neq b \\& b \\neq c \\& c \\neq a$",
-     "third": "$a \\neq b \\& b \\neq c \\& c \\neq a$",
-     "same_as": "collator",
-     "cert": 96
-    }
-   ],
-   "09": [
-    {
-     "token_index": 1,
-     "text": "$Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
-     "second": "$(D) \\quad Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
-     "third": "$Zw(a, b, c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
-     "same_as": "collator",
-     "cert": 96
-    }
-   ],
    "10": [
     {
      "token_index": 1,
@@ -704,46 +616,6 @@
      "third": "$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$",
      "same_as": "collator",
      "cert": 85
-    }
-   ],
-   "18": [
-    {
-     "token_index": 1,
-     "text": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$",
-     "second": "$(B') \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c)$",
-     "third": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c)$",
-     "same_as": "collator",
-     "cert": 95
-    }
-   ],
-   "22": [
-    {
-     "token_index": 1,
-     "text": "$Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
-     "second": "$(C') \\quad Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
-     "third": "$Zw(a, b, c) \\to \\overline{Zw(a, c, b)}$",
-     "same_as": "collator",
-     "cert": 95
-    }
-   ],
-   "24": [
-    {
-     "token_index": 1,
-     "text": "$\\overline{Zw(a,b,a)}$",
-     "second": "$(D') \\quad \\overline{Zw(a,b,a)}$",
-     "third": "$\\overline{Zw(a, b, a)}$",
-     "same_as": "collator",
-     "cert": 95
-    }
-   ],
-   "25": [
-    {
-     "token_index": 1,
-     "text": "$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$",
-     "second": "$(9') \\quad a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{ Zw(a,b,c)$",
-     "third": "$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a, b, c)$",
-     "same_as": "collator",
-     "cert": 94
     }
    ]
   },
@@ -842,26 +714,6 @@
      "third": "$= \\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$",
      "same_as": "neither",
      "cert": 85
-    }
-   ]
-  },
-  "p061": {
-   "13": [
-    {
-     "token_index": 0,
-     "text": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
-     "second": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
-     "third": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
-     "same_as": "collator",
-     "cert": 92
-    },
-    {
-     "token_index": 2,
-     "text": "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
-     "second": null,
-     "third": "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
-     "same_as": "collator",
-     "cert": 92
     }
    ]
   },

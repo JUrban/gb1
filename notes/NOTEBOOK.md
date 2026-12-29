@@ -22274,3 +22274,26 @@ stages agree, a local reader is to name one word per row it objects to, with its
 spelling is offered (396 rows, no candidates, no page numbers, reserved pages out).  It is the word-level
 form of what H106 showed for a letter: agreement of the typists is not a check.  And it keeps the order of
 notes 125 and 126: the objection first, the candidate after.  I wait for their result.
+
+## H108 result: 15 places of the 1929/30 gap rows are one reading; three marks gone; applied (29 Dec 2026, 00:16 UTC)
+
+*Run as registered* (`S/g30r/chain96.sh h108_base` with `GB_SAME_JOINED=0`, then `h108_new`).
+(a) Switch off: the 96 records are the published ones and the third readings the stored file.
+(b) With the rule: **15 places** joined (all in the first run of pages): page 55 rows 4, 5, 7, 9, 18, 22, 24,
+25 (the labels "(A)" to "(9')"); page 35 rows 11 and 16, page 38 row 2, page 61 row 13, page 65 row 5 (a
+colon or comma and what follows); page 46 row 24 and page 58 row 8 (two formulas side by side, one for the
+other reader).  **6 records change (pages 35, 38, 46, 55, 58, 61; no reserved page); doubtful formulas 59 →
+56; 3 doubt marks gone, none new; no row's text differs otherwise than by marks.**  The third-reading file
+lists 120 formulas where it listed 135; the 120 are the same records.  The 15 entries gone lie on 13 rows
+(pages 35, 38, 46, 55, 61): joined formulas that had been doubtful, and neighbours that had counted as "the
+second reader typed none"; 14 had a third typing and 1 had none.  (That both numbers are 15 is chance: pages
+58 and 65 have a joined place and no entry in that file.)
+(c) Tests 450 of 450; sources 299 unchanged.
+*Applied:* the six records, the published third-reading table (`annotations/gaps2930/answers/third/`), the
+stored file in `data/gaps2930/G3` (the old one kept in scratch); all 125 pages built: six page files and the
+index differ (index: page 35 from 3 doubtful to 1, page 46 from 2 to 1).
+*Expectation* (12 places and a few more; 1 to 5 marks): 15 and 3.  Met.
+*Against the baseline list:* 11 of its 12 are among the 15 (page 35 row 13 is not: there a piece would be
+left out, so it stays a difference).  The other 4 of the 15 were not in that count: one is the other
+direction (page 46), one has a neighbour my count did not take as free (page 35 row 16), two are not in
+the third-reading file (pages 58, 65).

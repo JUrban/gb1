@@ -171,25 +171,10 @@
   "doubt only, not applied": 3
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 14; the other 2 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.",
-  "",
-  "| row | first reading (printed) | second reading |",
-  "|---|---|---|",
-  "| l13 | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$ | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ *(no sign differs; the second reading has 19 more at an end)* |",
-  "| l13 | $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ | no formula typed at this place |",
-  "",
-  "What the two readings differ in, at the 1 place with a second reading above: 1 only in where the formula ends (no sign differs; one reader typed more).",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 16.  At 1 place the two readers typed the same signs in the same order and divided them differently (one as a single formula, the other in pieces); such a place counts as the same reading.  At 1 of them a comma or a label stands inside the formula for one reader and beside it for the other (`formula_check.joined`, notebook H107); the first reader's division is printed.",
   ""
  ],
- "third": [
-  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (2 of 2 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (0) or none (0), the mark stays.",
-  "",
-  "| row | first reading (printed) | second reading | third reading | now |",
-  "|---|---|---|---|---|",
-  "| l13 | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$ | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$ | printed plain |",
-  "| l13 | $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ | none or not compared | $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ | printed plain |",
-  ""
- ],
+ "third": [],
  "scholar": [
   "**A reader who followed the argument** (claude-opus-5-6; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the 2 formulas of the rows concerned in the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and carries a doubt mark.  On this page it kept 2 formulas as printed and changed none.",
   ""

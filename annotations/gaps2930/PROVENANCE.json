@@ -1421,5 +1421,37 @@
    "answers/third/differing.json": "b35f58fa4838eec3e8cfa60aa3c3d5d365ba141d2575d07296fca3d027fba974"
   },
   "tests": "438 of 438"
+ },
+ "same_signs_joined_29_Dec_2026": {
+  "registered_and_reported": "H107, H108 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "1781af84",
+  "what": "scripts/ms1927/formula_check.py: a formula joined with up to three tokens directly next to it in its row (a label, a comma, a colon, a formula the other reader typed none for) and equal, sign for sign, to the other reader's formula is the same reading; switch GB_SAME_JOINED=0",
+  "found_by": "the other worker on the 1927 notebook, advice/adviser/126-borders (their code was read, not run)",
+  "readers": "none; no model was asked",
+  "tokens_in_all": 0,
+  "baseline": "with GB_SAME_JOINED=0 the chain gives the 96 records and the third readings as stored",
+  "untranscribed_rows": {
+   "places_now_one_reading": 15,
+   "records_changed": [
+    "p035",
+    "p038",
+    "p046",
+    "p055",
+    "p058",
+    "p061"
+   ],
+   "doubtful_formulas": [
+    59,
+    56
+   ],
+   "doubt_marks_gone": 3,
+   "doubt_marks_new": 0,
+   "third_reading_tables_list": [
+    135,
+    120
+   ],
+   "reserved_pages": "no record changes"
+  },
+  "pages": "all 125 built (src/edition/build.py --readings=readings_a1c): six page files and the index differ"
  }
 }

@@ -28,7 +28,7 @@ Working notes with every experiment, dead end and decision are in
   chain, which had only been run on the 1927 notebook): 1,326 formulas now stand on 92 pages.  146 of them were
   doubtful because a reader was unsure or the two typed differently; a third, blind reading cleared 68 of these
   (where it is the first reading symbol for symbol), and 78 are marked `[$…$?]` (59 after a reader of the argument and, on 28 December,
-  a corrected comparison of two typings: `reports/gaps2930.md`).  On 87 transcribed rows hidden
+  a corrected comparison of two typings; 56 since 29 December, when a label or comma typed inside a formula by one reader and beside it by the other stopped counting as a difference: `reports/gaps2930.md`).  On 87 transcribed rows hidden
   among the work, 80 formulas of four or more symbols were typed alike by both readers; 69 are the
   transcription's symbol for symbol, and of the other 11, looked at in the photographs, 8 are slips of the
   transcription (`notes/transcription_doubts.md`), 2 another way of typing the same ink and 1 a reader's miss.
@@ -354,7 +354,11 @@ Working notes with every experiment, dead end and decision are in
   of the ink answered rightly that the longer typing covers what is there; the fault was the question.  The
   comparison of two typings now joins a formula with a comma, a label or a formula of the reader's own next to
   it (`formula_check.joined`): six places of the notebook become one reading, the two double prints are gone,
-  doubtful formulas in the running text 159 → 153.  Keyed sums over the held-back blocks unchanged.
+  doubtful formulas in the running text 159 → 153.  Keyed sums over the held-back blocks unchanged.  The same
+  rule on the untranscribed rows of 1929/30 (H108): 15 places become one reading (eight of them the labelled
+  axioms of page 55), doubtful formulas 59 → 56, six pages rebuilt.  Two earlier counts are corrected by it: H100's
+  "the longer typing is in the ink" is 19 of 21 real end differences (was 23 of 25), and H102's "a third typing
+  has the shorter" was mostly these label places (on the 22 real ones: longer 8, shorter 10, neither 4).
 - **28/29 Dec 2026: one capital letter, asked with no typing shown** (H105, H106;
   [`script_groups_h105`](annotations/ms1927/script_groups_h105/README.md),
   [`script_groups_h106`](annotations/ms1927/script_groups_h106/README.md); design after the other worker's
