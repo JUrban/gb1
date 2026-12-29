@@ -1,0 +1,42 @@
+== h111_new/v79
+   typed alike 802
+   typed differently 144
+   differently: a line under the whole formula | under four signs 1
+   differently: brackets or a brace at an end, nothing else (1) | four or more signs 4
+   differently: more formula at an end (1 signs) | four or more signs 3
+   differently: more formula at an end (1 signs) | under four signs 1
+   differently: more formula at an end (2-3 signs) | four or more signs 1
+   differently: more formula at an end (2-3 signs) | under four signs 1
+   differently: more formula at an end (4+ signs) | four or more signs 10
+   differently: otherwise different | four or more signs 90
+   differently: otherwise different | under four signs 33
+   typed alike, another number of commas outside brackets | four or more signs 2
+== h111_new/v20
+   typed alike 71
+   typed differently 2
+   differently: more formula at an end (4+ signs) | under four signs 1
+   differently: otherwise different | four or more signs 1
+== h111_new/third_g1
+   (reserved pages left out) 1
+   typed alike 844
+   typed differently 62
+   differently: a line under a part of the formula | four or more signs 1
+   differently: a line under the whole formula | four or more signs 6
+   differently: more formula at an end (1 signs) | four or more signs 1
+   differently: more formula at an end (1 signs) | under four signs 2
+   differently: more formula at an end (2-3 signs) | four or more signs 2
+   differently: more formula at an end (2-3 signs) | under four signs 1
+   differently: more formula at an end (4+ signs) | four or more signs 3
+   differently: more formula at an end (4+ signs) | under four signs 1
+   differently: otherwise different | four or more signs 25
+   differently: otherwise different | under four signs 20
+   typed alike, another number of commas inside brackets | four or more signs 1
+   typed alike, another number of commas outside brackets | four or more signs 1
+== h111_new/third_g2
+   typed alike 510
+   typed differently 29
+   differently: brackets or a brace at an end, nothing else (1) | four or more signs 3
+   differently: brackets or a brace at an end, nothing else (2) | four or more signs 1
+   differently: otherwise different | four or more signs 22
+   differently: otherwise different | under four signs 3
+   typed alike, another number of commas outside brackets | four or more signs 1

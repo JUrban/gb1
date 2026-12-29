@@ -180,6 +180,12 @@
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
   "| l10 | $a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$ | $(9) \\quad a \\neq b \\& b \\neq c \\& a \\neq c \\& c \\neq d \\& a \\neq d \\& b \\neq d$ |",
+  "",
+  "At 1 formula that counts as read alike the two readers put the commas inside brackets differently (the comparison does not count commas, so `f(a,b)` and `f(ab)` are the same signs to it); the first reading is printed:",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l05 | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$ | $(B) \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c) \\vee Zw(ca,b)$ |",
   ""
  ],
  "third": [

@@ -22544,3 +22544,12 @@ The line under a formula stays as it is (a doubt mark on formulas whose signs no
 the doubt, but the line is ink, and whether it is there is a question for a reader with the photograph;
 seven places, to be put together with the four ends and the brackets when a round is built for the gap
 rows).
+
+## H112 result: the comma note stands on one page; nothing else differs (29 Dec 2026, 01:06 UTC)
+
+Registered at `331e91fb` (remote = local before the builds).  1927: `rebuild_edition.sh` with the note: 0
+files differ from the published edition.  1929/30: `chain96.sh`: of 96 records one differs (page 55), in
+the notes on the second reading alone, by the sentence and the one-row table for row 5 (the collator's
+`Zw(c,a,b)` beside the second reader's `Zw(ca,b)`); third readings as stored; 125 pages built, one page
+file differs.  Tests 454 of 454.  As expected.  Script, sums and a README of the count:
+`annotations/gaps2930/kinds_h112/`.
