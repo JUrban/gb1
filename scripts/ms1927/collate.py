@@ -968,7 +968,37 @@ def second_reading_section(A):
         if tl.get("questions"): out.append("")
     if extra:
         out += ["Only in the second reading: " + "; ".join(f"l{x['row']:02d} {cell(x['text'])}" for x in extra) + ".", ""]
+    if os.environ.get("GB_COMMA_NOTE", "1") != "0":          # 0: the page notes as before 29 Dec 2026
+        cm = [t for t in A["tokens"] if not t["struck"] and commas_differ(t)]
+        if cm:                                              # the comparison does not count commas (formulas.fnorm): say where they stand differently inside brackets
+            out += [f"At {len(cm)} formula{'s' if len(cm) != 1 else ''} that count{'s' if len(cm) == 1 else ''} as read alike the two readers put the commas inside brackets differently "
+                    "(the comparison does not count commas, so `f(a,b)` and `f(ab)` are the same signs to it); the first reading is printed:", "",
+                    "| row | first reading (printed) | second reading |", "|---|---|---|"]
+            out += [f"| l{t['row']:02d} | {cell(first(t))} | {cell(t['second']['text'])} |" for t in cm] + [""]
     return out
+
+
+def commas_inside(text):
+    """The number of commas of a typed formula that stand inside round or square brackets."""
+    d = n = 0
+    for c in re.sub(r"\\[a-zA-Z]+|\\.", " ", text or ""):
+        if c in "([":
+            d += 1
+        elif c in ")]":
+            d = max(0, d - 1)
+        elif c == "," and d:
+            n += 1
+    return n
+
+
+def commas_differ(t):
+    """A formula that counts as read alike by two readers (formula for formula, or one of them with a label or a
+    comma joined to it) whose two typings have another number of commas inside brackets: an argument list divided
+    differently, which the comparison cannot see (the other worker's note 130, page 55 row 5 of 1929/30)."""
+    s = t.get("second") or {}; dv = s.get("divided") or {}
+    if not s.get("same") or not s.get("text") or s.get("reordered") or s.get("row") is not None or (dv and not dv.get("first") == 1 == dv.get("second")):
+        return False
+    return str(t["text"]).startswith("$") and commas_inside(t["text"]) != commas_inside(s["text"])
 
 
 def collated_text(tokens, word_at, struck=False):

@@ -815,3 +815,20 @@ def test_one_written_token_cannot_serve_two_joins():
     for first, second in ((whole(), two()), (two(), whole())):
         cnt, extra = F.compare(first, second, "P")
         assert all(t["second"]["same"] for t in first) and not extra and not cnt["joins held: one written token would serve two formulas"]
+
+
+def test_commas_inside_brackets_that_the_comparison_does_not_count_are_noted():
+    """The other worker's note 130: `Zw(ca,b)` beside `Zw(c,a,b)` is the same signs to the comparison; the page says so."""
+    import formula_check as F
+    tok = lambda text, row, k=None, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    first = [tok("(B)", 5, new=True), tok("$a \\neq b \\to Zw(b,a,c) \\vee Zw(c,a,b)$", 5, 1), tok("$f(a, b) = c, d$", 6, 1), tok("$g(a,b)$", 7, 1)]
+    second = [tok("$(B) \\quad a \\neq b \\to Zw(b,a,c) \\vee Zw(ca,b)$", 5, 1), tok("$f(a,b) = c d$", 6, 1), tok("$g(a,b)$", 7, 1)]
+    F.compare(first, second, "P"); assert all(t["second"]["same"] for t in first[1:])
+    assert C.commas_inside("$Zw(c,a,b) \\vee \\{a, b\\}, c$") == 2 and C.commas_differ(first[1]) and not C.commas_differ(first[2]) and not C.commas_differ(first[3])
+    sec = "\n".join(C.second_reading_section(dict(tokens=first, second_formula_reading=dict(by="a second reader"))))
+    assert "At 1 formula that counts as read alike the two readers put the commas inside brackets differently" in sec and "Zw(ca,b)" in sec
+    os.environ["GB_COMMA_NOTE"] = "0"
+    try:
+        assert "commas inside brackets" not in "\n".join(C.second_reading_section(dict(tokens=first, second_formula_reading=dict(by="a second reader"))))
+    finally:
+        del os.environ["GB_COMMA_NOTE"]

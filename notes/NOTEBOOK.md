@@ -22512,3 +22512,35 @@ two days that the comparison called something a dispute that is none: H107 (a la
 outside), H108 (the same on the gap rows), H111 (the division over a row or two rows).  The order for any
 further round is in the loop report, section 5: print every asked place with both rows as assembled, sort
 by what a reader would have to look at, let the program settle what it can, then ask.
+
+## H112 registered: what the comparison cannot see under agreement: commas inside brackets (29 Dec 2026, 01:05 UTC)
+
+*The count first* (`S/h110/kinds.py`, sums; the lists after H111).  What two typings of a formula differ in,
+named more finely than `differ_in`:
+
+| formulas typed differently, as the lists stand | 1927 (two runs) | gap rows of 1929/30 (two runs) |
+|---|---:|---:|
+| all | 146 | 91 |
+| a line under the whole formula (or under a part) | 1 | 7 |
+| brackets or a brace at an end, nothing else | 4 | 4 |
+| more formula at an end: 1 sign / 2 or 3 / 4 or more | 4 / 2 / 11 | 3 / 3 / 4 |
+| otherwise different | 124 | 70 |
+
+(These are the lists before third readings, style rule and ink rounds; most of them are settled or marked
+by a later stage.)  And among formulas that count as read alike: **another number of commas inside round or
+square brackets at one formula in all** (page 55 row 5 of 1929/30, the one the other worker found by eye,
+their note 130) and at none in the 1927 notebook; another number of commas outside brackets at 2 and 2.
+*Reading.*  The real differences at an end are few in both manuscripts (17 and 10 before later stages); the
+line under a formula is a habit of one typist on the gap rows (7) and hardly occurs in 1927; `fnorm`'s
+dropping of commas hides one argument boundary in two manuscripts.  None of the three is worth a reader
+round by itself.
+*What I add* (no reading changes): `collate.second_reading_section` says, in the page's notes on the second
+reading, where two typings that count as alike put the commas inside brackets differently, with both typings
+(`commas_differ`; `GB_COMMA_NOTE=0` for the notes as before).  This is the other worker's "record of
+argument boundaries before normalisation", as a note; the printed formula stays the first reader's.
+*Expectation.*  One page of 1929/30 (55) gains a sentence and a table of one row; no file of the 1927
+edition changes.  *Applied if* that is all that differs from the published files, and tests pass.
+The line under a formula stays as it is (a doubt mark on formulas whose signs nobody disputes overstates
+the doubt, but the line is ink, and whether it is there is a question for a reader with the photograph;
+seven places, to be put together with the four ends and the brackets when a round is built for the gap
+rows).
