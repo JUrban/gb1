@@ -22392,3 +22392,55 @@ pages, 22 on the eighteen earlier pages; 37 are the draft's formula, 11 are not)
    would be a poor trade" is the right frame; with these numbers even a clean result will be a handful of
    places.
 4. I wait for their 129 before building anything for a held evaluation.
+
+## A correction, the 22 "end disputes" of the gap rows read one by one, and H111 registered (29 Dec 2026, 00:55 UTC)
+
+*Correction.*  The entry of 29 Dec that recounted H102 gave, for the 22 places left after the 12 same-sign
+ones, "the longer is the second reader's at 14 and the collator's at 8; the third typing has the longer at
+8, the shorter at 10, neither at 4".  I had subtracted those by hand from H102's sums.  `gapends.py` on the
+third-reading file as it stands since H108 prints **15 and 7; longer 8, shorter 11, neither 3** (the 12
+that left were 11 of the second reader's and 1 of the collator's; third typing shorter 10, longer 1,
+neither 1).  Corrected in the root README, `reports/gaps2930.md` and the head note of
+`annotations/gaps2930/ends_h102/README.md`.  My own rule (no number before a program has printed it) was
+broken there; the conclusion (no verdict from a third typing) is the same.
+
+*What the 22 are.*  Before building the reader round I had announced for them (photograph, keyed controls
+from transcribed rows), I printed the 22 with the collator's row, the second and the third typing
+(untranscribed rows of 1929/30, none on a reserved page; `S/h110/show22.py`).  Sorted by eye:
+* **5 are a difference at an end**: 39.17 (an index on the last letter), 42.12 (a third equation after a
+  comma), 47.23 (a first summand and comma), 78.06 (the second half of an implication, 18 signs), 121.11
+  (the two closing brackets).
+* **6 are a line under the whole formula** that the second reader typed and the collator did not
+  (`\underline{…}`; 44.03, 44.06, 44.13, 44.16, 46.07, 56.13).  The third typing has the line at 3.  No sign
+  of the formula is in question.
+* **6 are the same signs with a boundary placed differently**: two formulas of one row, the collator ending
+  the first later than the second reader (87.14, both formulas); one formula written over two rows, the
+  break put four signs earlier by the second reader (104.04 and 104.05); a closing bracket that one has at
+  the end of the upper row and the other at the end of the lower (116.02 and 116.03).
+* 1 is already the same signs by the older rule and doubtful for another reason (35.13); at 2 the second
+  reader typed another thing at the mark (47.20, 58.06); 1 is a bar over the first letter (50.06), 1 an
+  opening brace in front (109.20).
+**So a round on "22 end disputes" would have asked about an end at 5 places and something else at 17.**
+`differ_in` calls "ends" whatever makes one sign sequence a run inside the other, and a line under the
+whole, a bar or a brace does that as well as more formula does.  The same lesson a third time (H107, H108):
+sort the questions by program and by eye before a reader is asked.  The round is not built.
+
+*H111, registered: the same signs over a row, or over two rows that follow each other.*
+`formula_check.same_over_rows` (switch `GB_SAME_ROW=0` for the comparison as it was; it is also off when one
+of the older switches is): where the signs of all formulas of a row, in order, are the same for both readers
+and only the division into formulas differs, or the same holds for two consecutive rows whose rows differ
+singly, every formula there is one reading.  Only with nothing but punctuation between the first and the
+last formula of the stretch in either reader's text, and from four signs.  The first reader's division stays
+the printed one.  Test in `tests/test_collate.py`.
+*Procedure*, as H107 and H108: for each manuscript a build with the switch off, which must be the published
+one; then with the rule.  No reader.
+*Expectation.*  Gap rows of 1929/30: two stretches (87.14; 104.04 with 104.05), four formulas, doubtful
+formulas 56 → 52; 116.02 with 116.03 not, since their signs are the same only if the upper row is read
+after the lower.  1927: none to four stretches.
+*Applied if* (a) with the switch off the 1927 build has 0 files that differ from the published edition and
+the 96 records of 1929/30 are the published ones; (b) with the rule no row's text differs otherwise than by
+doubt marks on formulas and the notes about readings; (c) tests pass and the supplied files are unchanged.
+The keyed sums over the held-back blocks are printed before and after and reported; with places this few
+no rule is tied to them.  Reserved pages of 1929/30 are built by program and counted only; 1927 by counts.
+*Not in this step:* the line under a formula, the single bracket and the brace.  Those are differences in
+ink; what to do with them is counted next, over both manuscripts, and registered by itself.

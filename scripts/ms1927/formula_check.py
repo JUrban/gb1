@@ -265,6 +265,8 @@ def compare(tokens, other, page, read=None, neighbours=False):
                                 extra.remove(e); cnt["only the second reader"] -= 1
                     tokens[idx]["second"] = dict(text=" ".join(other[u]["text"] for u in got), same=True, divided=dict(first=1, second=len(parts), joined=len(got) - len(parts)))
                 cnt[(k, "different")] -= 1; cnt[(k, "same")] += 1; cnt["same signs, divided differently"] += 1; cnt["of the divided: joined with what stands next to the formula"] += 1
+    if all(os.environ.get(v, "1") != "0" for v in ("GB_SAME_ROW", "GB_SAME_JOINED", "GB_SAME_DIVIDED")):     # each older switch gives the comparison of its day
+        same_over_rows(tokens, other, A, B, read, cnt, extra)
     # `neighbours`: writing between two rows is given to the one by one reader and to the other by the other: a
     # formula of four or more symbols for which the second reader has none in its row, and the same symbols, alone,
     # in the row above or below, is the same formula.  Shorter ones can agree by chance.  Not for a run whose
@@ -278,6 +280,53 @@ def compare(tokens, other, page, read=None, neighbours=False):
             t["second"] = dict(text=x["text"], same=True, row=x["row"])
             cnt[(k, "no formula there")] -= 1; cnt[(k, "same")] += 1; cnt["only the second reader"] -= 1; cnt["same, one row apart"] += 1
     return cnt, extra
+
+
+def same_over_rows(tokens, other, A, B, read, cnt, extra, shortest=4):
+    """The same signs in the same order over a whole row, or over two rows that follow each other, divided
+    differently among the formulas (H111): one reader ends a formula where the other goes on to the next sign
+    (`$A_1, A_2, \\dots$ , $A_n$` beside `$A_1$` `$A_2, \\dots, A_n$`), or puts the break of a formula written over
+    two rows a few signs earlier.  The comparison of pairs calls each such formula a difference at an end.  Every
+    formula of the row or rows that is not the same already becomes the same reading (`divided` with `rows`: 1
+    or 2); the formulas only the second reader has there are no longer extra.  The first reader's division stays
+    the printed one.  Only where nothing but punctuation stands between the first and the last formula of the
+    stretch, in the text of either reader: a word or an unread place between two formulas is writing that a
+    formula of the other reader would run across (the caution of H107).  Not under `shortest` signs in all (two
+    short rows can agree by chance)."""
+    seq = lambda F: one_glyph(tuple(s for f in F for s in f[1]))
+
+    def clear(span, a, toks):
+        idx = {f[0] for f in a}; lo, hi = min(idx), max(idx)
+        for j in range(lo + 1, hi):
+            t = toks[j]
+            if j in idx or t["struck"] or not str(t["text"]).strip() or ((t.get("pg") or span[0][0]), t["row"]) not in span:
+                continue
+            if not re.fullmatch(r"[^\w$⟨¤◌]+", str(t["text"]).strip()):
+                return False
+        return True
+    open_ = lambda key: any(not (tokens[f[0]].get("second") or {}).get("same") for f in A.get(key, [])) or any((e["pg"], e["row"]) == key for e in extra)
+    keys = sorted(k for k in set(A) | set(B) if read is None or k[0] in read); done = set()
+    spans = [(k,) for k in keys] + [(k, k2) for k, k2 in zip(keys, keys[1:]) if k2 == (k[0], k[1] + 1)]
+    for span in spans:                                         # single rows first, then pairs of rows
+        if any(k in done for k in span) or not any(open_(k) for k in span):
+            continue
+        a = [f for k in span for f in A.get(k, [])]; b = [f for k in span for f in B.get(k, [])]
+        if not a or not b or len(seq(a)) < shortest or seq(a) != seq(b) or not clear(span, a, tokens) or not clear(span, b, other):
+            continue
+        if len(span) == 2 and (not all(A.get(k) and B.get(k) for k in span) or all(seq(A[k]) == seq(B[k]) for k in span)):
+            continue                                           # two rows: both readers have formulas in both, and the rows differ singly
+        text = " ".join(f[2] for f in b)
+        for k in span:
+            for f in A.get(k, []):
+                t = tokens[f[0]]; sec = t.get("second") or {}
+                if sec.get("same"):
+                    continue
+                c = length_class(len(f[1])); cnt[(c, "no formula there" if sec.get("text") is None else "different")] -= 1; cnt[(c, "same")] += 1
+                t["second"] = dict(text=text, same=True, divided=dict(first=len(a), second=len(b), rows=len(span)))
+            for e in [e for e in extra if (e["pg"], e["row"]) == k]:
+                extra.remove(e); cnt["only the second reader"] -= 1
+        done.update(span); cnt["same signs, divided differently"] += 1
+        cnt["of the divided: the same signs over the whole row" if len(span) == 1 else "of the divided: the same signs over two rows"] += 1
 
 
 def kept_below_cutoff(A, second_edits, name, minc=None):
@@ -342,6 +391,7 @@ def main():
     print(f"   of the same: the same signs in the same order, divided into formulas differently by the two: {tot['same signs, divided differently']} places")
     print(f"   of the same: the same formulas at one mark, typed in another order by the two: {tot['same formulas at one mark, in another order']} places")
     print(f"   of the divided: one reader's formula is the other's joined with a comma, a label or a formula next to it: {tot['of the divided: joined with what stands next to the formula']} places")
+    print(f"   of the divided: the same signs over the whole row {tot['of the divided: the same signs over the whole row']}, over two rows that follow each other {tot['of the divided: the same signs over two rows']} (stretches)")
     print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 
 

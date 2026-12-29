@@ -767,3 +767,34 @@ def test_a_divided_word_counts_as_division_only_in_the_order_of_reading():
     assert K["division"] == 0
     K, _ = DK.kinds("der hausbau hier".split(), "der bau haus hier".split(), either=True)
     assert K["division"] == 1                                    # as it was counted before
+
+
+def test_the_same_signs_over_a_row_or_two_rows_divided_differently():
+    """H111: one reader ends a formula where the other goes on; the signs of the row, or of two rows, are the same."""
+    import formula_check as F
+    tok = lambda text, row, k=None, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    def lists():
+        first = [tok("also", 1, 1), tok("$A_1, A_2, \\dots$", 1, 2), tok(",", 1, new=True), tok("$A_n$", 1, 3), tok("falsch", 1, 4),       # the boundary between two formulas
+                 tok("benutzen:", 2, 1), tok("$(Ex)(y)[y = x \\& (u)(A(u)$", 2, 2), tok("$\\to y = u)]$", 3, 1),                         # the break of a formula over two rows
+                 tok("$A \\to B$", 5, 1), tok("und", 5, 2), tok("$C \\vee D$", 5, 3),                                                    # a word between: not this rule
+                 tok("$A \\to B$", 6, 1), tok(",", 6, new=True), tok("$C \\vee D$", 6, 2), tok("$E$", 7, 1),                              # the rows 6 and 7 agree singly or not at all
+                 tok("$a b$", 8, 1), tok(",", 8, new=True), tok("$c$", 8, 2)]                                                           # under four signs
+        second = [tok("also", 1, 1), tok("$A_1$", 1, 2), tok("$A_2, \\dots, A_n$", 1, 3), tok("falsch", 1, 4),
+                  tok("benutzen:", 2, 1), tok("$(Ex)(y)[y = x$", 2, 2), tok("$\\& (u)(A(u) \\to y = u)]$", 3, 1),
+                  tok("$A \\to$", 5, 1), tok("und", 5, 2), tok("$B C \\vee D$", 5, 3),
+                  tok("$A \\to B$", 6, 1), tok("$C \\vee D$", 6, 2), tok("$F$", 7, 1),
+                  tok("$a$", 8, 1), tok("$b c$", 8, 2)]
+        return first, second
+    first, second = lists(); cnt, extra = F.compare(first, second, "P")
+    assert first[1]["second"]["same"] and first[3]["second"]["same"] and first[1]["second"]["divided"] == dict(first=2, second=2, rows=1)
+    assert first[6]["second"]["same"] and first[7]["second"]["same"] and first[7]["second"]["divided"] == dict(first=2, second=2, rows=2)
+    assert not first[8]["second"]["same"] and not first[10]["second"]["same"]
+    assert first[11]["second"]["same"] and "divided" not in first[11]["second"] and not first[14]["second"]["same"]
+    assert not first[15]["second"]["same"]
+    assert cnt["of the divided: the same signs over the whole row"] == 1 == cnt["of the divided: the same signs over two rows"] and not extra
+    os.environ["GB_SAME_ROW"] = "0"
+    try:
+        first, second = lists(); cnt, extra = F.compare(first, second, "P")
+        assert not first[1]["second"]["same"] and not first[7]["second"]["same"] and not cnt["same signs, divided differently"]
+    finally:
+        del os.environ["GB_SAME_ROW"]

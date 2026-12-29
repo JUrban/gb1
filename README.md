@@ -358,7 +358,7 @@ Working notes with every experiment, dead end and decision are in
   rule on the untranscribed rows of 1929/30 (H108): 15 places become one reading (eight of them the labelled
   axioms of page 55), doubtful formulas 59 → 56, six pages rebuilt.  Two earlier counts are corrected by it: H100's
   "the longer typing is in the ink" is 19 of 21 real end differences (was 23 of 25), and H102's "a third typing
-  has the shorter" was mostly these label places (on the 22 real ones: longer 8, shorter 10, neither 4).
+  has the shorter" was mostly these label places (on the 22 real ones: longer 8, shorter 11, neither 3).
 - **28/29 Dec 2026: one capital letter, asked with no typing shown** (H105, H106;
   [`script_groups_h105`](annotations/ms1927/script_groups_h105/README.md),
   [`script_groups_h106`](annotations/ms1927/script_groups_h106/README.md); design after the other worker's
