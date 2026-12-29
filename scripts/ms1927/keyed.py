@@ -154,6 +154,8 @@ def sums(records):
     for size in ("long", "short", "all"):
         rs = [r for r in records if size == "all" or r.get("long") == (size == "long")]; d = out[size] = collections.OrderedDict()
         ag = [r for r in rs if r["kind"] == "agreed"]; d["two readings the same"] = dict(formulas=len(ag), as_the_key=sum(r["key"] == "first" for r in ag))
+        for name, part in (("first reader's certainty under 80", [r for r in ag if not r.get("sure", True)]), ("first reader's certainty 80 or more", [r for r in ag if r.get("sure", True)])):
+            d["two readings the same, " + name] = dict(formulas=len(part), as_the_key=sum(r["key"] == "first" for r in part))     # H113: is the mark of an unsure first reader earned where a second reader typed the same?
         off = collections.Counter(r["off"] for r in ag if r.get("off"))
         if off:
             d["two readings the same, not as the key: how"] = dict(sorted(off.items()), places=sum(off.values()))
@@ -206,7 +208,7 @@ def main():
         if sec is None:
             continue
         if sec["same"] or not sec["text"]:
-            by_run[run].append(dict(kind="agreed" if sec["same"] else "none", long=len(F) >= C.SECOND_FROM, key="first" if tuple(K) == F else "neither", off=off_the_key(K, F))); continue
+            by_run[run].append(dict(kind="agreed" if sec["same"] else "none", long=len(F) >= C.SECOND_FROM, key="first" if tuple(K) == F else "neither", off=off_the_key(K, F), sure=(t.get("cert") or 0) >= 80)); continue
         r = judge_place(K, first, sec["text"], (t.get("third_typing") or {}).get("text"))
         v = V.get(names.get((n, i)))
         if v and v["argument"] in ("first", "second"):

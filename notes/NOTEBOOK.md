@@ -22553,3 +22553,47 @@ the notes on the second reading alone, by the sentence and the one-row table for
 `Zw(c,a,b)` beside the second reader's `Zw(ca,b)`); third readings as stored; 125 pages built, one page
 file differs.  Tests 454 of 454.  As expected.  Script, sums and a README of the count:
 `annotations/gaps2930/kinds_h112/`.
+
+## The 48 doubtful formulas of the gap rows sorted by why they are marked; H113 registered (29 Dec 2026, 01:10 UTC)
+
+*Sorted* (`S/h110/open48.py` prints them with the three typings; `S/h110/why48.py` sums; non-reserved pages).
+On the rows that still carry a doubtful formula, 52 formula tokens could carry the mark:
+
+| the collator's certainty | the second reader | the third, blind typing | tokens |
+|---|---|---|---:|
+| under 80 | the same, sign for sign | another | 15 |
+| under 80 | the same | as the first | 3 |
+| 80 or more | different | as the second | 10 |
+| under 80 | different | as the second | 3 |
+| 80 or more | different | another | 11 |
+| under 80 | different | another, or as the first | 3 |
+| either | none | none, or another | 7 |
+
+Three things stand out.  (1) **The largest class is not a dispute between typings: the collator was unsure
+and the second reader typed the same formula** (15).  The third typing at these is mostly of something
+else (another formula of the row, half of the formula), or differs in a tilde, a bracket, the alphabet of two
+capitals.  (2) At 13 the second and the third reader, blind to each other, typed the same formula, which
+is not the collator's; both are of one make.  (3) Seven have one witness only.
+*The same class in the 1927 notebook* (lists of the published build, no key): of 1,320 formulas the
+collator typed 116 with certainty under 80; at 38 of these (22 of four or more signs, 16 shorter) the
+second reader typed the same.  All carry the mark by the chain's rule (certainty under 80 marks a formula
+whatever the second reading says); 36 have no third typing.
+
+*H113, registered: is the mark of an unsure collator earned where a second reader typed the same?*
+`keyed.py` gets one more split (agreed formulas by the first reader's certainty, under 80 and 80 or more;
+sums only) and is run on the held-back blocks and, separately, on the development blocks.  No reader.
+*Expectation.*  Few places: the keyed blocks pair with about a ninth of the notebook's formulas, so 3 to 8
+unsure agreed formulas on the held-back blocks; as the draft at about the rate of the sure ones (76 of 89
+in all).
+*Rule.*  If, held-back and development blocks together, there are at least 8 unsure agreed formulas and at
+least three quarters of them are the draft's, then a formula typed with certainty under 80 is printed
+without the mark where the second reader, blind to the collator and of the other make, typed it sign for
+sign, in both manuscripts, unless a later stage set or kept a mark there (the reader of the argument, a
+kept mark after a look at the photograph) or a third blind typing differs from it in fewer than a third of
+its signs.  That is registered here as the rule to be *tested next* (switch-off build equal to the
+published one, counts, the keyed sums before and after), not installed by this count.  Fewer than 8, or
+under three quarters: no rule; the class goes to a reader with the photograph when a round is built.
+*Limits known beforehand.*  The draft has slips of its own, so "not the draft's" overstates the faults.
+H106 and H109: agreement of these two makes does not check letter style, and one agreed long formula in
+five differs from the draft in signs; the rule would not make these places better than other agreed
+formulas, only no worse marked.
