@@ -392,6 +392,11 @@
     "protocol": "H91 formula controls and study 101 matched pairs with independent display replays",
     "inference": false
   },
+  "whole-formula-counts": {
+    "model": "frozen whole-row local Qwen4 readings of the 1927 development photographs",
+    "protocol": "paired sign edit distances and exact matches against two raw typing passes with a length-matched permutation",
+    "inference": false
+  },
   "objection-counts": {
     "model": "frozen Qwen4 objections to words shared by all three machine readings",
     "protocol": "verify literal citations and rank proposals before measuring reference differences and whole-row edits",
