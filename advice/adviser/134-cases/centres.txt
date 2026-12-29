@@ -1,0 +1,36 @@
+# Centre of connective in the half-size diagnostic. Outer term, M.
+# Index order within groups matters. v means universal disjunction.
+47.12 501 724 vAM
+47.11a 632 681 vAM
+47.11b 784 688 vAM
+47.11c 918 704 vAM
+47.13a 485 786 +AM
+47.13b 672 784 +AM
+47.13c 844 794 +AM
+47.13d 946 825 +AM
+
+47.16a 214 1004 vAM
+47.16b 378 1008 vAM
+47.16c 628 1007 +AM
+47.16d 847 1007 +AM
+47.17a 198 1069 vBM
+47.17b 372 1072 vBM
+47.17c 605 1077 +BM
+47.17d 839 1071 +BM
+
+48.02a 201 180 vAM
+48.03a 190 234 vBM
+48.02b 655 194 vAM
+48.03b 617 234 +BM
+48.02c 857 198 vAM
+48.03c 852 236 +BM
+
+# Proposed rejects, for checking the interpretation only.
+47.19a 143 1218 vAM
+47.20a 132 1258 vBM
+47.19b 595 1216 vAM
+47.20b 584 1260 +BM
+47.19c 810 1229 +AM
+47.20c 796 1267 +BM
+47.22 434 1316 +AM
+47.23 421 1353 +BM
