@@ -137,10 +137,10 @@ def example_scores(slots, photos, scores):
 
 
 def main():
-    skeleton, slots, photos, graph, y, scores, table, trials, extra = e.collect()
-    proof_scores(skeleton, slots, photos, graph, y, scores, extra)
-    list_scores(table, trials)
-    example_scores(slots, photos, scores)
+    d = e.collect()
+    proof_scores(d.skeleton, d.slots, d.photos, d.graph, d.y, d.scores, d.extra)
+    list_scores(d.table, d.trials)
+    example_scores(d.slots, d.photos, d.scores)
 
 
 if __name__ == "__main__":

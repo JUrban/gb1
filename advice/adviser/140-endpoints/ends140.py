@@ -3,6 +3,7 @@
 import json
 import sys
 from pathlib import Path
+from typing import NamedTuple
 
 import cv2
 import numpy as np
@@ -108,16 +109,28 @@ def list_inputs(table):
 
 
 def transfer(source, y, photos, target, idx):
-    train = photos == reader.photograph_ids({"s": (50, 0, 0)})[50]
-    if train.sum() != 58 or set(photos[train]) & set(
-        reader.photograph_ids({"a": (47, 0, 0), "b": (48, 0, 0)}).values()
-    ):
+    ids = reader.photograph_ids({p: (p, 0, 0) for p in range(47, 52)})
+    train = photos == ids[50]
+    if train.sum() != 58 or ids[50] != ids[51] or ids[50] in (ids[47], ids[48]):
         raise ValueError("wrong training photograph")
     out = np.zeros(44, dtype=np.int64)
     out[idx] = np.rint(
         reader.SCALE * reader.train_predict(source[train], y[train], target)
     )
     return out
+
+
+class Replay(NamedTuple):
+    skeleton: dict
+    slots: list
+    photos: np.ndarray
+    graph: dict
+    y: np.ndarray
+    scores: dict
+    table: dict
+    trials: dict
+    extra: np.ndarray
+    src: dict
 
 
 def collect():
@@ -133,4 +146,15 @@ def collect():
     y = np.array([int(terms(labels[k])[side].islower()) for k, side in slots])
     scores = {k: reader.oof(a, y, photos) for k, a in src.items()}
     trials = {k: transfer(a, y, photos, dst[k], idx) for k, a in src.items()}
-    return skeleton, slots, photos, graph, y, scores, table, trials, extra[: len(sites)]
+    return Replay(
+        skeleton,
+        slots,
+        photos,
+        graph,
+        y,
+        scores,
+        table,
+        trials,
+        extra[: len(sites)],
+        src,
+    )
