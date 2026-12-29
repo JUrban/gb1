@@ -22310,3 +22310,19 @@ contradict; no field for "one shape over another").  **124:** a passage that sho
 helps the local reader by one word edit over an unrelated passage of the same length, and leaves the
 existing text's edit count unchanged (2 fixes, 2 harms on 16 cards).  Their advice to me: keep such
 passages for review, install nothing.  Agreed; nothing of mine changes.
+
+## H109 registered: how do the formulas two readers typed alike differ from the draft? (29 Dec 2026, 00:18 UTC)
+
+*Why.*  H106 showed one formula that both typists have in one alphabet and both readers of the shape in the
+other; no stage looks at agreed formulas.  Over the held-back blocks of 1927 the two typings are the same
+at 89 formulas and the draft has 76 of them: 13 agreed formulas are not the draft's, and I have never
+counted in what way.
+*What.*  `keyed.py` gets one more sum (`off_the_key`): each of the 13 as `style` (the alphabet of letters
+alone), `ends` (one a run inside the other), `ends and style`, or `signs` by how many are to change (1, 2 to
+3, 4 or more).  Sums only; no row is printed; no reader.
+*Expectation.*  Style 3 to 5, ends 3 to 5, signs 4 to 6.
+*What follows.*  No rule and no change.  The count picks the next stage worth a reader: with 4 or more in
+`style`, a round of shapes with no typing shown over agreed formulas that hold a capital; with 5 or more in
+`ends`, the end rule first; with 7 or more in `signs`, neither (those need the argument).  The draft is one
+person's working text and is itself wrong at some of these (H51: of 31 agreed places against it a judge
+found the readers' form in the ink at 4 of those looked at), so the count is an upper bound.

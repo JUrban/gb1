@@ -131,12 +131,32 @@ def place_names(lists, V, AR):
     return out
 
 
+def off_the_key(K, F):
+    """How a formula that two readers typed alike differs from the draft's (H109): None where it does not; `style`
+    (the alphabet of letters alone), `ends` (one is a run of signs inside the other), `ends and style`, or
+    `signs: 1`, `signs: 2-3`, `signs: 4+` (signs to change, letter styles not counted)."""
+    K, F = list(K), list(F)
+    if K == F:
+        return None
+    k, f = plain_letters(K), plain_letters(F)
+    if k == f:
+        return "style"
+    inside = lambda a, b: len(a) < len(b) and any(b[i:i + len(a)] == a for i in range(len(b) - len(a) + 1))
+    if inside(k, f) or inside(f, k):
+        return "ends" if (inside(K, F) or inside(F, K)) else "ends and style"
+    d = dist(k, f)
+    return "signs: 1" if d <= 1 else "signs: 2-3" if d <= 3 else "signs: 4+"
+
+
 def sums(records):
     """Counts over the records of `judge_place` (and the agreed formulas) -> nested dict of numbers only."""
     out = collections.OrderedDict()
     for size in ("long", "short", "all"):
         rs = [r for r in records if size == "all" or r.get("long") == (size == "long")]; d = out[size] = collections.OrderedDict()
         ag = [r for r in rs if r["kind"] == "agreed"]; d["two readings the same"] = dict(formulas=len(ag), as_the_key=sum(r["key"] == "first" for r in ag))
+        off = collections.Counter(r["off"] for r in ag if r.get("off"))
+        if off:
+            d["two readings the same, not as the key: how"] = dict(sorted(off.items()), places=sum(off.values()))
         nn = [r for r in rs if r["kind"] == "none"]; d["the second reader has none"] = dict(formulas=len(nn), as_the_key=sum(r["key"] == "first" for r in nn))
         for k in KINDS + ("any",):
             ks = [r for r in rs if r["kind"] in KINDS and (k == "any" or r["kind"] == k)]; c = collections.Counter()
@@ -186,7 +206,7 @@ def main():
         if sec is None:
             continue
         if sec["same"] or not sec["text"]:
-            by_run[run].append(dict(kind="agreed" if sec["same"] else "none", long=len(F) >= C.SECOND_FROM, key="first" if tuple(K) == F else "neither")); continue
+            by_run[run].append(dict(kind="agreed" if sec["same"] else "none", long=len(F) >= C.SECOND_FROM, key="first" if tuple(K) == F else "neither", off=off_the_key(K, F))); continue
         r = judge_place(K, first, sec["text"], (t.get("third_typing") or {}).get("text"))
         v = V.get(names.get((n, i)))
         if v and v["argument"] in ("first", "second"):

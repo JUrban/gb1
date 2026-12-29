@@ -86,3 +86,13 @@ def test_a_verdict_is_found_also_where_a_later_stage_settled_the_place():
          "p007_l02_f1": dict(first="$p + q = t$", argument="first")}                                  # the last: another first reading than H92 asked about
     assert KY.place_names(lists, V, AR) == {("P", 1): "p007_l01_f1", ("P", 2): "p007_l01_f2"}
     assert [p["name"] for p in AR.asked_places(lists)] == ["p007_l01_f2", "p007_l02_f1"]               # the settled one is not among the places to ask
+
+
+def test_how_an_agreed_formula_differs_from_the_draft():
+    import keyed as K
+    from formulas import fnorm
+    f = lambda t: fnorm(t)
+    assert K.off_the_key(f("$A \\to B$"), f("$A \\to B$")) is None
+    assert K.off_the_key(f("$\\mathfrak{A} \\to B$"), f("$A \\to B$")) == "style"
+    assert K.off_the_key(f("$A \\to B \\to C$"), f("$A \\to B$")) == "ends" and K.off_the_key(f("$\\mathfrak{A} \\to B \\to C$"), f("$A \\to B$")) == "ends and style"
+    assert K.off_the_key(f("$A \\to B$"), f("$A \\vee B$")) == "signs: 1" and K.off_the_key(f("$A \\to B \\to C$"), f("$a \\vee b \\vee c \\vee d$")) == "signs: 4+"
