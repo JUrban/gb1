@@ -22130,3 +22130,56 @@ tell` 40; of the two that each put with a known shape, one is `german` for both 
 *Not done.*  No change to the edition.  The question for a human reader, as narrow as I can put it: on one
 page, at four capitals of one name, which of two superposed shapes was written last; and whether the
 struck name with its replacement is read as the replacement.
+
+## The other worker's note 126 (result) read; two double prints in the published edition confirmed (29 Dec 2026, 00:00 UTC)
+
+`advice/adviser/126-borders/{README.md, for-alice.md, observations.tsv, votes.tsv}` read in full;
+`score126.py`, `bands126.py`, `test126.py` not run.  They looked at the ten asked places and five end
+controls of H100 outside the held-back blocks (photograph first, typings after, votes committed before the
+outcomes) and report: **at two places where H100 printed the longer second reading and H103 confirmed it
+(page 80 row 15, page 89 row 11), the extra signs were in the collator's row already, so the edition now
+prints that ink twice.**  Also: `\right.` (TeX's invisible delimiter) was shown to readers as a point at one
+place (page 89 row 24); packets should publish the page a row's ink is on beside the page it is printed
+on; and at page 85 rows 2 to 3 the longer reading is right as mathematics and belongs to two linked rows.
+*Checked* (our own lists, the two rows only; both pages are outside the held-back blocks, and the places
+are ones the other worker has now shown me: declared, as on 28 Dec for notes 118 to 120).  Both are as
+reported, and for a plainer reason than "ink beside the formula": **the two typists typed the same signs.**
+At 80.15 the collator has a formula, a comma and a second formula; the second typist has one formula that is
+those three joined.  At 89.11 the collator has a list label as a word and then the formula; the second
+typist has the label inside the formula.  The chain's rule for "the same signs, divided differently"
+(`formula_check.divided`, after their note 112) joins only pieces that follow each other directly; a comma
+or a label between them was enough to make the two typings count as different, and two rounds of readers
+were then asked to choose between two typings of the same ink.  Both makes answered correctly ("the longer
+one covers what is there") and the program turned a right answer into a wrong page.  My `extra_runs`
+check of H100 looked at the next token only and passed a comma and a label.
+*Cross-table of their fifteen votes with H100* (program, pages outside the held-back blocks): controls 5 of
+5 for both; at the ten asked places they see the extra ink at 8 and vote for one longer unit at 1.  Of the
+three first readings H100 printed plain there, they have reservations at two (53.25: another expression
+after a divider; 63.25: a second, taller closing curve of uncertain owner), both confirmed by H103.  Those
+are "the longer covers ink that is there": the question their note separates (is it there / does it belong
+to this formula) was one question in my brief.  Nothing changed for those; noted for the stage's brief.
+
+## H107 registered: the same signs divided differently, also across a comma, a label or a formula of the first reader's own (29 Dec 2026, 00:00 UTC)
+
+*Baseline, printed before the rule* (`S/h107/joined.py` on the lists as before H99; sums): 154 formulas
+have another second typing.  At **5** the second typing is, sign for sign, the first's formula joined with
+up to three tokens next to it in its row (3 on held-back pages, 2 on others; joined with: a formula 1, a
+comma and a formula 2, a label 1, a comma and a label 1).  All 5 were unsettled before H99; H100 asked 4 of
+them: 2 stayed as they were, **2 are the double prints above** (second printed, confirmed by H103).  The
+other way round (the first typing is the second's joined with a formula only the second reader has): 1
+place, on a page outside the held-back blocks.
+*Rule* (no reader).  In `formula_check.compare`: where the typings at a mark differ and one of them is,
+sign for sign and letter styles included, the other joined with up to three tokens directly next to it in
+the same row (no struck token, no unread place; a formula only if the other reader typed none for it), the
+two readers typed the same signs and divided them differently: the place is marked like the existing
+`divided` ones, the first reader's division is printed and there is no second reading.  `GB_SAME_JOINED=0`
+gives the lists as before.  `arbiter.apply_outcome` leaves a place alone where the two typings now count as
+the same, and the page's table says why.  `arbiter.extra_runs` (the check of H100 for later rounds) looks
+past a comma or an unread place and at a label.  `arbiter.signs` drops `\left.` and `\right.` as units.
+*Adopted if* the tests pass; the rebuilt edition differs from the published one only on pages of these six
+places; and over the held-back blocks the number of formulas that agree with the draft symbol for symbol
+does not fall (`keyed.py`, sums).  Otherwise the switch stays off and the result is reported.
+*Expectation.*  Six places become "the same"; the two double prints go; doubt marks on formulas fall by
+six to nine (the places and the first reader's formulas that had no partner); keyed agreement unchanged or
+up by one or two.
+*Cost.*  No reader.
