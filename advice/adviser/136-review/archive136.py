@@ -25,17 +25,35 @@ def parse(tex):
     return key.upper(), (int(a.islower()), int(b.islower()))
 
 
-def responses(keys, skeleton, reader):
-    if reader not in ("c", "f"):
-        raise ValueError(reader)
+def sites_by_row(keys, skeleton):
     sites = [(int(k[:2]), int(k[3:5]), skeleton[k]) for k in keys]
     if {p for p, _, _ in sites} != {49, 50, 51}:
         raise ValueError("expected the three development pages")
+    return sites
+
+
+def gap_numbers(p):
+    return {int(k) for k in json.loads((GAPS / f"p{p:03}.json").read_text())["rows"]}
+
+
+def eligible(keys, skeleton):
+    sites = sites_by_row(keys, skeleton)
+    counts = Counter(sites)
+    pages = {p: gap_numbers(p) for p in (49, 50, 51)}
+    return {
+        i
+        for i, site in enumerate(sites)
+        if counts[site] == 1 and site[1] in pages[site[0]]
+    }
+
+
+def responses(keys, skeleton, reader):
+    if reader not in ("c", "f"):
+        raise ValueError(reader)
+    sites = sites_by_row(keys, skeleton)
     answers = defaultdict(list)
     for p in (49, 50, 51):
-        gap_rows = {
-            int(k) for k in json.loads((GAPS / f"p{p:03}.json").read_text())["rows"]
-        }
+        gap_rows = gap_numbers(p)
         want = {r for page, r, _ in sites if page == p} & gap_rows
         src = GAPS / f"answers/wave1/{reader}05/page{p:03}.edits.tsv"
         for line in src.read_text().splitlines():

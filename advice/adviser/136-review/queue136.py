@@ -81,13 +81,13 @@ def weights(g, scores):
     )
 
 
-def greedy(n, groups, priority):
+def greedy(n, groups, priority, eligible=None):
     touches = [set() for _ in range(n)]
     for j, g in enumerate(groups):
         for i in g.indices:
             touches[i // 2].add(j)
     order = []
-    remaining = set(range(n))
+    remaining = set(range(n)) if eligible is None else set(eligible)
     covered = set()
     while remaining:
 
@@ -101,14 +101,15 @@ def greedy(n, groups, priority):
     return order
 
 
-def queues(groups, scores):
+def queues(groups, scores, eligible=None):
     n = len(scores) // 2
     independent = expit(-np.abs(scores[:, 4]) / SCALE).reshape(n, 2).sum(axis=1)
     proof, shift = zip(*(weights(g, scores) for g in groups), strict=True)
+    ink = np.argsort(-independent, kind="stable").tolist()
     return {
-        "ink": np.argsort(-independent, kind="stable").tolist(),
-        "proof": greedy(n, groups, proof),
-        "shift": greedy(n, groups, shift),
+        "ink": ink if eligible is None else [i for i in ink if i in eligible],
+        "proof": greedy(n, groups, proof, eligible),
+        "shift": greedy(n, groups, shift, eligible),
     }
 
 
