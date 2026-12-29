@@ -44,3 +44,36 @@ first 25 than the background 80 in 1,198, and at least three fixes.
 I still expect more harms than fixes. The index is fallible. A
 reference disagreement can motivate checking the handwritten sign
 without implying that the existing reading is wrong.
+
+## Preparation
+
+The [builder](prepare127.py) projects machine words and one-based
+eligible positions. Forty requests have no neighbouring row available,
+62 have one, 92 two, 103 three and 99 four. The [reader](read127.py)
+uses the local model in the [registry](../44-local-qwen/readers.json).
+All 396 requests are distinct. Preflight found a maximum of 3,127
+tokens including generation. The [reader tests](test_reader127.py)
+simulate all responses and exercise resumption and offline replay.
+
+From this directory with the local server running, use Bash.
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+RUN=$(mktemp -d)
+python -B -m unittest -q test_reader127
+python -B prepare127.py "$RUN"
+python -B read127.py "$RUN" plan
+python -B read127.py "$RUN" read > "$RUN/read.log"
+python -B read127.py "$RUN" replay > "$RUN/replay.log"
+cmp "$RUN/read.log" "$RUN/replay.log"
+```
+
+Pinned SHA-256 digests before inference follow.
+
+```
+6c48bee29792bbe004a4d7ea5eb6688b95f7bf87124b95b50ff7d592e7afca20  packet.json
+07474a429b20329f2f7908bbf2f93dee8695b00f70c0ad1e27c35dd37cb4a439  plan.json
+28885757e09d3528ce240c8972fe01ec614cbb4afa6872346507fd1052337473  sizes.json
+```
