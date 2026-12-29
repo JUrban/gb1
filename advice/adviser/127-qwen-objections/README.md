@@ -77,3 +77,26 @@ Pinned SHA-256 digests before inference follow.
 07474a429b20329f2f7908bbf2f93dee8695b00f70c0ad1e27c35dd37cb4a439  plan.json
 28885757e09d3528ce240c8972fe01ec614cbb4afa6872346507fd1052337473  sizes.json
 ```
+
+## Evaluation
+
+The [scorer](score127.py) checks the three pinned inputs, replays all
+396 answers and rebuilds the machine packet. It validates positions
+and looks for one to five consecutive words within a single displayed
+row, using Unicode case folding. An objection that quotes only the
+challenged word goes in the uncited group. Within each group, rank
+by strength and break ties with the location hash before joining the
+reference. An ambiguous alignment can still yield a definite change
+in whole-row edit distance. The score therefore reports those two
+measures separately.
+
+Run the [scorer tests](test_score127.py) with simulated answers and
+then repeat the full evaluation with two hash seeds after replay.
+
+```bash
+REVIEW127_HOST="$RUN" python -B -m unittest -q test_reader127 test_score127
+for n in 1 2; do
+    PYTHONHASHSEED=$n python -B score127.py "$RUN" > "$RUN/aggregate-$n.json"
+done
+cmp "$RUN"/aggregate-{1,2}.json
+```
