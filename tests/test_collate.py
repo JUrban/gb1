@@ -480,14 +480,15 @@ def test_the_same_signs_divided_differently_are_one_reading():
     first, second = lists(); cnt, extra = F.compare(first, second, "P")
     assert first[1]["second"] == dict(text="$A \\to B$ $C \\vee D$", same=True, divided=dict(first=1, second=2))
     assert first[3]["second"]["same"] and first[4]["second"]["same"] and first[3]["second"]["divided"] == dict(first=2, second=1)
-    assert cnt["same signs, divided differently"] == 2 and not any("C \\vee D" in x["text"] for x in extra)
+    assert cnt["same signs, divided differently"] == 3 and not any("C \\vee D" in x["text"] for x in extra)
     assert first[6]["second"] == dict(text="$x + y$", same=False) and dict(pg="P", row=3, text="$= w$") in extra
-    assert not first[7]["second"]["same"] and not first[8]["second"]["same"] and not first[9]["second"]["same"]
-    assert cnt["only the second reader"] == len(extra) == 5
+    assert not first[7]["second"]["same"] and not first[9]["second"]["same"]                                # a word between the pieces; one piece too many
+    assert first[8]["second"] == dict(text="$u \\to v$ $\\to w$", same=True, divided=dict(first=1, second=2, joined=0))      # two marks side by side (H107)
+    assert cnt["only the second reader"] == len(extra) == 4 and cnt["of the divided: joined with what stands next to the formula"] == 1
     styles = [tok("$\\mathfrak{a} = b \\quad c$", 1, 1)], [tok("$a = b$", 1, 1), tok("$c$", 1, new=True)]
     F.compare(*styles, "P"); assert not styles[0][0]["second"]["same"]                                      # another alphabet is another sign
     sec = "\n".join(C.second_reading_section(dict(tokens=first, second_formula_reading=dict(by="a second reader"))))
-    assert "At 2 places the two readers typed the same signs in the same order and divided them differently" in sec
+    assert "At 3 places the two readers typed the same signs in the same order and divided them differently" in sec
     assert C.collated_text([first[1]], lambda _: None) == "$A \\to B \\quad C \\vee D$"                     # printed plain
     os.environ["GB_SAME_DIVIDED"] = "0"
     try:
@@ -495,6 +496,48 @@ def test_the_same_signs_divided_differently_are_one_reading():
         assert first[1]["second"] == dict(text="$A \\to B$", same=False) and first[4]["second"] == dict(text=None, same=False) and cnt["same signs, divided differently"] == 0
     finally:
         del os.environ["GB_SAME_DIVIDED"]
+    os.environ["GB_SAME_JOINED"] = "0"
+    try:
+        first, second = lists(); cnt, extra = F.compare(first, second, "P")
+        assert cnt["same signs, divided differently"] == 2 and not first[8]["second"]["same"] and len(extra) == 5      # as until 28 Dec 2026
+    finally:
+        del os.environ["GB_SAME_JOINED"]
+
+
+def test_the_same_signs_with_a_comma_a_label_or_a_formula_of_its_own_between():
+    """H107 (the other worker's note 126): one reader's formula is the other's joined with what stands next to it."""
+    import formula_check as F
+    tok = lambda text, row, k=None, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    first = [tok("nämlich", 1, 1), tok("$\\mathfrak{A} \\to \\mathfrak{B} 0$", 1, 2), tok(",", 1, new=True), tok("$\\mathfrak{B} 0 \\to (Ea) \\mathfrak{B} a$", 1, new=True),
+             tok("so:", 2, 1), tok("a)", 2, new=True), tok("$1 = 0', 2 = 0''$", 2, 2), tok("usw.", 2, 3),                  # a list label outside the formula
+             tok("$a) x = y$", 3, 1),                                                                                 # the other way round
+             tok("$A \\to B$", 4, 1), tok("⟨…⟩", 4, 2), tok("$B \\to C$", 4, new=True),                                 # an unread place between: not joined
+             tok("$A \\to B$", 5, 1), tok(",", 5, new=True), tok("$B \\to C$", 5, new=True), tok("$D$", 5, new=True),     # a piece left over: not the whole
+             tok("$A \\to B$", 6, 1), tok(",", 6, new=True), tok("$B \\to C$", 6, new=True),                             # another alphabet: another sign
+             tok("$A \\to B$", 7, 1), tok("weg", 7, 2, struck=True), tok("$\\to C$", 7, new=True)]                      # what this reader struck is not there
+    second = [tok("nämlich", 1, 1), tok("$\\mathfrak{A} \\to \\mathfrak{B} 0, \\mathfrak{B} 0 \\to (Ea) \\mathfrak{B} a$", 1, 2),
+              tok("so:", 2, 1), tok("$a) 1 = 0', 2 = 0''$", 2, 2), tok("usw.", 2, 3),
+              tok("a)", 3, new=True), tok("$x = y$", 3, 1),
+              tok("$A \\to B, B \\to C$", 4, 1), tok("⟨…⟩", 4, 2),
+              tok("$A \\to B, B \\to C$", 5, 1),
+              tok("$A \\to B, \\mathfrak{B} \\to C$", 6, 1),
+              tok("$A \\to B \\to C$", 7, 1), tok("weg", 7, 2)]
+    cnt, extra = F.compare(first, second, "P")
+    assert first[1]["second"]["same"] and first[1]["second"]["divided"] == dict(first=2, second=1, joined=1) and first[3]["second"] == first[1]["second"]
+    assert first[6]["second"]["same"] and first[6]["second"]["divided"] == dict(first=1, second=1, joined=1)
+    assert first[8]["second"]["same"] and first[8]["second"]["text"] == "a) $x = y$" and first[8]["second"]["divided"] == dict(first=1, second=1, joined=1)
+    assert not first[9]["second"]["same"] and first[11]["second"] == dict(text=None, same=False)
+    assert not first[12]["second"]["same"] and not first[16]["second"]["same"]
+    assert first[19]["second"]["same"] and first[21]["second"]["same"]
+    assert cnt["of the divided: joined with what stands next to the formula"] == 4 == cnt["same signs, divided differently"] and not extra
+    assert C.collated_text(first[:4], lambda _: None).count("(Ea)") == 1                                             # printed once, in the first reader's division
+    os.environ["GB_SAME_JOINED"] = "0"
+    try:
+        for t in first:
+            t.pop("second", None)
+        cnt, extra = F.compare(first, second, "P"); assert not first[1]["second"]["same"] and first[3]["second"] == dict(text=None, same=False) and not cnt["same signs, divided differently"]
+    finally:
+        del os.environ["GB_SAME_JOINED"]
 
 
 def test_the_same_formulas_in_another_order_and_two_commands_for_one_shape_are_one_reading():

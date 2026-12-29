@@ -61,6 +61,7 @@ def signs(text):
     into its German form or back, and never leaves the command without its letter (the fault of the controls of
     H92, where a bare `\\mathfrak` was put into formulas)."""
     s = re.sub(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " ", (text or "").replace("$", " "))
+    s = re.sub(r"\\(?:left|right)\s*\.", " ", s)              # TeX's invisible delimiter is no point on the page (the other worker's note 126: `\right.` was shown to readers as a point)
     sg = [SAME.get(x, x) for x in re.findall(r"\\[a-zA-Z]+|\\.|[^\s]", s) if x not in SPACING]
     while True:
         for i, t in enumerate(sg):
@@ -768,8 +769,9 @@ def ends_rule(rows, places, answers, limit=2):
 def extra_runs(tokens, pname, i, first, second):
     """Where the second reading has more at an end than the first: [(side, the run's signs, what stands next to it in
     the first reading's row: 'edge', 'word', 'unread', 'formula', or 'same formula' where the neighbouring formula
-    shares half or more of the run's signs in a row)].  Printing the second reading at a 'same formula' run would put
-    ink into the text twice (H100)."""
+    shares half or more of the run's signs in a row, also the formula behind a comma or one unread place; 'same
+    word' where a word next to it does (a list label)].  Printing the second reading at such a run would put ink
+    into the text twice (H100; the two places that the first version of this check let through: H107)."""
     import difflib
     from formulas import fnorm
     a, b = fnorm(first) or [], fnorm(second) or []
@@ -784,15 +786,24 @@ def extra_runs(tokens, pname, i, first, second):
         j = i + step
         while 0 <= j < len(tokens) and tokens[j].get("struck"):
             j += step
-        nb = tokens[j] if 0 <= j < len(tokens) and (tokens[j].get("pg") or pname) == (t.get("pg") or pname) and tokens[j]["row"] == t["row"] else None
+        here = lambda j: tokens[j] if 0 <= j < len(tokens) and (tokens[j].get("pg") or pname) == (t.get("pg") or pname) and tokens[j]["row"] == t["row"] else None
+        shared = lambda text: difflib.SequenceMatcher(None, run, fnorm(text) or [], autojunk=False).find_longest_match(0, len(run), 0, len(fnorm(text) or [])).size
+        nb = here(j)
         if nb is None:
             kind = "edge"
         elif formula_token(nb):
-            ns = fnorm(nb["text"]) or []
-            ov = difflib.SequenceMatcher(None, run, ns, autojunk=False).find_longest_match(0, len(run), 0, len(ns)).size
-            kind = "same formula" if ov >= 1 and 2 * ov >= len(run) else "formula"
+            ov = shared(nb["text"]); kind = "same formula" if ov >= 1 and 2 * ov >= len(run) else "formula"
         else:
             kind = "unread" if "⟨" in nb["text"] or MK.MARK in nb["text"] else "word"
+            if kind == "word" and "$" not in nb["text"] and (ov := shared(f"${nb['text']}$")) >= 1 and 2 * ov >= len(run):
+                kind = "same word"                                # a list label that one reader typed into the formula (H107)
+            elif kind == "unread" or re.fullmatch(r"[,;.:]+", nb["text"].strip()):
+                j += step                                         # past a comma or one unread place (H107: the next formula stood there)
+                while 0 <= j < len(tokens) and tokens[j].get("struck"):
+                    j += step
+                far = here(j)
+                if far is not None and formula_token(far) and (ov := shared(far["text"])) >= 1 and 2 * ov >= len(run):
+                    kind = "same formula"
         out.append((side, run, kind))
     return out
 
@@ -914,7 +925,7 @@ def cmd_score(a):
             x = by_id[row["id"]]; runs = extra_runs(lists[x["pname"]]["tokens"], x["pname"], x["i"], row["first"], row["second"])
             if row["decision"].startswith("second"):
                 nb.update(k for _, _, k in runs)
-                if any(k == "same formula" for _, _, k in runs):
+                if any(k in ("same formula", "same word") for _, _, k in runs):
                     row["decision"], row["why"] = "as it was", "the reader found the second reading in the ink; not printed, because its extra run stands in the text as the next formula"; held += 1
         print("    second readings to print: what stands next to their extra runs in the first reading: " + (", ".join(f"{k} {v}" for k, v in sorted(nb.items())) or "no run")
               + f"; not printed for a run that stands in the text already: {held}")
@@ -1009,7 +1020,7 @@ def apply_outcome(tokens, pname, places, by=BY):
         if x["pname"] != pname or x["decision"] not in ("second reading printed, as doubtful", FIRST_SEEN):
             continue
         cand = [i for i, t in enumerate(tokens) if formula_token(t) and (t.get("pg") or pname) == x["pg"] and t["row"] == x["row"] and ordinal(tokens, pname, i) == x["ord"]]
-        if len(cand) != 1 or norm(tokens[cand[0]]["text"]) != norm(x["first"]):
+        if len(cand) != 1 or norm(tokens[cand[0]]["text"]) != norm(x["first"]) or now_the_same(tokens[cand[0]]):
             continue
         t = out[cand[0]]
         if x["decision"] == FIRST_SEEN:                          # collate.settled: the formula is printed plain
@@ -1019,6 +1030,13 @@ def apply_outcome(tokens, pname, places, by=BY):
             t["cert"] = min(t["cert"], 70)
         done.append(x["name"])
     return out, done
+
+
+def now_the_same(t):
+    """The two typings at a place that a round asked about are the same signs, divided differently (H107: the
+    comparison of the two readers joins a formula with a comma, a label or a formula next to it): there is
+    nothing to choose, and the round's outcome is not applied there."""
+    return bool((t.get("second") or {}).get("same"))
 
 
 def taken_back(out, check, rel):
@@ -1052,6 +1070,9 @@ def cmd_apply(a):
             mine = [x for x in out["places"] if x["pname"] == pname]
             if not mine or "tokens" not in A:
                 continue
+            same = {x["name"] for x in mine for i, t in enumerate(A["tokens"]) if formula_token(t) and (t.get("pg") or pname) == x["pg"] and t["row"] == x["row"]
+                    and ordinal(A["tokens"], pname, i) == x["ord"] and norm(t["text"]) == norm(x["first"]) and now_the_same(t)}
+            mine = [dict(x, why=x["why"] + "; not applied: the two typings are the same signs, divided differently (H107)") if x["name"] in same else x for x in mine]
             A["tokens"], done = apply_outcome(A["tokens"], pname, mine, by=a.by)
             rec = dict(by=a.by, readers=out["readers"], counting=out["counting"], ink=bool(out.get("ink")), **(dict(checked=note) if note else {}),
                        places=[{k: x.get(k) for k in ("name", "row", "pg", "ord", "sub", "first", "second", "first_is", "argument", "decision", "why")} | dict(found=x["name"] in done) for x in mine])
@@ -1138,10 +1159,10 @@ def cmd_publish(a):
     os.makedirs(a.out, exist_ok=True)
     host = json.load(open(f"{a.dest}/host-only.json", encoding="utf-8")); score = json.load(open(f"{a.dest}/score.json", encoding="utf-8"))
     with open(f"{a.out}/places.tsv", "w", encoding="utf-8") as f:
-        f.write("number\tpage\tphoto side\trow\tkind\tA\tB\ttrue (controls)\tfirst reading shown as (asked)\n")
+        f.write("number\tpage\tphoto side\trow\tkind\tA\tB\ttrue (controls)\tfirst reading shown as (asked)\tphoto side the row's ink is on\n")
         for x in host["places"]:
             f.write("\t".join(str(v) for v in (x["id"], x["page"], x["pname"], x["row"], ("asked: " + x["name"]) if x["kind"] == "asked" else "control, " + x["sub"], x["A"], x["B"],
-                                               x.get("truth", "-"), x.get("first_is", "-"))) + "\n")
+                                               x.get("truth", "-"), x.get("first_is", "-"), x.get("pg") or x["pname"])) + "\n")
     readers = sorted(score["readers"]); folders = sorted(fo for n in readers for fo in score["readers"][n]["sittings"])
     for fo in folders:
         os.makedirs(f"{a.out}/{fo}", exist_ok=True)

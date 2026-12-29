@@ -926,6 +926,10 @@ def second_reading_section(A):
         n = sum(1 for t in parts if t.get("k") is not None) or 1
         out[0] += (f"  At {n} place{'s' if n != 1 else ''} the two readers typed the same signs in the same order and divided them differently (one as a single "
                    f"formula, the other in pieces); such a place counts as the same reading.")
+        out_ = sum(1 for t in parts if t.get("k") is not None and t["second"]["divided"].get("joined"))
+        if out_:                                            # H107: a comma or a label that one reader typed inside the formula and the other outside it
+            out[0] += (f"  At {out_} of them a comma or a label stands inside the formula for one reader and beside it for the other "
+                       "(`formula_check.joined`, notebook H107); the first reader's division is printed.")
     turned = [t for t in A["tokens"] if not t["struck"] and (t.get("second") or {}).get("reordered")]
     if turned:
         out[0] += (f"  {len(turned)} formulas the two readers typed alike, sign for sign, but in another order within their row "

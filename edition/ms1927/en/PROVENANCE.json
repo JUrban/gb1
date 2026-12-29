@@ -15,7 +15,10 @@
    "file": "p018.md",
    "batch": "b01",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "e8b1a6b67f8374929a8734b09fd104b4bf5e4e203286b13f5693be4f868ac59f"
+   "german_sha256": "166260605ba6cdadbf945b3cd5caa22d299fbc29f0e3f242873ee0017b3b177e",
+   "translated_german_sha256": "e8b1a6b67f8374929a8734b09fd104b4bf5e4e203286b13f5693be4f868ac59f",
+   "formula_marks_settled_since_by_program": 0,
+   "formula_doubts_taken_off_since_by_program": 2
   },
   "p019": {
    "file": "p019.md",
@@ -443,11 +446,10 @@
    "file": "p080.md",
    "batch": "b04",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "b138930bf1e97b6f1abe1384be838fcba31c5abce0cc48d2f4dc597b9ee498c5",
+   "german_sha256": "7016b8394e281d754e390c7ed7de33fa76b7941964acb9f1317012da6d9e2bc8",
    "translated_german_sha256": "9b87159e15bbc92405c2993dd97b1f5dd10dcea908006624d74b3eb87d5950d6",
    "formula_marks_settled_since_by_program": 0,
-   "formulas_read_otherwise_since_by_program": 1,
-   "formula_doubts_taken_off_since_by_program": 6
+   "formula_doubts_taken_off_since_by_program": 8
   },
   "p081": {
    "file": "p081.md",
@@ -513,10 +515,10 @@
    "file": "p089.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "e06df4704a6cac9441e76f275035b3788101dbe9b7c5ec19d83e1c46ca4cfa3d",
+   "german_sha256": "e28d6cb332da4430ec1ade4f455921a7117a0fa4282c4c6810859349e153220a",
    "translated_german_sha256": "7b366b9e749b703a71510cb041188434e6633b0d91a4bfcd820d5bb39c3f112c",
    "formula_marks_settled_since_by_program": 0,
-   "formulas_read_otherwise_since_by_program": 1
+   "formula_doubts_taken_off_since_by_program": 1
   },
   "p090": {
    "file": "p090.md",
@@ -590,10 +592,10 @@
    "file": "p098.md",
    "batch": "b05",
    "model": "claude-sonnet-5-6",
-   "german_sha256": "e9d9faf85d68a7656d9f5e5029929a9ab8519788195459e68f7381cea1145954",
+   "german_sha256": "bae186d3d22f7d2a1c42d63a985a17fdbfc4b21aa28994d64eae2a7eb16ecf86",
    "translated_german_sha256": "28ece8aa4ca76afd3459df0a1bca1b66182488363f3f2d39b42330520f57911f",
    "formula_marks_settled_since_by_program": 0,
-   "formula_doubts_taken_off_since_by_program": 2
+   "formula_doubts_taken_off_since_by_program": 3
   },
   "p099": {
    "file": "p099.md",

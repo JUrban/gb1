@@ -1,5 +1,7 @@
 # A reader of the other make over the places H99 and H100 decided (H103)
 
+> **29 Dec 2026 (H107):** two of the 26 confirmed places (page 80 row 15, page 89 row 11) were two typings of the same signs, divided differently; both makes chose the typing that covers the ink, and printing it beside the collator's next token put that ink into the text twice.  They are now counted as one reading and printed once.  Two makes agreeing on a choice does not show that the choice was the right question.
+
 **26 of the 35 decisions confirmed, 2 left undecided by this reader, 7 taken back: the one name on six
 rows whose alphabet H99 had settled, and one formula end of H100.**
 

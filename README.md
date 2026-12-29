@@ -347,6 +347,26 @@ Working notes with every experiment, dead end and decision are in
   and it does not simply follow the typist of the surrounding text.  Its verdicts stand as a third witness in
   `notes/transcription_doubts.md`; at 4 of the 6 places the photograph had not decided it requires the readers'
   formula.  Nothing changed in the edition or the transcription.  70,983 tokens.
+- **29 Dec 2026: the same signs, divided differently** (H107, no reader; found by the other worker,
+  `advice/adviser/126-borders`).  Two longer formula readings that H100 had printed and H103 confirmed (1927
+  notebook, page 80 row 15 and page 89 row 11) repeated ink the row already had: the two typists had typed the
+  same signs, one with a comma or a list label outside the formula and the other with it inside.  Both readers
+  of the ink answered rightly that the longer typing covers what is there; the fault was the question.  The
+  comparison of two typings now joins a formula with a comma, a label or a formula of the reader's own next to
+  it (`formula_check.joined`): six places of the notebook become one reading, the two double prints are gone,
+  doubtful formulas in the running text 159 → 153.  Keyed sums over the held-back blocks unchanged.
+- **28/29 Dec 2026: one capital letter, asked with no typing shown** (H105, H106;
+  [`script_groups_h105`](annotations/ms1927/script_groups_h105/README.md),
+  [`script_groups_h106`](annotations/ms1927/script_groups_h106/README.md); design after the other worker's
+  note 125).  The six rows on which the two makes had disagreed about the alphabet of one name went before one
+  reader of each make as cuttings to sort by shape, among known Latin and known German capitals and hidden
+  repeats, no typed candidate in sight.  Both pass their known items (16 of 17 each, the same miss).  **Both,
+  unprompted, set the same four of the six capitals apart from both plain shapes** (the Opus reader: one
+  script written over the other); asked to name a script there, Opus says German and Sonnet Latin, as each
+  had with typings in front of it.  So neither typing was a slip, the two makes each name one layer, and
+  which layer is the writer's last is a question for a person.  The rows stay marked.  94,075 tokens of Opus
+  and 102,041 of Sonnet.  A side finding: one formula that both typists have in Latin letters has the German
+  capital for both readers of the shape; no stage looks at the letter style of a formula the typists agree on.
 - **28 Dec 2026, late: the other make checks the decisions** (H103,
   [`annotations/ms1927/arbiter_ink_h103`](annotations/ms1927/arbiter_ink_h103/README.md)).  A Sonnet reader
   got the 35 places that the Opus reader of H99 and H100 had decided, in the same way, with fresh controls

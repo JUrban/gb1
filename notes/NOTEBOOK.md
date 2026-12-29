@@ -22183,3 +22183,47 @@ does not fall (`keyed.py`, sums).  Otherwise the switch stays off and the result
 six to nine (the places and the first reader's formulas that had no partner); keyed agreement unchanged or
 up by one or two.
 *Cost.*  No reader.
+
+## H107 result: six places are one reading; the two double prints are gone; adopted (29 Dec 2026, 00:09 UTC)
+
+*Done as registered.*  `formula_check.joined` and a pass at the end of each row in `compare`.  One thing is
+stricter than the baseline count: a run that leaves out a piece of the same group (a formula without a
+mark of its own directly outside it) is not joined, so that `f(a) = b`, `+ c`, `g` beside `f(a) = b + c`
+stays a difference at the formula's end.  The count is the same six.  A piece with a mark of its own next
+to the formula is joined now (the older rule joined only unmarked pieces); the old test's case of that
+kind changed sides, on purpose.  `GB_SAME_JOINED=0` (and the older `GB_SAME_DIVIDED=0`) give the lists
+as before.
+*The three conditions.*
+1. Tests 450 of 450 (three new: the joined rule; the doubles check behind a comma, an unread place and at a
+   label; a place that has become one reading is not touched by `apply`).
+2. Build with the switch off: 0 files differ from the published edition.  With the rule: **8 files, the six
+   pages of the six places (18, 31, 76, 80, 89, 98; three in held-back blocks) and the two files made from
+   all pages.**  The comparison logs: 4 places in the run of 72 pages, 2 in the run of 20.
+3. `keyed.py` over the held-back blocks: every sum unchanged (two readings the same 89, as the draft 76).
+   The draft reaches none of the six.
+**Adopted.**
+*In the edition.*  Doubtful formulas in the running text 159 → 153; `pages.json`: doubtful 53 → 47, the same
+525 → 532; long formulas typed differently and unsettled 43 → 39 (at an end 19 → 15), short ones 38 → 37;
+second readings printed by the two ink rounds 14 → 12 (H100's 8 → 6).  H100 had asked four of the six
+(two printed, two left as they were); their rows in the pages' tables now end "not applied: the two typings
+are the same signs, divided differently (H107)".  The two reported rows, looked at in the new lists: each
+printed once, in the collator's division.  English by program: published 110, failed the check 0; four
+English pages changed.  A rebuild from the files as committed: 0 files differ.  Sources: 299 unchanged.
+*Expectation:* six places, six to nine marks, keyed unchanged: met (six marks).
+*Also from note 126, done:* `arbiter.signs` drops `\left.` and `\right.` (TeX's invisible delimiter was shown
+to readers as a point at one place of H100); `extra_runs` looks behind a comma or one unread place and at a
+label (`same word`), for later rounds; `publish` writes the photo side a row's ink is on beside the side it
+is printed on.  *Not done:* page 85 rows 2 to 3 (a premise on one row and its implication on the next, one
+formula for the second typist): it stays as it was, marked; linking two rows as one formula is a change to
+what a "place" is and needs its own rule.  Their reservations at 53.25 and 63.25 (ink that is there and
+may belong to a neighbour) touch first readings that are printed plain after two makes; nothing is printed
+twice there, and I leave them, noted in the stage's flaws.
+
+*What I take from H105 to H107 together.*  Three times in two days a round of readers answered a question
+that the data had made badly: which of two alphabets, where both are on the paper; which of two typings,
+where both are the same signs.  The readers were right each time and the edition was wrong or undecided
+afterwards.  The gate on hidden controls measures whether a reader can tell a true candidate from a made-up
+one; it does not measure whether the asked pairs are of that kind.  The other worker found both by leaving
+the candidates out at first: sorting shapes before naming letters (note 125), looking at the band of the
+page before seeing the typings (note 126).  That order (the ink first, the candidates after) is now in the
+loop report as a rule for the next brief, with a program check of the assembled row before any print.

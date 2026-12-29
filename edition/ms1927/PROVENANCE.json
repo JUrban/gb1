@@ -2264,5 +2264,49 @@
   "page_files_changed": 30,
   "english": "followed by program; 110 of 110 pages published",
   "limits": "two makes on the same pictures, candidates and brief are not independent readers; no key reaches the 35 places"
+ },
+ "same_signs_joined_29_Dec_2026": {
+  "registered_and_reported": "H107 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "0f4f278c",
+  "reader": "none",
+  "found_by": "the other worker, advice/adviser/126-borders: two longer second readings printed by H100 and confirmed by H103 repeat ink that the collator's row already has",
+  "rule": "where the typings at a mark differ and one is, sign for sign and letter styles included, the other joined with up to three tokens directly next to it in the same row (no unread place; a formula only if the other reader typed none for it; no piece of a group left out), the two readers typed the same signs: the first reader's division is printed, there is no second reading",
+  "where": "scripts/ms1927/formula_check.py (joined, compare); GB_SAME_JOINED=0 gives the lists as before; scripts/ms1927/arbiter.py apply leaves such a place alone",
+  "places": 6,
+  "pages": [
+   "p018",
+   "p031",
+   "p076",
+   "p080",
+   "p089",
+   "p098"
+  ],
+  "in_the_edition": {
+   "doubtful_formulas_in_the_running_text": [
+    159,
+    153
+   ],
+   "pages_json_doubtful": [
+    53,
+    47
+   ],
+   "pages_json_same": [
+    525,
+    532
+   ],
+   "second_readings_printed_by_H100": [
+    8,
+    6
+   ],
+   "long_formulas_typed_differently_and_unsettled": [
+    43,
+    39
+   ]
+  },
+  "checks": {
+   "build_with_the_switch_off": "0 files differ from the edition as published before",
+   "keyed_sums_over_the_held_back_blocks": "unchanged (two readings the same 89, as the draft 76)",
+   "tests": "450 of 450"
+  }
  }
 }

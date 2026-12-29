@@ -57,8 +57,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 12,
-   "same": 9,
-   "doubtful": 3
+   "same": 11,
+   "doubtful": 1,
+   "same_signs_divided_differently": 2
   }
  },
  {
@@ -383,8 +384,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 3,
-   "same": 1,
-   "doubtful": 1
+   "same": 2,
+   "doubtful": 1,
+   "same_signs_divided_differently": 1
   }
  },
  {
@@ -1866,7 +1868,8 @@
    "by": "claude-sonnet-5-6",
    "compared": 15,
    "same": 15,
-   "doubtful": 0
+   "doubtful": 0,
+   "same_signs_divided_differently": 1
   }
  },
  {
@@ -2015,7 +2018,7 @@
   "number": 82,
   "run": "N79",
   "rows": 13,
-  "words": 237,
+  "words": 231,
   "sum_p": 33.39,
   "H": 15,
   "M": 24,
@@ -2036,9 +2039,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 27,
-   "same": 21,
-   "doubtful": 6,
-   "same_signs_divided_differently": 1
+   "same": 23,
+   "doubtful": 4,
+   "same_signs_divided_differently": 2
   }
  },
  {
@@ -2386,7 +2389,7 @@
   "number": 93,
   "run": "N79",
   "rows": 21,
-  "words": 228,
+  "words": 227,
   "sum_p": 168.55,
   "H": 99,
   "M": 92,
@@ -2407,8 +2410,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 6,
-   "same": 3,
-   "doubtful": 2,
+   "same": 4,
+   "doubtful": 1,
+   "same_signs_divided_differently": 1,
    "first_reading_found_in_the_ink": 1
   }
  },
@@ -2767,9 +2771,9 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 28,
-   "same": 25,
-   "doubtful": 3,
-   "same_signs_divided_differently": 4
+   "same": 26,
+   "doubtful": 2,
+   "same_signs_divided_differently": 5
   }
  },
  {

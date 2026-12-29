@@ -1,5 +1,7 @@
 # Where does the formula end?  Two typings of the 1927 notebook before a reader with the argument and the photograph (H100)
 
+> **29 Dec 2026 (H107):** two of the eight longer second readings this round printed (page 80 row 15, page 89 row 11) repeated ink that the collator's row already had: the two typists had typed the same signs and divided them differently, with a comma or a list label between (found by the other worker, `advice/adviser/126-borders`).  The comparison of the two typings now sees that; at four of this round's 28 places there is nothing to choose any more and the outcome is not applied (2 printed second readings, 2 that had stayed as they were).  The reader's answers there were right: the longer typing does cover what is in the ink.  The check for such doubles (`extra_runs`) had looked at the next token only.
+
 > **Checked on 28 Dec 2026 by a reader of the other make** (`claude-sonnet-5-6`, [H103](../arbiter_ink_h103/README.md)): of the 17 places this round decided, 16 confirmed, **1 taken back**.  The numbers below are the round's own; what the edition prints today is the round's outcome without the places taken back.
 
 **Applied.  Both sittings passed all their hidden controls.  9 long formulas are now printed plain (the

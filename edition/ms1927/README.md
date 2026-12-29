@@ -260,7 +260,14 @@ answers ([`annotations/ms1927/arbiter_ink_h103`](../../annotations/ms1927/arbite
 notebook H103): it confirmed 26, left 2 undecided and chose the other typing at 7, and those seven are
 doubtful again.  At a sign and at an end the two makes agree at 26 of the 27 places both decided.  At the
 alphabet of the one name on six rows they differ on every row, each seeing the letter its own make had
-typed: that letter is open, and the pages say so.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
+typed: that letter is open, and the pages say so.  **Two readers who typed the same signs and divided them differently are one reading, also
+where a comma, a list label or a formula of the reader's own stands between or beside the pieces** (29 Dec 2026, notebook H107, after the other
+worker's note `advice/adviser/126-borders`): at six places the chain had counted such a pair as two readings; at two of them (page 80 row 15,
+page 89 row 11) H100 had printed the longer typing beside the ink it repeats, so that an implication and a list label stood in the text twice.
+Those places are now printed once, in the collator's division, without a doubt mark, and the tables of the pages say that the round's
+outcome is not applied there.  The alphabet of the one name has since been asked of both makes without any typing in front of them
+([`script_groups_h105`](../../annotations/ms1927/script_groups_h105/README.md), [`script_groups_h106`](../../annotations/ms1927/script_groups_h106/README.md)):
+both set the same four capitals apart as neither plain shape, and name different scripts there; it stays open.  The sentence above, that a marked formula is more likely wrong than right, was measured on the
 1929/30 manuscript; on the keyed blocks of this notebook the draft has the marked long formula at 9 of 12
 and the unmarked one at 37 of 48, so the mark told little apart here.  For the places that
 differ in a sign there is no key.

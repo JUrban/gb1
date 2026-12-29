@@ -257,6 +257,21 @@ def test_what_stands_next_to_an_extra_run():
     assert AR.extra_runs(T, "P", 1, "$P(x) \\to Q(a)$", "$P(x)$") == []                                   # the first is the longer: nothing to print twice
 
 
+def test_an_extra_run_behind_a_comma_or_inside_a_label_and_a_place_that_is_the_same_signs():
+    """H107, after the other worker's note 126: two longer readings were printed beside ink they repeat."""
+    T = [W("nämlich", 5, 1), F("$A \\to B$", 5, 2, second="$A \\to B, B \\to (Ea) C$"), W(",", 5, 3), F("$B \\to (Ea) C$", 5, 4),
+         W("a)", 6, 1), F("$1 = 0'$", 6, 2, second="$a) 1 = 0'$"), W("usw.", 6, 3),
+         F("$P$", 7, 1, second="$P \\to Q$"), W("⟨…⟩", 7, 2), F("$\\to Q$", 7, 3)]
+    assert [(s, k) for s, _, k in AR.extra_runs(T, "P", 1, T[1]["text"], T[1]["second"]["text"])] == [("right", "same formula")]      # behind the comma
+    assert [(s, k) for s, _, k in AR.extra_runs(T, "P", 5, T[5]["text"], T[5]["second"]["text"])] == [("left", "same word")]          # the label
+    assert [(s, k) for s, _, k in AR.extra_runs(T, "P", 7, T[7]["text"], T[7]["second"]["text"])] == [("right", "same formula")]      # behind an unread place
+    assert AR.signs("$\\left\\{ A \\to B \\right.$") == ["\\{", "A", "\\to", "B"] and AR.signs("$A. B$") == ["A", ".", "B"]             # no point for TeX's invisible delimiter
+    place = dict(name="p001_l05_f1", decision="second reading printed, as doubtful", why="found", pname="P", pg="P", row=5, ord=1, sub="long", first=T[1]["text"], second=T[1]["second"]["text"])
+    out, done = AR.apply_outcome(T, "P", [place]); assert done == ["p001_l05_f1"] and out[1]["text"] == place["second"]
+    T[1]["second"] = dict(text=place["second"], same=True, divided=dict(first=2, second=1, joined=1))        # as formula_check marks it now
+    out, done = AR.apply_outcome(T, "P", [place]); assert done == [] and out[1]["text"] == "$A \\to B$" and "arbiter" not in out[1]
+
+
 def test_a_reader_of_another_make_confirms_or_the_decision_is_taken_back():
     row = lambda name, ans, cert, first_is="A", why="": dict(name=name, first_is=first_is, argument=dict(sonnet=dict(answer=ans, certainty=str(cert))), why=why)
     place = lambda name, dec: dict(name=name, decision=dec, why="the reader found it", pname="P", pg="P", row=1, ord=1, sub="long", first="$a$", second="$b$")

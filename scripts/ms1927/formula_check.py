@@ -79,6 +79,39 @@ def divided(first, second, pairs):
     return out
 
 
+UNREAD = ("⟨", "¤", "◌")                                  # an unread place; a place that a mark of the page stands for
+
+
+def joined(tokens, i, target, page, free, most=3):
+    """The formula `tokens[i]` joined with up to `most` tokens directly next to it on either side of its row is, sign
+    for sign, the formula `target` -> the indexes of the joined tokens in order (the fewest that do it), or None.
+    Struck tokens are not there for this reader.  An unread place cannot be joined; a formula only if `free(index)`
+    (the other reader typed no formula for it).  A free formula without a mark of its own that stands directly
+    outside the joined run is a piece of the same group, and a run that leaves one out is not the whole
+    (`f(a) = b`, `+ c`, `g` beside `f(a) = b + c`: the third piece may belong to the formula's end).
+    Found 28 Dec 2026 (the other worker's note 126): a comma or a list label between two pieces made two typings
+    of the same signs count as different, and two rounds of readers were asked to choose between them."""
+    base = tokens[i]; row = lambda t: (t.get("pg") or page, t["row"])
+    live = [j for j, t in enumerate(tokens) if not t["struck"] and row(t) == row(base)]; p = live.index(i)
+    is_formula = lambda j: bool(FORMULA.match(str(tokens[j]["text"]).strip()))
+    piece = lambda j: is_formula(j) and free(j) and tokens[j].get("k") is None
+    ok = lambda j: (free(j) if is_formula(j) else tokens[j]["text"] and "$" not in tokens[j]["text"] and not any(u in tokens[j]["text"] for u in UNREAD))
+    inner = lambda j: tokens[j]["text"].strip()[1:-1] if is_formula(j) else tokens[j]["text"]
+    best = None
+    for L in range(0, most + 1):
+        for R in range(0, most + 1):
+            if not L + R or p - L < 0 or p + R >= len(live) or (best and L + R >= len(best) - 1):
+                continue
+            idx = live[p - L:p + R + 1]
+            if not all(ok(j) for j in idx if j != i):
+                continue
+            if (p - L - 1 >= 0 and piece(live[p - L - 1])) or (p + R + 1 < len(live) and piece(live[p + R + 1])):
+                continue
+            if same_formula("$" + " ".join(inner(j) for j in idx) + "$", target):
+                best = idx
+    return best
+
+
 def reordered(first, second, pairs, taken=()):
     """Places of one row where the two readers typed the same formulas for one mark in another order (two formulas
     side by side or one above the other: which comes first is a matter of the layout, not of a sign):
@@ -207,6 +240,31 @@ def compare(tokens, other, page, read=None, neighbours=False):
                 same = same_formula(A[key][i][2], B[key][j][2])
                 tokens[idx]["second"] = dict(text=B[key][j][2], same=same); cnt[(k, "same" if same else "different")] += 1
                 cnt["same, but for braces that print nothing"] += same and sym != B[key][j][1]
+        if os.environ.get("GB_SAME_JOINED", "1") != "0" and os.environ.get("GB_SAME_DIVIDED", "1") != "0":   # the same signs, divided differently, with a comma, a label or a formula of the reader's own between or beside
+            lone = {B[key][y][0]: y for x, y in pairs if x is None and y is not None and y not in theirs}
+            for i, j in pairs:
+                if i is None or j is None or i in mine or j in theirs or same_formula(A[key][i][2], B[key][j][2]):
+                    continue
+                idx = A[key][i][0]; k = length_class(len(A[key][i][1]))
+                got = joined(tokens, idx, B[key][j][2], page, free=lambda u: "second" in tokens[u] and tokens[u]["second"].get("text") is None and not tokens[u]["second"].get("same"))
+                if got:                                     # the first reader's pieces are the second reader's one formula
+                    parts = [u for u in got if FORMULA.match(tokens[u]["text"].strip())]
+                    for u in parts:
+                        if u != idx:
+                            kk = length_class(len(symbols(tokens[u]["text"]))); cnt[(kk, "no formula there")] -= 1; cnt[(kk, "same")] += 1
+                        tokens[u]["second"] = dict(text=B[key][j][2], same=True, divided=dict(first=len(parts), second=1, joined=len(got) - len(parts)))
+                else:
+                    got = joined(other, B[key][j][0], A[key][i][2], page, free=lambda u: u in lone)
+                    if not got:
+                        continue
+                    parts = [u for u in got if u == B[key][j][0] or u in lone]
+                    for u in parts:
+                        if u in lone:
+                            e = next((e for e in extra if e["pg"] == key[0] and e["row"] == key[1] and e["text"] == B[key][lone[u]][2]), None)
+                            if e is not None:
+                                extra.remove(e); cnt["only the second reader"] -= 1
+                    tokens[idx]["second"] = dict(text=" ".join(other[u]["text"] for u in got), same=True, divided=dict(first=1, second=len(parts), joined=len(got) - len(parts)))
+                cnt[(k, "different")] -= 1; cnt[(k, "same")] += 1; cnt["same signs, divided differently"] += 1; cnt["of the divided: joined with what stands next to the formula"] += 1
     # `neighbours`: writing between two rows is given to the one by one reader and to the other by the other: a
     # formula of four or more symbols for which the second reader has none in its row, and the same symbols, alone,
     # in the row above or below, is the same formula.  Shorter ones can agree by chance.  Not for a run whose
@@ -283,6 +341,7 @@ def main():
     print(f"   of the same: typed with braces that print nothing by one of the two: {tot['same, but for braces that print nothing']}")
     print(f"   of the same: the same signs in the same order, divided into formulas differently by the two: {tot['same signs, divided differently']} places")
     print(f"   of the same: the same formulas at one mark, typed in another order by the two: {tot['same formulas at one mark, in another order']} places")
+    print(f"   of the divided: one reader's formula is the other's joined with a comma, a label or a formula next to it: {tot['of the divided: joined with what stands next to the formula']} places")
     print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 
 
