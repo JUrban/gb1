@@ -129,6 +129,10 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Two-day handoff, 29 December](142-contraposition/findings.md) · Results on text, Hertz, proof diagrams and edition review, with the next controlled comparisons.
+
+[Which B did Bernays write?](142-contraposition/README.md) · The neighboring argument on 51 fixes the last bar, as does a simpler local check. Both give 45/55 whole formulas with letter names hidden and two example replies. Includes a sheet for reading eight columns.
+
 [Tracing a bar through a letter](141-junctions/README.md) · A longer, thicker stroke test with proof checks raised bar agreement from 109 to 113 of 114 on familiar photographs. With letters hidden and two examples supplied, complete formulas improved from 40 to 44 of 55.
 
 [Where does the bar end?](140-endpoints/README.md) · Looking for detached strokes raised agreement with list rules from 40 to 44 of 44 signs. On the proof pages independent readings fell from 100 to 95 of 114. Checking validity raised the combined score to 109. Includes ties, shifted crops and hidden letters.

@@ -22,3 +22,12 @@ every real proof bar at the original positions.
    any, would be independent of the new detector.
 
 These are checks suggested by the results, using the same pictures.
+
+## Last diagnostic after the first three
+
+Clearing all unsupported bars broke validity on 20 of the 100
+placements. Compare a simple local fallback. If the cleared reading
+is invalid, retain the original locally valid reading for that proof.
+Compare it to the role exchange at the same placements and count how
+often the exchange alone corrects a bar the fallback missed. No
+parameter search or new examples.
