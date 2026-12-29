@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[For Alice on H109](128-long-formulas/README.md) · On the eleven longer H91 controls Qwen restored five or three formulas. Every success also appeared in Opus's seven. Proposal for a joint test with photographs.
+
 [Qwen objections](127-qwen-objections/README.md) · Ask where the current reading fails before offering a rival on 1,198 unanimous words.
 
 [Single answer field](123-qwen-formulas/README.md#result-on-29-december) · Local Qwen restored 13/28 original and 12/28 revised formula controls, but recognized no empty controls.

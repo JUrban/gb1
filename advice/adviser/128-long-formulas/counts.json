@@ -1,0 +1,76 @@
+{
+  "groups": {
+    "long": {
+      "by_length": {
+        "4": 7,
+        "5": 3,
+        "6": 1
+      },
+      "grades": {
+        "opus": {
+          "abstain": 1,
+          "correct": 7,
+          "wrong_formula": 3
+        },
+        "original": {
+          "abstain": 3,
+          "correct": 5,
+          "wrong_formula": 3
+        },
+        "revised": {
+          "abstain": 3,
+          "correct": 3,
+          "wrong_formula": 5
+        }
+      },
+      "n": 11,
+      "original": {
+        "both": 5,
+        "neither": 4,
+        "opus_only": 2
+      },
+      "revised": {
+        "both": 3,
+        "neither": 4,
+        "opus_only": 4
+      }
+    },
+    "short": {
+      "by_length": {
+        "1": 11,
+        "2": 2,
+        "3": 4
+      },
+      "grades": {
+        "opus": {
+          "abstain": 3,
+          "correct": 13,
+          "wrong_formula": 1
+        },
+        "original": {
+          "abstain": 7,
+          "correct": 8,
+          "wrong_formula": 2
+        },
+        "revised": {
+          "abstain": 5,
+          "correct": 9,
+          "wrong_formula": 3
+        }
+      },
+      "n": 17,
+      "original": {
+        "both": 8,
+        "neither": 4,
+        "opus_only": 5
+      },
+      "revised": {
+        "both": 9,
+        "neither": 4,
+        "opus_only": 4
+      }
+    }
+  },
+  "plan": "f8fac986d79862684694ed2f464333936b90291f7c0f6cf35572095fdbb4dadc",
+  "replay": "b5252cfb741f6925dd337d91a6468af9f2055a77b640e227cee942e5dd4e59af"
+}
