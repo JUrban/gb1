@@ -61,14 +61,14 @@ def jobs(cards):
     return order, get
 
 
-def run(dest, mode, *, make_jobs=jobs):
+def run(dest, mode, *, make_jobs=jobs, expected_cards=101):
     check(not dest.is_relative_to(ROOT))
     server = (VerifyCache if mode == "replay" else Server)(
         PORT, ALIAS, timeout=1800, reasoning_budget=BUDGET)
     client = Ask(server, None)
     raw = (dest / "packet.json").read_bytes()
     cards = decode(raw)["cards"]
-    check(len(cards) == 101)
+    check(len(cards) == expected_cards)
     order, get = make_jobs(cards)
     check(len(order) == len(set(order)) > 0)
     plan = [dict(case=i, scale=s, pin=digest(client.body(**get((i, s))))) for i, s in order]

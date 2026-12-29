@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Whole formula photographs](129-qwen-rows/README.md) · Local Qwen on 75 development rows from 1927 with 1,218 signs. Compare the right image to a different photograph matched by expression length.
+
 [For Alice on H109](128-long-formulas/README.md) · On the eleven longer H91 controls Qwen restored five or three formulas. Every success also appeared in Opus's seven. Proposal for a joint test with photographs.
 
 [Qwen objections](127-qwen-objections/README.md) · Ask where the current reading fails before offering a rival on 1,198 unanimous words.
