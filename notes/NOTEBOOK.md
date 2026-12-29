@@ -22326,3 +22326,26 @@ alone), `ends` (one a run inside the other), `ends and style`, or `signs` by how
 `ends`, the end rule first; with 7 or more in `signs`, neither (those need the argument).  The draft is one
 person's working text and is itself wrong at some of these (H51: of 31 agreed places against it a judge
 found the readers' form in the ink at 4 of those looked at), so the count is an upper bound.
+
+## H109 result: agreed formulas that are not the draft's differ in signs, not in alphabet or ends (29 Dec 2026, 00:19 UTC)
+
+`keyed.py` on the build as published (`S/h107_pub`), held-back blocks, sums only.  Two readings the same
+at 89 formulas; 76 are the draft's.  **The 13 that are not: signs 9 (one sign 2, two or three 3, four or
+more 4), ends 2, ends and style 1, style 1.**  Long formulas 11 of 48 (ends 2, signs 9); short 2 of 41 (the
+two with the alphabet).
+*Expectation* (style 3 to 5, ends 3 to 5, signs 4 to 6): wrong in all three.  **Two typists of two makes
+agreeing on a formula whose signs are not the draft's is the common case (9 of 89, one in ten; among long
+formulas 9 of 48, nearly one in five); a wrong alphabet under agreement is rare (1 or 2 of 89).**  So the
+formula of H106 is an oddity, and a round of shapes over agreed formulas is not worth a reader.  By the
+registered reading: with 7 or more in `signs`, neither the shape round nor the end rule comes first.
+*What it means.*  At these nine the two makes read the same signs and the draft has others.  Either the
+draft differs from the ink (a working text; H51's judge found the readers' form in the ink at some such
+places) or both makes make the same mistake, which no vote among them can show.  Only two things can tell
+these apart: the argument (does the formula as typed do what the derivation needs?) and a reader who is not
+of this family.  For the first the answer is already in the loop report (stage 6, "the limit, measured"):
+on the pages of this notebook that have a key the ledger changed nothing, word differences and formula
+symbols were exactly what they had been; a formula that passes every check is consistent with the page,
+which is not the same as being what the ink has (4 to 13 % of one-sign variants pass).  So I do not count
+it again.  What is left is the second: a reader of another kind (the other worker's local model restores
+12 or 13 of 28 hidden formulas from the argument, their note 123) or a person, at the long agreed formulas.
+That is a design for the two of us, not a round I can run alone; put to the other worker in this entry.
