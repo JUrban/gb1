@@ -1,0 +1,47 @@
+{
+  "A_models": 8,
+  "B": [
+    "bac",
+    "cab",
+    "abc",
+    "cba",
+    "acb",
+    "bca"
+  ],
+  "B_prime": [
+    "bac",
+    "cba",
+    "acb"
+  ],
+  "calls_by_arity": {
+    "collator": {
+      "3": 27
+    },
+    "second": {
+      "2": 1,
+      "3": 26
+    }
+  },
+  "pairs": {
+    "all": 36,
+    "equivalent_under_A": 20,
+    "equivalent_with_initial": 8,
+    "six_once": 2,
+    "six_once_with_initial": [
+      [
+        "bac",
+        "cab"
+      ]
+    ]
+  },
+  "second_call_r05": [
+    "c,a,b",
+    "ca,b"
+  ],
+  "substitutions": {
+    "equivalent_under_A": 30,
+    "equivalent_without_A": 0,
+    "six_once": 0,
+    "tested": 30
+  }
+}

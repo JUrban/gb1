@@ -1,0 +1,237 @@
+{
+  "1927": {
+    "natural": {
+      "all_same": 184,
+      "contested": 0,
+      "guard_all_same": 184,
+      "joins": 3,
+      "kept": 3,
+      "reused": 0
+    },
+    "selection": {
+      "adjacent": 8,
+      "layout_skipped": 35,
+      "leaves": 23,
+      "multiple_join_rows": 0,
+      "not_both": 297,
+      "numbering_skipped": 19,
+      "overlap": 1,
+      "paired_rows": 221,
+      "rows": 572,
+      "rows_with_join": 3,
+      "rows_with_several_first_formulas": 76,
+      "rows_with_several_second_formulas": 78,
+      "tested_pairs": 1
+    },
+    "stress": {
+      "insert/1/split first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 1,
+        "reused": 0
+      },
+      "insert/1/whole first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 1,
+        "reused": 0
+      },
+      "insert/2/split first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 1,
+        "reused": 0
+      },
+      "insert/2/whole first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 1,
+        "reused": 0
+      },
+      "marked/1/split first": {
+        "all_same": 0,
+        "contested": 1,
+        "guard_all_same": 0,
+        "joins": 1,
+        "kept": 0,
+        "pairs": 1,
+        "reused": 0
+      },
+      "marked/1/whole first": {
+        "all_same": 1,
+        "contested": 1,
+        "guard_all_same": 0,
+        "joins": 2,
+        "kept": 0,
+        "pairs": 1,
+        "reused": 1
+      },
+      "marked/2/split first": {
+        "all_same": 1,
+        "contested": 0,
+        "guard_all_same": 1,
+        "joins": 2,
+        "kept": 2,
+        "pairs": 1,
+        "reused": 0
+      },
+      "marked/2/whole first": {
+        "all_same": 1,
+        "contested": 0,
+        "guard_all_same": 1,
+        "joins": 2,
+        "kept": 2,
+        "pairs": 1,
+        "reused": 0
+      }
+    }
+  },
+  "1929": {
+    "natural": {
+      "all_same": 852,
+      "contested": 0,
+      "guard_all_same": 852,
+      "joins": 14,
+      "kept": 14,
+      "reused": 0
+    },
+    "selection": {
+      "adjacent": 90,
+      "edit_skipped": 4,
+      "layout_skipped": 12,
+      "leaves": 95,
+      "multiple_join_rows": 0,
+      "not_both": 61,
+      "overlap": 6,
+      "paired_rows": 953,
+      "rows": 1030,
+      "rows_with_join": 14,
+      "rows_with_several_first_formulas": 225,
+      "rows_with_several_second_formulas": 229,
+      "tested_pairs": 5,
+      "unsafe_cut": 1
+    },
+    "stress": {
+      "insert/1/split first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 5,
+        "reused": 0
+      },
+      "insert/1/whole first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 5,
+        "reused": 0
+      },
+      "insert/2/split first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 5,
+        "reused": 0
+      },
+      "insert/2/whole first": {
+        "all_same": 0,
+        "contested": 0,
+        "guard_all_same": 0,
+        "joins": 0,
+        "kept": 0,
+        "pairs": 5,
+        "reused": 0
+      },
+      "marked/1/split first": {
+        "all_same": 0,
+        "contested": 5,
+        "guard_all_same": 0,
+        "joins": 5,
+        "kept": 0,
+        "pairs": 5,
+        "reused": 0
+      },
+      "marked/1/whole first": {
+        "all_same": 5,
+        "contested": 5,
+        "guard_all_same": 0,
+        "joins": 10,
+        "kept": 0,
+        "pairs": 5,
+        "reused": 5
+      },
+      "marked/2/split first": {
+        "all_same": 5,
+        "contested": 0,
+        "guard_all_same": 5,
+        "joins": 10,
+        "kept": 10,
+        "pairs": 5,
+        "reused": 0
+      },
+      "marked/2/whole first": {
+        "all_same": 5,
+        "contested": 0,
+        "guard_all_same": 5,
+        "joins": 10,
+        "kept": 10,
+        "pairs": 5,
+        "reused": 0
+      },
+      "plain/1/split first": {
+        "all_same": 4,
+        "contested": 4,
+        "guard_all_same": 0,
+        "joins": 8,
+        "kept": 0,
+        "pairs": 4,
+        "reused": 4
+      },
+      "plain/1/whole first": {
+        "all_same": 4,
+        "contested": 4,
+        "guard_all_same": 0,
+        "joins": 8,
+        "kept": 0,
+        "pairs": 4,
+        "reused": 4
+      },
+      "plain/2/split first": {
+        "all_same": 4,
+        "contested": 0,
+        "guard_all_same": 4,
+        "joins": 8,
+        "kept": 8,
+        "pairs": 4,
+        "reused": 0
+      },
+      "plain/2/whole first": {
+        "all_same": 4,
+        "contested": 0,
+        "guard_all_same": 4,
+        "joins": 8,
+        "kept": 8,
+        "pairs": 4,
+        "reused": 0
+      }
+    }
+  }
+}
