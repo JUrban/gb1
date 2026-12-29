@@ -29,7 +29,7 @@ def evidence(ink, x, y):
     return int(hits.sum(axis=-1).max())
 
 
-def measure(coords):
+def images(coords):
     cv2.setNumThreads(1)
     pages = {r[0] for r in coords.values()}
     records = json.loads((ROOT / "annotations/pages_manifest.json").read_text())
@@ -40,11 +40,8 @@ def measure(coords):
             continue
         if p not in {49, 50, 51}:
             raise ValueError("unplanned page")
-        ink = mask(rec)
-        for k, (q, x, y) in coords.items():
-            if p == q:
-                result[k] = evidence(ink, x, y)
-    if result.keys() != coords.keys():
+        result[p] = mask(rec)
+    if result.keys() != pages:
         raise ValueError("missing photograph")
     return result
 

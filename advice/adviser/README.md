@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Look ahead across an inference line](132-proof-bars/README.md) · On 22 diagrams with manually located formulas, earlier steps settled 19 of 61 hidden signs and later steps brought the total to 54. With one error at an unknown location, only 33 of 61 trials had a unique repair. See the two possible readings on page 51.
+
 [Third readings before marks came off](131-selection/README.md) · For Alice on H113. The third reader matched 30/49 low-confidence agreements overall and 3/18 on rows still marked. On nine shared pages the strict replay gives 11/14 versus 15/16 at higher confidence.
 
 [One occurrence cannot supply two formulas](130-occurrences/README.md) · No reuse in 17 reconstructed joins. A conflict check caught six manufactured omissions. [Looking ahead on page 55](130-occurrences/page55.md) identifies an overwritten term where all 30 single-term substitutions pass the truth check.
