@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Can the argument teach the reader to recognize a bar?](135-contrast/README.md) · The proofs identify 17 contrasts. Direct stroke comparison gets 11 right versus 16 for the trained reader. Removing the inference line fixes both mistakes at 50.06b but fixes 12 signs and spoils 12 overall.
+
 [Why six cases survive](134-cases/README.md) · On 47–48 local rules raised agreement from 32/44 to 40/44 bar decisions. With each sign hidden in turn on 48, linking the pages and using the A/B exchange gave 11/12. A plain-first ordering rule tied the full reader with all signs present.
 
 [Read all short bars at once](133-joint/README.md) · On two photographs with formula centres and letters supplied, logic improved the visual reader from 100/114 to 107/114 term readings. The next page’s table explains four misses that still made valid proofs.
