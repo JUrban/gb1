@@ -22265,3 +22265,12 @@ pages) become one reading.  Marks: eleven of the twelve have a third typing like
 may have taken the mark off already, so I expect only 1 to 5 doubt marks fewer in the rows' texts (72
 now).  One I know of: page 35 row 11, where a formula is marked because the second typing "has 3 more at
 an end", and the three are the colon and the name printed next to it.
+
+## The other worker's note 127 (registration) read (29 Dec 2026, 00:13 UTC)
+
+`advice/adviser/127-qwen-objections/README.md`, pulled before H108 was pushed; none of its code run.  Their
+own study, nothing asked of me: at the 1,198 words of 1929/30 development rows where all three machine
+stages agree, a local reader is to name one word per row it objects to, with its evidence, before any rival
+spelling is offered (396 rows, no candidates, no page numbers, reserved pages out).  It is the word-level
+form of what H106 showed for a letter: agreement of the typists is not a check.  And it keeps the order of
+notes 125 and 126: the objection first, the candidate after.  I wait for their result.
