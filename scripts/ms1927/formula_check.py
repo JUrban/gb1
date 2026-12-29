@@ -242,22 +242,31 @@ def compare(tokens, other, page, read=None, neighbours=False):
                 cnt["same, but for braces that print nothing"] += same and sym != B[key][j][1]
         if os.environ.get("GB_SAME_JOINED", "1") != "0" and os.environ.get("GB_SAME_DIVIDED", "1") != "0":   # the same signs, divided differently, with a comma, a label or a formula of the reader's own between or beside
             lone = {B[key][y][0]: y for x, y in pairs if x is None and y is not None and y not in theirs}
+            unpaired = lambda u: "second" in tokens[u] and tokens[u]["second"].get("text") is None and not tokens[u]["second"].get("same")
+            props = []                                      # every join is proposed with the tokens as they stand before any of them (the other worker's note 130)
             for i, j in pairs:
                 if i is None or j is None or i in mine or j in theirs or same_formula(A[key][i][2], B[key][j][2]):
                     continue
-                idx = A[key][i][0]; k = length_class(len(A[key][i][1]))
-                got = joined(tokens, idx, B[key][j][2], page, free=lambda u: "second" in tokens[u] and tokens[u]["second"].get("text") is None and not tokens[u]["second"].get("same"))
+                got = joined(tokens, A[key][i][0], B[key][j][2], page, free=unpaired)
                 if got:                                     # the first reader's pieces are the second reader's one formula
+                    props.append(("first", i, j, got, A[key][i][0]))
+                elif got := joined(other, B[key][j][0], A[key][i][2], page, free=lambda u: u in lone):
+                    props.append(("second", i, j, got, B[key][j][0]))
+            bears = lambda toks, u: bool(symbols(toks[u]["text"] if FORMULA.match(str(toks[u]["text"]).strip()) else "$" + str(toks[u]["text"]) + "$"))
+            use = collections.Counter((side, u) for side, i, j, got, base in props for u in got if u != base and bears(tokens if side == "first" else other, u))
+            for side, i, j, got, base in props:
+                idx = A[key][i][0]; k = length_class(len(A[key][i][1]))
+                if any(use[(side, u)] > 1 for u in got if u != base):
+                    cnt["joins held: one written token would serve two formulas"] += 1      # one occurrence cannot supply two formulas
+                    continue
+                if side == "first":
                     parts = [u for u in got if FORMULA.match(tokens[u]["text"].strip())]
                     for u in parts:
                         if u != idx:
                             kk = length_class(len(symbols(tokens[u]["text"]))); cnt[(kk, "no formula there")] -= 1; cnt[(kk, "same")] += 1
                         tokens[u]["second"] = dict(text=B[key][j][2], same=True, divided=dict(first=len(parts), second=1, joined=len(got) - len(parts)))
                 else:
-                    got = joined(other, B[key][j][0], A[key][i][2], page, free=lambda u: u in lone)
-                    if not got:
-                        continue
-                    parts = [u for u in got if u == B[key][j][0] or u in lone]
+                    parts = [u for u in got if u == base or u in lone]
                     for u in parts:
                         if u in lone:
                             e = next((e for e in extra if e["pg"] == key[0] and e["row"] == key[1] and e["text"] == B[key][lone[u]][2]), None)
@@ -391,6 +400,7 @@ def main():
     print(f"   of the same: the same signs in the same order, divided into formulas differently by the two: {tot['same signs, divided differently']} places")
     print(f"   of the same: the same formulas at one mark, typed in another order by the two: {tot['same formulas at one mark, in another order']} places")
     print(f"   of the divided: one reader's formula is the other's joined with a comma, a label or a formula next to it: {tot['of the divided: joined with what stands next to the formula']} places")
+    print(f"   joins not made because one written token would have served two formulas: {tot['joins held: one written token would serve two formulas']}")
     print(f"   of the divided: the same signs over the whole row {tot['of the divided: the same signs over the whole row']}, over two rows that follow each other {tot['of the divided: the same signs over two rows']} (stretches)")
     print(f"   formulas the collator had below the cutoff, kept because the second reader has the same at the same word: {tot['kept']}")
 

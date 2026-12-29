@@ -798,3 +798,20 @@ def test_the_same_signs_over_a_row_or_two_rows_divided_differently():
         assert not first[1]["second"]["same"] and not first[7]["second"]["same"] and not cnt["same signs, divided differently"]
     finally:
         del os.environ["GB_SAME_ROW"]
+
+
+def test_one_written_token_cannot_serve_two_joins():
+    """The other worker's note 130: `P → M, M → S` beside `P →`, `M`, `→ S` with one M is not twice the same; with two it is."""
+    import formula_check as F
+    tok = lambda text, row, k=None, **kw: dict(dict(text=text, row=row, k=k, struck=False, cert=90), **kw)
+    whole = lambda: [tok("$P \\to M$", 1, 1), tok("$M \\to S$", 1, 4)]
+    one = lambda: [tok("$P \\to$", 1, 1), tok("$M$", 1, 2), tok("$\\to S$", 1, 4)]
+    two = lambda: [tok("$P \\to$", 1, 1), tok("$M$", 1, 2), tok("$M$", 1, 3), tok("$\\to S$", 1, 4)]
+    plain = lambda: [tok("$P \\to$", 1, 1), tok("M", 1, 2), tok("$\\to S$", 1, 4)]
+    for first, second in ((whole(), one()), (one(), whole()), (whole(), plain()), (plain(), whole())):
+        cnt, extra = F.compare(first, second, "P")
+        assert not any(t["second"]["same"] for t in first if "second" in t and t["text"] != "$M$"), (first, second)
+        assert cnt["joins held: one written token would serve two formulas"] == 2
+    for first, second in ((whole(), two()), (two(), whole())):
+        cnt, extra = F.compare(first, second, "P")
+        assert all(t["second"]["same"] for t in first) and not extra and not cnt["joins held: one written token would serve two formulas"]

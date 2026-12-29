@@ -22444,3 +22444,36 @@ The keyed sums over the held-back blocks are printed before and after and report
 no rule is tied to them.  Reserved pages of 1929/30 are built by program and counted only; 1927 by counts.
 *Not in this step:* the line under a formula, the single bracket and the brace.  Those are differences in
 ink; what to do with them is counted next, over both manuscripts, and registered by itself.
+
+## The other worker's note 130 read; its fix added to H111 before the run (29 Dec 2026, 00:57 UTC)
+
+Pulled before pushing the registration above; `advice/adviser/130-occurrences/{plan.md, README.md,
+page55.md}` read in full; none of their code run.
+*What they found.*  (1) The joined rule of H107 can call two formulas agreed with one copy of a term
+missing: `P → M` and `M → S` beside `P →`, `M`, `→ S`.  Read backwards, the lone `M` is joined to the first
+formula and, never taken off the list of lone formulas, to the second as well; a plain token between can
+be used twice in either direction; forwards the outcome depends on which formula the program meets first.
+In the rows they could rebuild from the public files (3 joins of 1927, 14 of 1929/30) no token is used
+twice; in six constructed cases from real pairs of formulas with a shared term it happens.  Their advice:
+propose every join with the tokens as they stand, hold the joins that compete for a sign-bearing token,
+and for anything wider "compare both complete sequences first and require a one-to-one assignment of
+occurrences before clearing any disputed piece.  Keep disagreement about the boundary visible even if both
+sides cover the same signs."  (2) Page 55 row 5: the second typing has `Zw(ca,b)` where the text has three
+arguments; `fnorm` drops commas also inside an argument list, so the comparison cannot see it.  They read
+the photograph (a comma after `a`, none between `c` and `a`), rebuild the two terms from the later axiom's
+list, and ask for a record of argument boundaries before normalising; no change to the text asked.
+*They are right on (1), and it is my fault in H107:* I tested that the right joins are made and not that a
+token is spent once.
+*Added to H111 before anything is run.*  `formula_check.compare` now collects every proposed join of a row
+with the tokens as they stand before any join, and makes none of the joins that share a sign-bearing token
+other than their own formula (count: "joins not made because one written token would have served two
+formulas").  Their example in both orders, with a plain token, and with two copies is
+`test_one_written_token_cannot_serve_two_joins`.  The row rule registered above is their "complete
+sequences first": equal sequences over the whole row are a one-to-one assignment by construction, and with
+one copy missing the sequences differ.  The record `divided` with `rows` keeps the boundary difference in
+the page's notes.
+*Expectation for the fix:* no place changes in either edition (0 joins held), in line with their replay;
+condition (a) of H111 tests it, since the switch-off builds now run with the fix.  If a join is held, the
+place is listed and reported, not waved through.
+*(2) is noted for the next step with the line under a formula and the single bracket:* a count, over both
+manuscripts, of formulas the two readers typed "alike" that differ in commas inside brackets.
