@@ -124,7 +124,7 @@ def site(k, op):
 def addresses(ops):
     sites = {k: site(k, v) for k, v in ops.items()}
     counts = Counter(sites.values())
-    gaps = {p: archive.gap_numbers(p) for p, _, _ in counts}
+    gaps = {p: archive.gap_numbers(p) for p in {s[0] for s in counts}}
     return {k: s for k, s in sites.items() if counts[s] == 1 and s[1] in gaps[s[0]]}
 
 

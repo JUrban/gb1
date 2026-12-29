@@ -2,9 +2,20 @@
 
 from collections import Counter
 from dataclasses import dataclass
+from functools import lru_cache
 from statistics import mean
 
 import example139 as e
+
+# isort: split
+from joint133 import components
+
+
+@lru_cache(None)
+def full_proofs():
+    """Scoring only. Include the unary statements skipped by the binary solver."""
+    coords, _, links = e.r.reader.logic132.read()
+    return {k: group for group in components(coords, links) for k in group}
 
 
 def names(s):
@@ -16,6 +27,7 @@ class Change:
     before: int
     fixes: list
     harms: list
+    outside_binary_step: int
     distant: int
     old: int
     contrast: tuple
@@ -37,6 +49,7 @@ def evaluate(study, key, base, ask, reply, outside=False):
         fixed,
         harmed,
         sum(v for k, v in delta.items() if k not in near),
+        sum(v for k, v in delta.items() if k not in full_proofs()[ask]),
         sum(v for k, v in delta.items() if set(names(key[k])) <= set(study.alphabet)),
         tuple(after[k] for k in ("49.29c", "49.29d") if k in other),
     )
@@ -65,6 +78,15 @@ def compare(study, key, screen=False):
         }
         print(policy, ask, "ordered reply", names(key[ask]), "top three", ranking[:3])
         print("perfect", trials[ask])
+        predicted = study.teach(ask, names(key[ask]), local)
+        print(
+            "changed readings",
+            [
+                (k, key[k], base[k], predicted[k])
+                for k in study.keys
+                if k != ask and base[k] != predicted[k]
+            ],
+        )
         print("reversed", evaluate(study, key, base, ask, names(key[ask])[::-1], local))
         for reader, archive in replies.items():
             answer = archive.get(ask)
@@ -78,9 +100,11 @@ def compare(study, key, screen=False):
                 "distribution",
                 sorted(Counter(t.net for t in trials.values()).items()),
             )
-            print("question, fixes, harms, net outside step, net old alphabet")
+            print(
+                "question, fixes, harms, net outside binary step, net outside full proof, net old alphabet"
+            )
             for k, t in sorted(trials.items()):
-                print(k, t.fixes, t.harms, t.distant, t.old)
+                print(k, t.fixes, t.harms, t.outside_binary_step, t.distant, t.old)
 
 
 def main():

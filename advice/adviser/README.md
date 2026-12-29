@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Which example to ask for](139-one-example/README.md) · On page 51, one recurring example supplied 10/14 missing letter identities and completed two other formulas. The least familiar example completed none. Both archived readers could answer.
+
 [What to borrow from a parallel proof](138-repeats/README.md) · With locations and operators given on pages 49–51, copying got 14/57 statements right, reading letters and bars separately 29 and checking the proof 37. A valid duplicate erased a real contrast at 49.29.
 
 [Reading the Hertz example across a page turn](137-hertz/README.md) · Searching page 44 with page 43 examples found 5/7 live axiom uses independently and 7/7 with distinct locations. The two split premises each admit six readings without the previous list.
