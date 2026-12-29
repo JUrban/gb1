@@ -95,3 +95,30 @@ rows. This covers the counts of 116, all three tables each in 117
 and 118, the four in 119, find and domain in 120, both in 121 and
 the results in 122. The separate book comparison in 120 and the
 evaluation-host draft join in 116 are outside that count.
+
+## Result on 29 December
+
+The primary difference was **one word edit** in favour of the
+contrast passage over the length control. It came from one extra
+fix. A contrast passage left the total edit count unchanged against
+the existing Opus text.
+
+| Same 16 sites | Keep | Abstain | Fix | Harm | Net edits saved |
+|---|---:|---:|---:|---:|---:|
+| Row alone | 7 | 5 | 1 | 3 | −2 |
+| Unrelated passage | 7 | 6 | 1 | 2 | −1 |
+| Both spellings in one passage | 8 | 4 | 2 | 2 | 0 |
+
+Excluding cards 09 and 15 leaves every fix and harm unchanged.
+Compared with the row alone the contrast passage changed three
+decisions, counting changes to or from abstention. The two word
+orders disagreed at four sites in each of the first two conditions
+and at two with the contrast. The remaining abstentions were
+consistent passes. All 96 replies were valid.
+
+For Alice, keep the contrasting passage available for review. There
+is little evidence here for installing the proposed changes. These
+are development words with a useful contrast already available,
+selected from a longer list. The [sequential reader](../122-contrasts/README.md)
+gained one net edit on these cards. The Qwen calls were independent.
+Offline replay and three evaluations agreed. [Aggregate scores](counts.json)

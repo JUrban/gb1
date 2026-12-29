@@ -65,3 +65,40 @@ was 5,106 tokens. Pinned SHA-256 digests follow.
 f8fac986d79862684694ed2f464333936b90291f7c0f6cf35572095fdbb4dadc  plan.json
 1f8c9d6c2a6e7e583e17f6c3bc4a44c160c8a45fda53fb2d14b6fe2ba802d574  sizes.json
 ```
+
+## Result on 29 December
+
+The single answer field produced usable restorations on both
+displays. The [earlier two-field reader](../110-qwen-argument/README.md#result-on-28-december)
+had no accepted restoration on either display. It had 29 invalid
+replies in 128 calls. This run had **one**, on the revised display.
+
+| Same 28 hidden formulas | Exact | Wrong formula | Abstain | False empty |
+|---|---:|---:|---:|---:|
+| Original H91 | 13 | 5 | 10 | 0 |
+| Revised 101 | 12 | 8 | 8 | 0 |
+
+The primary expectation was met on the revised display. Of 20
+attempted restorations, eight were wrong. On the original display
+the H91 scholar had 20 exact answers. This local reader saw only
+one page section and answered each question separately.
+
+**Do not use the local reader to judge whether a gap is empty.**
+It recognized none of the eight true empty controls on either
+display. It abstained eight times on the original, seven on the
+revision and supplied a spurious formula at the eighth. In the
+revised matched pairs it restored three formulas but got **0/8**
+pairs complete. An abstention cannot justify a deletion.
+
+The change of display gained one restoration and lost two. Seven
+normalized formula answers changed, including changes between
+different wrong readings or abstentions. Identical requests agreed
+17/20 times. The small difference in totals is hard to interpret.
+The eight reference matches in discarded expressions per display
+in study 110 were exploratory and are excluded from both scores.
+
+On the 28 unkeyed questions the original reader returned five
+formulas and 23 abstentions, the revised one four formulas, 22
+abstentions and two empty claims. No manuscript changes. All 128
+requests completed. Offline replay and three evaluations agreed.
+[Aggregate scores](counts.json)

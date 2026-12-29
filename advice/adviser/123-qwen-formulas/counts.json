@@ -1,0 +1,61 @@
+{
+  "plan": "f8fac986d79862684694ed2f464333936b90291f7c0f6cf35572095fdbb4dadc",
+  "replay": "b5252cfb741f6925dd337d91a6468af9f2055a77b640e227cee942e5dd4e59af",
+  "scores": {
+    "formula_changes": {
+      "changed_reading": 7,
+      "gains": 1,
+      "losses": 2
+    },
+    "identical_requests": {
+      "n": 20,
+      "same_normalized_answer": 17
+    },
+    "invalid": {
+      "original": 0,
+      "revised": 1
+    },
+    "original": {
+      "all_formula": {
+        "abstain": 10,
+        "correct": 13,
+        "wrong_formula": 5
+      },
+      "old_empty": {
+        "abstain": 8
+      },
+      "paired_formula": {
+        "abstain": 1,
+        "correct": 4,
+        "wrong_formula": 3
+      },
+      "real_responses": {
+        "formula": 5,
+        "not determined": 23
+      }
+    },
+    "revised": {
+      "all_formula": {
+        "abstain": 8,
+        "correct": 12,
+        "wrong_formula": 8
+      },
+      "both_correct": 0,
+      "new_empty": {
+        "abstain": 7,
+        "wrong_formula": 1
+      },
+      "paired_formula": {
+        "abstain": 2,
+        "correct": 3,
+        "wrong_formula": 3
+      },
+      "pairs": 8,
+      "real_responses": {
+        "formula": 4,
+        "not determined": 22,
+        "nothing": 2
+      }
+    }
+  }
+}

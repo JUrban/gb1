@@ -1,0 +1,133 @@
+{
+  "panel": {
+    "cases": 16,
+    "control_pages": 11,
+    "distinct_windows": 14,
+    "equal_length": 15,
+    "maximum_difference": 1,
+    "words": [
+      491,
+      490
+    ]
+  },
+  "plan": "e517a94537a8cf17054399a6b3249e5e638eaeeef7590ec4c7ec9f674cc5ae1e",
+  "replay": "7b1d71d651dcf8624c36ee037d7f52658d36fdc33f57a8a1482430e1e091003a",
+  "results": {
+    "always_switch": {
+      "abstain": 0,
+      "fix": 4,
+      "harm": 12,
+      "keep": 0,
+      "keep_better": 0,
+      "keep_neutral": 0,
+      "keep_worse": 0,
+      "n": 16,
+      "net": -8,
+      "neutral": 0
+    },
+    "changed_from_alone": 3,
+    "invalid_replies": 0,
+    "net_contrast_minus_unrelated": {
+      "all": 1,
+      "without_09_15": 1
+    },
+    "views": {
+      "alone": {
+        "all": {
+          "abstain": 5,
+          "fix": 1,
+          "harm": 3,
+          "keep": 7,
+          "keep_better": 6,
+          "keep_neutral": 0,
+          "keep_worse": 1,
+          "n": 16,
+          "net": -2,
+          "neutral": 0
+        },
+        "choices": {
+          "A": 7,
+          "B": 4,
+          "order_differs": 4,
+          "pass": 1
+        },
+        "without_09_15": {
+          "abstain": 5,
+          "fix": 1,
+          "harm": 3,
+          "keep": 5,
+          "keep_better": 5,
+          "keep_neutral": 0,
+          "keep_worse": 0,
+          "n": 14,
+          "net": -2,
+          "neutral": 0
+        }
+      },
+      "contrast": {
+        "all": {
+          "abstain": 4,
+          "fix": 2,
+          "harm": 2,
+          "keep": 8,
+          "keep_better": 7,
+          "keep_neutral": 0,
+          "keep_worse": 1,
+          "n": 16,
+          "net": 0,
+          "neutral": 0
+        },
+        "choices": {
+          "A": 6,
+          "B": 6,
+          "order_differs": 2,
+          "pass": 2
+        },
+        "without_09_15": {
+          "abstain": 4,
+          "fix": 2,
+          "harm": 2,
+          "keep": 6,
+          "keep_better": 6,
+          "keep_neutral": 0,
+          "keep_worse": 0,
+          "n": 14,
+          "net": 0,
+          "neutral": 0
+        }
+      },
+      "unrelated": {
+        "all": {
+          "abstain": 6,
+          "fix": 1,
+          "harm": 2,
+          "keep": 7,
+          "keep_better": 6,
+          "keep_neutral": 0,
+          "keep_worse": 1,
+          "n": 16,
+          "net": -1,
+          "neutral": 0
+        },
+        "choices": {
+          "A": 6,
+          "B": 4,
+          "order_differs": 4,
+          "pass": 2
+        },
+        "without_09_15": {
+          "abstain": 6,
+          "fix": 1,
+          "harm": 2,
+          "keep": 5,
+          "keep_better": 5,
+          "keep_neutral": 0,
+          "keep_worse": 0,
+          "n": 14,
+          "net": -1,
+          "neutral": 0
+        }
+      }
+    }
+  }
+}

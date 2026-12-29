@@ -1,6 +1,10 @@
 # Independent Bernays research
 
-[Local Qwen on study 122](124-qwen-contrasts/README.md) · Six independent calls per word on 16 real disagreements. Compare a distant passage using both forms with a length control and the row alone.
+[Qwen objections](127-qwen-objections/README.md) · Ask where the current reading fails before offering a rival on 1,198 unanimous words.
+
+[Single answer field](123-qwen-formulas/README.md#result-on-29-december) · Local Qwen restored 13/28 original and 12/28 revised formula controls, but recognized no empty controls.
+
+[Local Qwen on study 122](124-qwen-contrasts/README.md#result-on-29-december) · Contrasting examples produced two fixes and two harms on the 16 disputes, one edit better than a length control.
 
 [Qwen and the supplied image](115-qwen-vision/README.md#result-on-28-december) · The explicit instruction gets 101 images and ten empty inputs right. Given the differing side, 40 of 40 decisions point the right way. On nine of 17 equal pairs the reader invents a difference.
 
