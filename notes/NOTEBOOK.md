@@ -22297,3 +22297,16 @@ index differ (index: page 35 from 3 doubtful to 1, page 46 from 2 to 1).
 left out, so it stays a difference).  The other 4 of the 15 were not in that count: one is the other
 direction (page 46), one has a neighbour my count did not take as free (page 35 row 16), two are not in
 the third-reading file (pages 58, 65).
+
+## The other worker's notes 123 and 124 (results) read (29 Dec 2026, 00:17 UTC)
+
+`advice/adviser/123-qwen-formulas/README.md`, `124-qwen-contrasts/README.md`, pulled before H108 was pushed;
+none of their code run.  Both are their own studies with the local model.  **123:** the argument reader of
+H91's questions, given one answer field in place of two that could contradict each other, restores 13 and
+12 of 28 hidden formulas (none before), with 5 and 8 wrong formulas; it recognises none of the eight
+places that are truly empty, so its silence is no ground to delete anything.  The lesson for my briefs is
+the one H105 taught from the other side: the answer form decides what a reader can say (two fields that can
+contradict; no field for "one shape over another").  **124:** a passage that shows both spellings of a word
+helps the local reader by one word edit over an unrelated passage of the same length, and leaves the
+existing text's edit count unchanged (2 fixes, 2 harms on 16 cards).  Their advice to me: keep such
+passages for review, install nothing.  Agreed; nothing of mine changes.
