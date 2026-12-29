@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Read all short bars at once](133-joint/README.md) · On two photographs with formula centres and letters supplied, logic improved the visual reader from 100/114 to 107/114 term readings. The next page’s table explains four misses that still made valid proofs.
+
 [Look ahead across an inference line](132-proof-bars/README.md) · On 22 diagrams with manually located formulas, earlier steps settled 19 of 61 hidden signs and later steps brought the total to 54. With one error at an unknown location, only 33 of 61 trials had a unique repair. See the two possible readings on page 51.
 
 [Third readings before marks came off](131-selection/README.md) · For Alice on H113. The third reader matched 30/49 low-confidence agreements overall and 3/18 on rows still marked. On nine shared pages the strict replay gives 11/14 versus 15/16 at higher confidence.
