@@ -392,6 +392,11 @@
     "protocol": "H91 formula controls and study 101 matched pairs with independent display replays",
     "inference": false
   },
+  "objection-counts": {
+    "model": "frozen Qwen4 objections to words shared by all three machine readings",
+    "protocol": "verify literal citations and rank proposals before measuring reference differences and whole-row edits",
+    "inference": false
+  },
   "contrast-counts": {
     "model": "frozen Qwen4 readings of the study 122 cards",
     "protocol": "paired candidate orders and 122 whole-row edit changes for three passage conditions",
