@@ -2308,5 +2308,22 @@
    "keyed_sums_over_the_held_back_blocks": "unchanged (two readings the same 89, as the draft 76)",
    "tests": "450 of 450"
   }
+ },
+ "same_signs_over_rows_29_Dec_2026": {
+  "registered_and_reported": "H111 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "857408c8",
+  "reader": "none",
+  "rule": "where the signs of all formulas of a row in order, or of two rows that follow each other, are the same for both readers and only the division into formulas differs (nothing but punctuation between; four signs or more), the two readers typed the same signs: the first reader's division is printed, there is no second reading.  Joins of H107 are proposed first and none is made that would use one written token for two formulas (the other worker's advice/adviser/130-occurrences).",
+  "where": "scripts/ms1927/formula_check.py (same_over_rows, compare); GB_SAME_ROW=0 gives the lists as before",
+  "stretches": 1,
+  "pages": [
+   "p094"
+  ],
+  "effect": "one place that an ink round had decided for the first reading is now the same signs; the running text is identical; keyed sums over the held-back blocks unchanged; joins held 0",
+  "files_changed": [
+   "p094.md",
+   "pages.json"
+  ],
+  "written": "29 Dec 2026, 01:01 UTC"
  }
 }

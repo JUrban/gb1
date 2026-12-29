@@ -53,16 +53,6 @@
      "same_as": "collator",
      "cert": 87
     }
-   ],
-   "06": [
-    {
-     "token_index": 1,
-     "text": "$\\varphi(w, w, w) = \\zeta$",
-     "second": "$\\vdots$",
-     "third": null,
-     "same_as": "none",
-     "cert": 90
-    }
    ]
   },
   "p016": {
@@ -190,16 +180,6 @@
      "third": "$= \\mathfrak{K}$",
      "same_as": "collator",
      "cert": 65
-    }
-   ],
-   "15": [
-    {
-     "token_index": 22,
-     "text": "$\\mathfrak{P}_{10}$",
-     "second": null,
-     "third": null,
-     "same_as": "none",
-     "cert": 90
     }
    ],
    "24": [
@@ -801,28 +781,6 @@
     }
    ]
   },
-  "p078": {
-   "06": [
-    {
-     "token_index": 0,
-     "text": "$(x)(A(x) \\to B(x)) \\to ((x) A(x) \\to (x) B(x))$",
-     "second": "$(x) (A(x) \\to B(x))$",
-     "third": "$(x)(A(x) \\to B(x))$",
-     "same_as": "second",
-     "cert": 93
-    }
-   ],
-   "07": [
-    {
-     "token_index": 0,
-     "text": "$\\to ((Ex) A(x) \\to (Ex) B(x))$",
-     "second": "$\\to ((x) A(x) \\to (x) B(x))$",
-     "third": "$\\to ((x) A(x) \\to (x) B(x))$",
-     "same_as": "second",
-     "cert": 86
-    }
-   ]
-  },
   "p081": {
    "15": [
     {
@@ -905,24 +863,6 @@
      "same_as": "second",
      "cert": 90
     }
-   ],
-   "14": [
-    {
-     "token_index": 3,
-     "text": "$A_{r+1,1}, A_{r+1,2}, \\dots$",
-     "second": "$A_{r+1,1}$",
-     "third": "$A_{r+1,1}$",
-     "same_as": "second",
-     "cert": 90
-    },
-    {
-     "token_index": 5,
-     "text": "$A_{r+1,r+1}$",
-     "second": "$A_{r+1,2}, \\dots, A_{r+1,r+1}$",
-     "third": "$A_{r+1,2}, \\dots, A_{r+1,r+1}$",
-     "same_as": "second",
-     "cert": 92
-    }
    ]
   },
   "p092": {
@@ -1004,26 +944,6 @@
    ]
   },
   "p104": {
-   "04": [
-    {
-     "token_index": 4,
-     "text": "$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$",
-     "second": "$(Ex) (y) [y \\varepsilon x \\sim y \\varepsilon a$",
-     "third": "$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a$",
-     "same_as": "second",
-     "cert": 85
-    }
-   ],
-   "05": [
-    {
-     "token_index": 0,
-     "text": "$\\to y \\varepsilon u)]$",
-     "second": "$\\& (u) (A(u) \\to y \\varepsilon u)]$",
-     "third": "$\\& (u)(A(u) \\to y \\varepsilon u)]$",
-     "same_as": "second",
-     "cert": 80
-    }
-   ],
    "15": [
     {
      "token_index": 11,

@@ -1429,6 +1429,18 @@ The two judges are the evidence and stay two.
 
 ## 5. Known flaws, and what the next run should change
 
+* **A list of "end disputes" was mostly something else (H111).**  The program's name for a difference ("ends":
+  one sign sequence is a run inside the other) covered a line under the whole formula, a single bracket, a brace
+  and the same signs with a boundary placed differently; of 22 such places in the 1929/30 rows 5 were about an
+  end.  I found it by printing the places before building the round, not by any check of the chain.  **Before a
+  round is built, every asked place is printed with both rows as assembled and sorted by what a reader would
+  have to look at;** places the program can settle (the same signs over the row or over two rows) are settled
+  first, and each remaining kind gets its own question.
+* **One written token was allowed to serve two joins (H107, found by the other worker, note 130).**  The rule
+  that made two typings one reading did not count occurrences: with one copy of a shared term missing, two
+  formulas could both be called agreed.  No natural case, but the rule was wrong.  Joins are now proposed with
+  the tokens as they stand and competing ones are held; whole-row equality is used where the division differs
+  more widely, because equal sequences are a one-to-one assignment by construction.
 * **Two typings of the same signs were put before readers as a choice (H107).**  Where one typist has a comma or a
   list label inside a formula and the other beside it, or one has two formulas and the other one, the chain
   counted two readings; stage 8i then asked which one the ink has, both makes rightly chose the longer, and the

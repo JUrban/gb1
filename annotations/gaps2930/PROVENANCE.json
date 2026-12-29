@@ -1453,5 +1453,47 @@
    "reserved_pages": "no record changes"
   },
   "pages": "all 125 built (src/edition/build.py --readings=readings_a1c): six page files and the index differ"
+ },
+ "same_signs_over_rows_29_Dec_2026": {
+  "registered_and_reported": "H111 (notes/NOTEBOOK.md)",
+  "registered_at_commit": "857408c8",
+  "what": "scripts/ms1927/formula_check.py same_over_rows: where the signs of all formulas of a row in order, or of two rows that follow each other, are the same for both readers and only the division differs (nothing but punctuation between, four signs or more), every formula there is one reading; switch GB_SAME_ROW=0.  In the same step joins are proposed first and none is made that would use one written token for two formulas (the other worker's advice/adviser/130-occurrences; their code was read, not run).",
+  "readers": "none; no model was asked",
+  "tokens_in_all": 0,
+  "baseline": "with GB_SAME_ROW=0 the chain gives the 96 records and the third readings as stored",
+  "untranscribed_rows": {
+   "stretches": 7,
+   "over_one_row": [
+    "15.06",
+    "35.15",
+    "66.06",
+    "87.14",
+    "90.11"
+   ],
+   "over_two_rows": [
+    "78.06-07",
+    "104.04-05"
+   ],
+   "records_changed": [
+    "p015",
+    "p035",
+    "p078",
+    "p087",
+    "p104"
+   ],
+   "doubtful_formulas": {
+    "before": 56,
+    "after": 48
+   },
+   "doubt_marks_gone": 8,
+   "doubt_marks_new": 0,
+   "rows_whose_text_differs_otherwise": 0,
+   "third_reading_entries": {
+    "before": 120,
+    "after": 112
+   },
+   "joins_held": 0
+  },
+  "written": "29 Dec 2026, 01:01 UTC"
  }
 }

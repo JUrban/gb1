@@ -22477,3 +22477,38 @@ condition (a) of H111 tests it, since the switch-off builds now run with the fix
 place is listed and reported, not waved through.
 *(2) is noted for the next step with the line under a formula and the single bracket:* a count, over both
 manuscripts, of formulas the two readers typed "alike" that differ in commas inside brackets.
+
+## H111 result: seven stretches in 1929/30 (doubtful formulas 56 → 48), one in 1927; no join held (29 Dec 2026, 01:03 UTC)
+
+No reader, no tokens.  Registered at `857408c8` (remote = local before the first build).
+*1927* (`rebuild_edition.sh`).  With `GB_SAME_ROW=0`: 0 files differ from the published edition, so the fix
+for joins changes nothing (joins held: 0 in both runs of the notebook).  With the rule: **one stretch**, one
+row with two formulas on a page of the held-back blocks (page 94; seen by counts: the collator has 2 signs
+and 16, the second reader 16 and 2, the same 18).  Two files differ (`p094.md`, `pages.json`: same 532 →
+533, "first reading found in the ink" 14 → 13); the running text is identical and the keyed sums over the
+held-back blocks do not move (two readings the same 89, as the draft 76).  The 16-sign formula had been
+before the reader of H100, who found the first reading in the ink; it was the longer typing.  **H100's
+count is therefore 18 of 20 real end differences for the longer** (19 of 21 in the last recount, 23 of 25
+at first): a fifth place of that round was no difference at an end.
+*1929/30* (`chain96.sh`).  With the switch off: the 96 published records and the stored third readings;
+joins held 0.  With the rule: **seven stretches** where I had expected two: five over one row (15.06 a row
+of dots and a formula; 35.15 a list "A: P5, B: P6, …" typed as twelve formulas and as one; 66.06 three
+equivalences with comma and semicolon; 87.14; 90.11) and two over two rows (78.06 with 78.07; 104.04 with
+104.05).  I read all seven with both typings: each is the same signs.  78.06 I had sorted by eye as a real
+difference at an end (18 signs more for the collator); the second reader has those 18 signs as a formula of
+its own before the next row's, so it is a break placed differently and the program was right against my
+sorting.  **Doubtful formulas 56 → 48; eight marks gone, none new;** seven rows on five pages change (15,
+35, 78, 87, 104; no reserved page; reserved pages hold no stretch), no row's text differs otherwise; the
+third-reading file lists 112 formulas for 120 (eight entries on seven rows gone, six with a third typing,
+the 112 identical).  66.06 and 90.11 were printed plain already.
+*Conditions* (a), (b), (c) met: tests 453 of 453, 299 supplied files unchanged.  Installed: 1927 two files
+(English publish and whole-notebook files rebuilt, unchanged), 1929/30 five records, the third-reading file
+in `data/` and in `annotations/gaps2930/answers/third/`, 125 pages built (five pages and the index differ).
+*What is left of the 22:* four differences at an end (39.17, 42.12, 47.23, 121.11), six lines under a
+formula, 116.02 with 116.03 (a bracket on the upper or the lower row), the bar, the brace, two second
+typings of something else, and 35.13 (same signs, doubtful for its certainty).
+*Expectation.*  Wrong in number (two stretches expected, seven found) and wrong on 78.06.  Third time in
+two days that the comparison called something a dispute that is none: H107 (a label or comma inside or
+outside), H108 (the same on the gap rows), H111 (the division over a row or two rows).  The order for any
+further round is in the loop report, section 5: print every asked place with both rows as assembled, sort
+by what a reader would have to look at, let the program settle what it can, then ask.

@@ -341,7 +341,7 @@ def same_over_rows(tokens, other, A, B, read, cnt, extra, shortest=4):
 def kept_below_cutoff(A, second_edits, name, minc=None):
     """Formulas the collator entered below the cutoff that the second reader has too.  A collator's `insert` whose
     certainty is under the cutoff is dropped whole, also when it holds a formula of which the collator is sure and
-    a word of which it is not (p. 49 l19 of 1929/30: "und $\overline{M}$" at 50, "the M-bar is certain"; the
+    a word of which it is not (p. 49 l19 of 1929/30: "und $\\overline{M}$" at 50, "the M-bar is certain"; the
     adviser's note 56-places).  Where the second reader, who did not see that list, inserts a formula with the same
     symbols behind the same word of the same row at or above the cutoff, the formula alone is put there, marked as
     read alike twice; the collator's words stay out.  Changes A["tokens"]; returns what was put in."""
