@@ -41,8 +41,35 @@ def audit(data, values, heights, hits):
             "at least 0.5",
             np.sum(neg >= 0.5, axis=0),
         )
+    letters = {}
+    for k, s in data.slots:
+        letters[k, s] = t.e.terms(data.skeleton[k])[s]
+    for k, (_, _, _, form) in list(data.table.items())[:22]:
+        for s in (0, 1):
+            letters[k, s] = form[1 + s]
+    for rounded in [True, False]:
+        group = {k for k in values if (letters[k] in "PB") == rounded}
+        neg = np.array([values[k] for k in group - bars])
+        print(
+            "P/B" if rounded else "other",
+            "plain",
+            len(neg),
+            "any",
+            np.sum(neg > 0, axis=0),
+            "strong",
+            np.sum(neg >= 0.5, axis=0),
+            "barred",
+            len(group & bars),
+            "hits",
+            np.sum([hits[k] > 0 for k in group & bars], axis=0),
+        )
     for k in sorted(values):
-        if k in bars or k[0] in ("49.29c", "51.12a") or values[k].max() >= 0.5:
+        if (
+            k in bars
+            or k[0] in ("49.29c", "51.12a")
+            or k[0] in ("50.12", "50.14")
+            or values[k].max() >= 0.5
+        ):
             print(
                 *k,
                 "height",
@@ -77,8 +104,8 @@ def lists(table, trials):
         )
 
 
-def main():
-    d, values, heights, hits = t.collect()
+def run(lines=t.LINES):
+    d, values, heights, hits = t.collect(lines)
     audit(d, values, heights, hits)
     proof_scores(d.skeleton, d.slots, d.photos, d.graph, d.y, d.scores, d.extra)
     lists(d.table, d.trials)
@@ -86,4 +113,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    run()
