@@ -22597,3 +22597,27 @@ under three quarters: no rule; the class goes to a reader with the photograph wh
 H106 and H109: agreement of these two makes does not check letter style, and one agreed long formula in
 five differs from the draft in signs; the rule would not make these places better than other agreed
 formulas, only no worse marked.
+
+## H113 result: one keyed case in all; no rule, the marks of an unsure collator stay (29 Dec 2026, 01:12 UTC)
+
+Registered at `0c8a1720` (remote = local before the run).  `keyed.py`, sums only.
+*Held-back blocks:* of the 89 formulas the two readers typed alike and the draft pairs with, **none** was
+typed with certainty under 80 (76 of the 89 are the draft's, as before).  *Development blocks* (eight
+blocks, `S/h2/dev_plan.json`): 63 agreed formulas, 60 the draft's; **one** with certainty under 80 (a short
+one, the draft's).  Together 1, where the rule asked for 8: **no rule.**  Expectation (3 to 8 on the
+held-back blocks) wrong; the unsure formulas lie where the draft does not pair.
+*Two things the existing sums say about the other classes, noted so that I do not propose them either.*
+(1) Where the two typings differ on the held-back blocks (31 places) the draft has the first reader's at
+25, another formula at 6 and **the second reader's at none**.  So "two blind typings of the second
+reader's make against the collator" (13 places of the gap rows) has no keyed support for printing theirs;
+the collator's formula with the mark is the right print.  (2) On the gap rows the third blind typing
+reproduced an unsure collator's formula at 3 of 18 places where the second reader had typed the same; over
+all doubtful formulas it had reproduced the first reading at 68 of 146.  An unsure collator marks places
+that a third reader, too, finds hard (or cannot find: figures set in two dimensions, pages 44 and 49 to
+51); the mark says something there.
+*Where the formula layer stands after today.*  1927: 153 doubtful formulas in the running text, 38 of them
+marked only by the collator's certainty with the second reader agreeing.  Gap rows of 1929/30: 48, sorted
+by cause in the entry above.  No program rule is left that I can support with a key; what remains needs a
+reader with the photograph (two makes, about a quarter of a million tokens each for the gap rows, and a
+packet builder for 1929/30 that does not exist yet) or a person.  The expected gain is some twenty to
+thirty marks among 1,326 formulas of the gap rows, so I do not start it unasked.

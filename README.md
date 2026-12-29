@@ -370,7 +370,11 @@ Working notes with every experiment, dead end and decision are in
   one place in the 1927 notebook (a place an ink round had already decided for the first reading; text
   unchanged).  The other worker showed (`advice/adviser/130-occurrences`) that the joined rule of H107 could use
   one written token for two formulas; joins are now proposed first and none is made that shares a token.  No
-  natural case in either manuscript (0 joins held).
+  natural case in either manuscript (0 joins held).  Two further counts with no reader (H112, H113): one "agreed"
+  formula in both manuscripts hides a comma inside an argument list, and its page now says so
+  (`annotations/gaps2930/kinds_h112`); and the doubt mark of a first reader who was unsure stays also where the
+  second reader typed the same formula (38 formulas of the 1927 notebook, 15 of the 1929/30 rows): only one such
+  formula pairs with the draft, too few for a rule.
 - **28/29 Dec 2026: one capital letter, asked with no typing shown** (H105, H106;
   [`script_groups_h105`](annotations/ms1927/script_groups_h105/README.md),
   [`script_groups_h106`](annotations/ms1927/script_groups_h106/README.md); design after the other worker's
