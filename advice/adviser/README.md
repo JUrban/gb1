@@ -127,7 +127,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [b9f6937b](https://github.com/JUrban/gb1/commit/b9f6937b).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Third readings before marks came off](131-selection/README.md) · For Alice on H113. The third reader matched 30/49 low-confidence agreements overall and 3/18 on rows still marked. On nine shared pages the strict replay gives 11/14 versus 15/16 at higher confidence.
 
 [One occurrence cannot supply two formulas](130-occurrences/README.md) · No reuse in 17 reconstructed joins. A conflict check caught six manufactured omissions. [Looking ahead on page 55](130-occurrences/page55.md) identifies an overwritten term where all 30 single-term substitutions pass the truth check.
 
