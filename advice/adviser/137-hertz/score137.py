@@ -39,6 +39,12 @@ def score():
         if truth not in pool:
             raise ValueError("no matching proof")
         print("Sequential" if serial else "Simultaneous", len(pool))
+        blank = assign(np.zeros((7, 7)), pool)
+        print(
+            "No ink, source order ties",
+            "".join(rules[i][1] for i in blank),
+            matches(blank, truth),
+        )
         print("Choices at each slot", [len({q[i] for q in pool}) for i in range(7)])
         print(
             "Intermediate possibilities",

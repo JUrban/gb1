@@ -44,15 +44,19 @@ def overlap(image):
     return out
 
 
-def boxes():
+def boxes(source_only=False):
     pairs = {}
     for line in (HERE / "boxes.txt").read_text().splitlines():
         if line and not line.startswith("#"):
             key, *bounds = line.split()
             pairs[key] = tuple(map(int, bounds))
+            if source_only and len(pairs) == 7:
+                break
     expected = ["43.15L", "43.16L", "43.17L", "43.18", "43.15R", "43.16R", "43.17R"] + [
         f"44.{i:02}" for i in ROWS
     ]
+    if source_only:
+        expected = expected[:7]
     if list(pairs) != expected:
         raise ValueError("unexpected ordering")
     return pairs

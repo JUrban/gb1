@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Reading the Hertz example across a page turn](137-hertz/README.md) · Searching page 44 with page 43 examples found 5/7 live axiom uses independently and 7/7 with distinct locations. The two split premises each admit six readings without the previous list.
+
 [Which six formulas should a scholar recheck?](136-review/README.md) · Ranking by proof uncertainty recovered two of seven errors from archived readings. Asking at unambiguous locations recovered four. Includes an offline six-question sheet generator.
 
 [Can the argument teach the reader to recognize a bar?](135-contrast/README.md) · The proofs identify 17 contrasts. Direct stroke comparison gets 11 right versus 16 for the trained reader. Removing the inference line fixes both mistakes at 50.06b but fixes 12 signs and spoils 12 overall.
