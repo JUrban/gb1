@@ -48,3 +48,16 @@ tolerances of 15 horizontally and 10 vertically. For plain sequents
 check left counts without using the reference count to merge shapes.
 For 31–35 the detector output now gives 25/30 with detachment and
 distinct endings. This score is for development.
+
+## Manual transfer key before running the detector on 36–37
+
+[Centers](centers.tsv) are page, visual group, x, y and letters,
+with x,y at half resolution rounded to pixels. Multiply both by two.
+Final letter comes after the arrow. I read the two full images by
+eye and cross-checked the edition rows. This gives 44 + 9 live arrows.
+Exclude the crossed-out formula near (684,1178) in the half-size
+view of 36. Include the last result at the bottom of 36, the mixed
+line at 37.12 (formula present in the alignment note), and A → B on
+37.23. All 53 are simple enough to check left length. The letters
+serve to check locations and counts only. This is a single adviser's
+image annotation, not a new edition or benchmark.
