@@ -61,3 +61,19 @@ line at 37.12 (formula present in the alignment note), and A → B on
 37.23. All 53 are simple enough to check left length. The letters
 serve to check locations and counts only. This is a single adviser's
 image annotation, not a new edition or benchmark.
+
+## Follow-up after locating 52 arrows out of 53
+
+Detachment helped on the development photos but hurt the counts on
+36. Test removing only horizontal strokes (apply the same rule removal,
+disable clipping tall components). Inspect the extra components and
+the missed detection. As a separate diagnostic, read every group with
+examples from **31–35 only**, including the mixed line on 37.12.
+Use the single lower-case sequents in 154's source inventory. Link
+by the same rule as the replay. For each variant, keep earlier groups
+with matching left count and a final component. Read each new letter
+by its nearest ink example in the pooled alphabet. Compare with the
+mean similarity by name and the most frequent earlier string at the
+given length. Report the 52 lower-case questions, including misses,
+and what would be emitted elsewhere. Identify recoveries of whole
+strings absent from the source inventory. This extension is exploratory.
