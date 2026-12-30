@@ -1,0 +1,33 @@
+# Can the next formula tell us what the instruction meant?
+
+Study 151, following [150](../150-renamings/README.md) at `346e5c1e`.
+Retrospective. I have seen these edition rows, including both answers.
+This fixes the comparisons before opening these target photographs or
+scoring the archived target edits in this study. Source edits already
+suggest that the page 94 collator compared the later z. These are dependent
+readings of the same evidence.
+
+* Use study 150's development photos and find all literal `Umbenennung
+  von $letter$ in $letter$` instructions with optional `dann von ...` steps.
+  Report coverage. Test the two known constructions below. No held-out
+  pages, corrections to the edition or new reference labels.
+* 62.10. Carry the first antecedent of the arrow chain into the result
+  and execute the steps in order on its last consequent. Predict both
+  halves of 62.12. Compare identity and simply exchanging the two binder
+  names. Count the unchanged half separately. Working backwards, enumerate
+  all safe three-step traces over a–z that yield the answer and mask
+  each prose operand in turn, then both occurrences of the temporary.
+* 94.21. Take 94.20, erase the side cue and consider neither, left,
+  right and both. Expand the arrow and move the quantifiers out, preserving
+  order within each half. Count possible interleavings before using the
+  target quantifier kinds. Use 94.23 with every name hidden separately.
+  Report both syntactic agreement and name collisions. Ask which minimal
+  sets of visible name slots distinguish the side alternatives before
+  or after rejecting collisions.
+* Compare with the two archived target edits where available. Try an
+  image check using [148](../148-repetition/README.md)'s matcher on source
+  and instruction exemplars from each page. Record centers before scoring.
+  Compare the hypotheses by mean score across affected positions, also
+  with all target centers displaced horizontally by ±8 camera pixels.
+  Treat this as guided localization. Two examples cannot estimate accuracy.
+  Keep all images outside Git.
