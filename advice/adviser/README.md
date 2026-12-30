@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Can the scholar point at just three examples?](145-pointing/README.md) · Three hand points and an automatic search for other letter bodies gave 86/147. Small shifts of the points averaged 82, tying a wide view centred on the ink. Includes all 122,264 choices of one example per photograph.
+
 [Where to point before naming a letter](144-centre/README.md) · Keeping the same 16 questions and hiding neighboring ink raised agreement from 110 to 126 of 215. On diagrams with approximate letter positions the narrow view lost. Marking horizontal centres by hand closed the gap.
 
 [Which letter should a scholar name?](143-recurring/README.md) · With one simulated reply per photograph, asking about a recurring shape got 110 of 215 other letters right after looking back, versus 86 for the least familiar shape. Ten fixes came from one A on page 29.
