@@ -24,7 +24,6 @@ class Layout(NamedTuple):
 class Evidence(NamedTuple):
     sim: np.ndarray
     ranges: list
-    bars: np.ndarray
 
 
 class Answers(NamedTuple):
@@ -70,11 +69,11 @@ def detect(points, keys):
     return np.array([[values[k, j][1] for j in (0, 1)] for k in keys])
 
 
-def prepare(panel, strength):
+def prepare(panel):
     views = [ink.windows(v, 2, True) for v in (panel.full, panel.narrow)]
     sim = views[0][:, :, 2] + views[1][:, :, 2]
     ranges = [(v.min(-1), v.max(-1)) for v in views]
-    return Evidence(sim, ranges, strength >= 0.5)
+    return Evidence(sim, ranges)
 
 
 if __name__ == "__main__":
