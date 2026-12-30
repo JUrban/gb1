@@ -7,21 +7,30 @@ import locate157 as l
 import table157 as t
 
 
-def features(im, shift=(0, 0)):
+def feature(im, box, shift=(0, 0), preserve=False):
+    x, y, u, v = box
+    dx, dy = shift
+    crop = im[y + dy : v + dy, x + dx : u + dx]
+    yy, xx = np.nonzero(crop)
+    patch = crop[yy.min() : yy.max() + 1, xx.min() : xx.max() + 1].astype(np.float64)
+    if preserve:
+        pad = []
+        for n in patch.shape:
+            gap = max(patch.shape) - n
+            pad.append((gap // 2, gap - gap // 2))
+        patch = np.pad(patch, pad)
+    resized = cv2.resize(patch, (32, 32), interpolation=cv2.INTER_AREA)
+    g = cv2.GaussianBlur(resized, (0, 0), 1.5).ravel()
+    return g / np.linalg.norm(g)
+
+
+def features(im, shift=(0, 0), preserve=False):
     vec = []
     for i, line in enumerate((t.HERE / "digits.tsv").read_text().splitlines()):
         row, x, y, u, v = map(int, line.split())
         if row != t.LINES[i]:
             raise ValueError("check row order")
-        dx, dy = shift
-        crop = im[y + dy : v + dy, x + dx : u + dx]
-        yy, xx = np.nonzero(crop)
-        patch = crop[yy.min() : yy.max() + 1, xx.min() : xx.max() + 1].astype(
-            np.float64
-        )
-        resized = cv2.resize(patch, (32, 32), interpolation=cv2.INTER_AREA)
-        g = cv2.GaussianBlur(resized, (0, 0), 1.5).ravel()
-        vec.append(g / np.linalg.norm(g))
+        vec.append(feature(im, (x, y, u, v), shift, preserve))
     return np.stack(vec)
 
 

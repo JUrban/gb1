@@ -74,3 +74,17 @@ aspect-preserving masks. `parallel.tsv` gives page, source row
 or 1-based target slot, numerator or denominator, label and box.
 All 40 target labels are for selecting and scoring these contrasts.
 I know the readings and marked the locations.
+
+## Three answers after inspecting the eight survivors
+
+The one-example reader varied across choices, and comparison with
+39.17 changed under resizing. Simulate three correct digit replies.
+Compare all 6 × 8 × 8 choices of one clear digit per class, allowing
+any row and excluding those three from scoring. Read independently,
+then restrict by numerator, then require one of the eight solutions.
+Give the replies as hard facts in the joint test. Compare the number
+of forced readings without image scores and a uniform random survivor.
+For comparison allow a solver to ask about any three digits, chosen
+to separate the eight survivors (ties in manuscript order). Check
+whether three answers always suffice without relying on the actual
+digits. Cases share a photograph and the eight answers are known.
