@@ -68,3 +68,20 @@ then premise and result arguments. On 109 use the letter bodies. Primes
 may still be in the patch. On 102.06 there is a heavy mark near the first
 argument of I. The two lines on 102 look as if they could reverse the
 ordinal guess. Retain the original prediction.
+
+## After the main scores
+
+One missing-result failure remains at 57.19 under the paired method.
+I now know the answers. Check the simpler alternatives of using just
+the first equality operand and copying the changed position from the
+matching row on the other photograph. Also reverse the correspondence
+of the two lists as a negative control.
+
+The printed templates on 57.18 and 57.20 say A(r) with a three-place
+Zw. They could directly tell us which argument is replaceable. Try
+pointing at the argument of A and at the three places of Zw above each
+rule. Choose the place most similar to the argument of A, with no result
+or equality patches. Second, compare the unchanged Zw places to the
+premise of the rule, adding those two similarities. Swap template rows
+as a control. Move the three template argument locations left or right
+eight pixels, keeping the A location and the premise fixed.
