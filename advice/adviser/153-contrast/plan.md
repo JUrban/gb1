@@ -60,3 +60,11 @@ primes. Keep the original readings.
    exchange the equality patches of the two lines of each main list,
    leaving all other positions alone. This may be uninformative if the
    equality is literally repeated. No generated images in Git.
+
+After viewing scans, before matching or consulting the transcription.
+All locations found. File columns are page.row, one-based index, x, y
+in full camera pixels. Within each row put the two equality operands first,
+then premise and result arguments. On 109 use the letter bodies. Primes
+may still be in the patch. On 102.06 there is a heavy mark near the first
+argument of I. The two lines on 102 look as if they could reverse the
+ordinal guess. Retain the original prediction.
