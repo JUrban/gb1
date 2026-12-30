@@ -77,3 +77,23 @@ stress test also sound the alarm on the 11 that already pass. Check the
 effect of asking which components to ignore (perfect replies), and try
 removing components clipped by the top or bottom of the left side
 rectangle. These are exploratory diagnostics on the same cases.
+
+## Follow-up without sibling readings
+
+The independent matcher also got 27. It still used the known siblings
+to exclude endings already taken. Reread all 30 active rows at once
+with only the major and result names per figure. Keep active row IDs
+fixed. Choose nearest individual letters on the left. Compare
+independent endings against distinct assignments by total similarity.
+Check each figure **after** predicting its entire set of minor premises.
+On the distinct predictions, hide each proposed row in turn using only
+the other predictions for this figure and apply the alarm. Compare
+flagging anything absent from outside this figure. This is a local replay
+with named external donors, not a simultaneous blind search of the
+manuscript. Check intact archive controls as well. Never change the text.
+
+The simple distinct-ending step missed a pair each on 31 and 33. Try
+the symmetric ending matcher from study 154 with the same active IDs
+and newly read left sides. Study 154 already published the ending
+matches on these photos. This is a diagnostic for the source of those
+errors and cannot validate a new method on fresh pages.
