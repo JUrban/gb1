@@ -100,6 +100,10 @@ def choose(upper, lower, result, ink):
         "mean": best(full, lambda g: score(g) / order(g)[0]),
         "forced": tuple(next(iter(js)) if len(js) == 1 else -1 for js in forced),
     }
+    # Exploratory control. Keep the latest suppliers up to the capacity of L.
+    max_order = max(order(g)[:2] for g in pool)
+    recent = [g for g in pool if order(g)[:2] == max_order]
+    decisions["recent"] = best(recent, score)
     return decisions, full, forced
 
 
@@ -133,7 +137,7 @@ def evaluate(panels, layers, key, scores, dx):
     stats = {}
     if dx == 0:
         print(
-            "panel layer possible exact_in_pool forced_skip targets first local injective width order sum mean forced"
+            "panel layer possible exact_in_pool forced_skip targets first local injective width order sum mean forced recent"
         )
     for b in panels:
         a = b.address
