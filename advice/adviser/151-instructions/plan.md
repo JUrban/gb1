@@ -31,3 +31,11 @@ readings of the same evidence.
   with all target centers displaced horizontally by ±8 camera pixels.
   Treat this as guided localization. Two examples cannot estimate accuracy.
   Keep all images outside Git.
+
+Points in `points.tsv` are page, row, camera x, camera y, one per lower-case name
+from left to right, including descenders. I can see the expected x/y exchange
+and three z shapes. Use each page's indicated source formula and instruction
+rows together as the gallery, with arithmetic mean by name. Compare identity
+to exchange on the four consequent slots on 62 and the four side policies
+on the five x/z slots on 94. Also show the source-only
+and instruction-only votes where both alternatives are represented.
