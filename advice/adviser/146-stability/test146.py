@@ -6,6 +6,7 @@ from itertools import product
 import numpy as np
 
 import ink146 as ink
+import reopen146 as review
 import repeat146 as r
 from stable146 import invariant
 
@@ -32,6 +33,26 @@ def brute(x, answers, y):
 
 
 class Counts(unittest.TestCase):
+    def test_flag(self):
+        slots = [(k, j) for k in "abcd" for j in (0, 1)]
+        ops = {
+            "a": ("+", (False, True)),
+            "b": ("+", (True, False)),
+            "c": ("+", (True, True)),
+            "d": ("-", (False, True)),
+        }
+        stable = np.array(["S", "S", "", "A", "A", "A", "B", "B"])
+        ok = np.ones(8, bool)
+        results = list(review.pairs(slots, ops, ok, stable))
+        self.assertEqual(
+            [(k, flag) for k, _, flag in results],
+            [("a", True), ("c", False), ("d", False)],
+        )
+        ok[1] = False
+        self.assertFalse(
+            any(flag for _, _, flag in review.pairs(slots, ops, ok, stable))
+        )
+
     def test_ties(self):
         x = np.ones((3, 4, 3), int)
         np.testing.assert_array_equal(r.winner(x), np.eye(4)[[0, 0, 0]])
@@ -79,6 +100,11 @@ class Counts(unittest.TestCase):
 class Scans(unittest.TestCase):
     def test_photos(self):
         diagrams = ink.diagrams()
+        results = review.review(diagrams)
+        self.assertEqual(len(results), 17)
+        self.assertEqual(
+            [(k, n) for k, flag, n in results if flag], [("49.13b", 19), ("49.30", 9)]
+        )
         located = ink.located()
         s = ink.c.diagrams()[0]
         t = ink.c.r.inventory()[0]
