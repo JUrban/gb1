@@ -64,3 +64,16 @@ struck marks flanking the active letters. The first letter on 33.15
 is just below an outline on the preceding row. Both 32.10 and 34.17
 serve as results and as later targets. A target may only use C in
 its **own** inference or in a different photograph in the diagnostic.
+
+## After seeing 27/30
+
+The three misses are all overcounts. Check how much the ordering
+assumption buys by allowing all permutations of each legal left set at the
+chosen length. Also try independent nearest letters with repeats allowed
+and only free endings. Test an alarm on the broken proofs. Does a
+nonempty list of single-row repairs from 154 omit the visual winner?
+Separate earlier donors, both directions and other photographs. As a
+stress test also sound the alarm on the 11 that already pass. Check the
+effect of asking which components to ignore (perfect replies), and try
+removing components clipped by the top or bottom of the left side
+rectangle. These are exploratory diagnostics on the same cases.
