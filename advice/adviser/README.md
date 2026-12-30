@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[When both letters really are x](148-repetition/README.md) · Confirming two correctly read x’s on page 66 fixed eight letters elsewhere and spoiled one. In 2,048 simulated starts, the first eligible pair taught more than the first predicted repetition. Reusing guesses without checking lost ground.
+
 [When to ask about a repeated letter](147-contradictions/README.md) · With bars hidden, a simple repetition check found 49.13b and fixed four formulas on the other photograph. All 57 reference statements have distinct term names. Includes the reverse comparison and missing replies.
 
 [When the same wrong reading survives every click](146-stability/README.md) · All 25 completely stable diagram mistakes needed a missing letter name. Given the operator and bars, the contradiction at 49.13b prompted a two-letter check. Adding those examples fixed 19 other letters in a retrospective replay.

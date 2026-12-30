@@ -57,9 +57,27 @@ def inventory():
             raise ValueError("unordered span or mixed photos")
         pairs[photos[g[0]]].extend(combinations(g, 2))
 
+    # Annotation batches add rows out of page order. Use the manuscript
+    # address for ordering, while retaining 143's original gallery indices.
+    address = {
+        (page, *xy[:2]): (tag, n)
+        for page, contents in r.locations.h.prev.sites().items()
+        for tag, line, _ in contents
+        for n, _, _, xy in line
+    }
+    line_id = []
+    for i, s in enumerate(sites):
+        tag, n = address[s.page, s.x, s.y]
+        prefix, num = tag.rsplit("_r", 1)
+        if int(prefix[1:]) != s.page or n != blanks[i]:
+            raise ValueError("inconsistent manuscript address")
+        line_id.append(int(num))
+    if len(set(zip(pages, line_id, strict=True))) != len(set(rows)):
+        raise ValueError("ambiguous manuscript rows")
+
     def key(pair):
         a, b = pair
-        return pages[a], rows[a], blanks[a], blanks[b]
+        return pages[a], line_id[a], blanks[a], blanks[b]
 
     pairs = [np.asarray(sorted(ps, key=key)) for ps in pairs]
     if (len(groups), sum(map(len, pairs))) != (55, 521):

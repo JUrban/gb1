@@ -36,7 +36,20 @@ def read(table, data, q, answers):
     return State(asked, ~used[:, data.rows], pred, best, stable)
 
 
-def choices(table, state, pairs, strict):
+def coverage(sim, best, pairs, keep):
+    """How much can this pair improve the visual match at unlabeled sites?"""
+    a, b = pairs.T
+    new = np.maximum(sim.T[a], sim.T[b])
+    # Bound peak memory even on the photograph with 100 pairs.
+    out = np.empty((len(best), len(a)), dtype=np.int64)
+    for j in range(0, len(best), 64):
+        k = slice(j, j + 64)
+        gain = np.maximum(new[None, :, :] - best[k, None, :], 0)
+        out[k] = (gain * keep[k, None, :]).sum(-1)
+    return out
+
+
+def choices(table, state, pairs, strict, recipients=None):
     a, b = pairs.T
     valid = ~(state.asked[:, a] | state.asked[:, b])
     repeat = valid & (state.prediction[:, a] == state.prediction[:, b])
@@ -51,17 +64,20 @@ def choices(table, state, pairs, strict):
     def prefer(score):
         return np.where(n, np.where(repeat, score, inf).argmin(1), least)
 
-    return (
-        valid.any(1),
-        n,
-        {
-            "least": least,
-            "first": np.where(n, repeat.argmax(1), least),
-            "least-repeat": prefer(familiarity),
-            "apart": prefer(direct),
-            "alike": prefer(-direct),
-        },
-    )
+    policies = {
+        "least": least,
+        "first": np.where(n, repeat.argmax(1), least),
+        "least-repeat": prefer(familiarity),
+        "apart": prefer(direct),
+        "alike": prefer(-direct),
+    }
+    if recipients is not None:
+        gain = coverage(table.sim, state.best, pairs, recipients)
+        unrestricted = np.where(valid, gain, -1).argmax(1)
+        policies["early"] = valid.argmax(1)
+        policies["reuse"] = unrestricted
+        policies["reuse-repeat"] = np.where(n, prefer(-gain), unrestricted)
+    return valid.any(1), n, policies
 
 
 def teach(table, state, a, b, replies):
@@ -79,7 +95,7 @@ def exact(data, correct):
     )
 
 
-def evaluate(table, data, q, y, strict=False, omit=None):
+def evaluate(table, data, q, y, strict=False, omit=None, controls=False):
     """Stack independent questions in photo order. Keep abstentions with zero gain."""
     batch = len(q)
     ix = np.arange(batch)
@@ -95,7 +111,9 @@ def evaluate(table, data, q, y, strict=False, omit=None):
         if omit is not None:
             keep &= data.photos != omit
         spans = keep[:, first]
-        valid, n, policies = choices(table, state, pairs, strict)
+        valid, n, policies = choices(
+            table, state, pairs, strict, keep if controls else None
+        )
         result = {
             "photo": np.full(batch, photo),
             "trial": ix,
@@ -129,6 +147,12 @@ def evaluate(table, data, q, y, strict=False, omit=None):
                 "net": fixes - harms,
                 "exact": (spans & whole).sum(1) - result["whole"],
             }
+            if controls:
+                guesses = state.prediction[ix[:, None], pairs[j]]
+                free = teach(table, state, a, b, guesses) == y
+                metrics["unverified"] = (
+                    (keep & free).sum(1) - result["before"]
+                ) * valid
             result.update({(name, m): v for m, v in metrics.items()})
         records.append(result)
     return {k: np.concatenate([x[k] for x in records]) for k in records[0]}
