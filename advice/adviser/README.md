@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Which argument changes?](153-contrast/README.md) · With one result hidden at a time, local ink found 5/8 substituted arguments. A parallel passage raised this to 7/8, tying a forward-only rule. On 57 the template above the line locates both changes.
+
 [When the repeated x is the point](152-closure/README.md) · Checking bound variables raised complete name matches from 17 to 23 out of 30. A simple fallback tied it. On 59 the check spoiled a likely deliberate repetition.
 
 [Reading an instruction backwards](151-instructions/README.md) · With examples from 62, both final z’s on 94 look like x. The quantifiers favor z. On 62 the result admits 48 different three-step instructions.
