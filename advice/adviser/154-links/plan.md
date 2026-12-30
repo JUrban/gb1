@@ -53,3 +53,17 @@ machine material separately.
 4. Inspect unexpected cases on the photographs and in the archived
    readings. Distinguish mistakes in the text from mistakes in this
    reconstruction. Any rule revised after inspection is exploratory.
+
+## Placement notes before scoring
+
+[Points](points.tsv) records the block, one-based index, x and y on
+the rectified page. Upper final letters in reading order come first,
+then L left to right. I marked the ink by eye, so placement is informed
+by visible letter shapes. On 32.15 I used the intact end of row 12
+above the small cancellation. On 32.27 I used the right group. On 33.25
+I used the survivor to the left of the long cancellation on row 20 and
+the darker short letter before the loop on 23. No exclusions.
+
+The photo of 33.06 shows another supplier above 33.03 next to a colon.
+The edition has a gap after the introduction on 33.02. Keep the original
+block. Explore the effect of adding that supplier separately after scoring.
