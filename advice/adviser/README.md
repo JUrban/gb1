@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Reading an instruction backwards](151-instructions/README.md) · With examples from 62, both final z’s on 94 look like x. The quantifiers favor z. On 62 the result admits 48 different three-step instructions.
+
 [Finding the next renaming](150-renamings/README.md) · A search of 113 pages linked 82.20 to 82.22. The x and y examples averaged 8.13 net fixes versus 4.97 with two x’s. Removing 122–123 favored four x’s. Two failures on 73 show where the scope matters.
 
 [Read ahead to the renaming](149-binders/README.md) · On 66, naming x and y and using each again at its argument fixed eleven letters elsewhere and spoiled none. The earlier two x examples fixed eight and spoiled one. Without 122–123 the advantage shrank to one letter.
