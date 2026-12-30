@@ -1,0 +1,34 @@
+# Study 156 · Can the arrow locate its own formula?
+
+[155](../155-local/README.md) supplied boxes and letter centers on
+pages 31–35. Test an alternative on the same 13 Hertz figures.
+Start at `12f8363f`. Worker through H113. No edits to reading or marks.
+
+1. Use one camera example of an arrow, 31.05. Search the entire
+   rectified page for scaled versions. Look for aligned ink to either
+   side. No row boxes, names or target rectangles during detection.
+   I know these pages and checked component sizes near the known final
+   letters. They are for development, including any parameter changes.
+2. Link detections to the *existing* edition rows after searching.
+   Keep the row IDs of contributing premises, the last premise and the
+   result from 155. Supply the last premise and result readings. Reread
+   the upper lines from their newly located letters. Compare to study
+   155, both with centered shapes and with study 154’s symmetric ending
+   matcher. Count missing lines as misses. This isolates localization,
+   without testing the choice of proof or which lines participate.
+3. Freeze the detector before looking at the next photo or its output.
+   Pages 36 and 37 share one different photograph. I know of a layout
+   change and counted formula shapes in the edition, including 34
+   single-arrow, plain lower-case shapes. I have not inspected the
+   images or read those lines in this study. These are development
+   pages, outside the reserved photographs.
+4. Before running detection there, mark centers of live, horizontal
+   right arrows on the entire photo by eye, including arrows in more
+   complex formulas. Record exclusions or ambiguity about cancellation.
+   Use one-to-one matches within 30 camera pixels horizontally and 20
+   vertically. Compare precision and recall of the frozen detector with
+   fixed-size and horizontally reflected templates. Count searches
+   against every mark, including nearby ones. Inspect errors. Where
+   possible, also check whether the detected group left of a single
+   arrow has the right number of letters. Any changes after transfer
+   are exploratory.
