@@ -39,3 +39,15 @@ rows together as the gallery, with arithmetic mean by name. Compare identity
 to exchange on the four consequent slots on 62 and the four side policies
 on the five x/z slots on 94. Also show the source-only
 and instruction-only votes where both alternatives are represented.
+
+## Follow-up after the within-page scores
+
+The right-side choice wins on 94 but depends heavily on the first z
+to beat copying. Removing that position or all declarations sometimes
+changes the result with the instruction gallery alone. Since one reader
+explicitly used the target when labeling the earlier z, repeat using
+**only** the other photograph's source and instruction gallery. No
+target examples, no changed centers or scores. Retain the same motion
+checks, compare the full answer and both deletions on 94. Treat this as
+exploratory. The proposals still assume that we know the instruction
+operands. This tests transfer of visual evidence for choosing among them.
