@@ -33,3 +33,11 @@ familiar from earlier studies. This is development work.
   (1,000 replays, seed 152) and move every target ±8 pixels horizontally.
   Check where assumptions fail by inspecting the archived readings only
   after scoring. All matches are to prior transcriptions. No edition edits.
+
+The sample has 30 spans on 14 photographs. I located all 157 positions
+using row windows and the masked shapes, including the heavy overwrite
+on 80.18 and the argument near the correction on 93.03. Points include
+descenders. Seeing the photographs gives me information about likely
+answers, including apparent repetitions and names beyond x,y,z. The
+automatic policies above stay fixed. The point file contains address,
+one-based slot, and camera x and y. No matching or key comparison yet.
