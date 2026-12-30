@@ -1,0 +1,40 @@
+# Study 157 · How much of a Hertz table can the argument read?
+
+Starting at `98ba9bfc`. Worker through H113. I know these examples,
+[the earlier proof](../10-hertz-reply/README.md) and the
+[reports on isolated digits](../../../reports/hertz_checks.md).
+This is a development check. There is a discrepancy to keep separate
+from judging the writing. In 40.04, 06 and 07 the unbracketed digits
+in the [edition table](../../../annotations/formulas/p040.tsv) give
+6 twos, 8 fours, 8 eights. Section 1b reports 6, 7, 9 for the 22
+agreed cuts. The two uncertain denominators in 07 are extra.
+
+* Transfer the scaled arrow locator of 156 unchanged from 31.05,
+  including the later bottom margin. Inspect 38 and 39 and the dyadic
+  list at the top of 40 (stop before the shorthand after its dashes).
+  Mark live arrow centres by hand before scoring. Use the same
+  tolerances as 156. Compare fixed size. Check what would be lost
+  by requiring letter groups as in 156 on this different notation.
+* Supply 40.02 and 03, the structure of the twelve sequents on
+  04, 06, 07, integer subscripts and numerators only. Lose **all 24
+  denominators at once**. Try each of 2, 4, 8 giving a proper fraction,
+  independently even on adjacent repeats. No midpoint prescription,
+  fixed return arrows, row maxima or ordering. Require exactly the
+  increasing implications on the eighths grid, then independence
+  under deletion of each of the 15 rules. Compare with also requiring
+  the earlier rows through 04 to present the quarters grid on their
+  own. Check which digits are forced in every solution, in particular
+  the two in square brackets and the premise before the arrow into 3/8.
+  Compare with hiding just the bracketed pair. I expect several
+  table readings and the return arrow from 5/8 to force 3/4 more
+  strongly than the premise into 5/8.
+* Mark boxes for all 24 denominator digits from the photograph by
+  hand before measuring. With the current row excluded use the
+  nearest other example per class and the mean per class. Compare
+  blurred masks normalized to a common square by cosine similarity.
+  Exclude the bracketed digits as examples and from accuracy. For
+  each row also hide all its denominators and combine these image
+  scores with the proof constraint, giving only the unbracketed
+  answers from the other rows. Report ties and numbers of possible
+  readings. The two bracketed readings are **reconstructions**.
+  Report their visual choices separately. No edition or key changes.
