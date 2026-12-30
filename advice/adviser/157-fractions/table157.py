@@ -14,7 +14,7 @@ ROWS = (4, 6, 7)
 
 
 def table():
-    """Keep only numerators in the rule skeleton. A tuple of length one is an integer."""
+    """Keep numerators in the rule skeleton. Singletons are fixed eighths-grid indices."""
     rules = []
     key = []
     lines = []
@@ -89,9 +89,9 @@ def independent(masks):
     return all(m & ~twice for m in masks)
 
 
-def search(options=OPTIONS):
+def search(options=OPTIONS, rules=RULES):
     """Exact count of equivalent tables and list of independent ones."""
-    menus = [list(alternatives(r, options)) for r in RULES]
+    menus = [list(alternatives(r, options)) for r in rules]
     order = sorted(range(len(menus)), key=lambda i: len(menus[i]))
     future = [0] * (len(order) + 1)
     for j in reversed(range(len(order))):

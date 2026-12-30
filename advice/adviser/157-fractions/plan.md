@@ -65,3 +65,12 @@ classifiers put 4 first twice and matched all 22 other digits. Check
   two pixels on each axis, and one reference per class instead of
   all. Keep the target row out in every case. Compare with the two
   wave-one tables and the numerical tally in the isolated report.
+
+The one-numerator search leaves 7/8 as a rival for the second
+premise into 5/8. Use the preceding photograph's example 39.17
+(3/4 → 7/8) as a gallery, one 3 and one 7 for all such numerators,
+one 4 and one 8 for the binary denominator questions, square and
+aspect-preserving masks. `parallel.tsv` gives page, source row
+or 1-based target slot, numerator or denominator, label and box.
+All 40 target labels are for selecting and scoring these contrasts.
+I know the readings and marked the locations.
