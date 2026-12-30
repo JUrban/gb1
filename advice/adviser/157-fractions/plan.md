@@ -38,3 +38,16 @@ agreed cuts. The two uncertain denominators in 07 are extra.
   answers from the other rows. Report ties and numbers of possible
   readings. The two bracketed readings are **reconstructions**.
   Report their visual choices separately. No edition or key changes.
+
+## Marks before measurement
+
+Each row of `arrows.tsv` gives page, row, x, y. Count live
+rightward arrows in sequents. Exclude the drawing on 38 and
+the crossed-out writing on 39.13. On 39.04 I see shorthand and
+a subscripted letter, no separate arrow. Include the mixed 38.06.
+Search both whole leaves and y < 1300 on 40 (list through dashes).
+Each line of `digits.tsv` gives row, x0, y0, x1, y1 in reading
+order, right and bottom exclusive. Everything in rectified original
+pixels. Use the 156 binary mask, crop to ink extents, resize to
+32 by 32 and blur with sigma 1.5. Compare all three names first,
+then filter to proper fractions, then require the argument to work.
