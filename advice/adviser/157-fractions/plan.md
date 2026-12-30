@@ -51,3 +51,17 @@ order, right and bottom exclusive. Everything in rectified original
 pixels. Use the 156 binary mask, crop to ink extents, resize to
 32 by 32 and blur with sigma 1.5. Compare all three names first,
 then filter to proper fractions, then require the argument to work.
+
+## Follow-up after the first pass
+
+Eight tables survived. All gave both bracketed 4s. Both isolated
+classifiers put 4 first twice and matched all 22 other digits. Check
+
+* the table count by separate forward chaining, and how often
+  completeness alone forces these digits. Try changing one numerator
+  anywhere to another odd numerator below 8 while hiding all 24
+  denominators. Keep the first two rows supplied.
+* the digit result with aspect ratio preserved, box shifts of up to
+  two pixels on each axis, and one reference per class instead of
+  all. Keep the target row out in every case. Compare with the two
+  wave-one tables and the numerical tally in the isolated report.
