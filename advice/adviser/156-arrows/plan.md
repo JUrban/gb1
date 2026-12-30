@@ -77,3 +77,13 @@ mean similarity by name and the most frequent earlier string at the
 given length. Report the 52 lower-case questions, including misses,
 and what would be emitted elsewhere. Identify recoveries of whole
 strings absent from the source inventory. This extension is exploratory.
+
+## After transfer
+
+Five length errors with tall-component clipping sit by the column
+divider. The remaining three extra initials after horizontal cleanup
+look like the previous formula's last letter. Test two simple guards
+on both sets of pages. Before associating letters, discard vertical
+components over 220 pixels high (twice the clipping threshold) and
+taller than wide. Separately, stop a leftward search before a component
+already assigned as a final letter. Keep all peaks and thresholds.
