@@ -32,3 +32,19 @@ Start at `12f8363f`. Worker through H113. No edits to reading or marks.
    possible, also check whether the detected group left of a single
    arrow has the right number of letters. Any changes after transfer
    are exploratory.
+
+## Freeze before opening the transfer photograph
+
+On development pages I adjusted the threshold and check for a thin
+shaft and broad tip after seeing letters retrieve as arrows. The search
+requires a correlation of 0.67, raised to 0.75 for the two narrowest
+widths. The same thresholds by width apply to all three modes. A
+profile check follows the template direction. Count **all** retained
+peaks, including those without nearby ink. For the main comparison
+use maximum-cardinality one-to-one matching, breaking ties by total
+squared distance. Include live right arrows irrespective of length
+or whether they occur in formulas or prose. Also report narrower
+tolerances of 15 horizontally and 10 vertically. For plain sequents
+check left counts without using the reference count to merge shapes.
+For 31–35 the detector output now gives 25/30 with detachment and
+distinct endings. This score is for development.
