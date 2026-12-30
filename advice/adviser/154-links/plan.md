@@ -67,3 +67,21 @@ the darker short letter before the loop on 23. No exclusions.
 The photo of 33.06 shows another supplier above 33.03 next to a colon.
 The edition has a gap after the introduction on 33.02. Keep the original
 block. Explore the effect of adding that supplier separately after scoring.
+
+## Exploratory follow-up after the link scores
+
+The note in [the alignment](../../../annotations/align/p033.txt)
+and [32](../32-avoidance/README.md) already identified the formula
+next to Beispiel. Try retrieving it without using the note. Given the
+full names of the other premises, keep those ending in distinct letters
+on L and check the rule. If the proof fails, try adding one sequent from
+outside the whole block. Compare earlier sources with both directions,
+and test removing the whole photograph from the donor pool. Compare to
+allowing any sequent ending in a free position, without checking C.
+
+Simulate erasing each upper row in turn on the other 13 panels. Include
+the four unrelated rows. Does the proof break? If so, does just one
+distinct formula repair it? Does it match the exact original string of
+letters? Include errors when the true formula never occurs elsewhere.
+Test also whether keeping just the latest rows up to the capacity of L
+before matching the handwriting resolves the 34.17 problem.
