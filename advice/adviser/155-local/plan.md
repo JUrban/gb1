@@ -56,3 +56,11 @@ neighbors are outside the task of reading a known premise.
 
 If the ink count is zero or segmentation cannot supply the requested
 length, count a miss. Changes after seeing scores will be exploratory.
+
+[Left side rectangles](left.tsv) give page.row, left, top, exclusive
+right and exclusive bottom in rectified camera pixels. The single new
+final-letter center for 33.02 is (905,128). On 31.25 I kept both
+struck marks flanking the active letters. The first letter on 33.15
+is just below an outline on the preceding row. Both 32.10 and 34.17
+serve as results and as later targets. A target may only use C in
+its **own** inference or in a different photograph in the diagnostic.
