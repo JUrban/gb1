@@ -64,7 +64,7 @@ def clean(box):
 
 
 def counts(box):
-    return tuple(np.count_nonzero(a) for a in np.split(box, [len(box) // 2]))
+    return tuple(int(np.count_nonzero(a)) for a in np.split(box, [len(box) // 2]))
 
 
 def rates(text, photos, pool, twos):
