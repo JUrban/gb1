@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Reading the next arrow](158-index/README.md) · Hide both digits of all 24 Hertz fractions. Previous-page examples average 13/22 agreed readings, or 19.69 with the proof. Matching each return arrow to its neighbor gives 22/22 in a follow-up on the same table.
+
 [Which three digits to check](157-fractions/README.md) · Hide all 24 denominators on page 40. Eight readings satisfy the argument, and three targeted questions distinguish them. Changing one numerator admits ⅞ in place of the first disputed ¾.
 
 [Finding the formula beside the prose](156-arrows/README.md) · A frozen search found 52/53 arrows with 13 extras on the next photograph. The follow-up read 36/52 lowercase formulas exactly, including the omitted conclusion on 37.12.
