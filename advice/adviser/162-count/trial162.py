@@ -104,11 +104,20 @@ def decide(mat, key):
 
 def exhaustive(mat):
     by_case = defaultdict(list)
+    loss_by_label = defaultdict(Counter)
     for ctrl in x.c.controls(mat):
         for i, xs, changed in x.c.changed(ctrl):
             key = q.BASE.copy()
             key[x.r.SLICES[i]] = xs
-            by_case[tuple(key)].append(decide(changed, key))
+            outcome = decide(changed, key)
+            by_case[tuple(key)].append(outcome)
+            # For a lost correct reading we know the unaided winner was
+            # the key. Locate the first count disagreement on that page.
+            if outcome[0] and outcome[1]:
+                j = np.flatnonzero((key >= 10) != q.DOUBLE)[0]
+                for name, success in zip(METHODS, outcome[2:-1], strict=True):
+                    if not success:
+                        loss_by_label[name][tuple(key), int(key[j])] += 1
     if len(by_case) != 100:
         raise ValueError("incomplete donor set")
     for changed in False, True:
@@ -129,6 +138,11 @@ def exhaustive(mat):
         "losses",
         (-delta).clip(min=0).sum(axis=0),
     )
+    for name, loss in loss_by_label.items():
+        weighted = Counter()
+        for (key, d), n in loss.items():
+            weighted[d] += n / len(by_case[key])
+        print("lost correct readings by number", name, dict(weighted))
     return out
 
 

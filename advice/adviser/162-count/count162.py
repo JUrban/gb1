@@ -1,5 +1,6 @@
 """Count digits on isolated ink masks. No page or reading context."""
 
+import os
 import subprocess
 from functools import lru_cache
 
@@ -84,7 +85,8 @@ def ocr(png):
         input=png,
         capture_output=True,
         check=True,
-        timeout=15,
+        timeout=60,
+        env={**os.environ, "OMP_THREAD_LIMIT": "1"},
     )
     raw = proc.stdout.decode().strip()
     return len(raw) if raw.isdigit() and len(raw) <= 2 else 0
