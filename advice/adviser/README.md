@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Choosing examples by size](175-size/README.md) · Matching width, height and thickness recovered 94% of the gain from knowing a digit was in a page number. On formulas it did worse than random. Changing the example for 4 alone recovered most of the loss on three full-size 4s.
+
 [Where the example was written](174-transfer/README.md) · The two-vote retry recovered no page endings. Comparing with other page endings instead of subscripts raised correct readings from 4 to 23 of 27, but lowered formula readings from 10 to 7 of 12.
 
 [When to ask for another 2](173-examples/README.md) · The chosen page 30 example recovered none of 30 misses. On a retry, support from two of five page 29 examples recovered all 30 without a new false 2. These were views of just two handwritten marks.

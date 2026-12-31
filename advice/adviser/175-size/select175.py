@@ -102,7 +102,8 @@ def expectations(probs, calls, digit):
     return np.stack([right, 1 - right - skip, skip], axis=-1)
 
 
-def run(marks, photos, samples, banks):
+def run(marks, photos, samples, banks, *, choices=None):
+    """Optionally specify one selection method per digit in each trial."""
     n = len(t.SHIFTS)
     q = np.stack([measurements(x) for x in samples])
     centers = samples[t.CENTER :: n]
@@ -116,6 +117,8 @@ def run(marks, photos, samples, banks):
             for digit, idx in zip(a.DIGITS, c.groups(marks, photos, i), strict=True):
                 j = np.flatnonzero(labels == digit)
                 w = weights(q[ix], q[t.CENTER :: n][idx], geom[j])
+                if choices is not None:
+                    w = w[[row[len(probs)] for row in choices]]
                 probs.append(w)
                 ending.append(w[:, :, : len(idx)].sum(axis=-1))
                 values.append(raw[:, ix, np.r_[idx, len(marks) + j]])
