@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[A swap or a different fraction?](170-holdout/README.md) · With both handwritten premises held out, the square reader met both limits on 20/30 pairs. Restricting the search to order caught every simulated swap, but also called a change from ½ to ¾ a swap 85.4% of the time.
+
 [When the return goes elsewhere](169-exceptions/README.md) · Reversing two premises on page 40 keeps the proof valid. Requiring agreement between two views restored that reversal in 602/1,800 settings but raised 416 false alarms on unchanged ink. One handwritten ½ accounts for most of them.
 
 [Cleanup with a proof check](168-clean/README.md) · On page 40 removing small fragments still gained 1.92 or 1.57 correct fractions after checking the proof. Letting the reader match return arrows gave 22/22 in 1,788 of 1,800 settings per resizing on one table.
