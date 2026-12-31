@@ -64,9 +64,8 @@ def search(ink, tables):
 
     def best(pool):
         index = pool.argmax(axis=0)
-        if q.tied(pool).any() or ties[index, batch].any():
-            raise ValueError("tied maximum")
-        return winners[index, batch], pool.max(axis=0)
+        tied = q.tied(pool) | ties[index, batch]
+        return np.where(tied, -1, winners[index, batch]), pool.max(axis=0)
 
     one, score = best(scores)
     strict, baseline = best(scores[:cut])
@@ -77,11 +76,17 @@ class Trial(NamedTuple):
     gain: np.ndarray  # calibration followed by two test rows
     exact: np.ndarray  # test rows only
     baseline: np.ndarray
+    ties: np.ndarray  # extended and strict, counts by setting
 
 
 def evaluate(inks, tables):
     square, aspect = (search(ink, tables) for ink in inks)
-    common = np.where(square[0] == aspect[0], np.minimum(square[2], aspect[2]), 0)
+    if any((ids[-2:] < 0).any() for pair in (square, aspect) for ids in pair[:2]):
+        raise ValueError("tied test maximum")
+    minimum = np.minimum(square[2], aspect[2])
+    tied = (square[0] < 0) | (aspect[0] < 0)
+    common = np.where((square[0] == aspect[0]) & ~tied, minimum, 0)
+    upper = np.where(tied, minimum, common)
     rows, _ = t.pool()
     target = KEY[tables[-2:, m.CLEAR]]
 
@@ -92,8 +97,12 @@ def evaluate(inks, tables):
         ("square", square),
         ("aspect", aspect),
         ("both", (*square[:2], common)),
+        ("upper", (*square[:2], upper)),
     ]:
-        yield name, Trial(gain, correct(one), correct(strict))
+        ambiguous = np.stack([one < 0, strict < 0])
+        if name in ("both", "upper"):
+            ambiguous |= np.stack([aspect[0] < 0, aspect[1] < 0])
+        yield name, Trial(gain, correct(one), correct(strict), ambiguous.sum(axis=1))
 
 
 def run(images):
@@ -137,9 +146,10 @@ def report(data):
     print(
         "columns: false alarms, detections, exact reversed, exact intact, fixed, spoiled"
     )
-    for mode in ("square", "aspect", "both"):
+    for mode in ("square", "aspect", "both", "upper"):
         old = limit(data[mode, PAIR].gain[-2])
-        print(mode, "original cutoff", old)
+        ties = sum(data[mode, h].ties.sum(axis=1) for h in FOLDS)
+        print(mode, "original cutoff", old, "calibration ties (extended, strict)", ties)
         for source in ("original", "withheld"):
             results = []
             for held in FOLDS:
