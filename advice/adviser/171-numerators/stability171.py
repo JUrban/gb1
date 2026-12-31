@@ -54,11 +54,12 @@ def focus(page, box, refs):
         print("different masks by vote", Counter(distinct.values()))
 
 
-def grid(page35, page40):
+def grid(page35, page40, show_focus=False):
     boxes = s.x.r.boxes()
     refs = [s.x.tight(page35, boxes[j], (0, 0)) for j in (0, 2, 4, 6)]
     _, windows = m.f.boxes()
-    focus(page40, windows[6], refs[:2])
+    if show_focus:
+        focus(page40, windows[6], refs[:2])
     crops = [s.views(page40, windows[i], sh)[0][1] for i in m.CLEAR for sh in s.SHIFTS]
     for size in (2, 4):
         labels = np.arange(1, 2 * size, 2)
@@ -95,5 +96,5 @@ if __name__ == "__main__":
     cv2.setNumThreads(1)
     images = a.images()
     results, _ = a.run(*images)
-    for size, votes in grid(images[0], images[2]):
+    for size, votes in grid(images[0], images[2], show_focus=True):
         report(results, size, votes)
