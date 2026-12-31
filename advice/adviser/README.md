@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Does the last digit have a loop?](160-terminal/README.md) · On page 35 this check cut false alarms from 100 to 8 and caught 192 of 200 simulated swaps of 10 and 11. The trials reuse the same handwritten 10.
+
 [When a good proof would erase a 9](159-slip/README.md) · On 35.20 the handwriting favors 9 while the proof needs 6. Allowing one premise to differ before sorting recovers all 14 references. The same rule invents a slip on both simulated intact pages.
 
 [Reading the next arrow](158-index/README.md) · Hide both digits of all 24 Hertz fractions. Previous-page examples average 13/22 agreed readings, or 19.69 with the proof. Matching each return arrow to its neighbor gives 22/22 in a follow-up on the same table.
