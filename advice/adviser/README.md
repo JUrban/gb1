@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Cleanup with a proof check](168-clean/README.md) · On page 40 removing small fragments still gained 1.92 or 1.57 correct fractions after checking the proof. Letting the reader match return arrows gave 22/22 in 1,788 of 1,800 settings per resizing on one table.
+
 [When a digit touches its neighbor](167-strokes/README.md) · Following connected strokes into the premise symbol erased the 1 of 10 on 35.19. Removing small fragments inside the box helped read about three more fractions out of 22 on page 40, but sometimes turned the 7 on 35.20 into a 6.
 
 [Two readers saw the same 8 as 10](166-reader/README.md) · Four shared mistakes on one subscript erased the benefit of rejecting both proposals. Accepting only an agreed numeral within the pair gained 0.88 or 0.08 per 100 simulated changes and fixed none of the eight intact errors.

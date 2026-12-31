@@ -51,6 +51,12 @@ def compare(images, keep):
         )
 
 
+def grouped_changes(hits):
+    # Remove the method axis before reducing the shift and example axes.
+    diff = hits[:, 1].astype(int) - hits[:, 0]
+    return diff.sum(axis=(1, 2)), diff.sum(axis=(0, 2))
+
+
 def report(hits, ties):
     print("ties", ties.sum(axis=(0, 2)))
     for part, h in (("center", hits[CENTER : CENTER + 1]), ("all", hits)):
@@ -68,9 +74,7 @@ def report(hits, ties):
                 (exact[:, 0] & ~exact[:, 1]).sum().item(),
             ],
         )
-    for unit, dim in (("shift", 2), ("examples", 0)):
-        counts = hits.sum(axis=-1).sum(axis=dim).reshape(-1, 2)
-        delta = counts[:, 1] - counts[:, 0]
+    for unit, delta in zip(("shift", "examples"), grouped_changes(hits), strict=True):
         print(
             unit,
             "better/equal/worse",
