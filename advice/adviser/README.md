@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Where the useful part of a 2 lies](180-bend/README.md) · For the first 2 on 40.03, hiding either end left about 84% correct. The lower half contributed more to its advantage over the second 2 in both views.
+
 [Faint ink on 40.03](179-faint/README.md) · Lowering the cutoffs added ink to the second 2 and joined it to the fraction bar. Across seven settings it gave 0–3.5% correct on list 2s against 88.9–91.7% for the first.
 
 [One labeled list number](178-list/README.md) · Using a list 2 directly raised expected accuracy on other list 2s from 15.9% to 89.8%. Using it to choose the 4 gave 15.8%. The two handwritten halves on 40.03 supplied the best and worst denominators for this task.

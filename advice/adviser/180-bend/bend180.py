@@ -55,12 +55,11 @@ def compare(text, photos, pool, refs):
 
 
 def parts(mask, keep):
-    """Group normalized coordinates by cell row. Overlapping cells occur twice."""
+    """Keep every occurrence of each cell in the overlapping blocks."""
     desc = c.t.s.r.descriptor(mask, keep).reshape(3, 3, 2, 2, 9)
     upper = np.arange(3)[:, None] + np.arange(2)[None, :] < 2
-    return desc.transpose(0, 2, 1, 3, 4)[upper].ravel(), desc.transpose(0, 2, 1, 3, 4)[
-        ~upper
-    ].ravel()
+    cells = desc.transpose(0, 2, 1, 3, 4)
+    return cells[upper].ravel(), cells[~upper].ravel()
 
 
 def intact(text, refs, keep):
