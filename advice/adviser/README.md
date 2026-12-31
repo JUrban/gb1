@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Two readers saw the same 8 as 10](166-reader/README.md) · Four shared mistakes on one subscript erased the benefit of rejecting both proposals. Accepting only an agreed numeral within the pair gained 0.88 or 0.08 per 100 simulated changes and fixed none of the eight intact errors.
+
 [When both choices are wrong](165-numeral/README.md) · On six of eight false alarms the leading pages proposed 5 and 9 where the ink says 4. A perfect answer allowing “neither” recovered all eight. Asking only on close scores missed all eight.
 
 [The same wrong count in 25 crops](164-stability/README.md) · Requiring agreement improved both proof scores in 93/125 settings with substituted page numbers and 0/125 with the original subscripts. The 6 on 35.21 fooled the counter in 25 distinct crops.

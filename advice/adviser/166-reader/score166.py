@@ -54,9 +54,12 @@ def reply(v, pair):
 
 def answers(calls, slot, pair):
     d, f, t = calls[slot]
+    # Rotate in manuscript order before a simulation moves the source.
     other = agree(*calls[(slot + 1) % len(calls), :2])
     a, b, c, both, wrong = [reply(v, pair) for v in (d, f, t, agree(d, f), other)]
-    return PASS, a, b, c, both, agree(a, b), max(PASS, both), wrong
+    # Two different guesses can both map to NEITHER. Only replies accepts this.
+    pair_only = PASS if both == NEITHER else both
+    return PASS, a, b, c, both, agree(a, b), pair_only, wrong
 
 
 def unique(scores, mask):
@@ -75,3 +78,95 @@ def options(scores, j, pair):
         b: unique(scores, column == b),
         NEITHER: unique(scores, (column != a) & (column != b)),
     }
+
+
+def isolated(calls):
+    d, f, t = calls.transpose(2, 0, 1)
+    both = np.where(d == f, d, PASS)
+    print("hits / errors / passes at center, all placements, slot 12, slot 9")
+    for name, guess in zip(METHODS[1:5], (d, f, t, both), strict=True):
+        hits = guess == n.p.REAL
+        counts = np.stack([hits, ~hits & (guess != PASS), guess == PASS], axis=-1)
+        print(
+            name,
+            counts[p.x.r.SHIFTS.index(p.CENTER)].sum(axis=0),
+            counts.sum(axis=(0, 1)),
+            counts[:, 12].sum(axis=0),
+            counts[:, 9].sum(axis=0),
+        )
+
+
+def trial(scores, calls, ids, key, rng):
+    site = n.question(scores)
+    j = site.pos
+    pair = list(PAGES[[site.best, site.second], j])
+    rng.shuffle(pair)
+    slot = ids[j]
+    replies = answers(calls, slot, pair)
+    if replies != answers(calls, slot, pair[::-1]):
+        raise ValueError("order dependent")
+    choices = options(scores, j, pair)
+    # Key used only for perfect benchmark and evaluation.
+    truth = reply(key[j], pair)
+    (target,) = np.flatnonzero((PAGES == key).all(axis=1))
+    raw = site.best == target
+    rows = []
+    for r in (*replies, truth):
+        passed = choices[r] is None
+        hit = (site.best if passed else choices[r]) == target
+        gain = hit and not raw
+        loss = raw and not hit
+        rows.append(
+            (
+                hit,
+                gain,
+                loss,
+                r == PASS,
+                passed and r != PASS,
+                r == NEITHER,
+                gain and r == NEITHER,
+                loss and r == NEITHER,
+            )
+        )
+    return slot, np.array(rows, dtype=float)
+
+
+def results(image, calls, keep):
+    rng = random.Random(166)
+    trials = list(n.cases())
+    out = defaultdict(lambda: np.zeros((p.WIDTH, len(METHODS), 8)))
+    for shift, readings in zip(p.x.r.SHIFTS, calls, strict=True):
+        matrix = n.scores(image, shift, keep)
+        for group, ids, key, w in trials:
+            scores = matrix[ids, PAGES - 1].sum(axis=1)
+            slot, stats = trial(scores, readings, ids, key, rng)
+            out[group][slot] += (
+                stats * w * (1 if group == "changed" else 100) / len(calls)
+            )
+    return out
+
+
+def report(calls):
+    isolated(calls)
+    image = p.x.r.mask()
+    for keep in (False, True):
+        for group, by_slot in results(image, calls, keep).items():
+            print(
+                "aspect",
+                keep,
+                group,
+                "per 100, exact gain loss pass blocked neither gain-N loss-N",
+            )
+            for i, name in enumerate(METHODS):
+                print(name, *(f"{v:.2f}" for v in by_slot[:, i].sum(axis=0)))
+                if name in ("names", "replies", "pair only"):
+                    print(
+                        "gains by source",
+                        n.slots(by_slot[:, i, 1]),
+                        "losses",
+                        n.slots(by_slot[:, i, 2]),
+                    )
+
+
+if __name__ == "__main__":
+    report(load(Path(sys.argv[1])))
