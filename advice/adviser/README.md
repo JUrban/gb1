@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[When to ask for another 2](173-examples/README.md) · The chosen page 30 example recovered none of 30 misses. On a retry, support from two of five page 29 examples recovered all 30 without a new false 2. These were views of just two handwritten marks.
+
 [Which digit settles the swap?](172-hidden/README.md) · With the other agreed fractions given, eight premise pairs still fit the proof on 40.06. Only (½, ¼) has a first denominator of 2. The reader found it in 120/150 presentations with no false calls in 300 alternatives.
 
 [Check the numerator](171-numerators/README.md) · A page 35 reader kept all simulated ½–¼ swaps and cut false claims from 22,676 to 2,988. Checking five nearby crops left 312. One handwritten 3 accounted for every remaining mistake.
