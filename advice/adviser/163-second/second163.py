@@ -85,7 +85,7 @@ def isolated(rows, answers):
             print(group, size, len(idx), (answers[idx] == 2).sum(axis=0))
 
 
-def at_center(mat):
+def alternatives(mat):
     """Keep the original row ID attached to each donor, even when sorted."""
     by_key = defaultdict(list)
     for ctrl in x.c.controls(np.arange(14)):
@@ -117,7 +117,7 @@ def at_center(mat):
 
 
 def report_center(mat, keep):
-    rows, gain, loss = at_center(mat)
+    rows, gain, loss = alternatives(mat)
     print("center keep aspect", keep, rows.sum(axis=0))
     diff = rows[:, 2:-1] - rows[:, 1:2]
     print(
@@ -150,6 +150,31 @@ def reading(scores, answers):
         print(name, len(rows), np.sum(rows, axis=0))
 
 
+def sensitivity(scores, answers):
+    """Post hoc. Rerun all 100 changes across the existing shifts."""
+    outcomes = []
+    for shift in x.r.SHIFTS:
+        pair = []
+        for keep in (False, True):
+            mat = np.column_stack([scores[shift, keep], answers[shift]])
+            rows, _, _ = alternatives(mat)
+            pair.append(rows.sum(axis=0))
+        outcomes.append(pair)
+    totals = np.asarray(outcomes)
+    print("shift mean square and preserved", totals.mean(axis=0).round(3))
+    wins = (totals[:, :, 2:-1] > totals[:, :, 1:2]).all(axis=1)
+    print("improved on both", wins.sum(axis=0))
+    nine = np.array([answers[sh][3, 2] for sh in x.r.SHIFTS])
+    for d in (1, 2):
+        print(
+            "pooled wins, 9 called",
+            d,
+            int(wins[nine == d, 2].sum()),
+            "of",
+            int((nine == d).sum()),
+        )
+
+
 def run():
     data = f.inputs()
     old = [x.tight(data[0][35], b, t.CENTER) for b in x.r.boxes()[:9]]
@@ -176,7 +201,9 @@ def run():
             "calls of two by shift on 9, 10 and 11",
             (blocks[:, [3, 4, 13]] == 2).sum(axis=0),
         )
-        reading(scores, dict(zip(targets, blocks, strict=True)))
+        by_shift = dict(zip(targets, blocks, strict=True))
+        reading(scores, by_shift)
+        sensitivity(scores, by_shift)
 
 
 if __name__ == "__main__":

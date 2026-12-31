@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Nine more digits](163-second/README.md) · Adding the page numbers 1–9 to training raised the score from 81 to 86.5 and from 90 to 90.5 on 100 simulated premise changes. Both gains survived in only 5 of 25 crop placements with the original seed.
+
 [One digit or two?](162-count/README.md) · A counter trained on nine handwritten examples recognized all 48 pairs but also called 43 of 87 singles pairs. It rescued the difficult 10 in study 161 and hurt the wider test. Six losses came from the same 9.
 
 [The new 10 beat 11 and lost to 8](161-folios/README.md) · The loop check read all 22 page endings at center. With the new 10 standing in for 11 on 35.22, the reader got 12/100 simulated pages right. Supplying the correct digit count raised this to 98.
