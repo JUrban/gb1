@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Choosing a 4 on twelve labels](177-choice/README.md) · The selected example raised expected hits from 4.83 to 6.13 of eight text 4s and false 4s from 1.21 to 2.42 among ten controls. Most new false calls replaced skips.
+
 [Choosing a 4 by shape](176-shape/README.md) · On eight new text 4s, slant and crossbar raised the expected score from 2.29 to 3.97 with page 35 examples. Shuffling those choices gave 4.89. The gain over size came with more false 4s when the examples came from pages 39–40.
 
 [Choosing examples by size](175-size/README.md) · Matching width, height and thickness recovered 94% of the gain from knowing a digit was in a page number. On formulas it did worse than random. Changing the example for 4 alone recovered most of the loss on three full-size 4s.
