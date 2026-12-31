@@ -1,5 +1,6 @@
 """Calibrate an exception cutoff without either photographed test premise."""
 
+import argparse
 import sys
 from collections import defaultdict
 from functools import cache
@@ -35,19 +36,32 @@ def sources(held):
 
 
 @cache
-def groups():
+def candidates(order_only):
+    if not order_only:
+        return t.pool()
+    strict = q.linked()[1]
+    variants = [strict]
+    for j in (11, 16):
+        flipped = strict.copy()
+        flipped[:, [j, j + 1]] = strict[:, [j + 1, j]]
+        variants.append(flipped)
+    return np.vstack(variants), len(strict)
+
+
+@cache
+def groups(order_only):
     # Within each group both new contributions are constant across candidates.
-    rows, cut = t.pool()
+    rows, cut = candidates(order_only)
     tags = np.column_stack([np.arange(len(rows)) >= cut, rows[:, PAIR] - 1])
     labels, codes = np.unique(tags, axis=0, return_inverse=True)
     members = [np.flatnonzero(codes == i) for i in range(len(labels))]
     return members, labels[:, 1:], int((labels[:, 0] == 0).sum())
 
 
-def search(ink, tables):
+def search(ink, tables, order_only=False):
     """Batch of related tables x example sets. Return row IDs and score gain."""
-    rows, _ = t.pool()
-    members, labels, cut = groups()
+    rows, _ = candidates(order_only)
+    members, labels, cut = groups(order_only)
     if (tables[:, REST] != tables[0, REST]).any():
         raise ValueError("background changed")
     base = q.totals(ink, tables[0, REST], rows[:, REST])
@@ -79,15 +93,15 @@ class Trial(NamedTuple):
     ties: np.ndarray  # extended and strict, counts by setting
 
 
-def evaluate(inks, tables):
-    square, aspect = (search(ink, tables) for ink in inks)
+def evaluate(inks, tables, order_only=False):
+    square, aspect = (search(ink, tables, order_only) for ink in inks)
     if any((ids[-2:] < 0).any() for pair in (square, aspect) for ids in pair[:2]):
         raise ValueError("tied test maximum")
     minimum = np.minimum(square[2], aspect[2])
     tied = (square[0] < 0) | (aspect[0] < 0)
     common = np.where((square[0] == aspect[0]) & ~tied, minimum, 0)
     upper = np.where(tied, minimum, common)
-    rows, _ = t.pool()
+    rows, _ = candidates(order_only)
     target = KEY[tables[-2:, m.CLEAR]]
 
     def correct(index):
@@ -105,7 +119,7 @@ def evaluate(inks, tables):
         yield name, Trial(gain, correct(one), correct(strict), ambiguous.sum(axis=1))
 
 
-def run(images):
+def run(images, order_only=False):
     banks = [m.a.galleries(images[39], k) for k in (False, True)]
     data = defaultdict(list)
     for shift in m.s.SHIFTS:
@@ -113,7 +127,7 @@ def run(images):
             m.views(images[40], bank, shift, bool(k))[1] for k, bank in enumerate(banks)
         ]
         for held in FOLDS:
-            for mode, trial in evaluate(inks, sources(held)):
+            for mode, trial in evaluate(inks, sources(held), order_only):
                 data[mode, held].append(trial)
     return {
         k: Trial(*(np.concatenate(x, axis=1) for x in zip(*v, strict=True)))
@@ -189,4 +203,10 @@ def report(data):
 
 if __name__ == "__main__":
     cv2.setNumThreads(1)
-    report(run(m.f.d.l.masks()))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--order-only", action="store_true", help="omit single replacements"
+    )
+    args = parser.parse_args()
+    print("order only", args.order_only)
+    report(run(m.f.d.l.masks(), args.order_only))
