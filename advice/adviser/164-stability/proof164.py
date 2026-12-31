@@ -65,7 +65,8 @@ def effects(s, cases):
     baseline = ideal = 0.0
     for ids, key, w in cases:
         page = s[ids]
-        raw = np.array(sum(x.r.predict(page, "set"), ()))
+        (winner,) = x.r.winners(page, "set")
+        raw = np.array(sum(winner, ()))
         conflict = np.flatnonzero((raw >= 10) != q.DOUBLE)
         correct = int(np.array_equal(raw, key))
         baseline += w * correct
@@ -121,6 +122,12 @@ def report(scenes, ids, grid):
         totals.append(exact)
         print("aspect", keep, "mean", exact.mean(axis=0).round(3))
         print(
+            "questions",
+            round(
+                float(np.mean([e[2].sum() for _, k, _, e in scenes if k == keep])), 3
+            ),
+        )
+        print(
             "gain",
             gain.sum(axis=1).mean(axis=0),
             "loss",
@@ -159,6 +166,7 @@ def run():
         print("isolated seed", seed)
         predicted[seed] = a.predict(bank, feats, seed)
         a.isolated(rows, predicted[seed])
+    a.diagnose(rows, images, feats, predicted[162])
     print(
         "columns for exact: unaided",
         *a.POLICIES,

@@ -137,3 +137,33 @@ def isolated(rows, grid):
                 if r.group == "new" and r.size == size
             ],
         )
+
+
+def diagnose(rows, images, feats, grid):
+    """Post hoc. How many distinct inputs do the 25 central votes represent?"""
+    central = feats.reshape(len(GRID), len(rows), -1)[[GRID.index(sh) for sh in SHIFTS]]
+    stable = decisions(grid, t.CENTER)[:, -1] == 2
+    print(
+        "diagnostic: page, group, distinct inputs, components at center, unanimous two"
+    )
+    distinct = []
+    for i, r in enumerate(rows):
+        n = len(np.unique(central[:, i], axis=0))
+        distinct.append(n)
+        if r.size == 1 and (r.group == "new" or r.page == 35):
+            parts = (
+                cv2.connectedComponents(crop(images, r, t.CENTER), connectivity=8)[0]
+                - 1
+            )
+            print("input", r.page, r.group, n, parts, int(stable[i]))
+    for new in (False, True):
+        for size in (1, 2):
+            use = np.array([(r.group == "new") == new and r.size == size for r in rows])
+            same = use & (np.array(distinct) == 1)
+            print(
+                "summary: new, size, unchanged, called two among unchanged",
+                new,
+                size,
+                sum(same),
+                sum(same & stable),
+            )
