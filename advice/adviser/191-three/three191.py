@@ -15,7 +15,6 @@ PERMS = tuple(map("".join, permutations(DIGITS)))
 ALL = tuple(map("".join, product(DIGITS, repeat=3)))
 ROLES = np.array([0, 1, 1, 2, 0, 2])
 TOL = 1e-10
-METHODS = ("direct", "pool", "position", "add3", "given")
 CUTS = (0, "parts")
 
 
@@ -40,7 +39,7 @@ def group(boxes, row):
 
 
 def targets(boxes, row):
-    test = group(boxes, 9 - row) + group(boxes, 24)
+    test = group(boxes, {4: 5, 5: 4}[row]) + group(boxes, 24)
     return test + tuple(
         i
         for i, b in enumerate(boxes)

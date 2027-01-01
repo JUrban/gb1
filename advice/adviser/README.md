@@ -129,6 +129,10 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Two-day handoff, 1 January](191-three/findings.md) · How to use lookahead, check a parallel against the ink and keep a written slip separate from a proof repair. Priorities for the next photographic comparison.
+
+[Learning a 3 from a passage without one](191-three/README.md) · Knowing only that 83.09 contains no 3 helped name the indices on 86.05. Agreement elsewhere rose from 3 to 10 of 12 pairs. A clause with a repeated digit breaks the assumption.
+
 [Which side needs the other 2?](190-margin/README.md) · The reader located 13/15 missing sides with one set of parallel examples and 10/15 with another. Changing how it split just two examples on 86.10 raised correct pairs on 83 from 51 to 86 in 110 simulated trials.
 
 [When a parallel passage is misleading](189-source/README.md) · Three checks missed a simulated substitution on 83.09 that cut correct readings on 86 from 9/10 to 4/10. Sharing examples of 2 across positions recovered four pairs.
