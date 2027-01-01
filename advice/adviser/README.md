@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Learning from 4 · 4³ = 256](184-equation/README.md) · The equation selected one reference 4 and left seven 2s tied. Matching the 2 of 256 to a denominator raised expected accuracy on eight list 2s from 50.5% to 91.7%. Scoring each factor separately gave the same winners.
+
 [Can skips warn us about a poor example?](183-skips/README.md) · Across nine other reference 4s, choosing the 2 with fewest skips on earlier 4s raised text 4 errors from 19.6% to 23.1%. For three choices the reader avoided skips by reading both 4s on 47.03 as 2 almost every time.
 
 [Using page numbers to choose a 2](182-ending/README.md) · Matching a 2 from a page number to a denominator gave 36.0% correct on list 2s against 48.0% with a random denominator. Two earlier 4s on page 47 exposed the choice that hurt both counts on page 101.

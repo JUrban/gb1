@@ -6,6 +6,7 @@ from itertools import product
 import numpy as np
 
 import equation184 as e
+import product184 as p
 
 # isort: split
 from test183 import replay
@@ -92,6 +93,45 @@ class Checks(unittest.TestCase):
             np.testing.assert_allclose(weights[5].sum(0), 1 / 8)
             np.testing.assert_allclose(weights[6].sum(0), weights[1].sum(0))
             np.testing.assert_allclose(weights[6].sum(1), 1 / 10)
+
+    def test_product(self):
+        crops = p.result()
+        self.assertEqual(len(crops), 25)
+        for x in crops:
+            np.testing.assert_array_equal(x, crops[e.CENTER])
+        weights = e.choices(self.scores[e.CENTER])[1]
+        (f,) = np.flatnonzero(weights.sum(1))
+        self.assertEqual(self.pool.names[f], "40.p2")
+        allowed = weights[f] > 0
+        picked = p.match(crops, self.twos, allowed)
+        desc = e.c.t.s.r.descriptor
+        full = p.match(crops, self.twos, np.ones(len(self.twos), dtype=bool))
+        for x, selection, all_eight in zip(crops, picked, full, strict=True):
+            costs = np.array(
+                [
+                    sum(np.sum((desc(x, k) - desc(y, k)) ** 2) for k in (False, True))
+                    for y in self.twos
+                ]
+            )
+            best = allowed & (costs <= costs[allowed].min() + 4e-10)
+            np.testing.assert_allclose(selection, best / best.sum())
+            best = costs <= costs.min() + 4e-10
+            np.testing.assert_allclose(all_eight, best / best.sum())
+        # Independently check the factor score with the new two in the first slot.
+        replacement = [crops[e.CENTER], *self.twos[1:]]
+        fit = e.scores(self.images, self.pool, crops)[e.CENTER, f, :, 0]
+        expected_fit = direct(self.images, self.pool, replacement)[e.CENTER, f, 0, 0]
+        np.testing.assert_allclose(fit, expected_fit, atol=1e-10, rtol=0)
+        scores = e.s.read(self.text, self.pool, self.twos + crops)[:, :, f]
+        expected = replay(self.text, self.pool, crops[e.CENTER])[:, e.CENTER, f]
+        for row, actual in zip(scores, expected, strict=True):
+            base, matched, new = p.compare(row, weights[f], picked)
+            old = row[e.CENTER, :8]
+            np.testing.assert_allclose(base, old[allowed].mean(0))
+            for pick, result in zip(picked, matched, strict=True):
+                np.testing.assert_allclose(result, old[pick > 0].mean(0))
+            np.testing.assert_allclose(new[e.CENTER], actual, atol=1e-10, rtol=0)
+            np.testing.assert_allclose(new, row[e.CENTER, 8:])
 
     def test_targets(self):
         scores = e.s.read(self.text, self.pool, self.twos)
