@@ -58,8 +58,7 @@ def cases(boxes):
             yield Case(page, slot, donor, tuple(ids), truth)
 
 
-def scores(boxes, cuts, one, twos, cut):
-    ids = [i for group in groups(boxes).values() for i in group]
+def scores(ids, cuts, one, twos, cut):
     masks = [m for i in ids for m in cuts[i].get(cut, cuts[i][0])]
     digits = loc.n.c.a.scores(masks, [one, twos[loc.FIXED]]).reshape(2, len(ids), 2, 2)
     # Both views × four possible indices for each individual box.
@@ -97,13 +96,13 @@ def read(values):
     )
 
 
-def trials(examples, bank):
+def trials(examples, bank, reader=read):
     rng = np.random.default_rng(187)
     result = {}
     for case in examples:
         order = rng.permutation(4)
         values = np.stack([bank[case.ids[i]] for i in order], axis=1)
-        r = read(values)
+        r = reader(values)
         restored = [tuple(guess[i] for i in np.argsort(order)) for guess in r[:3]]
         result[case] = Reading(*restored, *r[3:])
     return result
@@ -155,11 +154,17 @@ def summarize(rows, page):
         print(page, name, len(group), counts, "flag", sum(rows[c].flag for c in group))
     paired = []
     errors = lost = fixed = 0
+    # Partition the cost of imposing completeness on a changed set.
+    # Columns are correct independently, correct jointly, fixes and harms.
+    trade = np.zeros((2, 4), dtype=int)
     for c in changes:
         match = rows[controls[c.slot]]
         r = rows[c]
         paired.append([win(r.gain - match.gain), win(match.lead - r.lead)])
         for i, true in enumerate(c.truth):
+            a = r.independent[i] == true
+            b = r.complete[i] == true
+            trade[int(i == c.slot)] += [a, b, b and not a, a and not b]
             if i != c.slot:
                 before = rows[original].complete[i] == true
                 after = r.complete[i] == true
@@ -174,15 +179,21 @@ def summarize(rows, page):
         np.sum(np.array(paired) == 0.5, axis=0).tolist(),
     )
     print(page, "untouched errors / lost / fixed against original", errors, lost, fixed)
+    print(
+        page,
+        "independent / complete / fixes / harms on untouched and donor",
+        trade.tolist(),
+    )
 
 
 def report(boxes, cuts, one, twos):
     print(
         "Each pair counts correct boxes and exact sets, independent / complete / one repeat"
     )
+    ids = [i for group in groups(boxes).values() for i in group]
     for cut in CUTS:
         print("cut", cut)
-        rows = trials(cases(boxes), scores(boxes, cuts, one, twos, cut))
+        rows = trials(cases(boxes), scores(ids, cuts, one, twos, cut))
         for page in groups(boxes):
             summarize(rows, page)
         if cut == 0:
