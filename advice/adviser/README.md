@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Locating a 2 in a two-digit number](186-locate/README.md) · Given exactly one 2, comparison with a 1 and a 2 found its position in 20/20 boxes. Without that promise the strict rule found 10/20 and reported a single 2 in two 11s.
+
 [Matching a 2 or its neighbor](185-numbers/README.md) · In 20 two-digit numbers, choosing a reference by the 2 gave 62.9% correct on lists against 60.1% using its neighbor. The fixed 40.03a read 89.6% of newly isolated index 2s correctly.
 
 [Learning from 4 · 4³ = 256](184-equation/README.md) · The equation selected one reference 4 and left seven 2s tied. Matching the 2 of 256 to a denominator raised expected accuracy on eight list 2s from 50.5% to 91.7%. Scoring each factor separately gave the same winners.
