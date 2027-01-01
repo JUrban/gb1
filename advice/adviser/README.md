@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[Using page numbers to choose a 2](182-ending/README.md) · Matching a 2 from a page number to a denominator gave 36.0% correct on list 2s against 48.0% with a random denominator. Two earlier 4s on page 47 exposed the choice that hurt both counts on page 101.
+
 [Choosing a 2 before seeing list answers](181-pick/README.md) · Matching other denominators gave 64.4% correct on list 2s. Matching subscripts gave 91.1% with equal weight per photograph. One mark on page 93 drove the change.
 
 [Where the useful part of a 2 lies](180-bend/README.md) · For the first 2 on 40.03, hiding either end left about 84% correct. The lower half contributed more to its advantage over the second 2 in both views.
