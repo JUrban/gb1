@@ -35,15 +35,20 @@ def inventory(boxes):
     return queries, targets, rest
 
 
-def similarities(cuts, cut, queries, targets):
+def similarities(cuts, cut, queries, targets, *, target_cut=None):
     """Side × query × target. Compare left with left and right with right."""
 
-    def masks(ids, side):
-        return [cuts[i].get(cut, cuts[i][0])[side] for i in ids]
+    def masks(ids, side, split):
+        return [cuts[i].get(split, cuts[i][0])[side] for i in ids]
+
+    if target_cut is None:
+        target_cut = cut
 
     return np.stack(
         [
-            inv.loc.n.c.a.scores(masks(queries, k), masks(targets, k)).mean(axis=0)
+            inv.loc.n.c.a.scores(
+                masks(queries, k, cut), masks(targets, k, target_cut)
+            ).mean(axis=0)
             for k in (0, 1)
         ]
     )
@@ -123,13 +128,18 @@ def link_trials(boxes, cuts, cut, local):
     return result
 
 
-def name(values, labels):
-    """Now use the three query names, still without any target inventory."""
-    margins = []
+def margins(values, labels):
+    """Mean similarity to a 2 minus that to a 1 in the same position."""
+    differences = []
     for side, similarity in enumerate(values):
         one = np.array([label[side] == "1" for label in labels])
-        margins.append(similarity[~one].mean(0) - similarity[one].mean(0))
-    digits = inv.loc.side(np.array(margins).T)
+        differences.append(similarity[~one].mean(0) - similarity[one].mean(0))
+    return np.array(differences).T
+
+
+def name(values, labels):
+    """Now use the three query names, still without any target inventory."""
+    digits = inv.loc.side(margins(values, labels))
     return ["".join("12?"[x] for x in pair) for pair in digits]
 
 
@@ -145,6 +155,38 @@ def readings(boxes, cuts, one, twos, cut):
         i: tuple(row)
         for i, row in zip(ids, zip(*results.values(), strict=True), strict=True)
     }
+
+
+def inspect_stroke(boxes, cuts):
+    """Post hoc check. Which cut changes the last digit of the 21 on 86.22?"""
+    (i,) = [
+        i for i, b in enumerate(boxes) if (b.page, b.row, b.bounds[0]) == (86, 22, 874)
+    ]
+    for page, q in inventory(boxes)[0].items():
+        labels = [boxes[j].label for j in q]
+        for j in [*q, i]:
+            if "parts" in cuts[j]:
+                b = boxes[j]
+                print(
+                    "right ink",
+                    b.page,
+                    b.row,
+                    b.bounds[0],
+                    *[np.count_nonzero(cuts[j][k][1]) for k in (0, "parts")],
+                )
+        print(page, "right margin on 86.22 by source and target cut", *inv.CUTS)
+        for src in inv.CUTS:
+            matrices = [
+                similarities(cuts, src, q, [i], target_cut=dest) for dest in inv.CUTS
+            ]
+            right = [margins(v, labels)[0, 1] for v in matrices]
+            print(src, np.round(right, 6))
+            if src in (0, "parts"):
+                print(
+                    "right similarity by example",
+                    *labels,
+                    matrices[0][1, :, 0].round(6),
+                )
 
 
 def report(boxes, cuts, one, twos):
@@ -210,4 +252,6 @@ def report(boxes, cuts, one, twos):
 
 
 if __name__ == "__main__":
-    report(*inv.loc.inputs())
+    data = inv.loc.inputs()
+    report(*data)
+    inspect_stroke(*data[:2])
