@@ -129,6 +129,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f99f1a49](https://github.com/JUrban/gb1/commit/f99f1a49).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
 
+[When a parallel passage is misleading](189-source/README.md) · Three checks missed a simulated substitution on 83.09 that cut correct readings on 86 from 9/10 to 4/10. Sharing examples of 2 across positions recovered four pairs.
+
 [Reading from a parallel passage](188-parallels/README.md) · Given three possible indices in a parallel passage, the reader assigned their names and read 14/15 pairs on the opposite page. Restoring 37 ink pixels in one example changed 22 to 21 on 86.22.
 
 [Can a complete set of indices hide a repetition?](187-inventory/README.md) · Requiring one each of 11, 12, 21 and 22 recovered 8/8 indices on two formulas, up from 5/8. The warning for a broken pattern fired even on both intact originals and all eight controls.
