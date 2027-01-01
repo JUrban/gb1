@@ -69,6 +69,11 @@ def choose(cuts, ids, one, twos, cut):
     names = src.lab.ranked(cuts, ids, one, twos, cut, None)[FIXED]
     if names is None:
         raise ValueError("tied assignment")
+    return evaluate(cuts, ids, one, twos, cut, names)
+
+
+def evaluate(cuts, ids, one, twos, cut, names):
+    """Allow a different source split for naming and choosing in the diagnosis."""
     examples = []
     for side in (0, 1):
         (i,) = [i for i, name in zip(ids, names, strict=True) if name[side] == "2"]
